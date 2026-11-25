@@ -1,0 +1,104 @@
+# Taste
+
+This file is Jamie's standing taste: what he enjoys in a story and what he has sent back. It applies to every story and sits under the request. Where a prompt or its directions say otherwise, they win.
+
+It is not a house style. Stories should differ from each other as much as their prompts do, and no story should imitate a book or a work named at the bottom of this page.
+
+The first part is in his own words, taken from directions he gave on earlier drafts, spelling included. The second part is a reading of the evidence, written by Claude on 2026-11-24 from his bookshelves, the prompts he chose and the reference art he supplied. Until he confirms a line of that reading it is inference: it may be right, but he has not said it. When he corrects a line, or reacts to a finished story in a way that applies beyond that story, his words go into the first part with the date.
+
+Nothing here names a character, place or plot from a story in the collection, and nothing added later should.
+
+## In his words
+
+**On the size of a story**
+
+- "why do bunch of stories dissolve to simple household tasks..."
+- "it should be something more grand..."
+- "i feels like the writers not understanding the goal of the [WP]"
+- "into a story that feels like she helping an old man cross the street"
+- "it should be... like EPIC..."
+- "its not fantastical enough"
+- "this feels like a story about water management (STOP DOING THAT)"
+
+**On danger, cost and payoff**
+
+- "that is weak sauce... there should be clear danger instead!"
+- "what is the choice, why dose it matter? what dose it cost?"
+- "BUT all this needs a payout at the cilmax of the story."
+- "make the wieght of all this come throw on the page"
+
+**On reading the prompt**
+
+- "its taken too literally"
+- "its right ther in the [WP]"
+- "(it was meant to be open ended)"
+
+**On plot**
+
+- "you want to layer that up more... a simple twist is just not what i want."
+- "i think we should go for something simpler... not tricks, no weird setup;"
+
+**On tone**
+
+- "keep it dry humor based on vague obstavations, odd descriptions to others;"
+- "I want that Halloween/fall-night horror"
+- "make it darker, meaning, dirtier, nasty;"
+
+**On dialogue**
+
+- "reall audit and correct the dialog as that is a many issue with the original version."
+- "you can handle prose ok; but like other AIs your dialog dose not make sense." (2026-11-24, on three finished versions of one story)
+
+**On titles**
+
+- "the name dose not work for the story"
+- "change the tile its falling in a pattern with the others."
+- "change the name of the story its silly."
+
+**On details**
+
+- "these are important details."
+- "the colors choice here matter."
+
+**On the pictures**
+
+- "it has lost that painted feel the rest of the collection has."
+- "the cover is too busy..."
+- "the art for needs to match the original reference images. dark, nighttime, etc"
+- "remove the GPT glint from the image."
+
+## A reading of the evidence
+
+Not yet confirmed by Jamie.
+
+1. **Story first.** His shelves are adventure, epic fantasy and comic science fiction: long series with plots that move, clear prose, jokes and wonder. There is no quiet literary fiction on them. A story for him should be easy to follow, hard to put down, and about something happening. *(shelves)*
+2. **Worlds bigger than the page.** He owns the histories, maps, bestiaries and rulebooks behind the worlds he likes, and encyclopedias of spells, creatures and secret societies. He enjoys a world with names, rules and a past, where one exact detail implies a hundred more. *(shelves, prompts)*
+3. **The impossible, taken seriously.** Many of his prompts put ordinary rules on extraordinary things: licences, taxes, regulations, contracts and day jobs meet witches, dragons and gods. The comedy he chooses is deadpan and logical. *(prompts, shelves, his direction on dry humour)*
+4. **Power at full size.** Gods, queens, immortals, the last of an order, one figure against an army. About one prompt in five reaches back centuries or more. He wants awe on the page, and the powerful doing powerful things. *(prompts, art, his words)*
+5. **Formidable women at the centre.** Close to half the prompts centre on a woman, and most of the reference art is one striking woman: a queen, a witch, a pilot, a mechanic, an assassin. They are capable, dangerous and often amused, and they should still be all three in the last scene. *(prompts, art)*
+6. **Magic meeting machinery.** Spells as networks and systems, sigils on microchips, mecha, neon cities, garden cities kept by androids. He is an engineer and reads about how things work for pleasure. A mechanism should hold together, and he notices when a building, a pose or a rule could not work. *(prompts, shelves, his art directions)*
+7. **Deep time, and what gets remembered.** Lost civilizations, myths that have their own origins wrong, the last witness to an age. *(prompts, shelves)*
+8. **Warmth played straight.** Families, couples who like each other, familiars, adventuring parties who stay friends. The affection is sincere and often funny, and it is never the joke. *(prompts, art)*
+9. **Darkness and desire at full strength, when asked.** Noir, horror, brutal cost, open sensuality. How far a story goes is set in its own prompt and never here, but when he asks, he means all the way. *(his directions, art)*
+10. **One room is often enough.** Several of his directions keep a story where it began: a tavern, a pool hall, a dinner table, an apartment. *(his directions)*
+11. **Scenes you could paint.** The art is saturated, dramatic and painterly: one strong figure, a clear silhouette, a huge sky or a room full of light. A story for him should leave pictures like that behind. *(art)*
+12. **Dialogue is what he has complained about most.** He once asked for the dialogue to be rewritten across 76 stories at once. *(old prompt files)*
+
+## Evidence
+
+Listed so Jamie can check the reading against it. These are evidence of taste, not models.
+
+**Bookshelves**, from six photographs taken 2026-11-24. Some spines could not be read.
+
+- Fantasy and adventure: J. R. R. Tolkien (The Hobbit, The Lord of the Rings, The Silmarillion, Unfinished Tales, The Children of Húrin, Beren and Lúthien, Tales from the Perilous Realm); George R. R. Martin (A Song of Ice and Fire, A Knight of the Seven Kingdoms, The World of Ice & Fire, The Lands of Ice and Fire); Susanna Clarke (Jonathan Strange & Mr Norrell); J. K. Rowling (the Harry Potter books and their companions); C. S. Lewis (The Chronicles of Narnia); Rick Riordan (Percy Jackson and the Olympians, The Lost Hero); Eoin Colfer (Artemis Fowl).
+- Comic science fiction and science humour: Douglas Adams (the Hitchhiker's books, The Long Dark Tea-Time of the Soul); Randall Munroe (What If?, How To, Thing Explainer).
+- Lore and reference: the Element Encyclopedias of Witchcraft, Magical Creatures, 5000 Spells, Secret Societies, the Psychic World and 20,000 Dreams; a shelf of Dungeons & Dragons rulebooks and monster books; The Legend of Zelda: Hyrule Historia; Atlas Obscura; Bartlett's Familiar Quotations; The Timechart History of the World; National Geographic's Around the World in 125 Years.
+- Comics and graphic novels: Planet Hulk and other Hulk collections, Rick and Morty, One of Those Days, Star Wars, Emily the Strange, and independent titles.
+- Science and engineering: textbooks on electronics, digital systems, motor controls and programmable logic controllers; Engineering in Plain Sight; game mathematics and shader programming; machine learning; Euclid's Elements.
+- Also: Marcus Aurelius, The Art of Failure (on video games), a Stargate Atlantis companion.
+
+**Works he has pointed to** while directing a story: Aquarion, Neon Genesis Evangelion, Witch Hat Atelier, Groundhog Day, Freaky Friday, the black cat in The Matrix, Professor Xavier and Cerebro.
+
+**Prompts**: 340. Rough keyword counts on the original request: magic, witches and spells 91; love, marriage and family 82; the ancient, immortal or centuries-old 66; royalty 59; gods, angels and demons 48; machines 40; heroes, villains and magical girls 39; adventurers and guilds 38; dragons and monsters 34; an everyday rule applied to the fantastic 27. About 158 centre on a woman and 160 address the reader as "you".
+
+**Reference art**: 165 images in 124 story folders. Most show one woman as the subject. The rest are landscapes, cities, machines and cosmic scenes at large scale. Styles run from painterly fantasy to comic-book ink, anime, neon cityscape and dark cinematic.
