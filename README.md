@@ -1,6 +1,6 @@
 # Story Computing Machine
 
-I give the Agent a writing prompt, sometimes with images or additional directions. It understands what makes that idea compelling, develops it into a complete short story, and improves the story through independent reading and revision while preserving what I wanted.
+I give the Agent a writing prompt, sometimes with images or additional directions. It has the idea built into a short story in stages, checks each stage before building on it, and asks me to choose the take and the voice.
 
 ## Using it
 
@@ -9,12 +9,27 @@ Open this repository with Claude and give it a prompt:
 ```text
 [WP] Every city has a ghost assigned to it. Tonight, ours resigns.
 
-About 3,000 words. Close third person. Melancholy but hopeful.
+About 3,000 words. Melancholy but hopeful.
 ```
 
 Attach images if the story should draw on them. Directions can be added at any point and are kept with the prompt.
 
+What happens then:
+
+1. **Takes.** One agent writes down the story everybody would write from the prompt. A script draws a shape for each of four takes by dice: the rises and falls in the central person's fortunes, with at least two that end badly. Then a writer sets out five different stories the prompt could become, one of them the straight version and the other four built on the drawn shapes. I pick one.
+2. **Plan.** A planner turns that take into a two-page plan: the rules of the world, a short card for each person and place, and a card for each scene, with everything the ending turns on planted earlier. The middle is built from tries that fail, each one closing a way out, and three scenes are marked as the point of no return, the setback and the climax. A script, a checker and a reader test the plan, and it is revised until it passes.
+3. **Voice.** A writer writes the opening three times in three voices. I pick one.
+4. **Scenes.** The story is written one scene at a time, in the chosen voice. Each scene's writer is handed only what that scene needs: its own card, the next one, and the cards for the people in it. Each scene is checked against its card, the facts and the voice, every spoken line is checked for whether a listener could follow it, and scripts count the habits of machine-written prose, before the next scene is started. Every scene but the short linking ones is written twice and one version is chosen blind. For the scenes the story stands on, the second version is written from a table read, in which each person is played separately by someone who knows only their own side.
+5. **The whole story.** Three fresh readers read it and mark, paragraph by paragraph, where their attention dropped. One of them reads as the owner of my bookshelf and says what the nearest book on it has that the story lacks. A fourth is made to cut a tenth of it. A script adds up where they agree, an editor sends that back to the scenes it belongs to, and the revision is kept only if a reader who does not know which is which prefers it.
+6. **References.** The character and setting cards are brought into line with the finished story, for generating images later.
+
+If I say to run without stopping, readers make the two choices for me and I am shown the options afterwards.
+
 ## What's here
 
-- [CLAUDE.md](CLAUDE.md) holds the Agent's instructions: how a prompt becomes a story, and what each story's writer is told.
-- [stories/](stories/README.md) has one folder per prompt, holding the prompt, its images, and its story.
+- [CLAUDE.md](CLAUDE.md) holds the Agent's instructions: the stages, what is checked at each, and where I choose.
+- [pipeline/](pipeline/) holds one file of instructions for each job in the pipeline. Each agent is handed its own file and little else.
+- [tools/](tools/) holds the scripts the Agent runs. `status.py` says where a story stands and what comes next. `draw.py` draws the shapes for the takes. `check_plan.py` checks that a plan is complete, short and adds up, that its turns come late and that someone fails before anyone wins. `scene_pack.py` puts together what one scene's writer, or one player at a table read, is allowed to know. `blind.py` makes a blind pair out of two versions. `assemble.py` joins the scenes, numbers the paragraphs for the readers and keeps a copy that can be put back. `needle.py` adds up where the readers' attention dropped. `dialogue_profile.py` counts how the people in a scene talk, and `tells.py` counts the habits of machine-written prose. Two lists are mine to edit: `tells.txt`, the stock phrases, and `defaults.txt`, the names every model reaches for.
+- [taste.md](taste.md) holds my standing taste: what I enjoy in a story and what I have sent back. It goes with every prompt.
+- [notes/](notes/) records the research the pipeline was built from. [machine-comparison.md](notes/machine-comparison.md) takes the other story machines apart, sets each stage of this one beside them, and says what the studies with human judges found.
+- [stories/](stories/README.md) has one folder per prompt.

@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""Put together what one scene's writer is allowed to know.
+
+    python3 tools/scene_pack.py stories/<name> <scene number>
+    python3 tools/scene_pack.py stories/<name> <scene number> --out <file>
+
+Writes one file (by default tmp/runs/<name>/scene-NN-pack.md) holding:
+the story in a paragraph, the rules and facts, what has been established
+so far, the cards for the people and the place in this scene and no
+others, this scene's card in full, and the next scene's card.
+
+It leaves the rest of the outline out on purpose. A writer who can see
+every card ahead hurries toward the ending, and a writer handed every
+character card uses them all. The same pack goes to the scene's checker.
+It also leaves out the premise's 'Underneath' line: a writer told what the
+story means will have someone say it.
+
+Once scenes are accepted, the pack lists how each of them ended and the
+habits a script has counted in two or more of them, so that this scene
+does not end the same way or lean on the same crutch.
+
+    python3 tools/scene_pack.py stories/<name> <scene number> --player "<name>"
+
+writes a player's sheet instead (scene-NN-player-<name>.md): one person's
+own card, what they know and do not know, what has happened to them, what
+they want now, and how the scene starts. It holds nobody else's card and
+not how the scene comes out. It is for a table read, where each person in
+a scene is played by someone who knows only their own side.
+"""
+import contextlib
+import io
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import storyfiles as sf  # noqa: E402
+
+
+def section(text, heading):
+    for head, body in sf.sections(text or ""):
+        if head.strip().lower() == heading.lower():
+            return body.strip()
+    return ""
+
+
+def told_lines(world):
+    """[(scene number, text)] from 'The reader must be told'."""
+    out = []
+    for item in sf.items(section(world, "The reader must be told")):
+        m = re.match(r"(?i)scene\s+(\d+)\s*,\s*(.+)", item, re.S)
+        if m:
+            out.append((int(m.group(1)), m.group(2).strip()))
+    return out
+
+
+def last_sentence(text, limit=32):
+    flat = " ".join(text.split())
+    parts = [s for s in re.split(r"(?<=[.!?])[\"'”’)]*\s+", flat) if s.strip()]
+    words = (parts[-1] if parts else flat).split()
+    return " ".join(words[-limit:])
+
+
+PLAIN = {
+    "not this but that": "sentences built as 'not this, but that'",
+    "comparisons (like a, as if, the way)": "comparisons with 'like' and 'as if'",
+    "filtered perception (felt, seemed, noticed)": "saying that someone felt, saw or noticed a thing, in place of the thing",
+    "adverb speech tags (said softly)": "speech tags with an adverb, such as 'said softly'",
+    "sentences opening on a negative": "sentences that open with what someone did not do",
+    "sentences opening on a time clause (As, When)": "sentences that open with 'As' or 'When'",
+    "narrated thought (thought about, wondered)": "telling the reader that someone thought or wondered",
+    "paragraphs ending on a short line": "paragraphs that end on a short line for effect",
+    "longest run of same-sized paragraphs": "paragraphs all of one size",
+    "sentence length": "sentences all of one length",
+    "commonest sentence opener": "one word opening too many sentences",
+    "last hundred words: words of summing-up": "endings that sum up what just happened",
+}
+
+
+def habits(paths):
+    """Habit labels tools/tells.py marks LOOK, with how many of the files show each."""
+    import tells
+    seen = {}
+    for path in paths:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            tells.report(str(path), False)
+        for line in buf.getvalue().splitlines():
+            if "LOOK" in line:
+                label = re.split(r"\s{2,}", line.strip())[0]
+                seen[label] = seen.get(label, 0) + 1
+    return seen
+
+
+def player_sheet(folder, number, who, cards, by_number, people, places):
+    name, f, _body = by_number[number]
+    card = None
+    for head, cbody in sf.sections(people):
+        if sf.matches(who, [head]):
+            card = (head, cbody.strip())
+            break
+    if card is None:
+        print("No character card matches '%s'" % who)
+        return None, None
+    me = card[0]
+    parts = ["# Player's sheet: %s, scene %d" % (me, number), "",
+             "You are %s. This sheet is all you know. You have not seen anyone else's sheet, and "
+             "you do not know how this scene comes out." % me, "",
+             "## Who you are", "", card[1], ""]
+    where = f.get("where and when", "")
+    parts += ["## Where you are", "", where, ""]
+    for head, pbody in sf.sections(places):
+        if sf.matches(head, [where]):
+            pf = sf.fields(pbody)
+            parts += ["%s. It looks like this: %s It sounds like this: %s"
+                      % (head, pf.get("looks", ""), pf.get("sounds", "")), ""]
+    parts += ["## Who else is here", ""]
+    others = [w for w in sf.names_in(f.get("who is there", "")) if not sf.matches(w, [me])]
+    for head, cbody in sf.sections(people):
+        if any(sf.matches(o, [head]) for o in others):
+            parts.append("- %s. What you can see: %s" % (head, sf.fields(cbody).get("looks", "")))
+    if not others:
+        parts.append("- nobody")
+    parts.append("")
+    parts += ["## What has happened to you so far", ""]
+    lived = []
+    for n, nm, ff, _b in cards:
+        if n < number and sf.matches(me, sf.names_in(ff.get("who is there", ""))):
+            lived.append("- %s: %s It ended on this: %s" % (nm, ff.get("changes", ""), ff.get("ends on", "")))
+    parts += lived or ["- this is where you come in"]
+    parts.append("")
+    wants = f.get("wants", "")
+    mine = [c.strip() for c in re.split(r";|\.\s", wants)
+            if re.sub(r"^the ", "", me.lower()) in c.lower()]
+    parts += ["## What you want now", "", ("; ".join(mine) if mine else wants).strip(" .") + ".", ""]
+    steps = [l.strip() for l in f.get("what happens", "").splitlines() if re.match(r"\s*\d+[.)]\s+\S", l)]
+    parts += ["## How it starts", "", re.sub(r"^\d+[.)]\s+", "", steps[0]) if steps else where, ""]
+    slug = re.sub(r"[^a-z0-9]+", "-", me.lower()).strip("-")
+    return "\n".join(parts).rstrip() + "\n", slug
+
+
+def card_text(n, name, body):
+    return "### Scene %d: %s\n\n%s" % (n, name, body.strip())
+
+
+def main(argv):
+    args, out_path, player, i = [], None, None, 1
+    while i < len(argv):
+        a = argv[i]
+        if a in ("--out", "--player"):
+            if i + 1 >= len(argv):
+                print(__doc__)
+                return 2
+            if a == "--out":
+                out_path = Path(argv[i + 1])
+            else:
+                player = argv[i + 1]
+            i += 2
+            continue
+        args.append(a)
+        i += 1
+    if len(args) != 2 or not args[1].isdigit():
+        print(__doc__)
+        return 2
+    folder, number = Path(args[0]), int(args[1])
+    outline = sf.read(folder / "outline.md")
+    premise = sf.read(folder / "bible" / "premise.md")
+    world = sf.read(folder / "bible" / "world.md")
+    people = sf.read(folder / "bible" / "characters.md")
+    places = sf.read(folder / "bible" / "settings.md")
+    for label, text in [("outline.md", outline), ("bible/premise.md", premise),
+                        ("bible/world.md", world), ("bible/characters.md", people),
+                        ("bible/settings.md", places)]:
+        if text is None:
+            print("Cannot build the pack: %s is missing" % label)
+            return 1
+    cards = sf.scene_cards(outline)
+    by_number = {n: (name, f, body) for n, name, f, body in cards}
+    if number not in by_number:
+        print("The outline has no scene %d" % number)
+        return 1
+    name, f, body = by_number[number]
+    total = len(cards)
+
+    if player is not None:
+        text, slug = player_sheet(folder, number, player, cards, by_number, people, places)
+        if text is None:
+            return 1
+        if out_path is None:
+            out_path = (Path("tmp") / "runs" / folder.resolve().name
+                        / ("scene-%02d-player-%s.md" % (number, slug)))
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(text, encoding="utf-8", newline="\n")
+        print("WROTE %s (%d words)" % (out_path, sf.words(text)))
+        return 0
+
+    parts = ["# Pack for scene %d of %d: %s" % (number, total, name), ""]
+    parts += ["This file is everything from the plan that the writer and the checker of this scene "
+              "work from. The rest of the outline is left out on purpose.", ""]
+
+    shown = "\n".join(l for l in premise.strip().splitlines()
+                      if not l.lower().startswith("- underneath:"))
+    parts += ["## The story", "", shown, ""]
+
+    parts += ["## Where this scene sits", ""]
+    for n, nm, ff, _b in cards:
+        here = "  <- this scene" if n == number else ""
+        parts.append("%d. %s (%s)%s" % (n, nm, (ff.get("weight") or "").strip(), here))
+    parts.append("")
+
+    parts += ["## Rules and facts", ""]
+    rules, facts = section(world, "Rules"), section(world, "Facts")
+    parts += ["**Rules**", "", rules or "- none", "", "**Facts**", "", facts or "- none", ""]
+    told = told_lines(world)
+    here = [t for n, t in told if n == number]
+    before = [t for n, t in told if n < number]
+    after = [t for n, t in told if n > number]
+    parts += ["**Said in this scene, once, in plain words**", ""]
+    parts += ["- " + t for t in here] or ["- nothing"]
+    parts += ["", "**The reader has already been told this. Do not explain it again**", ""]
+    parts += ["- " + t for t in before] or ["- nothing yet"]
+    parts += ["", "**The reader is told this later. Leave it alone**", ""]
+    parts += ["- " + t for t in after] or ["- nothing"]
+    parts.append("")
+
+    established = sf.read(folder / "bible" / "established.md")
+    parts += ["## Established in the writing so far", "",
+              (established.strip() if established and established.strip() else "- nothing yet"), ""]
+
+    files = sf.scene_files(folder)
+    done = sf.progress(folder)
+    earlier = [n for n in sorted(files) if n < number and ("scene %02d" % n) in done]
+    if earlier:
+        parts += ["## How the scenes so far ended", "",
+                  "End this scene on a different kind of moment from these.", ""]
+        for n in earlier:
+            parts.append("- Scene %d: ...%s" % (n, last_sentence(sf.scene_text(files[n]))))
+        parts.append("")
+        seen = habits([files[n] for n in earlier])
+        need = 2 if len(earlier) >= 2 else 1
+        leaning = sorted(label for label, c in seen.items() if c >= need)
+        if leaning:
+            parts += ["## Habits the scenes so far lean on", "",
+                      "Counted by a script in the scenes already accepted. Do not swap a habit for "
+                      "its nearest neighbour: write the sentence the moment needs.", ""]
+            parts += ["- " + PLAIN.get(label, label) for label in leaning]
+            parts.append("")
+
+    parts += ["## The people in this scene", ""]
+    wanted = sf.names_in(f.get("who is there", ""))
+    found = False
+    for head, cbody in sf.sections(people):
+        if any(sf.matches(w, [head]) for w in wanted):
+            parts += ["### " + head, "", cbody.strip(), ""]
+            found = True
+    if not found:
+        parts += ["- no card matches the names on the scene card", ""]
+    background = re.findall(r"\(([^)]*)\)", f.get("who is there", ""))
+    if background:
+        parts += ["In the background, without cards: %s" % "; ".join(background), ""]
+
+    parts += ["## The place", ""]
+    where = f.get("where and when", "")
+    placed = False
+    for head, pbody in sf.sections(places):
+        if sf.matches(head, [where]):
+            parts += ["### " + head, "", pbody.strip(), ""]
+            placed = True
+    if not placed:
+        parts += ["- no setting card matches 'Where and when' on the scene card", ""]
+
+    plant = re.compile(r"\((P\d+)\)\s*([^;(]*)")
+    earlier, paid_in = [], {}
+    for n, _nm, ff, _b in cards:
+        for pid, _what in plant.findall(ff.get("pays off", "")):
+            paid_in.setdefault(pid, n)
+    for n, _nm, ff, _b in cards:
+        if n < number:
+            for pid, what in plant.findall(ff.get("plants", "")):
+                earlier.append("- (%s) planted in scene %d: %s" % (pid, n, what.strip(" .")))
+    parts += ["## Planted in earlier scenes", ""]
+    parts += earlier or ["- nothing yet"]
+    parts.append("")
+    mine = plant.findall(f.get("plants", ""))
+    if mine:
+        parts += ["## What this scene plants is used later", ""]
+        for pid, what in mine:
+            where = ("scene %d" % paid_in[pid]) if pid in paid_in else "a later scene"
+            parts.append("- (%s) %s: paid off in %s. Show it plainly and do not point at it."
+                         % (pid, what.strip(" ."), where))
+        parts.append("")
+
+    parts += ["## The card for this scene", "", card_text(number, name, body), ""]
+
+    if number + 1 in by_number:
+        nname, _nf, nbody = by_number[number + 1]
+        parts += ["## The next scene, so that you know where to hand over. Do not write it",
+                  "", card_text(number + 1, nname, nbody), ""]
+    else:
+        parts += ["## This is the last scene", "",
+                  "Nothing follows it. The story ends on this card's 'Ends on'.", ""]
+
+    if out_path is None:
+        out_path = Path("tmp") / "runs" / folder.resolve().name / ("scene-%02d-pack.md" % number)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    text = "\n".join(parts).rstrip() + "\n"
+    out_path.write_text(text, encoding="utf-8", newline="\n")
+    print("WROTE %s (%d words)" % (out_path, sf.words(text)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

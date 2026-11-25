@@ -1,0 +1,68 @@
+# Stock phrases that machine-written fiction leans on.
+# One phrase per line, lower case. tools/tells.py counts each one.
+# Add a phrase when you catch the Agent overusing it; delete one you like.
+a testament to
+a tapestry of
+a symphony of
+a dance of
+a mix of
+a mixture of
+a sense of
+a flicker of
+a ghost of a smile
+a knowing smile
+a breath she didn't know
+a breath he didn't know
+a breath they didn't know
+barely above a whisper
+couldn't help but
+couldn't shake the feeling
+eyes widened
+for the first time in
+hung in the air
+heart hammered
+heart pounded
+heart skipped
+in that moment
+little did
+let out a breath
+nodded slowly
+palpable
+sent a shiver
+sent shivers
+silence stretched
+silence settled
+something shifted
+something in his chest
+something in her chest
+steeled herself
+steeled himself
+the air was thick with
+the weight of
+the world seemed to
+time seemed to
+unspoken
+voice was steady
+voice was soft
+voice was quiet
+was not lost on
+words hung
+shimmering
+etched
+delve
+intricate
+profound
+whispers of
+echoes of
+finally understood
+the truth was
+if he was honest
+if she was honest
+there was something about
+for a long moment
+inky
+tendrils
+a wave of
+a pang of
+washed over
+piercing
