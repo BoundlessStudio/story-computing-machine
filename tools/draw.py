@@ -6,8 +6,9 @@
 
 Writes draw.md in the story folder. Take 1 is the straight story and has
 no draw. Each of the other four gets a shape (the rises and falls in the
-fortunes of the person whose story it is) and a point where the story
-starts.
+fortunes of the person whose story it is), whether that person gets what
+they wanted, and a point where the story starts. At least two of the four
+are mixed endings: they win and are worse for it, or lose and are better.
 
 Why a script and not the take writer: writers built alike, left to choose,
 choose alike. More than half the stories a model plans go wrong and then
@@ -27,6 +28,10 @@ SHAPES = [
     (["rise"], "it gets better step by step, and the price is what gets left behind"),
     (["fall", "rise", "fall", "rise"], "twice it goes wrong, and twice they climb out, changed"),
 ]
+# Whether they get what they wanted is drawn separately from how they end up.
+# Winning and being worse for it, and losing and being better for it, are the
+# two endings a model seldom chooses and readers remember.
+GETS = ["They get what they wanted", "They do not get what they wanted"]
 STARTS = [
     "before the trouble, on an ordinary day",
     "at the moment the trouble arrives",
@@ -59,6 +64,13 @@ def main(argv):
         shapes = rng.sample(SHAPES, 4)
         if sum(1 for s, _ in shapes if s[-1] == "fall") >= 2:
             break
+    def mixed(pair):
+        (shape, _plain), got = pair
+        return (shape[-1] == "fall") == (got == GETS[0])
+    while True:
+        gets = [rng.choice(GETS) for _ in shapes]
+        if sum(1 for pair in zip(shapes, gets) if mixed(pair)) >= 2:
+            break
     starts = STARTS[:]
     rng.shuffle(starts)
     starts.append(rng.choice(STARTS))
@@ -66,8 +78,9 @@ def main(argv):
     lines = ["# Draw", "",
              "Drawn by tools/draw.py with seed %d. Take 1 is the straight story and has no draw. "
              "Build each of the others on its line." % seed, ""]
-    for i, ((shape, plain), start) in enumerate(zip(shapes, starts), start=2):
-        lines.append("- Take %d: shape: %s (%s). Starts: %s." % (i, ", ".join(shape), plain, start))
+    for i, ((shape, plain), start, got) in enumerate(zip(shapes, starts, gets), start=2):
+        lines.append("- Take %d: shape: %s (%s). %s. Starts: %s."
+                     % (i, ", ".join(shape), plain, got, start))
     out.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(lines[4:]))
     print("WROTE %s" % out)

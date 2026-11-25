@@ -11,6 +11,7 @@ Read the scenes before this one first, so that you know exactly what a reader ha
 The scene's card is in the pack.
 
 - Is each step under **What happens** on the page, in order, where a reader can watch it? Name any step that is missing, hurried through in a sentence, or reported and not shown.
+- Does the scene open on what the card lists under **Opens on**? By the end of the first hundred words, does the reader know who is here, where, and how long since the last scene? If you had to read on to find out, say what was missing.
 - Is what the card lists under **Said aloud** said by someone, in plain words?
 - Is what the card lists under **Holds back** still unsettled and unsaid at the end? Quote any line that gives it away.
 - Is each thing under **Plants** on the page, and would a reader take it for something else? Quote it. A plant the narration points at counts as a problem. Is each thing under **Pays off** used, so that a reader would remember where they saw it?
@@ -50,7 +51,7 @@ Does the change on the card happen in front of the reader, moment by moment? Quo
 
 ## 6. The habits
 
-Look at the third set of counts. For each line marked LOOK, find the sentences it is counting and quote the ones that are real faults: a stock phrase, a feeling announced where its cause should be, a paragraph that ends by repeating itself more quietly, a comparison that adds nothing. A count over its limit is not a fault by itself, so quote only what a careful reader would stumble on. Then quote any sentence the narration uses to explain what the scene had already shown.
+Look at the third set of counts. Its limits are set from published fiction, where a passage of this length trips one or two of them on average, so one or two lines marked LOOK mean little and five or six mean the scene is leaning on its habits. For each line marked LOOK, find the sentences it is counting and quote the ones that are real faults: a stock phrase, a feeling announced where its cause should be, a paragraph that ends by repeating itself more quietly, a comparison that adds nothing. A count over its limit is not a fault by itself, so quote only what a careful reader would stumble on. Then quote any sentence the narration uses to explain what the scene had already shown.
 
 If the pack lists how earlier scenes ended, set this scene's last lines beside that list. Say so if it ends the way one of them did: on the same kind of picture, the same kind of short line, the same person alone with a thought. If the last hundred words sum the scene up, quote them.
 

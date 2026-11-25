@@ -6,10 +6,11 @@ The story has been planned and the plan has been tested. Your job is not to reth
 
 ## Read first
 
-1. The pack, all of it. It holds the story in a paragraph, the rules and facts, what earlier scenes established, the cards for the people and the place in your scene, your scene's card, and the card of the scene after yours.
-2. Your scene's card again.
-3. `voice.md`.
-4. The scenes already written, the last one most closely. Yours starts where it stopped.
+Read in this order. What you read last stays with you most, so the pack comes last.
+
+1. The scenes already written, the last one most closely. Yours starts where it stopped. Then `voice.md`.
+2. The pack, from top to bottom. It holds the story in a paragraph, the rules and facts, what earlier scenes established, the cards for the people and the place in your scene, your scene's card, and the card of the scene after yours.
+3. Your scene's card again, and the six lines under "Before you write" at the foot of the pack.
 
 The pack leaves out the cards beyond the next scene on purpose. A writer who can see the whole road hurries down it. You know how the story ends from the paragraph at the top; you do not need to get there.
 
@@ -20,6 +21,7 @@ Once earlier scenes are accepted, the pack also lists how each of them ended, an
 ## The card is the contract
 
 - Everything under **What happens** happens on the page, in that order, where a reader can watch it. Write it a step at a time and give each step its share of the words. Do not start a step until the one before it has happened in front of the reader.
+- The scene opens on what the card lists under **Opens on**, in its first lines. Within the first hundred words the reader knows who is here, where they are, and how long it has been since the last scene.
 - What the card lists under **Said aloud** is said by someone in plain words.
 - What the card lists under **Holds back** stays unsettled and unsaid, however natural it would be to let it out.
 - What the card lists under **Plants** is put in front of the reader as if it were there for some other reason: a thing someone is doing, a detail of the room, a remark about something else. Do not point at it. What the card lists under **Pays off** is used here, and the reader should remember where they saw it without being told.
@@ -43,6 +45,7 @@ Whoever the card names under **Told from** is where the reader stands. That pers
 ## The prose
 
 - Write the particular thing, this room and this gesture, and not the kind of thing a story like this would have. Give things their names. Where the story touches a real trade, place or period, get it right: two true details do more than ten likely ones.
+- Use more than eyes and ears. Where a person would notice it, give what a thing weighs, how it feels in the hand, what the air smells of. The setting card says what this place smells and feels like. One such detail does more than three things seen.
 - Be clear before you are subtle. On one reading, a reader should know who is here, who is speaking, what is happening and what could be lost.
 - Let the pace vary. Move quickly through what does not matter. At the moment that matters most, slow down and write more.
 - Trust the reader. Once the scene has shown something, the narration does not explain it. This is a rule for the narration; people explain themselves to each other all the time.

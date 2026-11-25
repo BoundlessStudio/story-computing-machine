@@ -5,3 +5,5 @@
 /_media/
 __pycache__/
 *.pyc
+/shelf/*
+!/shelf/README.md

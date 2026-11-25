@@ -10,6 +10,7 @@ ends their report with lines such as
     DROPPED: 12, 13, 27-29
     ROSE: 4, 19
     CUT: 8, 12, 30
+    STOPPED: 14        (or "none": where they would have put it down for good)
 
 This reads those lines from every report and prints, scene by scene, the
 paragraphs that two or more readers marked. One reader's mark is an
@@ -21,7 +22,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-LINE = re.compile(r"^\W*(DROPPED|ROSE|CUT)\W*:\s*(.*)$", re.I)
+LINE = re.compile(r"^\W*(DROPPED|ROSE|CUT|STOPPED)\W*:\s*(.*)$", re.I)
 
 
 def numbers(text):
@@ -51,7 +52,7 @@ def main(argv):
             scene_of[int(par)] = int(scene)
             first_words[int(par)] = opening
     marks = {"DROPPED": defaultdict(set), "ROSE": defaultdict(set), "CUT": defaultdict(set)}
-    readers = 0
+    readers, stopped, asked = 0, [], 0
     for f in argv[2:]:
         p = Path(f)
         if not p.is_file():
@@ -60,6 +61,13 @@ def main(argv):
         got = False
         for line in p.read_text(encoding="utf-8").splitlines():
             hit = LINE.match(line.strip().strip("`*"))
+            if hit and hit.group(1).upper() == "STOPPED":
+                got = True
+                asked += 1
+                where = sorted(n for n in numbers(hit.group(2)) if n in scene_of)
+                if where:
+                    stopped.append((where[0], p.name))
+                continue
             if hit:
                 got = True
                 for n in numbers(hit.group(2)):
@@ -96,7 +104,12 @@ def main(argv):
     high = sorted(n for n, who in marks["ROSE"].items() if len(who) >= 2)
     print("\nMarked up by two or more readers. Leave these alone:")
     print("  " + (", ".join("[%d]" % n for n in high) if high else "none"))
-    print("NEEDLE agreed=%d rose=%d" % (len(agreed), len(high)))
+    if asked:
+        print("\nWould have put the story down: %d of %d readers%s"
+              % (len(stopped), asked,
+                 "".join("\n  at [%d], in scene %02d (%s)" % (n, scene_of[n], who)
+                         for n, who in sorted(stopped))))
+    print("NEEDLE agreed=%d rose=%d stopped=%d" % (len(agreed), len(high), len(stopped)))
     return 0
 
 

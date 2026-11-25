@@ -32,6 +32,7 @@ ENDING: <earned or not earned, and what it rested on>
 TOMORROW: <the one thing you will remember>
 DROPPED: <the numbers of the paragraphs where your attention dropped>
 ROSE: <the numbers of the paragraphs that pulled you in>
+STOPPED: <the number of the paragraph where you would have put the story down for good, if nobody had been waiting for your report, or "none">
 ```
 
 Every paragraph of your copy has a number in square brackets in front of it. Read with a needle in your head: it swings up when the story has you and down when it loses you. Note the numbers as you go, before you know how it ends. Under `DROPPED`, name at least the weakest tenth of the paragraphs, however well you liked the story. In any story some paragraphs are the weakest, and the point is to find them.

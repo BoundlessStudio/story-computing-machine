@@ -20,7 +20,7 @@ Take 1 is the straight one: the story most readers of the prompt would expect, t
 
 `obvious.md` was written by someone else who was asked for the story every writer would produce from this prompt. Use it. Take 1 may be built from it. In the other four, the turn and the last picture must not be on that list, and neither should its names and objects. At least two of the five have to be stories you think fewer than one writer in ten would tell.
 
-`draw.md` was made by a script with dice. It gives each of takes 2 to 5 a shape and a place to start. The shape is the run of rises and falls in the fortunes of the person whose story it is: "fall, rise, fall" means it goes wrong, seems mended, and is lost. Build each take on its line. The dice are there because writers left to choose a shape all choose the same one, in which things go wrong and then come right. A shape that ends on a fall ends on a fall: do not rescue it in the last line. If a line cannot be made to fit what the user asked for, say so under that take and use the nearest shape that does. Take 1 has no draw; give it the shape the straight story has.
+`draw.md` was made by a script with dice. It gives each of takes 2 to 5 a shape, whether the central person gets what they wanted, and a place to start. Getting it and ending well are drawn separately on purpose. A person can win and be worse for it, or lose and be better for it. Those are the endings readers remember, and the ones writers of your kind seldom choose. The shape is the run of rises and falls in the fortunes of the person whose story it is: "fall, rise, fall" means it goes wrong, seems mended, and is lost. Build each take on its line. The dice are there because writers left to choose a shape all choose the same one, in which things go wrong and then come right. A shape that ends on a fall ends on a fall: do not rescue it in the last line. If a line cannot be made to fit what the user asked for, say so under that take and use the nearest shape that does. Take 1 has no draw; give it the shape the straight story has.
 
 Rare does not mean strange. A rare take is still simple, still about the person the prompt names, and still gives the reader what they came for. It is rare because of what happens, not because it is told backwards or by the furniture.
 
@@ -57,6 +57,7 @@ Write `takes.md` in the story folder, in exactly this form. Keep every line to o
 - The last picture: <what the reader is left looking at>
 - Shape: <the rises and falls, in order, such as "fall, rise, fall">
 - Starts and ends: <where the central person stands at the start, and where at the end>
+- Gets it: <yes or no: does the central person get what they wanted?>
 - Lost for good: <what does not come back>
 - Size: <how much world and how much time>
 - How common: <about how many writers in ten, given this prompt, would tell this story>

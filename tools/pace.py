@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Show how fast each scene of a story moves.
+
+    python3 tools/pace.py stories/<name>
+
+For every scene file it prints the words, the share spoken aloud, the
+average sentence length, the longest stretch with no speech, and which of
+the plan's three turns the scene is. Manuscript analysers draw this as a
+pacing graph: fast passages are short sentences and talk, slow ones are
+long sentences and stretches of telling.
+
+It marks two things. A story whose scenes all move at one pace: published
+novels vary it. And a climax that is the slowest scene in the story.
+"""
+import statistics
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import storyfiles as sf  # noqa: E402
+import tells  # noqa: E402
+
+
+def main(argv):
+    if len(argv) != 2:
+        print(__doc__)
+        return 2
+    folder = Path(argv[1])
+    files = sf.scene_files(folder)
+    if not files:
+        print("No scenes in %s" % folder)
+        return 1
+    turn = {}
+    outline = sf.read(folder / "outline.md")
+    if outline:
+        for n, _nm, f, _b in sf.scene_cards(outline):
+            v = (f.get("turn") or "").lower()
+            turn[n] = next((t for t in ("no return", "setback", "climax") if t in v), "")
+    rows = []
+    for n in sorted(files):
+        text = sf.scene_text(files[n])
+        words, measured = tells.measure(text)
+        got = {r["label"]: r["value"] for r in measured if r.get("label")}
+        sents = [s for p in tells.paragraphs(text) for s in tells.sentences(p)]
+        lens = [sf.words(s) for s in sents if sf.words(s)]
+        rows.append((n, words, got.get("words spoken aloud", 0.0),
+                     statistics.mean(lens) if lens else 0.0,
+                     got.get("longest stretch without speech", 0), turn.get(n, "")))
+    print("  scene  words  spoken  sentence  longest quiet  turn")
+    for n, words, spoken, mean, quiet, t in rows:
+        print("  %5d  %5d  %5.0f%%  %8.1f  %13d  %s" % (n, words, spoken, mean, quiet, t))
+    flags = 0
+    means = [r[3] for r in rows if r[3]]
+    if len(means) >= 3:
+        spread = statistics.pstdev(means) / statistics.mean(means)
+        if spread < 0.08:
+            flags += 1
+            print("LOOK  every scene moves at one pace: average sentence length varies by only "
+                  "%.0f%% from scene to scene" % (100 * spread))
+        slowest = max(rows, key=lambda r: r[3])
+        if slowest[5] == "climax":
+            flags += 1
+            print("LOOK  the climax (scene %d) has the longest sentences in the story. The scene "
+                  "that settles it usually moves fastest" % slowest[0])
+    print("PACE flagged=%d" % flags)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

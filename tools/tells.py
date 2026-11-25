@@ -1,21 +1,38 @@
 #!/usr/bin/env python3
-"""Count the habits that make prose read as machine-written.
+"""Count the habits that make prose read as machine-written or unedited.
 
     python3 tools/tells.py <file.md> [<file.md> ...]
     python3 tools/tells.py <file.md> --lines      also print the sentences found
 
-Works on a scene or a whole story. It counts stock phrases (from
-tools/tells.txt), dashes, "not this but that", lists of three, comparisons,
-filtered perception, adverb speech tags, time-clause openers, narrated
-thought, short closing lines, paragraphs of one size, sentences of one
-length, repeated openers, repeated phrases, and whether the last hundred
-words sum the piece up. Anything over its rule-of-thumb limit is marked
-LOOK.
+Works on a scene or a whole story. It runs the kinds of report that
+manuscript analysers sell (AutoCrit, ProWritingAid, Marlowe) together with
+counts of the habits particular to prose written by a model:
+
+  stock phrases (from tools/tells.txt), dashes, "not this but that", lists
+  of three, comparisons, filtered perception, adverb speech tags, negative
+  and time-clause openers, narrated thought, short closing lines,
+  paragraphs of one size, sentences of one length, repeated openers,
+  repeated phrases, an ending that sums up;
+
+  how much is spoken aloud, the longest stretch with no speech, words
+  repeated close together, sentences starting with a pronoun, speech tags
+  other than "said", -ly adverbs, passive constructions, vague words, glue
+  words, and which of the five senses the prose uses.
+
+A count over its limit is marked LOOK. The limits come from
+tools/norms.json when it is there: that file holds what the same counts
+come to in published fiction, and tools/calibrate.py rebuilds it from any
+books you point it at. A count with no entry there falls back on a rule
+of thumb. For scale: a 2,000-word sample of published fiction trips one or
+two of these counts on average, and only about one sample in sixteen trips
+five. So one or two LOOKs mean nothing, and five mean the scene is leaning
+on its habits.
 
 This is a way to find the pages to reread. It is not a score, and prose
 should not be written to its numbers: a story can pass every count and
 be dead, or trip three and be alive.
 """
+import json
 import re
 import statistics
 import sys
@@ -26,9 +43,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import storyfiles as sf  # noqa: E402
 
 SENT = re.compile(r"(?<=[.!?])[\"'”’)\]]*\s+")
+QUOTED = re.compile(r"[“\"]([^”\"]+)[”\"]")
 STOP = set("a an the and or but of to in on at by for with from into over under as is was were be been "
            "it he she they we i you his her their my your its that this had has have not no so then "
            "there what when who him them me us do did said".split())
+GLUE = STOP | set("am are being these those having here whom which where why how does done if than too "
+                  "very just also only up out off down about after before again any all some such both "
+                  "each few more most other own same can will would could should may might must shall "
+                  "our one".split())
 
 PATTERNS = [
     ("not this but that", 1.5, [
@@ -53,6 +75,37 @@ PATTERNS = [
     ("narrated thought (thought about, wondered)", 2.0, [
         r"\b(?:thought about|thought of how|wondered (?:if|whether|what|how|why)|"
         r"knew (?:that|then|now)|understood (?:that|then|now)|reali[sz]ed that|told (?:him|her)self)\b"]),
+    ("passive constructions (was taken)", 9.0, [
+        r"\b(?:was|were|is|are|been|being|be) (?:\w+ly )?(?!(?:tired|pleased|excited|interested|"
+        r"surprised|worried|scared|frightened|married|supposed|used|gone|done)\b)\w{3,}(?:ed|en)\b"]),
+    ("vague words (something, somehow, very)", 10.0, [
+        r"\b(?:something|somehow|somewhat|anything|everything|things?|stuff|very|really|quite|rather|"
+        r"a bit|kind of|sort of|almost|nearly|slightly|suddenly|seemed to|began to|started to)\b"]),
+]
+NOT_ADVERBS = set("only early family belly fly reply ugly holy lily july supply silly lonely likely lovely "
+                  "daily jelly bully ally rally italy apply imply rely folly jolly hilly chilly curly oily "
+                  "friendly elderly lively homely costly deadly tally sally molly billy emily kelly holly "
+                  "dolly polly wally butterfly assembly anomaly monopoly multiply comply ghostly".split())
+TAG_VERBS = ("said asked replied answered whispered muttered murmured snapped growled hissed shouted called "
+             "cried breathed sighed added continued agreed insisted demanded exclaimed remarked observed "
+             "admitted offered suggested stated declared laughed grinned smiled echoed repeated urged "
+             "warned promised wondered mused croaked rasped barked drawled purred sneered").split()
+TAG = re.compile(r"[”\"]\s*,?\s*(?:(?:he|she|they|i|we|it|the \w+|[A-Z][\w’'-]*)\s+)?(%s)\b"
+                 % "|".join(TAG_VERBS))
+SENSES = [
+    ("sight", r"\b(?:saw|see|seen|look\w*|watch\w*|glanc\w*|gleam\w*|glint\w*|shadow\w*|dark\w*|bright\w*|"
+              r"light\w*|shone|glow\w*|flicker\w*|dim\w*|pale|red|blue|green|gr[ae]y|black|white|yellow|"
+              r"gold\w*|silver\w*)\b"),
+    ("sound", r"\b(?:heard|hear\w*|sound\w*|nois\w*|quiet\w*|silen\w*|loud\w*|whisper\w*|shout\w*|creak\w*|"
+              r"hum\w*|rang|ring\w*|echo\w*|thud\w*|crack\w*|hiss\w*|rattl\w*|murmur\w*|roar\w*|click\w*|"
+              r"voice\w*)\b"),
+    ("touch", r"\b(?:touch\w*|cold|warm\w*|hot|cool|rough|smooth|wet|damp|dry|soft|sharp|sting\w*|stung|"
+              r"ach\w+|itch\w*|grip\w*|press\w*|skin|slick|sticky|numb\w*|shiver\w*|burn\w*|sweat\w*|"
+              r"blister\w*|callus\w*|bruis\w*)\b"),
+    ("smell", r"\b(?:smell\w*|smelt|scent\w*|stink\w*|stank|stunk|reek\w*|odou?rs?|stench|whiff\w*|"
+              r"sniff\w*|musty|acrid|perfume\w*)\b"),
+    ("taste", r"\b(?:tast\w+|bitter\w*|sweet\w*|sour\w*|salt\w*|tongue\w*|swallow\w*|flavou?r\w*|"
+              r"chew\w*|mouthful\w*|sip\w*)\b"),
 ]
 # Words an ending reaches for when it explains itself instead of stopping.
 REFLECT = re.compile(
@@ -60,10 +113,36 @@ REFLECT = re.compile(
     r"maybe that was|perhaps that was|was enough|in the end|what mattered|the truth|"
     r"learned|somehow|finally)\b", re.I)
 
+# Rule-of-thumb limits, used when tools/norms.json has no entry for a count.
+# ("max", x): LOOK above x.  ("min", x): LOOK below x.  None: no limit unless calibrated.
+DEFAULTS = {
+    "stock phrases": ("max", 2.0),
+    "dashes": ("max", 6.0),
+    "paragraphs ending on a short line": ("max", 25.0),
+    "longest run of same-sized paragraphs": ("max", 6),
+    "sentence length": ("min", 0.5),
+    "commonest sentence opener": ("max", 22.0),
+    "last hundred words: words of summing-up": ("max", 1),
+    "words spoken aloud": None,
+    "longest stretch without speech": None,
+    "words repeated close together": ("max", 14.0),
+    "sentences starting with a pronoun": ("max", 36.0),
+    "speech tags other than said and asked": ("max", 40.0),
+    "adverbs ending in -ly": ("max", 14.0),
+    "glue words (the, of, was)": ("max", 50.0),
+    "touch, smell and taste": ("min", 1),
+}
+for _label, _limit, _p in PATTERNS:
+    DEFAULTS[_label] = ("max", _limit)
+# Counts that depend on how long the piece is are never taken from norms.json.
+FIXED = {"longest run of same-sized paragraphs", "last hundred words: words of summing-up",
+         "longest stretch without speech", "touch, smell and taste"}
+
 
 def body(path):
     text = Path(path).read_text(encoding="utf-8")
-    lines = [l for l in text.splitlines() if not l.startswith("#") and l.strip() != "* * *"]
+    lines = [re.sub(r"^\[\d+\]\s+", "", l) for l in text.splitlines()
+             if not l.startswith("#") and l.strip() != "* * *"]
     return "\n".join(lines)
 
 
@@ -83,23 +162,53 @@ def phrases():
             if l.strip() and not l.startswith("#")]
 
 
-def report(path, show):
-    text = body(path)
+def norms():
+    f = Path(__file__).resolve().parent / "norms.json"
+    if not f.is_file():
+        return {}
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return {}
+
+
+def limit_for(label, table):
+    """(direction, limit or (low, high), where it came from)."""
+    default = DEFAULTS.get(label)
+    entry = (table.get("measures") or {}).get(label) if label not in FIXED else None
+    if entry and entry.get("n", 0) >= 3 and entry.get("sd", 0) > 0:
+        mean, sd = entry["mean"], entry["sd"]
+        if default is None:
+            return "range", (mean - 2 * sd, mean + 2 * sd), "norms"
+        if default[0] == "max":
+            return "max", mean + 1.5 * sd, "norms"
+        return "min", mean - 1.5 * sd, "norms"
+    if default is None:
+        return None, None, None
+    return default[0], default[1], "rule of thumb"
+
+
+def measure(text):
+    """Every count for one piece of prose, as a list of rows.
+
+    A row is a dict: label, value (the number a limit is set against),
+    shown (how to print it), hits (sentences found, for --lines), note.
+    """
     flat = re.sub(r"\s+", " ", text)
     n = sf.words(text)
+    rows = []
     if n == 0:
-        print("%s: no words" % path)
-        return 0
+        return n, rows
     per = lambda c: 1000.0 * c / n          # noqa: E731
-    flagged = 0
-    print("%s  (%d words)" % (path, n))
 
-    def row(label, count, limit, unit="per 1,000"):
-        nonlocal flagged
-        rate = per(count)
-        look = rate > limit
-        flagged += look
-        print("  %-46s %3d  (%.1f %s)%s" % (label, count, rate, unit, "  LOOK" if look else ""))
+    def add(label, value, shown, hits=None, note="", ok=True, few=False):
+        rows.append({"label": label, "value": value, "shown": shown, "hits": hits or [],
+                     "note": note, "ok": ok, "few": few})
+
+    def rate(label, count, hits=None, note=""):
+        # one occurrence in a short scene is a large rate and means nothing
+        add(label, per(count), "%3d  (%.1f per 1,000)" % (count, per(count)), hits, note,
+            few=count < 2)
 
     stock = Counter()
     low = flat.lower().replace("’", "'")
@@ -107,23 +216,15 @@ def report(path, show):
         c = len(re.findall(r"(?<![a-z])" + re.escape(ph) + r"(?![a-z])", low))
         if c:
             stock[ph] = c
-    total = sum(stock.values())
-    look = per(total) > 2.0
-    flagged += look
-    print("  %-46s %3d  (%.1f per 1,000)%s" % ("stock phrases", total, per(total), "  LOOK" if look else ""))
-    if stock:
-        print("      " + "; ".join("%s x%d" % kv for kv in stock.most_common(8)))
-
-    dashes = flat.count("—") + flat.count(" -- ")
-    row("dashes", dashes, 6.0)
-
-    found = {}
-    for label, limit, pats in PATTERNS:
+    rate("stock phrases", sum(stock.values()),
+         note="; ".join("%s x%d" % kv for kv in stock.most_common(8)))
+    rate("dashes", flat.count("—") + flat.count(" -- "))
+    for label, _limit, pats in PATTERNS:
         hits = []
         for pat in pats:
-            hits += [m.group(0) for m in re.finditer(pat, flat, re.I if label == 'lists of three' else 0)]
-        found[label] = hits
-        row(label, len(hits), limit)
+            flags = re.I if label in ("lists of three", "vague words (something, somehow, very)") else 0
+            hits += [m.group(0) for m in re.finditer(pat, flat, flags)]
+        rate(label, len(hits), hits)
 
     pars = paragraphs(text)
     counts = [len(sentences(p)) for p in pars]
@@ -131,11 +232,9 @@ def report(path, show):
     closers = [p for p in long_pars if sf.words(sentences(p)[-1]) <= 6]
     if long_pars:
         share = 100.0 * len(closers) / len(long_pars)
-        look = share > 25 and len(long_pars) >= 6
-        flagged += look
-        print("  %-46s %3d  (%.0f%% of %d longer paragraphs)%s"
-              % ("paragraphs ending on a short line", len(closers), share, len(long_pars),
-                 "  LOOK" if look else ""))
+        add("paragraphs ending on a short line", share,
+            "%3d  (%.0f%% of %d longer paragraphs)" % (len(closers), share, len(long_pars)),
+            [sentences(p)[-1] for p in closers], ok=len(long_pars) >= 6)
     run = best = 0
     prev = None
     for c in counts:
@@ -145,49 +244,107 @@ def report(path, show):
             run = 1 if c >= 3 else 0
         best = max(best, run)
         prev = c if c >= 3 else None
-    look = best >= 4
-    flagged += look
-    print("  %-46s %3d%s" % ("longest run of same-sized paragraphs", best, "  LOOK" if look else ""))
+    add("longest run of same-sized paragraphs", best, "%3d" % best)
 
     sents = [s for p in pars for s in sentences(p)]
     lens = [sf.words(s) for s in sents if sf.words(s)]
     if len(lens) >= 8:
         mean, dev = statistics.mean(lens), statistics.pstdev(lens)
         cv = dev / mean if mean else 0
-        look = cv < 0.5
-        flagged += look
-        print("  %-46s mean %.0f words, spread %.2f%s"
-              % ("sentence length", mean, cv, "  LOOK (all one length)" if look else ""))
-        firsts = Counter(re.sub(r"^[\"“'‘]", "", s).split()[0].strip(",.").lower()
-                         for s in sents if s.split())
-        word, c = firsts.most_common(1)[0]
-        share = 100.0 * c / len(sents)
-        look = share > 22
-        flagged += look
-        print("  %-46s '%s' opens %.0f%% of sentences%s"
-              % ("commonest sentence opener", word, share, "  LOOK" if look else ""))
+        add("sentence length", cv, "mean %.0f words, spread %.2f" % (mean, cv))
+        first = [re.sub(r"^[\"“'‘]+", "", s).split()[0].strip(",.").lower()
+                 for s in sents if re.sub(r"^[\"“'‘]+", "", s).split()]
+        word, c = Counter(first).most_common(1)[0]
+        share = 100.0 * c / len(first)
+        add("commonest sentence opener", share, "'%s' opens %.0f%% of sentences" % (word, share))
+        pron = sum(1 for w in first if w in ("he", "she", "they", "i", "it", "we", "you"))
+        share = 100.0 * pron / len(first)
+        add("sentences starting with a pronoun", share, "%3d  (%.0f%% of sentences)" % (pron, share))
 
-    toks = [w.lower() for w in sf.WORD.findall(flat)]
+    spoken = sum(sf.words(q) for q in QUOTED.findall(text))
+    share = 100.0 * spoken / n
+    add("words spoken aloud", share, "%3d  (%.0f%% of the words)" % (spoken, share))
+    stretch = best = 0
+    for p in pars:
+        if QUOTED.search(p):
+            stretch = 0
+        else:
+            stretch += sf.words(p)
+            best = max(best, stretch)
+    add("longest stretch without speech", best, "%3d words" % best, ok=spoken > 0)
+    tags = [m.group(1) for m in TAG.finditer(text)]
+    if tags:
+        fancy = [t for t in tags if t not in ("said", "asked")]
+        share = 100.0 * len(fancy) / len(tags)
+        add("speech tags other than said and asked", share,
+            "%3d of %d tags  (%.0f%%)" % (len(fancy), len(tags), share), fancy, ok=len(tags) >= 5)
+
+    raw = sf.WORD.findall(flat)
+    toks = [w.lower() for w in raw]
+    names = {w.lower() for i, w in enumerate(raw) if w[:1].isupper() and i and raw[i - 1][-1:] not in ".!?"}
+    echoes, last = [], {}
+    for i, w in enumerate(toks):
+        if len(w) >= 5 and w not in GLUE and w not in names:
+            if w in last and i - last[w] <= 30:
+                echoes.append(w)
+            last[w] = i
+    rate("words repeated close together", len(echoes),
+         note=", ".join("%s x%d" % kv for kv in Counter(echoes).most_common(8)))
+    adverbs = [w for w in toks if len(w) > 4 and w.endswith("ly") and w not in NOT_ADVERBS]
+    rate("adverbs ending in -ly", len(adverbs),
+         note=", ".join("%s x%d" % kv for kv in Counter(adverbs).most_common(6) if kv[1] > 1))
+    glue = 100.0 * sum(1 for w in toks if w in GLUE) / max(1, len(toks))
+    add("glue words (the, of, was)", glue, "%.0f%% of the words" % glue)
+
+    sense = [(name, len(re.findall(pat, low))) for name, pat in SENSES]
+    close = sum(c for name, c in sense if name in ("touch", "smell", "taste"))
+    add("touch, smell and taste", close,
+        "%3d  (%s)" % (close, ", ".join("%s %d" % sc for sc in sense)), ok=n >= 300)
+
     grams = Counter(" ".join(toks[i:i + 4]) for i in range(len(toks) - 3)
                     if not all(w in STOP for w in toks[i:i + 4]))
     repeats = [(g, c) for g, c in grams.most_common(40) if c >= 3][:8]
-    if repeats:
-        print("  phrases used three times or more: " + "; ".join("%s x%d" % gc for gc in repeats))
-
     tail = " ".join(flat.split()[-110:])
-    musing = [m.group(0).lower() for m in REFLECT.finditer(tail)]
-    look = len(musing) >= 2
-    flagged += look
-    print("  %-46s %3d%s%s" % ("last hundred words: words of summing-up", len(musing),
-                                "  LOOK" if look else "",
-                                ("  (" + ", ".join(sorted(set(musing))) + ")") if musing else ""))
+    musing = sorted(set(m.group(0).lower() for m in REFLECT.finditer(tail)))
+    count = len(REFLECT.findall(tail))
+    add("last hundred words: words of summing-up", count, "%3d" % count,
+        note=", ".join(musing))
+    if repeats:
+        rows.append({"label": None, "shown": "phrases used three times or more: "
+                     + "; ".join("%s x%d" % gc for gc in repeats)})
+    return n, rows
 
+
+def report(path, show):
+    n, rows = measure(body(path))
+    if n == 0:
+        print("%s: no words" % path)
+        return 0
+    table = norms()
+    flagged = 0
+    source = ("  limits from norms.json: %s" % table.get("source", "")) if table.get("measures") else ""
+    print("%s  (%d words)%s" % (path, n, source))
+    for r in rows:
+        if r["label"] is None:
+            print("  " + r["shown"])
+            continue
+        direction, limit, _where = limit_for(r["label"], table)
+        look = False
+        if r.get("ok", True) and not r.get("few") and direction:
+            if direction == "max":
+                look = r["value"] > limit
+            elif direction == "min":
+                look = r["value"] < limit
+            else:
+                look = not (limit[0] <= r["value"] <= limit[1])
+        flagged += look
+        print("  %-46s %s%s" % (r["label"], r["shown"], "  LOOK" if look else ""))
+        if r.get("note") and (look or r["label"] == "stock phrases"):
+            print("      " + r["note"])
     if show:
-        for label, hits in found.items():
-            for h in hits[:12]:
-                print("    [%s] %s" % (label, h.strip()[:110]))
-        for p in closers[:12]:
-            print("    [short closing line] %s" % sentences(p)[-1][:110])
+        for r in rows:
+            for h in (r.get("hits") or [])[:12]:
+                print("    [%s] %s" % (r["label"], h.strip()[:110]))
     print("  TELLS flagged=%d" % flagged)
     return flagged
 

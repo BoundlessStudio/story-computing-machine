@@ -27,13 +27,14 @@ Answer each with `PASS` or `FAIL`, and for every failure quote the card lines yo
 15. **Nothing spare.** Could any person be cut, or two merged into one, without the story losing anything? Any place? Is there room for this many people and places at this length?
 16. **Tries that fail.** List, in order, each thing the central person tries before the climax. For each one: was it the best option they had left? Did they expect it to work? In which earlier scene was the reader shown the thing that makes it fail? What did failing cost, and which way out did it close? Fewer than two failed tries fails, or fewer than one in a story of four scenes or less. A try that fails for a reason that arrives from nowhere fails.
 17. **Three turns, late.** Take the scenes marked `no return`, `setback` and `climax`. After the first, could the person still go back to how things were? Is the setback the worst moment in the story, and has the reader reason to think all is lost? Does the climax settle it, or does a later scene? Is anything still in doubt between the setback and the climax? If the answer to the last question is no, fail it.
-18. **Lost for good.** What does `premise.md` say is gone for good? Is it something the person was shown to value, is it lost inside a scene, and does it stay lost? An ending that hands it back fails. If the premise says the story ends on a fall, does it? Does every scene marked "yes, and" earn it?
+18. **Lost for good.** What does `premise.md` say is gone for good? Is it something the person was shown to value, is it lost inside a scene, and does it stay lost? An ending that hands it back fails. If the premise says the story ends on a fall, does it? Does every scene marked "yes, and" earn it? Does `Gets it` in `premise.md` agree with what the climax card shows?
 19. **Underneath.** Read the `Underneath` line. Does any "Said aloud", any step under "What happens", or the last scene's "Ends on" state it outright? Then fail it. Could a reader of the finished story arrive at it without being told? Does the line say something the plot alone does not? If it only restates what happens, fail it.
 20. **Nobody is there only for the plot.** For each person in each scene, say what they want of their own. Name anyone who is there to deliver a fact, open a door, ask a question or be rescued, and wants nothing. Does the last scene bring in anyone or anything the story has not shown?
+21. **Someone stands for the other way.** Who, according to `premise.md`, meets the same trouble in the opposite way to the central person? In which scenes does that person's way press on the central person, through what they do and not through advice? By the end, which of the two has moved, or what has holding firm cost? If that person could be taken out and the central person's choice would be no harder, fail it.
 
 ## Your report
 
-Write it to the path the Agent gave you: the twenty tests in order, each with its answer and its evidence. Then one short section, "What I would watch", for anything that passed but only just.
+Write it to the path the Agent gave you: the twenty-one tests in order, each with its answer and its evidence. Then one short section, "What I would watch", for anything that passed but only just.
 
 Reply with one line in this form and nothing else:
 

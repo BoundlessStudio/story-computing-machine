@@ -1,0 +1,132 @@
+{
+ "source": "117 samples of published American fiction, 1961 (Brown corpus: general fiction, mystery, science fiction, adventure, romance)",
+ "samples": 117,
+ "words": 234791,
+ "measures": {
+  "stock phrases": {
+   "mean": 0.166,
+   "sd": 0.313,
+   "n": 117
+  },
+  "dashes": {
+   "mean": 4.198,
+   "sd": 4.299,
+   "n": 117
+  },
+  "not this but that": {
+   "mean": 0.371,
+   "sd": 0.531,
+   "n": 117
+  },
+  "lists of three": {
+   "mean": 2.906,
+   "sd": 1.663,
+   "n": 117
+  },
+  "comparisons (like a, as if, the way)": {
+   "mean": 1.606,
+   "sd": 1.123,
+   "n": 117
+  },
+  "filtered perception (felt, seemed, noticed)": {
+   "mean": 2.373,
+   "sd": 1.651,
+   "n": 117
+  },
+  "adverb speech tags (said softly)": {
+   "mean": 0.597,
+   "sd": 0.802,
+   "n": 117
+  },
+  "sentences opening on a negative": {
+   "mean": 0.95,
+   "sd": 1.017,
+   "n": 117
+  },
+  "sentences opening on a time clause (As, When)": {
+   "mean": 1.291,
+   "sd": 0.978,
+   "n": 117
+  },
+  "narrated thought (thought about, wondered)": {
+   "mean": 0.477,
+   "sd": 0.578,
+   "n": 117
+  },
+  "passive constructions (was taken)": {
+   "mean": 3.933,
+   "sd": 2.462,
+   "n": 117
+  },
+  "vague words (something, somehow, very)": {
+   "mean": 7.749,
+   "sd": 3.375,
+   "n": 117
+  },
+  "paragraphs ending on a short line": {
+   "mean": 24.266,
+   "sd": 13.005,
+   "n": 115
+  },
+  "longest run of same-sized paragraphs": {
+   "mean": 3.658,
+   "sd": 1.68,
+   "n": 117
+  },
+  "sentence length": {
+   "mean": 0.704,
+   "sd": 0.109,
+   "n": 117
+  },
+  "commonest sentence opener": {
+   "mean": 14.472,
+   "sd": 5.672,
+   "n": 117
+  },
+  "sentences starting with a pronoun": {
+   "mean": 27.803,
+   "sd": 8.953,
+   "n": 117
+  },
+  "words spoken aloud": {
+   "mean": 19.806,
+   "sd": 12.112,
+   "n": 117
+  },
+  "longest stretch without speech": {
+   "mean": 528.93,
+   "sd": 321.142,
+   "n": 115
+  },
+  "speech tags other than said and asked": {
+   "mean": 18.039,
+   "sd": 20.838,
+   "n": 58
+  },
+  "words repeated close together": {
+   "mean": 9.861,
+   "sd": 4.289,
+   "n": 117
+  },
+  "adverbs ending in -ly": {
+   "mean": 11.806,
+   "sd": 4.73,
+   "n": 117
+  },
+  "glue words (the, of, was)": {
+   "mean": 49.961,
+   "sd": 2.918,
+   "n": 117
+  },
+  "touch, smell and taste": {
+   "mean": 9.12,
+   "sd": 5.953,
+   "n": 117
+  },
+  "last hundred words: words of summing-up": {
+   "mean": 0.214,
+   "sd": 0.468,
+   "n": 117
+  }
+ }
+}

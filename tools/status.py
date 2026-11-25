@@ -108,8 +108,9 @@ def main(argv):
          "Stage 5: run tools/assemble.py to write story.md.")
     step("read" in p, "5  read as a whole%s"
          % ((": %s round(s)" % p["read rounds"]) if "read rounds" in p else ""),
-         "Stage 5: cold, prompt and shelf readers and a cutter, then tools/needle.py, "
-         "then the editor, then a blind choice between the story before and after.")
+         "Stage 5: cold, prompt and shelf readers, a cutter and a summariser; then "
+         "tools/needle.py, tools/compare_plan.py and tools/pace.py; then the editor; then a "
+         "blind choice between the story before and after.")
     step("line" in p, "5  line read", "Stage 5: line reader, then the editor.")
     step("references" in p, "6  cards brought into line with the page",
          "Stage 6: start a reference checker.")

@@ -32,6 +32,7 @@ TOMORROW: <the one thing you will remember>
 SHELF: <the book this sits nearest, and in a sentence what that book has that this lacks>
 DROPPED: <the numbers of the paragraphs where the needle went down>
 ROSE: <the numbers of the paragraphs where it went up>
+STOPPED: <the number of the paragraph where you would have put the story down for good, if nobody had been waiting for your report, or "none">
 ```
 
 Under `DROPPED`, name at least the weakest tenth of the paragraphs, however well you liked the story. In any story some paragraphs are the weakest, and the point is to find them.

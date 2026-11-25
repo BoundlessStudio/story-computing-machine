@@ -27,15 +27,15 @@ import storyfiles as sf  # noqa: E402
 RULES_MAX, RULE_WORDS = 3, 40
 FACTS_MAX, FACT_WORDS = 12, 30
 TOLD_PER_SCENE = 2
-CHARACTER_WORDS, SETTING_WORDS, SCENE_CARD_WORDS = 200, 110, 300
+CHARACTER_WORDS, SETTING_WORDS, SCENE_CARD_WORDS = 200, 130, 320
 WORDS_PER_PERSON_OR_PLACE = 500   # Kowal: (people + places) x 750 x threads / 1.5
 PREMISE_WORDS = 200
 LIGHT_WORDS = 400
 
 CHARACTER_FIELDS = ["is", "wants", "fears", "knows", "does not know", "talks", "never says",
                     "looks", "sample lines"]
-SETTING_FIELDS = ["is", "looks", "sounds", "matters because"]
-SCENE_FIELDS = ["where and when", "who is there", "told from", "wants", "what happens",
+SETTING_FIELDS = ["is", "looks", "sounds", "smells and feels", "matters because"]
+SCENE_FIELDS = ["where and when", "who is there", "told from", "opens on", "wants", "what happens",
                 "said aloud", "holds back", "plants", "pays off", "at risk", "outcome", "turn",
                 "changes", "ends on", "weight", "words"]
 PLANT = re.compile(r"\(P(\d+)\)")
@@ -96,7 +96,7 @@ def check_premise(folder, r):
         r.fail("premise.md has no '# Title' line")
     f = sf.fields(text)
     for name in ["take", "length", "told by", "whose story", "opens with", "closes with",
-                 "shape", "starts", "ends", "cost", "underneath"]:
+                 "shape", "starts", "ends", "gets it", "cost", "other way", "underneath"]:
         if empty(f.get(name)):
             r.fail("premise.md: '%s' is missing or empty" % name.capitalize())
     length = sf.as_int(f.get("length"))
@@ -118,7 +118,15 @@ def check_premise(folder, r):
         if a == b:
             r.fail("premise.md: Shape has '%s' twice running; a rise is followed by a fall" % a)
             break
-    return length, threads, shape
+    gets = (f.get("gets it") or "").strip().lower()
+    won = True if gets.startswith("yes") else False if gets.startswith("no") else None
+    if not empty(f.get("gets it")) and won is None:
+        r.fail("premise.md: 'Gets it' must begin with yes or no: does the central person get "
+               "what they wanted?")
+    if won is True and shape and shape[-1] == "rise":
+        r.warn("premise.md: they get what they wanted and end better off. That is the ending "
+               "every story planned by a model reaches for. Make sure the Cost is real and stays")
+    return length, threads, (shape, won)
 
 
 def check_world(folder, r, scene_numbers, who_by_scene):
@@ -187,7 +195,7 @@ def check_cards(path, label, needed, limit, r, least=1):
     return names
 
 
-def check_outline(folder, r, length, characters, settings, shape):
+def check_outline(folder, r, length, characters, settings, shape, won=None):
     text = sf.read(folder / "outline.md")
     if text is None:
         r.fail("outline.md is missing")
@@ -292,12 +300,12 @@ def check_outline(folder, r, length, characters, settings, shape):
         if not any(m >= last for ms in paid.values() for m in ms):
             r.warn("outline.md: nothing planted earlier is paid off in the last heavy scene or after it; "
                    "the largest moment usually turns on something the reader was shown")
-    check_tension(r, numbers, budget, weights, outcomes, turns, shape)
+    check_tension(r, numbers, budget, weights, outcomes, turns, shape, won)
     check_cast(r, numbers, who_by_scene, wants, characters)
     return set(numbers), who_by_scene
 
 
-def check_tension(r, numbers, budget, weights, outcomes, turns, shape):
+def check_tension(r, numbers, budget, weights, outcomes, turns, shape, won=None):
     """Try and fail, the three turns, and where they fall."""
     total = sum(budget.values())
     if not numbers or not total or len(outcomes) < len(numbers):
@@ -345,6 +353,11 @@ def check_tension(r, numbers, budget, weights, outcomes, turns, shape):
         if starts_at(where["climax"]) < CLIMAX_FROM:
             r.warn("outline.md: the climax (scene %d) starts %d%% of the way through; that is early"
                    % (where["climax"], round(100 * starts_at(where["climax"]))))
+        got = (outcomes.get(where["climax"]) or "").startswith("yes")
+        if won is not None and got != won:
+            r.warn("outline.md: premise.md says the central person %s what they wanted, and the "
+                   "climax (scene %d) has the Outcome '%s'"
+                   % ("gets" if won else "does not get", where["climax"], outcomes.get(where["climax"])))
         before = [n for n in failed if n < where["climax"]]
         if len(numbers) >= 5 and len(before) < 2:
             r.warn("outline.md: only %d scene%s before the climax end%s in failure; two tries that fail "
@@ -425,14 +438,14 @@ def main(argv):
         return 2
     r = Report()
     premise = check_premise(folder, r)
-    length, threads, shape = premise if premise else (None, 1, [])
+    length, threads, (shape, won) = premise if premise else (None, 1, ([], None))
     characters = check_cards(folder / "bible" / "characters.md", "characters.md",
                              CHARACTER_FIELDS, CHARACTER_WORDS, r)
     settings = check_cards(folder / "bible" / "settings.md", "settings.md",
                            SETTING_FIELDS, SETTING_WORDS, r)
     check_scope(r, length, threads, characters, settings)
     check_names(folder, r, characters, settings)
-    scene_numbers, who_by_scene = check_outline(folder, r, length, characters, settings, shape)
+    scene_numbers, who_by_scene = check_outline(folder, r, length, characters, settings, shape, won)
     check_world(folder, r, scene_numbers, who_by_scene)
     if r.fails:
         print("RESULT fail (%d to fix, %d to look at)" % (len(r.fails), len(r.warns)))

@@ -22,6 +22,10 @@ Praise is not evidence. A reader who liked the story has told you little, becaus
 
 Choosing beats mending. Where it matters, two versions are written and one is chosen blind, and a revision is kept only if a reader who does not know which is which prefers it. `python3 tools/blind.py <first> <second> --out tmp/runs/<name>/<pair>` makes the pair: it copies the two files as `one.md` and `two.md` in an order set by dice and writes the key beside them. Hand a chooser `one.md` and `two.md`. Open `key.txt` only after the chooser has answered.
 
+## Measured against published fiction
+
+`tools/tells.py` counts the habits of unedited and machine-written prose in a scene, the way the manuscript analysers authors pay for do. Its limits are not opinions. They are in `tools/norms.json`, which holds what the same counts come to in published fiction: as shipped, 117 samples from 1961. If the user puts plain-text copies of fiction they admire in `shelf/`, a folder Git ignores, run `python3 tools/calibrate.py shelf --source "<what the books are>"` and the limits become what those books do. Only numbers are kept. Never copy text from `shelf/` into any other file, and never hand it to a writer.
+
 ## The request
 
 The request is the prompt plus everything the user supplied with it or said about it afterwards, and `taste.md`, which goes with every request and sits under it. It is the only record of what the user wanted, and it outranks every agent and you.
@@ -82,10 +86,10 @@ Create the folder, named for the idea in lowercase with hyphens. Put the user's 
 Writers built alike, given the same prompt, write the same story. So the common story is written down first, by someone whose only job is to guess it.
 
 1. Start a guesser with `pipeline/1-obvious.md` and the story folder's `prompt.md` and images, and nothing else. It writes `obvious.md`.
-2. Run `python3 tools/draw.py stories/<name>`. It writes `draw.md`: a shape (the rises and falls in the central person's fortunes) and a starting point for each of takes 2 to 5, chosen by dice. Telling a writer to be different does little. Handing it a shape it would not have picked does more, and at least two of the four shapes end on a fall, which writers of this kind avoid.
+2. Run `python3 tools/draw.py stories/<name>`. It writes `draw.md`: a shape (the rises and falls in the central person's fortunes), whether that person gets what they wanted, and a starting point for each of takes 2 to 5, chosen by dice. Winning and ending well are drawn separately, so that some takes win and are worse for it, or lose and are better. Telling a writer to be different does little. Handing it a shape it would not have picked does more, and at least two of the four shapes end on a fall, which writers of this kind avoid.
 3. Start a take writer with `pipeline/1-takes.md`, the story folder and `taste.md`. It writes `takes.md`: five takes, the first of them the straight one, the others built on their draws, and each marked with how many writers in ten would tell it.
 
-**The user chooses.** Show the user the five takes, each in two or three lines with its shape and how common its writer rated it, and under them the turn and the ending from `obvious.md`, so that they can see which takes are the expected story. Ask which to develop. If they answer with a change or a mixture, put their words in `prompt.md` as a later direction and have a new take writer write the takes again. Record the choice in `progress.md`.
+**The user chooses.** Show the user the five takes, each in two or three lines with its shape, whether the central person gets what they wanted, and how common its writer rated it, and under them the turn and the ending from `obvious.md`, so that they can see which takes are the expected story. Ask which to develop. If they answer with a change or a mixture, put their words in `prompt.md` as a later direction and have a new take writer write the takes again. Record the choice in `progress.md`.
 
 ### 2. Plan
 
@@ -94,7 +98,7 @@ Start a planner with `pipeline/2-plan.md`, the story folder (which now holds `ob
 Then check the plan, in this order:
 
 1. Run `python3 tools/check_plan.py stories/<name>`. It checks that every card is complete and short, that the word budgets and the weights add up, that everything planted is paid off later, and that the cast and the places fit the length. It also checks what can be counted about tension: that scenes end in failure or at a price, that the point of no return, the setback and the climax are each there once, in order and late, that the last scene brings in nobody new, and that no name is one every model reaches for. Send any failures to the planner and run it again until it passes.
-2. Start a plan checker with `pipeline/2-plan-check.md`, the request, `obvious.md`, the bible and the outline. It answers pass or fail to twenty tests of the plan's structure.
+2. Start a plan checker with `pipeline/2-plan-check.md`, the request, `obvious.md`, the bible and the outline. It answers pass or fail to twenty-one tests of the plan's structure.
 3. Start a plan reader with `pipeline/2-plan-read.md`, the request, `bible/premise.md` and `outline.md`. It reads the request first, writes down what it hopes for, then hears the plan as a story told aloud.
 
 Send both reports to the planner, whole and unedited, and ask for a revised plan. Check the revised plan the same way with new agents. The plan passes when the script passes, the checker passes every test, and the reader finds nothing that matters. Stop there, or after three rounds. If the third round still fails, stop and tell the user what will not come right: the take may be the wrong one.
@@ -109,8 +113,8 @@ Start a voice writer with `pipeline/3-voice.md`, `pipeline/4-scene.md`, the requ
 
 Write the scenes in order, one at a time. For each scene card:
 
-1. Run `python3 tools/scene_pack.py stories/<name> <number>`. It writes the scene's pack to `tmp/runs/<name>/scene-NN-pack.md`: the story in a paragraph, the rules and facts, what is established so far, how the accepted scenes ended and which habits a script has counted in them, the cards for the people and the place in this scene only, this scene's card and the next one's. The rest of the outline is left out, because a writer who can see every card ahead hurries toward the ending. The premise's `Underneath` line is left out too, because a writer told what the story means has someone say it.
-2. Start a scene writer with `pipeline/4-scene.md`, the request, the pack, `voice.md` and every scene already accepted. Do not hand it the outline or the bible. A light scene is written once, to `scenes/NN.md`. A full or heavy scene is written twice (see below).
+1. Run `python3 tools/scene_pack.py stories/<name> <number>`. It writes the scene's pack to `tmp/runs/<name>/scene-NN-pack.md`: the story in a paragraph, the rules and facts, what is established so far, how the accepted scenes opened and ended and which habits a script has counted in them, the next scene's card, the cards for the people and the place in this scene only, and last of all this scene's own card with six lines under it repeating what must not be missed. The pack runs from background to the card on purpose: what a writer reads last steers it hardest. The rest of the outline is left out, because a writer who can see every card ahead hurries toward the ending. The premise's `Underneath` line is left out too, because a writer told what the story means has someone say it.
+2. Start a scene writer with `pipeline/4-scene.md`, the request, every scene already accepted, `voice.md` and the pack, to be read in that order. Do not hand it the outline or the bible. A light scene is written once, to `scenes/NN.md`. A full or heavy scene is written twice (see below).
 3. Run three scripts on the scene: `python3 tools/assemble.py stories/<name> --check` for its length against its budget, `python3 tools/dialogue_profile.py` for how its people talk, and `python3 tools/tells.py --lines` for the habits of machine-written prose.
 4. Start a scene checker with `pipeline/4-scene-check.md`, the pack, `voice.md`, the scenes before this one, the scene and the three sets of counts. It checks the scene against its card, the facts and the voice, marks every spoken line a listener could not follow, and quotes the habits worth mending.
 5. If the scene failed, send the checker's report and the counts to that scene's writer, whole, ask for a revision, and check the revision with a new checker. Stop when the scene passes, or after three checks. If it still fails, keep it, say so in `progress.md`, and go on.
@@ -140,17 +144,18 @@ Do not start the next scene until this one is accepted, because every later writ
 Run `python3 tools/assemble.py stories/<name>` to write `story.md`. It refuses until every scene is written and recorded as accepted. It also writes `tmp/runs/<name>/story-numbered.md`, the same story with a number in front of every paragraph, which is the copy every reader gets. Some faults only show in the whole: a slow middle, the same thing explained in two scenes, an ending that lands too softly.
 
 1. Note the line `KEPT a copy in ...` that the script prints. Every time it writes `story.md` it keeps a numbered copy of the story and its scenes under `tmp/runs/<name>/`, so that a revision can be undone.
-2. Start four agents, none of whom sees the others' work, each with the numbered copy:
+2. Start five agents, none of whom sees the others' work, each with the numbered copy:
    - a cold reader with `pipeline/5-read-cold.md` and the story alone;
    - a prompt reader with `pipeline/5-read-prompt.md`, the request and the story;
    - a shelf reader with `pipeline/5-read-shelf.md`, `taste.md` and the story, who reads as the owner of the user's bookshelf and says what the nearest book on it has that this story lacks;
-   - a cutter with `pipeline/5-cut.md` and the story alone, who has to mark a tenth of it for removal.
-3. Run `python3 tools/needle.py stories/<name> <the four reports>`. Every reader ends by listing the numbers of the paragraphs where their attention dropped and where it rose, and the cutter lists the paragraphs it cut from. The script adds these up and prints the paragraphs two or more of them marked down, scene by scene, and the ones two or more marked up. Run `python3 tools/tells.py` on `story.md` as well, for phrases and habits repeated across scenes.
-4. Start an editor with `pipeline/5-edit.md`, the request, the bible, the outline, the scenes, the story, the four reports, the tally and the counts. It decides what each finding calls for: a change to named paragraphs of named scenes, a change to the plan, or nothing. It writes notes, not prose.
+   - a cutter with `pipeline/5-cut.md` and the story alone, who has to mark a tenth of it for removal;
+   - a summariser with `pipeline/5-read-back.md` and the story alone, who tells the story back and says where its turns fall, what was lost and what it is about.
+3. Run three scripts. `python3 tools/needle.py stories/<name> <the readers' and the cutter's reports>` adds up the paragraphs where two or more of them lost interest or cut, scene by scene, the ones two or more marked up, and how many readers said they would have put the story down and where. `python3 tools/compare_plan.py stories/<name> <the summariser's report>` sets the summariser's account beside the plan: whether the turns fall where they were planned, whether the ending is the one planned, and whether the story states its own meaning outright. `python3 tools/pace.py stories/<name>` shows how fast each scene moves. Run `python3 tools/tells.py` on `story.md` as well, for phrases and habits repeated across scenes.
+4. Start an editor with `pipeline/5-edit.md`, the request, the bible, the outline, the scenes, the story, the five reports and what the scripts printed. It decides what each finding calls for: a change to named paragraphs of named scenes, a change to the plan, or nothing. It writes notes, not prose.
 5. Send each scene's notes to that scene's writer, or to a new scene writer with the same files, to change the marked paragraphs and leave the rest. Check the scene again as in stage 4. If the editor says the fault is in the plan, send that to the planner, check the changed cards as in stage 2, and have the affected scenes written again.
 6. Assemble again. **Keep the revision only if it is preferred.** Make a blind pair of the story before and after with `tools/blind.py` and start a chooser with `pipeline/choose.md`, the request and the pair. If the chooser prefers the earlier story, run `python3 tools/assemble.py stories/<name> --restore <number of the earlier copy>`, record `read: round 1, revision not kept`, and go no further: revision has started to cost more than it gives. If it prefers the new one, record `read: round 1, revision kept`.
 
-Run a second round, with new readers and without a cutter, only if the first revision was kept. Two rounds at most. Then start a line reader with `pipeline/5-read-line.md` and the story alone, pass its list through the editor to the scene writers, check any scene whose speech changed, and assemble for the last time.
+Run a second round, with new readers and without a cutter or a summariser, only if the first revision was kept. Two rounds at most. Then start a line reader with `pipeline/5-read-line.md` and the story alone, pass its list through the editor to the scene writers, check any scene whose speech changed, and assemble for the last time.
 
 ### 6. References
 
