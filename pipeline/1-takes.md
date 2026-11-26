@@ -16,7 +16,7 @@ Write down, in two or three sentences, what someone who read this prompt and wan
 
 Make them different in kind and not five dressings of one idea: a different way in, a different shape, a different turn. Whose story the prompt says it is, and what that person has to decide, stay at the centre of all five.
 
-One of the five is the prompt at the size of the user's shelf. Read "What his books do" in `taste.md` and ask what this prompt would be if it stood among those books: what is at stake beyond one person, how far back it goes, what winning would cost. Make that take as large as the prompt can honestly carry without leaving the person it is about. It may be any of the five, Take 1 included.
+One of the five is the prompt at the size of the user's shelf. Read "What his books do" in `taste.md` and ask what this prompt would be if it stood among those books: what is at stake beyond one person, how far back it goes, what winning would cost. Make that take as large as the prompt can honestly carry without leaving the person it is about. It may be any of the five, Take 1 included. Do not say in `takes.md` which take it is: the readers who choose must judge each take by what is in it.
 
 Take 1 is the straight one: the story most readers of the prompt would expect, told at full strength. Do not skip it for being obvious. It is often the right one.
 
@@ -40,6 +40,7 @@ The first, second and fourth come from a small reading and are a guide. The thir
 For each take, check these before you keep it:
 
 - **It starts where the prompt stops.** If the take's first third is the prompt acted out, begin later.
+- **It can be told at the length in `draw.md`.** At 600 to 900 words a take is one situation with one or two people on stage, one turn and one payoff: four or five things happening in all. Its size comes from what is at stake and what the reader learns, and a whole town can be shown through one room. A take that needs four people and five scenes is a different and longer story: find the one room in it.
 - **Its answer is a cause.** Say in one line what the prompt leaves open and how this take answers it. If the answer would fit a different prompt as well, it is not this prompt's answer.
 - **It is simple.** You can say what is going on in two sentences. Nothing depends on a trick of structure or a setup that needs explaining.
 - **The danger is clear and it grows.** A reader can say what will be lost and by whom, and the worst of it comes late.
@@ -47,6 +48,8 @@ For each take, check these before you keep it:
 - **The scene everyone is waiting for is in it.** Whatever the prompt makes a reader want to see happens on stage and is given room.
 - **The ending is something that happens.** It pays off the idea with an act or a picture, not with a thought.
 - **Something is lost for good.** Whichever way it ends, the person at the centre does not get everything back.
+- **It can be said in plain words.** `In plain words` is two sentences, and someone who has never heard of this story knows from them what is going on. If the idea needs three rules explained before the first thing can happen, it is the wrong size for a short story: the user asked for "something simpler... not tricks, no weird setup", and sent back a story whose world he had to assemble from hints. A take can be large and strange and still be said in a breath. Most of the stories on his shelf can.
+- **It says honestly how long it runs.** `Runs to` counts the things that must happen on the page (a try, a refusal, an arrival, a turn, a payoff are one each) at about 170 words apiece, which is what a step played out with people talking has taken when measured. A take is not worse for being long. It is worse for being sold as shorter than it is: the last take chosen here was planned at 1,990 words and written at 3,854.
 - **Its size can be counted.** The `Size` line has figures in it: how many, how long, how far. And `At stake` says who pays besides the central person.
 - **It is the size the prompt promises.** A prompt about a kingdom is not answered by a conversation in a kitchen, unless the user's own words ask for that.
 
@@ -79,6 +82,8 @@ Write `takes.md` in the story folder, in exactly this form. Keep every line to o
 - Gets it: <yes or no: does the central person get what they wanted?>
 - Lost for good: <what does not come back>
 - Size: <how much world and how much time, in figures: how many, how long, how far>
+- Runs to: <count the things that have to happen on the page for this take to be told, and multiply by 170: "nine things, about 1,500 words">
+- In plain words: <the situation in two sentences a stranger would follow at one hearing: what is strange here, and what the danger is>
 - How common: <about how many writers in ten, given this prompt, would tell this story>
 
 ## Take 2: <working title>
@@ -87,4 +92,4 @@ Write `takes.md` in the story folder, in exactly this form. Keep every line to o
 
 ## Handing it back
 
-Tell the Agent, for each take, its title, what it is in two or three lines, its shape, and how common you rated it, ready to be shown to the user. Then say which one you would choose and why, in a sentence. The user chooses.
+Tell the Agent, for each take, its title, what it is in two or three lines, its shape, and how common you rated it, ready to be shown to the user. Then say which one you would choose and why, in a sentence. Readers who hold the user's taste choose, and the user is shown all five afterwards.

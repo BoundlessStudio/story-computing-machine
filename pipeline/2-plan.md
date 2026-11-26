@@ -14,7 +14,7 @@ You have been started by the Agent to plan one short story. You have been given 
 - **Decide.** No "perhaps", no alternatives, no notes to yourself. If you have not decided, decide now.
 - **Short.** A card that runs long comes back as a scene full of explanation. The limits below are checked by a script.
 - **Simple.** If the idea needs more than three rules to work, the idea is too complicated. Simplify the idea; do not add a rule.
-- **Small cast.** Every person and every place needs room before a reader cares about them: about 500 words each. Four people and three places is already 3,500 words. Count before you cast, and merge two people into one wherever the story lets you.
+- **Small cast.** Every person and every place needs room before a reader cares about them. At the length readers of prompts reward, that is two people and one place, three people at most. A longer story has room for more: allow about 500 words for each person and each place. Count before you cast, and merge two people into one wherever the story lets you.
 
 ## What the plan must do
 
@@ -41,7 +41,8 @@ A checker will test the plan against this list, and a reader will hear it as a s
 19. **Two stakes, tied together.** There is what the central person loses if it goes wrong, and there is who else pays. One act decides both. The second stake is felt through a named person the reader has met, never through a number alone: a city of nine hundred thousand is a figure, and the baker who gave her bread in the second scene is a stake. What can be lost is different, and larger, in each scene.
 20. **As large as it claims.** The story's size is on the page in figures a reader can picture: how many, how long, how far. Somewhere after the opening the reader learns that it is larger than it looked, and the premise says in which scene. In that scene the telling pulls back for a few sentences to show the size, going out and coming back through something the person at its centre can see, hear or remember.
 21. **Done, not said.** The story is settled by an act. A conversation may lead to it, but what the central person does is the climax. Words can be the act when saying them is the deed: a vow, a refusal, a name given, an order. Someone explaining how things are is not an act. Elsewhere people may talk as much as the story needs, but look twice at a plan in which nearly every step is someone telling, asking or explaining: danger and cost are usually shown by what is done.
-22. **Starts where the prompt stops, and stops on the payoff.** The reader has read the prompt. Unless the event in the prompt is itself the scene everyone is waiting for, the first scene does not act it out again: it opens with that already true and something new happening. At the other end, the last scene's `Ends on` is the payoff or the picture it leaves, and no step comes after it. Stories written to prompts are voted up for both: the ones readers rank first open on a shorter paragraph and end on a shorter one than the ones they beat.
+22. **Starts late, and stops on the payoff.** Unless the event in the prompt is itself the scene everyone is waiting for, the first scene does not act the prompt out at length: it opens with that already true and something new happening. Starting late is not starting in the dark. The reader has not read the prompt, the take or this plan, so the first scene still says, in a plain sentence or two, what the prompt's situation is. At the other end, the last scene's `Ends on` is the payoff or the picture it leaves, and no step comes after it.
+23. **The reader is never behind.** A reader who cannot say what is going on stops reading, and this user has sent back a finished story for exactly that: it never said in plain words what its chair was for, what was under the floor or what anyone stood to lose, and left him to put the rules together from hints. So: by the end of the first page the reader knows who is here, where, what is strange and what the central person wants (`First page`). Every rule, the danger, the choice and what it costs are each said outright, once, before the story leans on them (`The reader must be told`). What you hold back is what will happen. You never hold back how the world works or what is at stake. If the story is told by an "I", the reader learns who that is on the first page, and it is someone in the story.
 
 ## How to build the middle
 
@@ -84,13 +85,17 @@ Write them in the story folder in exactly these forms. Headings and field names 
 - Cost: <what is gone for good at the end>
 - Other way: <who meets the same trouble in the opposite way, and how>
 - Underneath: <what the story is about that nobody in it says, in one sentence>
+- In plain words: <the situation in two or three sentences a stranger would follow: what is strange here, what the danger is, who is supposed to deal with it and why they have not>
+- First page: <what the reader knows by the end of the first 250 words: who is here, where, what is strange, and what the central person wants>
 
 <One paragraph, 200 words at most: what happens from start to finish, the ending included.>
 ```
 
 If the prompt speaks to "you", `Told by` is "I" or a close third person unless the user asked to be addressed: of the top-voted stories written to such prompts, seven in ten are told as "I" and three in a hundred as "you".
 
-If the user gave a length, use it. If not, choose what the idea needs: for a short story, usually 3,000 to 5,000 words. A second thread doubles the room the story needs.
+If the user gave a length, use it. If not, take the aim under "Length" in `draw.md`. It comes from the stories readers of prompts like this one rank first, and it is an aim and not a limit: write down the number of words this story needs to do what its take promises, and if that is more than the aim, say in one line of your hand-back what the extra room is for. Nothing fails a plan for its length. A second thread doubles the room a story needs, so a story at the aimed length has one.
+
+**Planning at the aim.** A story of 600 to 900 words is not a long story with parts left out. It is one situation, entered late: one or two people on stage, one place, one question answered, one turn and one payoff. Plan it that way from the start, in one to three scenes. The points above still hold, and most of them shrink to a step or a sentence: one try that fails is enough, the three turns are three steps, the story widens in a sentence or two, the person who stands for the other way is the other person in the room, and one thing planted early pays off at the end. Size does not need words. It comes from what is at stake and what the reader learns, and the stories readers rank first show a whole world through one room. Go past the aim only for something the take promises that cannot be shown in less. More people, more tries and more scenes are not reasons. If your plan runs past the length that nine top stories in ten stay under (it is in `draw.md`), say in your hand-back what a reader would lose if it were cut back to the aim. When checkers or a reader show that the plan at the aim leaves out something the take promises (a person the reader never meets, a danger never seen, a loss nobody was shown to value), that is the reason for more room. Add what they named, in the fewest words that will do it, and say in your hand-back what each addition bought.
 
 Take the shape and `Gets it` from the chosen take in `takes.md`. Whether they get what they wanted and whether they end better off are two questions: someone can win and be worse for it. Keep the shape as drawn: a shape that ends on a fall is not rescued in the last scene. The scenes' writers are never shown the `Underneath` line, because a writer who is told what a story means has someone say it.
 
@@ -101,7 +106,7 @@ Take the shape and `Gets it` from the chosen take in `takes.md`. Whether they ge
 
 ## Rules
 
-- <a rule of this world, in one or two sentences>
+- <a rule of this world: one thing, in one plain sentence>
 
 ## Facts
 
@@ -109,10 +114,12 @@ Take the shape and `Gets it` from the chosen take in `takes.md`. Whether they ge
 
 ## The reader must be told
 
-- Scene 2, <who says it> to <who hears it>: <the thing, in a sentence>
+- Scene 2, <who says it> to <who hears it>: <the thing, in the plain sentence it could be said in>
 ```
 
-Three rules at most, forty words each. A story set in the ordinary world may have none. Twelve facts at most. Under the last heading, list each thing the reader cannot follow the story without, with the one scene where it is said and who says it to whom. Two a scene at most.
+Three rules at most, each one thing in one sentence of twenty-five words or fewer. If a rule needs a second sentence it is two rules, and if you need more than three the idea is too complicated for a short story: make it simpler before you go on. A story set in the ordinary world may have none. Eight facts at most.
+
+Under the last heading, list each thing the reader cannot follow the story without: every rule, what the danger is, what is at stake, and any fact the ending turns on. Give the scene where it is said, who says it to whom, and the plain sentence it could be said in. The one who says it may be `the narrator`. Otherwise it is said to someone who does not already know, because two people telling each other what both know is not talk. Each thing is told no later than the first scene that depends on it, and the first scene tells the situation in `In plain words`. Four a scene at most. This list is the reader's whole knowledge of your world, so check it against the story told aloud: at every step, has the reader been told what they need to follow it?
 
 ### `bible/characters.md`
 
@@ -159,7 +166,7 @@ One card for each place where a scene happens.
 
 ### `outline.md`
 
-One card for each scene. A scene is one place and one stretch of time in which something changes. A story of 4,000 words usually has five to eight.
+One card for each scene. A scene is one place and one stretch of time in which something changes. A story of 600 to 900 words is usually one to three scenes, and a story of 4,000 words five to eight. Do not cut a short story into more scenes to make room for the cards: one scene with six steps is a plan.
 
 ```
 # Outline
@@ -188,24 +195,28 @@ One card for each scene. A scene is one place and one stretch of time in which s
 - Words: <a number>
 ```
 
-- **What happens** has two to six steps, each something a reader could watch. The scene's writer gives each step its share of the words, so do not pack a whole scene into one step.
+- **What happens** has two to six steps, each something a reader could watch. Count them against the words: a step played out, with people talking, runs to about 170 words once it is written, whatever the card says. That figure is measured: this pipeline's first plan gave 23 steps 1,990 words, and the story came out at 3,854. So a story of 600 to 900 words has four or five steps in all, and a scene of 400 words has two or three. A plan may be as long as its take needs. What it may not do is say a length its steps cannot be played in, because every later stage is sized by that figure. The script fails a scene whose card gives its steps fewer than 120 words each, and a plan whose steps cannot be played in the `Length` it states. When it does, either cut steps or state the true length, in the scene's `Words` and in `Length`, and say in your hand-back which you did and why. If the whole story is one scene, it may have up to ten. The scene's writer gives each step its share of the words, so do not pack a whole scene into one step.
 - **Said aloud** is the offer, the accusation, the rule or the decision that must be spoken in plain words in this scene. Write its gist, not the line.
 - **Holds back** is what the scene's writer will be tempted to give away early. The writer of a scene does not see the cards after the next one, so this line is how they know what to leave alone.
 - **Plants and Pays off** tie the story together. Give each planted thing a number, (P1), (P2), and use the same number where it is paid off. A plant is an object, a habit, a remark or a fact that seems to be there for another reason. Every plant is paid off in a later scene, and the story's largest scene should turn on at least one.
 - **Opens on** is the hook: something already under way, a line of speech, a question the reader wants answered. The scenes should not all open the same way.
 - **Outcome** answers one question: did the person whose scene it is get what they wanted in it? "Yes, but": they got it, and it made something else worse. "No, and": they failed, and things got worse. "No, but": they failed, and saved something from it. "Yes, and": they got it and things improved. Most scenes between the first and the last should be "yes, but" or "no, and". Use "yes, and" once at most, near the end.
-- **Turn** marks the three scenes the story hinges on: `no return`, `setback` and `climax`, one scene each, in that order. Every other scene is `none`. The setback is a failure, and the climax is a heavy scene.
+- **Turn** marks the scenes the story hinges on: `no return`, `setback` and `climax`, one scene each, in that order. Every other scene is `none`. The setback is a failure, and the climax is a heavy scene. A story of one to three scenes has too few for all three: mark the scene that holds the climax, mark the other two only if they fall in scenes of their own, and let the rest be steps inside a scene. The three turns still happen, and you can say which step each one is.
 - **Ends on** is where the scene stops. A scene ends when its change has happened. It does not wind down.
-- **Weight.** A light scene carries the story from one place to the next in 400 words or fewer. A heavy scene is one the story stands on: the awaited scene, the largest moment. Mark one to three scenes heavy and give them the most words. Full and heavy scenes are written twice and the better version kept. For a heavy scene, one of the two versions is written from a table read, in which each person is played separately.
-- **Words** across all the scenes add up to the length in `premise.md`.
+- **Weight.** A light scene carries the story from one place to the next and is the shortest kind. A heavy scene is one the story stands on: the awaited scene, the largest moment. Mark one to three scenes heavy and give them the most words. Full and heavy scenes are written twice and the better version kept. For a heavy scene, one of the two versions is written from a table read, in which each person is played separately.
+- **Words** is the room the scene needs, and across all the scenes it comes to about the length in `premise.md`. It is an aim for the scene's writer and not a limit.
 
 ## Before you hand it back
 
-Tell the story aloud to yourself from the outline alone, scene by scene, as you would to a friend. Notice where you would lose them, where you said "and then" when you meant "so" or "but", and whether the best part comes last. Then go down the twenty-two points above with the cards in front of you.
+Tell the story aloud to yourself from the outline alone, scene by scene, as you would to a friend. Notice where you would lose them, where you said "and then" when you meant "so" or "but", and whether the best part comes last. Then go down the twenty-three points above with the cards in front of you.
+
+Last, run `python3 tools/check_plan.py <the story folder>` from the top folder of the repository. It counts what nobody counts reliably by eye: the words on every card and fact, the steps, the plants and pay-offs, and where the turns fall. Mend every line it marks FAIL and run it again until it prints `RESULT pass`. A line marked WARN is something to look at and decide. Do not hand the plan back while the script fails it.
 
 Tell the Agent the title, the story in one paragraph, the scenes by name, and any reading of the prompt you had to choose between.
 
 ## When the checks report
+
+The plan you are handed may be another planner's. Each revision is given to a new planner, because one kept on through several rounds reads its whole history again every time and costs three times as much by the third. If the bible and the outline are already written when you start, the Agent will say so: read the request and the chosen take, then the plan as it stands, and treat it as yours.
 
 The Agent will send you what a script, a plan checker and a plan reader found. Test each finding against the plan and the request. Repair the cause: a failed test is usually answered by changing what happens, not by adding a line that says it is fine. When two fixes would work, take the one that makes the plan simpler. Leave alone what the reader leaned in for. Tell the Agent what you changed, and what you left alone because of the request.
 
@@ -213,4 +224,4 @@ The Agent will send you what a script, a plan checker and a plan reader found. T
 
 **If readers of the finished story find a fault that is in the plan,** the Agent will send you the editor's note. Change only the cards the fault touches, and tell the Agent which scenes have to be written again.
 
-**When the story is finished,** the Agent will send you a list of where the page and your cards disagree. The story wins. Bring `bible/characters.md` and `bible/settings.md` into line with the page, add a card for anyone or anywhere the page has and you do not, and where a picture would need something that nothing states, write "not stated". Invent nothing.
+**When the story is finished,** the Agent will send you a list of where the page and the plan disagree. The story wins. Bring `bible/characters.md` and `bible/settings.md` into line with the page, add a card for anyone or anywhere the page has and you do not, and where a picture would need something that nothing states, write "not stated". Correct `bible/world.md` and `bible/premise.md` too, wherever the list shows a fact in them that the page contradicts: a rule or a fact that came out differently, the length, who tells it, the last picture. Change those lines and no others in the two files; `Underneath`, the take and the shape stay as planned. These cards are now for whoever draws the story, so they may run longer than a planning card and need no sample lines for someone who never speaks. Invent nothing.

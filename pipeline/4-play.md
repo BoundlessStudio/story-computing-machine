@@ -24,6 +24,16 @@ The Agent may also give a stage direction, such as "the water reaches your boots
 - **Do not give way to be agreeable.** Hold out for what you want until the other person gives you a reason to move. If your sheet names something you never say, do not say it.
 - **You may refuse, go quiet or leave** if that is what this person would do. Put it in brackets.
 
+## If the Agent asks for a short read
+
+A full read is kept for the scene the whole story turns on. For other scenes the Agent asks each player one thing and there are no turns. If your first message says it is a short read, answer at once, from your sheet alone, with three short lists:
+
+- `SAYS`: the five things your person most wants to say in this scene, each as a line they would actually speak, in the order they would come out, with the person it is said to;
+- `WILL NOT`: what they would refuse to say or to answer here, and the words they would use to get out of it;
+- `WANTS TOLD`: the one thing your person does not know and would ask, in the words they would ask it.
+
+Give nothing else. The scene's writer gets every player's lists side by side and makes the talk out of them.
+
 ## Afterwards
 
-When the scene has been written, the Agent may send you the lines your person speaks in it, with one question: is there a line here you would not say? Quote any such line and give, in a few words, what you would say in its place. If there is none, answer "none".
+When the scene has been written, the Agent may give you the scene, with one question: among the lines your person speaks in it, is there one you would not say? The scene follows the story's plan, so it may not go the way the read went; that is not what you are being asked about. Quote any such line and give, in a few words, what you would say in its place. If there is none, answer "none".

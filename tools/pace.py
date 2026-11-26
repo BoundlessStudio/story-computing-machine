@@ -18,6 +18,7 @@ closing paragraph longer than three in four of those. It also prints how much of
 story is spoken aloud, for information: published books differ too much
 on that for any limit to mean something.
 """
+import json
 import statistics
 import sys
 from pathlib import Path
@@ -25,6 +26,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import storyfiles as sf  # noqa: E402
 import tells  # noqa: E402
+
+
+FALLBACK = {"prompts": 5122, "paragraph words": {"p25": 24, "p75": 47},
+            "first paragraph words": {"p25": 13, "p75": 63}, "last paragraph words": {"p25": 7, "p75": 34}}
+
+
+def prompt_norms():
+    """What the stories readers of prompts rank first do, from tools/prompt_norms.json."""
+    try:
+        return json.loads((Path(__file__).resolve().parent / "prompt_norms.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return FALLBACK
 
 
 def main(argv):
@@ -83,19 +96,22 @@ def main(argv):
         whole = bool(outline) and len(files) >= len(sf.scene_cards(outline))
         print("  paragraphs: %.0f words on average; the first is %d words%s"
               % (mean, first, ("; the last is %d" % last) if whole else ""))
-        print("  for scale, the stories readers of prompts rank first: 24 to 47 on average, a first "
-              "paragraph of 13 to 62 words and a last of 7 to 33 (the middle half of 5,000)")
-        if first > 62:
+        pn = prompt_norms()
+        a, f, l = pn["paragraph words"], pn["first paragraph words"], pn["last paragraph words"]
+        print("  for scale, the stories readers of prompts rank first: %d to %d on average, a first "
+              "paragraph of %d to %d words and a last of %d to %d (the middle half of %d)"
+              % (a["p25"], a["p75"], f["p25"], f["p75"], l["p25"], l["p75"], pn.get("prompts", 0)))
+        if first > f["p75"]:
             flags += 1
             print("LOOK  the story opens on a paragraph of %d words. Three top stories in four open on "
                   "a shorter one, and the stories they beat opened on longer ones. Get to the first "
                   "thing that happens" % first)
-        if mean > 47:
+        if mean > a["p75"]:
             flags += 1
             print("LOOK  paragraphs run to %.0f words on average. Three top stories in four run "
                   "shorter, and shorter paragraphs are the steadiest difference between the stories "
                   "readers rank first and the ones they beat" % mean)
-        if whole and last > 33:
+        if whole and last > l["p75"]:
             flags += 1
             print("LOOK  the story ends on a paragraph of %d words. Three top stories in four end on "
                   "a shorter one, and four in ten on a line of twelve words or fewer. Stop on the "

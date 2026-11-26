@@ -2,6 +2,12 @@
 """What the top story does that lower-ranked stories on the same prompt do not.
 
     python3 research/writingprompts/compare.py [shelf/writingprompts/table.jsonl.gz] [--all]
+    python3 research/writingprompts/compare.py --norms
+
+With --norms it also writes tools/prompt_norms.json: how long the stories
+readers rank first run, how long their paragraphs are, and how they are
+told. The pipeline takes its default length and its paragraph checks from
+that file, so that they are what the data says and not anyone's guess.
 
 Reads the table research/writingprompts/build.py makes. Votes on Reddit
 are not a clean measure of quality: a story posted in the first hour is
@@ -98,6 +104,24 @@ def main(argv):
                   % (label, len(tp), 100 * statistics.mean(t["first person"] for t in tp),
                      100 * statistics.mean(t["second person"] for t in tp),
                      100 * (1 - statistics.mean(t["first person"] + t["second person"] for t in tp))))
+    if "--norms" in argv:
+        def spread(key):
+            v = sorted(t[key] for t in tops if key in t)
+            return {"p10": q(v, .10), "p25": q(v, .25), "p50": q(v, .50), "p75": q(v, .75), "p90": q(v, .90)}
+        you = [e["stories"][0] for e in table if e["addresses you"]]
+        other = [e["stories"][0] for e in table if not e["addresses you"]]
+        norms = {"source": "the top-voted story for each of %d prompts from r/WritingPrompts, 2012 to 2022 "
+                           "(euclaise/WritingPrompts_preferences)" % len(table),
+                 "prompts": len(table),
+                 "words": spread("words"), "paragraph words": spread("paragraph words"),
+                 "first paragraph words": spread("first paragraph words"),
+                 "last paragraph words": spread("last paragraph words"), "spoken %": spread("spoken %"),
+                 "told as I when the prompt says you %": round(100 * statistics.mean(t["first person"] for t in you)),
+                 "told as you when the prompt says you %": round(100 * statistics.mean(t["second person"] for t in you)),
+                 "told as I otherwise %": round(100 * statistics.mean(t["first person"] for t in other))}
+        out = ROOT / "tools" / "prompt_norms.json"
+        out.write_text(json.dumps(norms, indent=1) + "\n", encoding="utf-8", newline="\n")
+        print("WROTE %s" % out)
     print()
     print("%-30s %8s %8s   %-18s %-18s %-18s" % ("measure", "top", "others", "late", "length", "unknown"))
     rows = []

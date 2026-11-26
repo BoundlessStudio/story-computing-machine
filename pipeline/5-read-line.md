@@ -10,7 +10,7 @@ First quote the lines that are alive and should not be touched.
 
 Then quote every line that falls under one of these, under its heading. They are the things professional editors most often change in prose written this way:
 
-- **Says it twice.** A sentence that explains what the scene had already shown, or repeats what an earlier sentence said.
+- **Says it twice.** A sentence that explains a feeling the scene had already shown, or repeats what an earlier sentence said. The first plain statement of how the world works, what the danger is or what is at stake is never one of these, however flat it reads: a reader needs it. Quote under this heading only the repeat.
 - **Stock.** A phrase or an image met so often that it no longer does anything.
 - **Showing off.** Writing that draws attention to how it is written and away from what is happening.
 - **Vague.** A general word where the particular thing belongs: a feeling named, a place undescribed, "something" and "somehow".

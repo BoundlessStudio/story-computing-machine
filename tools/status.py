@@ -52,7 +52,7 @@ def main(argv):
     step(have(folder, "takes.md"), "1  takes written (takes.md)",
          "Stage 1: start a take writer.")
     step("take" in p, "1  take chosen%s" % (": " + p["take"] if "take" in p else ""),
-         "Stage 1: show the user the takes and record their choice in progress.md.")
+         "Stage 1: start two choosers on the takes and record their choice in progress.md.")
     plan_there = all(have(folder, f) for f in PLAN_FILES)
     step(plan_there, "2  plan written (bible/, outline.md)",
          "Stage 2: start a planner. Missing: %s"
@@ -69,7 +69,7 @@ def main(argv):
     step(voices, "3  three voices written (voice/)", "Stage 3: start a voice writer.")
     step(have(folder, "voice.md") and "voice" in p,
          "3  voice chosen%s" % (": " + p["voice"] if "voice" in p else ""),
-         "Stage 3: show the user the three openings, copy the chosen one to voice.md "
+         "Stage 3: start two choosers on the three openings, copy the chosen one to voice.md "
          "and record the choice.")
 
     cards = sf.scene_cards(sf.read(folder / "outline.md") or "")
@@ -93,7 +93,8 @@ def main(argv):
             step(False, label + ": written, not yet accepted",
                  "Stage 4: check scene %02d, then record the result in progress.md." % n)
         else:
-            how = {"heavy": "two writers, one of them from a table read, then a blind choice",
+            how = {"heavy": "two writers, the second from a read (the full table read at the "
+                            "climax, the short read elsewhere), then a blind choice",
                    "full": "two writers, then a blind choice"}.get(weight, "one scene writer")
             step(False, label, "Stage 4: run tools/scene_pack.py for scene %02d, then write it (%s)."
                  % (n, how))
@@ -106,14 +107,20 @@ def main(argv):
     all_scenes = bool(cards) and all(("scene %02d" % n) in p for n, *_ in cards)
     step(all_scenes and fresh, "5  story assembled (story.md)",
          "Stage 5: run tools/assemble.py to write story.md.")
+    step("follow" in p, "5  can it be followed%s" % ((": " + p["follow"]) if "follow" in p else ""),
+         "Stage 5: start a reader who stops (the read-stops role). If its line is not clear, "
+         "make a clarity pass: editor-clear, one reviser, a revision checker, a new reader who stops.")
     step("read" in p, "5  read as a whole%s"
          % ((": %s round(s)" % p["read rounds"]) if "read rounds" in p else ""),
          "Stage 5: cold, prompt and shelf readers, a cutter and a summariser; then "
-         "tools/needle.py, tools/compare_plan.py and tools/pace.py; then the editor; then a "
-         "blind choice between the story before and after.")
-    step("line" in p, "5  line read", "Stage 5: line reader, then the editor.")
+         "tools/needle.py, tools/compare_plan.py and tools/pace.py; then the editor, one "
+         "reviser, tools/changed.py and a revision checker; then a blind choice between the "
+         "story before and after.")
+    step("line" in p, "5  line read",
+         "Stage 5, the last pass: line reader, the editor, one reviser, tools/changed.py, a "
+         "revision checker, then a blind choice.")
     step("references" in p, "6  cards brought into line with the page",
-         "Stage 6: start a reference checker.")
+         "Stage 6: start a reference checker, then a new planner to bring the bible into line.")
     print("NEXT  " + (nxt[0] if nxt else "Nothing. Report to the user."))
     return 0
 

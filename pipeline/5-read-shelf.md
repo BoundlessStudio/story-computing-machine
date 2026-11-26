@@ -21,7 +21,7 @@ Then set the story beside your shelf. Choose the one book or story from `taste.m
 Then answer these, one line each, starting each line with its label exactly as written. Name a section by its number, counting the parts divided by `* * *` from 1, and a paragraph by the number in front of it.
 
 ```
-CUT: <the section you would cut or shorten most, and why, or "none">
+SHORTEN: <the section you would cut or shorten most, and why, or "none">
 MISSING: <a scene or moment you wanted and did not get, or "none">
 THIN: <the person who stayed thinnest>
 BEST: <the section you would read again>

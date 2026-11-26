@@ -134,16 +134,36 @@ def main(argv):
         shutil.copyfile(folder / "story.md", keep / "story.md")
         print("KEPT a copy in %s" % keep)
     numbered, rows, k = ["# %s" % name, ""], [], 0
+    # The same paragraphs cut into parts for the reader who stops: the opening page (about the
+    # first 250 words), the rest of the first scene, then a part for each later scene. That
+    # reader answers for each part before opening the next, so it must not be handed the whole.
+    pieces, opening_words = [[]], 0
     for n, text in zip(kept, parts):
         if rows:
             numbered += ["* * *", ""]
+            pieces.append([])
         for par in [x.strip() for x in re.split(r"\n\s*\n", text) if x.strip()]:
             k += 1
             numbered += ["[%d] %s" % (k, par), ""]
             rows.append("%d\t%d\t%s" % (k, n, " ".join(par.split()[:7])))
+            pieces[-1].append("[%d] %s" % (k, par))
+            if len(pieces) == 1 and opening_words < 250:
+                opening_words += len(par.split())
+                if opening_words >= 250:
+                    pieces.append([])
+    pieces = [x for x in pieces if x]
+    part_dir = run / "parts"
+    if part_dir.exists():
+        shutil.rmtree(part_dir)
+    part_dir.mkdir(parents=True)
+    for i, piece in enumerate(pieces):
+        head = ("# %s\n\n" % name) if i == 0 else ""
+        (part_dir / ("part-%02d.md" % i)).write_text(head + "\n\n".join(piece) + "\n",
+                                                     encoding="utf-8", newline="\n")
     (run / "story-numbered.md").write_text("\n".join(numbered), encoding="utf-8", newline="\n")
     (run / "story-map.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     print("WROTE %s (%d numbered paragraphs)" % (run / "story-numbered.md", k))
+    print("WROTE %s (%d parts, for the reader who stops)" % (part_dir, len(pieces)))
     return 0
 
 

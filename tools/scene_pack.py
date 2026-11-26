@@ -12,7 +12,9 @@ others, this scene's card in full, and the next scene's card.
 It leaves the rest of the outline out on purpose. A writer who can see
 every card ahead hurries toward the ending, and a writer handed every
 character card uses them all. The same pack goes to the scene's checker.
-It also leaves out the premise's 'Underneath' line: a writer told what the
+It leaves out the premise's 'Told by' line, because the voice was chosen
+after the premise was written and voice.md is what the scenes match. And
+it leaves out the premise's 'Underneath' line: a writer told what the
 story means will have someone say it.
 
 Once scenes are accepted, the pack lists how each of them opened and ended
@@ -158,7 +160,10 @@ def player_sheet(folder, number, who, cards, by_number, people, places):
             pf = sf.fields(pbody)
             parts += ["%s. It looks like this: %s It sounds like this: %s"
                       % (head, pf.get("looks", ""), pf.get("sounds", "")), ""]
-    parts += ["## Who else is here", ""]
+    parts += ["## Who else is in this scene", "",
+              "Not all of them need be in the room when it starts. The Agent will tell you who is "
+              "there at the start and when anyone comes in. Speak only to someone you have been "
+              "told is there.", ""]
     others = [w for w in sf.names_in(f.get("who is there", "")) if not sf.matches(w, [me])]
     for head, cbody in sf.sections(people):
         if any(sf.matches(o, [head]) for o in others):
@@ -168,15 +173,35 @@ def player_sheet(folder, number, who, cards, by_number, people, places):
     parts.append("")
     parts += ["## What has happened to you so far", ""]
     lived = []
+    wpath = Path(folder) / "bible" / "world.md"
+    heard = told_lines(sf.read(wpath)) if wpath.exists() else []
     for n, nm, ff, _b in cards:
         if n < number and sf.matches(me, sf.names_in(ff.get("who is there", ""))):
             lived.append("- %s: %s It ended on this: %s" % (nm, ff.get("changes", ""), ff.get("ends on", "")))
+            # What was said aloud in a scene this person was in is something
+            # they heard. Without it a player asks to be told again what the
+            # last scene told them, as scene 3's Nadia did in the first run.
+            for tn, told in heard:
+                if tn == n:
+                    lived.append("  You heard this said there: %s" % told)
     parts += lived or ["- this is where you come in"]
     parts.append("")
+    # Only this person's part of the card's Wants line. The line names what
+    # everyone in the scene wants, and a player who is handed all of it knows
+    # what the others are after, which is the one thing a read is run to keep
+    # from them. Cards name people by first name ("Gordon wants Win sat down"),
+    # so match on the first name before the whole one.
     wants = f.get("wants", "")
-    mine = [c.strip() for c in re.split(r";|\.\s", wants)
-            if re.sub(r"^the ", "", me.lower()) in c.lower()]
-    parts += ["## What you want now", "", ("; ".join(mine) if mine else wants).strip(" .") + ".", ""]
+    clauses = [c.strip() for c in re.split(r";|\.\s", wants) if c.strip()]
+    words = [w for w in re.findall(r"[a-z']+", me.lower()) if w != "the"]
+    mine = []
+    for key in ([words[0]] if words else []) + [" ".join(words)] + words[1:]:
+        mine = [c for c in clauses if re.match(r"\W*(the\s+)?%s\b" % re.escape(key), c.lower())]
+        if mine:
+            break
+    parts += ["## What you want now", "",
+              ("; ".join(mine).strip(" .") + ".") if mine else
+              "The card for this scene names nothing new. Want what \"Who you are\" says you want.", ""]
     steps = [l.strip() for l in f.get("what happens", "").splitlines() if re.match(r"\s*\d+[.)]\s+\S", l)]
     parts += ["## How it starts", "", re.sub(r"^\d+[.)]\s+", "", steps[0]) if steps else where, ""]
     slug = re.sub(r"[^a-z0-9]+", "-", me.lower()).strip("-")
@@ -247,7 +272,7 @@ def main(argv):
               "at the top to the card for this scene at the bottom.", ""]
 
     shown = "\n".join(l for l in premise.strip().splitlines()
-                      if not l.lower().startswith("- underneath:"))
+                      if not l.lower().startswith(("- underneath:", "- told by:")))
     parts += ["## The story", "", shown, ""]
 
     widens_line = (sf.fields(premise).get("widens in") or "").strip()
@@ -268,7 +293,8 @@ def main(argv):
     parts += ["**Rules**", "", rules or "- none", "", "**Facts**", "", facts or "- none", ""]
     parts += ["**The reader is told this later. Leave it alone**", ""]
     parts += ["- " + t for t in after] or ["- nothing"]
-    parts += ["", "**The reader has already been told this. Do not explain it again**", ""]
+    parts += ["", "**The reader has already been told this. A clause that reminds them is welcome; "
+              "do not explain it at length again**", ""]
     parts += ["- " + t for t in before] or ["- nothing yet"]
     parts.append("")
 
@@ -367,9 +393,18 @@ def main(argv):
               "- Write scene %d and nothing after it, in about %s words." % (number, short("words")),
               "- Told from: %s." % short("told from"),
               "- It opens on: %s." % short("opens on"),
-              "- Said aloud here, once and plainly: %s." % ("; ".join(here) if here else "nothing new"),
+              "- The reader has only the page. Tell them this in your scene, each in one plain "
+              "sentence a stranger would follow, before the scene leans on it: %s."
+              % ("; ".join(here) if here else "nothing new"),
               "- Held back, however natural it would be to let it out: %s." % short("holds back"),
               "- It stops on: %s. Nothing comes after that." % short("ends on")]
+    if number == min(by_number):
+        first_page = " ".join((sf.fields(premise).get("first page") or "").split()).strip(" .")
+        parts.append("- This is the first scene, and its first page decides whether anyone reads the "
+                     "second. By the end of the first 250 words the reader can say who is here, where, "
+                     "what is strange and what the central person wants%s. If an \"I\" tells the "
+                     "story, the reader knows who that is by then."
+                     % ((": " + first_page) if first_page else ""))
     if number == widens:
         what = re.sub(r"^\s*\d+\s*[,.:;-]*\s*", "", widens_line).rstrip(".")
         parts.append("- This is the scene in which the story turns out to be larger than it looked: %s. "

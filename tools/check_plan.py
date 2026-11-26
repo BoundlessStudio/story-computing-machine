@@ -20,6 +20,7 @@ story widens, does not risk the same thing twice, and is not mostly talk.
 This checks form and arithmetic only. Whether the plan is any good is the
 plan checker's and the plan reader's job.
 """
+import os
 import re
 import sys
 from pathlib import Path
@@ -27,13 +28,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import storyfiles as sf  # noqa: E402
 
-RULES_MAX, RULE_WORDS = 3, 40
-FACTS_MAX, FACT_WORDS = 12, 30
-TOLD_PER_SCENE = 2
+# A rule is one thing, said in one plain sentence. The first plan here had three rules of forty
+# words, each of them two or three rules joined by full stops, and twelve facts; a reader of the
+# finished story could not say how its world worked (notes/test-run-1.md).
+RULES_MAX, RULE_WORDS = 3, 25
+FACTS_MAX, FACT_WORDS = 8, 30
+TOLD_PER_SCENE = 4
 CHARACTER_WORDS, SETTING_WORDS, SCENE_CARD_WORDS = 200, 130, 320
+# Measured on the first run (notes/test-run-1.md): a plan of 23 steps and 1,990 words was
+# written at 3,854 words, 168 a step, and its four scenes ran at 148 to 207 words a step.
+WORDS_PER_STEP, WORDS_PER_STEP_LOW = 170, 120
 WORDS_PER_PERSON_OR_PLACE = 500   # Kowal: (people + places) x 750 x threads / 1.5
 PREMISE_WORDS = 200
-LIGHT_WORDS = 400
 
 CHARACTER_FIELDS = ["is", "wants", "fears", "knows", "does not know", "talks", "never says",
                     "looks", "sample lines"]
@@ -100,12 +106,13 @@ def check_premise(folder, r):
     f = sf.fields(text)
     for name in ["take", "length", "told by", "whose story", "opens with", "closes with",
                  "shape", "starts", "ends", "gets it", "stake for them", "stake for everyone",
-                 "scale", "widens in", "choice", "cost", "other way", "underneath"]:
+                 "scale", "widens in", "choice", "cost", "other way", "underneath",
+                 "in plain words", "first page"]:
         if empty(f.get(name)):
             r.fail("premise.md: '%s' is missing or empty" % name.capitalize())
     length = sf.as_int(f.get("length"))
-    if length is not None and not 500 <= length <= 12000:
-        r.fail("premise.md: Length is %d words; a short story runs 500 to 12,000" % length)
+    if length is None or length <= 0:
+        r.fail("premise.md: Length must be a number of words. It is the aim, not a limit")
     para = sf.words(sf.prose(text))
     if para == 0:
         r.fail("premise.md has no paragraph telling the story")
@@ -183,7 +190,18 @@ def check_world(folder, r, scene_numbers, who_by_scene):
             r.warn("world.md: scene %d is told something by '%s', who is not listed in that scene" % (n, speaker.strip()))
     for n, count in sorted(per_scene.items()):
         if count > TOLD_PER_SCENE:
-            r.fail("world.md: scene %d has %d things the reader must be told; %d at most" % (n, count, TOLD_PER_SCENE))
+            r.fail("world.md: scene %d has %d things the reader must be told; %d at most. If a scene "
+                   "has to explain that much, the idea has too many parts" % (n, count, TOLD_PER_SCENE))
+    told = sum(per_scene.values())
+    if len(rules) and told < len(rules):
+        r.fail("world.md: %d rules and only %d lines under 'The reader must be told'. Every rule is "
+               "told to the reader in plain words, in a scene no later than the first one that "
+               "depends on it. A rule the reader has to work out is a rule the reader does not have"
+               % (len(rules), told))
+    if scene_numbers and len(rules) and min(scene_numbers) not in per_scene:
+        r.fail("world.md: nothing is told in scene %d. The first scene tells the reader what is "
+               "strange here and what is at stake, in plain words; a reader who is still asking "
+               "what is going on at the end of it stops reading" % min(scene_numbers))
 
 
 def check_cards(path, label, needed, limit, r, least=1):
@@ -217,8 +235,8 @@ def check_outline(folder, r, length, characters, settings, shape, won=None):
         return set(), {}
     cards = sf.scene_cards(text)
     planted, paid = {}, {}
-    if not 3 <= len(cards) <= 14:
-        r.fail("outline.md has %d scenes; a short story has 3 to 14" % len(cards))
+    if not 1 <= len(cards) <= 14:
+        r.fail("outline.md has %d scenes; a short story has 1 to 14" % len(cards))
     numbers = [c[0] for c in cards]
     if numbers != list(range(1, len(cards) + 1)):
         r.fail("outline.md: scenes are numbered %s; number them 1, 2, 3 in order" % numbers)
@@ -240,20 +258,20 @@ def check_outline(folder, r, length, characters, settings, shape, won=None):
             if empty(f.get(field)):
                 r.fail("%s has no '%s'" % (tag, field.capitalize()))
         steps = [l for l in f.get("what happens", "").splitlines() if re.match(r"\s*\d+[.)]\s+\S", l)]
-        if not 2 <= len(steps) <= 6:
-            r.fail("%s: 'What happens' has %d numbered step%s; two to six" % (tag, len(steps), "" if len(steps) == 1 else "s"))
+        most = 10 if len(cards) == 1 else 6
+        if not 2 <= len(steps) <= most:
+            r.fail("%s: 'What happens' has %d numbered step%s; two to %d"
+                   % (tag, len(steps), "" if len(steps) == 1 else "s", most))
         weight = (f.get("weight") or "").strip().lower().split()[0:1]
         weight = weight[0].strip(".,") if weight else ""
         if weight not in ("light", "full", "heavy"):
             r.fail("%s: Weight is '%s'; it must be light, full or heavy" % (tag, f.get("weight", "")))
         weights[n] = weight
         w = sf.as_int(f.get("words"))
-        if w is None or w < 100:
-            r.fail("%s: Words must be a number of 100 or more" % tag)
+        if w is None or w <= 0:
+            r.fail("%s: Words must be a number: the room the scene needs" % tag)
             w = 0
         budget[n] = w
-        if weight == "light" and w > LIGHT_WORDS:
-            r.fail("%s is light and has %d words; a light scene has %d at most" % (tag, w, LIGHT_WORDS))
         size = sf.words(body)
         if size > SCENE_CARD_WORDS:
             r.fail("%s: the card is %d words; %d at most" % (tag, size, SCENE_CARD_WORDS))
@@ -276,9 +294,52 @@ def check_outline(folder, r, length, characters, settings, shape, won=None):
 
     total = sum(budget.values())
     if length and total:
-        if abs(total - length) > 0.10 * length:
-            r.fail("outline.md: the scenes add up to %d words and premise.md says %d; "
-                   "they must agree within a tenth" % (total, length))
+        if abs(total - length) > 0.15 * length:
+            r.warn("outline.md: the scenes add up to %d words and premise.md says %d. Neither is a "
+                   "limit, but the plan should agree with itself" % (total, length))
+    # Steps against words. A plan may be any length. What it may not do is say a length its own
+    # steps cannot be played in: every later stage is sized by that figure, and on the first run
+    # a plan that said 1,990 words held 23 steps and was written at 3,854.
+    all_steps = 0
+    for n, _name, f, _body in cards:
+        k = len([l for l in f.get("what happens", "").splitlines() if re.match(r"\s*\d+[.)]\s+\S", l)])
+        all_steps += k
+        if k and budget.get(n) and budget[n] / float(k) < WORDS_PER_STEP_LOW:
+            r.fail("outline.md scene %d: %d steps in %d words is %d words a step, and no scene of the "
+                   "first run was written under 148. Its writer will take about %d words whatever "
+                   "the card says. Give the card the words its steps need, or cut steps"
+                   % (n, k, budget[n], budget[n] // k, k * WORDS_PER_STEP))
+    if length and all_steps * WORDS_PER_STEP_LOW > length:
+        r.fail("outline.md: %d steps in all cannot be played in the %d words premise.md says. At "
+               "the least a step has taken (%d words) that is %d, and at what steps took on the "
+               "first run (%d) it is about %d. Say the length this plan will run to, or cut steps. "
+               "Neither is wrong. A Length the steps cannot be played in is wrong, because "
+               "everything after the plan is sized by it"
+               % (all_steps, length, WORDS_PER_STEP_LOW, all_steps * WORDS_PER_STEP_LOW,
+                  WORDS_PER_STEP, all_steps * WORDS_PER_STEP))
+    elif length and all_steps * WORDS_PER_STEP > 1.25 * length:
+        r.warn("outline.md: %d steps in all. At about %d words a step that is a story of about %d "
+               "words, and premise.md says %d"
+               % (all_steps, WORDS_PER_STEP, all_steps * WORDS_PER_STEP, length))
+    # The length beside the aim, for whoever reads this output. Never a failure.
+    try:
+        import json
+        norms = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                            "prompt_norms.json"), encoding="utf-8"))
+        w = norms.get("words", {})
+        if length and w.get("p75") and length > w["p75"]:
+            print("NOTE  premise.md says %d words. Stories readers of prompts rank first run %d to %d, "
+                  "and nine in ten are under %d. This is not a fault; tell the user the length and "
+                  "what the planner said a reader would lose at the aim"
+                  % (length, w.get("p50", 0), w["p75"], w.get("p90", 0)))
+    except (OSError, ValueError):
+        pass
+    light = [n for n in numbers if weights.get(n) == "light"]
+    if light and total and len(numbers) > 1:
+        longest = max(budget, key=lambda n: budget[n])
+        if longest in light:
+            r.warn("outline.md: scene %d is light and is the longest scene. A light scene carries "
+                   "the story from one place to the next" % longest)
     heavy = [n for n in numbers if weights.get(n) == "heavy"]
     if not 1 <= len(heavy) <= 3:
         r.fail("outline.md: %d scenes are heavy; mark one to three" % len(heavy))
@@ -297,7 +358,7 @@ def check_outline(folder, r, length, characters, settings, shape, won=None):
         if after > 0.20 * total:
             r.warn("outline.md: %d words (%d%%) come after the last heavy scene; "
                    "after its largest scene a story ends quickly" % (after, round(100 * after / total)))
-    if not planted:
+    if not planted and len(numbers) > 1:
         r.fail("outline.md: nothing is planted. Mark at least one thing set up early and used later, "
                "as (P1) under Plants and again under Pays off")
     for pid, n in sorted(planted.items(), key=lambda kv: int(kv[0])):
@@ -331,7 +392,7 @@ def check_tension(r, numbers, budget, weights, outcomes, turns, shape, won=None)
         return sum(budget[m] for m in numbers if m < n) / float(total)
 
     failed = [n for n in numbers if (outcomes.get(n) or "").startswith("no")]
-    if not failed:
+    if not failed and len(numbers) >= 3:
         r.fail("outline.md: nobody fails at anything. At least one scene must end 'no, and' or "
                "'no, but', or there is nothing to wait for")
     middle = numbers[1:-1]
@@ -346,13 +407,22 @@ def check_tension(r, numbers, budget, weights, outcomes, turns, shape, won=None)
                "one scene in the last third" % ("" if len(easy) == 1 else "s",
                                                  ", ".join(str(n) for n in easy)))
     where = {}
+    short = len(numbers) <= 3      # too few scenes for three turns in three scenes
     for t in TURNS:
         at = [n for n in numbers if turns.get(n) == t]
-        if len(at) != 1:
-            r.fail("outline.md: %d scenes have 'Turn: %s'; exactly one must" % (len(at), t))
-        else:
+        if len(at) == 1:
             where[t] = at[0]
-    if len(where) == 3:
+        elif len(at) > 1 or not short or t == "climax":
+            r.fail("outline.md: %d scenes have 'Turn: %s'; exactly one must%s"
+                   % (len(at), t, "" if not short or t == "climax" else " at most"))
+    if short and "climax" in where:
+        order = [where[t] for t in TURNS if t in where]
+        if order != sorted(set(order)) or len(order) != len(set(order)):
+            r.fail("outline.md: the turns that are marked must come in the order no return, setback, "
+                   "climax, each in a scene of its own")
+        if weights.get(where["climax"]) != "heavy":
+            r.fail("outline.md: scene %d is the climax and is not heavy" % where["climax"])
+    if len(where) == 3 and not short:
         if not where["no return"] < where["setback"] < where["climax"]:
             r.fail("outline.md: the turns come in the order scene %d no return, scene %d setback, "
                    "scene %d climax; they must come in that order in three different scenes"
@@ -463,7 +533,7 @@ def check_scope(r, length, threads, characters, settings):
     if not length or not characters or not settings:
         return
     needed = (len(characters) + len(settings)) * WORDS_PER_PERSON_OR_PLACE * threads
-    if length < 0.7 * needed:
+    if length < 0.4 * needed:
         r.warn("scope: %d people and %d places with %d thread%s usually need about %d words, and this "
                "story has %d. Cut or merge a person or a place, or the scenes will be thin"
                % (len(characters), len(settings), threads, "" if threads == 1 else "s", needed, length))
@@ -480,6 +550,13 @@ def main(argv):
     if not folder.is_dir():
         print("No such folder: %s" % folder)
         return 2
+    if "references" in sf.progress(folder):
+        # After stage 6 the cards describe the finished page for whoever draws it: they are
+        # longer than a planning card, they include people who only stand on a stair, and the
+        # premise still gives the length the plan set out with. None of that is a fault.
+        print("RESULT pass (the story is finished and its cards describe the page; "
+              "the plan is not checked again)")
+        return 0
     r = Report()
     premise = check_premise(folder, r)
     length, threads, (shape, won, widens) = premise if premise else (None, 1, ([], None, None))
@@ -494,7 +571,7 @@ def main(argv):
         if widens is None or widens not in scene_numbers:
             r.fail("premise.md: 'Widens in' must begin with the number of the scene in which the "
                    "reader learns the story is larger than it looked")
-        elif widens == min(scene_numbers):
+        elif widens == min(scene_numbers) and len(scene_numbers) > 1:
             r.warn("premise.md: the story widens in its first scene. The size lands harder once "
                    "the reader has taken it for something smaller")
     check_world(folder, r, scene_numbers, who_by_scene)

@@ -23,6 +23,13 @@ from collections import defaultdict
 from pathlib import Path
 
 LINE = re.compile(r"^\W*(DROPPED|ROSE|CUT|STOPPED)\W*:\s*(.*)$", re.I)
+# A list of paragraphs is numbers, ranges, commas and brackets, or "none".
+# Anything with a sentence in it is somebody's answer in words and is not
+# counted. On this pipeline's first run the readers' role files had a line
+# labelled CUT ("the section you would cut, and why"), the same label as the
+# cutter's list, and this script read "Section 1 ... from 53 to 72" as
+# twenty-one paragraphs marked down. The readers' label is now SHORTEN.
+LIST = re.compile(r"^(?:none|[\d\s,;\[\]\-–.]|to|and)+$", re.I)
 
 
 def numbers(text):
@@ -52,7 +59,7 @@ def main(argv):
             scene_of[int(par)] = int(scene)
             first_words[int(par)] = opening
     marks = {"DROPPED": defaultdict(set), "ROSE": defaultdict(set), "CUT": defaultdict(set)}
-    readers, stopped, asked = 0, [], 0
+    readers, stopped, asked, skipped = 0, [], 0, []
     for f in argv[2:]:
         p = Path(f)
         if not p.is_file():
@@ -68,6 +75,9 @@ def main(argv):
                 if where:
                     stopped.append((where[0], p.name))
                 continue
+            if hit and not LIST.match(hit.group(2).strip().strip("`*")):
+                skipped.append((p.name, hit.group(1).upper()))
+                continue
             if hit:
                 got = True
                 for n in numbers(hit.group(2)):
@@ -76,6 +86,8 @@ def main(argv):
         readers += got
         if not got:
             print("note: %s has no DROPPED, ROSE or CUT line" % f)
+    for name, label in skipped:
+        print("note: %s has a %s line that is not a list of paragraphs; not counted" % (name, label))
     low = defaultdict(set)
     for kind in ("DROPPED", "CUT"):
         for n, who in marks[kind].items():

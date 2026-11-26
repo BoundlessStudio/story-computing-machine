@@ -21,4 +21,6 @@ Then report what listening was like:
 
 Quote the card lines you mean. Report what happened to you as a listener. Give no score and no verdict, and do not rewrite the plan.
 
-Write your report to the path the Agent gave you and reply with one line saying it is written.
+End your report with `MATTERS no`, or with `MATTERS yes` and under it one or two lines, each naming one thing that has to change before this story is written. Two at most: choose. Everything above those lines is a note the planner may use or leave, and only those lines hold the plan back.
+
+Write your report to the path the Agent gave you and reply with the `MATTERS` lines alone.

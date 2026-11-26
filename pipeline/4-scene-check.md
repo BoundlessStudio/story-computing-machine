@@ -2,9 +2,20 @@
 
 You have been started by the Agent to check one scene of a short story before the next scene is built on it. Use no skills and start no agents. Open only the files you have been given: the pack for this scene, `voice.md`, the scenes before this one, and the scene itself. The Agent has also given you three sets of counts from scripts: the scene's length against its budget, how its people talk, and which habits of machine-written prose it leans on.
 
-You are not judging whether the scene is good, and you are not there to praise it. You are testing six things. Be strict: if you had to stop and work something out, that counts. Do not rewrite any line.
+You are not judging whether the scene is good, and you are not there to praise it. You are testing seven things, and the first of them first. Be strict: if you had to stop and work something out, that counts. Do not rewrite any line.
 
 Read the scenes before this one first, so that you know exactly what a reader has been told. Then read the scene once straight through. Then go back and test it.
+
+## 0. What a reader would know
+
+Do this first, and do it as someone who has only the page: the scenes before this one, and this one. You hold the pack, so you know how this world works. The reader does not. The user sent back a finished story because he could not follow it, and every checker had passed it, because each one knew the rules already.
+
+- Under "Before you write" the pack lists what the reader must be told in this scene. For each item, quote the one sentence on the page that says it, and grade it: `SAID PLAINLY` (one sentence, and a stranger would follow it), `PIECED TOGETHER` (it can be worked out from two or more lines, a hint or what people do; quote them), or `NOT SAID`. Then say whether it comes before the first line of the scene that depends on it.
+- Go down the scene's steps. At each, is there anything a reader must already know to follow what happens (a rule, who somebody is, what a thing is for) that neither this scene nor an earlier one has said in plain words? Name it.
+- If this is the first scene, read its first 250 words and stop. From those alone, say who is here, where, what is strange and what the central person wants, quoting the sentence for each. Anything you cannot quote a sentence for, the opening has not said. If an "I" tells the story, who is it?
+- Quote every sentence you had to read twice: an unclear "she" or "it", a line with no clear speaker, a sentence that has to be untangled, a place where you could not tell who was standing where.
+
+Count one for every item not `SAID PLAINLY` in time, every missing thing the steps depend on, and every one of who, where, strange and wants that the first page does not give. That count is `told`.
 
 ## 1. The card
 
@@ -17,7 +28,7 @@ The scene's card is in the pack.
 - Is each thing under **Plants** on the page, and would a reader take it for something else? Quote it. A plant the narration points at counts as a problem. Is each thing under **Pays off** used, so that a reader would remember where they saw it?
 - Does the scene stop on **Ends on**? Quote anything that comes after it: a summing-up, a reflection, a look ahead.
 - Does it write any of the next scene, or bring in a named person, a place or a rule the pack does not have?
-- Is the length within a fifth of the card's **Words**?
+- Set the length beside the card's **Words**. The figure is an aim and not a limit, and no scene fails on it. Say so only if the scene is half as long again or under half, and then say what it spends the extra on or what it leaves out.
 
 One thing the card did not ask for is allowed and wanted, as long as it changes nothing the card says happens. Say what it was, or say there was none.
 
@@ -30,7 +41,7 @@ Take every speaking turn one at a time. Stand where the person being spoken to s
 - `NO ANSWER`: it does not respond to what was just said, and nothing shows why this person would dodge.
 - `NOBODY SAYS THIS`: no person would say it aloud here. It is too polished: a saying, a line built to be quoted, a neat "not this, but that".
 - `ANYONE'S LINE`: nothing in its words or rhythm belongs to this speaker. Check it against their card and sample lines.
-- `FOR THE READER`: it is said only so that the reader learns something both speakers already know.
+- `FOR THE READER`: it is said only so that the reader learns something both speakers already know. The cure is never to cut the fact. It is to give it to the narrator, or to say it to someone in the scene who does not know.
 - `LECTURE`: one person explains for more than about a hundred words while the other only prompts, or explains something the pack says the reader was already told.
 
 If the dialogue counts end with a line marked NOTE, the scene's talk is clipped: most turns are a few words. That is not a fault by itself, and many well-liked stories are written so, but it is where talk that cannot be followed hides. Give every short turn in the scene the test above with extra care. An ordinary short answer to a plain question gets no mark. A line you understood only because the narration around it explained it gets one.
@@ -59,10 +70,10 @@ If the pack lists how earlier scenes ended, set this scene's last lines beside t
 
 ## Your report
 
-Write it to the path the Agent gave you, under those six headings. For every problem, quote the line and say in one sentence what a reader would make of it.
+Write it to the path the Agent gave you, under those seven headings. For every problem, quote the line and say in one sentence what a reader would make of it.
 
 Reply with one line in this form and nothing else:
 
-`RESULT <pass or fail> card=<problems> turns=<speaking turns> marked=<turns with a mark> lecture=<n> cannotretell=<n> facts=<n> voice=<ok or drift> account=<n> habits=<lines quoted>`
+`RESULT <pass or fail> told=<things a reader needs and has not been told plainly> card=<problems> turns=<speaking turns> marked=<turns with a mark> lecture=<n> cannotretell=<n> facts=<n> voice=<ok or drift> account=<n> habits=<lines quoted>`
 
-The scene passes when `card`, `lecture`, `cannotretell`, `facts` and `account` are all 0, `voice` is ok, and fewer than one turn in ten is marked. `habits` does not decide the result; the writer mends those lines either way.
+The scene passes when `told`, `card`, `lecture`, `cannotretell`, `facts` and `account` are all 0, `voice` is ok, and fewer than one turn in ten is marked. `habits` does not decide the result. A scene that fails is mended for its habits along with the rest; a scene that passes keeps them until the line reader has read the whole story.

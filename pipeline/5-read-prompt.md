@@ -21,7 +21,7 @@ Quote the lines you mean, and report what happened to you as a reader.
 Then answer these, one line each, starting each line with its label exactly as written. The story's sections are divided by `* * *`: name a section by its number, counting from 1.
 
 ```
-CUT: <the section you would cut or shorten most, and why, or "none">
+SHORTEN: <the section you would cut or shorten most, and why, or "none">
 MISSING: <a scene or moment you wanted and did not get, or "none">
 THIN: <the person who stayed thinnest>
 BEST: <the section you would read again>

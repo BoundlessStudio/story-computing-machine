@@ -16,6 +16,7 @@ come right, and almost none end on a fall. So the plain "fall, rise" is
 left out of the draw, and at least two of the four shapes end on a fall.
 The choice is made by dice, and the seed is recorded.
 """
+import json
 import random
 import sys
 from pathlib import Path
@@ -37,6 +38,26 @@ STARTS = [
     "at the moment the trouble arrives",
     "after the worst has already happened",
 ]
+
+
+def length_aim():
+    """The length to aim for when the user gave none, from the stories readers rank first."""
+    path = Path(__file__).resolve().parent / "prompt_norms.json"
+    try:
+        norms = json.loads(path.read_text(encoding="utf-8"))
+        w = norms["words"]
+    except (OSError, ValueError, KeyError):
+        return ("If the user gave a length, use theirs. If not, write the number of words the idea "
+                "needs. (tools/prompt_norms.json is missing, so there is no figure to aim for.)")
+    low, high = int(round(w["p50"], -2)), int(round(w["p75"], -2))
+    return ("If the user gave a length, use theirs. If not, aim for about %d to %d words. The stories "
+            "readers of prompts rank first run to %d words at the median, three in four are under %d, "
+            "and one in ten runs past %d (measured on %d prompts). This is an aim and not a limit: "
+            "a story that needs more room takes it, and nothing fails a plan or a scene for being long. "
+            "What a step costs is measured too: a thing that happens on the page, played out with "
+            "people talking, takes about 170 words, so the aim is four or five things happening in "
+            "all. A plan that says a length its steps cannot be played in does fail, for that."
+            % (low, high, w["p50"], w["p75"], w["p90"], norms.get("prompts", 0)))
 
 
 def main(argv):
@@ -81,6 +102,7 @@ def main(argv):
     for i, ((shape, plain), start, got) in enumerate(zip(shapes, starts, gets), start=2):
         lines.append("- Take %d: shape: %s (%s). %s. Starts: %s."
                      % (i, ", ".join(shape), plain, got, start))
+    lines += ["", "## Length", "", length_aim()]
     out.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(lines[4:]))
     print("WROTE %s" % out)

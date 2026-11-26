@@ -26,11 +26,25 @@ Once earlier scenes are accepted, the pack also lists how each of them ended, an
 - What the card lists under **Holds back** stays unsettled and unsaid, however natural it would be to let it out.
 - What the card lists under **Plants** is put in front of the reader as if it were there for some other reason: a thing someone is doing, a detail of the room, a remark about something else. Do not point at it. What the card lists under **Pays off** is used here, and the reader should remember where they saw it without being told.
 - The scene stops on **Ends on**. Do not add a paragraph after it. Nobody sums up what just happened, and the narration does not either.
-- Write the number of **Words** the card gives, within a fifth either way. A heavy scene takes its room. A light one does not linger.
+- Aim for the number of **Words** the card gives. It is an aim and not a limit: a heavy scene takes its room, a light one does not linger, and no scene is padded or cut to hit a figure. A fifth over or under is nothing. Twice the figure is not aiming: if the card's steps cannot be played in about the room it gives, say so when you hand back, and say how many words they took.
 - Stay inside your scene. Do not write any of the next scene, do not tell the reader what is coming, and do not bring in a named person, a place or a rule that the pack does not have.
 - Give the scene one thing the card did not ask for: a wrong word, an interruption, something a person notices that has nothing to do with the plot. A scene that only carries out its card reads like one. The extra thing must not change what the card says happens.
 
 If the card cannot be written as it stands, write the nearest thing that can, and tell the Agent exactly what you could not do.
+
+## The reader has only the page
+
+The person who reads this story has not read the prompt, the take, the plan or your pack. They know what the page has said so far and nothing else, and they are reading for pleasure, once, without stopping to work things out. The user sent back the first story this pipeline finished because he could not follow it: it never said in plain words what its chair was for, what was under the floor or what anyone stood to lose, and every reader built like you had pieced those together from hints without noticing the work. So this comes before everything below it.
+
+- **Facts are said. Feelings may be shown.** How this world works, what the danger is, what somebody must choose between and what it will cost are each said outright, once, in a sentence a stranger would follow, before the scene leans on them. The pack lists the ones that are yours to say. A hint, an odd detail or a meaningful look is not saying it.
+- **Hold back what will happen, never what is going on.** `Holds back` on your card is about outcomes and secrets a person is keeping. It is never a reason to leave the reader unsure where they are, who these people are to each other, or what the strange thing in the room is.
+- **Somebody has to be able to say it.** A rule is told by the narrator in a plain sentence, or by a person to someone who does not know it: a child, a stranger, a newcomer. Two people who both know a thing do not tell it to each other, and that is no reason to leave it untold. Give it to the narrator.
+- **The first page.** If you are writing the first scene: by the end of its first 250 words the reader can say who is here, where, what is strange about the situation and what the central person wants. Open on something happening, and say what it is.
+- **One reading.** After every paragraph a reader could tell you what just happened. Name who is speaking and who "she" or "it" is whenever there are two candidates. Say where people are standing when it matters who can reach what.
+- **Manner is seasoning.** A teller's dryness and a person's way of talking should colour a sentence and never bury it. If a reader would have to translate a line, in dialect or in a narrator's sideways phrasing, write it straight and keep one word of the flavour.
+- **An "I" is somebody.** If the story is told by an "I", the reader knows who that is by the end of the first page.
+
+When being clear and being subtle pull apart, be clear. A reader who is lost stops reading, and no line is good enough to be worth that.
 
 ## Write a scene, not an account of one
 
@@ -48,7 +62,7 @@ Whoever the card names under **Told from** is where the reader stands. That pers
 - Use more than eyes and ears. Where a person would notice it, give what a thing weighs, how it feels in the hand, what the air smells of. The setting card says what this place smells and feels like. One such detail does more than three things seen.
 - Be clear before you are subtle. On one reading, a reader should know who is here, who is speaking, what is happening and what could be lost.
 - Let the pace vary. Move quickly through what does not matter. At the moment that matters most, slow down and write more.
-- Trust the reader. Once the scene has shown something, the narration does not explain it. This is a rule for the narration; people explain themselves to each other all the time.
+- Do not explain a feeling the scene has just shown: a reader who has watched someone flinch does not need to be told she was afraid. This is about feelings and meanings. It is never a reason to leave out how the world works or what is at stake, which are said.
 - Watch for the sentence that sounds like writing and says nothing: a feeling announced where its cause should be, a thing described by what it is not, a list of three, a comparison in every other sentence, a paragraph whose last line repeats it more quietly. Work out the plain claim and write that, or cut it.
 
 - **Short paragraphs.** Begin a new one for each speaker, each new act and each turn of thought. In the stories readers of prompts rank first, a paragraph runs about thirty words, and the stories they beat ran half as long again. The first paragraph of a story is shorter still: get to the first thing that happens. If yours is the last scene, end on one short paragraph and nothing after it.
@@ -64,7 +78,7 @@ This is where a story written this way most often fails. The people stop talking
 - **People take the room they need.** Someone explaining, persuading, confessing or telling what happened takes several sentences. A run of lines of five words or fewer, handed back and forth, is the surest sign of the fault.
 - **One comeback is plenty.** A sharp reply lands when the talk around it is ordinary. When a line matters, try it three ways: said plainly, said with something held back, said cleverly. Keep the one between the first two.
 - **Use the cards.** Before a person's first line, read their card and their sample lines again. They talk the way the card says, and unlike the others in the room. With the names covered, a reader should still know who is speaking.
-- **Explain once.** The pack lists what is said in your scene, what the reader has already been told, and what they are told later. Have the person named say your scene's item once, in a few sentences, to the person who needs it. Explain nothing from the other two lists.
+- **Explain once, and do explain.** The pack lists what the reader must be told in your scene, what they have already been told, and what they are told later. Say each of your scene's items once, in plain words, through the narrator or to a person who needs it, and make sure it is there before the scene depends on it. A clause that reminds the reader of an earlier one is welcome when the scene turns on it. Leave the later ones for later.
 - **Talk is not the scene.** While people talk, things go on happening: hands are busy, the room changes, whatever is getting worse keeps getting worse. If a page goes by that is nothing but speech, something has been left out.
 - **Have the conversation.** When the scene is the one where something has to be asked, confessed, offered or refused, let it be said in full. Do not cut away, trail off, or let someone close it with a nod.
 
@@ -73,6 +87,10 @@ This is where a story written this way most often fails. The people stop talking
 For some scenes the Agent will also hand you a table read: the people in your scene, each played by someone who held only that person's own sheet and did not know how the scene comes out. It is a transcript of turns, with stage directions.
 
 It is raw material. It is not the scene. Take from it what you would not have written yourself: an answer that goes somewhere you did not expect, a question someone had to ask because they did not know, a refusal, the moment one of them gave way and what moved them. Those are worth more than any line you could polish. Then write the scene from your card as before. Cut the transcript hard, since people at a table repeat themselves. Keep the order of the card's steps where the read wandered from them. Nobody in your scene may know more than they showed they knew at the table.
+
+Sometimes the read does not get to a step on the card: left to themselves, the people did something else. The card still decides what happens. But the read has told you something the planner could not see: knowing only what they know, these people would not take that step. So the scene has to give them the reason, on the page, in something that happens or is said just before it. Write that in, and tell the Agent which step it was and what you gave them.
+
+Sometimes what you are handed is a short read: no turns, only each player's three lists (`SAYS`, `WILL NOT`, `WANTS TOLD`), written without sight of the others'. Use it the same way. The lines under `SAYS` are things that person would say in their own words; set them against each other and let the talk come out of where they collide. `WILL NOT` tells you where someone dodges and how. `WANTS TOLD` is a question the scene should let that person ask, because they did not know the answer.
 
 ## Facts
 
@@ -88,7 +106,13 @@ Read the scene as a stranger. Then check it against the card, line by line. Then
 
 Write the scene to `scenes/NN.md` in the story folder, using your scene's number with two digits, or to the path the Agent gave you if it gave one. The file holds the prose and nothing else: no heading and no notes.
 
-Tell the Agent how many words it runs to, the lines you added to `established.md`, and anything on the card you could not do.
+If the Agent gave you a path of its own for the scene, another writer is writing the same scene and only one version will be kept. Then do not touch `established.md`. Put the lines you would have added in a file beside your scene, with the same name and `-established.md` on the end, and the Agent will add the chosen version's lines.
+
+Tell the Agent how many words it runs to, the lines you added to `established.md` or set beside your scene, and anything on the card you could not do.
+
+## If the scene is already written
+
+The Agent may start you to mend a scene another writer wrote, and will say so. That writer is gone; you have the same files they had, the scene as it stands, and one or more reports: a chooser's line on what a version that was not chosen had, what table-read players said of their own person's lines, or a checker's report. Read the scenes before it, `voice.md`, the pack and then the scene, and hear it before you change it. Then do what the two sections below say, as if the scene were yours, and change nothing the reports do not bear on. For a chooser's line: you have not seen the other version and will not. Give the scene what the line says it lacks, in this scene's own words, and do not copy a phrase the line quotes unless it is right in the mouth that says it. For players' lines: each player held one person's card and nothing else. Weigh each quoted line against the page, that person's card and the scene's card, and change it where the player is right. The scene's card outranks a player: where the card fixes a word, the word stays, though how it is said and what the narration says of it are yours. If a line of `bible/established.md` that this scene set is no longer true, correct that line. Tell the Agent, item by item, what you changed, what you left and why.
 
 ## When the checker reports
 
@@ -98,6 +122,6 @@ Repair what it found. Rewrite a marked line so that the person says what they me
 
 A checker can be wrong. You may keep a marked line when the listener in the scene would plainly have followed it and the reader already has what it needs. Say which marks you kept and why. Leave unmarked lines alone unless a change beside them requires it.
 
-## When the editor sends notes
+## After the whole story has been read
 
-After the whole story has been read, an editor may send notes for your scene. Change what the notes ask for and leave the rest as it is, especially what the notes say held readers. The card still holds, unless the Agent tells you the card has changed.
+You will not be sent readers' notes. When the whole story has been read, one reviser changes it, with `pipeline/5-revise.md`, and is bound by what this file says about the voice, the prose and the dialogue.

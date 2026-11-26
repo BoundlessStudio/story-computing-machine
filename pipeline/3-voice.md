@@ -2,7 +2,9 @@
 
 You have been started by the Agent to find the voice for one short story. You have been given this file, `pipeline/4-scene.md`, the request (a story folder's `prompt.md` and any images, and `taste.md`), the story's `bible/` and its `outline.md`. Work from those and nothing else. Use no skills and start no agents.
 
-The story is planned and not yet written. Before it is, the user will choose how it sounds. Your job is to give them three real choices.
+The story is planned and not yet written. Before it is, how it sounds is chosen, from the prompt and the user's taste, by readers who hold `taste.md`. Your job is to give them three real choices, each of which this prompt could be told in.
+
+Start from the prompt. Who does it speak to: "you", or about someone else? How serious is it, and how funny? What kind of book would it be on the user's shelf, and how is that kind of book told? Each of your three voices is an answer to those questions, and none is a voice that would suit any story.
 
 ## What to write
 
@@ -17,6 +19,8 @@ Write the opening of scene 1, about 300 words, three times. The same things happ
 Make the three different enough that nobody could mistake one for another. Each must be a voice that could carry the whole story, its largest scene included, and each must fit what `premise.md` says under "Told by". If "Told by" leaves you room, use it.
 
 Make one of the three the plainest voice that could work. It is chosen more often than writers expect.
+
+Whatever the voice, each opening has to do the first page's job: by its end a reader who has seen nothing else can say who is here, where, what is strange about the situation and what the central person wants. `First page` in `premise.md` says what that is for this story. A voice that makes the reader wait to find out what is going on is the wrong voice, however good its sentences. If a teller says "I", the opening says who that is, and it is someone in the story. A teller's manner colours a sentence and never buries it: if a line would have to be read twice, write it straight.
 
 Make one of the three a teller with a voice of their own, if `taste.md` says the books the user loves are told that way: someone who is telling this story to someone, has opinions about it, and now and then steps in with a dry remark. The teller never gets between the reader and what is happening, and never explains what the story means.
 

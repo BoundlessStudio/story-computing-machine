@@ -24,4 +24,6 @@ Write your list to the path the Agent gave you. End the file with one line that 
 
 Reply to the Agent with one line in this form and nothing else:
 
+One thing is never a cut: the first place the story says, in plain words, how its world works, what the danger is, what somebody must choose or what it will cost. A reader cannot follow the story without those sentences, and saying a thing once is not over-explaining it. Mark the second and third time it is said, and leave the first.
+
 `CUTS words=<total words marked> overexplain=<n cuts> redundant=<n> slow=<n> ornament=<n> other=<n> heaviest=<the section with the most words marked>`

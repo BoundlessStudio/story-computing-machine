@@ -4,7 +4,7 @@ This file is Jamie's standing taste: what he enjoys in a story and what he has s
 
 It is not a house style. Stories should differ from each other as much as their prompts do, and no story should imitate a book or a work named at the bottom of this page.
 
-The first part is in his own words, taken from directions he gave on earlier drafts, spelling included. The second part says what the fiction on his bookshelves does: he has said those books are his preferences, and the reading of what they share is Claude's. The third part is a reading of all the evidence, written by Claude on 2026-11-24 from his bookshelves, the prompts he chose and the reference art he supplied. Until he confirms a line of either reading it is inference: it may be right, but he has not said it. When he corrects a line, or reacts to a finished story in a way that applies beyond that story, his words go into the first part with the date.
+The first part is in his own words, taken from directions he gave on earlier drafts, spelling included. The second part says what the fiction on his bookshelves does: he has said those books are his preferences, and the reading of what they share is Claude's. The third part counts what the prompts he collects have in them, against prompts at large. The last part is a reading of all the evidence, written by Claude on 2026-11-24 from his bookshelves, the prompts he chose and the reference art he supplied. Until he confirms a line of either reading it is inference: it may be right, but he has not said it. When he corrects a line, or reacts to a finished story in a way that applies beyond that story, his words go into the first part with the date.
 
 Nothing here names a character, place or plot from a story in the collection, and nothing added later should.
 
@@ -49,6 +49,15 @@ Nothing here names a character, place or plot from a story in the collection, an
 - "reall audit and correct the dialog as that is a many issue with the original version."
 - "you can handle prose ok; but like other AIs your dialog dose not make sense." (2026-11-24, on three finished versions of one story)
 
+**On being able to follow it**
+
+- "i read the story and its not very good; its confusing and didn't really following along..." (2026-11-26, on "What the Town Owed Her", the first story the staged pipeline finished. Six machine readers had said they would not have put it down.)
+
+**On how the machine should choose**
+
+- "you should have encoded my tast based on the all the examples my books the prompts i picked vs the datasource and same if trure for the voice its should be something that is picked based on the prompt." (2026-11-25, on being asked to choose the take and the voice himself)
+- "stop put hard limits on the length we know what we should be aiming for based on the datasource for prompts if we need a default use that." (2026-11-25)
+
 **On his books**
 
 - "we should also make sure the tase reflects my Book preferences; i sent you as images." (2026-11-25)
@@ -88,6 +97,26 @@ Jamie said on 2026-11-25 that the books in his six photographs are his preferenc
 
 **Not on the shelves:** quiet literary fiction, stories of ordinary life with nothing strange in them, and fiction where the style is the point. Hard science fiction and straight horror are missing too, though his prompts ask for both at times, and a prompt outranks a shelf.
 
+## What he picks
+
+Counted on 2026-11-25: the 340 prompts he has collected in `stories/`, set against 5,121 popular prompts from the same place (the data source under `shelf/writingprompts/`). Each line gives the share of his prompts with that thing in them, then the share of the others. These are counts and not a reading.
+
+He picks these far more often than readers at large:
+
+- **A woman or girl at the centre:** 44% against 9%, nearly five times as often.
+- **A town, a village, a city or a kingdom as the place:** 21% against 3%, six times.
+- **Crowns and courts** (kingdoms, queens, thrones, knights): 18% against 4%, four times.
+- **Magic and fantasy:** 46% against 18%, two and a half times.
+- **Something hidden or underneath** (beneath, behind, inside, sealed, forgotten): 21% against 8%, two and a half times.
+- **Long ages** (ancient, generations, centuries): 18% against 8%, twice.
+- **A bargain, a debt or a request:** 10% against 5%, twice.
+- **A prompt about someone else,** with no "you" and no "I" in it: 47% against 29%.
+- **Home, family and neighbours:** 26% against 18%.
+
+He picks these less often: prompts addressed to "you" (45% against 66%), science fiction (11% against 19%), a man or boy at the centre (16% against 23%), horror (9% against 12%).
+
+**How to use this.** When two takes on a prompt are otherwise level, the one nearer these counts is his: a woman or girl carries it, there is a community in it and not only two people in a room, it runs on magic and not on machinery, and there is something old underneath that the story digs down to. When two voices are level, his prompts lean toward a story told about someone from close by, and away from "you". None of this outranks the prompt in hand: a prompt about a man in a spaceship is told as that.
+
 ## A reading of the evidence
 
 Not yet confirmed by Jamie.
@@ -104,6 +133,7 @@ Not yet confirmed by Jamie.
 10. **One room is often enough.** Several of his directions keep a story where it began: a tavern, a pool hall, a dinner table, an apartment. *(his directions)*
 11. **Scenes you could paint.** The art is saturated, dramatic and painterly: one strong figure, a clear silhouette, a huge sky or a room full of light. A story for him should leave pictures like that behind. *(art)*
 12. **Dialogue is what he has complained about most.** He once asked for the dialogue to be rewritten across 76 stories at once. *(old prompt files)*
+13. **He has to be able to follow it, and this outranks polish.** Twice the complaint has been the same thing at two sizes: dialogue that "does not make sense", and then a whole story that was "confusing" and that he "didn't really follow". That story never said in plain words what its chair was for, what was under the floor or what anyone stood to lose; it left him to put the rules together from hints, in a narrator's sideways voice, and every machine reader put them together without noticing the work. He reads to follow a story and be carried by it, as the books on his shelf carry him, and not to assemble one. Say what is going on, early and plainly: who is here, what is strange, what the danger is, what the choice costs. *(his words on 2026-11-24 and 2026-11-26; point 1 above; "not tricks, no weird setup")*
 
 ## Evidence
 
