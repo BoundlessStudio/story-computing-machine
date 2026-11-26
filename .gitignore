@@ -5,6 +5,6 @@
 /_media/
 __pycache__/
 *.pyc
-/shelf/*
-!/shelf/README.md
-/stories/bench-*/
+/Claude outputs/
+/dataset/prompts/
+/dataset/raw/

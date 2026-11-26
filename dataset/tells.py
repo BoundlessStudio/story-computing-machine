@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Count the habits that make prose read as machine-written or unedited.
 
-    python3 tools/tells.py <file.md> [<file.md> ...]
-    python3 tools/tells.py <file.md> --lines      also print the sentences found
+    python3 dataset/tells.py <file.md> [<file.md> ...]
+    python3 dataset/tells.py <file.md> --lines      also print the sentences found
+
+Kept because build.py measures every story in the table with these counts.
 
 Works on a scene or a whole story. It runs the kinds of report that
 manuscript analysers sell (AutoCrit, ProWritingAid, Marlowe) together with
 counts of the habits particular to prose written by a model:
 
-  stock phrases (from tools/tells.txt), dashes, "not this but that", lists
+  stock phrases (from tells.txt), dashes, "not this but that", lists
   of three, comparisons, filtered perception, adverb speech tags, negative
   and time-clause openers, narrated thought, short closing lines,
   paragraphs of one size, sentences of one length, repeated openers,
@@ -19,11 +21,10 @@ counts of the habits particular to prose written by a model:
   other than "said", -ly adverbs, passive constructions, vague words, glue
   words, and which of the five senses the prose uses.
 
-A count over its limit is marked LOOK. The limits come from
-tools/norms.json when it is there: that file holds what the same counts
-come to in published fiction, and tools/calibrate.py rebuilds it from any
-books you point it at. A count with no entry there falls back on a rule
-of thumb. For scale: a 2,000-word sample of published fiction trips one or
+A count over its limit is marked LOOK. The limits come from norms.json
+when it is there: that file holds what the same counts come to in
+published fiction. A count with no entry there falls back on a rule of
+thumb. For scale: a 2,000-word sample of published fiction trips one or
 two of these counts on average, and fewer than one sample in fifteen trips
 five. So one or two LOOKs mean nothing, and five mean the scene is leaning
 on its habits.
@@ -119,7 +120,7 @@ REFLECT = re.compile(
     r"maybe that was|perhaps that was|was enough|in the end|what mattered|the truth|"
     r"learned|somehow|finally)\b", re.I)
 
-# Rule-of-thumb limits, used when tools/norms.json has no entry for a count.
+# Rule-of-thumb limits, used when norms.json has no entry for a count.
 # ("max", x): LOOK above x.  ("min", x): LOOK below x.  None: no limit unless calibrated.
 DEFAULTS = {
     "stock phrases": ("max", 2.0),

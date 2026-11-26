@@ -1,35 +1,45 @@
 #!/usr/bin/env python3
-"""Build a table of prompts and the stories written to them, with their votes.
+"""Build the dataset of prompts: each prompt, the stories written to it, and their votes.
 
-    python3 research/writingprompts/build.py [--shards 0] [--out shelf/writingprompts]
-                                             [--min-post 100] [--keep-text]
+    python3 dataset/build.py [--shards 0] [--out dataset] [--min-post 100] [--no-text]
 
 Reddit does not allow automated reading, so this does not touch it. It
 reads a published research collection made from r/WritingPrompts
 (euclaise/WritingPrompts_preferences on Hugging Face, MIT licence): each
 prompt with every response, its score and the time it was posted. The
 collection is in five parts of about 270 MB; --shards says which to use.
+The part is fetched into raw/ under --out the first time.
 
-For every prompt that drew a real crowd it keeps the responses that are
-stories, ranks them by score, and measures each one with the same counts
-the pipeline uses on its own scenes, plus a few that only make sense here:
-how soon a story reaches the words of its prompt, whose eyes it is told
+For every [WP] prompt that drew a real crowd it keeps the responses that
+are stories, ranks them by votes, and measures each one with the counts in
+tells.py (beside this file), plus a few that only make sense here: how
+soon a story reaches the words of its prompt, whose eyes it is told
 through, how it opens and how it ends.
 
-It writes two files to --out, a folder Git ignores:
+It writes, under --out (this folder unless you say otherwise):
 
-    table.jsonl.gz one line per prompt: the prompt, and for each story its
-                   rank, score, minutes after the first response, and its
-                   measures. No story text.
-    index.tsv      one line per prompt, to open in a spreadsheet: the
-                   prompt, its score, how many stories it drew, and the
-                   votes and length of the top story.
-    stories/       only with --keep-text: the stories themselves, for
-                   reading. Never copy these anywhere else, and never hand
-                   them to a writer.
+    index.tsv        one line per prompt, to open in a spreadsheet: its id,
+                     its score, how many stories it drew, the votes and
+                     length of the top story, and the prompt.
+    table.jsonl.gz   one line per prompt: the prompt, and for each story
+                     its rank, votes, minutes after the first response,
+                     and its measures. No story text.
+    prompts/<id>/    one folder per prompt (left out with --no-text):
+        prompt.md        the prompt
+        story-01.md      the story readers ranked first
+        story-02.md ...  the others, in order of votes
+        votes.tsv        each story's rank, votes, minutes after the first
+                         response, and length
 
-Needs pyarrow (pip install pyarrow). research/writingprompts/compare.py
-reads the table.
+A prompt is kept when it scored --min-post or more, drew at least three
+responses that are stories, and its top story has 20 votes or more and no
+tie for first. A response counts as a story at 150 words or more, unless
+it is a moderator's note, a removed post or verse. Thanks-for-the-gold
+edits and plugs for the writer's own page are cut off the end.
+
+The stories are other people's writing, posted on Reddit by their authors.
+
+Needs pyarrow (pip install pyarrow).
 """
 import gzip
 import html
@@ -41,8 +51,7 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent.parent
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(HERE))
 import storyfiles as sf  # noqa: E402
 import tells  # noqa: E402
 
@@ -176,7 +185,7 @@ def measures(pars, prompt_stems, vader):
         if len(hits) >= 4:
             m["halfway to the prompt %"] = round(100.0 * hits[len(hits) // 2] / max(1, n), 1)
             m["last prompt word at %"] = round(100.0 * hits[-1] / max(1, n), 1)
-    # the pipeline's own counts
+    # the counts in tells.py
     _n, rows = tells.measure(text)
     keep = {"adverbs ending in -ly": "adverbs", "glue words (the, of, was)": "glue %",
             "comparisons (like a, as if, the way)": "comparisons", "not this but that": "not this but that",
@@ -210,7 +219,7 @@ def measures(pars, prompt_stems, vader):
 
 
 def main(argv):
-    shards, out, min_post, keep_text = [0], ROOT / "shelf" / "writingprompts", 100, "--keep-text" in argv
+    shards, out, min_post, keep_text = [0], HERE, 100, "--no-text" not in argv
     i = 1
     while i < len(argv):
         if argv[i] == "--shards" and i + 1 < len(argv):
@@ -236,7 +245,7 @@ def main(argv):
         print("(no sentiment lexicon found: the mood measures are left out)")
     out.mkdir(parents=True, exist_ok=True)
     if keep_text:
-        (out / "stories").mkdir(exist_ok=True)
+        (out / "prompts").mkdir(exist_ok=True)
     kept = stories = 0
     with gzip.open(out / "table.jsonl.gz", "wt", encoding="utf-8", newline="\n") as fh, \
             open(out / "index.tsv", "w", encoding="utf-8", newline="\n") as index:
@@ -277,9 +286,18 @@ def main(argv):
                                   "plug": int(plug), "edit": int(edit), "breaks": breaks,
                                   "stops by talking to the room": int(meta)})
                         entry["stories"].append(m)
-                        if keep_text and rank <= 2:
-                            (out / "stories" / ("%s-%d.txt" % (pid, rank))).write_text(
-                                "\n\n".join(pars) + "\n", encoding="utf-8", newline="\n")
+                    if keep_text:
+                        folder = out / "prompts" / pid
+                        folder.mkdir(exist_ok=True)
+                        (folder / "prompt.md").write_text("# Prompt\n\n[WP] %s\n" % prompt, encoding="utf-8",
+                                                          newline="\n")
+                        votes = ["file\trank\tvotes\tminutes after first\twords"]
+                        for rank, (score, when, pars, _plug, _edit, _breaks, _meta) in enumerate(found, 1):
+                            name = "story-%02d.md" % rank
+                            (folder / name).write_text("\n\n".join(pars) + "\n", encoding="utf-8", newline="\n")
+                            votes.append("%s\t%d\t%d\t%s\t%d" % (name, rank, score, round((when - t0) / 60.0, 1),
+                                                                 entry["stories"][rank - 1]["words"]))
+                        (folder / "votes.tsv").write_text("\n".join(votes) + "\n", encoding="utf-8", newline="\n")
                     fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
                     index.write("%s\t%d\t%d\t%d\t%d\t%d\t%s\n" % (pid, pscore, len(found), found[0][0], found[1][0],
                                                                  entry["stories"][0]["words"],

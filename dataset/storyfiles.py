@@ -1,8 +1,9 @@
-"""Read the files of one story folder.
+"""Read stories and split them into paragraphs, speech and words.
 
-Shared by status.py, check_plan.py and assemble.py. Standard library only.
-The file formats are the ones set out in pipeline/1-takes.md and
-pipeline/2-plan.md.
+Shared by build.py and tells.py. Standard library only.
+
+It also still reads the plan and outline files of a staged pipeline that
+was removed on 2026-11-26. Nothing calls those parts now.
 """
 import re
 from pathlib import Path
