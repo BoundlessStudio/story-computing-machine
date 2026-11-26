@@ -4,7 +4,7 @@
     python3 tools/handoff.py stories/<name> <role> [scene number] [options]
     python3 tools/handoff.py --roles
 
-    --version a|b     which of two scene writers (b is the one with the read)
+    --version a|b     which of two scene writers (in a heavy scene, b is the one with the read)
     --check N         which check of a scene or round of the plan this is
     --half A|B        which plan checker (A: tests 1-14, B: tests 15-28)
     --who "<name>"    the person a player plays
@@ -232,6 +232,14 @@ def main(argv):
             "W": slug, "T": take,
             "TESTS": "tests 1 to 14" if half == "A" else "tests 15 to 28"}
 
+    heavy = False
+    outline = ROOT / "stories" / name / "outline.md"
+    if number and outline.is_file():
+        import storyfiles as sf
+        for num, _name, card, _body in sf.scene_cards(outline.read_text(encoding="utf-8")):
+            if num == number:
+                heavy = (card.get("weight", "") or "").strip().lower().startswith("heavy")
+
     def expand(item):
         if item == "IMAGES":
             refs = sorted((ROOT / "stories" / name / "art" / "references").glob("*")) \
@@ -242,7 +250,9 @@ def main(argv):
             return [str(p.relative_to(ROOT)) for p in scenes
                     if item == "ALL_SCENES" or int(p.stem) < number]
         if item == "READ":
-            return ["tmp/runs/%s/scene-%02d-read.md" % (name, number)] if version == "b" else []
+            # Only a heavy scene has a read. A full scene, and a first scene of any weight, is
+            # written twice from the pack alone.
+            return ["tmp/runs/%s/scene-%02d-read.md" % (name, number)] if version == "b" and heavy else []
         if item == "PARTS":
             parts_dir = ROOT / "tmp" / "runs" / name / "parts"
             got = sorted(parts_dir.glob("part-[0-9][0-9].md")) if parts_dir.is_dir() else []
@@ -296,8 +306,8 @@ def main(argv):
              % (ROOT, role_file, (" " + told.format(**fill)) if told else "")]
     if role == "scene" and version:
         lines.append("You are one of two writers of this scene, so the two-writer rule in your role "
-                     "file applies to you.%s" % (" You are the writer who has the table read."
-                                                 if version == "b" else ""))
+                     "file applies to you.%s" % (" You are the writer who has the read."
+                                                 if version == "b" and heavy else ""))
     if (role == "editor" and check != "1") or role == "editor-line":
         pair_no = int(check) if role == "editor-line" else int(check) - 1
         key = ROOT / "tmp" / "runs" / name / ("story-pair-%d" % pair_no) / "key.txt"
