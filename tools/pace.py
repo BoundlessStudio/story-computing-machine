@@ -9,8 +9,14 @@ the plan's three turns the scene is. Manuscript analysers draw this as a
 pacing graph: fast passages are short sentences and talk, slow ones are
 long sentences and stretches of telling.
 
-It marks two things. A story whose scenes all move at one pace: published
-novels vary it. And a climax that is the slowest scene in the story.
+It marks three things about pace. A story whose scenes all move at one
+pace: published novels vary it. A climax that is the slowest scene in the
+story. And a climax that is the talkiest scene. It marks three about
+paragraphs, set against five thousand stories that readers of writing
+prompts ranked first: an opening paragraph, an average paragraph or a
+closing paragraph longer than three in four of those. It also prints how much of the whole
+story is spoken aloud, for information: published books differ too much
+on that for any limit to mean something.
 """
 import statistics
 import sys
@@ -62,6 +68,44 @@ def main(argv):
             flags += 1
             print("LOOK  the climax (scene %d) has the longest sentences in the story. The scene "
                   "that settles it usually moves fastest" % slowest[0])
+        talkiest = max(rows, key=lambda r: r[2])
+        if talkiest[5] == "climax" and talkiest[2] > 40:
+            flags += 1
+            print("LOOK  the climax (scene %d) is the talkiest scene in the story (%.0f%% spoken). "
+                  "Check that something is decided or done in it, and not explained"
+                  % (talkiest[0], talkiest[2]))
+    # Paragraphs: how the story opens, runs and ends, beside the stories readers of prompts rank first.
+    pars = [tells.paragraphs(sf.scene_text(files[n])) for n in sorted(files)]
+    flat = [p for ps in pars for p in ps]
+    if flat:
+        first, last = sf.words(pars[0][0]), sf.words(pars[-1][-1])
+        mean = sum(sf.words(p) for p in flat) / float(len(flat))
+        whole = bool(outline) and len(files) >= len(sf.scene_cards(outline))
+        print("  paragraphs: %.0f words on average; the first is %d words%s"
+              % (mean, first, ("; the last is %d" % last) if whole else ""))
+        print("  for scale, the stories readers of prompts rank first: 24 to 47 on average, a first "
+              "paragraph of 13 to 62 words and a last of 7 to 33 (the middle half of 5,000)")
+        if first > 62:
+            flags += 1
+            print("LOOK  the story opens on a paragraph of %d words. Three top stories in four open on "
+                  "a shorter one, and the stories they beat opened on longer ones. Get to the first "
+                  "thing that happens" % first)
+        if mean > 47:
+            flags += 1
+            print("LOOK  paragraphs run to %.0f words on average. Three top stories in four run "
+                  "shorter, and shorter paragraphs are the steadiest difference between the stories "
+                  "readers rank first and the ones they beat" % mean)
+        if whole and last > 33:
+            flags += 1
+            print("LOOK  the story ends on a paragraph of %d words. Three top stories in four end on "
+                  "a shorter one, and four in ten on a line of twelve words or fewer. Stop on the "
+                  "payoff" % last)
+    total = sum(r[1] for r in rows)
+    if total:
+        spoken = sum(r[1] * r[2] / 100.0 for r in rows) / total * 100
+        print("  whole story: %.0f%% spoken. For scale and not as a limit: general fiction of 1961 "
+              "and top-voted prompt stories average a fifth, older adventure and fantasy a third, and "
+              "single books run from almost none to four-fifths" % spoken)
     print("PACE flagged=%d" % flags)
     return 0
 

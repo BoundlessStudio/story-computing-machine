@@ -16,7 +16,8 @@ Then report what listening was like:
 - any point where you asked "why would they do that?" or "how does that follow?";
 - whether the best part came last;
 - what you would tell someone else about this story tomorrow;
-- what you hoped for at the top of your report and did not get.
+- what you hoped for at the top of your report and did not get;
+- which book, or which kind of book, on the user's shelf in `taste.md` this story would sit nearest, and one thing that book does that this plan does not. Be exact: say what the book does, and name the scene of this plan where it is missing. Then say whether this plan is as large as the stories on that shelf, and whether winning costs as much.
 
 Quote the card lines you mean. Report what happened to you as a listener. Give no score and no verdict, and do not rewrite the plan.
 

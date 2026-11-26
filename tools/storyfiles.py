@@ -65,6 +65,34 @@ def items(body):
     return [i.rstrip() for i in out]
 
 
+def speech(paragraph):
+    """The stretches of one paragraph that are spoken aloud.
+
+    Double quotation marks, straight or curly. Each paragraph is read on its
+    own, so one unmatched mark cannot turn the rest of a story inside out. A
+    quote still open at the end of a paragraph is speech to the end of it:
+    that is how a speech running over several paragraphs is printed.
+    """
+    out, start = [], None
+    for i, ch in enumerate(paragraph):
+        if ch == "\u201c":
+            if start is None:
+                start = i + 1
+        elif ch == "\u201d":
+            if start is not None:
+                out.append(paragraph[start:i])
+                start = None
+        elif ch == '"':
+            if start is None:
+                start = i + 1
+            else:
+                out.append(paragraph[start:i])
+                start = None
+    if start is not None:
+        out.append(paragraph[start:])
+    return [s for s in out if s.strip()]
+
+
 def fields(body):
     """'- Name: value' items as a dict. The value keeps continuation lines."""
     out = {}

@@ -22,9 +22,13 @@ Praise is not evidence. A reader who liked the story has told you little, becaus
 
 Choosing beats mending. Where it matters, two versions are written and one is chosen blind, and a revision is kept only if a reader who does not know which is which prefers it. `python3 tools/blind.py <first> <second> --out tmp/runs/<name>/<pair>` makes the pair: it copies the two files as `one.md` and `two.md` in an order set by dice and writes the key beside them. Hand a chooser `one.md` and `two.md`. Open `key.txt` only after the chooser has answered.
 
+## Keeping the pipeline in step with itself
+
+After any change to a file in `pipeline/` or `tools/`, run `python3 tools/selfcheck.py`. It checks that the instructions and the scripts still describe each other: that every file one of them names exists, that the cards the planner is told to write have exactly the fields the plan check demands, that the numbers of points and tests quoted are the numbers there are, and that the labels the readers write are the labels the scripts read. Do not start a story while it reports a problem.
+
 ## Measured against published fiction
 
-`tools/tells.py` counts the habits of unedited and machine-written prose in a scene, the way the manuscript analysers authors pay for do. Its limits are not opinions. They are in `tools/norms.json`, which holds what the same counts come to in published fiction: as shipped, 117 samples from 1961. If the user puts plain-text copies of fiction they admire in `shelf/`, a folder Git ignores, run `python3 tools/calibrate.py shelf --source "<what the books are>"` and the limits become what those books do. Only numbers are kept. Never copy text from `shelf/` into any other file, and never hand it to a writer.
+`tools/tells.py` counts the habits of unedited and machine-written prose in a scene, the way the manuscript analysers authors pay for do. Its limits are not opinions. They are in `tools/norms.json`, which holds what the same counts come to in published fiction: as shipped, 117 samples from 1961. One count is also marked when it is too low, as LOW: adverbs. Writers of this kind scrub their prose until it has fewer than any published sample, and a story told that way has no teller in it. The share of words spoken aloud is printed and never marked, because published books run from almost none to four-fifths. The same counts were run on five thousand stories that readers of r/WritingPrompts ranked first, and the limits hold there too. If the user puts plain-text copies of fiction they admire in `shelf/`, a folder Git ignores, run `python3 tools/calibrate.py shelf --source "<what the books are>"` and the limits become what those books do. Only numbers are kept. Never copy text from `shelf/` into any other file, and never hand it to a writer.
 
 ## The request
 
@@ -57,6 +61,8 @@ Each prompt has a folder under `stories/`:
 | `progress.md` | one line for each finished step | you |
 
 Reports, and the spare versions of scenes, go in `tmp/runs/<story folder name>/`, which Git ignores. They are working papers and not part of the collection.
+
+`research/writingprompts/` holds two scripts that are evidence for these instructions and are never run during a story. `build.py` makes a table of prompts from r/WritingPrompts with the stories written to each and their votes, from a published research collection, and `compare.py` reports what the top story does that the stories it beat do not. Their output goes in `shelf/writingprompts/`, which Git ignores. The stories in that collection are other people's writing: never copy one into this repository, and never hand one to a writer.
 
 `progress.md` is your record of the run, and `tools/status.py` reads it. Add a line when a step is finished, in this form:
 
@@ -98,10 +104,12 @@ Start a planner with `pipeline/2-plan.md`, the story folder (which now holds `ob
 Then check the plan, in this order:
 
 1. Run `python3 tools/check_plan.py stories/<name>`. It checks that every card is complete and short, that the word budgets and the weights add up, that everything planted is paid off later, and that the cast and the places fit the length. It also checks what can be counted about tension: that scenes end in failure or at a price, that the point of no return, the setback and the climax are each there once, in order and late, that the last scene brings in nobody new, and that no name is one every model reaches for. Send any failures to the planner and run it again until it passes.
-2. Start a plan checker with `pipeline/2-plan-check.md`, the request, `obvious.md`, the bible and the outline. It answers pass or fail to twenty-one tests of the plan's structure.
+2. Start two plan checkers with `pipeline/2-plan-check.md`, the request, `obvious.md`, the bible and the outline. Tell one to answer tests 1 to 13 and the other tests 14 to 26. Between them they answer pass or fail to twenty-six tests of the plan: its structure, its tension, its stakes and size, and whether it is settled by something done.
 3. Start a plan reader with `pipeline/2-plan-read.md`, the request, `bible/premise.md` and `outline.md`. It reads the request first, writes down what it hopes for, then hears the plan as a story told aloud.
 
-Send both reports to the planner, whole and unedited, and ask for a revised plan. Check the revised plan the same way with new agents. The plan passes when the script passes, the checker passes every test, and the reader finds nothing that matters. Stop there, or after three rounds. If the third round still fails, stop and tell the user what will not come right: the take may be the wrong one.
+Before the first revision, copy `bible/premise.md` and `outline.md` to `tmp/runs/<name>/plan-1/`. Send the checkers' and the reader's reports to the planner, whole and unedited, and ask for a revised plan. Check the revised plan the same way with new agents. The plan passes when the script passes, the checkers pass every test, and the reader finds nothing that matters. Stop there, or after three rounds. If the third round still fails, stop and tell the user what will not come right: the take may be the wrong one.
+
+A plan mended to pass twenty-six tests can come out duller than it went in. So if the plan was revised, make a blind pair of the first plan and the one that passed (each as its premise followed by its outline) and ask a chooser with `pipeline/choose.md` which story it would rather read. If it picks the first, send that finding and its reasons to the planner, ask it to put back what was lost without undoing the repairs, and check the result once more.
 
 ### 3. Voice
 
@@ -123,6 +131,8 @@ Write the scenes in order, one at a time. For each scene card:
 A scene passes when it does what its card says and stops where the card stops, gives away nothing the card holds back, contradicts no fact, keeps the voice, has no lecture, and has fewer than one spoken turn in ten marked.
 
 **Full and heavy scenes are written twice, and one is chosen blind.** Two versions and a choice do more for a scene than one version and three rounds of mending. Start two scene writers from the same pack who do not see each other's work, writing to `tmp/runs/<name>/scene-NN-a.md` and `scene-NN-b.md`. Run the three scripts on both. Make a blind pair with `tools/blind.py` and start a chooser with `pipeline/choose.md`, the request, the scenes so far, `one.md` and `two.md`. Save the chosen version as `scenes/NN.md`, send its writer the chooser's line on what the other version had that it lacked, for one revision, and then check it as in steps 3 to 6. If the user has asked for a cheaper run, write full scenes once.
+
+**The first scene is always written twice,** whatever its weight, and the choice between the two is made on the first page alone. Cut the first 250 words of each version into its own file, make a blind pair of those, and ask the chooser which it would go on reading. An editor gives a story about that much before deciding, and so does a reader.
 
 **For a heavy scene, the second version comes from a table read.** The people in the scene are each played by someone who holds only their own side of it, so that nobody can talk with knowledge they do not have.
 

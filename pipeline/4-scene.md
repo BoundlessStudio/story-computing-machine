@@ -10,7 +10,7 @@ Read in this order. What you read last stays with you most, so the pack comes la
 
 1. The scenes already written, the last one most closely. Yours starts where it stopped. Then `voice.md`.
 2. The pack, from top to bottom. It holds the story in a paragraph, the rules and facts, what earlier scenes established, the cards for the people and the place in your scene, your scene's card, and the card of the scene after yours.
-3. Your scene's card again, and the six lines under "Before you write" at the foot of the pack.
+3. Your scene's card again, and the lines under "Before you write" at the foot of the pack. In one scene of the story there is a seventh line there: it says the story turns out to be larger here than it looked, and asks for a few sentences in which the telling pulls back to show how large.
 
 The pack leaves out the cards beyond the next scene on purpose. A writer who can see the whole road hurries down it. You know how the story ends from the paragraph at the top; you do not need to get there.
 
@@ -51,6 +51,10 @@ Whoever the card names under **Told from** is where the reader stands. That pers
 - Trust the reader. Once the scene has shown something, the narration does not explain it. This is a rule for the narration; people explain themselves to each other all the time.
 - Watch for the sentence that sounds like writing and says nothing: a feeling announced where its cause should be, a thing described by what it is not, a list of three, a comparison in every other sentence, a paragraph whose last line repeats it more quietly. Work out the plain claim and write that, or cut it.
 
+- **Short paragraphs.** Begin a new one for each speaker, each new act and each turn of thought. In the stories readers of prompts rank first, a paragraph runs about thirty words, and the stories they beat ran half as long again. The first paragraph of a story is shorter still: get to the first thing that happens. If yours is the last scene, end on one short paragraph and nothing after it.
+- **Do not scrub.** The opposite fault is as real, and writers of your kind fall into it. Published fiction has an adverb about every ninety words and a comparison every six or seven hundred, and a fifth to a quarter of its speech tags are something other than "said" or "asked". Drafts by writers of your kind have been measured at one adverb every six hundred words, which is fewer than any of four hundred published samples. Prose with every such word filed off is careful, and nobody is telling it. Where the person telling this story would say "quietly", "rather", "very nearly" or "she snapped", write it. The counts mark too few as well as too many.
+- **Let it land.** When something happens to the person the scene is told from, the reader gets the blow before the answer: what it does to them first, in the body or in what they suddenly notice, then what they do, then what they say. A reply that comes at once makes the blow weigh nothing. After the worst thing in the scene, give it a sentence or two before anyone decides anything.
+
 ## The dialogue
 
 This is where a story written this way most often fails. The people stop talking like people and start talking like clever writing: short lines, sideways answers, a comeback in every reply, meanings the reader has to work out. The user has sent stories back for exactly this. Write to one hearing: read aloud once to someone who cannot look back up the page, every conversation should be easy to follow.
@@ -61,6 +65,7 @@ This is where a story written this way most often fails. The people stop talking
 - **One comeback is plenty.** A sharp reply lands when the talk around it is ordinary. When a line matters, try it three ways: said plainly, said with something held back, said cleverly. Keep the one between the first two.
 - **Use the cards.** Before a person's first line, read their card and their sample lines again. They talk the way the card says, and unlike the others in the room. With the names covered, a reader should still know who is speaking.
 - **Explain once.** The pack lists what is said in your scene, what the reader has already been told, and what they are told later. Have the person named say your scene's item once, in a few sentences, to the person who needs it. Explain nothing from the other two lists.
+- **Talk is not the scene.** While people talk, things go on happening: hands are busy, the room changes, whatever is getting worse keeps getting worse. If a page goes by that is nothing but speech, something has been left out.
 - **Have the conversation.** When the scene is the one where something has to be asked, confessed, offered or refused, let it be said in full. Do not cut away, trail off, or let someone close it with a nod.
 
 ## If you are given a table read

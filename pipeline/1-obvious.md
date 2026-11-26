@@ -15,6 +15,10 @@ Write `obvious.md` in the story folder in exactly this form, with two to four sh
 
 - <where and how it would start>
 
+## The answer
+
+- <how most writers would explain whatever the prompt leaves open: how it came about, why, or what happens next>
+
 ## The middle
 
 - <the complication, the helper, the obstacle>
@@ -37,5 +41,7 @@ Write `obvious.md` in the story folder in exactly this form, with two to four sh
 ```
 
 Under "The turn" and "The ending", include the twist that feels clever: if it came to you in the first minute, it came to everyone.
+
+Whatever the prompt, put these under "The ending" as well, because editors who read thousands of stories a year say they see them constantly and can see most twist endings coming: it turns out not to have been real (a dream, a simulation, madness, a story someone in it is writing), and any ending that works only because the teller hid from the reader something the teller knew all along.
 
 Reply to the Agent with one line saying the file is written.

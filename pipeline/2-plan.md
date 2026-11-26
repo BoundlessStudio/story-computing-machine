@@ -24,20 +24,24 @@ A checker will test the plan against this list, and a reader will hear it as a s
 2. **Cause.** Each scene happens because of the one before it: "so", or "but". If two scenes could swap places, one of them is not needed. A story made only of "so" reads like a proof, so let at least one scene begin with "but".
 3. **Rising danger.** Something can be lost in every scene, and more can be lost each time. The largest thing in the story happens in its last third.
 4. **Shown before explained.** The reader sees the world's rule work once before the story depends on it.
-5. **Costs on the page.** What the choice costs is paid in a scene, by people with names. It is not reported afterwards as a number.
+5. **Costs on the page.** The central choice is a real one: two things the central person wants and cannot both have, or two things they dread and must take one of. If one way is plainly right there is no choice, and nothing for a reader to wait for. Whichever way they go, the other is lost and stays lost. What the choice costs is paid in a scene, by people with names. It is not reported afterwards as a number.
 6. **Told once.** Everything the reader has to know is said aloud once, by someone with a reason to say it to someone who needs to hear it. No scene is mostly explanation, and nobody is in the story only to ask questions.
 7. **The awaited scene.** The scene the prompt makes a reader want is in the story, on stage, with the most room.
 8. **Opened and closed.** The story ends by answering the question or trouble it opened with, and not a different one. The ending is an act or a picture. Nothing that matters is settled offstage or in summary, and after the largest scene the story ends quickly.
 9. **Simple setup.** By the end of the first scene a reader could say in two sentences what is going on and what is at stake.
 10. **The request.** Everything the prompt names is in the plan, read the way the user meant it, at the size the prompt promises.
 11. **Set up and paid off.** Whatever decides the ending was put in front of the reader early, looking like it was there for another reason. Nothing that settles the story arrives from nowhere.
-12. **Not the story everyone would write.** The turn or the last picture is not on the list in `obvious.md`. If the chosen take is the straight one, the surprise is in how one scene plays out, and you can say which scene.
+12. **Not the story everyone would write.** The turn or the last picture is not on the list in `obvious.md`, and neither is the story's answer to what the prompt leaves open. That answer is a cause, and it comes out of what the prompt's own thing is. If the chosen take is the straight one, the surprise is in how one scene plays out, and you can say which scene.
 13. **Tries that fail.** Before the scene that settles it, the central person tries at least twice to get what they want, and fails. They try the likeliest thing first and expect it to work. Each failure is caused by something the reader was shown beforehand, closes a way out, and costs something. By the last try one way is left, and it is the hardest.
 14. **Three turns, late.** One scene is the point of no return: after it the person cannot go back to how things were. One is the setback: the worst failure, when what they wanted looks lost. One is the climax: the scene that settles it. They come in that order, the setback past the middle and the climax in the last third.
 15. **Lost for good.** Something the central person valued is gone at the end and does not come back, whichever way the story ends. What goes wrong in the story stays gone wrong.
 16. **Underneath.** The story is about something that nobody in it says aloud, and the teller does not say it either. You can state it in one sentence. No line under "Said aloud" states it, and the ending does not explain it.
 17. **Nobody is there only for the plot.** Each person wants something of their own in every scene they are in. Nobody appears once to deliver a fact and vanishes, and the last scene brings in nobody new.
 18. **Someone stands for the other way.** One other person in the story meets the same kind of trouble in the opposite way to the central person. They show it by how they live and what they do, never by giving advice. Their way presses on the central person in every scene the two share. By the end one of them has moved, or the central person has held firm and paid for it, and a reader can see which.
+19. **Two stakes, tied together.** There is what the central person loses if it goes wrong, and there is who else pays. One act decides both. The second stake is felt through a named person the reader has met, never through a number alone: a city of nine hundred thousand is a figure, and the baker who gave her bread in the second scene is a stake. What can be lost is different, and larger, in each scene.
+20. **As large as it claims.** The story's size is on the page in figures a reader can picture: how many, how long, how far. Somewhere after the opening the reader learns that it is larger than it looked, and the premise says in which scene. In that scene the telling pulls back for a few sentences to show the size, going out and coming back through something the person at its centre can see, hear or remember.
+21. **Done, not said.** The story is settled by an act. A conversation may lead to it, but what the central person does is the climax. Words can be the act when saying them is the deed: a vow, a refusal, a name given, an order. Someone explaining how things are is not an act. Elsewhere people may talk as much as the story needs, but look twice at a plan in which nearly every step is someone telling, asking or explaining: danger and cost are usually shown by what is done.
+22. **Starts where the prompt stops, and stops on the payoff.** The reader has read the prompt. Unless the event in the prompt is itself the scene everyone is waiting for, the first scene does not act it out again: it opens with that already true and something new happening. At the other end, the last scene's `Ends on` is the payoff or the picture it leaves, and no step comes after it. Stories written to prompts are voted up for both: the ones readers rank first open on a shorter paragraph and end on a shorter one than the ones they beat.
 
 ## How to build the middle
 
@@ -72,12 +76,19 @@ Write them in the story folder in exactly these forms. Headings and field names 
 - Starts: <where the central person stands when the story opens>
 - Ends: <where they stand when it closes>
 - Gets it: <yes or no: does the central person get what they wanted?>
+- Stake for them: <what the central person loses if it goes wrong>
+- Stake for everyone: <who else pays if it goes wrong, how many of them, and how badly>
+- Scale: <the figures that make it large: how many, how long, how far>
+- Widens in: <the number of the scene in which the reader learns it is larger than it looked, and what they learn>
+- Choice: <the two things the central person must choose between, and what each one costs them>
 - Cost: <what is gone for good at the end>
 - Other way: <who meets the same trouble in the opposite way, and how>
 - Underneath: <what the story is about that nobody in it says, in one sentence>
 
 <One paragraph, 200 words at most: what happens from start to finish, the ending included.>
 ```
+
+If the prompt speaks to "you", `Told by` is "I" or a close third person unless the user asked to be addressed: of the top-voted stories written to such prompts, seven in ten are told as "I" and three in a hundred as "you".
 
 If the user gave a length, use it. If not, choose what the idea needs: for a short story, usually 3,000 to 5,000 words. A second thread doubles the room the story needs.
 
@@ -190,7 +201,7 @@ One card for each scene. A scene is one place and one stretch of time in which s
 
 ## Before you hand it back
 
-Tell the story aloud to yourself from the outline alone, scene by scene, as you would to a friend. Notice where you would lose them, where you said "and then" when you meant "so" or "but", and whether the best part comes last. Then go down the eighteen points above with the cards in front of you.
+Tell the story aloud to yourself from the outline alone, scene by scene, as you would to a friend. Notice where you would lose them, where you said "and then" when you meant "so" or "but", and whether the best part comes last. Then go down the twenty-two points above with the cards in front of you.
 
 Tell the Agent the title, the story in one paragraph, the scenes by name, and any reading of the prompt you had to choose between.
 

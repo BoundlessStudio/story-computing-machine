@@ -10,8 +10,11 @@ dash. The numbers say where to look. They are not targets: padding a line to pas
 count makes the dialogue worse.
 """
 import re, sys
+from pathlib import Path
 
-QUOTE = re.compile(r'[“"]([^”"]+)[”"]')
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import storyfiles as sf  # noqa: E402
+
 WORD = re.compile(r"[A-Za-z0-9’']+")
 STOP = set("a an the and or but of to in on at for with it is was be are i you he she we they that this not no yes".split())
 
@@ -20,7 +23,7 @@ def turns_of(text):
     paras = [p.strip() for p in re.split(r'\n\s*\n', text) if p.strip() and not p.lstrip().startswith('#')]
     out = []
     for i, p in enumerate(paras):
-        qs = [q.strip() for q in QUOTE.findall(p)]
+        qs = [q.strip() for q in sf.speech(p)]
         # keep stretches that look like speech: they end in punctuation or run past three words
         qs = [q for q in qs if re.search(r'[.,?!—…\-]$', q) or len(WORD.findall(q)) > 3]
         if qs:
@@ -69,6 +72,17 @@ def profile(path, passages=False):
     print(f"  turns of 3 words or fewer {pct(le3)}%; 5 or fewer {pct(le5)}%; 25 or more {pct(ge25)}%; 40 or more {ge40}")
     print(f"  runs of 4+ short turns in a row: {len(runs)} (longest {max((len(r) for r in runs), default=0)}); turns inside such runs {pct(in_volley)}%")
     print(f"  echo replies {len(echoes)}; lines cut off with a dash {cut_off}; a question answered with a question {q_on_q}")
+    # Measured on 370 samples of published fiction and 5,000 top-voted stories written to prompts.
+    print("  for scale, published fiction: half the samples have a median turn of 11 to 18 words, "
+          "and 8% to 25% of turns of 5 words or fewer. Top-voted prompt stories: 7 to 14 words, "
+          "and 17% to 40%")
+    clipped = n >= 8 and s[n // 2] <= 8 and pct(le5) >= 36
+    if clipped:
+        print(f"  NOTE  clipped talk: the median turn is {s[n//2]} words and {pct(le5)}% of turns are 5 words "
+              "or fewer. About one published sample in thirty is like this, and about one top-voted "
+              "prompt story in four. It is not a fault by itself. It is where talk that a listener "
+              "cannot follow hides, so check each short turn")
+    print("  DIALOGUE clipped=%s" % ("yes" if clipped else "no"))
     if passages:
         for r in sorted(runs, key=len, reverse=True)[:3]:
             print("  --- a run of short turns ---")

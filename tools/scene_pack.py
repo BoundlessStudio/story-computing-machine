@@ -20,7 +20,8 @@ and the habits a script has counted in two or more of them, so that this
 scene does not open or end the same way or lean on the same crutch.
 
 The pack is ordered by pull: background first, this scene's card last,
-and under the card a note of six lines repeating what must not be missed.
+and under the card a note of six lines repeating what must not be missed
+(seven in the scene where the story widens).
 Interactive-fiction products work the same way, putting standing memory at
 the top of what the model reads and the author's note a few lines from
 the end, because what is read last steers hardest.
@@ -100,6 +101,23 @@ def opening_kind(text):
                 r"\w+ (?:days?|hours?|weeks?|years?|nights?) (?:later|after))\b", first):
         return "the time or the place"
     return "something happening"
+
+
+SCRUBBED = {
+    "adverbs ending in -ly": "almost no adverbs. Published fiction has one about every ninety words",
+}
+
+
+def too_few(paths):
+    """Labels tools/tells.py marks LOW, with how many of the files show each."""
+    import tells
+    table, seen = tells.norms(), {}
+    for path in paths:
+        n, rows = tells.measure(tells.body(str(path)))
+        for r in rows:
+            if r.get("label") in SCRUBBED and tells.scrubbed(r, n, table):
+                seen[r["label"]] = seen.get(r["label"], 0) + 1
+    return seen
 
 
 def habits(paths):
@@ -232,10 +250,13 @@ def main(argv):
                       if not l.lower().startswith("- underneath:"))
     parts += ["## The story", "", shown, ""]
 
+    widens_line = (sf.fields(premise).get("widens in") or "").strip()
+    widens = sf.as_int(widens_line)
     parts += ["## Where this scene sits", ""]
     for n, nm, ff, _b in cards:
         here = "  <- this scene" if n == number else ""
-        parts.append("%d. %s (%s)%s" % (n, nm, (ff.get("weight") or "").strip(), here))
+        wide = ", where the story turns out to be larger than it looked" if n == widens else ""
+        parts.append("%d. %s (%s%s)%s" % (n, nm, (ff.get("weight") or "").strip(), wide, here))
     parts.append("")
 
     told = told_lines(world)
@@ -297,6 +318,14 @@ def main(argv):
                       "sentence the moment needs.", ""]
             parts += ["- " + PLAIN.get(label, label) for label in leaning]
             parts.append("")
+        thin = sorted(label for label, c in too_few([files[n] for n in earlier]).items() if c >= need)
+        if thin:
+            parts += ["## What the scenes so far have too little of", "",
+                      "Counted the same way. Prose with these filed off is further from published "
+                      "fiction than prose with too many, and it has no teller in it. Use the one a "
+                      "person telling this story aloud would use.", ""]
+            parts += ["- " + SCRUBBED[label] for label in thin]
+            parts.append("")
 
     parts += ["## The place", ""]
     where = f.get("where and when", "")
@@ -340,7 +369,14 @@ def main(argv):
               "- It opens on: %s." % short("opens on"),
               "- Said aloud here, once and plainly: %s." % ("; ".join(here) if here else "nothing new"),
               "- Held back, however natural it would be to let it out: %s." % short("holds back"),
-              "- It stops on: %s. Nothing comes after that." % short("ends on"), ""]
+              "- It stops on: %s. Nothing comes after that." % short("ends on")]
+    if number == widens:
+        what = re.sub(r"^\s*\d+\s*[,.:;-]*\s*", "", widens_line).rstrip(".")
+        parts.append("- This is the scene in which the story turns out to be larger than it looked: %s. "
+                     "Give that a few sentences in which the telling pulls back to show the size, and go "
+                     "out and come back through something the person the scene is told from can see, "
+                     "hear or remember." % (what or "see the premise"))
+    parts.append("")
 
     if out_path is None:
         out_path = Path("tmp") / "runs" / folder.resolve().name / ("scene-%02d-pack.md" % number)

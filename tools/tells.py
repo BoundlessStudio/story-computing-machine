@@ -24,9 +24,16 @@ tools/norms.json when it is there: that file holds what the same counts
 come to in published fiction, and tools/calibrate.py rebuilds it from any
 books you point it at. A count with no entry there falls back on a rule
 of thumb. For scale: a 2,000-word sample of published fiction trips one or
-two of these counts on average, and only about one sample in sixteen trips
+two of these counts on average, and fewer than one sample in fifteen trips
 five. So one or two LOOKs mean nothing, and five mean the scene is leaning
 on its habits.
+
+One count can also be too low, and is then marked LOW: adverbs ending in
+-ly. Published fiction has one about every ninety words, and fewer than one
+sample in a hundred has under two per 1,000. Prose with every one filed off
+is further from published fiction than prose with too many. The share of words spoken
+aloud is printed and never marked: in published adventure and fantasy it
+runs from almost none to four-fifths.
 
 This is a way to find the pages to reread. It is not a score, and prose
 should not be written to its numbers: a story can pass every count and
@@ -43,7 +50,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import storyfiles as sf  # noqa: E402
 
 SENT = re.compile(r"(?<=[.!?])[\"'”’)\]]*\s+")
-QUOTED = re.compile(r"[“\"]([^”\"]+)[”\"]")
 STOP = set("a an the and or but of to in on at by for with from into over under as is was were be been "
            "it he she they we i you his her their my your its that this had has have not no so then "
            "there what when who him them me us do did said".split())
@@ -136,7 +142,13 @@ for _label, _limit, _p in PATTERNS:
     DEFAULTS[_label] = ("max", _limit)
 # Counts that depend on how long the piece is are never taken from norms.json.
 FIXED = {"longest run of same-sized paragraphs", "last hundred words: words of summing-up",
-         "longest stretch without speech", "touch, smell and taste"}
+         "longest stretch without speech", "touch, smell and taste", "words spoken aloud"}
+# A count that can also be too low. Prose with every adverb filed off is
+# further from published fiction than prose stuffed with them. The figure is
+# the fewest per 1,000 words that 49 in 50 published samples reach, used when
+# norms.json does not carry one. Other counts were tried and have no floor:
+# published samples with no simile, no passive or no loose word are common.
+FLOORS = {"adverbs ending in -ly": 3.4}
 
 
 def body(path):
@@ -186,6 +198,20 @@ def limit_for(label, table):
     if default is None:
         return None, None, None
     return default[0], default[1], "rule of thumb"
+
+
+def floor_for(label, table):
+    """The fewest per 1,000 words that published fiction almost always has, or None."""
+    if label not in FLOORS:
+        return None
+    entry = (table.get("measures") or {}).get(label) or {}
+    return entry.get("low") or FLOORS[label]
+
+
+def scrubbed(row, n, table):
+    """True when a piece long enough to judge has fewer than published fiction almost ever does."""
+    low = floor_for(row["label"], table)
+    return bool(low and row.get("ok", True) and row["value"] < low and n * low / 1000.0 >= 3)
 
 
 def measure(text):
@@ -261,12 +287,12 @@ def measure(text):
         share = 100.0 * pron / len(first)
         add("sentences starting with a pronoun", share, "%3d  (%.0f%% of sentences)" % (pron, share))
 
-    spoken = sum(sf.words(q) for q in QUOTED.findall(text))
+    spoken = sum(sf.words(q) for p in pars for q in sf.speech(p))
     share = 100.0 * spoken / n
     add("words spoken aloud", share, "%3d  (%.0f%% of the words)" % (spoken, share))
     stretch = best = 0
     for p in pars:
-        if QUOTED.search(p):
+        if sf.speech(p):
             stretch = 0
         else:
             stretch += sf.words(p)
@@ -337,8 +363,12 @@ def report(path, show):
                 look = r["value"] < limit
             else:
                 look = not (limit[0] <= r["value"] <= limit[1])
-        flagged += look
-        print("  %-46s %s%s" % (r["label"], r["shown"], "  LOOK" if look else ""))
+        low = not look and scrubbed(r, n, table)
+        flagged += look or low
+        print("  %-46s %s%s" % (r["label"], r["shown"], "  LOOK" if look else ("  LOW" if low else "")))
+        if low:
+            print("      49 in 50 published samples have %.1f or more per 1,000 words. Prose scrubbed "
+                  "this clean has lost its teller" % floor_for(r["label"], table))
         if r.get("note") and (look or r["label"] == "stock phrases"):
             print("      " + r["note"])
     if show:

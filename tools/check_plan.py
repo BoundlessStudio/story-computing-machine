@@ -12,7 +12,10 @@ Besides completeness and word budgets it checks the things that can be
 counted about tension: that scenes end in failure or at a price, that the
 point of no return, the setback and the climax are each there once, in
 order and late enough, that everything planted is paid off, that the last
-scene brings in nobody new, and that the cast fits the length.
+scene brings in nobody new, and that the cast fits the length. It also
+checks what can be counted about size and weight: that the premise states
+both stakes and a scale with a figure in it, names the scene in which the
+story widens, does not risk the same thing twice, and is not mostly talk.
 
 This checks form and arithmetic only. Whether the plan is any good is the
 plan checker's and the plan reader's job.
@@ -96,7 +99,8 @@ def check_premise(folder, r):
         r.fail("premise.md has no '# Title' line")
     f = sf.fields(text)
     for name in ["take", "length", "told by", "whose story", "opens with", "closes with",
-                 "shape", "starts", "ends", "gets it", "cost", "other way", "underneath"]:
+                 "shape", "starts", "ends", "gets it", "stake for them", "stake for everyone",
+                 "scale", "widens in", "choice", "cost", "other way", "underneath"]:
         if empty(f.get(name)):
             r.fail("premise.md: '%s' is missing or empty" % name.capitalize())
     length = sf.as_int(f.get("length"))
@@ -126,7 +130,18 @@ def check_premise(folder, r):
     if won is True and shape and shape[-1] == "rise":
         r.warn("premise.md: they get what they wanted and end better off. That is the ending "
                "every story planned by a model reaches for. Make sure the Cost is real and stays")
-    return length, threads, (shape, won)
+    scale = f.get("scale") or ""
+    if not empty(scale) and not re.search(
+            r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|dozen|score|"
+            r"hundred|thousand|million|billion|half|every|all|last|first|only|whole)\b", scale, re.I):
+        r.warn("premise.md: Scale gives no number. Say how many, how long or how far: size is "
+               "felt through figures a reader can picture")
+    choice = f.get("choice") or ""
+    if not empty(choice) and not re.search(r"\bor\b", choice, re.I):
+        r.warn("premise.md: Choice names one thing. A choice is between two: say both, and what "
+               "each one costs")
+    widens = sf.as_int(f.get("widens in"))
+    return length, threads, (shape, won, widens)
 
 
 def check_world(folder, r, scene_numbers, who_by_scene):
@@ -301,6 +316,7 @@ def check_outline(folder, r, length, characters, settings, shape, won=None):
             r.warn("outline.md: nothing planted earlier is paid off in the last heavy scene or after it; "
                    "the largest moment usually turns on something the reader was shown")
     check_tension(r, numbers, budget, weights, outcomes, turns, shape, won)
+    check_talk(r, cards, turns)
     check_cast(r, numbers, who_by_scene, wants, characters)
     return set(numbers), who_by_scene
 
@@ -373,6 +389,34 @@ def check_tension(r, numbers, budget, weights, outcomes, turns, shape, won=None)
                    "Outcome is 'no, and'")
 
 
+SPEECH = re.compile(r"\b(?:say|says|said|tell|tells|told|ask|asks|asked|explain\w*|argu\w+|admit\w*|"
+                    r"confess\w*|agree\w*|answer\w*|repl(?:y|ies|ied)|talk\w*|speak\w*|spoke|"
+                    r"promis\w+|warn\w*|beg|begs|begged|demand\w*|insist\w*|persuad\w+|convinc\w+)\b",
+                    re.I)
+
+
+def check_talk(r, cards, turns):
+    """A plan in which most of what happens is people talking, and what is at risk never changes."""
+    steps, spoken, risks = 0, 0, {}
+    for n, _name, f, _body in cards:
+        mine = [l for l in (f.get("what happens") or "").splitlines() if re.match(r"\s*\d+[.)]\s+\S", l)]
+        steps += len(mine)
+        spoken += sum(1 for l in mine if SPEECH.search(l))
+        if turns.get(n) == "climax" and mine and SPEECH.search(mine[-1]):
+            r.warn("outline.md scene %d: the climax ends on something said. What settles a story is "
+                   "something done; let the last step be an act" % n)
+        risk = " ".join(sf.WORD.findall((f.get("at risk") or "").lower()))
+        if risk:
+            risks.setdefault(risk, []).append(n)
+    if steps >= 6 and spoken > 0.6 * steps:
+        r.warn("outline.md: %d of the %d steps in this plan are someone saying something. That can "
+               "be right, but danger and cost are usually shown by what is done" % (spoken, steps))
+    for risk, where in risks.items():
+        if len(where) > 1:
+            r.warn("outline.md: scenes %s have the same 'At risk'. What can be lost should grow "
+                   "from scene to scene" % ", ".join(str(n) for n in where))
+
+
 def check_cast(r, numbers, who_by_scene, wants, characters):
     """Nobody arrives at the end, and nobody is there only for the plot."""
     if not numbers:
@@ -438,7 +482,7 @@ def main(argv):
         return 2
     r = Report()
     premise = check_premise(folder, r)
-    length, threads, (shape, won) = premise if premise else (None, 1, ([], None))
+    length, threads, (shape, won, widens) = premise if premise else (None, 1, ([], None, None))
     characters = check_cards(folder / "bible" / "characters.md", "characters.md",
                              CHARACTER_FIELDS, CHARACTER_WORDS, r)
     settings = check_cards(folder / "bible" / "settings.md", "settings.md",
@@ -446,6 +490,13 @@ def main(argv):
     check_scope(r, length, threads, characters, settings)
     check_names(folder, r, characters, settings)
     scene_numbers, who_by_scene = check_outline(folder, r, length, characters, settings, shape, won)
+    if premise and scene_numbers:
+        if widens is None or widens not in scene_numbers:
+            r.fail("premise.md: 'Widens in' must begin with the number of the scene in which the "
+                   "reader learns the story is larger than it looked")
+        elif widens == min(scene_numbers):
+            r.warn("premise.md: the story widens in its first scene. The size lands harder once "
+                   "the reader has taken it for something smaller")
     check_world(folder, r, scene_numbers, who_by_scene)
     if r.fails:
         print("RESULT fail (%d to fix, %d to look at)" % (len(r.fails), len(r.warns)))

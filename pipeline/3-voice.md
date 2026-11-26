@@ -18,6 +18,10 @@ Make the three different enough that nobody could mistake one for another. Each 
 
 Make one of the three the plainest voice that could work. It is chosen more often than writers expect.
 
+Make one of the three a teller with a voice of their own, if `taste.md` says the books the user loves are told that way: someone who is telling this story to someone, has opinions about it, and now and then steps in with a dry remark. The teller never gets between the reader and what is happening, and never explains what the story means.
+
+Whichever voices you write, do not file them clean. Every scene is written to match `voice.md`, and an opening with no adverb, no loose word and no tag but "said" produces a story with none. Read "Do not scrub" in `pipeline/4-scene.md` before you write.
+
 Make one of the three take a risk with the form: who is being addressed, what order things are told in, or what kind of telling this is (a letter, a statement, an account given years later to someone who was not there). Writers of your kind almost never do, and readers who judge stories for a living notice. The risk has to be one the whole story could keep up, and the opening still has to be easy to follow.
 
 A voice is not decoration laid over the events. Choose each one because of what it lets this story do: a teller who knows more than the people in the scene, or less; one who is fond of them, or afraid of them, or tired.

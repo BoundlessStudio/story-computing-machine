@@ -4,7 +4,7 @@ This file is Jamie's standing taste: what he enjoys in a story and what he has s
 
 It is not a house style. Stories should differ from each other as much as their prompts do, and no story should imitate a book or a work named at the bottom of this page.
 
-The first part is in his own words, taken from directions he gave on earlier drafts, spelling included. The second part is a reading of the evidence, written by Claude on 2026-11-24 from his bookshelves, the prompts he chose and the reference art he supplied. Until he confirms a line of that reading it is inference: it may be right, but he has not said it. When he corrects a line, or reacts to a finished story in a way that applies beyond that story, his words go into the first part with the date.
+The first part is in his own words, taken from directions he gave on earlier drafts, spelling included. The second part says what the fiction on his bookshelves does: he has said those books are his preferences, and the reading of what they share is Claude's. The third part is a reading of all the evidence, written by Claude on 2026-11-24 from his bookshelves, the prompts he chose and the reference art he supplied. Until he confirms a line of either reading it is inference: it may be right, but he has not said it. When he corrects a line, or reacts to a finished story in a way that applies beyond that story, his words go into the first part with the date.
 
 Nothing here names a character, place or plot from a story in the collection, and nothing added later should.
 
@@ -49,6 +49,10 @@ Nothing here names a character, place or plot from a story in the collection, an
 - "reall audit and correct the dialog as that is a many issue with the original version."
 - "you can handle prose ok; but like other AIs your dialog dose not make sense." (2026-11-24, on three finished versions of one story)
 
+**On his books**
+
+- "we should also make sure the tase reflects my Book preferences; i sent you as images." (2026-11-25)
+
 **On titles**
 
 - "the name dose not work for the story"
@@ -66,6 +70,23 @@ Nothing here names a character, place or plot from a story in the collection, an
 - "the cover is too busy..."
 - "the art for needs to match the original reference images. dark, nighttime, etc"
 - "remove the GPT glint from the image."
+
+## What his books do
+
+Jamie said on 2026-11-25 that the books in his six photographs are his preferences. The list is under Evidence. What follows is Claude's reading of what the fiction on those shelves has in common, written so that a planner, a writer or a reader can act on it. He has not confirmed it line by line. A story is not asked to resemble any of these books. It is asked to do the things they do.
+
+1. **The stakes are the size of a world.** A kingdom, a hidden world, the galaxy: what can be lost is never only one person's happiness. And the world-sized danger is always carried by one small person the reader knows well. *(Tolkien, Martin, Rowling, Riordan, Lewis, Adams)*
+2. **Winning costs something that does not come back.** The quest succeeds and the one who carried it cannot go home. The war is won and the best people in it are dead. The ending is earned by a loss, and the loss is not softened. *(Tolkien, Martin, Planet Hulk)*
+3. **A world with a past.** Invented histories, maps, songs half remembered, ruins older than anyone's memory. The story happens late in a long history, and the people in it know that. *(Tolkien, Martin, Clarke, Hyrule Historia, the Dungeons & Dragons books)*
+4. **A hidden world with rules, next door to ours.** Magic has laws, prices and paperwork. The pleasure is in learning the rules and then watching them bite. *(Rowling, Riordan, Colfer, Clarke, the encyclopedias of spells and creatures)*
+5. **Plots whose answers were on the table.** The mystery is solved, or the plan comes off, with things the reader was shown early and did not weigh. *(Rowling, Colfer, Riordan)*
+6. **A teller with a voice.** Many of these books are told by someone: an amused narrator who steps in with an aside, a footnote or a dry remark, or a hero telling it in the first person with opinions. The exceptions stay close on one person at a time. None is told from a cool distance. *(The Hobbit, Narnia, Adams, Clarke, Riordan, Colfer)*
+7. **Comedy from logic.** The joke is a ridiculous thing reasoned about with a straight face, or the cosmic meeting the clerical. It lives beside real danger and does not cancel it. *(Adams, Munroe, Clarke, Colfer, Rick and Morty)*
+8. **Small, outmatched or underestimated people, who are clever.** Hobbits, schoolchildren, a twelve-year-old criminal, an Englishman in a dressing gown. They win by nerve and wits, and with friends. *(Tolkien, Rowling, Riordan, Colfer, Lewis, Adams)*
+9. **Creatures and powers with names and particulars.** A bestiary's worth, each one specific, with habits and weaknesses. When power comes it is shown at full size. *(the monster books, the Element Encyclopedias, Planet Hulk, Buffy)*
+10. **Clear, quick prose.** Nearly all of it can be read by a bright twelve-year-old and enjoyed by an adult. Nothing is hard to follow, and something happens on every page.
+
+**Not on the shelves:** quiet literary fiction, stories of ordinary life with nothing strange in them, and fiction where the style is the point. Hard science fiction and straight horror are missing too, though his prompts ask for both at times, and a prompt outranks a shelf.
 
 ## A reading of the evidence
 
@@ -88,14 +109,15 @@ Not yet confirmed by Jamie.
 
 Listed so Jamie can check the reading against it. These are evidence of taste, not models.
 
-**Bookshelves**, from six photographs taken 2026-11-24. Some spines could not be read.
+**Bookshelves**, from six photographs taken 2026-11-24 and read again on 2026-11-25. Some spines could not be read.
 
-- Fantasy and adventure: J. R. R. Tolkien (The Hobbit, The Lord of the Rings, The Silmarillion, Unfinished Tales, The Children of Húrin, Beren and Lúthien, Tales from the Perilous Realm); George R. R. Martin (A Song of Ice and Fire, A Knight of the Seven Kingdoms, The World of Ice & Fire, The Lands of Ice and Fire); Susanna Clarke (Jonathan Strange & Mr Norrell); J. K. Rowling (the Harry Potter books and their companions); C. S. Lewis (The Chronicles of Narnia); Rick Riordan (Percy Jackson and the Olympians, The Lost Hero); Eoin Colfer (Artemis Fowl).
-- Comic science fiction and science humour: Douglas Adams (the Hitchhiker's books, The Long Dark Tea-Time of the Soul); Randall Munroe (What If?, How To, Thing Explainer).
-- Lore and reference: the Element Encyclopedias of Witchcraft, Magical Creatures, 5000 Spells, Secret Societies, the Psychic World and 20,000 Dreams; a shelf of Dungeons & Dragons rulebooks and monster books; The Legend of Zelda: Hyrule Historia; Atlas Obscura; Bartlett's Familiar Quotations; The Timechart History of the World; National Geographic's Around the World in 125 Years.
-- Comics and graphic novels: Planet Hulk and other Hulk collections, Rick and Morty, One of Those Days, Star Wars, Emily the Strange, and independent titles.
-- Science and engineering: textbooks on electronics, digital systems, motor controls and programmable logic controllers; Engineering in Plain Sight; game mathematics and shader programming; machine learning; Euclid's Elements.
-- Also: Marcus Aurelius, The Art of Failure (on video games), a Stargate Atlantis companion.
+- Fantasy and adventure: J. R. R. Tolkien (The Hobbit, The Lord of the Rings, The Silmarillion, Unfinished Tales, The Children of Húrin, Beren and Lúthien, Tales from the Perilous Realm); George R. R. Martin (A Song of Ice and Fire, A Knight of the Seven Kingdoms, The World of Ice & Fire, The Lands of Ice and Fire); Susanna Clarke (Jonathan Strange & Mr Norrell); J. K. Rowling (the Harry Potter books and their companions); C. S. Lewis (The Chronicles of Narnia); Rick Riordan (the five Percy Jackson and the Olympians books, The Demigod Files, The Ultimate Guide, The Lost Hero); Eoin Colfer (several Artemis Fowl books). One more George R. R. Martin hardback lies flat with its title out of sight.
+- Comic science fiction and science humour: Douglas Adams (the Hitchhiker's books, The Long Dark Tea-Time of the Soul); Randall Munroe (What If?, How To, Thing Explainer). All six Hitchhiker's books are there, down to Mostly Harmless.
+- Lore and reference: the Element Encyclopedias of Witchcraft, Magical Creatures, 5000 Spells, Secret Societies, the Psychic World and 20,000 Dreams; a shelf of Dungeons & Dragons rulebooks and monster books; The Legend of Zelda: Hyrule Historia; Atlas Obscura; Bartlett's Familiar Quotations; The Timechart History of the World; National Geographic's Around the World in 125 Years in three volumes; The Book, a large illustrated guide to rebuilding a civilization; Picturepedia; James Trefil's Encyclopedia of Science and Technology; and what looks like The Writer's Complete Fantasy Reference.
+- Comics and graphic novels: Planet Hulk, Hulk Smash Avengers and The Incredible Hulk; Rick and Morty; Buffy the Vampire Slayer; One of Those Days; The Complete Star Wars Trilogy Scrapbook; Emily the Strange; an Artemis Fowl graphic novel; and several long runs of single issues.
+- Small-press novels, the kind bought from the author at a convention: Benoit Chartier (Red Nexus, Blue Node); Isla Winter (With This Witch and a second title); Reliance: Dark Side of the Moon; Sloth; The Lost Flame.
+- Science and engineering: textbooks on electronics, digital systems, motor controls and programmable logic controllers; Engineering in Plain Sight; game mathematics, shader programming and Patterns in Game Design; machine learning; Euclid's Elements.
+- Also: Marcus Aurelius, The Art of Failure (on video games), Rapture for the Geeks (on machines outthinking people), The Zyori Story (a memoir of e-sports), a Stargate Atlantis companion.
 
 **Works he has pointed to** while directing a story: Aquarion, Neon Genesis Evangelion, Witch Hat Atelier, Groundhog Day, Freaky Friday, the black cat in The Matrix, Professor Xavier and Cerebro.
 

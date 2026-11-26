@@ -33,13 +33,13 @@ Take every speaking turn one at a time. Stand where the person being spoken to s
 - `FOR THE READER`: it is said only so that the reader learns something both speakers already know.
 - `LECTURE`: one person explains for more than about a hundred words while the other only prompts, or explains something the pack says the reader was already told.
 
-An ordinary short answer to a plain question gets no mark. A line you understood only because the narration around it explained it gets one.
+If the dialogue counts end with a line marked NOTE, the scene's talk is clipped: most turns are a few words. That is not a fault by itself, and many well-liked stories are written so, but it is where talk that cannot be followed hides. Give every short turn in the scene the test above with extra care. An ordinary short answer to a plain question gets no mark. A line you understood only because the narration around it explained it gets one.
 
 Then retell each conversation in two or three plain sentences from what was said aloud: what each person wanted, what was said, what was different at the end. If you cannot, say what stopped you.
 
 ## 3. The facts
 
-Quote any line that contradicts a rule or fact in the pack, a line under "Established in the writing so far", a character or setting card, or an earlier scene. Quote both sides.
+Go down the list under "Established in the writing so far" and the facts in the pack one line at a time, and for each one ask whether this scene agrees with it, contradicts it or does not touch it. Do not read the scene once and trust that a contradiction would have stood out: it does not. Then check the character and setting cards and the earlier scenes the same way. Quote any line that contradicts one of them, and quote both sides.
 
 ## 4. The voice
 
@@ -51,7 +51,9 @@ Does the change on the card happen in front of the reader, moment by moment? Quo
 
 ## 6. The habits
 
-Look at the third set of counts. Its limits are set from published fiction, where a passage of this length trips one or two of them on average, so one or two lines marked LOOK mean little and five or six mean the scene is leaning on its habits. For each line marked LOOK, find the sentences it is counting and quote the ones that are real faults: a stock phrase, a feeling announced where its cause should be, a paragraph that ends by repeating itself more quietly, a comparison that adds nothing. A count over its limit is not a fault by itself, so quote only what a careful reader would stumble on. Then quote any sentence the narration uses to explain what the scene had already shown.
+Look at the third set of counts. Its limits are set from published fiction, where a passage of this length trips one or two of them on average, so one or two lines marked LOOK mean little and five or six mean the scene is leaning on its habits. For each line marked LOOK, find the sentences it is counting and quote the ones that are real faults: a stock phrase, a feeling announced where its cause should be, a paragraph that ends by repeating itself more quietly, a comparison that adds nothing. A count over its limit is not a fault by itself, so quote only what a careful reader would stumble on.
+
+A line marked LOW is the opposite fault: the scene has fewer adverbs than published fiction almost ever does. There is nothing to quote. Say in one line that the scene reads scrubbed, and name two places where the voice in `voice.md` would have used one. Then quote any sentence the narration uses to explain what the scene had already shown.
 
 If the pack lists how earlier scenes ended, set this scene's last lines beside that list. Say so if it ends the way one of them did: on the same kind of picture, the same kind of short line, the same person alone with a thought. If the last hundred words sum the scene up, quote them.
 
