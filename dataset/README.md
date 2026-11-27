@@ -8,6 +8,7 @@
 dataset/
   index.tsv            one line per prompt: open this first
   table.jsonl.gz       every story's rank, votes, timing and measures, for scripts
+  splits.tsv           which prompts are for study, for tuning and sealed (see judge/README.md)
   prompts/
     s0-040753/
       prompt.md        the prompt
@@ -47,4 +48,4 @@ It fetches the collection part (about 270 MB) into `dataset/raw/` the first time
 
 ## What Git keeps
 
-Git tracks the index, the table and the builder. It ignores `prompts/` (the story text, about 157 MB in 54,000 files) and `raw/`, so the stories are on this computer and are not committed.
+Git tracks the index, the table, the splits and the builder. It ignores `prompts/` (the story text, about 157 MB in 54,000 files) and `raw/`, so the stories are on this computer and are not committed.
