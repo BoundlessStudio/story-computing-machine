@@ -624,10 +624,132 @@ The two sets of prompts together, plain reader:
 - **Two things said after the first set did not repeat.** The chosen stories were then easier to follow (7 to 2) and closer to the prompt (14 to 6) than a single told story. Here they are neither (3 to 4, 8 to 12). Those were one set's luck and are withdrawn. What repeats is that choosing gets more wins and that its dialogue is better (12 to 9, then 17 to 8).
 - **The writer is not yet clear enough for him.** Against the plain writer its stories win 26 to 5 and are bigger, with more heart and payoff, but where the readings can tell the two apart on following along it is the plain story that is easier (1 to 6 here, 8 to 16 on the first set). Counted by his rule, 14 of the 32 wins stand. Following along is his first want and it is the one thing neither the brief nor the choosing has moved.
 
+## 27 November 2026: writing another story until one settles (`challenge`), and repairing the places readers lost the thread (`repair`)
+
+**An editor of the writer's own kind cannot find what to make clearer.** The 40 chosen stories of `p2-best` were given to an editor told to make each one easier to follow on a first read and change nothing else (`tmp/writer/briefs/pass-follow.md`, run `p2-best-clear`). It left 16 exactly as they were and changed the other 24 by one place and four words at the median (three places and 13 words at most). It was not read further. Asked to look for where a reader could lose the thread, the editor finds almost nothing; the places have to come from someone who read the story cold.
+
+**Writing another story.** A fourth and a fifth told story were written on both sets of prompts (`wants-1d`, `wants-1e`; `p2-d`, `p2-e`) and each was read against the best so far, twice, by the plain reader (`b3-0`, `p2x-d-0`, `c4-0`, `p2c4-0`). `versus.py challenge` gives the newcomer the place where it wins both readings. The rule tried: **a prompt is settled once one story has won every reading of its latest contest**, all four in a pick of three or both against a newcomer, and nothing more is written for it (`challenge --keep-settled`).
+
+| | prompts still open | settled at this step | left open |
+|---|---|---|---|
+| three stories, the pick | 80 | 37 (won all four readings) | 43 |
+| a fourth story against the pick | 43 | 23 (the pick held on 11, the fourth took the place on 12) | 20 |
+| a fifth against the best so far | 20 | 13 (held on 7, taken on 6) | 7 |
+
+So 73 prompts of 80 are settled within five stories, at 3.8 stories a prompt. How the best-so-far does against a later story that had no part in choosing it, both readings:
+
+| the story | against | won both | lost both | split |
+|---|---|---|---|---|
+| settled: won all four at three stories (37) | the fourth | 23 | 5 | 9 |
+| settled by four stories (55) | the fifth | 33 | 4 | 18 |
+| of those, settled by the fourth contest (23) | the fifth | 12 | 3 | 8 |
+| not settled: a pick with three of four or fewer (43) | the fourth | 11 | 12 | 20 |
+| not settled after four (20) | the fifth | 7 | 6 | 7 |
+
+The 55 are the 23 settled by the fourth contest and the 32 four-of-four picks the fourth did not beat twice; the other 5 lost their place under the first, simpler rule and were not the story the fifth was read against. Under that simpler rule (the newcomer always takes the place it wins twice: `best-4`, `p2-best4`) the best of four beat the fifth 22 to 6 and 22 to 5, 44 to 11 with 25 split, where the pick of three had beaten the fourth 34 to 17.
+
+- **The rule holds at every step.** A settled story beats a fresh one about eight times in nine where the readings agree (33 to 4, 23 to 5). One that is not settled is a coin toss against the next (11 to 12, 7 to 6), every time it has been tried.
+- **A story that takes the place by winning both readings is as good as one that kept it** (12 to 3 for the 23 settled at the fourth contest, of which 12 were newcomers).
+- This is still the same kind of reader agreeing with itself on new readings of a new opponent. It says the choice is steady, not that it is his.
+
+**Where a cold reader loses the thread in the stories this writer ends with** (`best-5s`, `p2-best5s`: 80 stories, 73 of them settled). The counting reader read them mixed with the plain writer's on the same prompts, unnamed (`notes-5`), and the 80 a second time (`notes-6`).
+
+| | places lost | drifted | laughs | cares | the mark |
+|---|---|---|---|---|---|
+| chosen stories, first 40 prompts | 0.42 | 0.05 | 6.67 | 5.75 | 8.45 |
+| plain stories, first 40 (`base-4`) | 0.20 | 0.15 | 5.40 | 4.58 | 8.20 |
+| chosen stories, new 40 | 0.23 | 0.07 | 6.38 | 6.12 | 8.57 |
+| plain stories, new 40 (`p2-base`) | 0.17 | 0.12 | 4.55 | 4.85 | 8.22 |
+| chosen stories, second reading (80) | 0.30 | 0.16 | 6.19 | 6.10 | 8.43 |
+
+- The chosen stories give a reader more laughs (6.5 a story against 5.0) and more to care about (5.9 against 4.7), and the reader drifts less (0.06 against 0.14). It loses the thread a little more often: one place in a third of them (26 stories of 80, then 24), against 14 of the plain 80. **In 160 readings of the chosen stories no reader lost the thread twice in one story.** In the story he sent back as confusing, readers lost it two to six times.
+- **The places are real and can be pointed to.** Of the 80 stories, both readings lost the thread in 15, one in 20, neither in 45; chance would put about 8 in both. In 11 of the 15 the two readers, who saw nothing of each other, named the same place in nearly the same words ("All six are well" after seven were found alive; a joke told "around four a.m., before the crying started" when the crying began at 3:40; fifty-four years where the story's own figures give another sum).
+- **What they are.** The commonest is a number, date, age or count that does not agree with another one in the story. Then a rule or device of the story's world that the turn depends on and the reader was not given clearly (who owes the fee, whose stopped time holds, where the circle's price goes), and a line whose speaker or meaning has to be worked out.
+
+**Repairing only those places** (`judge/repair-lost.md`, `versus.py repair`). An editor is given the story and the readers' own notes of where they lost the thread, and told to remove the cause with the smallest change and touch nothing else. 35 stories had a note. Two came back unchanged; the others were changed in one place and seven words at the median (16 places and 78 words at most). The 35 as written and the 35 repaired were then read by two fresh sets of counting readers, mixed and unnamed, never both versions to one reader (`notes-7a`, `notes-7b`).
+
+| the 35 stories | places lost a reading | readings with a place lost, of 70 | stories where a fresh reader lost the thread | where both did | laughs | cares | the mark |
+|---|---|---|---|---|---|---|---|
+| as written | 0.61 | 42 | 25 | 17 | 6.59 | 6.24 | 8.49 |
+| repaired | 0.33 | 21 | 14 | 7 | 6.49 | 6.39 | 8.51 |
+
+- **The repair halves the places lost and costs nothing else.** Laughs, cares and the mark are the same.
+- **The stories as written lose a fresh reader as often as they lost the readers who picked them out** (0.61 a reading against 0.71), so these are faults of the story and not one reader's off moment.
+- **What the repair does not reach.** Of the 14 repaired stories where a fresh reader still stopped, 6 stop at the same thing as before, and in every one it is the device the story turns on (the Divider's fee, the two stopped clocks, the circle's price, the guest-and-host logic, the two loops, a miscounted list): the paragraph was made clearer and readers still had to work it through. The other 8 are places in the story as written that the first two readers passed and a later one stopped at (in one, "fourteen years" against "eleven years", both later readers did), so two readings do not find every such place. A fault in a number is mended by an editor. A device that is hard to hold in the head is the writer's choice and wants a simpler device or the story told so it is shown working before it matters.
+
+## 27 November 2026: a checker for facts that disagree, and the repair given both lists (`check-figures.md`)
+
+Readers stop at a figure that does not agree only some of the time, so a second instrument looks for nothing else. `judge/check-figures.md` has a checker go through a story keeping a list of every checkable fact (counts, ages, dates, times, durations, names, who is where, what came first) and report each place where two lines cannot both be true. It is dealt with `versus.py alone`, which keeps it blind to which run a story is from. The 80 chosen stories as written went to two sets of checkers (`check-1a`, `check-1b`).
+
+| | clashes | stories with one |
+|---|---|---|
+| first checkers | 43 | 36 |
+| second checkers | 41 | 32 |
+| both found one in | | 27 |
+| one did | | 14 |
+| neither | | 39 |
+
+- **About half of the chosen stories disagree with themselves somewhere**, and in a third two checkers who saw nothing of each other both said so, most often about the same lines (seven rescued and then "all six are well"; phones that ring for fifty minutes from 1:50 and a knock at 2:30; four thousand minutes given as two days and twenty-two hours).
+- **Checkers and readers find different things.** Of the stories where a reader had stopped at a figure, the checkers found a clash in about two in three, sometimes a different one. They found others no reader had stopped at (a census that leaves too few of one kind, a boy of nineteen who has finished a training that runs to twenty), and they passed places readers stopped at that turn out not to be clashes at all (thirteen and forty-one do make fifty-four; the reader stopped to add them). Both lists are wanted.
+
+**The repair with both lists.** `versus.py repair` now takes checkers' runs as well as readers' (`--notes notes-5 notes-6 notes-7a notes-7b check-1a check-1b`) and gives the editor two lists; `repair-lost.md` tells it to make the two places of a clash agree by the smaller change, and to check the note against the story first. 55 of the 80 stories had a note. One came back unchanged; the rest were changed in two places and eight words at the median (22 places and 94 words at most). The 80 as repaired (`best-5s-fixed2`, `p2-best5s-fixed2`) then went to fresh checkers (`check-2`).
+
+| the 80 chosen stories | clashes | stories with one |
+|---|---|---|
+| as written (two sets of checkers) | 43, 41 | 36, 32 |
+| repaired (fresh checkers) | 6 | 6 |
+
+Of the 41 stories a checker had flagged, 5 still have a clash, most of them a different one from before; of the 39 that had been clean, one has a clash now. The repair removes about six clashes in seven and does not put new ones in.
+
+**The follow step of the writer is therefore: two counting readers and two checkers read the chosen story, one editor mends what they listed.** What it has been shown to do: places where a fresh reader loses the thread, 0.61 a reading to 0.33 (readers' notes only); places where the story disagrees with itself, 42 to 6 (both lists); laughs, cares and the mark unchanged. What has not been measured yet is the counting readers on the stories repaired from both lists, and the whole of it on prompts none of it has seen; both are in the run on the third set (`p3-*`).
+
+## 27 November 2026: a reader from another family (Codex), and the repair read twice
+
+He signed the Codex CLI in at 13:17 UTC. `judge/codex.py` gave it the plain reader's instructions (`judge-0.md`) and the same dealt pairs, each hand-off as one message, in an empty folder.
+
+**On the people's contests (`tune-1`, 152).**
+
+| reader | right | said `sure` | chose the story it read first |
+|---|---|---|---|
+| opus | 123 (81%) | 32 of 34 | 93 |
+| the writer model | 126 (83%) | 47 of 47 | 88 |
+| Codex | 119 (78%) | 64 of 69 | 81 |
+
+- It is no better, and it mostly misses the same contests: of the 16 that all five Claude readings get wrong it gets 12 wrong, and of the 102 they all get right it gets 98. So the ceiling near four in five is not one family's blind spot; those 16 are contests where the votes went against any careful reader.
+- It agrees with opus on 128 of 152, less often than opus agrees with itself (140) or with the writer model (137). Where the two agree they are right 85 times in a hundred, the same as any two readers who agree; where they differ opus is right 14 times and Codex 10. A majority of opus, the writer model and Codex is right 124 times, no better than the best of them alone. **Adding it to a panel does not improve the judge.**
+- It says `sure` twice as often as opus and is right as often when it does (64 of 69), and it leans less to the story it read first.
+
+**On ours against the people's (`base-3`, the 24 top stories).** Codex chose ours 23 times in 24 retold and 22 in 24 as written; opus 24 and 22. A model from another maker also puts a model's stories above the people's best, so that is not our own model flattering itself. It is still two models; only a person reading settles it.
+
+**On two of ours, both orders, set beside opus's readings of the same pairs.**
+
+| | opus | Codex |
+|---|---|---|
+| told single story against plain (`want-4p`) | 19 to 12, split 9 | **8 to 17**, split 15 |
+| told and chosen against plain (`p2x-base-0`) | 26 to 5, split 9 | 21 to 13, split 6 |
+| the best of four against a fifth (`c4-0`) | 22 to 6, split 12 | 28 to 5, split 7 |
+| the same on the second set (`p2c4-0`) | 22 to 5, split 13 | 19 to 10, split 11 |
+
+Where both readers settled on a story they settled on the same one 81 times and on different ones 17.
+
+- **The choosing is confirmed from outside.** The story opus's readings picked beat a fresh one 47 to 15 by Codex (44 to 11 by opus). The picking is not opus agreeing with itself.
+- **The brief is not.** By Codex the plain writer beat the told one 17 to 8 on the first set, where opus had the told one ahead 19 to 12 (and 44 to 22 over two comparisons). Told and chosen together still beat plain by Codex, 21 to 13, but by less than opus's 26 to 5. So what an outside reader credits is mostly the choosing. Whether telling the writer his seven wants makes a better story, or only one this family of reader likes better, is now an open question, and it is his reading that answers it.
+
+**The repair, read twice.** The 55 stories repaired from both lists and the same 55 as written went to two more sets of counting readers (`notes-8`, `notes-9`), never both versions to one reader.
+
+| 55 stories, two readings each | places lost | readings with a place lost, of 110 | laughs | cares | the mark |
+|---|---|---|---|---|---|
+| as written | 0.41 | 44 | 6.73 | 6.39 | 8.55 |
+| repaired from both lists | 0.25 | 28 | 6.62 | 6.16 | 8.46 |
+
+Story by story the repaired version loses the reader less (0.15 fewer places, standard error 0.06; fewer in 20 stories, more in 8). Laughs, cares and the mark do not move beyond chance (cares down 0.23 with a standard error of 0.17, and level in the second reading; the mark down 0.08, standard error 0.07). All of the gain is in the 35 stories a reader had noted (0.51 to 0.31 in the first reading); in the 20 with only a checker's note readers lose the thread as often after as before (0.20), because those clashes are ones readers do not stop at.
+
+**The third set** (`p082` to `p121`) is written: `p3-a`, `p3-b`, `p3-c` (told) and `p3-base` (plain), 40 stories each. `sel3-ab` is read (14 to 13, split 13). Nothing further was run on it: he asked for a commit and a summary at 13:27 UTC with the week's allowance nearly used.
+
 ## Next
 
-1. **A Codex reader** (he asked for it: "use my Codex subscription via CLI to compare some judges too"). `judge/codex.py` runs any dealt hand-offs through `codex exec`, with the instructions and stories in the message and the reader started in an empty folder. The CLI (0.172.0) is installed in the cloud workspace under `~/.npm-global`; it needs him to approve a device-code sign-in (`codex login --device-auth`, the code lasts 15 minutes), which only he can do. The first code, sent at 05:13 UTC on 27 November, ran out unused; he has been told to say "codex" for a fresh one. Then, in this order: (a) `batch tune-1 --judge judge/judge-0.md --per 10 --name judge-0-codex --model codex`, `python3 judge/codex.py tune-1 judge-0-codex`, score, and set its rate against opus's 123 of 152; (b) whether it gets any of the pairs every Claude reading misses; (c) what its agreement with opus is worth; (d) whether it also chooses our stories over the people's, the first check on that from outside the model that wrote them: `python3 judge/codex.py --files tmp/writer/base-3/handoffs/rpair-*.txt tmp/writer/base-3/handoffs/ppair-*.txt`, then `python3 judge/versus.py score base-3 --answers answers-codex`; (e) whether it prefers the same one of two of ours: the same with `tmp/writer/own-8/handoffs/between-*.txt` and `between-score own-8 --answers answers-codex`.
+1. **The Codex reader** is signed in and run (entry above). What is left for it: read the remaining comparisons of ours with it as well (`python3 judge/codex.py --files tmp/writer/<between-run>/handoffs/between-*.txt`, then `between-score <run> --answers answers-codex`), first of all told against plain on the second and third sets (`p2x-db-0`, and `p3-a` against `p3-base` once dealt), because the one place it and opus disagree is whether the brief helps. The sign-in is in the cloud workspace and may not outlast it; `codex login status` says.
 2. **His own reading.** Three of the plain run's stories that the judge marked 9 (prompts `p028`, `p034`, `p023` of `base-2`) were sent to him on 27 November. What he says about them, with his one verdict on `what-the-town-owed-her`, is the only evidence there is on whether the judge's taste among our stories is his.
 3. **Fresh contests.** Part 1 of the collection has been used once (`fresh-1`, built in `/home/claude/lab/wp/fresh-1`, read with `JUDGE_DATA` set to that folder). Parts 2, 3 and 4 in `/home/claude/lab/wp/raw/` are unopened. A further change to the judge that beats what it replaces on `tune-1` and `study-2` is tested on one of them, pass mark set first, run once.
 4. **The planted faults** are done: seven, one for each of his questions, each caught beside the whole story 39 or 40 times in 40 and each losing to a different story (table in the entry on payoff and the prompt).
-5. **The writer.** The instrument is `versus.py between --judge judge/judge-8.md` on the same prompts, read twice in opposite orders, counted where both readings agree and neither found the chosen story the harder to follow, with his seven questions counted one by one. Two plain runs differ by 11 to 17 or 18 on 40 prompts and a second reading does not change that, so set any lead against that and use 80 prompts or more. Where a change is a revision of the same story, set the story against its revision: there the judge is right every time on a planted fault. `versus.py prompts --brief <file>` adds a paragraph to what the plain writer is told. `wants-1` (his seven wants in one paragraph) beats the plain writer 44 to 22 by the plain reader and 57 to 13 by the seven questions, and is bigger, with more heart and payoff, but no easier to follow and no closer to the prompt. Every variant from here is read by both judges: the plain reader's count is the verdict, the seven answers say what changed. Putting following along first in the brief (`wants-2`) did not help: 22 to 34 by the plain reader against the `wants-1` brief, level by wins that stand. `wants-1` is the brief to beat, and two runs of it (`wants-1`, `wants-1b`) exist on the same 40 prompts. Three stories to a prompt with the plain reader choosing (`versus.py pick`) works: the picked story beats a single one 20 to 8 by new readers, and 15 to 2 where the choice was unanimous. **The writer as it stands: the `wants-1` brief, three stories to a prompt, each pair read twice by the plain reader, the story that wins all four of its readings; where none does, another story is written and read against the best so far.** On 40 unseen prompts it beat the plain writer 26 to 5 and a single told story 14 to 9 (plain reader), and it is not easier to follow than the plain writer (1 to 6). Next: (a) following along, his first want: an editor makes each chosen story easier to follow on a first read and changes nothing else, and the result is set against the story it came from (the comparison this judge is surest on) and against the plain writer; (b) the write-another step, to see how many stories it takes to get a unanimous one and whether those beat the three-of-four ones; (c) a second pass that repairs only the places the counting reader lost the thread (few stories have any: 0.20 a story), set against the story it came from. Opus is the writer until the writer model's quota returns on 2 December.
+5. **The writer.** The instrument is `versus.py between --judge judge/judge-8.md` on the same prompts, read twice in opposite orders, counted where both readings agree and neither found the chosen story the harder to follow, with his seven questions counted one by one. Two plain runs differ by 11 to 17 or 18 on 40 prompts and a second reading does not change that, so set any lead against that and use 80 prompts or more. Where a change is a revision of the same story, set the story against its revision: there the judge is right every time on a planted fault. `versus.py prompts --brief <file>` adds a paragraph to what the plain writer is told. `wants-1` (his seven wants in one paragraph) beats the plain writer 44 to 22 by the plain reader and 57 to 13 by the seven questions, and is bigger, with more heart and payoff, but no easier to follow and no closer to the prompt. Every variant from here is read by both judges: the plain reader's count is the verdict, the seven answers say what changed. Putting following along first in the brief (`wants-2`) did not help: 22 to 34 by the plain reader against the `wants-1` brief, level by wins that stand. `wants-1` is the brief to beat, and two runs of it (`wants-1`, `wants-1b`) exist on the same 40 prompts. Three stories to a prompt with the plain reader choosing (`versus.py pick`) works: the picked story beats a single one 20 to 8 by new readers, and 15 to 2 where the choice was unanimous. **The writer as it stands: the `wants-1` brief, three stories to a prompt, each pair read twice by the plain reader, the story that wins all four of its readings; where none does, another story is written and read against the best so far.** On 40 unseen prompts it beat the plain writer 26 to 5 and a single told story 14 to 9 (plain reader), and it is not easier to follow than the plain writer (1 to 6). The write-another step is tested: a story is settled once it has won every reading of its latest contest, 73 prompts of 80 settle within five stories (3.8 a prompt), and a settled story beats a fresh one 33 to 4. Following along now has its own step: two counting readers read each chosen story cold, and an editor repairs only the places they lost the thread (`versus.py repair`), which halves those places and changes nothing else. **The writer as tested, in order: the `wants-1` brief; three stories; the plain reader choosing, each pair read twice; another story while none has won every reading of its latest contest, to five; two counting readers and two checkers; the repair.** Next: (a) a second round of reading and repair on the repaired stories, to see how far it goes, and a writer's pass (not an editor's) for the stories whose own device is what readers cannot hold; (b) the whole of it run once, as one procedure, on 40 prompts it has not seen (`prompts --skip 80`), against the plain writer, by both judges and the counting reader; (c) done: a checker for facts that disagree, its list given to the same editor (42 clashes to 6); (d) the same brief with that fault named in it, to see whether the writer can avoid at the start what the repair mends at the end. The third set is written (`p3-a`, `p3-b`, `p3-c`, `p3-base` on contests `p082` to `p121`) and `sel3-ab` is read. To finish it: `between sel3-ac p3-a p3-c` and `sel3-bc p3-b p3-c` with `judge-0.md`, `pick p3-best sel3-ab sel3-ac sel3-bc`, a fourth and fifth run with `challenge --keep-settled`, two counting readers and two checkers, `repair`, then the result against `p3-base` by `judge-0`, `judge-8`, the counting reader and Codex. Before spending that, settle the question Codex raised: (e) told against plain by Codex on a second set. If the brief does not hold up from outside, the writer to test is plain stories with the choosing and the repair, which is cheaper and keeps the plain writer's ease of following. Opus is the writer until the writer model's quota returns on 2 December.

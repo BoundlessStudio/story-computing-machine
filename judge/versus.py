@@ -9,7 +9,9 @@
     python3 judge/versus.py between-score <name>
     python3 judge/versus.py edit    <run> --with judge/fault-nojokes.md --name nojokes [--per 4]
     python3 judge/versus.py pick    <new-run> <between-run> [<between-run> ...]
-    python3 judge/versus.py alone   <name> <run> [<run> ...] --judge judge/reader-notes.md [--per 10]
+    python3 judge/versus.py challenge <new-run> <between-run> [--keep-settled] [--champion <run>]
+    python3 judge/versus.py alone   <name> <run> [<run> ...] --judge judge/reader-notes.md [--per 10] [--edited-of <run>]
+    python3 judge/versus.py repair  <run> --notes <alone-run> [<alone-run> ...] --with judge/repair-lost.md --name fixed [--per 4]
     python3 judge/versus.py alone-score <name>
 
 `prompts` takes the first --n contests of a run already drawn by
@@ -67,10 +69,31 @@ among several stories written to one prompt. Whether the choosing helped
 is then a question for new readers: set the picked run against a run
 that took no part in the choosing.
 
+`challenge` is the step after `pick`: a between-run sets the story picked
+so far (run a) against one more story written to the same prompt (run b),
+and the new run keeps the picked story unless the new one won both
+readings. A prompt is settled once one story has won every reading of
+its latest contest (all four in a pick of three, or both against a
+newcomer, whichever side won them); with --keep-settled a story that was
+already settled keeps its place whatever this contest says, which is the
+rule for the writer: stop writing for a prompt once it has settled.
+--champion names the run whose settled stories are kept when it is not
+the between-run's own run a.
+
 `alone` has the stories of one or more of our runs read one at a time,
 mixed together under names that do not say which run a story is from,
 and never two stories on one prompt to the same reader. `alone-score`
 gives each run's average for every number the reader was asked for.
+--edited-of <run>[,<run>] keeps only the prompts those runs' editors
+were given, so a repaired story and the story as written can be read by
+fresh readers.
+
+`repair` writes hand-offs for an editor (judge/repair-lost.md) to mend
+only the places where the counting reader lost the thread and the places
+where a checker (judge/check-figures.md) found the story disagreeing with
+itself: each story is given with those notes, taken from the named
+alone-runs. Stories with no note are copied as they are, so the new run
+<run>-<name> is whole.
 Everything lives under tmp/writer/<run>/; the key is tmp/writer-held/<run>.json.
 """
 import json
@@ -461,6 +484,53 @@ def pick(argv):
     return 0
 
 
+def challenge(argv):
+    """Make a run from a between-run of champion (a) against challenger (b): b's story where it won both readings.
+
+    A prompt is settled once one story has won every reading of its latest contest: all four in a pick of three,
+    or both against a newcomer, whichever side won them. With --keep-settled a champion that was already settled
+    keeps its place whatever this contest says, which is the writer's rule: stop writing once a story has settled.
+    """
+    new, name = argv[2], argv[3]
+    work, held = paths(new)
+    if held.is_file():
+        sys.exit("%s already exists. Use another name." % new)
+    info, got = between_read(name)
+    # --champion <run>: the run whose settled stories are kept, where it is not the between-run's own champion.
+    # Its story must be the champion's own on every prompt this contest is allowed to decide.
+    champ = C.arg(argv, "--champion", info["a"])
+    before = json.loads(paths(champ)[1].read_text(encoding="utf-8"))
+    was = before.get("settled") or {p: w[before["chosen"][p]] == 4 for p, w in before.get("wins", {}).items()}
+    keep = "--keep-settled" in argv
+    (work / "stories").mkdir(parents=True, exist_ok=True)
+    chosen, record, settled = {}, {}, {}
+    for pair, v in sorted(got.items()):
+        p = info["pairs"][pair]["prompt"]
+        b_wins = sum(r[0] == "b" for r in v)
+        record[p] = {"challenger won": b_wins, "of": 2}
+        if keep and was.get(p):
+            chosen[p], settled[p] = champ, True
+            record[p]["kept as settled"] = True
+        else:
+            if champ != info["a"] and ((paths(champ)[0] / "stories" / (p + ".md")).read_bytes()
+                                       != (paths(info["a"])[0] / "stories" / (p + ".md")).read_bytes()):
+                sys.exit("%s: the story of %s is not the one %s was read with." % (p, champ, name))
+            chosen[p] = info["b"] if b_wins == 2 else champ
+            settled[p] = b_wins != 1
+        (work / "stories" / (p + ".md")).write_text(
+            (paths(chosen[p])[0] / "stories" / (p + ".md")).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
+    held.write_text(json.dumps({"run": new, "from": info["from"], "pairs": sorted(chosen), "challenge": name,
+                                "champion": champ, "challenger": info["b"], "chosen": chosen, "record": record,
+                                "settled": settled}, indent=1) + "\n", encoding="utf-8")
+    took = sum(r == info["b"] for r in chosen.values())
+    print("CHALLENGE %s: %d stories as run %s; the challenger %s took %d places from %s, lost both readings on %d, split on %d"
+          % (name, len(chosen), new, info["b"], took, champ,
+             sum(r["challenger won"] == 0 for r in record.values()), sum(r["challenger won"] == 1 for r in record.values())))
+    print("  settled: %d of %d%s" % (sum(settled.values()), len(settled),
+                                    "; %d were settled before and kept" % sum("kept as settled" in r for r in record.values()) if keep else ""))
+    return 0
+
+
 def edit(argv):
     run, how, kind, per = argv[2], C.arg(argv, "--with"), C.arg(argv, "--name"), int(C.arg(argv, "--per", 4))
     if not how or not (ROOT / how).is_file() or not kind:
@@ -508,7 +578,11 @@ def edit(argv):
 
 def alone(argv):
     name = argv[2]
-    runs = [a for a in argv[3:] if not a.startswith("--") and a not in (C.arg(argv, "--judge"), C.arg(argv, "--per"))]
+    runs = [a for a in argv[3:] if not a.startswith("--") and a not in (C.arg(argv, "--judge"), C.arg(argv, "--per"), C.arg(argv, "--edited-of"))]
+    only = None                     # --edited-of <run>[,<run>]: only the prompts those runs' editors were given
+    for r in C.arg(argv, "--edited-of", "").split(","):
+        if r:
+            only = (only or set()) | set(json.loads(paths(r)[1].read_text(encoding="utf-8"))["edited"])
     judge, per = C.arg(argv, "--judge"), int(C.arg(argv, "--per", 10))
     if not runs or not judge or not (ROOT / judge).is_file():
         sys.exit("Name the runs, and the reader's instructions with --judge <file>.")
@@ -523,6 +597,8 @@ def alone(argv):
         key = C.read_key(info["from"])
         for p in info["pairs"]:
             f = paths(run)[0] / "stories" / (p + ".md")
+            if only is not None and p not in only:
+                continue
             if f.is_file() and f.read_text(encoding="utf-8").strip():
                 found.append((run, p, info["from"], rows[key["pairs"][p]["prompt id"]]["prompt"], f))
     rng.shuffle(found)
@@ -574,6 +650,102 @@ def alone_read(name):
                 got[k] = {"yes": 1.0, "somewhat": 0.5, "no": 0.0}.get(v, None) if v in ("yes", "somewhat", "no") else float(v)
             out[m.group(1)] = got
     return info, out
+
+
+def alone_places(name, count="lost"):
+    """{(run, prompt): [the reader's own line for each place it counted under `count`]}, from the reports of an alone-run."""
+    work, held = paths(name)
+    info = json.loads(held.read_text(encoding="utf-8"))
+    _, totals = alone_read(name)
+    found = {s: [] for s in info["stories"]}
+    for path in sorted((work / ANSWERS).glob("alone-[0-9]*.md")):
+        now = None
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if re.match(r"\s*`?ONE ", line):
+                continue
+            head = re.search(r"\b(s\d{3})\b", line)
+            if head and head.group(1) in found and re.match(r"\s*(#|\*\*|Story\s+s\d|s\d)", line):
+                now = head.group(1)
+            m = re.match(r"\s*[-*]?\s*\**%s\**\s*[:\u2014-]\s*(.+)" % count, line, re.I)
+            if now and m:
+                found[now].append(m.group(1).strip())
+    out, off = {}, 0
+    for s, lines in found.items():
+        v = info["stories"][s]
+        off += s in totals and int(totals[s].get(count, 0)) != len(lines)
+        out[(v["run"], v["prompt"].split()[-1])] = lines
+    if off:
+        print("  note: in %s, %d stories have a total for '%s' that is not the number of places listed" % (name, off, count))
+    return out
+
+
+def repair(argv):
+    """Hand-offs for an editor to repair only the places readers lost the thread, as listed by alone-runs."""
+    run, how, kind, per = argv[2], C.arg(argv, "--with"), C.arg(argv, "--name"), int(C.arg(argv, "--per", 4))
+    notes = []
+    for a in argv[argv.index("--notes") + 1:] if "--notes" in argv else []:
+        if a.startswith("--"):
+            break
+        notes.append(a)
+    if not how or not (ROOT / how).is_file() or not kind or not notes:
+        sys.exit("Name the editor's instructions with --with <file>, the copy with --name <word> and the readings with --notes <alone-run> ...")
+    work, held = paths(run)
+    info = json.loads(held.read_text(encoding="utf-8"))
+    new_work, new_held = paths("%s-%s" % (run, kind))
+    if new_held.is_file():
+        sys.exit("%s-%s already exists. Use another name." % (run, kind))
+    key = C.read_key(info["from"])
+    rows = {r["id"]: r for r in C.table()}
+    places, clashes = {}, {}
+    for n in notes:
+        kinds = json.loads(paths(n)[1].read_text(encoding="utf-8"))["judge"]
+        into, count = (clashes, "clash") if "check" in kinds else (places, "lost")
+        for (r, p), lines in alone_places(n, count).items():
+            if r == run:
+                into.setdefault(p, []).extend(lines)
+    for sub in ("edit-in", "handoffs"):
+        (work / sub).mkdir(exist_ok=True)
+    (new_work / "stories").mkdir(parents=True, exist_ok=True)
+    edited = []
+    for p in info["pairs"]:
+        text = (work / "stories" / (p + ".md")).read_text(encoding="utf-8")
+        if not places.get(p) and not clashes.get(p):
+            (new_work / "stories" / (p + ".md")).write_text(text, encoding="utf-8", newline="\n")
+            continue
+        lists = ""
+        if places.get(p):
+            lists += ("Where readers lost the thread (this list is not part of the story):\n\n%s\n\n"
+                      % "\n".join("- " + x for x in places[p]))
+        if clashes.get(p):
+            lists += ("Where checkers found the story disagreeing with itself (this list is not part of the story):\n\n%s\n\n"
+                      % "\n".join("- " + x for x in clashes[p]))
+        (work / "edit-in" / (p + ".md")).write_text(
+            "The prompt this story was written to:\n\n> [WP] %s\n\nThe story:\n\n%s\n\n%s"
+            % (rows[key["pairs"][p]["prompt id"]]["prompt"], text.strip(), lists), encoding="utf-8", newline="\n")
+        edited.append(p)
+    hands = [edited[i:i + per] for i in range(0, len(edited), per)]
+    for i, hand in enumerate(hands, 1):
+        lines = ["You have been started by the Agent of the story-computing-machine repository at %s." % ROOT,
+                 "",
+                 "Read %s first and follow it exactly. It is your whole job. You are given %d stories. Each is a "
+                 "separate piece of work: finish one before you open the next." % (ROOT / how, len(hand)),
+                 "",
+                 "For each story, the file to read and the file to write:"]
+        lines += ["- read %s, write %s" % (work / "edit-in" / (n + ".md"), new_work / "stories" / (n + ".md")) for n in hand]
+        lines += ["",
+                  "Write to each output file the story's text and nothing else: no prompt, no heading, no note, no list.",
+                  "Reply to me with the single word DONE and nothing else. Open nothing else. Use no skills and "
+                  "start no agents."]
+        (work / "handoffs" / ("%s-%02d.txt" % (kind, i))).write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    new_held.write_text(json.dumps({"run": "%s-%s" % (run, kind), "from": info["from"], "pairs": info["pairs"],
+                                    "edited from": run, "with": how, "notes": notes, "edited": edited,
+                                    "places": {p: places.get(p, []) for p in edited},
+                                    "clashes": {p: clashes.get(p, []) for p in edited}}, indent=1) + "\n", encoding="utf-8")
+    print("WROTE %d hand-offs for the %d stories of %d with a note (a reader lost the thread in %d, a checker found a clash in %d): "
+          "%s/handoffs/%s-NN.txt; the run is %s-%s"
+          % (len(hands), len(edited), len(info["pairs"]), sum(bool(places.get(p)) for p in edited),
+             sum(bool(clashes.get(p)) for p in edited), work.relative_to(ROOT), kind, run, kind))
+    return 0
 
 
 def alone_score(argv):
@@ -716,7 +888,8 @@ def score(argv):
 
 if __name__ == "__main__":
     commands = {"prompts": prompts, "retell": retell, "deal": deal, "score": score, "between": between,
-                "between-score": between_score, "edit": edit, "pick": pick, "alone": alone, "alone-score": alone_score}
+                "between-score": between_score, "edit": edit, "pick": pick, "challenge": challenge, "alone": alone, "alone-score": alone_score,
+                "repair": repair}
     if len(sys.argv) < 3 or sys.argv[1] not in commands:
         print(__doc__)
         sys.exit(2)
