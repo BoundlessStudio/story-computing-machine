@@ -7,6 +7,7 @@
     python3 judge/contests.py batch <run> --judge judge/judge-0.md [--per 6] [--name <label>] [--flip] [--model opus] [--anchors 3] [--examples study-1:3]
     python3 judge/contests.py score <run>
     python3 judge/contests.py panel <run> <label> <label> [<label> ...]
+    python3 judge/contests.py three <run> [--name judge-7]
     python3 judge/contests.py weigh <run> <label> [--to <run> <label>]... [--l2 1] [--save judge/weights.json]
     python3 judge/contests.py misses <run> <label> [<label> ...]
     python3 judge/contests.py subset <new run> <run> --missed-by <label>,<label> [--or-split] [--votes]
@@ -105,6 +106,7 @@ is what a judge is pointed into, and tmp/judge-held/<run>/key.json, which
 says which story won and which no judge is ever given.
 """
 import gzip
+import os
 import hashlib
 import json
 import math
@@ -114,7 +116,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "dataset"
+DATA = Path(os.environ["JUDGE_DATA"]) if os.environ.get("JUDGE_DATA") else ROOT / "dataset"   # another build of the dataset, for a fresh test
 MARGIN, FLOOR, LEVEL = 2, 20, 0.25
 SPLITS = (("study", 70), ("tuning", 15), ("sealed", 15))
 
@@ -165,8 +167,11 @@ def clean(s):
     return not (s["plug"] or s["edit"] or s["stops by talking to the room"])
 
 
-def contests(rows):
-    """Every fair contest in the dataset: (prompt id, winner's rank, loser's rank, facts)."""
+def contests(rows, any_order=False):
+    """Every fair contest in the dataset: (prompt id, winner's rank, loser's rank, facts).
+
+    any_order drops the rule that the winner was posted after the loser. Such a pair is no test of a judge (the
+    earlier story had the readers first); it is only for setting a story of ours beside a prompt's top story."""
     out = []
     for r in rows:
         for a in r["stories"]:
@@ -175,11 +180,12 @@ def contests(rows):
             for b in r["stories"]:
                 if b["rank"] <= a["rank"] or not clean(b) or b["score"] * MARGIN > a["score"]:
                     continue
-                if not a["minutes after first"] > b["minutes after first"]:
+                if not any_order and not a["minutes after first"] > b["minutes after first"]:
                     continue
                 out.append({"prompt id": r["id"], "winner": a["rank"], "loser": b["rank"],
                             "votes": [a["score"], b["score"]],
                             "times": round(a["score"] / max(1, b["score"]), 1),
+                            "words": [a["words"], b["words"]],
                             "level": abs(a["words"] - b["words"]) <= LEVEL * max(a["words"], b["words"])})
     return out
 
@@ -286,14 +292,27 @@ def treat(argv):
     out.mkdir(parents=True, exist_ok=True)
     (work / "handoffs").mkdir(exist_ok=True)
     names = []
+    of, who = arg(argv, "--of"), arg(argv, "--who", "both")     # --of: treat the copies an earlier treatment made
+    if of:
+        src = work / "stories" / of
+        src.mkdir(exist_ok=True)
     for p, d in sorted(key["pairs"].items()):
         if d.get("void"):
             continue
         for side in ("one", "two"):
-            rank = d["winner"] if side == d["readers_chose"] else d["loser"]
+            won = side == d["readers_chose"]
+            if who != "both" and (who == "winner") != won:
+                continue
             name = "%s-%s" % (p, side)
+            if of:
+                f = work / "treated" / of / (name + ".md")
+                if not f.is_file() or not f.read_text(encoding="utf-8").strip():
+                    continue
+                body = f.read_text(encoding="utf-8").strip()
+            else:
+                body = story(d["prompt id"], d["winner"] if won else d["loser"])
             (src / (name + ".md")).write_text("The prompt this story was written to:\n\n> [WP] %s\n\nThe story:\n\n%s\n"
-                                              % (rows[d["prompt id"]]["prompt"], story(d["prompt id"], rank)),
+                                              % (rows[d["prompt id"]]["prompt"], body),
                                               encoding="utf-8", newline="\n")
             names.append(name)
     random.Random("%s %s" % (run, kind)).shuffle(names)
@@ -353,6 +372,25 @@ def solo(argv):
             (src / (name + ".md")).write_text("The prompt this story was written to:\n\n> [WP] %s\n\nThe story:\n\n%s\n"
                                               % (rows[d["prompt id"]]["prompt"], text), encoding="utf-8", newline="\n")
             names.append(name)
+    refs = None
+    if arg(argv, "--refs"):                      # --refs study-2:p081-two=2,p028-two=5,p019-one=8
+        ref_run, picks = arg(argv, "--refs").split(":")
+        ref_key = read_key(ref_run)
+        if ref_key["split"] != "study":
+            sys.exit("--refs takes stories from a study run.")
+        body = ["# Three stories that have already been marked", ""]
+        for pick in picks.split(","):
+            name, mark = pick.split("=")
+            q, side = name.split("-")
+            d = ref_key["pairs"][q]
+            rank = d["winner"] if side == d["readers_chose"] else d["loser"]
+            row = rows[d["prompt id"]]
+            votes = [x["score"] for x in row["stories"] if x["rank"] == rank][0]
+            body += ["## A story marked %s out of ten (it got %d vote%s)" % (mark, votes, "" if votes == 1 else "s"), "",
+                     "The prompt it was written to:", "", "> [WP] %s" % row["prompt"], "", "The story:", "",
+                     story(d["prompt id"], rank), ""]
+        refs = work / ("references-%s.md" % label)
+        refs.write_text("\n".join(body), encoding="utf-8", newline="\n")
     rng = random.Random("%s %s" % (run, label))
     rng.shuffle(names)
     n_hands = -(-len(names) // per)
@@ -372,6 +410,9 @@ def solo(argv):
                  "",
                  "Your files, to be read in this order:",
                  "- the file above"]
+        if refs:
+            lines += ["- %s, the three stories already marked. You write nothing about them." % refs,
+                      "- then your stories:"]
         lines += ["- %s" % (src / (n + ".md")) for n in hand]
         lines += ["",
                   "Write your report to %s. End the report with one line for each story, and nothing after them, "
@@ -497,9 +538,13 @@ def draw(argv):
     rows = {r["id"]: r for r in table()}
     rng = random.Random("%s %s %d" % (run, split, seed))
     per_prompt = {}
-    for c in contests(rows.values()):
+    for c in contests(rows.values(), any_order="--any-order" in argv):
         if "--level" in argv and not c["level"]:
             continue
+        if arg(argv, "--uneven") and max(c["words"]) < float(arg(argv, "--uneven")) * max(1, min(c["words"])):
+            continue                            # --uneven 2: only contests where one story is at least twice the other's size
+        if arg(argv, "--top") and (c["winner"] != 1 or c["votes"][0] < int(arg(argv, "--top"))):
+            continue                            # --top 500: only contests won by the prompt's top story, with that many votes
         if split_of(c["prompt id"]) == split:
             per_prompt.setdefault(c["prompt id"], []).append(c)
     used = set()
@@ -858,9 +903,57 @@ def misses(argv):
     return 0
 
 
+QUESTIONS = (("follow", "easier to follow"), ("heart", "more heart"), ("laugh", "more laughs"),
+             ("talk", "talk that makes sense"), ("size", "the bigger story"), ("payoff", "the bigger payoff"),
+             ("prompt", "more of the prompt"))
+
+
+def three(argv):
+    """How a judge that names which story was easier to follow, had more heart and more laughs (judge-7.md) did."""
+    run, label = argv[2], arg(argv, "--name", "judge-7")
+    work, _ = folders(run)
+    key = read_key(run)
+    choice, said = {}, {}
+    for path in sorted((work / "answers").glob(label + "-[0-9]*.md")):
+        text = path.read_text(encoding="utf-8")
+        for m in re.finditer(r"^PAIR (p\d+) (one|two)(?:[ \t]+(sure|fairly|toss))?[ \t]*$", text, re.M):
+            choice[m.group(1)] = (m.group(2), m.group(3))
+        for m in re.finditer(r"^CMP (p\d+)[ \t]+(.+?)[ \t]*$", text, re.M):
+            said[m.group(1)] = dict(re.findall(r"([a-z]+)=(one|two|same)\b", m.group(2)))
+    pairs = [p for p in choice if p in said and not key["pairs"][p].get("void")]
+    if not pairs:
+        sys.exit("%s has no answers from %s with CMP lines." % (run, label))
+    readers = lambda p: key["pairs"][p]["readers_chose"]
+    show = lambda rows: "%3d of %3d (%.0f%%)" % (sum(choice[p][0] == readers(p) for p in rows), len(rows),
+                                                 100.0 * sum(choice[p][0] == readers(p) for p in rows) / max(1, len(rows)))
+    print("%s, %s: %d contests, its choice right %s" % (run, label, len(pairs), show(pairs)))
+    for q, words in QUESTIONS:
+        named = [p for p in pairs if said[p].get(q) in ("one", "two")]
+        if not any(q in said[p] for p in pairs):
+            continue
+        print("  %-22s names a story in %3d; it is the readers' story in %3d (%.0f%%); it is the story the judge chose in %3d"
+              % (words, len(named), sum(said[p][q] == readers(p) for p in named),
+                 100.0 * sum(said[p][q] == readers(p) for p in named) / max(1, len(named)),
+                 sum(said[p][q] == choice[p][0] for p in named)))
+    easier = [p for p in pairs if said[p].get("follow") == choice[p][0]]
+    harder = [p for p in pairs if said[p].get("follow") in ("one", "two") and said[p]["follow"] != choice[p][0]]
+    print("  it chose the story it found easier to follow: right %s" % show(easier))
+    print("  it chose the story it found harder to follow: right %s" % show(harder))
+    for word in ("sure", "fairly", "toss"):
+        for name, rows in (("easier", easier), ("harder", harder)):
+            sub = [p for p in rows if choice[p][1] == word]
+            if sub:
+                print("    said %-6s and chose the %s one: right %s" % (word, name, show(sub)))
+    for n in (3, 2, 1, 0):
+        sub = [p for p in pairs if sum(said[p].get(q) == choice[p][0] for q in ("follow", "heart", "laugh")) == n]
+        if sub:
+            print("  %d of the three answers name the story it chose: right %s" % (n, show(sub)))
+    return 0
+
+
 def main(argv):
     commands = {"split": split, "count": count, "draw": draw, "batch": batch, "score": score, "panel": panel,
-                "weigh": weigh, "misses": misses, "subset": subset,
+                "weigh": weigh, "misses": misses, "subset": subset, "three": three,
                 "treat": treat, "variant": variant, "solo": solo, "solo-score": solo_score}
     if len(argv) > 1 and argv[1] in ("subset", "variant") and len(argv) < 4:
         print(__doc__)

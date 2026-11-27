@@ -131,9 +131,503 @@ Identical stories posted twice on one prompt (45 such pairs outside the sealed s
 
 So thirteen versions have been tried and the plain reader is not beaten. About one contest in ten goes against every reader, whichever model reads and whatever it is shown, and the votes on identical reposts suggest part of that is not in the text at all. What can still be made better is not the hit rate on votes but (a) how little the judge follows polish and (b) how steady the mark out of ten is from reader to reader.
 
+### 2026-11-27: a judge that polish does not move (`judge-6`, choosing between plain retellings)
+A reader (opus, `judge/retell.md`) retold every `tune-1` story plainly: what happens, in order, the turn, the last beat, what each joke is, about a third the length, none of the writer's phrasing. The pair judge (`judge/judge-6.md`) was shown the two retellings and never the stories.
+
+| what the judge was shown | plain judge | retelling judge | solo marks, where they differ |
+|---|---|---|---|
+| both stories as posted | 123 of 152, 81% | 114 of 152, 75% | 96 of 127, 76% |
+| the losing story rewritten in better sentences, then (for the retelling judge) retold | 107 of 152, 70% | 116 of 151, 77% | 89 of 129, 69% |
+
+- When the loser was rewritten, the plain judge changed its choice to the loser on 17 pairs and to the winner on 1. The retelling judge changed to the loser on 7 and to the winner on 10: that is two readings differing, with no lean toward the polished story.
+- Its `sure` was right 15 times in 15 and 20 in 20, but it says `sure` on only one pair in eight or ten.
+- It does not find the contests the plain judge misses: of the 15 pairs every plain reading gets wrong, it got 1. It agrees with the plain judge on 129 pairs; where they differ the plain judge is right 16 times to its 7. Pooled with the plain judge: 125 of 152. Pooled with the solo marks: 117.
+- So what happens in a story carries about 75 points of the 81; the telling carries the rest, and the telling is also what makes the plain judge follow polish.
+
+A correction to the solo reader's entry above. Polish adds 0.2 to 0.3 to the average mark, for winners and losers alike (losers 3.75 to 4.02, winners 4.89 to 5.05). That is small as a shift in the mark, but when only one of two stories is polished it is enough to turn close calls: ranking by mark falls from 76% to 69%. The mark is steadier under polish than the plain pair judge only where two marks are well apart.
+
+What this changes in use: to set a story of ours beside a person's story as posted, have both retold by the same reteller and give the retellings to `judge-6`. It is right 75 to 77 times in a hundred whatever state the sentences are in. The plain pair judge stays the instrument for two stories in the same state.
+
+### 2026-11-27: the mark out of ten is already steady, and reference stories do not sharpen it
+Three more solo readings on opus: the `study-2` stories once, the `tune-1` stories a second time (`reader-solo-b`), and the `tune-1` stories a third time by a reader shown three marked stories first (`judge/reader-solo-ref.md`: a 1-vote story marked 2, a 6-vote story marked 5, a 669-vote story marked 8, all from `study-2`; `solo --refs`).
+
+- **On a second set.** `study-2`, 150 contests: where the two marks differ the higher is the readers' story 104 times in 127 (82%); 2 or more apart 75 in 84; 3 or more apart 45 in 47.
+- **Two plain readings of the same 304 stories** give the same mark 155 times (51%) and marks within one of each other 291 times (96%); only one story moved by 3. The two sets of marks correlate at 0.87, with the same average (4.31 and 4.28). The questions get the same answer about four times in five (hook 72%, the lowest; scene 84%, the highest). The second reading ranked the contests as well as the first: 99 of 129 against 96 of 127.
+- **With the three marked stories in front of it** the reader's marks correlate with a plain reading at 0.87, which is what two plain readings do with each other. Where its two marks differ it is right 95 times in 118 (81%), but it leaves more contests level (34 against 25), so over all 152 it is no better (74% counting a level pair as half, against 71% and 73%).
+- **Adding readings** removes level pairs and nothing else: two added, 108 right, 35 wrong, 9 level; three added, 108 right, 37 wrong, 7 level. Three readings averaging 2 or more marks apart: 58 right, 6 wrong. Pooled with the pair judge: 123, the pair judge's own figure.
+
+So the mark was not unsteady, and that is not what holds it at three in four. One reading is enough; a second is worth having only to break a level pair. `reader-solo.md` stays as it is.
+
+### 2026-11-27: a mark from the retelling does not lean toward polish, but it is a weaker mark
+The solo reader was given the retellings in place of the stories (`judge/reader-solo-retold.md`: the nine questions that are about what happens, and the mark), once with every story retold as posted and once with the losers rewritten in better sentences before they were retold.
+
+| | right, of the pairs its marks separate | losers' average mark |
+|---|---|---|
+| mark from the story, both as posted | 96 of 127, 76% | 3.75 |
+| mark from the story, loser rewritten | 89 of 129, 69% | 4.02 |
+| mark from the retelling, both as posted | 83 of 120, 69% | 4.27 |
+| mark from the retelling, loser rewritten first | 83 of 120, 69% | 4.29 |
+
+- Rewriting the loser moved its retold mark up 38 times and down 35: no lean. The winners' retellings, read twice by different readers, got the same mark 82 times in 152 and within one 146 times.
+- The mark from a retelling and the mark from the story itself correlate at 0.70 (two readings of the story: 0.87). Marks 3 or more apart from retellings: 36 right, 5 wrong.
+- So for one story with no rival there are two marks, and neither is good: from the story, three in four but it gives a polished story about a quarter of a mark it has not earned; from the retelling, seven in ten and no lean. For two stories the retelling pair judge (75 to 77%) is better than either.
+
+### 2026-11-27: a fuller retelling is no better than a short one
+Every `tune-1` story was retold again at length (`judge/retell-full.md`: every beat, every exchange, every joke's set-up and pay-off; the retellings came out at about 85% of the stories' length, against 50% for the short ones). The retelling judge on these: 114 of 152 (75%), `sure` 19 of 19. The short retellings gave 114 of 152. So how much of the story a retelling keeps does not matter once the writer's own words are gone: what happens is worth 75, and the six points above that are in the telling. The short retelling stays. (Four of the nineteen hand-offs for retelling the rewritten losers at length were run before this was scored; the rest were not needed.)
+
+Across the three runs of the retelling judge its `sure` has been right 54 times in 54.
+
+### 2026-11-27: the retelling judge on a second set
+The `study-2` stories were retold and judged the same way: 122 of 150 (81%), against the plain judge's 126 (84%) on the same contests. Its `sure`: 17 of 18. Over both sets, 302 contests: plain judge 249 (82%), retelling judge 236 (78%). Where the two agree (259 contests) they are right 221 times (85%); where they differ the plain judge is right 28 times and the retelling judge 15.
+
+So the working figures are: a reader of the stories, 82 in a hundred; a reader of plain retellings, 78, and not moved by how well either story is written.
+
+### 2026-11-27: the judge's first reading of our own stories, and what it cannot tell us (`base-2`)
+A plain writer (opus, given the prompt and nothing else; the writer model is out of quota until 2 December) wrote to the first 40 `tune-1` prompts. `judge/versus.py` now has a `retell` step and three pair tests. Against the people's stories on the same prompts:
+
+| test | ours chosen |
+|---|---|
+| retold, against their winning story (`judge-6`) | 36 of 40 |
+| retold, against their losing story | 40 of 40 |
+| as written, against their winning story as posted (plain judge, which leans to polish) | 40 of 40 |
+| as written, against their winning story rewritten by our writer | 39 of 40 |
+| read alone: ours average 8.3 (21 marked 8, 17 marked 9), their winners 3.7 | higher on 38, level on 2 |
+
+Three things this shows about the judge.
+
+1. **Ordinary contest winners are too low a bar.** Retold, ours were chosen 31 times in 32 against winners that got under 200 votes, and 5 times in 8 against winners that got 200 or more (the three it lost to got 638, 766 and 4,737 votes). A story of ours has to be set against the stories that won big, or the judge says yes to everything.
+2. **The mark out of ten cannot rank our stories among themselves.** 38 of 40 got an 8 or a 9. It was fitted to people's stories, which spread from 1 to 8.
+3. **The mark depends on what else is in the batch.** The same 40 winning stories averaged 4.7 when read among people's stories and 3.7 when read among ours; 30 of the 40 went down. A mark is only comparable with marks from batches of the same mix.
+
+What it cannot show: whether readers would agree. The judge is right 82 times in a hundred between two people's stories. Nothing here tests it on a story written by a model, and a judge that is itself a model may favour them. Only a person reading can settle that.
+
+### 2026-11-27: neither judge simply picks the longer story (`uneven-1`)
+Our stories run to several times the size of the people's, and every test so far used pairs of about the same size, so this had to be checked. In the data, when one story is two to three times the other's size the longer one won 75% of the time, and 87% when it is three times or more. 105 tuning contests were drawn where one story is at least twice the other's size (`draw --uneven 2`; the longer story won 87, the shorter 18).
+
+| | all 105 | when the longer won (87) | when the shorter won (18) |
+|---|---|---|---|
+| plain judge | 94 (90%) | 78 | 16 |
+| retelling judge | 93 (89%) | 78 | 15 |
+
+Both are better here than on even-sized pairs, and both find the shorter story when it was the one readers chose. The plain judge's `sure` was right 31 times in 31, the retelling judge's 14 in 14.
+
+### 2026-11-27: against the top stories the judge still chooses ours every time (`top-1`, `base-3`)
+24 tuning prompts whose top story got 511 to 2,243 votes (`draw --top 500 --any-order`; such a pair is no test of a judge, only a bar for a story of ours). The plain opus writer wrote to each.
+
+| test | ours chosen |
+|---|---|
+| retold, against the top story (`judge-6`) | 24 of 24 (`sure` 3, `fairly` 20, `toss` 1) |
+| retold, against a losing story on the same prompt | 24 of 24 |
+| as written, against the top story as posted (plain judge) | 22 of 24 |
+| read alone: ours 8.3, the top stories 4.0 | higher on all 24 |
+
+So the 5-in-8 seen in `base-2` against big winners was a small sample. There is no bar in the dataset that a plain model story does not clear by this judge, and so the judge as it stands cannot tell a better writer of ours from a worse one by setting them against people's stories.
+
+Is the judge simply lost among strong stories? No. On the contests already read where the losing story itself got 50 votes or more, the plain judge was right 51 times in 61 (84%).
+
+That leaves two readings, and nothing here can choose between them: a plain model story really is what those readers would have voted for over their own best, or a judge that is a model rates model-made stories above their worth. A reader from another model family (Codex) would be a first outside check, and a person reading a few is the real one.
+
+### 2026-11-27: between two stories of ours the judge has a steady preference (`own-1`)
+A second plain opus run wrote to the same 40 prompts (`base-4`). Each prompt's two stories were given to the plain pair judge twice, by different readers, with the order turned round.
+
+- The two readings chose the same story on 34 of the 40 pairs (85%; chance is 20).
+- Where the first reading said `fairly` (19 pairs) the second chose the same story all 19 times. Where it said `toss` (21 pairs) the second agreed on 15.
+- Neither reading said `sure` once, and neither leaned to the story it read first (19 and 17 of 40).
+
+So the pair judge is the instrument for the writer work: two stories of ours on one prompt, read twice in both orders, and a difference counted only where both readings agree. Whether its preference is the one a person would have is the open question above; that it has one, and holds it, is settled.
+
+### 2026-11-27: what the judge does with two stories of ours (`versus.py between`)
+`versus.py between <name> <run-a> <run-b>` now does the two-readings comparison, and `between-score` counts a prompt for a run only where both readings chose its story.
+
+- **It notices a planted fault.** In each of the 34 pairs where two readings had agreed, the story they preferred was cut off 60% of the way through and set against the other story whole (`cut-1`). Both readings then chose the other story on 31, split on 3, and never both chose the cut one.
+- **Six readings of the same 40 pairs** (plain judge twice, the fifteen-question judge twice, the three-question judge twice, each pair of readings in opposite orders). The first four: all four chose the same story on 28 pairs, three to one on 8, two each on 4.
+- **Two runs of the same writer do not come out level.** `base-2` and `base-4` are the same plain writer on the same prompts. Counting only prompts where both readings agree, the three pairs of readings gave 13 to 21, 10 to 22 and 11 to 18. The judge is not wavering: one run happened to write the better story on more of these prompts. So on 40 prompts a lead of that size means nothing. A way of writing has to beat plain by more than plain beats itself, or be tried on more prompts.
+- **What its choice goes with, among ours** (fifteen-question judge, 80 readings): the chosen story more often had the turn (37 to 2), the ending that pays off (37 to 2), an idea of its own (20 to 0), a premise that builds (15 to 1). His three questions hardly separate two of ours when asked of each story alone: follow 2 to 1, heart 7 to 5, laugh 16 to 12, with "the same" 77, 68 and 52 times in 80, because nearly every story of ours gets a yes.
+- **The writer model against opus** (`fable-opus`, the 13 prompts the writer model finished before its quota ran out): both readings chose opus's story on 9, the writer model's on 0, and split on 4.
+
+### 2026-11-27: his three questions asked between the two stories (`judge-7`)
+Asked of each story alone, "could I follow it, does it have heart, did I laugh" get the same answer for both stories most of the time. `judge/judge-7.md` asks them between the two: which was easier to follow, which did you care more in, which made you laugh more. Then it chooses.
+
+On the 152 `tune-1` contests:
+
+| | the readers' story was the one named | the other | same |
+|---|---|---|---|
+| easier to follow | 122 | 29 | 1 |
+| more heart | 93 | 37 | 22 |
+| more laughs | 95 | 45 | 12 |
+
+- Easier to follow, on its own, picks the readers' story 81 times in a hundred, as well as the judge's whole verdict does. Heart 72, laughs 68.
+- Where the answers that differ all name one story (85 contests) it is the readers' story 75 times (88%).
+- Its own choice: 120 of 152 (79%), `sure` 40 of 41. Not better than the plain judge's 123, not worse beyond chance.
+
+On the 40 pairs of our own stories, read twice in opposite orders: where both readings named a story, they named the same one for laughs 33 times in 37, for heart 27 in 39, for follow 19 in 27. So between two of ours it can say which is funnier and hold to it; which has more heart and which is easier to follow it says less steadily.
+
+`judge-7` is the reading to use when two of ours are compared and his three questions are wanted in the answer.
+
+### 2026-11-27: planted faults: do the three answers find a story with the jokes taken out, or the heart? (`versus.py edit`)
+An editor made two copies of each of the 40 `base-2` stories: one with nothing funny left in it (`judge/fault-nojokes.md`), one that gives no reason to care about anyone (`judge/fault-noheart.md`), with the events, the order and the ending kept. `judge-7` then read each copy twice in opposite orders, against the story it was made from and against the other plain run's story on the same prompt (`base-4`).
+
+Each story against its own damaged copy, 40 pairs each. The count is where both readings named the whole story; the copy was never named by both.
+
+| the copy | chose the whole story | named it funnier | named it for heart | named it easier to follow |
+|---|---|---|---|---|
+| jokes taken out (`nj-0`) | 40 | 39 | 17 | 2 |
+| heart taken out (`nh-0`) | 40 | 25 | 40 | 4 |
+
+Against a different story, 40 prompts each, as `base-2` side to `base-4` side (the rest are prompts where the two readings differed or said same):
+
+| `base-2` as | chosen | easier to follow | more heart | more laughs |
+|---|---|---|---|---|
+| written, first reading (`own-3`) | 11 to 18 | 7 to 12 | 9 to 18 | 10 to 23 |
+| written, read again by new readers (`own-3b`) | 11 to 19 | 8 to 11 | 9 to 20 | 13 to 15 |
+| jokes taken out (`nj-1`) | 6 to 28 | 10 to 13 | 12 to 21 | 4 to 28 |
+| heart taken out (`nh-1`) | 8 to 24 | 10 to 9 | 6 to 27 | 13 to 19 |
+
+- **Each question finds its own fault.** Beside the whole story, the copy without jokes is named the less funny one 39 times in 40 and the copy without heart the one with less heart 40 in 40. Against a different story the laugh count goes from 10 to 23 (or 13 to 15) to 4 to 28, and the heart count from 9 to 18 to 6 to 27.
+- **The questions do not bleed into each other when the stories are different.** Taking the jokes out left the heart answers where they were (12 to 21 against 9 to 18 and 9 to 20); taking the heart out left the laugh answers where they were. Easier to follow did not move for either, as it should not: both copies kept every event. Only beside its own copy does the whole story also get some of the other question (25 of 40 named funnier when it was the heart that went, 17 named for heart when it was the jokes), and some of that is true, since a line can be both.
+- **A second reading gives the same totals from different prompts.** Read again by new readers, the two plain runs came out 11 to 19 after 11 to 18, and heart 9 to 20 after 9 to 18, yet 13 of the 40 prompts changed place (7 one way, 6 the other). The laugh total was the least steady (10 to 23, then 13 to 15). So a total can be trusted to within a prompt or two for choice and heart, a single prompt's verdict cannot, and what makes two runs of one writer differ is which stories it happened to write, not who read them. More prompts cure that; more readings do not.
+- **The choice is made mostly on something else.** With every joke gone from every story the choice moved from 11 to 18 only as far as 6 to 28, and with all the heart gone to 8 to 24. Counted prompt by prompt against either plain reading, 14 or 15 prompts moved away from the damaged story and 1 to 3 toward it (jokes), 9 or 10 away and 1 toward (heart), where a re-reading alone moves 6 or 7 each way. Among two different stories of ours the judge chooses mainly by what happens (the turn, the ending, the angle; see the entry on `base-2`), and laughs and heart are the smaller part. A change to the writer smaller than "no jokes at all" will not show in the choice on 40 prompts. It will show sooner in the count for its own question.
+- **A story against its own revision is where the judge is sharpest:** 40 of 40 twice, 23 and 19 of them `sure` in the first reading.
+
+What this changes in use: when a writer change is a revision of the same story, compare the story with its revision. When it is a different way of writing from the start, read the count for the question the change was aimed at beside the choice, and use more prompts rather than more readings.
+
+### 2026-11-27: a reader who keeps count (`reader-notes.md`)
+The mark out of ten cannot tell our stories apart, and yes-or-no questions give both stories the same answer. `judge/reader-notes.md` has a reader go through one story once and count four things that happened to it: places it was lost, stretches where its attention drifted, places it laughed or smiled, places it felt something for someone. Each place has to be listed, and the totals are the number of lines. Then the same mark out of ten.
+
+On the 152 `tune-1` contests, each story read alone:
+
+| | readers' story | other story | which way the readers' story differs | right where they differ |
+|---|---|---|---|---|
+| lost | 1.02 | 1.80 | fewer in 79, more in 28, level 45 | 74% |
+| drift | 0.49 | 0.84 | fewer in 62, more in 21, level 69 | 75% |
+| laugh | 1.64 | 1.09 | more in 69, fewer in 36, level 47 | 66% |
+| care | 0.83 | 0.61 | more in 53, fewer in 30, level 69 | 64% |
+| the mark | 5.05 | 3.91 | higher in 96, lower in 29, level 27 | 77% |
+
+- Laughs and cares less the places lost and drifted picks the readers' story 107 times, the other 28, level 17: 79% where it chooses, and 76% with a level counted as half. The mark alone is 72% on that count, the earlier solo reader's mark 71%.
+- **On a second set the mark did as well, so the counts are its equal and not its better.** That sum was picked on `tune-1`, so it was run again on the 150 `study-2` contests: counts 109 right, 28 wrong, 13 level (77% with level as half); the same reader's mark 110, 18, 22 (81%); the earlier solo reader's mark 104, 23, 23 (77%). Over both sets, 302 contests: the counts 216 right, 56 wrong, 30 level; the mark 206, 47, 49; each 76% with level as half, and each right about four times in five where it chooses. Used together, the mark first and the counts to settle a level, they are right 230 times, wrong 61 and level 11 (78%), where the earlier solo reader was right 200, wrong 54 and level 48 (74%). The gain is that it now chooses nearly every time.
+- It adds nothing to the pair judge: used to settle the pair judge's tosses it gives 121 of 152 against 123. Where the counts and the pair judge name the same story they are right 99 times in 114 on `tune-1` and 101 in 115 on `study-2` (87% and 88%); where they differ the pair judge is right 13 and 14 times and the counts 8 and 8.
+
+On our own stories (`notes-1`: the two plain runs and the two damaged copies of `base-2`, 160 stories mixed and unnamed):
+
+| | lost | drift | laugh | care | the mark |
+|---|---|---|---|---|---|
+| `base-2` | 0.28 | 0.12 | 5.65 | 4.38 | 8.28 |
+| `base-4` | 0.20 | 0.23 | 5.45 | 4.70 | 8.45 |
+| `base-2` with the jokes taken out | 0.35 | 0.15 | 3.95 | 4.83 | 8.25 |
+| `base-2` with the heart taken out | 0.50 | 0.07 | 5.38 | 3.90 | 8.12 |
+
+- **Read alone, a damaged story is hardly noticed.** With every joke taken out the reader still counted 3.95 laughs a story (fewer than the whole story in 29 prompts of 40, more in 5) and gave the same mark, 8.25 against 8.28. With the heart taken out it still counted 3.90 cares (fewer in 17, more in 7) and marked it 8.12. Beside the whole story, the pair judge found the same damage 40 times in 40. A reader with one story in front of it reports what the events could make funny or moving; it takes the other story to show what is missing. This is the plainest evidence yet that our stories have to be judged in pairs.
+- **Our stories are much longer than the people's, so the counts are compared for each thousand words.** The people's stories here run about 550 words and ours about 2,800.
+
+| for each thousand words | lost | drift | laugh | care |
+|---|---|---|---|---|
+| people's stories the readers chose | 1.88 | 0.71 | 3.11 | 1.40 |
+| people's stories they passed over | 3.32 | 1.40 | 2.00 | 0.93 |
+| ours (`base-2`) | 0.11 | 0.05 | 2.19 | 1.59 |
+| ours (`base-4`) | 0.07 | 0.08 | 1.95 | 1.66 |
+
+- By this reader ours are far easier to follow than anything in the contests and give as much to care about as the stories readers chose, but they are **no funnier, line for line, than the stories readers passed over**. It is the first measure on which the judge does not simply put ours on top. It carries two cautions: a short story packs its jokes closer, and a reader of the same family as the writer may follow that writer more easily than a person would.
+
+The counting reader is kept for two uses: on people's stories as the solo reading (its mark, with its counts to settle a level), and on ours for its count and list of the places a reader was lost or drifted, which a writer can act on. It is not a way to rank our stories.
+
+### 2026-11-27: the third planted fault, a copy that is harder to follow (`fault-nofollow.md`)
+The same test for the first thing he asked for. An editor took out of each `base-2` story what tells the reader who someone is, where and when a scene is, and what a term means, and kept the events, the jokes, the feelings and the ending.
+
+| | chosen | easier to follow | more heart | more laughs |
+|---|---|---|---|---|
+| the whole story beside its own copy (`nf-0`), times the whole story was named, of 40 | 40 | 40 | 38 | 18 |
+| the copy against `base-4` (`nf-1`), copy to `base-4` | 6 to 26 | 3 to 25 | 10 to 24 | 10 to 21 |
+| for comparison, `base-2` as written against `base-4` | 11 to 18, 11 to 19 | 7 to 12, 8 to 11 | 9 to 18, 9 to 20 | 10 to 23, 13 to 15 |
+
+- The follow question finds it 40 times in 40 beside the whole story, and against a different story moves from about 7 to 12 to 3 to 25. Laughs do not move. Heart goes with it beside the whole story (38 of 40): a reader who cannot tell who is who does not come to care about them.
+- **The counting reader finds this one on its own.** Read alone, the copies had 1.32 places lost a story against 0.28 for the whole stories: more in 26 prompts of 40, fewer in 1. That is unlike the jokes and the heart, which a reader of one story hardly missed. The mark still did not move: 8.12 against 8.28. So the mark out of ten does not fall when one of our stories gets harder to follow, and the count of places lost does.
+- **The counts hold from one reading to the next.** `base-4` read a second time by other readers, in other company: lost 0.20 and 0.20 a story, laughs 5.45 and 5.33, cares 4.70 and 4.67, the mark 8.45 and 8.47. Story by story the laugh and care counts agree well (correlation 0.77 and 0.81); lost and drift are too rare in our stories to agree story by story, and are steady only as a run's average.
+
+All three of his questions now have the same result. Beside the whole story, the damaged copy is caught every time (39, 40 and 40 of 40) and the whole story is chosen every time (40, 40, 40). Against a different story the choice falls from 11 to 18 to 6 to 28, 8 to 24 and 6 to 26. Read alone, only the loss of clarity shows.
+
+### 2026-11-27: the one story he judged himself, and the rule it gives (`jamie-1`, `contests.py three`)
+There is one story on which his own verdict is on record. In `stories/what-the-town-owed-her/prompt.md`, dated 26 November, on the story the old pipeline finished that day: "i read the story and its not very good; its confusing and didn't really following along". Earlier he had asked for the original version of the same story to be restored. Five versions of it are in Git history: the original (`32bfb101`), a dialogue rewrite (`f31d7ac2`), the restored one (`cf0087cb`), a later dialogue revision (`5543fcb4`) and the pipeline's final (`d025441f`), the one he called confusing. They were copied to `tmp/history/` in his repo, which Git ignores, and read here. Nothing was written from his prompt.
+
+**Read alone by the counting reader**, each version three times, each among five of our plain stories:
+
+| | places lost | drifted | laughs | cares | the mark |
+|---|---|---|---|---|---|
+| the five versions of his story | 2 to 6, about 4 | 1 to 4 | 0 to 5 | 2 to 6 | 5 to 7 |
+| the final, which he found confusing | 5, 2, 4 | 2, 4, 1 | 5, 2, 4 | 4, 2, 5 | 6, 5, 7 |
+| our plain stories read beside them (75) | 0.29 | 0.13 | 5.00 | 4.41 | 8.35 |
+
+So the reader gets lost in the story he could not follow about four times, and hardly ever in our plain stories, and marks it 5 to 7 where it marks those 8 and 9. It is one story, but it is the only one, and on it the count of places lost and the mark both say what he said.
+
+**Read in pairs by `judge-7`**, each pair six times, three in each order:
+
+| | chosen | easier to follow | more heart | more laughs |
+|---|---|---|---|---|
+| the final against the original | the final 6 of 6 | the original 6 of 6 | the final 6 | the final 6 |
+| the final against the restored | the final 6 of 6 | the restored 6 of 6 | the final 6 | the final 6 |
+| the final against the revised | the final 6 of 6 | the revised 6 of 6 | the final 6 | the final 6 |
+| the original against the rewrite | the original 5 of 6 | the original 6 of 6 | the rewrite 4 | the rewrite 6 |
+
+Eighteen times in eighteen the judge said the final was the harder story to follow, and eighteen times in eighteen it chose the final anyway, for its heart and its laughs. He never set the versions side by side, so this does not show the choice was wrong. It shows the judge will choose a story it has just said is harder to follow, and that the story it did that with is one he sent back for exactly that.
+
+**What the votes say about such a choice** (`contests.py three`, the 152 `tune-1` and the 150 `study-2` contests, the second run after the question was asked):
+
+| | `tune-1` | `study-2` | both |
+|---|---|---|---|
+| `judge-7`'s choice right | 120 of 152 | 123 of 150 | 243 of 302 (80%) |
+| it chose the story it found easier to follow | 106 of 122 | 108 of 125 | 214 of 247 (87%) |
+| it chose the story it found harder to follow | 13 of 29 | 15 of 25 | 28 of 54 (52%) |
+| `sure`, which is always for the easier one | 40 of 41 | 45 of 47 | 85 of 88 (97%) |
+| the easier-to-follow story, whatever it chose | 122 of 151 | 118 of 150 | 240 of 301 (80%) |
+
+- When the judge chooses the story it found harder to follow, it is right about half the time. That choice is a coin toss by the readers' votes, and by his one verdict it is wrong.
+- When it chooses the easier one it is right 87 times in a hundred, on four contests in five. It is never `sure` about the harder one.
+- Over both sets, with all three answers naming the chosen story it is right 103 times in 115 (90%); with two, 114 in 140 (81%); with one, 24 in 45 (53%).
+
+**The rule.** A choice stands only where the chosen story is not the one found harder to follow. `versus.py between-score` now counts wins in three tiers: neither reading found the chosen story the harder to follow (stands), one did (doubtful), both did (no win). On the planted fault this is the sharpest count there is: the copies made harder to follow have 0 wins that stand against `base-4`'s 21, where `base-2` as written has 6 against 10 and 6 against 12.
+
+Between two of our own plain stories the judge chooses the one found harder to follow, by one reading or both, in 13 of 29 agreed prompts and in 12 of 30 on the second reading. Those are the prompts where its preference is least to be trusted for him.
+
+### 2026-11-27: four more questions, from his own earlier words (`judge-8`)
+His directions on earlier stories are in Git history, in `taste.md` at `ea0130fe` under "In his words". Besides the three he asked for this week they ask for size ("why do bunch of stories dissolve to simple household tasks", "it should be something more grand"), danger, cost and a payoff ("what dose it cost?", "all this needs a payout at the cilmax"), the prompt read as it was meant ("i feels like the writers not understanding the goal of the [WP]"), and dialogue that makes sense ("like other AIs your dialog dose not make sense"). `judge/judge-8.md` is `judge-7` with four more questions answered by naming a story: **talk**, **size**, **payoff**, **prompt**. Nothing else is told to it.
+
+How often the story each answer names is the readers' story, where it names one:
+
+| | `tune-1` | `study-2` | both |
+|---|---|---|---|
+| its choice | 127 of 152 | 124 of 150 | 251 of 302 (83%) |
+| easier to follow | 122 of 150 | 119 of 149 | 81% |
+| the bigger payoff | 116 of 151 | 124 of 150 | 80% |
+| more of the prompt | 106 of 147 | 120 of 148 | 77% |
+| more heart | 84 of 123 | 94 of 123 | 72% |
+| talk that makes sense | 89 of 127 | 84 of 123 | 69% |
+| more laughs | 94 of 136 | 81 of 126 | 67% |
+| the bigger story | 82 of 148 | 77 of 136 | 56% |
+
+- **Its choice is as good as any version's**, 251 of 302 against the plain reader's 249 and `judge-7`'s 243. That is no more than chance apart: the questions cost nothing. (On the fresh contests below the plain reader was the one ahead, 113 to 106, and over all 435 the two are level.)
+- **Payoff and the prompt are worth as much as follow.** The readers' story is the one that pays off 80 times in a hundred and the one that gives more of the prompt 77.
+- **The readers do not vote for the bigger story.** Size is right 56 times in a hundred, barely better than a coin. What he asks for there, the site's readers do not reward, so nothing fitted to the votes will push a story toward it. It has to be read as its own count.
+- The follow rule holds here too: it chose the easier-to-follow story 256 times and was right 223 (87%); the harder one 43 times and was right 25 (58%).
+
+On our two plain runs (`own-8`, 40 prompts, two readings): chosen 11 to 17, as before. Both readings named the same story for payoff on 31 prompts, heart 30, laughs 27, the prompt 24, talk 24, size 23, and for follow on only 6: to this judge our plain stories are all about as easy to follow as each other.
+
+On his own story (`jamie-1`, six readings a pair): against the original and against the restored version, the pipeline's final was named for heart, laughs, talk, size, payoff and the prompt 12 times in 12, and for follow never. It was chosen 12 times in 12. So the story he sent back was, to the judge, the better one in six ways and the worse in one, and the one was the one that mattered to him. The original against its dialogue rewrite: the judge chose the original 6 times in 6, which is what he asked to have restored, and said the rewrite's talk made more sense 6 times in 6, which fits his saying the original's dialogue was its main fault.
+
+`judge-8` is the judge to use between two stories from here on, read with the follow rule.
+
+### 2026-11-27: a fresh test, set before it is run (`fresh-1`)
+The sealed contests were used once, on the fifteen-question judge. Since then `tune-1` and `study-2` have been read many times, and the follow rule was noticed on the first and checked on the second. So what is now in use is tested once on contests from a part of the collection that has never been opened: part 1 of five, built by `dataset/build.py --shards 1` into a folder outside the repository, contests drawn by the same rules, one to a prompt, stories about the same size.
+
+What is tested, and the mark each has to reach, written here before any of it is read:
+
+| | on `tune-1` and `study-2` | has to reach |
+|---|---|---|
+| `judge-8`, its choice | 83% | 78% |
+| `judge-8`, when it says `sure` | 97% | 90% |
+| `judge-8`, when it chose the easier-to-follow story | 87% | 82% |
+| ... and that is higher than when it chose the harder one by | 29 points | 15 points |
+| the counting reader alone: its mark, with its counts to settle a level | 230 right of 302 (76%) | 70% right |
+| the plain reader, for comparison | 82% | no mark: it is the yardstick |
+
+It is run once. Nothing is changed after it on the strength of what it shows, and whatever it shows goes in the README in place of the figures above.
+
+The draw gave 136 contests, one to a prompt, from the 786 prompts of the fresh part's own sealed third. Three were set aside before anything was read, because the same prompt text had also been posted in the first part. 133 count.
+
+### 2026-11-27: the fresh test, run once (`fresh-1`)
+133 contests from part 1 of the collection, which nothing here had read before.
+
+| | had to reach | got | |
+|---|---|---|---|
+| `judge-8`, its choice | 78% | 106 of 133 (80%) | passed |
+| `judge-8`, when it said `sure` | 90% | 39 of 40 (98%) | passed |
+| `judge-8`, when it chose the easier-to-follow story | 82% | 86 of 104 (83%) | passed |
+| ... higher than when it chose the harder one (16 of 25, 64%) by | 15 points | 19 points | passed |
+| the counting reader alone: its mark, with its counts to settle a level | 70% right | 96 right, 32 wrong, 5 level (72%) | passed |
+| the plain reader, the yardstick | | 113 of 133 (85%) | |
+
+All five marks were reached. What the test shows beyond them:
+
+- **The plain reader chose better than `judge-8` here**, 113 to 106. Over all 435 contests read by both (`tune-1`, `study-2`, `fresh-1`) the plain reader is right 362 times and `judge-8` 357, and they name the same story 406 times. So the seven questions do not make the choice better. They make it say more: which story for each question, and whether the choice went against the easier one to follow.
+- **Where the two readers name the same story they are right 345 times in 406 (85%)**, the same on each of the three sets. Where they differ, the plain reader is right 17 times in 29.
+- **`sure` holds**: 39 of 40 here, 129 of 132 over the three sets. `fairly` is right 184 times in 229 (80%). `toss` is no verdict: 11 of 24 here, 44 of 74 over the three.
+- **The follow rule holds, less sharply than on the first two sets.** Choosing the easier story to follow: 309 right of 360 over the three sets (86%). Choosing the harder: 41 of 68 (60%). That is better than the coin it looked like on the first two sets, and still far the weaker choice.
+- All three of follow, heart and laughs naming the chosen story: 40 right of 41 here, 126 of 138 over the three sets (91%).
+- The answers against the votes, over all 435: follow 79%, payoff 79%, the prompt 76%, heart 75%, talk 70%, laughs 67%, size 59%. Size was 64% here, so the bigger story does a little better than a coin, and is still the question the readers reward least.
+- The counting reader alone: its mark with its counts to settle a level is right 326 times in 435 over the three sets (75%).
+
+Nothing is changed on the strength of this. `judge-8` stays the judge between two stories because of what it reports, with the plain reader (`judge-0.md`) beside it when only the choice is wanted.
+
+### 2026-11-27: two more planted faults, for talk and for size (`fault-talk.md`, `fault-small.md`)
+The same test as for jokes, heart and follow, for two of the four added questions. An editor made a copy of each `base-2` story in which the dialogue makes less sense (people answer sideways, leave out what they mean, sound alike) with nothing outside the dialogue touched, and another in which less is at stake (danger becomes bother, nothing costs anyone much) with the people, scenes and length kept. `judge-8` read each beside the whole story, twice.
+
+Times in 40 that both readings named the whole story:
+
+| the copy | chosen | follow | heart | laughs | talk | size | payoff | prompt |
+|---|---|---|---|---|---|---|---|---|
+| talk makes less sense (`tk-0`) | 40 | 40 | 39 | 36 | 39 | 1 | 40 | 39 |
+| a smaller story (`sm-0`) | 40 | 4 | 39 | 4 | 20 | 40 | 39 | 37 |
+
+- **Both faults are caught every time**: the whole story chosen 40 times in 40, and talk and size naming it 39 and 40 times.
+- **Size is its own question.** Making the story smaller left follow and laughs level (4 and 4; the smaller copy was named funnier 8 times) and moved heart, payoff and the prompt, which is as it should be: when nothing is at stake there is less to care about and less to pay off. Spoiling the talk left size level (1 in 40).
+- **Talk is not a question apart.** When the dialogue stops making sense the story is also harder to follow (40), has less heart (39), fewer laughs (36), less payoff (40) and less of the prompt (39). In these stories nearly everything is carried by what people say, which fits his naming dialogue as the fault he met most.
+
+All five planted faults (jokes, heart, follow, talk, size) are now caught beside the whole story between 39 and 40 times in 40, and the whole story is chosen 200 times in 200.
+
+Against a different story, the other plain run's on the same prompt (`sm-1`, `tk-1`), with the earlier three for comparison. Each line is the `base-2` side to the `base-4` side, where both readings agree:
+
+| `base-2` as | chosen | the fault's own question |
+|---|---|---|
+| written | 11 to 18, 11 to 19, 11 to 17 | |
+| jokes taken out | 6 to 28 | laughs 4 to 28 |
+| heart taken out | 8 to 24 | heart 6 to 27 |
+| harder to follow | 6 to 26 | follow 3 to 25 |
+| a smaller story | 6 to 27 | size 4 to 27 |
+| talk that makes less sense | 0 to 40 | talk 0 to 40 |
+
+- **Talk that does not make sense is the fault the judge punishes hardest by far.** Every one of the 40 copies lost to a different story on the same prompt, 34 of them with a `sure`, where the other four faults each cost about five wins in eleven. It is also the fault he has named most often.
+- A smaller story loses about as much as one with the jokes or the heart gone. So although the site's readers hardly vote for the bigger story, the judge does choose against a story whose stakes have been shrunk, because heart, payoff and the prompt go with them (heart 3 to 28, payoff 6 to 24).
+- On size itself, the two plain runs as written are level (10 to 13 in `own-8`), and the shrunk copies are named the smaller 27 times to 4.
+
+
+## 27 November 2026: the first writer who is told what he wants (`wants-1`), and what it shows about the judge
+
+The plain writer is told only to write the story it would post in reply. `versus.py prompts --brief <file>` now adds a paragraph to that. The first paragraph tried is his seven wants and nothing else (`tmp/writer/briefs/wants-1.md`):
+
+> The reader these stories are for has said what he wants from one. He wants to be able to read it and make sense of it and follow along. He wants it to have heart. He wants it to make him laugh. He wants what people say to each other to make sense. He wants it to be about something big, with real danger and something that costs, and not a household errand. He wants it to build to a payoff. And he wants what the prompt promises.
+
+Same writer (opus), same 40 prompts as `base-2` and `base-4`. Each pairing was read twice by the seven-question judge and twice by the plain reader, who is asked nothing but which story the readers preferred. Counts are prompts where both readings chose that side.
+
+| | seven questions (`judge-8`) | plain reader (`judge-0`) |
+|---|---|---|
+| `base-2` against `base-4`, the two plain runs | 11 to 17, split 12 (`own-8`) | 12 to 13, split 15 (`own-0`) |
+| `wants-1` against `base-4` | 27 to 8, split 5 (`want-4`) | 19 to 12, split 9 (`want-4p`) |
+| `wants-1` against `base-2` | 30 to 5, split 5 (`want-2`) | 25 to 10, split 5 (`want-2p`) |
+| `wants-1` against both | **57 to 13** | **44 to 22** |
+
+His questions, `wants-1` to the plain run, both pairings added (80 pairs):
+
+| | `wants-1` | plain | not agreed or same |
+|---|---|---|---|
+| the bigger story | 79 | 0 | 1 |
+| the bigger payoff | 63 | 7 | 10 |
+| more heart | 61 | 5 | 14 |
+| talk that makes sense | 47 | 14 | 19 |
+| more laughs | 47 | 22 | 11 |
+| more of the prompt | 27 | 26 | 27 |
+| easier to follow | 8 | 16 | 56 |
+
+Wins that stand (neither reading found the chosen story the harder to follow): 33 to 12. Doubtful (one reading did): 21 to 0. No win (both did): 3 to 1.
+
+- **It is the first change to the writer that any reader notices.** The plain reader, who is not told his questions and who matches the site's votes as well as anything here, chose the told writer 44 times to 22, where it could not separate the two plain runs at all (12 to 13).
+- **The seven-question judge overstates it.** On the same pairs it says 57 to 13. Its choice comes after it has answered his seven questions, the writer was told the same seven, and the choice follows the answers. Single readings of the two judges name the same story 130 times in 160 here, and 61 in 80 on the two plain runs. So where the writer has been told what the judge asks, the plain reader's count is the verdict and the seven answers are the description of what changed.
+- **What changed is what he asked for, except the first thing.** The told writer's stories are bigger every time, with more payoff, more heart, better talk and more laughs. They are not easier to follow (8 to 16 against) and give no more of the prompt (27 to 26). Of its 57 wins under the seven questions, 24 are ones where a reading found it the harder story to follow. Follow is his first want and the fault he found in the one story he sent back, so the next brief has to keep these gains without that.
+- Size is not the reason. The told writer's stories are longer (3,596 words a story against 2,792 and 2,713), but in the 14 pairs where the two are within a tenth in size it won 10 to 1, and between the two plain runs a reading chooses the longer story only 54 to 61 times in a hundred.
+- Read one at a time with the counts (`notes-3`, the 80 stories of `base-4` and `wants-1` mixed): places lost 0.12 and 0.20 a story, laughs 4.97 and 6.15, cares 3.98 and 5.42, mark 8.22 and 8.62 (higher in 18 prompts, lower in 4). By the thousand words the two are level: laughs 1.78 and 1.71, cares 1.43 and 1.51. A reading alone sees a longer story with as much in each page, and does not see that it is a bigger one.
+
+## 27 November 2026: following along put first in the brief (`wants-2`), and the told writer run twice (`wants-1b`)
+
+Two more runs on the same 40 prompts. `wants-1b` is the `wants-1` brief again, word for word. `wants-2` is the same seven wants with following along moved to the front and spelled out (`tmp/writer/briefs/wants-2.md`):
+
+> The reader these stories are for has said what he wants from one. Before anything else he wants to be able to read it once and make sense of it and follow along; the last story he was given he found confusing. So he should always know who is speaking, where they are and what is happening, with no line he has to read twice. He wants what people say to each other to make sense. He wants it to have heart. He wants it to make him laugh. He wants it to be about something big, with real danger and something that costs, and not a household errand. He wants it to build to a payoff. And he wants what the prompt promises.
+
+Stories average 3,596 words (`wants-1`), 3,352 (`wants-1b`) and 3,343 (`wants-2`).
+
+| | seven questions (`judge-8`) | plain reader (`judge-0`) |
+|---|---|---|
+| `wants-1b` against `wants-1`, the same brief twice | | 13 to 13, split 14 (`w1b-0`) |
+| `wants-2` against `wants-1` | 13 to 20, split 7 (`w2-8`) | 14 to 19, split 7 (`w2-0`) |
+| `wants-2` against `wants-1b` | 8 to 17, split 15 (`w2b-8`) | 8 to 15, split 17 (`w2b-0`) |
+| `wants-2` against both | 21 to 37 | 22 to 34 |
+
+His questions, `wants-2` to the two `wants-1` runs (80 pairs): easier to follow 14 to 3 (63 not agreed or same); more laughs 29 to 32; more heart 26 to 37; the bigger story 17 to 25; more of the prompt 15 to 22; the bigger payoff 23 to 38; talk that makes sense 17 to 38. Wins that stand: 20 to 25. Doubtful: 1 to 10. No win: 0 to 2.
+
+- **The plain reader has no lean from run to run.** The same brief written twice came out 13 to 13, as the two plain runs did (12 to 13). So its 44 to 22 for the told writer over the plain one was the brief.
+- **Putting following along first bought a little of it and paid for it everywhere else.** Where the readings could tell the two apart on follow at all it was the follow-first story 14 times to 3, but in 63 pairs of 80 they could not. The same stories lost on talk, payoff and heart, and the plain reader chose the other brief's story 34 times to 22. Counted his way, with a win standing only where the story was not the harder to follow, the two briefs are level (20 to 25). `wants-2` is not kept.
+- **A sentence in the brief moves a story along one want at the cost of another.** The first brief made the stories bigger and no clearer; this one made them a little clearer and smaller. Getting both needs something other than a longer brief: a second pass on a finished story that repairs only the places a reader lost the thread, set against the story it came from (the comparison this judge is surest on), or several stories to a prompt with the judge choosing.
+
+## 27 November 2026: the last two planted faults, payoff and the prompt (`fault-payoff.md`, `fault-prompt.md`)
+
+Copies of the 40 `base-2` stories with the ending changed so it no longer pays off what the story built (`base-2-payoff`, sizes 0.93 to 1.04 of the original), and copies changed so the story is no longer the one the prompt promises (`base-2-prompt`, 0.81 to 1.11). Each copy beside the whole story, read twice with `judge-8`. Times in 40 both readings named the whole story:
+
+| | chosen | follow | heart | laughs | talk | size | payoff | prompt |
+|---|---|---|---|---|---|---|---|---|
+| ending that does not pay off (`py-0`) | 40 | 1 | 40 | 19 | 29 | 28 | **40** | 30 |
+| less of the prompt (`pr-0`) | 39 | 13 | 16 | 18 | 10 | 26 | 32 | **40** |
+
+- Each is caught by its own question 40 times in 40. That makes seven faults planted, one for each of his questions, and each question names the whole story 39 or 40 times in 40 for its own fault. The whole story was chosen 279 times in 280; the other was a split.
+- A lost ending takes the heart with it every time (40 of 40) and most of the size, the talk and the prompt. It leaves follow alone (1 of 40), as it should: the copy is no harder to read.
+- A story that leaves its prompt loses on payoff (32) and size (26) as well, and is found a little harder to follow (13). The copy could not keep everything else the same, so this one is the least clean of the seven.
+
+Against the other plain run's story on the same prompt (`py-1`, `pr-1`), all seven now, the `base-2` side to the `base-4` side where both readings agree:
+
+| `base-2` as | chosen | the fault's own question |
+|---|---|---|
+| written | 11 to 17, 11 to 18, 11 to 19 | |
+| jokes taken out | 6 to 28 | laughs 4 to 28 |
+| heart taken out | 8 to 24 | heart 6 to 27 |
+| harder to follow | 6 to 26 | follow 3 to 25 |
+| a smaller story | 6 to 27 | size 4 to 27 |
+| an ending that does not pay off | 2 to 35 | payoff 1 to 38 |
+| less of the prompt | 1 to 37 | prompt 1 to 38 |
+| talk that makes less sense | 0 to 40 | talk 0 to 40 |
+
+What the judge punishes, hardest first: dialogue that does not make sense, a story that is not what the prompt promised, an ending that does not pay off, and then, a long way behind and about level with each other, a story with no jokes, no heart, less clarity or smaller stakes.
+
+## 27 November 2026: three stories to a prompt and the judge choosing (`best-3`)
+
+The `wants-1` brief was run four times on the same 40 prompts (`wants-1`, `wants-1b`, `wants-1c`, `wants-1d`). The first three were set against each other in pairs, each pair read twice by the plain reader (`w1b-0`, `sel-13`, `sel-23`), so every story had four readings. `versus.py pick best-3 w1b-0 sel-13 sel-23` took the story on each prompt that won the most of its four (dice where two tied). The fourth run took no part in the choosing. The picked stories were then set against the fourth run's, read by new readers.
+
+The three runs against each other, plain reader: 13 to 13, 13 to 16, 16 to 14. No run is better than another. The picked story had won all four of its readings on 20 prompts, three on 19, two on 1; 12 prompts were settled by dice. 11 came from `wants-1`, 17 from `wants-1b`, 12 from `wants-1c`.
+
+| `best-3` against `wants-1d` | picked story | single story | split |
+|---|---|---|---|
+| plain reader (`b3-0`) | **20** | 8 | 12 |
+| seven questions (`b3-8`) | **21** | 9 | 10 |
+
+By how the story was picked:
+
+| the picked story had won | plain reader | seven questions |
+|---|---|---|
+| all four of its readings (20 prompts) | 15 to 2, split 3 | 14 to 2, split 4 |
+| three of four (19 prompts) | 5 to 6, split 8 | 7 to 6, split 6 |
+
+His questions (`b3-8`), picked story to single story: easier to follow 7 to 2; more of the prompt 14 to 6; the bigger payoff 17 to 8; more heart 20 to 10; talk 12 to 9; the bigger story 18 to 13; more laughs 13 to 18. Wins that stand 17 to 8.
+
+- **The judge can choose.** A story it picked from three beats a story written the same way by the same writer 20 times to 8, by readers who took no part in the picking, where one run against another is level. This is the judge used on our own work and coming out right, as far as readers of its own kind can show it.
+- **A choice counts only when it is unanimous.** Where the picked story had won all four readings it beat the single story 15 to 2. Where it had won three of four it did no better than a story taken at random (5 to 6). So the rule for choosing is: all four readings, or write another.
+- **Choosing moved the two things the brief could not.** The picked stories are easier to follow (7 to 2) and closer to the prompt (14 to 6), which telling the writer did not get. It did not get more laughs.
+- Size plays no part: the picked stories average 3,384 words and the single ones 3,555.
+
+## 27 November 2026: the whole writer on 40 prompts none of it had seen (`p2-best`)
+
+`tune-1` contests `p042` to `p081` (`prompts --skip 40`). Five runs: `p2-a`, `p2-b`, `p2-c` (the `wants-1` brief, to choose among), `p2-d` (the same brief, kept out of the choosing) and `p2-base` (the plain writer). The three were set against each other with the plain reader (`sel2-ab`, `sel2-ac`, `sel2-bc`: 9 to 11, 17 to 13, 15 to 7) and `pick` took the story with the most of its four readings: all four on 17 prompts, three on 20, two on 3; 10 settled by dice. Stories average 2,723 words (`p2-base`), 3,492 (`p2-d`), 3,425 (`p2-best`).
+
+| | plain reader (`judge-0`) | seven questions (`judge-8`) |
+|---|---|---|
+| told, single story, against the plain writer (`p2x-db-0`) | 21 to 8, split 11 | |
+| told and chosen, against the plain writer (`p2x-base-0`, `p2x-base-8`) | **26 to 5**, split 9 | 32 to 1, split 7 |
+| told and chosen, against told single (`p2x-d-0`, `p2x-d-8`) | 14 to 9, split 17 | 17 to 12, split 11 |
+
+His questions, chosen story to plain story (`p2x-base-8`): the bigger story 37 to 0; the bigger payoff 32 to 1; more heart 31 to 3; more laughs 26 to 10; talk 19 to 8; more of the prompt 15 to 2; **easier to follow 1 to 6**. Of its 32 wins, 14 stand, 12 are doubtful (one reading found it the harder to follow) and 6 are no win (both did). Chosen story to told single story (`p2x-d-8`): talk 17 to 8; payoff 17 to 13; heart 16 to 15; laughs 15 to 15; size 13 to 13; follow 3 to 4; prompt 8 to 12. Wins that stand 12 to 9.
+
+The two sets of prompts together, plain reader:
+
+| | first 40 | new 40 | together |
+|---|---|---|---|
+| told single against plain | 19 to 12 and 25 to 10 | 21 to 8 | 65 to 30 |
+| chosen against told single | 20 to 8 | 14 to 9 | 34 to 17 |
+| the same, where the choice was unanimous | 15 to 2 | 8 to 3 | 23 to 5 |
+| the same, where it was three of four | 5 to 6 | 6 to 6 | 11 to 12 |
+
+- **Telling the writer what he wants holds on new prompts**: 21 to 8, as before.
+- **Choosing holds, and is smaller than the first set made it look**: 14 to 9 after 20 to 8. Together 34 to 17, and 23 to 5 where the choice was unanimous. The rule that only a unanimous choice counts holds by the plain reader on both sets (three of four is 11 to 12). By the seven questions it held on the first set (14 to 2) and not on this one (5 to 6).
+- **Two things said after the first set did not repeat.** The chosen stories were then easier to follow (7 to 2) and closer to the prompt (14 to 6) than a single told story. Here they are neither (3 to 4, 8 to 12). Those were one set's luck and are withdrawn. What repeats is that choosing gets more wins and that its dialogue is better (12 to 9, then 17 to 8).
+- **The writer is not yet clear enough for him.** Against the plain writer its stories win 26 to 5 and are bigger, with more heart and payoff, but where the readings can tell the two apart on following along it is the plain story that is easier (1 to 6 here, 8 to 16 on the first set). Counted by his rule, 14 of the 32 wins stand. Following along is his first want and it is the one thing neither the brief nor the choosing has moved.
+
 ## Next
 
-1. **A judge that cannot follow polish.** (Dealt, not run: `judge/retell.md`, `tmp/judge/tune-1/handoffs/retell-NN.txt` for retellers on opus; then `variant tune-1-tb tune-1 --kind retell --who both`, `batch tune-1-tb --judge judge/judge-6.md --per 10`, score. For the polish check the rewritten losers need retelling too.) A reader retells each story plainly (what happens, in order, the turn, the last beat, each joke's idea), and the pair judge chooses between the two retellings. Try it on `tune-1` untouched and on the rewritten sets (`tune-1-rl`): it is wanted if it stays near 75% and does not move when the loser is rewritten.
-2. **A steadier mark.** Give the solo reader three fixed reference stories from the study split with their marks (a 2, a 5, an 8) before it marks, and see whether marks rank `tune-1` contests better than 76%.
-3. If either wins, test it on prompts from an unopened shard (`/home/claude/lab/wp/raw/`), pass mark set first, run once.
-4. The writer baseline (`judge/versus.py`, `tmp/writer/base-1/`): the writer model is out of quota until 2 December; run it on opus if that is still so.
+1. **A Codex reader** (he asked for it: "use my Codex subscription via CLI to compare some judges too"). `judge/codex.py` runs any dealt hand-offs through `codex exec`, with the instructions and stories in the message and the reader started in an empty folder. The CLI (0.172.0) is installed in the cloud workspace under `~/.npm-global`; it needs him to approve a device-code sign-in (`codex login --device-auth`, the code lasts 15 minutes), which only he can do. The first code, sent at 05:13 UTC on 27 November, ran out unused; he has been told to say "codex" for a fresh one. Then, in this order: (a) `batch tune-1 --judge judge/judge-0.md --per 10 --name judge-0-codex --model codex`, `python3 judge/codex.py tune-1 judge-0-codex`, score, and set its rate against opus's 123 of 152; (b) whether it gets any of the pairs every Claude reading misses; (c) what its agreement with opus is worth; (d) whether it also chooses our stories over the people's, the first check on that from outside the model that wrote them: `python3 judge/codex.py --files tmp/writer/base-3/handoffs/rpair-*.txt tmp/writer/base-3/handoffs/ppair-*.txt`, then `python3 judge/versus.py score base-3 --answers answers-codex`; (e) whether it prefers the same one of two of ours: the same with `tmp/writer/own-8/handoffs/between-*.txt` and `between-score own-8 --answers answers-codex`.
+2. **His own reading.** Three of the plain run's stories that the judge marked 9 (prompts `p028`, `p034`, `p023` of `base-2`) were sent to him on 27 November. What he says about them, with his one verdict on `what-the-town-owed-her`, is the only evidence there is on whether the judge's taste among our stories is his.
+3. **Fresh contests.** Part 1 of the collection has been used once (`fresh-1`, built in `/home/claude/lab/wp/fresh-1`, read with `JUDGE_DATA` set to that folder). Parts 2, 3 and 4 in `/home/claude/lab/wp/raw/` are unopened. A further change to the judge that beats what it replaces on `tune-1` and `study-2` is tested on one of them, pass mark set first, run once.
+4. **The planted faults** are done: seven, one for each of his questions, each caught beside the whole story 39 or 40 times in 40 and each losing to a different story (table in the entry on payoff and the prompt).
+5. **The writer.** The instrument is `versus.py between --judge judge/judge-8.md` on the same prompts, read twice in opposite orders, counted where both readings agree and neither found the chosen story the harder to follow, with his seven questions counted one by one. Two plain runs differ by 11 to 17 or 18 on 40 prompts and a second reading does not change that, so set any lead against that and use 80 prompts or more. Where a change is a revision of the same story, set the story against its revision: there the judge is right every time on a planted fault. `versus.py prompts --brief <file>` adds a paragraph to what the plain writer is told. `wants-1` (his seven wants in one paragraph) beats the plain writer 44 to 22 by the plain reader and 57 to 13 by the seven questions, and is bigger, with more heart and payoff, but no easier to follow and no closer to the prompt. Every variant from here is read by both judges: the plain reader's count is the verdict, the seven answers say what changed. Putting following along first in the brief (`wants-2`) did not help: 22 to 34 by the plain reader against the `wants-1` brief, level by wins that stand. `wants-1` is the brief to beat, and two runs of it (`wants-1`, `wants-1b`) exist on the same 40 prompts. Three stories to a prompt with the plain reader choosing (`versus.py pick`) works: the picked story beats a single one 20 to 8 by new readers, and 15 to 2 where the choice was unanimous. **The writer as it stands: the `wants-1` brief, three stories to a prompt, each pair read twice by the plain reader, the story that wins all four of its readings; where none does, another story is written and read against the best so far.** On 40 unseen prompts it beat the plain writer 26 to 5 and a single told story 14 to 9 (plain reader), and it is not easier to follow than the plain writer (1 to 6). Next: (a) following along, his first want: an editor makes each chosen story easier to follow on a first read and changes nothing else, and the result is set against the story it came from (the comparison this judge is surest on) and against the plain writer; (b) the write-another step, to see how many stories it takes to get a unanimous one and whether those beat the three-of-four ones; (c) a second pass that repairs only the places the counting reader lost the thread (few stories have any: 0.20 a story), set against the story it came from. Opus is the writer until the writer model's quota returns on 2 December.
