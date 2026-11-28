@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-11-27T18:16:20+00:00",
+  "supervised_training_prompts": 10028,
+  "training_id_sha256": "282f1e7e7e034db0ad4f653e5d055b28ca5bd935bd731824f9d434efbb6edc11",
+  "reddit": {
+    "reader-fit": {
+      "prompts": 384,
+      "stories": 3212,
+      "winner_arrived_earliest": 259,
+      "top-two": 384,
+      "matched": 318
+    },
+    "tune": {
+      "prompts": 192,
+      "stories": 1922,
+      "winner_arrived_earliest": 128,
+      "top-two": 192,
+      "matched": 146
+    },
+    "confirm": {
+      "prompts": 240,
+      "stories": 1967,
+      "winner_arrived_earliest": 158,
+      "top-two": 240,
+      "matched": 194
+    }
+  },
+  "overlap_with_earlier_shards": {
+    "confirm_titles": 0,
+    "confirm_story_hashes": 0
+  }
+}

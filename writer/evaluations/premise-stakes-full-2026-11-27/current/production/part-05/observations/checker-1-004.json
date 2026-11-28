@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"When Nina wakes, she says she was abducted “six hours earlier.” Oru had already “spent six hours asking me questions” before Nina lay down, leaving no time for the sleep Oru and Kes spent trying to wake her from.\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efb-a981-7123-bd20-4326c10649d2",
+  "duration_ms": 8098,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "d5d0737a8833ed498419bd4230e0ea2565da7353e3fce151765ee6ecfab2a9e3",
+  "started_utc": "2026-11-27T21:48:58+00:00",
+  "finished_utc": "2026-11-27T21:49:07+00:00"
+}

@@ -1,0 +1,222 @@
+{
+  "machines": {
+    "order": [
+      "B",
+      "A"
+    ],
+    "scores": {
+      "A": 4.923193632000084,
+      "B": 5.132329810599863
+    },
+    "reddit_probabilities": {
+      "A": 0.45815818898493976,
+      "B": 0.5418418110150602
+    },
+    "choice": "B",
+    "recommended": null,
+    "reason": "the incumbent and calibrated readings did not confirm the same winner",
+    "learned_choice": "B",
+    "reader_marks": {
+      "A": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 4.0,
+        "laugh": 2.0,
+        "talk": 5.0,
+        "size": 3.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 8.0,
+        "order_gap": 0.0
+      },
+      "B": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 5.0,
+        "laugh": 2.0,
+        "talk": 5.0,
+        "size": 4.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 9.0,
+        "order_gap": 0.0
+      }
+    }
+  },
+  "body": {
+    "order": [
+      "A",
+      "B"
+    ],
+    "scores": {
+      "A": 5.070572642611957,
+      "B": 5.161697533022233
+    },
+    "reddit_probabilities": {
+      "A": 0.48173406604227337,
+      "B": 0.5182659339577267
+    },
+    "choice": "A",
+    "recommended": null,
+    "reason": "the incumbent and calibrated readings did not confirm the same winner",
+    "learned_choice": "B",
+    "reader_marks": {
+      "A": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 5.0,
+        "laugh": 3.0,
+        "talk": 5.0,
+        "size": 4.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 9.0,
+        "order_gap": 0.0
+      },
+      "B": {
+        "readings": 2,
+        "follow": 4.0,
+        "heart": 4.0,
+        "laugh": 5.0,
+        "talk": 5.0,
+        "size": 5.0,
+        "payoff": 4.5,
+        "prompt": 5.0,
+        "appeal": 8.5,
+        "order_gap": 0.0
+      }
+    }
+  },
+  "town": {
+    "order": [
+      "B",
+      "A"
+    ],
+    "scores": {
+      "A": 4.951227347667476,
+      "B": 5.06794756684337
+    },
+    "reddit_probabilities": {
+      "A": 0.47661016409319007,
+      "B": 0.5233898359068099
+    },
+    "choice": "B",
+    "recommended": null,
+    "reason": "the incumbent and calibrated readings did not confirm the same winner",
+    "learned_choice": "B",
+    "reader_marks": {
+      "A": {
+        "readings": 2,
+        "follow": 4.5,
+        "heart": 4.0,
+        "laugh": 2.5,
+        "talk": 5.0,
+        "size": 4.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 8.0,
+        "order_gap": 0.0
+      },
+      "B": {
+        "readings": 2,
+        "follow": 4.5,
+        "heart": 5.0,
+        "laugh": 4.0,
+        "talk": 5.0,
+        "size": 5.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 9.0,
+        "order_gap": 0.0
+      }
+    }
+  },
+  "briefcase": {
+    "order": [
+      "B",
+      "A"
+    ],
+    "scores": {
+      "A": 3.7160532477788277,
+      "B": 4.7080186619570545
+    },
+    "reddit_probabilities": {
+      "A": 0.31094398514444266,
+      "B": 0.6890560148555575
+    },
+    "choice": "B",
+    "recommended": "B",
+    "reason": "both readings agreed and could follow the preferred story",
+    "learned_choice": "B",
+    "reader_marks": {
+      "A": {
+        "readings": 2,
+        "follow": 3.5,
+        "heart": 3.0,
+        "laugh": 4.0,
+        "talk": 4.5,
+        "size": 2.0,
+        "payoff": 4.0,
+        "prompt": 5.0,
+        "appeal": 7.0,
+        "order_gap": 0.0
+      },
+      "B": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 4.0,
+        "laugh": 5.0,
+        "talk": 5.0,
+        "size": 2.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 9.0,
+        "order_gap": 0.0
+      }
+    }
+  },
+  "dragons": {
+    "order": [
+      "B",
+      "A"
+    ],
+    "scores": {
+      "A": 4.756415988216064,
+      "B": 4.6101019284465
+    },
+    "reddit_probabilities": {
+      "A": 0.5293079948469027,
+      "B": 0.4706920051530973
+    },
+    "choice": "B",
+    "recommended": null,
+    "reason": "the incumbent and calibrated readings did not confirm the same winner",
+    "learned_choice": "A",
+    "reader_marks": {
+      "A": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 5.0,
+        "laugh": 4.0,
+        "talk": 5.0,
+        "size": 4.5,
+        "payoff": 4.5,
+        "prompt": 4.0,
+        "appeal": 8.0,
+        "order_gap": 0.0
+      },
+      "B": {
+        "readings": 2,
+        "follow": 5.0,
+        "heart": 5.0,
+        "laugh": 5.0,
+        "talk": 5.0,
+        "size": 4.0,
+        "payoff": 5.0,
+        "prompt": 5.0,
+        "appeal": 9.0,
+        "order_gap": 0.0
+      }
+    }
+  }
+}

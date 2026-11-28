@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"“Nettle was waiting on the Pacific side,” and the last calf “surfaced beside Nettle.” The story then says “Nettle made it back,” although she was already there. Reed was the sister trapped on the Sirius side.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The dogs leave the gates and run “up the switchbacks we’d taken three days to climb.” The searchers climbed those switchbacks to reach the gates, so the dogs retracing their route would be going downhill.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea9-93b9-7ce1-9f1f-2c6322e95022",
+  "duration_ms": 8868,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3a548f8e02a7d7c316b0221b6bb50975479a20d136a3f97ec541d271aed010fb",
+  "started_utc": "2026-11-27T20:19:19+00:00",
+  "finished_utc": "2026-11-27T20:19:28+00:00"
+}

@@ -106,12 +106,14 @@ is what a judge is pointed into, and tmp/judge-held/<run>/key.json, which
 says which story won and which no judge is ever given.
 """
 import gzip
+import io
 import os
 import hashlib
 import json
 import math
 import random
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -126,7 +128,15 @@ def arg(argv, name, default=None):
 
 
 def table():
-    with gzip.open(DATA / "table.jsonl.gz", "rt", encoding="utf-8") as fh:
+    source = DATA / "table.jsonl.gz"
+    if not source.exists() and DATA == ROOT / "dataset" and not os.environ.get("JUDGE_DATA"):
+        # The text folders can outlive a removed local index. Read the tracked index in place.
+        try:
+            blob = subprocess.check_output(["git", "show", "HEAD:dataset/table.jsonl.gz"], cwd=ROOT, stderr=subprocess.DEVNULL)
+        except (FileNotFoundError, subprocess.CalledProcessError):
+            raise FileNotFoundError(f"Missing {source}. Build the dataset or set JUDGE_DATA to an existing build.") from None
+        source = io.BytesIO(blob)
+    with gzip.open(source, "rt", encoding="utf-8") as fh:
         return [json.loads(l) for l in fh if l.strip()]
 
 
@@ -244,7 +254,7 @@ def write_pair(work, name, prompt, c, first_wins, votes):
     if votes:
         won, lost = "%d votes: the readers' choice" % c["votes"][0], "%d votes" % c["votes"][1]
         heads = [heads[0] + " (%s)" % (won if first_wins else lost), heads[1] + " (%s)" % (lost if first_wins else won)]
-    body = ["# Pair %s" % name, "", "Two stories written to the same prompt on r/WritingPrompts, by different people.",
+    body = ["# Pair %s" % name, "", "Two stories written to the same prompt.",
             "", "## The prompt", "", "> [WP] " + prompt, "", heads[0], "",
             w if first_wins else l, "", heads[1], "", l if first_wins else w, ""]
     (work / "pairs" / (name + ".md")).write_text("\n".join(body), encoding="utf-8", newline="\n")
@@ -397,6 +407,9 @@ def solo(argv):
     hands = [[] for _ in range(n_hands)]
     for n in names:                              # never both stories of a pair to one reader
         ok = [h for h in hands if len(h) < per and not any(x.split("-")[0] == n.split("-")[0] for x in h)]
+        if not ok:
+            hands.append([])
+            ok = [hands[-1]]
         min(ok, key=len).append(n)
     for i, hand in enumerate(hands, 1):
         who = "%s-%02d" % (label, i)
@@ -405,7 +418,7 @@ def solo(argv):
                  "You have been started by the Agent of the story-computing-machine repository at %s." % ROOT,
                  "",
                  "Read %s first and follow it exactly. It is your whole job. You are given %d stories, each written "
-                 "by a different person to a different prompt. Finish one before you open the next."
+                 "to a different prompt. Finish one before you open the next."
                  % (ROOT / judge, len(hand)),
                  "",
                  "Your files, to be read in this order:",
@@ -435,10 +448,16 @@ def solo_marks(run, label):
     for path in sorted((work / "answers").glob(label + "-[0-9]*.md")):
         for m in re.finditer(r"^ONE (p\d+)-(one|two)[ \t]+(.+?)[ \t]*$", path.read_text(encoding="utf-8"), re.M):
             got = {k: VALUE[v] for k, v in re.findall(r"([a-z]+)=(yes|somewhat|no)\b", m.group(3))}
-            g = re.search(r"glad=(\d+(?:\.\d+)?)", m.group(3))
-            if g:
-                got["glad"] = float(g.group(1)) / 10.0
-            out.setdefault(m.group(1), {})[m.group(2)] = got
+            for k, v in re.findall(r"\b(lost|drift|laugh|care)=(\d+)\b(?!\.)", m.group(3)):
+                got[k] = int(v)
+            g = re.search(r"\bglad=(\d+(?:\.\d+)?)(?=\s|$)", m.group(3))
+            if not g or not 1 <= float(g.group(1)) <= 10:
+                continue
+            got["glad"] = float(g.group(1)) / 10.0
+            sides = out.setdefault(m.group(1), {})
+            if m.group(2) in sides:
+                sys.exit("Duplicate solo ballot for %s-%s" % (m.group(1), m.group(2)))
+            sides[m.group(2)] = got
     return {p: v for p, v in out.items() if len(v) == 2}
 
 
@@ -458,9 +477,12 @@ def solo_score(argv):
                 continue
             w = d["readers_chose"]
             l = "two" if w == "one" else "one"
-            rows.append((d, {k: got[p][w].get(k, 0.5) - got[p][l].get(k, 0.5) for k in got[p][w]}))
+            rows.append((d, {k: got[p][w][k] - got[p][l][k] for k in got[p][w].keys() & got[p][l].keys()}))
         print("%s, stories read alone: %d pairs" % (label, len(rows)))
         if not rows:
+            if Path(key["dealt"][label]["judge"]).stem == "reader-notes":
+                expected = sum(not d.get("void") for d in key["pairs"].values())
+                print("  mark with counts breaking ties: 0 right, 0 wrong, 0 level, %d missing of %d" % (expected, expected))
             continue
         def show(name, scores):
             right = sum(1.0 if s > 1e-9 else 0.5 if abs(s) <= 1e-9 else 0.0 for s in scores)
@@ -471,6 +493,15 @@ def solo_score(argv):
                   % (name, right, len(scores), round(100 * right / len(scores)), round(100 * lo), round(100 * hi), ties,
                      sum(s > 0 for s in clear), len(clear)))
         show("the mark out of ten", [d.get("glad", 0.0) for _, d in rows])
+        if Path(key["dealt"][label]["judge"]).stem == "reader-notes" or any("lost" in d for _, d in rows):
+            counts = ("lost", "drift", "laugh", "care")
+            ranked = [d["glad"] if abs(d["glad"]) > 1e-9 else d["laugh"] + d["care"] - d["lost"] - d["drift"]
+                      for _, d in rows if abs(d["glad"]) > 1e-9 or all(k in d for k in counts)]
+            right = sum(s > 1e-9 for s in ranked)
+            wrong = sum(s < -1e-9 for s in ranked)
+            expected = sum(not d.get("void") for d in key["pairs"].values())
+            print("  mark with counts breaking ties: %d right, %d wrong, %d level, %d missing of %d" %
+                  (right, wrong, len(ranked) - right - wrong, expected - len(ranked), expected))
         if weights:
             show("the weighted questions", [sum(weights[k] * d.get(k, 0.0) for k in weights) for _, d in rows])
             show("both added together", [sum(weights[k] * d.get(k, 0.0) for k in weights) / 3.0 + 10 * d.get("glad", 0.0)
@@ -513,7 +544,7 @@ def variant(argv):
                 text[side] = story(d["prompt id"], d["winner"] if won else d["loser"])
         if len(text) < 2:
             continue
-        body = ["# Pair %s" % p, "", "Two stories written to the same prompt on r/WritingPrompts, by different people.",
+        body = ["# Pair %s" % p, "", "Two stories written to the same prompt.",
                 "", "## The prompt", "", "> [WP] " + rows[d["prompt id"]]["prompt"], "", "## Story one", "",
                 text["one"], "", "## Story two", "", text["two"], ""]
         (work / "pairs" / (p + ".md")).write_text("\n".join(body), encoding="utf-8", newline="\n")
@@ -683,7 +714,7 @@ def wilson(k, n, z=1.96):
         return 0.0, 0.0
     p = k / n
     centre, spread = p + z * z / (2 * n), z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
-    return (centre - spread) / (1 + z * z / n), (centre + spread) / (1 + z * z / n)
+    return max(0.0, (centre - spread) / (1 + z * z / n)), min(1.0, (centre + spread) / (1 + z * z / n))
 
 
 def line(label, got):
@@ -695,6 +726,12 @@ def line(label, got):
                                                                           round(100 * lo), round(100 * hi))
 
 
+def original_side(side, flipped):
+    if flipped and side in ("one", "two"):
+        return "two" if side == "one" else "one"
+    return side
+
+
 def answers(run, key, label):
     """{pair: (choice, how sure)} for one set of judges, turned back round if they were handed the pairs flipped."""
     work, _ = folders(run)
@@ -703,10 +740,10 @@ def answers(run, key, label):
     for path in sorted((work / "answers").glob(label + "-[0-9]*.md")):
         for m in re.finditer(r"^PAIR (p\d+) (one|two)(?:[ \t]+(sure|fairly|toss))?[ \t]*$",
                              path.read_text(encoding="utf-8"), re.M):
-            pick = m.group(2)
-            if flipped:
-                pick = "two" if pick == "one" else "one"
-            out[m.group(1)] = (pick, m.group(3))
+            if m.group(1) in key["pairs"]:
+                if m.group(1) in out:
+                    sys.exit("Duplicate pair choice for %s in %s" % (m.group(1), label))
+                out[m.group(1)] = (original_side(m.group(2), flipped), m.group(3))
     return out
 
 
@@ -720,9 +757,7 @@ def marks(run, key, label):
     out = {}
     for path in sorted((work / "answers").glob(label + "-[0-9]*.md")):
         for m in re.finditer(r"^ANS (p\d+) (one|two)[ \t]+(.+?)[ \t]*$", path.read_text(encoding="utf-8"), re.M):
-            side = m.group(2)
-            if flipped:
-                side = "two" if side == "one" else "one"
+            side = original_side(m.group(2), flipped)
             got = {}
             for k, v in re.findall(r"([a-z]+)=(yes|somewhat|no)\b", m.group(3)):
                 got[k] = VALUE[v]
@@ -913,28 +948,34 @@ def three(argv):
     run, label = argv[2], arg(argv, "--name", "judge-7")
     work, _ = folders(run)
     key = read_key(run)
-    choice, said = {}, {}
+    choice, said = answers(run, key, label), {}
+    flipped = key["dealt"][label].get("flipped", False)
     for path in sorted((work / "answers").glob(label + "-[0-9]*.md")):
         text = path.read_text(encoding="utf-8")
-        for m in re.finditer(r"^PAIR (p\d+) (one|two)(?:[ \t]+(sure|fairly|toss))?[ \t]*$", text, re.M):
-            choice[m.group(1)] = (m.group(2), m.group(3))
         for m in re.finditer(r"^CMP (p\d+)[ \t]+(.+?)[ \t]*$", text, re.M):
-            said[m.group(1)] = dict(re.findall(r"([a-z]+)=(one|two|same)\b", m.group(2)))
-    pairs = [p for p in choice if p in said and not key["pairs"][p].get("void")]
+            if m.group(1) in said:
+                sys.exit("Duplicate comparison for %s in %s" % (m.group(1), label))
+            said[m.group(1)] = {q: original_side(side, flipped)
+                                for q, side in re.findall(r"([a-z]+)=(one|two|same)\b", m.group(2))}
+    pairs = [p for p in choice if not key["pairs"][p].get("void")]
     if not pairs:
-        sys.exit("%s has no answers from %s with CMP lines." % (run, label))
+        sys.exit("%s has no choices from %s." % (run, label))
+    reported = sum(p in said for p in pairs)
+    said = {p: said.get(p, {}) for p in pairs}
     readers = lambda p: key["pairs"][p]["readers_chose"]
     show = lambda rows: "%3d of %3d (%.0f%%)" % (sum(choice[p][0] == readers(p) for p in rows), len(rows),
                                                  100.0 * sum(choice[p][0] == readers(p) for p in rows) / max(1, len(rows)))
     print("%s, %s: %d contests, its choice right %s" % (run, label, len(pairs), show(pairs)))
+    print("  comparative answers supplied for %d of %d choices" % (reported, len(pairs)))
     for q, words in QUESTIONS:
         named = [p for p in pairs if said[p].get(q) in ("one", "two")]
         if not any(q in said[p] for p in pairs):
             continue
-        print("  %-22s names a story in %3d; it is the readers' story in %3d (%.0f%%); it is the story the judge chose in %3d"
+        print("  %-22s names a story in %3d; it is the readers' story in %3d (%.0f%%); it is the story the judge chose in %3d; %d same, %d missing"
               % (words, len(named), sum(said[p][q] == readers(p) for p in named),
                  100.0 * sum(said[p][q] == readers(p) for p in named) / max(1, len(named)),
-                 sum(said[p][q] == choice[p][0] for p in named)))
+                 sum(said[p][q] == choice[p][0] for p in named), sum(said[p].get(q) == "same" for p in pairs),
+                 sum(q not in said[p] for p in pairs)))
     easier = [p for p in pairs if said[p].get("follow") == choice[p][0]]
     harder = [p for p in pairs if said[p].get("follow") in ("one", "two") and said[p]["follow"] != choice[p][0]]
     print("  it chose the story it found easier to follow: right %s" % show(easier))

@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "pid": "s2-021857",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c005",
+        "c007",
+        "c002",
+        "c004",
+        "c010"
+      ]
+    },
+    {
+      "pid": "s2-028682",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c004",
+        "c005",
+        "c006",
+        "c007"
+      ]
+    },
+    {
+      "pid": "s2-029354",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c009",
+        "c001",
+        "c002",
+        "c008",
+        "c006",
+        "c012",
+        "c005"
+      ]
+    },
+    {
+      "pid": "s0-026579",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "86d3f5afb17c92dd5b7a045f459b2a71fc04ba860137a5db39e93dc98dc357bb",
+  "reason": "You've hit your weekly limit · resets Dec 2, 7pm (America/Toronto)",
+  "started_utc": "2026-11-27T17:41:47+00:00",
+  "finished_utc": "2026-11-27T17:41:51+00:00"
+}

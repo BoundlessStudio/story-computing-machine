@@ -1,0 +1,116 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s2-033486",
+      "slot": 13,
+      "order": 2,
+      "sides": [
+        "c012",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-045422",
+      "slot": 13,
+      "order": 2,
+      "sides": [
+        "c028",
+        "c018"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-010214",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c014"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-010645",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-016914",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-017897",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-019516",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c015"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-021671",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-022620",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c006",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-041305",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c007",
+        "c009"
+      ]
+    }
+  ],
+  "request_sha256": "4439a15e52d70a4d347df91020adf0724d1d5a8c2f240f6c891fe1cee3a1786b",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:01:54+00:00",
+  "finished_utc": "2026-11-27T17:02:01+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 one fairly\nPAIR p002 two fairly\nPAIR p003 one toss\nPAIR p004 two fairly\nPAIR p005 two toss\nPAIR p006 two sure\nPAIR p007 two fairly\nPAIR p008 one fairly\nPAIR p009 two toss\nPAIR p010 two fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "69b387f2-bec7-4b5a-8400-2bd59b5ec650",
+  "duration_ms": 4567,
+  "stop_reason": "end_turn"
+}

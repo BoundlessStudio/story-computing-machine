@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "pid": "s1-026652",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c005",
+        "c008"
+      ]
+    },
+    {
+      "pid": "s1-026792",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s1-026857",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s1-027378",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c004"
+      ]
+    },
+    {
+      "pid": "s1-027529",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s1-027832",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s1-028081",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "pid": "s1-028602",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c016"
+      ]
+    }
+  ],
+  "request_sha256": "0d94b9e6bd108eef4450de94c83c1411a11622b165b6e8c2747d6343c420ef98",
+  "reason": "CLI exit 1, no JSON result",
+  "started_utc": "2026-11-27T17:39:19+00:00",
+  "finished_utc": "2026-11-27T17:39:22+00:00"
+}

@@ -1,0 +1,3 @@
+# Give the ending something worth paying off
+
+Read the prompt and the whole story as a first-time reader. Find the decision, relationship or risk that makes the ending matter. If the payoff is already earned, return the draft as written. If it feels abrupt or spelled out, make a focused edit that lets an earlier action, detail or promise carry meaning into the ending. Let the outcome make a concrete difference to someone. Let the reader feel that difference through what the characters do, say or notice. Preserve the story's voice, premise, central events, clarity and intentional humor. Return the complete story alone.

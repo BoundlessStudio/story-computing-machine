@@ -1,0 +1,26 @@
+{
+  "public_prompt": "s2-023490",
+  "system": "You write original short fiction. Answer only with the finished story, no title, commentary, or markdown fences. Use no tools or outside material.",
+  "request": "Write a complete original story of roughly 300–450 words in response to this public writing prompt. Choose your own characters, viewpoint and ending.\n\nThe white noise from machines used to sound like gibberish to you, but over time you realize it's a language.",
+  "packet_sha256": "2df34fd0a721c7c3b794c109d2d45a19f9dad18fc564a09abb4350750029d157",
+  "drafts": {
+    "A": {
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "request_id": "18c4cab6-1da1-4ddf-9649-1557086aca33",
+      "duration_ms": 14742,
+      "stop_reason": "end_turn",
+      "sha256": "b14e7f34fc37c8731813d5171a15eff3c3130ab56c7b5238834a587858a07202"
+    },
+    "B": {
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "request_id": "568de97e-5bd2-495e-8452-88065afa89de",
+      "duration_ms": 13073,
+      "stop_reason": "end_turn",
+      "sha256": "77a9807e7721123c292f24f15cfb247d57585ec868c6db3aa83abca3e04c986c"
+    }
+  }
+}

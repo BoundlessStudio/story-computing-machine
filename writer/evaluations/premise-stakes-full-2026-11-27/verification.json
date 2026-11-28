@@ -1,0 +1,84 @@
+{
+  "audit_implementation_sha256": "33d240041ab5778edc36f6de9418cec7ba73558f69a8766b49c77f9da2eeed75",
+  "prompts": 160,
+  "readers": {
+    "plain": {
+      "new": 101,
+      "current": 23,
+      "unresolved": 36,
+      "one_sided_p": 3.736307168130348e-13
+    },
+    "judge": {
+      "new": 84,
+      "current": 42,
+      "unresolved": 34,
+      "one_sided_p": 0.00011498882273707614
+    },
+    "both_readers": {
+      "new": 78,
+      "current": 21,
+      "unresolved": 61,
+      "one_sided_p": 3.4411591191509143e-09
+    }
+  },
+  "production": {
+    "current": {
+      "selection_ballots": 1184,
+      "initially_settled": 78,
+      "settled_by_five": 148,
+      "fourth_drafts": 82,
+      "fifth_drafts": 30,
+      "drafts": 592,
+      "repair_requests": 90,
+      "edited_stories": 90
+    },
+    "premise-stakes": {
+      "selection_ballots": 1148,
+      "initially_settled": 92,
+      "settled_by_five": 150,
+      "fourth_drafts": 68,
+      "fifth_drafts": 26,
+      "drafts": 574,
+      "repair_requests": 86,
+      "edited_stories": 85
+    }
+  },
+  "terms": {
+    "prompts": {
+      "water": 1,
+      "river": 0,
+      "flood": 0
+    },
+    "current": {
+      "water": 136,
+      "river": 81,
+      "flood": 58
+    },
+    "premise-stakes": {
+      "water": 98,
+      "river": 48,
+      "flood": 25
+    }
+  },
+  "unique_requests": 2484,
+  "requests_by_stage": {
+    "selection": 588,
+    "observations": 320,
+    "drafting": 1166,
+    "repair": 176,
+    "final_pair": 156,
+    "final_field": 78
+  },
+  "discarded_writer_attempts": {
+    "current": 8,
+    "premise-stakes": 19
+  },
+  "discarded_production_reader_attempts": {
+    "current": 71,
+    "premise-stakes": 39
+  },
+  "discarded_final_reader_attempts": 134,
+  "final_pair_ballots": 640,
+  "final_individual_story_ratings": 640,
+  "ballots_sha256": "d031e625a672711dab8365df5fa5dc37ef867ed74b4d899ec56150d95daaea91"
+}

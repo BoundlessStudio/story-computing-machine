@@ -1,0 +1,2212 @@
+{
+  "readers": {
+    "judge": {
+      "incumbent": 1,
+      "challenger": 6,
+      "unresolved": 73,
+      "net_challenger_preference": 0.0625,
+      "net_exact95": [
+        -0.05320506109625036,
+        0.16851501532114166
+      ],
+      "exact_sign_p": 0.125
+    },
+    "plain": {
+      "incumbent": 1,
+      "challenger": 6,
+      "unresolved": 73,
+      "net_challenger_preference": 0.0625,
+      "net_exact95": [
+        -0.05320506109625036,
+        0.16851501532114166
+      ],
+      "exact_sign_p": 0.125
+    },
+    "both_readers": {
+      "incumbent": 1,
+      "challenger": 6,
+      "unresolved": 73,
+      "net_challenger_preference": 0.0625,
+      "net_exact95": [
+        -0.05320506109625036,
+        0.16851501532114166
+      ],
+      "exact_sign_p": 0.125
+    },
+    "qualified": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    }
+  },
+  "traits": {
+    "follow": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "heart": {
+      "incumbent": 0,
+      "challenger": 1,
+      "unresolved": 79,
+      "net_challenger_preference": 0.0125,
+      "net_exact95": [
+        -0.053144961699075934,
+        0.07713118207747068
+      ],
+      "exact_sign_p": 1.0
+    },
+    "laugh": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "talk": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "size": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "payoff": {
+      "incumbent": 0,
+      "challenger": 4,
+      "unresolved": 76,
+      "net_challenger_preference": 0.05,
+      "net_exact95": [
+        -0.042151584094499095,
+        0.13469449100758651
+      ],
+      "exact_sign_p": 0.125
+    },
+    "prompt": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    }
+  },
+  "per_prompt": {
+    "s3-033248": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-021936": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-042607": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-004626": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-022777": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-004414": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-036359": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-003469": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-010200": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-047554": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-007610": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-019796": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-002800": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "payoff",
+        "heart": "payoff",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-039832": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-041390": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-019081": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-014758": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-004169": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-041755": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-052595": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-030606": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-000214": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-024686": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-046674": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-016216": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-044083": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-037350": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "payoff",
+        "heart": "payoff",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-027491": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-002075": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-010185": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-018805": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-012697": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-002138": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-029199": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-007000": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "payoff",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "payoff",
+        "laugh": null,
+        "talk": "payoff",
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-021155": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-006850": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-021391": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-010679": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-003987": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-026875": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-026136": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s3-041980": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-038324": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-045958": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-031676": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-050854": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-004367": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "payoff",
+        "laugh": null,
+        "talk": "payoff",
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-028204": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-037996": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-032661": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-019161": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-044380": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-001216": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-044837": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-021476": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-040255": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-004717": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-016605": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-048637": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-031249": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-034864": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-049325": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-030270": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-014120": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-020031": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-002552": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-039970": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-013728": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-050230": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-019270": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "payoff",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-048344": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-045265": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-019503": {
+      "judge": "payoff",
+      "plain": "payoff",
+      "both_readers": "payoff",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "payoff",
+        "heart": "payoff",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "payoff",
+        "prompt": null
+      }
+    },
+    "s3-023924": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-041369": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-000086": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-037826": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-010025": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s3-000765": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    }
+  },
+  "seven_question_traits": {
+    "follow": {
+      "incumbent": 0,
+      "challenger": 3,
+      "unresolved": 77,
+      "net_challenger_preference": 0.0375,
+      "net_exact95": [
+        -0.04731854865534752,
+        0.11671178123998269
+      ],
+      "exact_sign_p": 0.25
+    },
+    "heart": {
+      "incumbent": 2,
+      "challenger": 6,
+      "unresolved": 72,
+      "net_challenger_preference": 0.05,
+      "net_exact95": [
+        -0.07379358671007835,
+        0.16657244253349907
+      ],
+      "exact_sign_p": 0.2890625
+    },
+    "laugh": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "talk": {
+      "incumbent": 0,
+      "challenger": 2,
+      "unresolved": 78,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.051202388911433354,
+        0.09771970769129866
+      ],
+      "exact_sign_p": 0.5
+    },
+    "size": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "payoff": {
+      "incumbent": 1,
+      "challenger": 6,
+      "unresolved": 73,
+      "net_challenger_preference": 0.0625,
+      "net_exact95": [
+        -0.05320506109625036,
+        0.16851501532114166
+      ],
+      "exact_sign_p": 0.125
+    },
+    "prompt": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    }
+  },
+  "prompts": 80,
+  "identical": 72,
+  "challenger": "payoff",
+  "plain_positive_p": 0.0625
+}

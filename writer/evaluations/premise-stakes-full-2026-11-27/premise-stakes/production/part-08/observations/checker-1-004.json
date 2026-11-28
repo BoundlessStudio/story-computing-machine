@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The cake is already iced before the audience arrives («By the time the audience arrived, I’d iced his cake»), but she says she is still icing it at the start of the performance («when it went up I was icing the cake»).\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"«On the tenth day, the commander let the first sixty prisoners walk home.» Tomas is in «the second group», which his mother waits for «that morning», but when he comes out she tells him the first sixty left the day before («Sixty yesterday. You’re the twenty-third today»).\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef1-c793-7922-940e-5566804e6dc9",
+  "duration_ms": 10786,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "e6c9c0cc2be63473c27245fe33b57b83c63abd3d2b8c0d05551f4d4b400bb534",
+  "started_utc": "2026-11-27T21:38:11+00:00",
+  "finished_utc": "2026-11-27T21:38:22+00:00"
+}

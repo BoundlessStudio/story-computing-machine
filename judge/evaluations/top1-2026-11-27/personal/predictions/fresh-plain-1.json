@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "fresh",
+      "order": 1,
+      "slot": 0,
+      "sides": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "request_sha256": "5e8e5afc1b2f17b4b9d2b535d7d2f62996a2de02bf6982d542bfdbf3e5dfc03b",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:02:10+00:00",
+  "finished_utc": "2026-11-27T17:02:15+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two toss",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "0363ae67-d5b4-4e15-a658-9bff00bfd648",
+  "duration_ms": 3072,
+  "stop_reason": "end_turn"
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"He says, “I caught the bottom rung with one hand,” but then says, “I got my foot onto the rung below.” There cannot be another rung below the bottom one.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The radio woman reports, “There are sixty-three of us,” and the narrator confirms, “With you it is.” She comes through with him and Sevi, yet “in front of us were sixty-three people in borrowed blankets.” With the radio woman still beside him, only sixty-two of the evacuees could be in front of them.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-5a8f-7451-9547-709abafdd0ab",
+  "duration_ms": 7678,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3e0015bff566d2b8d6646c3f318976e0667dfe0bc95f07ec5b4c2eb64b441e03",
+  "started_utc": "2026-11-27T21:20:14+00:00",
+  "finished_utc": "2026-11-27T21:20:22+00:00"
+}

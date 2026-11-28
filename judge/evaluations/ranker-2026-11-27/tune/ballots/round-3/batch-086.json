@@ -1,0 +1,96 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s0-026397",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-029228",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c005",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-029579",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c009",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-030018",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c007",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-031361",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c003",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-032506",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c013",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s0-033833",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c013",
+        "c014"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-021257",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c006",
+        "c008"
+      ]
+    }
+  ],
+  "request_sha256": "6a142c807dbf4bb040f90e7d51e5504ff8f6891dda8bac3299dbb6a660f44891",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:41:05+00:00",
+  "finished_utc": "2026-11-27T17:41:11+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 one toss\nPAIR p002 two fairly\nPAIR p003 one fairly\nPAIR p004 two fairly\nPAIR p005 one fairly\nPAIR p006 one fairly\nPAIR p007 one fairly\nPAIR p008 one fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "3168b1e0-c36e-4aa5-b213-d53e0f0f0537",
+  "duration_ms": 3054,
+  "stop_reason": "end_turn"
+}

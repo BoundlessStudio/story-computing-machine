@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Anna removes Otis’s paw from the laptop to reopen it: “I lifted it and opened the laptop.” A few lines later, “Otis took his paw off the laptop,” though he hasn’t put it back.\"]},\n  \"s004\": {\"clash\": [\"The first account puts the moon’s return before the rescue: “God put the moon back while she was still looking. A man in a fishing boat picked her up.” God later says hearing the fisherman was what made him relent: the woman “decided the fisherman had a lovely voice” and God “wanted to let her hear him finish his sentence.”\", \"The narrator first says “Sam died that evening” and then had to ask God to move “so I could get my arms around my boy.” Later, Sam is still alive during that embrace, deliberately “trying to get his head a little closer to your chin.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-1b84-70c2-9b65-0c96cadf9e2f",
+  "duration_ms": 12905,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "f4fdf901516170616008b054b120b8635810a4b7c61eec45718d1812877b0bd6",
+  "started_utc": "2026-11-27T21:51:39+00:00",
+  "finished_utc": "2026-11-27T21:51:52+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "machines": {
+    "judge": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": true
+    }
+  },
+  "body": {
+    "judge": {
+      "choice": "A",
+      "reverse": "A",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "A",
+      "reverse": "A",
+      "accepted": true
+    }
+  },
+  "town": {
+    "judge": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": true
+    }
+  },
+  "briefcase": {
+    "judge": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": true
+    }
+  },
+  "dragons": {
+    "judge": {
+      "choice": "B",
+      "reverse": "B",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "A",
+      "reverse": "B",
+      "accepted": false
+    }
+  }
+}

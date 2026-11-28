@@ -1,0 +1,201 @@
+{
+  "metrics": {
+    "field": {
+      "text-raw": {
+        "correct": 63,
+        "n": 192,
+        "mrr": 0.5242102175466146,
+        "top_two": 119,
+        "pair_concordance": 0.5977094445073042,
+        "near_or_later_concordance": 0.637980651463816
+      },
+      "text-adjusted": {
+        "correct": 50,
+        "n": 192,
+        "mrr": 0.47688669075637585,
+        "top_two": 103,
+        "pair_concordance": 0.5804977814569181,
+        "near_or_later_concordance": 0.6399800271990492
+      },
+      "semantic": {
+        "correct": 42,
+        "n": 192,
+        "mrr": 0.44734602458556755,
+        "top_two": 99,
+        "pair_concordance": 0.5699599365782739,
+        "near_or_later_concordance": 0.5888414689663194
+      },
+      "semantic-adjusted": {
+        "correct": 43,
+        "n": 192,
+        "mrr": 0.4425382375749247,
+        "top_two": 89,
+        "pair_concordance": 0.5702194731870268,
+        "near_or_later_concordance": 0.6014317715282022
+      },
+      "local-top": {
+        "correct": 62,
+        "n": 192,
+        "mrr": 0.5238866087786124,
+        "top_two": 117,
+        "pair_concordance": 0.6022965043196091,
+        "near_or_later_concordance": 0.648721172472809
+      },
+      "local-joint": {
+        "correct": 61,
+        "n": 192,
+        "mrr": 0.5206881268921709,
+        "top_two": 114,
+        "pair_concordance": 0.6045343013150757,
+        "near_or_later_concordance": 0.6458640347080091
+      },
+      "local-equal-exposure": {
+        "correct": 52,
+        "n": 192,
+        "mrr": 0.49525959402946795,
+        "top_two": 111,
+        "pair_concordance": 0.5945134503725362,
+        "near_or_later_concordance": 0.6243365284786457
+      }
+    },
+    "pair": {
+      "text-raw": {
+        "top_two": {
+          "correct": 119,
+          "n": 192,
+          "mrr": 0.8098958333333334,
+          "top_two": 119,
+          "pair_concordance": 0.6197916666666666,
+          "near_or_later_concordance": 0.6436781609195402
+        },
+        "matched": {
+          "correct": 99,
+          "n": 146,
+          "mrr": 0.839041095890411,
+          "top_two": 99,
+          "pair_concordance": 0.678082191780822,
+          "near_or_later_concordance": 0.678082191780822
+        },
+        "macro_accuracy": 0.6489369292237444
+      },
+      "text-adjusted": {
+        "top_two": {
+          "correct": 103,
+          "n": 192,
+          "mrr": 0.7682291666666666,
+          "top_two": 103,
+          "pair_concordance": 0.5364583333333334,
+          "near_or_later_concordance": 0.6091954022988506
+        },
+        "matched": {
+          "correct": 100,
+          "n": 146,
+          "mrr": 0.8424657534246576,
+          "top_two": 100,
+          "pair_concordance": 0.684931506849315,
+          "near_or_later_concordance": 0.684931506849315
+        },
+        "macro_accuracy": 0.6106949200913242
+      },
+      "semantic": {
+        "top_two": {
+          "correct": 99,
+          "n": 192,
+          "mrr": 0.7578125,
+          "top_two": 99,
+          "pair_concordance": 0.515625,
+          "near_or_later_concordance": 0.5287356321839081
+        },
+        "matched": {
+          "correct": 90,
+          "n": 146,
+          "mrr": 0.8082191780821918,
+          "top_two": 90,
+          "pair_concordance": 0.6164383561643836,
+          "near_or_later_concordance": 0.6164383561643836
+        },
+        "macro_accuracy": 0.5660316780821918
+      },
+      "semantic-adjusted": {
+        "top_two": {
+          "correct": 89,
+          "n": 192,
+          "mrr": 0.7317708333333334,
+          "top_two": 89,
+          "pair_concordance": 0.4635416666666667,
+          "near_or_later_concordance": 0.4942528735632184
+        },
+        "matched": {
+          "correct": 85,
+          "n": 146,
+          "mrr": 0.791095890410959,
+          "top_two": 85,
+          "pair_concordance": 0.5821917808219178,
+          "near_or_later_concordance": 0.5821917808219178
+        },
+        "macro_accuracy": 0.5228667237442922
+      },
+      "local-top": {
+        "top_two": {
+          "correct": 109,
+          "n": 192,
+          "mrr": 0.7838541666666666,
+          "top_two": 109,
+          "pair_concordance": 0.5677083333333334,
+          "near_or_later_concordance": 0.6091954022988506
+        },
+        "matched": {
+          "correct": 102,
+          "n": 146,
+          "mrr": 0.8493150684931506,
+          "top_two": 102,
+          "pair_concordance": 0.6986301369863014,
+          "near_or_later_concordance": 0.6986301369863014
+        },
+        "macro_accuracy": 0.6331692351598174
+      },
+      "local-joint": {
+        "top_two": {
+          "correct": 109,
+          "n": 192,
+          "mrr": 0.7838541666666666,
+          "top_two": 109,
+          "pair_concordance": 0.5677083333333334,
+          "near_or_later_concordance": 0.6091954022988506
+        },
+        "matched": {
+          "correct": 102,
+          "n": 146,
+          "mrr": 0.8493150684931506,
+          "top_two": 102,
+          "pair_concordance": 0.6986301369863014,
+          "near_or_later_concordance": 0.6986301369863014
+        },
+        "macro_accuracy": 0.6331692351598174
+      },
+      "local-equal-exposure": {
+        "top_two": {
+          "correct": 109,
+          "n": 192,
+          "mrr": 0.7838541666666666,
+          "top_two": 109,
+          "pair_concordance": 0.5677083333333334,
+          "near_or_later_concordance": 0.6091954022988506
+        },
+        "matched": {
+          "correct": 98,
+          "n": 146,
+          "mrr": 0.8356164383561644,
+          "top_two": 98,
+          "pair_concordance": 0.6712328767123288,
+          "near_or_later_concordance": 0.6712328767123288
+        },
+        "macro_accuracy": 0.6194706050228311
+      }
+    }
+  },
+  "selected": {
+    "field": "text-raw",
+    "pair": "text-raw"
+  }
+}

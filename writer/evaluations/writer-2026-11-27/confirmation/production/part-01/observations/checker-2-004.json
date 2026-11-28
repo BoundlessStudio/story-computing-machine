@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Mara is sixty-one (“Sixty-two on Tuesday”), so “for thirty-one years she’d believed we’d met” on the gatehouse roof puts that meeting at about age thirty. Yet the narrator had already told her about their other lives “when she was twenty-six,” and she then asked “whether I still had the fishing rod.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"After the arrow goes through her coat, Mara “held it up and looked through the hole.” Later the coat is “still skewered to the terrace by my arrow,” as though it had stayed pinned there the whole time.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-b124-7950-8570-b4fb6f7cca7d",
+  "duration_ms": 9317,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "99696eb2e901c657f9a684f584845d17d09e6fd7a47146345063b00a2e19609b",
+  "started_utc": "2026-11-27T19:56:30+00:00",
+  "finished_utc": "2026-11-27T19:56:39+00:00"
+}

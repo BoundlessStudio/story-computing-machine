@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"Will is “two years older than me,” so Tom was born when Will was two. Will could only have spent twenty years making sure Tom knew the age difference, even though Tom says he “has spent all twenty-two of his years making sure I know it.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eae-77ba-7fa0-a858-5c1271b7535f",
+  "duration_ms": 9336,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "cc2ad10a869f48b58af5b811179b2df06fa85031211259988324e1d2b91fd725",
+  "started_utc": "2026-11-27T20:24:39+00:00",
+  "finished_utc": "2026-11-27T20:24:49+00:00"
+}

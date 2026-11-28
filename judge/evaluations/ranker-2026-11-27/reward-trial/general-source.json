@@ -1,0 +1,42 @@
+{
+  "repo": "Skywork/Skywork-Reward-V2-Qwen3-0.6B",
+  "revision": "8c14a4e9e6321deaf572544339b16b8d6bbe8886",
+  "files": {
+    "added_tokens.json": {
+      "bytes": 707,
+      "git_blob": "b54f9135e44c1e81047e8d05cb027af8bc039eed"
+    },
+    "chat_template.jinja": {
+      "bytes": 4168,
+      "git_blob": "01be9b307daa2d425f7c168c9fb145a286e0afb4"
+    },
+    "config.json": {
+      "bytes": 846,
+      "git_blob": "3dd30faa79229d3a4ecc1e36e6adae292e4d727e"
+    },
+    "merges.txt": {
+      "bytes": 1671853,
+      "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+    },
+    "model.safetensors": {
+      "bytes": 1192137232,
+      "sha256": "3d69b6b2547da609fabfe9fe21bf7f860bf7ceb5e0bb0a06fcf45005b7076988"
+    },
+    "special_tokens_map.json": {
+      "bytes": 500,
+      "git_blob": "b0ba7ffb25cbf4a7d7368875ca3b9835d897c5b6"
+    },
+    "tokenizer.json": {
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "tokenizer_config.json": {
+      "bytes": 5405,
+      "git_blob": "791d1c5206c1d1033aa451f6708058e12d2c0321"
+    },
+    "vocab.json": {
+      "bytes": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  }
+}

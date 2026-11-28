@@ -1,0 +1,2134 @@
+{
+  "scope": "Previously reported fields. The portable model is fixed, and the historical comparisons use Opus.",
+  "freeze_sha256": "6a55281f716aeb68fb2aff7bd675f88251c744712f7ae00f8ea5182963b77efb",
+  "metrics": {
+    "local": {
+      "correct": 20,
+      "n": 80,
+      "rate": 0.25,
+      "wilson95": [
+        0.1680610581209431,
+        0.35484881001134444
+      ]
+    },
+    "judge": {
+      "correct": 26,
+      "n": 80,
+      "rate": 0.325,
+      "wilson95": [
+        0.23244012494227473,
+        0.4335967827503266
+      ]
+    },
+    "plain": {
+      "correct": 26,
+      "n": 80,
+      "rate": 0.325,
+      "wilson95": [
+        0.23244012494227473,
+        0.4335967827503266
+      ]
+    }
+  },
+  "paired": {
+    "judge": {
+      "n": 80,
+      "both": 10,
+      "first_only": 10,
+      "second_only": 16,
+      "neither": 44,
+      "delta": -0.075,
+      "bootstrap95": [
+        -0.2,
+        0.05
+      ],
+      "exact_mcnemar_p": 0.32693958282470703
+    },
+    "plain": {
+      "n": 80,
+      "both": 10,
+      "first_only": 10,
+      "second_only": 16,
+      "neither": 44,
+      "delta": -0.075,
+      "bootstrap95": [
+        -0.2,
+        0.05
+      ],
+      "exact_mcnemar_p": 0.32693958282470703
+    }
+  },
+  "per_prompt": [
+    {
+      "prompt_id": "s2-023490",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c004",
+            "c003",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009086",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c002",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-022620",
+      "preferred": "c005",
+      "predictions": {
+        "judge": {
+          "choice": "c005"
+        },
+        "plain": {
+          "choice": "c005"
+        },
+        "local": {
+          "choice": "c008",
+          "order": [
+            "c008",
+            "c004",
+            "c005",
+            "c002",
+            "c006",
+            "c003",
+            "c001",
+            "c007",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-041305",
+      "preferred": "c009",
+      "predictions": {
+        "judge": {
+          "choice": "c009"
+        },
+        "plain": {
+          "choice": "c009"
+        },
+        "local": {
+          "choice": "c009",
+          "order": [
+            "c009",
+            "c002",
+            "c005",
+            "c006",
+            "c008",
+            "c001",
+            "c007",
+            "c004",
+            "c010",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-025663",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c008"
+        },
+        "plain": {
+          "choice": "c008"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c008",
+            "c006",
+            "c003",
+            "c001",
+            "c009",
+            "c007",
+            "c005",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-052731",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c010"
+        },
+        "plain": {
+          "choice": "c010"
+        },
+        "local": {
+          "choice": "c012",
+          "order": [
+            "c012",
+            "c005",
+            "c013",
+            "c003",
+            "c010",
+            "c004",
+            "c015",
+            "c014",
+            "c006",
+            "c007",
+            "c001",
+            "c009",
+            "c011",
+            "c008",
+            "c002",
+            "c016"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-044796",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c004",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-046266",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c005"
+        },
+        "plain": {
+          "choice": "c005"
+        },
+        "local": {
+          "choice": "c009",
+          "order": [
+            "c009",
+            "c005",
+            "c007",
+            "c006",
+            "c008",
+            "c003",
+            "c001",
+            "c004",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-028269",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c006"
+        },
+        "plain": {
+          "choice": "c006"
+        },
+        "local": {
+          "choice": "c006",
+          "order": [
+            "c006",
+            "c002",
+            "c010",
+            "c003",
+            "c009",
+            "c007",
+            "c005",
+            "c008",
+            "c001",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-016614",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c004",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-000388",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c008"
+        },
+        "plain": {
+          "choice": "c008"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c009",
+            "c005",
+            "c008",
+            "c002",
+            "c006",
+            "c004",
+            "c003",
+            "c007"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-040217",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c005",
+          "order": [
+            "c005",
+            "c004",
+            "c002",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-046205",
+      "preferred": "c012",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c006",
+          "order": [
+            "c006",
+            "c012",
+            "c008",
+            "c015",
+            "c011",
+            "c001",
+            "c004",
+            "c002",
+            "c007",
+            "c014",
+            "c009",
+            "c010",
+            "c003",
+            "c013",
+            "c005"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-046605",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c010"
+        },
+        "plain": {
+          "choice": "c010"
+        },
+        "local": {
+          "choice": "c026",
+          "order": [
+            "c026",
+            "c030",
+            "c010",
+            "c009",
+            "c003",
+            "c029",
+            "c014",
+            "c024",
+            "c005",
+            "c004",
+            "c007",
+            "c031",
+            "c020",
+            "c002",
+            "c015",
+            "c011",
+            "c027",
+            "c022",
+            "c019",
+            "c028",
+            "c006",
+            "c008",
+            "c013",
+            "c025",
+            "c023",
+            "c021",
+            "c016",
+            "c012",
+            "c001",
+            "c018",
+            "c017"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-007455",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c005",
+            "c001",
+            "c002",
+            "c004",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-018690",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c003",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-017897",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c003",
+            "c005",
+            "c004",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-008565",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c006",
+            "c005",
+            "c007",
+            "c003",
+            "c010",
+            "c001",
+            "c004",
+            "c008",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-010214",
+      "preferred": "c012",
+      "predictions": {
+        "judge": {
+          "choice": "c009"
+        },
+        "plain": {
+          "choice": "c009"
+        },
+        "local": {
+          "choice": "c012",
+          "order": [
+            "c012",
+            "c010",
+            "c015",
+            "c014",
+            "c005",
+            "c009",
+            "c004",
+            "c011",
+            "c016",
+            "c003",
+            "c001",
+            "c017",
+            "c008",
+            "c007",
+            "c002",
+            "c013",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-034269",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c002",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-048568",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c004",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-029164",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c005"
+        },
+        "plain": {
+          "choice": "c005"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c001",
+            "c005",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-016914",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c006"
+        },
+        "plain": {
+          "choice": "c006"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c006",
+            "c003",
+            "c001",
+            "c005",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-006430",
+      "preferred": "c007",
+      "predictions": {
+        "judge": {
+          "choice": "c007"
+        },
+        "plain": {
+          "choice": "c007"
+        },
+        "local": {
+          "choice": "c008",
+          "order": [
+            "c008",
+            "c006",
+            "c005",
+            "c004",
+            "c007",
+            "c002",
+            "c001",
+            "c003",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-027928",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c004",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-003273",
+      "preferred": "c006",
+      "predictions": {
+        "judge": {
+          "choice": "c017"
+        },
+        "plain": {
+          "choice": "c017"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c014",
+            "c001",
+            "c008",
+            "c004",
+            "c016",
+            "c011",
+            "c015",
+            "c017",
+            "c005",
+            "c010",
+            "c018",
+            "c002",
+            "c013",
+            "c009",
+            "c007",
+            "c012",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-037159",
+      "preferred": "c005",
+      "predictions": {
+        "judge": {
+          "choice": "c006"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c011",
+            "c002",
+            "c006",
+            "c004",
+            "c010",
+            "c007",
+            "c008",
+            "c013",
+            "c005",
+            "c003",
+            "c012",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-029672",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c004",
+            "c003",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-004269",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c003",
+            "c004",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-020160",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c004",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-032521",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c001",
+            "c003",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-002731",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c001",
+            "c006",
+            "c004",
+            "c002",
+            "c005",
+            "c007"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-021671",
+      "preferred": "c008",
+      "predictions": {
+        "judge": {
+          "choice": "c007"
+        },
+        "plain": {
+          "choice": "c008"
+        },
+        "local": {
+          "choice": "c006",
+          "order": [
+            "c006",
+            "c007",
+            "c008",
+            "c001",
+            "c004",
+            "c005",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-028834",
+      "preferred": "c012",
+      "predictions": {
+        "judge": {
+          "choice": "c008"
+        },
+        "plain": {
+          "choice": "c007"
+        },
+        "local": {
+          "choice": "c007",
+          "order": [
+            "c007",
+            "c008",
+            "c010",
+            "c012",
+            "c011",
+            "c009",
+            "c004",
+            "c006",
+            "c013",
+            "c001",
+            "c003",
+            "c005",
+            "c002"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-019798",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c004",
+            "c003",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-042869",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c003"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c002",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-052658",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c005"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c006",
+            "c002",
+            "c018",
+            "c016",
+            "c005",
+            "c012",
+            "c011",
+            "c015",
+            "c001",
+            "c013",
+            "c008",
+            "c004",
+            "c017",
+            "c014",
+            "c009",
+            "c010",
+            "c007"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-019712",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c003"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-039242",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-042130",
+      "preferred": "c005",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c005"
+        },
+        "local": {
+          "choice": "c005",
+          "order": [
+            "c005",
+            "c003",
+            "c001",
+            "c002",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-051852",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c002",
+            "c004",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-017892",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009289",
+      "preferred": "c013",
+      "predictions": {
+        "judge": {
+          "choice": "c014"
+        },
+        "plain": {
+          "choice": "c006"
+        },
+        "local": {
+          "choice": "c009",
+          "order": [
+            "c009",
+            "c006",
+            "c007",
+            "c015",
+            "c013",
+            "c003",
+            "c010",
+            "c014",
+            "c004",
+            "c002",
+            "c011",
+            "c012",
+            "c005",
+            "c001",
+            "c008"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-044549",
+      "preferred": "c008",
+      "predictions": {
+        "judge": {
+          "choice": "c014"
+        },
+        "plain": {
+          "choice": "c014"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c009",
+            "c003",
+            "c013",
+            "c006",
+            "c008",
+            "c014",
+            "c002",
+            "c011",
+            "c012",
+            "c001",
+            "c007",
+            "c005",
+            "c010",
+            "c015"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-045775",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c003",
+            "c002",
+            "c006",
+            "c005",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-030694",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c004",
+            "c005",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-010766",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c003"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c003",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-010645",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c001",
+            "c002",
+            "c004",
+            "c005",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-019516",
+      "preferred": "c012",
+      "predictions": {
+        "judge": {
+          "choice": "c013"
+        },
+        "plain": {
+          "choice": "c013"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c015",
+            "c013",
+            "c005",
+            "c006",
+            "c003",
+            "c002",
+            "c007",
+            "c004",
+            "c012",
+            "c011",
+            "c008",
+            "c014",
+            "c010",
+            "c009",
+            "c016"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009416",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c019",
+          "order": [
+            "c019",
+            "c008",
+            "c022",
+            "c021",
+            "c006",
+            "c007",
+            "c002",
+            "c009",
+            "c003",
+            "c020",
+            "c014",
+            "c010",
+            "c018",
+            "c004",
+            "c023",
+            "c016",
+            "c012",
+            "c005",
+            "c011",
+            "c013",
+            "c017",
+            "c015",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-014118",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c002",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009842",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c001",
+            "c002",
+            "c003",
+            "c005"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009836",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c005",
+            "c001",
+            "c003",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-037332",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c006"
+        },
+        "plain": {
+          "choice": "c006"
+        },
+        "local": {
+          "choice": "c018",
+          "order": [
+            "c018",
+            "c028",
+            "c024",
+            "c003",
+            "c006",
+            "c021",
+            "c010",
+            "c002",
+            "c017",
+            "c020",
+            "c023",
+            "c022",
+            "c008",
+            "c011",
+            "c013",
+            "c004",
+            "c014",
+            "c005",
+            "c025",
+            "c019",
+            "c012",
+            "c007",
+            "c016",
+            "c015",
+            "c026",
+            "c001",
+            "c027",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-035076",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c003"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c003",
+            "c002",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-004271",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c002",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-044115",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c003"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-007660",
+      "preferred": "c006",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c002",
+          "order": [
+            "c002",
+            "c001",
+            "c003",
+            "c004",
+            "c006",
+            "c005"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-040707",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c002",
+            "c003",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-042559",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c015"
+        },
+        "plain": {
+          "choice": "c015"
+        },
+        "local": {
+          "choice": "c005",
+          "order": [
+            "c005",
+            "c007",
+            "c015",
+            "c006",
+            "c017",
+            "c003",
+            "c001",
+            "c012",
+            "c011",
+            "c014",
+            "c008",
+            "c010",
+            "c016",
+            "c009",
+            "c002",
+            "c004",
+            "c013"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-042417",
+      "preferred": "c005",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c009",
+            "c007",
+            "c003",
+            "c002",
+            "c005",
+            "c004",
+            "c006",
+            "c011",
+            "c008",
+            "c010"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-027740",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c003",
+            "c002",
+            "c005",
+            "c004",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-041888",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c003",
+          "order": [
+            "c003",
+            "c004",
+            "c002",
+            "c001",
+            "c005"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-042914",
+      "preferred": "c005",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c007",
+          "order": [
+            "c007",
+            "c004",
+            "c006",
+            "c005",
+            "c002",
+            "c003",
+            "c001"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-016183",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-052978",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c007",
+          "order": [
+            "c007",
+            "c001",
+            "c003",
+            "c002",
+            "c005",
+            "c004",
+            "c008",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-022572",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-009610",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c008"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c007",
+          "order": [
+            "c007",
+            "c008",
+            "c004",
+            "c005",
+            "c003",
+            "c001",
+            "c002",
+            "c006"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-030876",
+      "preferred": "c008",
+      "predictions": {
+        "judge": {
+          "choice": "c007"
+        },
+        "plain": {
+          "choice": "c007"
+        },
+        "local": {
+          "choice": "c011",
+          "order": [
+            "c011",
+            "c008",
+            "c002",
+            "c007",
+            "c006",
+            "c012",
+            "c009",
+            "c005",
+            "c010",
+            "c013",
+            "c004",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-034914",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-052017",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c005",
+          "order": [
+            "c005",
+            "c002",
+            "c001",
+            "c004",
+            "c006",
+            "c007",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-043501",
+      "preferred": "c003",
+      "predictions": {
+        "judge": {
+          "choice": "c009"
+        },
+        "plain": {
+          "choice": "c009"
+        },
+        "local": {
+          "choice": "c014",
+          "order": [
+            "c014",
+            "c006",
+            "c002",
+            "c015",
+            "c004",
+            "c007",
+            "c017",
+            "c010",
+            "c013",
+            "c019",
+            "c012",
+            "c016",
+            "c008",
+            "c018",
+            "c001",
+            "c005",
+            "c003",
+            "c009",
+            "c011"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-025278",
+      "preferred": "c004",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c002",
+            "c001",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-034588",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c001"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c001",
+            "c002",
+            "c003",
+            "c006",
+            "c005"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-045807",
+      "preferred": "c001",
+      "predictions": {
+        "judge": {
+          "choice": "c001"
+        },
+        "plain": {
+          "choice": "c003"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c002",
+            "c003",
+            "c004"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-011082",
+      "preferred": "c007",
+      "predictions": {
+        "judge": {
+          "choice": "c009"
+        },
+        "plain": {
+          "choice": "c009"
+        },
+        "local": {
+          "choice": "c008",
+          "order": [
+            "c008",
+            "c007",
+            "c001",
+            "c006",
+            "c002",
+            "c005",
+            "c003",
+            "c004",
+            "c009"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-027212",
+      "preferred": "c008",
+      "predictions": {
+        "judge": {
+          "choice": "c007"
+        },
+        "plain": {
+          "choice": "c007"
+        },
+        "local": {
+          "choice": "c005",
+          "order": [
+            "c005",
+            "c006",
+            "c002",
+            "c007",
+            "c004",
+            "c001",
+            "c008",
+            "c003"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-033486",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c002"
+        },
+        "plain": {
+          "choice": "c002"
+        },
+        "local": {
+          "choice": "c001",
+          "order": [
+            "c001",
+            "c012",
+            "c022",
+            "c025",
+            "c024",
+            "c002",
+            "c014",
+            "c033",
+            "c009",
+            "c030",
+            "c027",
+            "c019",
+            "c031",
+            "c008",
+            "c020",
+            "c011",
+            "c028",
+            "c005",
+            "c023",
+            "c021",
+            "c013",
+            "c016",
+            "c003",
+            "c034",
+            "c010",
+            "c004",
+            "c006",
+            "c017",
+            "c026",
+            "c032",
+            "c015",
+            "c018",
+            "c007",
+            "c029"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-045422",
+      "preferred": "c006",
+      "predictions": {
+        "judge": {
+          "choice": "c041"
+        },
+        "plain": {
+          "choice": "c041"
+        },
+        "local": {
+          "choice": "c031",
+          "order": [
+            "c031",
+            "c004",
+            "c007",
+            "c030",
+            "c051",
+            "c022",
+            "c020",
+            "c006",
+            "c021",
+            "c038",
+            "c041",
+            "c027",
+            "c036",
+            "c011",
+            "c026",
+            "c003",
+            "c050",
+            "c042",
+            "c043",
+            "c029",
+            "c046",
+            "c048",
+            "c049",
+            "c037",
+            "c052",
+            "c018",
+            "c014",
+            "c009",
+            "c019",
+            "c001",
+            "c032",
+            "c005",
+            "c034",
+            "c035",
+            "c040",
+            "c045",
+            "c010",
+            "c023",
+            "c012",
+            "c028",
+            "c039",
+            "c033",
+            "c016",
+            "c017",
+            "c013",
+            "c044",
+            "c008",
+            "c024",
+            "c002",
+            "c015",
+            "c025",
+            "c047"
+          ]
+        }
+      }
+    },
+    {
+      "prompt_id": "s2-000561",
+      "preferred": "c002",
+      "predictions": {
+        "judge": {
+          "choice": "c004"
+        },
+        "plain": {
+          "choice": "c004"
+        },
+        "local": {
+          "choice": "c004",
+          "order": [
+            "c004",
+            "c003",
+            "c002",
+            "c001"
+          ]
+        }
+      }
+    }
+  ]
+}

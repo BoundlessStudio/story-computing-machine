@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The rattle in the voicemail is first placed “after peaches,” before “I’m coming home.” Larry later calls it “the little noise at the end,” and when they repeat the message, “at the end, Zac made the rattle himself.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-b0a1-7fe2-bd16-53e1d02fac7e",
+  "duration_ms": 8584,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ada6d6aa51f0b80a91a51a77bee70ca8b5cd6262712d41094636e4dd99a0977e",
+  "started_utc": "2026-11-27T19:56:30+00:00",
+  "finished_utc": "2026-11-27T19:56:39+00:00"
+}

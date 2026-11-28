@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The Cabinet could reach the outside world only through the complaints line “for eleven minutes.” That restriction was already in effect with “twenty-three minutes” left, and the Cabinet “got its phones back” at the vote, “at three minutes to four.” That leaves at least twenty minutes of restricted service.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"At the finish, the narrator “ducked under the lane rope to see [Tessa’s] face” before looking at the board. Yet Tessa is credited with a photo “she’d taken from the stands” showing the narrator still “halfway out of the pool” looking up at that time.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-2c10-7aa3-9270-5c0293f43015",
+  "duration_ms": 14660,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8d75877e8092f9c341b7c427c33e563a73e3755e073f264fe7cc09acf7f32332",
+  "started_utc": "2026-11-27T21:18:57+00:00",
+  "finished_utc": "2026-11-27T21:19:11+00:00"
+}

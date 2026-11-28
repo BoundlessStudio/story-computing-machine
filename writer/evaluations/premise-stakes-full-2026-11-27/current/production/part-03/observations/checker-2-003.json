@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Cal counts “seventeen children.” After Ellen takes the girl with the broken arm, sixteen remain. Taking them “two at a time after that” leaves an even number after each trip, so they cannot be “down to three kids.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"As the tug sinks, the narrator says, “I reached down, stupidly, with both hands.” A moment later he says, “I found I was still holding the wheelhouse gutter.” One hand would have had to stay on the gutter.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee2-7063-7a52-946d-2db0b4d2bad2",
+  "duration_ms": 8547,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "08d6b82e268683cd069f2fc355036d7552ea6d70ec8a1471ee7807bd9bf6fce4",
+  "started_utc": "2026-11-27T21:21:25+00:00",
+  "finished_utc": "2026-11-27T21:21:34+00:00"
+}

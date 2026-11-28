@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-11-27T17:39:25+00:00",
+  "finished_utc": "2026-11-27T17:39:27+00:00",
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s2-009937",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-011156",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c005",
+        "c006"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-011815",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c006"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-012484",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-013490",
+      "slot": 3,
+      "order": 2,
+      "sides": [
+        "c011",
+        "c012"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-014096",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-014672",
+      "slot": 3,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c016"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-014906",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-015486",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c005",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-015548",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "0df87b78a4be6e4a3333067fb29b5148a1fd927feef04ac58a649ac85a1f6919",
+  "error": "CLI exit 1, no JSON result"
+}

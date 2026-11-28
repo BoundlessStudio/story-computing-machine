@@ -1,6 +1,6 @@
 # The judge, version 7: his three questions asked between the two stories
 
-You are given pairs of stories. The two stories in a pair were written to the same prompt on r/WritingPrompts, by different people, and the readers there voted on them. One of the two got at least twice as many votes as the other. You are not told which.
+You are given pairs of stories written to the same prompt. Predict which story readers of r/WritingPrompts would prefer. You have the prompt and the stories.
 
 Read each story once, the way those readers did: for pleasure, wanting a good story from that prompt.
 

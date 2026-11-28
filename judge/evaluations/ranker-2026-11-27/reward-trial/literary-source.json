@@ -1,0 +1,42 @@
+{
+  "repo": "SAA-Lab/Llama8B-CreativeWritingVerifier",
+  "revision": "81e7bc150b17012c856eb39172c1b15fccd239b5",
+  "files": {
+    "config.json": {
+      "bytes": 958,
+      "git_blob": "588636f90b167d5e3e6b71c4286f3dbefa67e70f"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4976698672,
+      "sha256": "57a507b42d3103a9a55145e5139b101052647e0d3ccb7b5163db9a11a59105ad"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4999802720,
+      "sha256": "180400c92a827d2d23ddbd60f5d3d6e1a80bd00c003d11f834c67fb4f2f2c30b"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4915916176,
+      "sha256": "b432b2a60b05dbc034aa886f345f475f6fbd0b3d8004afa98f9db097a9b85ed6"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 117473824,
+      "sha256": "7127b4c8ad7ef54de22ab4a50204623e2e30cadd68c96674dd9abaf6a19942a0"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 23948,
+      "git_blob": "5bfc6a5d0891a4b2a33ad2e9ff598f4cb11ca164"
+    },
+    "special_tokens_map.json": {
+      "bytes": 335,
+      "git_blob": "04829afa78a2d2df203ac846968db37269b01f7f"
+    },
+    "tokenizer.json": {
+      "bytes": 17210202,
+      "sha256": "30992ead73e47f7c13b7f78241657e0306ee446ef8bb7150ecf6c551a090feb0"
+    },
+    "tokenizer_config.json": {
+      "bytes": 50560,
+      "git_blob": "81dd14db6632ad5b35b9d447732e37ac074873a5"
+    }
+  }
+}

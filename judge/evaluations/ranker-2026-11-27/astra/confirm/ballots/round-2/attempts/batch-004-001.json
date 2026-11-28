@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-11-27T18:28:25+00:00",
+  "finished_utc": "2026-11-27T18:28:51+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s3-018429",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c030",
+        "c031"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-027567",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c037",
+        "c017"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-049472",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c020",
+        "c030"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-052068",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c009",
+        "c014"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-008062",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c006",
+        "c012"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-011734",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c020",
+        "c018"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-012157",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c019",
+        "c007"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-018652",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c007",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-020960",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c027",
+        "c005"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-031282",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c020",
+        "c008"
+      ]
+    }
+  ],
+  "request_sha256": "2897fab272d51c7031ac9d6dec6f95ad07e9632ddddfee5a4a92adc902048b86",
+  "error": "Voided a Codex reading that invoked a tool"
+}

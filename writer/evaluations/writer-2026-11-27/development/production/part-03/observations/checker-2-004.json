@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"The narrator sees “the last boat pulling away from the pier.” After speaking with the captain until the countdown reaches ten, the narrator and Bell still escape by jumping “from the pier into our boat.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e9d-65cd-76d2-a925-ea35176a1c29",
+  "duration_ms": 7071,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "5c844dbf1e7dfa871d4462d05be4aefe0a04104c8a2e8dbb44e411b3b4b5d1f2",
+  "started_utc": "2026-11-27T20:06:01+00:00",
+  "finished_utc": "2026-11-27T20:06:08+00:00"
+}

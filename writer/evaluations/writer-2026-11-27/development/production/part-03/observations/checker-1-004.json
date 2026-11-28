@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"Len takes off his coat and lays it “on the back of a chair,” but the coat rack later washes out “with Len’s jacket still on it.”\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e9d-5788-7721-8c5e-684988c90d68",
+  "duration_ms": 7194,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "881bffba9da5b5d8a3278709c505317f664e1736c5ed1f420c33530b14979da4",
+  "started_utc": "2026-11-27T20:05:57+00:00",
+  "finished_utc": "2026-11-27T20:06:04+00:00"
+}

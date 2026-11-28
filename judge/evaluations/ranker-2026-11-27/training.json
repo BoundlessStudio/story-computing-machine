@@ -1,0 +1,13 @@
+{
+  "seed": "scm-writer-judge-r1",
+  "source_revision": "44c826904b0852a6e3bc6b06c294122d230e92ff",
+  "shard_sha256": [
+    "d17cd265d4c9ddd0f7ae91a4955a42ccffd14704bce79413798596734d1fdb54",
+    "68dc8df091c6deada66c9e199912a7b995f9ce59f4a4e7181aefdc35ee293cd9",
+    "a350610b0dad34e98f5ba3a1306b753cdb8395d7f0b61a2faee29c5eb74cea2a"
+  ],
+  "lexical_training_fields": 10028,
+  "ordered_ids_sha256": "282f1e7e7e034db0ad4f653e5d055b28ca5bd935bd731824f9d434efbb6edc11",
+  "reader_fit_fields": 384,
+  "tuning_fields": 192
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"Denny recalls being told the headcount: “You said sixty people.” But Michael says he called Denny “before I’d started on the doors,” and he only learns the estimate from Sarah after knocking on those doors, when she tells him “Sixty, maybe.”\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e9d-5ccb-70c1-90b0-2edb14efb1b6",
+  "duration_ms": 8322,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "0b98e0512b1680e6179847cb9ac037b7ebab2da770eb2fd25419dc964d8aa953",
+  "started_utc": "2026-11-27T20:05:58+00:00",
+  "finished_utc": "2026-11-27T20:06:07+00:00"
+}

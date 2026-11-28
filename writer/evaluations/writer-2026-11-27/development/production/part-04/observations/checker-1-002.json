@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator puts the gauze “in my coat pocket with the handcuffs,” but when Art pulls out the handcuffs looking for the gauze, the narrator says, “Other pocket.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The narrator is still on the fourth Monday after “the first three Mondays,” so only three resets have occurred. Yet when the machine shows what the field did “on each use,” it shows “Four pictures in a row” before they decide whether to reset again.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"At Frank’s house the narrator first waited on “his porch” for him to undo the chain. At the end, from Frank’s bedside in the same house, the narrator sees “Across the street … the porch where I’d waited for Frank to undo the chain.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-2e86-76c0-9ea4-bb5c9e007b08",
+  "duration_ms": 9313,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "4774b8b4b10344a2416bb34f98e9c23a0659b250fafa4fab098da4e6ff018f6f",
+  "started_utc": "2026-11-27T20:13:25+00:00",
+  "finished_utc": "2026-11-27T20:13:35+00:00"
+}

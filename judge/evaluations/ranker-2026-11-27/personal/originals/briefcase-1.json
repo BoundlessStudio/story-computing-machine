@@ -1,0 +1,15 @@
+{
+  "public_prompt_id": "s1-006261",
+  "request_sha256": "0ba0c0babf76cdc662aafc36ae8467a686ae8339bc9335dc56c60c8eae7e2923",
+  "started_utc": "2026-11-27T17:57:13+00:00",
+  "finished_utc": "2026-11-27T17:57:40+00:00",
+  "raw": "The man sits so close his trouser leg touches yours. There is a whole empty bench across the path. When he glances at your newspaper you give it to him, with a nod that you hope says he is welcome to take it over there. He nods back, sets his briefcase at your feet, and walks away.\n\n“Excuse me,” you call.\n\nHe breaks into a run. So do you, briefcase in hand, because you came to the park to eat a cheese sandwich and you intend to get back to it.\n\nAt the bandstand he throws up both arms. “She followed me.”\n\nSix elderly women applaud. One of them is your mother.\n\n“Oh, for heaven’s sake, Dennis,” she says.\n\n“I did exactly what you told me.”\n\n“You sat on the wrong bench.”\n\nThe women belong to a theatre group that performs little mysteries in public places. Your mother has described it on the telephone as “something on Thursdays,” which you thought meant physiotherapy. On the far side of the bandstand, a woman in a beret is still reading a newspaper with two eyeholes cut in it.\n\n“Can we go again?” Dennis asks.\n\nA bus pulls up beyond the railings. The woman in the beret drops her newspaper and makes a dash for it.\n\n“There goes our widow,” says your mother.\n\nYou have forty minutes before you have to be back at the bank. “Does she have many lines?”\n\nYour mother looks at you the way she used to when you offered to dry the dishes, alert for evidence of a broken window.\n\n“Three,” she says.\n\nYou do it twice. The first time you forget that the briefcase contains your husband’s ashes and swing it at Dennis. The second time you do it on purpose. A little boy on a scooter laughs so hard his father has to hold him up.\n\nOn the way back to your sandwich, your mother slips her arm through yours. “We could use you next Thursday.”\n\n“Am I still a widow?”\n\n“You’re whatever you like. Dennis owns seven hats.”\n\nAt the bench, a pigeon is tugging the last shred of cheese through the waxed paper. Your mother opens the briefcase and gives you half her lunch.",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e27-7b56-7961-83f3-bee2f938872e",
+  "duration_ms": 26800,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

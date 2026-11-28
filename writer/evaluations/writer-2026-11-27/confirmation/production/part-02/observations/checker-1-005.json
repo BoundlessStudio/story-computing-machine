@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The husband asks to see the Moon again, and his wife says, “He thinks you’re a taxi.” After the accident, the narrator calls the wife “the woman who thought I was a taxi.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea9-94ee-7b13-9b9d-20c4d6e768b8",
+  "duration_ms": 9695,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "d968fb5cd6c4247c119ad830f8feb5fac29f80a04388eb2dc384b7159927a585",
+  "started_utc": "2026-11-27T20:19:19+00:00",
+  "finished_utc": "2026-11-27T20:19:29+00:00"
+}

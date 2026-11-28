@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-11-27T18:23:21+00:00",
+  "finished_utc": "2026-11-27T18:23:43+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "390b6c5c-08ec-45ac-a536-4a20d5d067f8",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "39c640ae-a764-4dc9-9c6d-2ef5091883fb",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "3df36eed-ed6c-45e6-8dea-64363aabdabc",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "3dfbc09d-fcca-4e07-a2fb-a18f5d5b98cb",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "40d072ad-66fc-4f1c-aded-6ae1705d5dbe",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "49391edc-84b8-4edf-9f73-a4c01eec97c9",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "5039042e-32d9-4be3-877a-f1f64b0105e3",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "51e7a2f9-ffb6-49f6-b14a-6694ca10ce74",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "5300d6c8-f1c3-467a-acc7-2f49f12f6b50",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "539e1e81-c85d-488c-bbca-1bfca06740ed",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "78ed941377d884e90860554c710e8d1118dfd009af0370dc3517f0d30892ae58",
+  "error": "Voided a Codex reading that invoked a tool"
+}

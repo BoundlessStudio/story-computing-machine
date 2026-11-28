@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The records show “three hundred and eleven successful arrivals.” The director is one of them, yet he says there are “three hundred and eleven people standing behind me,” which would make 312 arrivals including him.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Starting with “four of us in the outpost,” the count reaches “fifty” evacuees, with “Twenty on the stairs” and the boy still to return with “One!” more person. That accounts for 76 people, but the narrator says, “By morning there were eighty-three of us.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efd-f429-7bf1-afc2-18d74dc3b188",
+  "duration_ms": 12413,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "affee64ad762b493e9f21287fe4e77dde5548b33a2a9ef3b0b1a41b50cf26065",
+  "started_utc": "2026-11-27T21:51:29+00:00",
+  "finished_utc": "2026-11-27T21:51:41+00:00"
+}

@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s4-031514",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-031636",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-031858",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-032282",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "6c1ccc557cc02b9cf65658d91bdca8b7912384e2afa81d7fc1fddea1f3dcd691",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T21:58:59+00:00",
+  "finished_utc": "2026-11-27T21:59:10+00:00",
+  "attempt": 2,
+  "raw": "CMP p001 follow=two heart=one laugh=two talk=two size=one payoff=one prompt=one\nCMP p002 follow=two heart=one laugh=one talk=one size=two payoff=one prompt=one\nCMP p003 follow=two heart=two laugh=two talk=two size=two payoff=two prompt=one\nCMP p004 follow=one heart=two laugh=two talk=one size=two payoff=two prompt=one\n\nPAIR p001 one fairly\nPAIR p002 one fairly\nPAIR p003 two fairly\nPAIR p004 two fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21f04-d555-7a21-b580-fa4eac0ed6ee",
+  "duration_ms": 10980,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"When “two hundred and sixteen people climbed onto the roof,” the narrator was among them. After leaving the roof and landing “on a wooden bench,” the narrator tells Mrs. Pike, “There are two hundred and sixteen people on a roof.” Only 215 should still be there.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Approach control says the ship is “carrying eleven thousand people.” After the girl and her father have come down and “the gangway was full,” the narrator still counts “eleven thousand people on a ship” behind them.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Tomas’s warrant was signed on “the second day of 2250.” At the succession following Venn’s summons “In June,” his wife has already “sent a new photograph every year” while waiting for Tomas to come home, though only months have passed since his arrest.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef0-ee88-7813-ba76-4662389ddb72",
+  "duration_ms": 10312,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "6096d3d3e25cc09e75475f56d7731f1b94a288fb5d9bce670ef67826ea095122",
+  "started_utc": "2026-11-27T21:37:15+00:00",
+  "finished_utc": "2026-11-27T21:37:25+00:00"
+}

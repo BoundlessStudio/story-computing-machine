@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "pid": "town",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "B",
+        "A"
+      ]
+    }
+  ],
+  "request_sha256": "335bd771c1104356a1f7cf7fa9f3b494e8807826ff76adee9a4b1224ef8ecb2f",
+  "reason": "Voided a Codex reading that invoked a tool",
+  "started_utc": "2026-11-27T18:01:30+00:00",
+  "finished_utc": "2026-11-27T18:01:46+00:00"
+}

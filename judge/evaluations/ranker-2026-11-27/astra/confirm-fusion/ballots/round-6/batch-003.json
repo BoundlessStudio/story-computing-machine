@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s4-016440",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c031",
+        "c003"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-007906",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c010",
+        "c024"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-013362",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c019",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-020506",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c023",
+        "c026"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-026465",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c039",
+        "c034"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-029147",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c020",
+        "c029"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-032679",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c009",
+        "c012"
+      ]
+    }
+  ],
+  "request_sha256": "34fd103be93e8e2a02f1394bcb0231735c569f24ce7a18cef85c51b1ad43b0ed",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T19:16:19+00:00",
+  "finished_utc": "2026-11-27T19:16:29+00:00",
+  "attempt": 2,
+  "raw": "CMP p001 follow=two heart=one laugh=one talk=one size=two payoff=one prompt=two\nCMP p002 follow=one heart=one laugh=two talk=two size=one payoff=one prompt=two\nCMP p003 follow=two heart=two laugh=one talk=two size=one payoff=one prompt=one\nCMP p004 follow=two heart=two laugh=one talk=two size=one payoff=two prompt=two\nCMP p005 follow=two heart=one laugh=two talk=two size=one payoff=two prompt=one\nCMP p006 follow=one heart=one laugh=one talk=one size=two payoff=one prompt=two\nCMP p007 follow=one heart=two laugh=two talk=two size=one payoff=one prompt=one\n\nPAIR p001 one fairly\nPAIR p002 two sure\nPAIR p003 one fairly\nPAIR p004 two fairly\nPAIR p005 two fairly\nPAIR p006 one sure\nPAIR p007 one fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e6f-e6fd-7972-85bd-1c11dade3f95",
+  "duration_ms": 10066,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

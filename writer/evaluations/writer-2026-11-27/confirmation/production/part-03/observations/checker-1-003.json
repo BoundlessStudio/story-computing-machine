@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"When Mara asks what to do with Istra’s key, Istra tells her, “Put it in the lock. Turn it toward the road.” Mara later hands it back, saying, “I thought you meant I could turn it for you,” as though she had misunderstood the very instruction Istra gave her.\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eae-7bb2-7f33-8fc5-9268cf7c7097",
+  "duration_ms": 10200,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "685287066a40f1cd9f1f97ec6d70c8d3c9e115f691bbf0314a5c0a8780691109",
+  "started_utc": "2026-11-27T20:24:40+00:00",
+  "finished_utc": "2026-11-27T20:24:51+00:00"
+}

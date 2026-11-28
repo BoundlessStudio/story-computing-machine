@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Asked “Who do you put down as the inspector?” Pel answers “You,” but then says “I put you down as the man carrying the inspector’s things” and takes the inspector’s role herself.\",\n      \"“By then we were on the lift” places Pel aboard with the others when she asks Janek to cut the power. Moments later, “Pel ran for the lift,” though she has never stepped off.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The saved day shows Nell keeping “a shrimp she was saving for later,” but she had “just put a second shrimp under the floorboard” before the call ended. The saved day starts “one minute after she hung up,” when both shrimp are already there.\",\n      \"Mara gives the valley population as “Eight hundred and six.” The supper count of “eight hundred and seven” includes “two babies who hadn’t been born when she left” and Eli (“You’re in there”). The three who went over the pass are explicitly still counted, so the stated changes bring the total to 809.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-26d6-7bd0-8e33-2f15a9510797",
+  "duration_ms": 12514,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "9bdfce70f98e96d487eea37b897396e45409f183b25f708164245d2714f27d8c",
+  "started_utc": "2026-11-27T21:20:01+00:00",
+  "finished_utc": "2026-11-27T21:20:13+00:00"
+}

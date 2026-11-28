@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "pid": "s0-023888",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s0-023964",
+      "stage": 1,
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "c017",
+        "c015",
+        "c005",
+        "c009",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s0-024307",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c003",
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s0-024312",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c003",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "be5e96e5b6fa9317e442077d55985f7b80d115d93097bea8fa081fe06f1c21e4",
+  "system_sha256": "477e519ec3d93906f07db6a19a99ed1dd89a0e1318299af93cba9fbb408cf5f2",
+  "started_utc": "2026-11-27T17:35:17+00:00",
+  "finished_utc": "2026-11-27T17:35:29+00:00",
+  "raw": "STORY g001 s02 rank=1 appeal=7 follow=4 heart=3 laugh=4 talk=4 size=2 payoff=4 prompt=4\nSTORY g001 s01 rank=2 appeal=6 follow=4 heart=2 laugh=4 talk=4 size=2 payoff=3 prompt=5\nSTORY g001 s03 rank=3 appeal=4 follow=3 heart=2 laugh=1 talk=3 size=3 payoff=2 prompt=2\nSTORY g002 s05 rank=1 appeal=7 follow=4 heart=3 laugh=1 talk=3 size=4 payoff=4 prompt=5\nSTORY g002 s04 rank=2 appeal=6 follow=3 heart=3 laugh=1 talk=3 size=3 payoff=4 prompt=4\nSTORY g002 s02 rank=3 appeal=5 follow=3 heart=2 laugh=1 talk=2 size=4 payoff=3 prompt=3\nSTORY g002 s01 rank=4 appeal=4 follow=2 heart=2 laugh=2 talk=2 size=3 payoff=2 prompt=2\nSTORY g002 s03 rank=5 appeal=3 follow=2 heart=2 laugh=1 talk=2 size=3 payoff=2 prompt=3\nSTORY g003 s02 rank=1 appeal=7 follow=4 heart=4 laugh=1 talk=3 size=3 payoff=4 prompt=4\nSTORY g003 s03 rank=2 appeal=6 follow=4 heart=3 laugh=1 talk=4 size=4 payoff=3 prompt=3\nSTORY g003 s01 rank=3 appeal=4 follow=3 heart=1 laugh=2 talk=2 size=3 payoff=3 prompt=3\nSTORY g004 s02 rank=1 appeal=6 follow=4 heart=3 laugh=1 talk=3 size=3 payoff=3 prompt=4\nSTORY g004 s01 rank=2 appeal=4 follow=3 heart=3 laugh=2 talk=3 size=2 payoff=1 prompt=2\nSTORY g004 s03 rank=3 appeal=3 follow=3 heart=1 laugh=2 talk=3 size=2 payoff=2 prompt=2",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "5e837fc8-17d6-448b-8dbf-9b5783160a9b",
+  "duration_ms": 8326,
+  "stop_reason": "end_turn"
+}

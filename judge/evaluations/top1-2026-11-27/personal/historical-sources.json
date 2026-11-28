@@ -1,0 +1,22 @@
+{
+  "body": {
+    "A": {
+      "git_ref": "0aa87180:stories/a-new-body/story.md",
+      "judged_sha256": "8b0389497560ef62b19782c5a0a3676a9f42561d22ecd0277ac37d0d27ef3316"
+    },
+    "B": {
+      "git_ref": "6892f15f:stories/a-new-body/story.md",
+      "judged_sha256": "22e814e0a8f9c2cddb68f5908a5dab410c8aa886fa2b1cd10a4c559b87bdef07"
+    }
+  },
+  "town": {
+    "A": {
+      "git_ref": "32bfb101:stories/what-the-town-owed-her/story.md",
+      "judged_sha256": "948ae94ae49bcb5acb6a85f5f78c04abe8d683ab81e3353bf3309d52e76cf7a2"
+    },
+    "B": {
+      "git_ref": "d025441f:stories/what-the-town-owed-her/story.md",
+      "judged_sha256": "557cf201093f40cf1d806faaf058fdd5bc80e6d31b2d9fcc5cf8343a794a02f6"
+    }
+  }
+}

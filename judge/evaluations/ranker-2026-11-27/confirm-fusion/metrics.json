@@ -1,0 +1,393 @@
+{
+  "population": "confirm-fusion",
+  "prompts": 240,
+  "freeze_sha256": "6a55281f716aeb68fb2aff7bd675f88251c744712f7ae00f8ea5182963b77efb",
+  "chance_rate": 0.17673197999941245,
+  "readers": {
+    "selected": {
+      "forced": {
+        "correct": 81,
+        "n": 240,
+        "rate": 0.3375,
+        "wilson95": [
+          0.28065337442469745,
+          0.3994668347602816
+        ]
+      },
+      "accepted_decisive": {
+        "correct": 0,
+        "n": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "coverage": 0.0,
+      "human_ties": 0,
+      "abstained_on_ties": 0,
+      "mrr": 0.5604542448292448,
+      "gold_in_first_two": 141,
+      "both_orders_same": null,
+      "within_field_concordance": 0.6324948995308827,
+      "near_or_later_concordance": 0.6665954105318934
+    },
+    "learned": {
+      "forced": {
+        "correct": 81,
+        "n": 240,
+        "rate": 0.3375,
+        "wilson95": [
+          0.28065337442469745,
+          0.3994668347602816
+        ]
+      },
+      "accepted_decisive": {
+        "correct": 0,
+        "n": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "coverage": 0.0,
+      "human_ties": 0,
+      "abstained_on_ties": 0,
+      "mrr": 0.5604542448292448,
+      "gold_in_first_two": 141,
+      "both_orders_same": null,
+      "within_field_concordance": 0.6324948995308827,
+      "near_or_later_concordance": 0.6665954105318934
+    },
+    "local": {
+      "forced": {
+        "correct": 64,
+        "n": 240,
+        "rate": 0.26666666666666666,
+        "wilson95": [
+          0.21471546079139847,
+          0.3259699677819048
+        ]
+      },
+      "accepted_decisive": {
+        "correct": 0,
+        "n": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "coverage": 0.0,
+      "human_ties": 0,
+      "abstained_on_ties": 0,
+      "mrr": 0.49783359002109,
+      "gold_in_first_two": 126,
+      "both_orders_same": null,
+      "within_field_concordance": 0.579181603560197,
+      "near_or_later_concordance": 0.6045070182583675
+    },
+    "judge": {
+      "forced": {
+        "correct": 86,
+        "n": 240,
+        "rate": 0.35833333333333334,
+        "wilson95": [
+          0.3003371536086894,
+          0.42079328516795894
+        ]
+      },
+      "accepted_decisive": {
+        "correct": 35,
+        "n": 78,
+        "rate": 0.44871794871794873,
+        "wilson95": [
+          0.3433419189622355,
+          0.5589082814248537
+        ]
+      },
+      "coverage": 0.325,
+      "human_ties": 0,
+      "abstained_on_ties": 0,
+      "mrr": null,
+      "gold_in_first_two": null,
+      "both_orders_same": null,
+      "within_field_concordance": null,
+      "near_or_later_concordance": null
+    },
+    "plain": {
+      "forced": {
+        "correct": 76,
+        "n": 240,
+        "rate": 0.31666666666666665,
+        "wilson95": [
+          0.2610961243156806,
+          0.3780138552776291
+        ]
+      },
+      "accepted_decisive": {
+        "correct": 64,
+        "n": 187,
+        "rate": 0.3422459893048128,
+        "wilson95": [
+          0.27803034567686213,
+          0.41281274094576087
+        ]
+      },
+      "coverage": 0.7791666666666667,
+      "human_ties": 0,
+      "abstained_on_ties": 0,
+      "mrr": null,
+      "gold_in_first_two": null,
+      "both_orders_same": null,
+      "within_field_concordance": null,
+      "near_or_later_concordance": null
+    }
+  },
+  "paired": {
+    "selected_vs_local": {
+      "n": 240,
+      "both": 36,
+      "first_only": 45,
+      "second_only": 28,
+      "neither": 131,
+      "delta": 0.07083333333333333,
+      "bootstrap95": [
+        0.0,
+        0.14166666666666666
+      ],
+      "exact_mcnemar_p": 0.060370037339928545
+    },
+    "selected_vs_judge": {
+      "n": 240,
+      "both": 58,
+      "first_only": 23,
+      "second_only": 28,
+      "neither": 131,
+      "delta": -0.020833333333333332,
+      "bootstrap95": [
+        -0.07916666666666666,
+        0.0375
+      ],
+      "exact_mcnemar_p": 0.5758493477318467
+    },
+    "selected_vs_plain": {
+      "n": 240,
+      "both": 57,
+      "first_only": 24,
+      "second_only": 19,
+      "neither": 140,
+      "delta": 0.020833333333333332,
+      "bootstrap95": [
+        -0.03333333333333333,
+        0.075
+      ],
+      "exact_mcnemar_p": 0.542384011856484
+    }
+  },
+  "strata": {
+    "11+ stories": {
+      "selected": {
+        "correct": 15,
+        "n": 63,
+        "rate": 0.23809523809523808,
+        "wilson95": [
+          0.14993653261946965,
+          0.3563589480392818
+        ]
+      },
+      "judge": {
+        "correct": 14,
+        "n": 63,
+        "rate": 0.2222222222222222,
+        "wilson95": [
+          0.13724883861823153,
+          0.33912515601983817
+        ]
+      },
+      "plain": {
+        "correct": 14,
+        "n": 63,
+        "rate": 0.2222222222222222,
+        "wilson95": [
+          0.13724883861823153,
+          0.33912515601983817
+        ]
+      }
+    },
+    "3–5 stories": {
+      "selected": {
+        "correct": 47,
+        "n": 114,
+        "rate": 0.41228070175438597,
+        "wilson95": [
+          0.3262175671830652,
+          0.5040630807375333
+        ]
+      },
+      "judge": {
+        "correct": 55,
+        "n": 114,
+        "rate": 0.4824561403508772,
+        "wilson95": [
+          0.3928049157542809,
+          0.5732512138298388
+        ]
+      },
+      "plain": {
+        "correct": 47,
+        "n": 114,
+        "rate": 0.41228070175438597,
+        "wilson95": [
+          0.3262175671830652,
+          0.5040630807375333
+        ]
+      }
+    },
+    "6–10 stories": {
+      "selected": {
+        "correct": 19,
+        "n": 63,
+        "rate": 0.30158730158730157,
+        "wilson95": [
+          0.20237537048735993,
+          0.4236060542541184
+        ]
+      },
+      "judge": {
+        "correct": 17,
+        "n": 63,
+        "rate": 0.2698412698412698,
+        "wilson95": [
+          0.17583701687980416,
+          0.39030143582031074
+        ]
+      },
+      "plain": {
+        "correct": 15,
+        "n": 63,
+        "rate": 0.23809523809523808,
+        "wilson95": [
+          0.14993653261946965,
+          0.3563589480392818
+        ]
+      }
+    },
+    "lead at least twofold": {
+      "selected": {
+        "correct": 69,
+        "n": 185,
+        "rate": 0.372972972972973,
+        "wilson95": [
+          0.3065341140543128,
+          0.4445800472321834
+        ]
+      },
+      "judge": {
+        "correct": 75,
+        "n": 185,
+        "rate": 0.40540540540540543,
+        "wilson95": [
+          0.33727679557127366,
+          0.4773826862378193
+        ]
+      },
+      "plain": {
+        "correct": 66,
+        "n": 185,
+        "rate": 0.3567567567567568,
+        "wilson95": [
+          0.29128343251876193,
+          0.42805806850643596
+        ]
+      }
+    },
+    "lead below twofold": {
+      "selected": {
+        "correct": 12,
+        "n": 55,
+        "rate": 0.21818181818181817,
+        "wilson95": [
+          0.12945897827653216,
+          0.3437028664047817
+        ]
+      },
+      "judge": {
+        "correct": 11,
+        "n": 55,
+        "rate": 0.2,
+        "wilson95": [
+          0.1155209712045974,
+          0.32365131506905936
+        ]
+      },
+      "plain": {
+        "correct": 10,
+        "n": 55,
+        "rate": 0.18181818181818182,
+        "wilson95": [
+          0.10187561448030713,
+          0.30330711338569244
+        ]
+      }
+    },
+    "winner arrived earliest": {
+      "selected": {
+        "correct": 56,
+        "n": 152,
+        "rate": 0.3684210526315789,
+        "wilson95": [
+          0.2958594793965555,
+          0.4474696445344103
+        ]
+      },
+      "judge": {
+        "correct": 54,
+        "n": 152,
+        "rate": 0.35526315789473684,
+        "wilson95": [
+          0.2836047160254552,
+          0.4340573202986072
+        ]
+      },
+      "plain": {
+        "correct": 48,
+        "n": 152,
+        "rate": 0.3157894736842105,
+        "wilson95": [
+          0.24720854569312692,
+          0.39345222781022515
+        ]
+      }
+    },
+    "winner arrived later": {
+      "selected": {
+        "correct": 25,
+        "n": 88,
+        "rate": 0.2840909090909091,
+        "wilson95": [
+          0.20044636326587595,
+          0.3857977788222411
+        ]
+      },
+      "judge": {
+        "correct": 32,
+        "n": 88,
+        "rate": 0.36363636363636365,
+        "wilson95": [
+          0.2707914560503069,
+          0.46788905474218806
+        ]
+      },
+      "plain": {
+        "correct": 28,
+        "n": 88,
+        "rate": 0.3181818181818182,
+        "wilson95": [
+          0.23022439863763886,
+          0.4213496157523544
+        ]
+      }
+    }
+  },
+  "accepted_paired": {
+    "judge": {
+      "n": 0
+    },
+    "plain": {
+      "n": 0
+    }
+  }
+}

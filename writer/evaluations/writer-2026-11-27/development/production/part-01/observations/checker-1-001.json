@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator counts “eighty-two” and says “I hadn’t counted Iona, either.” Adding the narrator and Iona makes 84, but the next word is “Eighty-five.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Len is already “halfway out of number eight” when he reaches back and Elsie comes out “with her hands clenched around his wrists.” The later account reverses their order, saying he “pushed her through ahead of him.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e8f-064e-7e21-ab7f-8790ef37c1ca",
+  "duration_ms": 9462,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "e24daa4808e143803ca5bf0582f3919ce9f3909cdea67b23bdf1b03726800804",
+  "started_utc": "2026-11-27T19:50:19+00:00",
+  "finished_utc": "2026-11-27T19:50:28+00:00"
+}

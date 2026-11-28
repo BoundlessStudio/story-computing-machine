@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"The lane “ran straight down to the church,” but later the water on that same lane “was running away from the church,” which would take it uphill.\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efb-ca90-7f32-bd60-4ef14c17404a",
+  "duration_ms": 9172,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "c7a73e4a9be5abec8883fd5e0ae0372e0db99343235c5206bda8936899e96070",
+  "started_utc": "2026-11-27T21:49:07+00:00",
+  "finished_utc": "2026-11-27T21:49:16+00:00"
+}

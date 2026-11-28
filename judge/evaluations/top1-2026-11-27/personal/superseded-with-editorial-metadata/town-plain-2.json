@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "town",
+      "order": 2,
+      "slot": 0,
+      "sides": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "request_sha256": "a2d330d4ca57de2412797df712b95f3ab3aede27c5e1c71251d4c6af31f5bab1",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:02:16+00:00",
+  "finished_utc": "2026-11-27T17:02:21+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "b8ea62e9-d96b-4691-b755-b45e055d171f",
+  "duration_ms": 1956,
+  "stop_reason": "end_turn"
+}

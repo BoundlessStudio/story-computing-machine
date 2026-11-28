@@ -1,0 +1,733 @@
+{
+  "protocol": 1,
+  "provider": "astra",
+  "field_reader_model": "gpt-6.2-astra",
+  "weights": {
+    "lexical": "evaluations/ranker-2026-11-27/text-weights.npz",
+    "semantic": "evaluations/ranker-2026-11-27/semantic-weights.npz"
+  },
+  "incumbent_tuning": {
+    "field": {
+      "judge": 0.328125,
+      "plain": 0.3333333333333333
+    },
+    "pair": {
+      "judge": 0.6619577625570776,
+      "plain": 0.6551084474885844
+    }
+  },
+  "training_runtime": {
+    "python": "3.13.7",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.16.1",
+      "scikit-learn": "1.7.1",
+      "onnxruntime": "1.20.1",
+      "tokenizers": "0.21.4",
+      "pyarrow": "21.0.0",
+      "torch": "2.7.1",
+      "threadpoolctl": "3.6.0"
+    },
+    "encoder_runtime": {
+      "onnxruntime-directml": "1.24.4"
+    }
+  },
+  "local": {
+    "field": {
+      "model": {
+        "type": "text-raw"
+      },
+      "development_accuracy": 0.328125,
+      "calibration": {
+        "scale": 0.9073438010066016,
+        "threshold": null,
+        "calibration_prompts": 384,
+        "correct": 102,
+        "brier_top": 0.18421734196229023,
+        "coverage": [
+          {
+            "threshold": 0.35,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.4,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.45,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.5,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.55,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.6,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.65,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.7,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.75,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.8,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.85,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.9,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.95,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "target": "Reddit vote winner. Automatic recommendations require agreement, follow and supported coverage."
+      }
+    },
+    "pair": {
+      "model": {
+        "type": "text-raw"
+      },
+      "development_accuracy": 0.6489369292237444,
+      "calibration": {
+        "scale": 0.6162287115739112,
+        "threshold": null,
+        "calibration_prompts": 384,
+        "correct": 223,
+        "brier_top": 0.2396863987176019,
+        "coverage": [
+          {
+            "threshold": 0.35,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.4,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.45,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.5,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.55,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.6,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.65,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.7,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.75,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.8,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.85,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.9,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.95,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "target": "Reddit vote winner. Automatic recommendations require agreement, follow and supported coverage."
+      }
+    }
+  },
+  "reader": {
+    "field": {
+      "model": {
+        "type": "top",
+        "features": [
+          "raw",
+          "adjusted",
+          "field_rank",
+          "first_rank",
+          "last_rank",
+          "appeal",
+          "follow",
+          "heart",
+          "laugh",
+          "talk",
+          "size",
+          "payoff",
+          "prompt",
+          "order_gap",
+          "semantic",
+          "semantic-adjusted"
+        ],
+        "weights": [
+          0.3335611656811263,
+          -0.13172367878600164,
+          -0.07269095452125957,
+          -0.12263848716574663,
+          -0.10046593556204543,
+          0.9126824531186954,
+          0.29672743993591644,
+          -0.038976704625865784,
+          -0.03071387123067213,
+          0.03410610079877939,
+          0.08101587829902461,
+          -0.16299762751849386,
+          0.12290937040982805,
+          0.015391372215747516,
+          0.01649286303312193,
+          -0.06882234079139656
+        ],
+        "scale": [
+          0.4661337442092981,
+          0.5184716249154105,
+          0.1642389051671548,
+          0.33993458751196937,
+          0.31142097406936503,
+          1.6284684103852114,
+          0.7977810367424805,
+          0.95193658590848,
+          1.1084745621412757,
+          0.7859524873105384,
+          0.8806221513887952,
+          1.0825912263599218,
+          0.9875098448690693,
+          0.12,
+          0.261970708895835,
+          0.2314889715960825
+        ],
+        "training_exposure": 0.0
+      },
+      "development_accuracy": 0.375,
+      "calibration": {
+        "scale": 0.883885678003276,
+        "threshold": null,
+        "calibration_prompts": 384,
+        "correct": 113,
+        "brier_top": 0.20550768637465242,
+        "coverage": [
+          {
+            "threshold": 0.35,
+            "prompts": 113,
+            "correct": 44,
+            "wilson95": [
+              0.30452700549540734,
+              0.48150810528705373
+            ]
+          },
+          {
+            "threshold": 0.4,
+            "prompts": 95,
+            "correct": 38,
+            "wilson95": [
+              0.3072274266777599,
+              0.5005458185954855
+            ]
+          },
+          {
+            "threshold": 0.45,
+            "prompts": 61,
+            "correct": 27,
+            "wilson95": [
+              0.32507608033920443,
+              0.5669685329954449
+            ]
+          },
+          {
+            "threshold": 0.5,
+            "prompts": 41,
+            "correct": 18,
+            "wilson95": [
+              0.2988990477210983,
+              0.5895973484824271
+            ]
+          },
+          {
+            "threshold": 0.55,
+            "prompts": 27,
+            "correct": 13,
+            "wilson95": [
+              0.3074295064970908,
+              0.6601467541378958
+            ]
+          },
+          {
+            "threshold": 0.6,
+            "prompts": 18,
+            "correct": 9,
+            "wilson95": [
+              0.2903070395897999,
+              0.7096929604102001
+            ]
+          },
+          {
+            "threshold": 0.65,
+            "prompts": 11,
+            "correct": 7,
+            "wilson95": [
+              0.35379677689163724,
+              0.8483377638586862
+            ]
+          },
+          {
+            "threshold": 0.7,
+            "prompts": 6,
+            "correct": 4,
+            "wilson95": [
+              0.2999883213415286,
+              0.903230667440783
+            ]
+          },
+          {
+            "threshold": 0.75,
+            "prompts": 2,
+            "correct": 1,
+            "wilson95": [
+              0.09452865480086611,
+              0.905471345199134
+            ]
+          },
+          {
+            "threshold": 0.8,
+            "prompts": 1,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.7934567085261071
+            ]
+          },
+          {
+            "threshold": 0.85,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.9,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "threshold": 0.95,
+            "prompts": 0,
+            "correct": 0,
+            "wilson95": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "target": "Reddit vote winner. Automatic recommendations require agreement, follow and supported coverage."
+      },
+      "incumbent": "judge"
+    },
+    "pair": {
+      "model": {
+        "type": "joint",
+        "features": [
+          "raw",
+          "adjusted",
+          "field_rank",
+          "first_rank",
+          "last_rank",
+          "appeal",
+          "follow",
+          "heart",
+          "laugh",
+          "talk",
+          "size",
+          "payoff",
+          "prompt",
+          "order_gap",
+          "semantic",
+          "semantic-adjusted"
+        ],
+        "weights": [
+          0.12287066367905292,
+          -0.03789687523186752,
+          -0.25135999479528864,
+          0.0336186167900872,
+          0.0336186167900872,
+          0.580193617651041,
+          0.08766232714420322,
+          -0.0072548454412896726,
+          -0.09765619871798366,
+          0.11271182287714208,
+          0.06303445184834333,
+          -0.020114407842208543,
+          -0.04175862140028849,
+          -9.909469051215104e-16,
+          -0.030220695429576342,
+          -0.05071961005354417
+        ],
+        "scale": [
+          0.34814331597665926,
+          0.3692796822577609,
+          0.24441773358336438,
+          0.4826033390953516,
+          0.4826033390953516,
+          1.1591639093160935,
+          0.5714603674507547,
+          0.722119486447051,
+          0.8863980860491334,
+          0.5954181656808869,
+          0.6204607239556021,
+          0.8301220175989577,
+          0.7149328061985388,
+          0.12,
+          0.18830191069746618,
+          0.17356266350894986
+        ],
+        "training_exposure": 0.0
+      },
+      "development_accuracy": 0.6575699200913242,
+      "calibration": {
+        "scale": 0.8021547638949854,
+        "threshold": 0.6,
+        "calibration_prompts": 384,
+        "correct": 252,
+        "brier_top": 0.21502095572524724,
+        "coverage": [
+          {
+            "threshold": 0.35,
+            "prompts": 275,
+            "correct": 188,
+            "wilson95": [
+              0.6264615726490231,
+              0.7357512392126215
+            ]
+          },
+          {
+            "threshold": 0.4,
+            "prompts": 275,
+            "correct": 188,
+            "wilson95": [
+              0.6264615726490231,
+              0.7357512392126215
+            ]
+          },
+          {
+            "threshold": 0.45,
+            "prompts": 275,
+            "correct": 188,
+            "wilson95": [
+              0.6264615726490231,
+              0.7357512392126215
+            ]
+          },
+          {
+            "threshold": 0.5,
+            "prompts": 275,
+            "correct": 188,
+            "wilson95": [
+              0.6264615726490231,
+              0.7357512392126215
+            ]
+          },
+          {
+            "threshold": 0.55,
+            "prompts": 251,
+            "correct": 176,
+            "wilson95": [
+              0.64188081071519,
+              0.754443808185335
+            ]
+          },
+          {
+            "threshold": 0.6,
+            "prompts": 200,
+            "correct": 148,
+            "wilson95": [
+              0.675091286087069,
+              0.795862631072137
+            ]
+          },
+          {
+            "threshold": 0.65,
+            "prompts": 150,
+            "correct": 113,
+            "wilson95": [
+              0.6785952428848271,
+              0.8154193799480087
+            ]
+          },
+          {
+            "threshold": 0.7,
+            "prompts": 119,
+            "correct": 90,
+            "wilson95": [
+              0.6719452129284095,
+              0.824629237420658
+            ]
+          },
+          {
+            "threshold": 0.75,
+            "prompts": 74,
+            "correct": 58,
+            "wilson95": [
+              0.6772606074069529,
+              0.862296647325735
+            ]
+          },
+          {
+            "threshold": 0.8,
+            "prompts": 39,
+            "correct": 34,
+            "wilson95": [
+              0.7329395096236953,
+              0.9439726505197168
+            ]
+          },
+          {
+            "threshold": 0.85,
+            "prompts": 19,
+            "correct": 16,
+            "wilson95": [
+              0.6243407235682331,
+              0.9447962896007217
+            ]
+          },
+          {
+            "threshold": 0.9,
+            "prompts": 4,
+            "correct": 4,
+            "wilson95": [
+              0.5100999795960008,
+              1.0
+            ]
+          },
+          {
+            "threshold": 0.95,
+            "prompts": 1,
+            "correct": 1,
+            "wilson95": [
+              0.20654329147389294,
+              1.0
+            ]
+          }
+        ],
+        "target": "Reddit vote winner. Automatic recommendations require agreement, follow and supported coverage."
+      },
+      "incumbent": "judge"
+    }
+  },
+  "runtime_files": {
+    "field-reader.md": "f89044a94e6d6cb2b700757b659c339b531445cc589c11601293c88582eb579e",
+    "field_reader.py": "717dca8ceb9e2d38e4cce89ebe33817997bf37771ea1031c7d7b31c409ba39e8",
+    "reader_backend.py": "3df1469076667019e48bb81b2abf3ca4a58fc7e4a5f45a1740a7b11dd53f6677",
+    "judge-0.md": "ede4eefa5250b0709d9e6ed47fc540ff4433a8fabc19b2bfe347589b578f0f77",
+    "judge-8.md": "4b37e8b05b89c8e531d4646ada521860dca8d288728931d97e90183b4f220550",
+    "top1.py": "ff5744cec222c8d64cfcf79fac6bc54df7cc5ddd2d3cf03533358a7390f0b10c",
+    "top1_sample.py": "c29d1d9267e211e75c3b447b8d20c078405eb1391df22b5c873f854cf9c36a76",
+    "contests.py": "27c7eab49c4e4eea1fd4f27b67d4f9d21d5cced6768949436a2c8143b508cd02",
+    "versus.py": "d43b093338d65a37aa67d388242b44dd5ce1b35c673a1ce737515c926413685f",
+    "rank_data.py": "5d9066bfcbc81e0194c6f76171a99a80b32b988ed20fa50ef3b3f8cac656767d",
+    "rank_model.py": "58f8a2a41b3de5e499ca25876206500b9fab79a66bb45bbaa71c49d40f2bd9fe",
+    "rank_pairs.py": "b64e55c8922e13dbbc61e0f2a2e280d5ac447a26ab1248d489277c69f32bcbaf",
+    "rank_policy.py": "fc747d55509e045903dd8ecda95dc3edc7f9aaa47ddcf5e99f2cfe7661f31a49",
+    "rank_text.py": "4b87f8f5ad8b3d9c55b569407834f8b0305d6b6e2c55e6021c18251690e75459",
+    "rank_semantic.py": "6b8d6995c15a352ccf04560d7e688f37b9acdf89fa357f5c3852cd65c5cdda01",
+    "writer_judge.py": "f941a810e68d6ce6c307868707cc4695f70a3c5896443bf6738a33e33973b50a",
+    "evaluations/ranker-2026-11-27/text-weights.npz": "250b9187a5468ff5a1810769814e2f4decafcbdf190c2aed1ee46d0f5ab63cd9",
+    "evaluations/ranker-2026-11-27/semantic-weights.npz": "4e63184d318acc3e7a99342c741dfa9564c8423e047658e0b40eb4a939c6e334"
+  },
+  "evaluation_files": {
+    "rank_arena.py": "339f81adda1e2ed359a2276b07db74986ceef4fec7e90f7ae9d5732aa2e68dde",
+    "rank_eval.py": "48e356dfc5689d9838e04bb992be6b6a45b571493e0f9fedacf3e84fd5c60650",
+    "rank_freeze.py": "ba980e76bb1433e03be1b3b27d271f97c6165111336b934de1db99530ff1621f",
+    "rank_personal.py": "a5b84b068d380c5a0592b6af62e06d1d561f8fab3033c0547924785ebc9f815a",
+    "../dataset/build.py": "0035528341d73239b17ceb44f9eb31a806b0c4ae0140b9622557a884656b7460",
+    "evaluations/ranker-2026-11-27/PROTOCOL.md": "b49a4a22aa214304e17bc11a2233ad13866271d6f5a5369e6dce89a8cf610414",
+    "evaluations/ranker-2026-11-27/DEVELOPMENT.md": "4177263102ff20569ddc33be513fd5d42b796d82bf74e962b1980233dd53fd8e"
+  },
+  "development_files": {
+    "training.json": "93781cc6f74ccea50111d0385a9b5fdf2187d26a88b2d717d165f914b88a4996",
+    "text-fit.json": "e02f8bc7e885fab7e3b7826f8f3599b2fd701b86ae61418733bf73e513eeb178",
+    "semantic-fit.json": "c5dae091d1730cfbbd21b8cbb1b06e20acb74f35ac82e170711e61b8bea2e129",
+    "reader-fit/manifest.json": "4690fdbffeac289959f5eee46126d3766d161cd1b00fba9df768e6813f367902",
+    "tune/manifest.json": "5952e2193763febc765753e0739e9d141c2f743ca156b592ee4d84d2a0f24d92",
+    "development.json": "a51973f15befc28705224ad7d681a8e4daf6598d54db1f06fd929a570d9dfe5a",
+    "local-development.json": "dea7c6a86055a3cb69efd01be669dbbbafb6fba18587db1fbce44c7a7c0b6b25",
+    "study-heads.json": "6248a3f3279aecacfcdcb47d5820faa27a1d90bb52ca7833c68437327e01f787",
+    "local-study-heads.json": "025032150ca407ffc482f5bbe46ab68ad61a183b4b67d0ae999583a720684cfb",
+    "astra/tune/results.json": "e29e587a9fe0ec276df1effb1478b7aa7362d2d192f09f869b1a7805bbadee1e",
+    "astra/tune/top-two/baseline-pairs.json": "77eabec1848b07f59015e08128920bb110be384cc69baffe93575029ec9c80c1",
+    "astra/tune/matched/baseline-pairs.json": "a87d2515d428387c7271357c4b9a98dd4884ee8bde82eb3ac2dddacb340e9532"
+  },
+  "frozen_utc": "2026-11-27T18:16:20+00:00",
+  "field_validation": {
+    "description": "Use the established seven-question bracket for first place; retain the trained order below it.",
+    "base_sha256": "6a55281f716aeb68fb2aff7bd675f88251c744712f7ae00f8ea5182963b77efb",
+    "evidence": "evaluations/ranker-2026-11-27/field-fusion/incumbent-evidence.json",
+    "evidence_sha256": "8ba821d663d7d7f68c0886ad54e79baccaa684ab4344c70b9bf5a8aa7cdc216c"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\n    \"clash\": [\n      \"The gate restricts passage to “people under sentence,” and Pell’s “foot stopped in midair” when he tried to follow the narrator. Yet the narrator can “put my head through the opening” and later says Pell “made me go through,” without receiving a sentence.\",\n      \"Pell sends the narrator into the desert, where “Dad and the cook were a hundred yards out.” When the cook runs back from the road, the narrator says, “Through the gap I saw the cook run up beside me.” Both are on the desert side, so the shutter opening cannot be between them.\"\n    ]\n  },\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-aae2-7eb2-81da-ecc7b64128fb",
+  "duration_ms": 12310,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "7a842f9699659001ef26e06ca5d0c9af3fe5bb42431e171ad065bf5df534a2ce",
+  "started_utc": "2026-11-27T19:56:29+00:00",
+  "finished_utc": "2026-11-27T19:56:41+00:00"
+}

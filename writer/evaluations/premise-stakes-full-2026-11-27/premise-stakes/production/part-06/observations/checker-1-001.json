@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"By five o’clock Sami had added a moustache to “every photograph of the president in the waiting room,” but as he approached “the last photograph,” his mother said “Leave that one,” and he “put the cap back on his pen.” The last photograph was still unmarked.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-200b-7b70-951a-d2ef3590d9cb",
+  "duration_ms": 8043,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "c888c9e5211125e11c425c7b50b081c2763475a1db2afe82b69173b7b66049c9",
+  "started_utc": "2026-11-27T21:51:40+00:00",
+  "finished_utc": "2026-11-27T21:51:48+00:00"
+}

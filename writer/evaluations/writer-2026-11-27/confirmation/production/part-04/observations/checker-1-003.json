@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"After the table rises, “Everything came back down except his pen,” yet the same pen immediately “rolled straight across the floor and out the door.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eb0-368f-7920-a437-510bdd834e13",
+  "duration_ms": 12490,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "2a66888c66c0f84bb1d02919ddc26c38716a050859c2e97b0cc14be8783bf287",
+  "started_utc": "2026-11-27T20:26:34+00:00",
+  "finished_utc": "2026-11-27T20:26:46+00:00"
+}

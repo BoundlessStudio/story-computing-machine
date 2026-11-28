@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The brother identifies the music he hears at the car as “Cello.” When the helpline asks “Any music?” that evening, he reports “A little clarinet.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The terminal records show “three hundred and eleven successful arrivals,” including the director, who “was on Earth.” His statement that “three hundred and eleven people” are standing behind him puts the director there as a 312th arrival.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-24ee-78a2-bec5-8e48633f62cb",
+  "duration_ms": 9662,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "c129179260ce41eaf23a7691c697fe2acc399d602da42f78ab8045bd26444da2",
+  "started_utc": "2026-11-27T21:51:41+00:00",
+  "finished_utc": "2026-11-27T21:51:51+00:00"
+}

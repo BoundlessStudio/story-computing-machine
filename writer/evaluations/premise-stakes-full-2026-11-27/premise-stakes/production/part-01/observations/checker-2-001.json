@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The narrator says he used to tell trade-show audiences he’d trusted the machine with his life “eight times.” The launch crossing would therefore be at least his ninth, but only seven earlier selves are waiting for him, the man handling the cups and “six other men sitting around the table.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-4a0f-7d93-8451-34114170e6be",
+  "duration_ms": 9575,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "25b6bbea97b066bfa44050b96643f161a2871f22a38cc0863f09b075884ad223",
+  "started_utc": "2026-11-27T21:20:10+00:00",
+  "finished_utc": "2026-11-27T21:20:20+00:00"
+}

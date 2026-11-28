@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The baker has “one hen safely under his shirt” and holds the other above his head. The captain “took the hen, handed it up,” yet she later comes up beside the narrator “still holding a hen.”\"\n    ]\n  },\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef3-80af-7062-b77f-45d0772d3735",
+  "duration_ms": 7537,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ba61e97c1dfed921f2baa542419d47803117da23e89663a1ef142122cd446258",
+  "started_utc": "2026-11-27T21:40:04+00:00",
+  "finished_utc": "2026-11-27T21:40:11+00:00"
+}

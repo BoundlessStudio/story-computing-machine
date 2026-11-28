@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-27T18:16:26+00:00",
+  "frozen_sha256": "6a55281f716aeb68fb2aff7bd675f88251c744712f7ae00f8ea5182963b77efb",
+  "judgments_sha256": "abdb7ea35dd40d37ac8c73e5af68456d6dfdcb3f12ce885adb77b9feb868f5ef",
+  "cases": {
+    "briefcase": {
+      "packet_sha256": "6fdb28fdfe6ebb8bf49af82fea3fea60ca295d8034249c1d214ff4ad40a58192",
+      "selected": "B",
+      "qualified": "B",
+      "comparators": {
+        "judge": {
+          "choice": "B",
+          "reverse": "B",
+          "accepted": true
+        },
+        "plain": {
+          "choice": "B",
+          "reverse": "B",
+          "accepted": true
+        }
+      }
+    },
+    "dragons": {
+      "packet_sha256": "5dcaad151989342b01ecc662808f960475d1aad204eb88df86fbb802b4b85926",
+      "selected": "B",
+      "qualified": null,
+      "comparators": {
+        "judge": {
+          "choice": "B",
+          "reverse": "B",
+          "accepted": true
+        },
+        "plain": {
+          "choice": "A",
+          "reverse": "B",
+          "accepted": false
+        }
+      }
+    }
+  }
+}

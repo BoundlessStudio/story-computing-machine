@@ -20,6 +20,7 @@ The reader is given the judge's instructions and its stories in the message itse
 and is told to open nothing, so it cannot come across the key. Its last message is saved as the answer file. A
 hand-off that already has all its lines is skipped, so the command can be run again after a failure.
 """
+import glob
 import json
 import re
 import subprocess
@@ -38,15 +39,26 @@ def arg(argv, name, default=None):
 def message(handoff):
     """The hand-off with its files folded in, so the reader needs to open nothing."""
     text = handoff.read_text(encoding="utf-8")
-    files = [Path(p) for p in re.findall(r"^\s*- (/\S+)$", text, re.M)]
-    first = re.search(r"Read (/\S+) first", text)
+    files = []
+    for entry in re.findall(r"^[ \t]*- (.+)$", text, re.M):
+        path = Path(entry.removesuffix(", the three stories already marked. You write nothing about them.").strip())
+        if path.is_absolute():
+            files.append(path)
+    first = re.search(r"^Read (.+?) first and follow it", text, re.M)
+    if not first:
+        raise ValueError("Missing reader instruction path in %s" % handoff)
+    instructions = Path(first.group(1)).read_text(encoding="utf-8").strip()
     solo = "ONE " in text and "PAIR " not in text
     parts = ["You are one reader. Everything you need is in this message. Run no commands, open no files, search "
              "for nothing. Your instructions come first, then what you are to read.",
-             "", "# Your instructions", "", Path(first.group(1)).read_text(encoding="utf-8").strip(), ""]
+             "", "# Your instructions", "", instructions, ""]
     for f in files:
         parts += ["", "-" * 60, "", f.read_text(encoding="utf-8").strip(), ""]
-    form = [l for l in text.splitlines() if re.match(r"^(PAIR|ONE|ANS) ", l)]
+    ids = re.findall(r"^(?:PAIR|ONE) ([\w-]+)\b", text, re.M)
+    templates = re.findall(r"^`((?:PAIR|CMP|ANS|ONE) <[^`]+)`$", instructions, re.M)
+    if not ids or not templates or len(set(ids)) != len(ids):
+        raise ValueError("Missing or duplicate ballot IDs or missing form in %s" % handoff)
+    form = [re.sub(r"<[^>]+>", name, template, count=1) for template in templates for name in ids]
     parts += ["", "-" * 60, "",
               "That is everything. Each %s is a separate piece of reading: finish one before you start the next, and "
               "do not compare across them." % ("story" if solo else "pair"),
@@ -57,33 +69,74 @@ def message(handoff):
 
 
 def complete(path, form):
-    if not path.is_file():
+    if not path.is_file() or not form:
         return False
-    got = path.read_text(encoding="utf-8")
-    return all(re.search(r"^%s %s " % tuple(l.split()[:2]), got, re.M) for l in form)
+    lines = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        parts = line.split()
+        if not parts or parts[0] not in ("PAIR", "CMP", "ONE", "ANS"):
+            continue
+        size = 3 if parts[0] == "ANS" else 2
+        key = tuple(parts[:size])
+        if key in lines:
+            return False
+        lines[key] = parts[size:]
+    for template in form:
+        parts = template.split()
+        kind = parts[0]
+        values = lines.pop(tuple(parts[:3 if kind == "ANS" else 2]), [])
+        if kind == "PAIR":
+            if len(values) != 2 or values[0] not in ("one", "two") or values[1] not in ("sure", "fairly", "toss"):
+                return False
+            continue
+        fields = set(re.findall(r"\b(\w+)=<", template))
+        if not fields or len(fields) != len(values):
+            return False
+        numbers = bool(fields & {"lost", "clash"})
+        for field in values:
+            name, _, value = field.partition("=")
+            if name not in fields:
+                return False
+            fields.remove(name)
+            if name == "glad":
+                valid = re.fullmatch(r"\d+(?:\.\d+)?", value) and 1 <= float(value) <= 10
+            elif numbers:
+                valid = re.fullmatch(r"\d+", value)
+            elif kind == "CMP":
+                valid = value in ("one", "two", "same")
+            else:
+                valid = value in ("yes", "somewhat", "no")
+            if not valid:
+                return False
+    return not lines
 
 
 def run_one(handoff, out, model, effort, logs):
     text, form = message(handoff)
     if complete(out, form):
         return out.name, "kept"
-    cmd = ["codex", "exec", "--skip-git-repo-check", "--ephemeral", "-s", "read-only", "--json",
-           "-C", tempfile.mkdtemp(prefix="codex-reader-"), "-o", str(out)]
+    if out.exists():
+        out.replace(out.with_suffix(".invalid"))
+    cmd = ["codex", "exec", "--skip-git-repo-check", "--ephemeral", "-s", "read-only", "--json"]
     if model:
         cmd += ["-m", model]
     if effort:
         cmd += ["-c", 'model_reasoning_effort="%s"' % effort]
-    cmd += ["-"]
+    pending = out.with_suffix(".pending")
+    pending.unlink(missing_ok=True)
     log = logs / (out.stem + ".jsonl")
-    with open(log, "w", encoding="utf-8") as events:
-        done = subprocess.run(cmd, input=text, text=True, stdout=events, stderr=subprocess.STDOUT)
+    with tempfile.TemporaryDirectory(prefix="codex-reader-") as directory, open(log, "w", encoding="utf-8") as events:
+        done = subprocess.run([*cmd, "-C", directory, "-o", str(pending), "-"], input=text, encoding="utf-8",
+                              stdout=events, stderr=subprocess.STDOUT)
     ran = [l for l in log.read_text(encoding="utf-8", errors="replace").splitlines()
            if '"command_execution"' in l or '"file_change"' in l or '"web_search"' in l or '"mcp_tool_call"' in l]
     if ran:                                     # it was told to read only its message; a reader that looked elsewhere is void
-        out.rename(out.with_suffix(".void")) if out.is_file() else None
+        if pending.is_file():
+            pending.replace(out.with_suffix(".void"))
         return out.name, "VOID: it ran %d tool calls" % len(ran)
-    if done.returncode or not complete(out, form):
+    if done.returncode or not complete(pending, form):
         return out.name, "FAILED (exit %d): see %s" % (done.returncode, log)
+    pending.replace(out)
     return out.name, "done"
 
 
@@ -92,7 +145,8 @@ def main(argv):
         sys.exit(__doc__)
     model, effort, dry = arg(argv, "--model"), arg(argv, "--effort"), "--dry" in argv
     if argv[1] == "--files":
-        hands = [Path(f).resolve() for f in argv[2:] if not f.startswith("--") and f.endswith(".txt")]
+        patterns = [f for f in argv[2:] if not f.startswith("--") and f.endswith(".txt")]
+        hands = sorted({Path(f).resolve() for pattern in patterns for f in glob.glob(pattern)})
         outs = [h.parent.parent / "answers-codex" / (h.stem + ".md") for h in hands]
         logs = [h.parent.parent / "codex-logs" for h in hands]
     else:
@@ -108,6 +162,8 @@ def main(argv):
             hands = [h for h in hands if int(h.stem.rsplit("-", 1)[1]) in keep]
         outs = [work / "answers" / (h.stem + ".md") for h in hands]
         logs = [work / "codex-logs"] * len(hands)
+    if not hands:
+        sys.exit("No hand-offs matched.")
     if dry:
         for h in hands:
             text, form = message(h)

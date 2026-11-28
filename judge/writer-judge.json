@@ -1,0 +1,14 @@
+{
+  "release": "evaluations/ranker-2026-11-27/active-field-release.json",
+  "sha256": "728c85420affd1e6ef92fec7efe5b338ab9cb0a298572db4c3dd78310254bf21",
+  "human_validation": {
+    "arena": false,
+    "arena-replication": false,
+    "pooled": false
+  },
+  "validation_files": {
+    "arena": "ed04fdc25e9e4143d030ce3432ec1114cc3fcb9c9473ddf1d578b1434f6c7c6c",
+    "arena-replication": "b3890751bf5f2349602637b677185574493f80278505fcc2a9252d7272937c7e",
+    "arena-pooled": "4ddbbb7d47b9c6875e60cb6ffbdf6845bccff06920c86b5dd43acf8b0039caba"
+  }
+}

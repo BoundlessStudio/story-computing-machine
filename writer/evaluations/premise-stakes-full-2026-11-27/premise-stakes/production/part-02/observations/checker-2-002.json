@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"When the narrator wakes, the saucer holds “an orange, peeled and pulled into two halves,” but “He’d eaten his” means only the narrator’s half could still be there.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Elias says his induction was “nine years earlier,” and Kit is only “a seven-year-old.” His body was already at the baths when she was born, yet he recognizes it by “the little scar in his eyebrow that Kit used to poke with one finger when she was a baby.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-31ea-7b92-a0d8-12823a43739f",
+  "duration_ms": 9087,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "12c8d493bf60220b892f7f0b1eb5c7f08863659ea066596e912a926b2cb23e48",
+  "started_utc": "2026-11-27T21:18:58+00:00",
+  "finished_utc": "2026-11-27T21:19:07+00:00"
+}

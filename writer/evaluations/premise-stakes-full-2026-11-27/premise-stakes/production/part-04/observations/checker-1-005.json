@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"“Sam died that evening,” and only afterward did the narrator ask God to move “so I could get my arms around my boy.” Later, God says that when the narrator held Sam, “He was trying to get his head a little closer to your chin.” That places Sam alive in the same embrace.\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efd-ff5e-7460-bbf8-a2f4a7c6d244",
+  "duration_ms": 7144,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "c12852865d8c22cac5702fb1dcd0d262cc688310ec7748a02d4db2c8732b22b0",
+  "started_utc": "2026-11-27T21:51:31+00:00",
+  "finished_utc": "2026-11-27T21:51:39+00:00"
+}

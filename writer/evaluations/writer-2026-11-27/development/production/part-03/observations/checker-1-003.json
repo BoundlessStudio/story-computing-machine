@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e9d-5532-7553-a866-17c2a036e524",
+  "duration_ms": 5274,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "5eca95878d4b088024e962d067ec338df0a786e296b0220c3b50cdb1e12bbfe1",
+  "started_utc": "2026-11-27T20:05:56+00:00",
+  "finished_utc": "2026-11-27T20:06:02+00:00"
+}

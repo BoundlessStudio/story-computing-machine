@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The collector asks for “a Bellwether, two games that had never gone on sale, and a paper crown,” already four items. When Bea asks for another game, Viv says, “I added a fourth thing to the list.” It would be the fifth.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Maia looks back from the crest and sees “Voss was coming. Farther down, Tess stood at the side of the road.” Voss then “came across the top” before Maia braked and rolled back downhill to Tess. Voss has already passed Tess, yet while Maia and Tess stand together, “Voss went by close enough to throw water on our shoes.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Emil sees “the bread knife where I’d hung it above the stove” just before “the kitchen went down into the river.” Rusk’s father has already left the cart at the gate and run after the sergeant, yet at the barn he takes “the good knife” from his coat, and Emil recognizes it as “my bread knife.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e98-9f9a-7303-966f-cfbc482f4e7a",
+  "duration_ms": 11655,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "05fd4dc43ca5f2ba4807b257aa42c23cb1e71169b3ca7abc4196240b685d9e6b",
+  "started_utc": "2026-11-27T20:00:48+00:00",
+  "finished_utc": "2026-11-27T20:00:59+00:00"
+}

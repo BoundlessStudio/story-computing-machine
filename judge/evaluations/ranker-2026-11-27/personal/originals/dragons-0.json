@@ -1,0 +1,15 @@
+{
+  "public_prompt_id": "s2-032068",
+  "request_sha256": "a24a54e036a9e802835587593f9872b2c9f6dc5372ef3932448bc71c7a196dee",
+  "started_utc": "2026-11-27T17:57:13+00:00",
+  "finished_utc": "2026-11-27T17:57:43+00:00",
+  "raw": "On my third visit, Mrs. Vale admitted she had a train under the house.\n\n“A whole train?”\n\n“The dining car is in my sister’s garage.”\n\nWe sat with this for a while. From somewhere beneath us came the delicate chink of a spoon falling off a table.\n\nMost dragons keep about as much stuff as anybody else. My own speciality is the ones who can no longer open their front doors. I had come in through Mrs. Vale’s chimney, carrying my good shoes in my teeth.\n\n“Could we go down and see it?” I asked.\n\nShe lifted the house.\n\nThe train was blue, with cream window frames. It had run the northern coast until the night the cliff gave way. Mrs. Vale, flying home with a haddock for her supper, had caught eight cars. The ninth had gone into the sea.\n\n“My father was in the ninth,” I said.\n\n“I know,” she said. “You have his ears.”\n\nAll at once I understood why she’d waited six months for an appointment with me, when my former students had openings every Thursday.\n\nI put my shoes on. “What did you hope I could do?”\n\n“Tell me where I ought to put it.”\n\nI wanted to say *down*. She was holding a three-bedroom bungalow and perspiring heavily. I also wanted to ask whether my father had been awake, and a hundred other things this poor creature could never tell me.\n\n“I can give you another therapist’s number,” I said. “And if you’d like me to stay while you call, I can do that.”\n\n“Could you dial? My hands.”\n\nThe work took two years. I know because one Thursday she rang to invite me for tea, and I went in through the door. Her sister had taken up pottery in the garage. We ate ginger biscuits off two thick, lopsided saucers.\n\n“Did you keep anything?” I asked.\n\nShe tipped her saucer. Embedded in the clay, its little bowl sticking out to make a thumb rest, was a silver teaspoon.\n\n“I always liked that sound,” she said, and tapped it with one claw.",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e27-7b4e-7bd3-b035-f42604239106",
+  "duration_ms": 30298,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

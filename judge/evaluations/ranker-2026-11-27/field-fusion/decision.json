@@ -1,0 +1,8 @@
+{
+  "weight": 0.5,
+  "standalone": "trained",
+  "advance": true,
+  "folds_at_least_as_good": 4,
+  "implementation_sha256": "0da3247dff7555fb3c5824fc69150016d25b25434b4cfb54a9693d205df30177",
+  "protocol_sha256": "6120580769d41acccfffdcea9b88468b15beb5cffde5ddae7d14ea2af94567ce"
+}

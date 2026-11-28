@@ -1,0 +1,24 @@
+{
+  "system": "You are a fiction writer. Use only the supplied writing prompt, and no tools.",
+  "brief": "Write an original, complete short story in reply to this public writing prompt. Make it a story someone would be glad to read through. Use your own approach. Return the story alone, without a title, notes, or commentary. For this reading packet, aim for around 350 words.",
+  "provider": "astra",
+  "model": "gpt-6.2-astra",
+  "argv": [
+    "exec",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "--ignore-user-config",
+    "-s",
+    "read-only",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-c",
+    "web_search=\"disabled\"",
+    "--json"
+  ],
+  "cli_version": "codex-cli 0.171.0-alpha.13.2",
+  "identity_evidence": "Pinned CLI model argument. The event stream does not attest the serving model.",
+  "wire_format": "system_prompt + two LF + request text, encoded as UTF-8 on stdin"
+}

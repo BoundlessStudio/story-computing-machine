@@ -4,3 +4,4 @@
 *.toml text eol=lf
 *.html text eol=lf
 *.css text eol=lf
+writer/evaluations/**/ballots.tsv text eol=lf

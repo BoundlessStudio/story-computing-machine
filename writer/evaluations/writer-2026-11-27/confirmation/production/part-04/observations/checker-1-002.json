@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator says, “The last thing I took off the boat was a strip of varnished wood,” but the strip is still attached when he leaves. “The other [screw] turned without coming out. I put the screwdriver down and stepped off the boat.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The resets reach at least ten (“On the tenth, the lever pulled itself”), and “The station keeps a copy of every attempt,” but the narrator finds only “seven copies of the emergency station.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eb0-31fd-71b1-802f-ae642f3f8018",
+  "duration_ms": 10455,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "f2a49a02f5d2cb8be5f97ed80ab3821878aa1528111f53e621892199b617615b",
+  "started_utc": "2026-11-27T20:26:33+00:00",
+  "finished_utc": "2026-11-27T20:26:43+00:00"
+}

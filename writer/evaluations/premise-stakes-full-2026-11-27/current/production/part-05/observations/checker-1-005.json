@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Vale says he was “forty-one the year the ice broke under you” and “I'm forty-three now,” placing the accident about two years ago. The narrator was “nine” at the time, which would make them about eleven now, yet they have been donating “since my daughter was born” for “eleven years.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efb-aeb4-7243-84f1-d7c738e90872",
+  "duration_ms": 7073,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "523f74df5ddb24dbfe6d51aa1892cbfb8ef09e66979bf85df8909775a1a38453",
+  "started_utc": "2026-11-27T21:49:00+00:00",
+  "finished_utc": "2026-11-27T21:49:07+00:00"
+}

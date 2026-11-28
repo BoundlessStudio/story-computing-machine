@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"Before the gate opens, “the river had eaten the footbridge.” When the gate opens, the bridge is still in place for the water to lift: “It lifted the footbridge we’d laid in March and carried it sideways into the mill.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Taval is aboard the ship on the cargo deck, where “from the step below him, Taval lifted a cupped hand out of the water.” After the crossing, he answers from the planet: “we waited for the first voice from the ground. Eventually Taval came over the radio.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eae-8129-7ae0-9297-1f9b64da13df",
+  "duration_ms": 13512,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "873b25df143022dbf0178ce54c0d338d1698cb2bb1a762fb5aaa5a8f9ec2ffd4",
+  "started_utc": "2026-11-27T20:24:42+00:00",
+  "finished_utc": "2026-11-27T20:24:55+00:00"
+}

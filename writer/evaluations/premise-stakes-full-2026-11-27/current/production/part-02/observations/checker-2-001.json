@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"Jo says she “finished fourth,” but the narrator says of her semifinal, “She’d won it.” Winning that head-to-head semifinal put her in the final, where she could finish first or second.\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-3c40-72a2-9aa5-83c26176e3dd",
+  "duration_ms": 8842,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "cb619cce037310024e3c288720120fe660e61f76cc2b95a4790b07b5640f0a35",
+  "started_utc": "2026-11-27T21:20:06+00:00",
+  "finished_utc": "2026-11-27T21:20:15+00:00"
+}

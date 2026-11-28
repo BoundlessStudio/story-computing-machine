@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The narrator, Pike and the three elders are all present: “Mr. Pike brought the town elders” and “There were three of them.” That makes five, but the narrator later says, “All four of us looked at the nearest doll.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efc-af09-7bb3-ba26-441a604295f4",
+  "duration_ms": 12724,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8a12080e517a4eb2025cd5d6bf358938446bb5b9b91f9c76b4838c5b69502def",
+  "started_utc": "2026-11-27T21:50:05+00:00",
+  "finished_utc": "2026-11-27T21:50:18+00:00"
+}

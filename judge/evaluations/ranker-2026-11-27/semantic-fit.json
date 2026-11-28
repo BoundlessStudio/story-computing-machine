@@ -1,0 +1,24 @@
+{
+  "base_encoder": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "assets": {
+    "onnx/model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "records": {
+    "semantic": {
+      "best_epoch": 1,
+      "validation_logloss": 0.6769013404846191,
+      "training_exposure": 0.0
+    },
+    "semantic-adjusted": {
+      "best_epoch": 1,
+      "validation_logloss": 0.29300251603126526,
+      "training_exposure": 1.6217243671417236
+    }
+  },
+  "stories": 88075,
+  "training_pairs": 141547,
+  "early_stopping_pairs": 15410,
+  "weights_sha256": "4e63184d318acc3e7a99342c741dfa9564c8423e047658e0b40eb4a939c6e334"
+}

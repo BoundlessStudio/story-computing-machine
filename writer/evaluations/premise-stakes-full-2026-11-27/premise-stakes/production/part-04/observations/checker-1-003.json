@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The inspector reads “the address off the warrant,” but at the hearing the same warrant still has “a space for the address of the server we’d been sent to seize.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efd-fac1-7191-bda9-e400f88badad",
+  "duration_ms": 9032,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "03bd31732b2ffb08ce669571ff9bac4bfff3821ebb7293c22ae21758231d2bc9",
+  "started_utc": "2026-11-27T21:51:30+00:00",
+  "finished_utc": "2026-11-27T21:51:39+00:00"
+}

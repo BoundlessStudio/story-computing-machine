@@ -73,6 +73,7 @@ META = re.compile(r"part (?:2|two|ii)\b|to be continued|let me know (?:if|what)|
                   r"if (?:you|anyone) (?:enjoyed|liked) (?:this|that|it)|on mobile|(?:continue|write more) (?:this|if|later)|"
                   r"-+\s*the end\s*-+", re.I)
 EDIT = re.compile(r"^\W*(?:edit|eta|update)\b", re.I)
+POST_EDIT = re.compile(r"^\W*(?:edit|eta|update)(?:\s*(?:#?\d+|again))?[\s*_]*(?:[:.!–—-]|$)", re.I)
 BREAK = re.compile(r"^\s*(?:[*\-_~#=•]\s*){2,}$|^\s*&nbsp;\s*$|^\s*(?:\\\*\s*){2,}$")
 NOT_STORY = re.compile(r"welcome to the prompt|off-topic discussion|^\s*\[(?:removed|deleted)\]|this submission has been removed|"
                        r"i am a bot|reply here for non-story|responses? (?:must|should) be", re.I)
@@ -87,6 +88,24 @@ def fetch(shard, folder):
         print("fetching part %d of the collection (about 270 MB)" % shard)
         urllib.request.urlretrieve(SOURCE % shard, path)
     return path
+
+
+def prompt_body(raw):
+    """Return original pre-edit instructions and an account of removed reader feedback."""
+    text = html.unescape(raw or "").replace("\u200b", "").replace("\r", "").strip()
+    if text.casefold() in ("[removed]", "[deleted]"):
+        return "", ["removal marker"]
+    lines, omitted = [], []
+    for line in text.splitlines():
+        if POST_EDIT.match(line):
+            omitted.append("marked edit and following text")
+            break
+        if re.match(r"^\W*(?:thanks? (?:you |everyone |all )?for|thank you (?:all |everyone )?for|"
+                    r"wow[,! ].*?(?:front page|blew up|upvotes|responses))", line, re.I):
+            omitted.append("author thanks or reaction")
+            continue
+        lines.append(line.rstrip())
+    return "\n".join(lines).strip(), omitted
 
 
 def clean(text):
@@ -255,7 +274,7 @@ def main(argv):
             row = -1
             for batch in pf.iter_batches(batch_size=500):
                 d = batch.to_pydict()
-                for title, pscore, texts, scores, times in zip(d["post_title"], d["post_scores"], d["comment_texts"],
+                for title, body, pscore, texts, scores, times in zip(d["post_title"], d["post_text"], d["post_scores"], d["comment_texts"],
                                                                d["comment_scores"], d["comment_times"]):
                     row += 1
                     if (pscore or 0) < min_post or not texts or len(texts) < 3:
@@ -263,6 +282,10 @@ def main(argv):
                     if not re.match(r"\s*\[\s*WP\s*\]", title or "", re.I):
                         continue
                     prompt = re.sub(r"^\s*\[\s*WP\s*\]\s*", "", html.unescape(title), flags=re.I).strip()
+                    heading = prompt
+                    original_body, _ = prompt_body(body)
+                    if original_body:
+                        prompt += "\n\n" + original_body
                     pstems = {stem(w) for w in content(WORD.findall(prompt))}
                     t0 = min(int(t) for t in times if t)
                     found = []
@@ -301,7 +324,7 @@ def main(argv):
                     fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
                     index.write("%s\t%d\t%d\t%d\t%d\t%d\t%s\n" % (pid, pscore, len(found), found[0][0], found[1][0],
                                                                  entry["stories"][0]["words"],
-                                                                 re.sub(r"\s+", " ", prompt)))
+                                                                 re.sub(r"\s+", " ", heading)))
                     kept += 1
                     stories += len(found)
     print("WROTE %s and index.tsv: %d prompts, %d stories" % (out / "table.jsonl.gz", kept, stories))

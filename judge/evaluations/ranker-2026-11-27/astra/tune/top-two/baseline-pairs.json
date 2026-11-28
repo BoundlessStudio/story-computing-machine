@@ -1,0 +1,2306 @@
+{
+  "s1-030974": {
+    "judge": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": true
+    }
+  },
+  "s0-025587": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s2-038103": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-003379": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s1-020518": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-014054": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s2-052261": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-024307": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-047384": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-047399": {
+    "judge": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    }
+  },
+  "s2-014096": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-014906": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-050480": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "s0-048913": {
+    "judge": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": true
+    }
+  },
+  "s2-019991": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-025323": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-008700": {
+    "judge": {
+      "choice": "c019",
+      "reverse": "c019",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c019",
+      "reverse": "c019",
+      "accepted": true
+    }
+  },
+  "s2-010003": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "s1-026664": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s0-010308": {
+    "judge": {
+      "choice": "c036",
+      "reverse": "c036",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c036",
+      "reverse": "c036",
+      "accepted": true
+    }
+  },
+  "s2-024041": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-042872": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-034036": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-014005": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-010828": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s2-044299": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "s0-042570": {
+    "judge": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": true
+    }
+  },
+  "s0-004179": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s1-029552": {
+    "judge": {
+      "choice": "c016",
+      "reverse": "c016",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c016",
+      "reverse": "c013",
+      "accepted": false
+    }
+  },
+  "s0-042390": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-031597": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-025565": {
+    "judge": {
+      "choice": "c074",
+      "reverse": "c074",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c074",
+      "reverse": "c074",
+      "accepted": true
+    }
+  },
+  "s0-046457": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-052125": {
+    "judge": {
+      "choice": "c037",
+      "reverse": "c037",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c037",
+      "reverse": "c037",
+      "accepted": true
+    }
+  },
+  "s2-028827": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-050474": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-037901": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-031998": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c006",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-010371": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-013149": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-051636": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-045194": {
+    "judge": {
+      "choice": "c046",
+      "reverse": "c046",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c046",
+      "reverse": "c046",
+      "accepted": true
+    }
+  },
+  "s0-021507": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c005",
+      "accepted": false
+    }
+  },
+  "s2-032528": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "s1-034677": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-032809": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s2-011815": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-022007": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s0-016362": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-028172": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-003678": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-052062": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-031461": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s1-036344": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-018505": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-019496": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-049241": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-048338": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-012484": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-046357": {
+    "judge": {
+      "choice": "c015",
+      "reverse": "c017",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": true
+    }
+  },
+  "s2-015548": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-043706": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-012413": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-038981": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-048644": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-052915": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s2-052906": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-052459": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s0-011576": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-049873": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-039934": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-034213": {
+    "judge": {
+      "choice": "c014",
+      "reverse": "c014",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c014",
+      "reverse": "c014",
+      "accepted": true
+    }
+  },
+  "s2-024470": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-033833": {
+    "judge": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c015",
+      "reverse": "c015",
+      "accepted": true
+    }
+  },
+  "s1-048890": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-023964": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s1-044059": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s2-027870": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-051762": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s0-025574": {
+    "judge": {
+      "choice": "c029",
+      "reverse": "c029",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c029",
+      "reverse": "c029",
+      "accepted": true
+    }
+  },
+  "s0-029228": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-016462": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-032506": {
+    "judge": {
+      "choice": "c013",
+      "reverse": "c013",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c013",
+      "reverse": "c013",
+      "accepted": true
+    }
+  },
+  "s2-024622": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-043528": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-015203": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-036824": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-000850": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c007",
+      "accepted": false
+    }
+  },
+  "s2-051740": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    }
+  },
+  "s0-019811": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-015887": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c008",
+      "accepted": true
+    }
+  },
+  "s2-026391": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-042121": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s2-015486": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s1-006089": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-015922": {
+    "judge": {
+      "choice": "c014",
+      "reverse": "c014",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c014",
+      "reverse": "c014",
+      "accepted": true
+    }
+  },
+  "s0-030184": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-032286": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-038160": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-011100": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "s2-037637": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s2-016272": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c004",
+      "accepted": false
+    }
+  },
+  "s1-015865": {
+    "judge": {
+      "choice": "c021",
+      "reverse": "c021",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c021",
+      "reverse": "c021",
+      "accepted": true
+    }
+  },
+  "s2-024467": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-010577": {
+    "judge": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    }
+  },
+  "s0-016929": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-043585": {
+    "judge": {
+      "choice": "c008",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c008",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "s0-017075": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-039111": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-042482": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-022882": {
+    "judge": {
+      "choice": "c030",
+      "reverse": "c030",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c024",
+      "reverse": "c024",
+      "accepted": false
+    }
+  },
+  "s2-016946": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-006624": {
+    "judge": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": true
+    }
+  },
+  "s0-016170": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-001936": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-014672": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s0-037828": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-006479": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-009937": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-008902": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-020231": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    }
+  },
+  "s1-034743": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-005766": {
+    "judge": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    }
+  },
+  "s1-013320": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-023888": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "s0-007265": {
+    "judge": {
+      "choice": "c012",
+      "reverse": "c012",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c012",
+      "reverse": "c012",
+      "accepted": true
+    }
+  },
+  "s0-000825": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s2-034208": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-042180": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-012262": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c003",
+      "accepted": false
+    }
+  },
+  "s1-044357": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s2-000044": {
+    "judge": {
+      "choice": "c017",
+      "reverse": "c017",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c017",
+      "reverse": "c017",
+      "accepted": true
+    }
+  },
+  "s1-037259": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-005363": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-018228": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-031349": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-029579": {
+    "judge": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c010",
+      "accepted": false
+    }
+  },
+  "s2-002922": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s2-013490": {
+    "judge": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    }
+  },
+  "s1-048638": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-025604": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-009512": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s1-023982": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-025997": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s1-003673": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-043860": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-004037": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-035070": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-021257": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c004",
+      "accepted": false
+    }
+  },
+  "s1-006514": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-023177": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s1-031688": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c004",
+      "accepted": false
+    }
+  },
+  "s2-044661": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-008247": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-029964": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-048020": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-050873": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-035796": {
+    "judge": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c009",
+      "reverse": "c009",
+      "accepted": true
+    }
+  },
+  "s0-008763": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-038004": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "s1-034972": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s2-022684": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-031361": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s2-031204": {
+    "judge": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c006",
+      "reverse": "c006",
+      "accepted": true
+    }
+  },
+  "s1-012928": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-010648": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-026397": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-046052": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s1-026125": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-019584": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s0-038407": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-005547": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-027960": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s1-049961": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s1-048371": {
+    "judge": {
+      "choice": "c012",
+      "reverse": "c012",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c012",
+      "reverse": "c027",
+      "accepted": false
+    }
+  },
+  "s1-049434": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c003",
+      "accepted": false
+    }
+  },
+  "s1-030999": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s2-050652": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-001724": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  },
+  "s0-024312": {
+    "judge": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c003",
+      "reverse": "c003",
+      "accepted": true
+    }
+  },
+  "s0-022383": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-017722": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s2-045858": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s0-032383": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-042900": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-045355": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s0-030018": {
+    "judge": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c010",
+      "reverse": "c010",
+      "accepted": true
+    }
+  },
+  "s2-011156": {
+    "judge": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c005",
+      "reverse": "c005",
+      "accepted": true
+    }
+  },
+  "s0-046769": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "s2-027515": {
+    "judge": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c004",
+      "reverse": "c004",
+      "accepted": true
+    }
+  },
+  "s1-005265": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "s1-001072": {
+    "judge": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c007",
+      "reverse": "c007",
+      "accepted": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "public_prompt_id": "s2-032068",
+  "request_sha256": "a24a54e036a9e802835587593f9872b2c9f6dc5372ef3932448bc71c7a196dee",
+  "started_utc": "2026-11-27T17:57:13+00:00",
+  "finished_utc": "2026-11-27T17:57:44+00:00",
+  "raw": "The first thing Hester made me sign was a promise that I wouldn't throw away the gravy boat. I signed on the dotted line, beneath six other therapists.\n\n“Did they all try to throw it away?”\n\n“No. They all wanted to talk about my mother. Come in sideways.”\n\nMy professional reputation rested on getting the king's dragon to part with forty thousand doorknobs. I went in sideways.\n\nHester had spent sixty years taking in things people couldn't bear to keep or discard. A dead boy's skates. Wedding china from a bitter divorce. People went home lighter. Hester slept sitting up.\n\n“Which thing is yours?” I asked.\n\nShe touched the gravy boat. It was green, with a chip in the lip.\n\n“What happens if you give the other things back?”\n\n“They'll have to decide.”\n\n“Yes.”\n\nShe looked at me with real dislike.\n\nWe began with the skates. The boy's brother was seventy now. He came up the mountain prepared to fight. Hester had prepared tea. Neither preparation proved useful. He sat on one skate by mistake and we spent ten minutes getting the key out of his trousers.\n\nAt last he said, “I hated these bloody things. He got skates and I got church shoes, and then he went through the ice and I had to be sorry forever.”\n\n“Were they good church shoes?” Hester asked.\n\n“Pinched like hell.”\n\nHe took the skates. That winter I saw his granddaughter wearing them on the flooded bowling green, where the ice was four inches deep and the water underneath was two.\n\nIt took nine years. Some people never came. Hester had to decide for them, which she found considerably harder than making them decide for themselves.\n\nWhen there was room to lie down, she invited me to supper. She served the gravy in a saucepan.\n\n“Forgot your boat,” I said.\n\n“Oh, that thing leaks. I put it out for the beetles to winter in.”\n\nOutside her door it stood upside down, the chip just large enough for a beetle.\n\n“Was it your mother's?” I finally asked.\n\n“Six of you,” she said, passing the potatoes, “and I thought you were the bright one.”",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e27-7b58-77c3-ab79-7084376a7e46",
+  "duration_ms": 31306,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

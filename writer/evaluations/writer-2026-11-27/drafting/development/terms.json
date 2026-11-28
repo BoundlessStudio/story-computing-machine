@@ -1,0 +1,17 @@
+{
+  "prompt": {
+    "water": 0,
+    "river": 0,
+    "flood": 0
+  },
+  "current": {
+    "water": 34,
+    "river": 24,
+    "flood": 13
+  },
+  "premise-stakes": {
+    "water": 25,
+    "river": 12,
+    "flood": 6
+  }
+}

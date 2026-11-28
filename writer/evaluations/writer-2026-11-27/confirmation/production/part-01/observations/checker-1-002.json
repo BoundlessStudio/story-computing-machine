@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Mara is sixty-one and has believed “for thirty-one years” that they met on the gatehouse roof, which puts that meeting at about age thirty. Yet the narrator had already told her about their past lives “when she was twenty-six,” and they went fishing “the following Sunday.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-9ec7-76f1-8d64-fc86aedd83cd",
+  "duration_ms": 6750,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "32e0c1ea33f794031d887dda3b4cbcbe2495464b3d736284e7c389c03b8c96a6",
+  "started_utc": "2026-11-27T19:56:25+00:00",
+  "finished_utc": "2026-11-27T19:56:32+00:00"
+}

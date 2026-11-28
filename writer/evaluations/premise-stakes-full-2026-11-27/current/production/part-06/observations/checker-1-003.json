@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"The brother identifies the music at the car as “Cello.” Asked “Any music?” that evening, he reports “A little clarinet.”\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efd-fb37-7d62-bdc1-646236e3a9ad",
+  "duration_ms": 7750,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "76fe1d21a048569c5e7e304460ea83740d5cd488df8d81fda936b21fe50e3986",
+  "started_utc": "2026-11-27T21:51:30+00:00",
+  "finished_utc": "2026-11-27T21:51:38+00:00"
+}

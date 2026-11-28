@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"Death asks the west guard for help, and “the two of them wrestled a swollen shutter into place.” Later, War opens “the shutter the two guards had just managed to close.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-453e-7922-9690-8de2f02b88ab",
+  "duration_ms": 6379,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3db1c136299b565f3e46020c11dd1d6dc7f1633fa018f724da4271d7441787b6",
+  "started_utc": "2026-11-27T21:51:49+00:00",
+  "finished_utc": "2026-11-27T21:51:56+00:00"
+}

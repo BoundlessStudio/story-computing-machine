@@ -1,0 +1,2212 @@
+{
+  "readers": {
+    "judge": {
+      "incumbent": 8,
+      "challenger": 26,
+      "unresolved": 46,
+      "net_challenger_preference": 0.225,
+      "net_exact95": [
+        0.011245589126554795,
+        0.41591654037736275
+      ],
+      "exact_sign_p": 0.0029350556433200836
+    },
+    "plain": {
+      "incumbent": 10,
+      "challenger": 21,
+      "unresolved": 49,
+      "net_challenger_preference": 0.1375,
+      "net_exact95": [
+        -0.0722960078848309,
+        0.33331150304127816
+      ],
+      "exact_sign_p": 0.07075554598122835
+    },
+    "both_readers": {
+      "incumbent": 8,
+      "challenger": 19,
+      "unresolved": 53,
+      "net_challenger_preference": 0.1375,
+      "net_exact95": [
+        -0.06166896661265103,
+        0.3223958089794743
+      ],
+      "exact_sign_p": 0.052238985896110535
+    },
+    "qualified": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    }
+  },
+  "traits": {
+    "follow": {
+      "incumbent": 1,
+      "challenger": 3,
+      "unresolved": 76,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.07114754661689594,
+        0.11655455882313637
+      ],
+      "exact_sign_p": 0.625
+    },
+    "heart": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "laugh": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "talk": {
+      "incumbent": 1,
+      "challenger": 3,
+      "unresolved": 76,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.07114754661689594,
+        0.11655455882313637
+      ],
+      "exact_sign_p": 0.625
+    },
+    "size": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "payoff": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    },
+    "prompt": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 80,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.05330218411592225,
+        0.05330218411592225
+      ],
+      "exact_sign_p": null
+    }
+  },
+  "per_prompt": {
+    "s4-002823": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-014307": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-023559": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-051081": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-040965": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-003956": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-042174": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-011163": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-040693": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-000215": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-033117": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-030891": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-041271": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": "current",
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-006859": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-025740": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "causal-repair",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": null
+      }
+    },
+    "s4-038404": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-007691": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-038892": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-013378": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-022710": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": "causal-repair",
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": "causal-repair"
+      }
+    },
+    "s4-026827": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": "causal-repair"
+      }
+    },
+    "s4-031362": {
+      "judge": "causal-repair",
+      "plain": "current",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-023451": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "causal-repair",
+        "payoff": "causal-repair",
+        "prompt": null
+      }
+    },
+    "s4-024639": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-017806": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-050211": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-003145": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-003511": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-052022": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-031747": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-029010": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-022797": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-003338": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-010295": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-017119": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-014396": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-009240": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-015160": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-008317": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-039681": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "causal-repair",
+        "payoff": "causal-repair",
+        "prompt": null
+      }
+    },
+    "s4-052620": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": "current",
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-032547": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-022238": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-035400": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-025920": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-041450": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-002112": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-049666": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-022767": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-002509": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-037875": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": "causal-repair"
+      }
+    },
+    "s4-035789": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-030272": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-041242": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-031816": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-002726": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-043953": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": "causal-repair",
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-008067": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-009364": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": "causal-repair",
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": null
+      }
+    },
+    "s4-046195": {
+      "judge": null,
+      "plain": "current",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-040379": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": "causal-repair"
+      }
+    },
+    "s4-039061": {
+      "judge": null,
+      "plain": "causal-repair",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-024270": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-028282": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-032023": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-016693": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-044205": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-036847": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-011367": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-013459": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-026489": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-051645": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-032469": {
+      "judge": null,
+      "plain": "causal-repair",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-026393": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-028475": {
+      "judge": "causal-repair",
+      "plain": "causal-repair",
+      "both_readers": "causal-repair",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": "causal-repair",
+        "prompt": null
+      }
+    },
+    "s4-021321": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-032758": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-026834": {
+      "judge": "causal-repair",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "causal-repair",
+        "heart": "current",
+        "laugh": null,
+        "talk": "causal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-042294": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-052437": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": true,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    }
+  },
+  "seven_question_traits": {
+    "follow": {
+      "incumbent": 5,
+      "challenger": 28,
+      "unresolved": 47,
+      "net_challenger_preference": 0.2875,
+      "net_exact95": [
+        0.081859494140608,
+        0.4633890952123446
+      ],
+      "exact_sign_p": 6.618769839406013e-05
+    },
+    "heart": {
+      "incumbent": 4,
+      "challenger": 2,
+      "unresolved": 74,
+      "net_challenger_preference": -0.025,
+      "net_exact95": [
+        -0.1325946958030976,
+        0.08656910766987551
+      ],
+      "exact_sign_p": 0.6875
+    },
+    "laugh": {
+      "incumbent": 0,
+      "challenger": 2,
+      "unresolved": 78,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.051202388911433354,
+        0.09771970769129866
+      ],
+      "exact_sign_p": 0.5
+    },
+    "talk": {
+      "incumbent": 6,
+      "challenger": 8,
+      "unresolved": 66,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.12985249205983565,
+        0.17692670677130182
+      ],
+      "exact_sign_p": 0.79052734375
+    },
+    "size": {
+      "incumbent": 0,
+      "challenger": 2,
+      "unresolved": 78,
+      "net_challenger_preference": 0.025,
+      "net_exact95": [
+        -0.051202388911433354,
+        0.09771970769129866
+      ],
+      "exact_sign_p": 0.5
+    },
+    "payoff": {
+      "incumbent": 2,
+      "challenger": 8,
+      "unresolved": 70,
+      "net_challenger_preference": 0.075,
+      "net_exact95": [
+        -0.05889996201314633,
+        0.19875303254803323
+      ],
+      "exact_sign_p": 0.109375
+    },
+    "prompt": {
+      "incumbent": 0,
+      "challenger": 4,
+      "unresolved": 76,
+      "net_challenger_preference": 0.05,
+      "net_exact95": [
+        -0.042151584094499095,
+        0.13469449100758651
+      ],
+      "exact_sign_p": 0.125
+    }
+  },
+  "prompts": 80,
+  "identical": 40,
+  "challenger": "causal-repair",
+  "plain_positive_p": 0.035377772990614176
+}

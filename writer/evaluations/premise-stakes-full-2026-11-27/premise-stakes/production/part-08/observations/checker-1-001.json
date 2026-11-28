@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\n    \"At the “fortieth anniversary,” Nora says she turned “sixty-five” on Tuesday. She was about twenty-five when her father became trapped on the set, so he could not already have “spent thirty years in a house with her.”\",\n    \"With “three feet to go,” the host says, “The toe of my left shoe was dragging.” Under the rule “If your prize touched the floor before you got there, you went home empty-handed,” Nora had already lost, yet she takes him home.\"\n  ]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\n    \"The narrator places the same prizefight trip in two locations. It began with “a nap on the bus,” but he says he had “gone under for three hours at home.”\"\n  ]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef1-a4ea-7c53-83d3-a0e298be740a",
+  "duration_ms": 8813,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "6d18f8699ff9022b266b5a90e1e650bd59c10b7d6a7648cec4d2368bef47657a",
+  "started_utc": "2026-11-27T21:38:02+00:00",
+  "finished_utc": "2026-11-27T21:38:11+00:00"
+}

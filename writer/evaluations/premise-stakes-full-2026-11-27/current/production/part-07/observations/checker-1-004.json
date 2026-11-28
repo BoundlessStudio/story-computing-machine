@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\":[]},\n  \"s002\": {\"clash\":[]},\n  \"s003\": {\"clash\":[\"The narrator counts the rescue trips as “We made three trips,” then places Cricket’s coughing on another trip: “On the fourth he’d started to cough.”\"]},\n  \"s004\": {\"clash\":[]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eff-b841-7f11-b65e-854c5d61dd7f",
+  "duration_ms": 8815,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "95e31fb830cec7fff02b04afed6c9e80d6130fadf86eb6585c299f26f747b177",
+  "started_utc": "2026-11-27T21:53:24+00:00",
+  "finished_utc": "2026-11-27T21:53:33+00:00"
+}

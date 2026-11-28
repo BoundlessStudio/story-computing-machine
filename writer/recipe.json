@@ -1,0 +1,8 @@
+{
+  "writer_model": "gpt-6.2-sol",
+  "writer_effort": "high",
+  "reader_provider": "astra",
+  "initial_drafts": 3,
+  "max_drafts": 5,
+  "mode": "current"
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Pel is already aboard when the narrator says “we were on the lift” and Pel asks Janek to isolate the power. Moments later, “Pel ran for the lift,” with no intervening exit.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The saved day has “a shrimp she was saving for later” under Nell’s floorboard, but Nell had “just put a second shrimp under the floorboard” before the call ended. The saved day starts “one minute after she hung up.”\",\n      \"Mara reports “Eight hundred and six in our valley.” The supper count “included two babies who hadn’t been born when she left” and the three travelers, so the travelers are still counted. With Eli included too (“You’re in there”), the total comes to 809, yet the story gives “eight hundred and seven.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The baker says Orra picked up the house “with me in it.” In the account of the flood, the baker had “run out to pull the flood bell,” then “pointed toward the bakery” and told Orra to take it. Orra was “quicker than I’d expected,” with no return inside before he lifted it.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-5580-7083-a668-4c87f615d18a",
+  "duration_ms": 13337,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ea906ba0f5b254d7f099aa425e1f51f2b50b5c6c7e640a7e3a24d31112831e1d",
+  "started_utc": "2026-11-27T21:20:13+00:00",
+  "finished_utc": "2026-11-27T21:20:26+00:00"
+}

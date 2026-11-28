@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The porter is carrying “a stack of empty birdcages,” but after “a terrific flapping,” the narrator wonders “what the porter had been carrying in those cages.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The opening places the dinner invitation in the mayor’s panic room, where the narrator “asked if she was free on Friday.” The mayor is then called “he,” and Breakwater, the woman being asked, arrives afterward: “By the time Breakwater arrived, he’d barricaded himself in the walk-in fridge.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The narrator says, “I'd had both hands to the glass since I got there,” but first watches the receiving hall and only raises her hands when her copy reaches for the switch: “I hit the glass with both palms.”\",\n      \"An arrival “told the square that her wife had made it,” but the wife crosses only afterward: “A minute later the wife came through.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee4-7a57-7b43-a323-9856cf40157d",
+  "duration_ms": 10474,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "b33c1e4b646850cf2806bbb6d2a8521734fa31be0ba7cad39a7ab34d09bcebee",
+  "started_utc": "2026-11-27T21:23:39+00:00",
+  "finished_utc": "2026-11-27T21:23:50+00:00"
+}

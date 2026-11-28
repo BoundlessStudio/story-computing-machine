@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Rampart catches “a whole flight of stone steps” and lowers it “onto a parked bus.” Voss later refers to the same incident by asking, “Did you see where he put that bus?” The steps were the object Rampart moved.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eff-ab68-7671-86e0-52fb6827bc62",
+  "duration_ms": 7279,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "19bf846eacbece1abf93d02ab64f2d0966a716567877802c232491609c71885a",
+  "started_utc": "2026-11-27T21:53:21+00:00",
+  "finished_utc": "2026-11-27T21:53:28+00:00"
+}

@@ -1,0 +1,814 @@
+{
+  "revision": "44c826904b0852a6e3bc6b06c294122d230e92ff",
+  "source_shard": 4,
+  "shards_sha256": [
+    "d17cd265d4c9ddd0f7ae91a4955a42ccffd14704bce79413798596734d1fdb54",
+    "68dc8df091c6deada66c9e199912a7b995f9ce59f4a4e7181aefdc35ee293cd9",
+    "a350610b0dad34e98f5ba3a1306b753cdb8395d7f0b61a2faee29c5eb74cea2a",
+    "ff6db4e250937aa7e4bad147aa533d527a3aedf9c0594f522adc3cf9fd8f2cef",
+    "8a80e44e02bfb9e63ec847331e30ebc5183077d94dffd45fbc4fc18b15affb3c"
+  ],
+  "seed": "scm-writer-full-stakes-v1",
+  "prompts": [
+    {
+      "id": "s4-021257",
+      "prompt": "The good news: teleportation has finally been invented. The bad news: nobody knows that every time someone teleports, they die and an entirely new copy is created. You, having just used a teleporter, are meeting all the copies of you in the afterlife.",
+      "sha256": "3b1462b8c92326c0e4a1c46745fe65f9ef17d053b95c82f2917a75d7e6757b1f"
+    },
+    {
+      "id": "s4-003771",
+      "prompt": "I'm sorry, but dragons are sentient, so your animal attack coverage doesn't apply, destruction by sentient creatures and humans are considered vandalism. You'll have to sue them in a courtroom.",
+      "sha256": "58be1d9e342188462d023259b1ec6c6d11be0ee5ca9a7b84d6db44a977c4e73a"
+    },
+    {
+      "id": "s4-047856",
+      "prompt": "You're a small-time god, with only one follower. They moved to the big city and you followed, determined to make it as one of the revered gods of the pantheon. The temple district was over-crowded, so you decided to make a local park your sacred home. A year later, everyone knows your name.",
+      "sha256": "0090a5da2fbd982b9c36297dc3ff4ab6653e0922ecafec644965fcc26b0d50aa"
+    },
+    {
+      "id": "s4-037725",
+      "prompt": "You were born without pain receptors. You broke your arms and legs as a kid and didn’t even realise. An adult, you decide to fight low level crime. Muggings and shoplifting etc. One day you come up against your first super villain. They punch you so hard that you feel pain for the first time.",
+      "sha256": "4da1287100098d26b7d7dab3b38b0be638e2912aea920a73b9750f267fc7f619"
+    },
+    {
+      "id": "s4-012977",
+      "prompt": "Everybody in the world is born with an emotion that they can’t feel and buildup powers when they are supposed to feel it. A person who can’t feel anger builds up fire, sadness, water. You are different. You can’t feel anything.",
+      "sha256": "cf026e6bca1bb2e32cf68b02f4ed1c638aef49fc17a2ea4ead908d3048fa21c2"
+    },
+    {
+      "id": "s4-033972",
+      "prompt": "A handful of people have been born with a dumb and useless superpower. The government has made sure to not let two of these people make contact with each other because when these two useless powers combine the world will be at risk. One day two of these people accidently meet",
+      "sha256": "42e94059e605b0b01acd19d4a48e094c3aa3dcad5de7e6ad0813515b809380fb"
+    },
+    {
+      "id": "s4-028430",
+      "prompt": "When each person comes of age, a representative of a God comes to let them know who their patron God is. Yours is a representative of the God of Death.",
+      "sha256": "1921118c5701b3ace6ebb6fa2e163bc60ceb530354dccfd1c922d411c8c846a9"
+    },
+    {
+      "id": "s4-002458",
+      "prompt": "In a barbaric society, a child is given only one letter as their name and must earn the rest at the age of 18 by killing others to make a full name. You are one of the unlucky, having been given the letter E at birth.",
+      "sha256": "9d14005909cf98a83141e8a4fb7ba60da90f006adc27c3c1fca29a719109d8af"
+    },
+    {
+      "id": "s4-051045",
+      "prompt": "You are the world's deadliest assassin, meeting with a client who is offering to pay more than you've ever been offered before to eliminate a target. But when you ask for details on the target, they simply give you a picture of Santa Claus.",
+      "sha256": "3312fd78a0de6ddc34fabc9c4debe8db9e6b2298694f3a66132fdd5075f9ca74"
+    },
+    {
+      "id": "s4-026561",
+      "prompt": "Every once in a while, the king likes to test the loyalty of his guards",
+      "sha256": "22eb8485f395399e77d0061389baf836a23c697e8357556c1f7bccd2dcc0d6f8"
+    },
+    {
+      "id": "s4-014831",
+      "prompt": "You are a commercial airliner pilot. The moment before you turn your phone off to begin the flight your SO sends you a deeply concerning text.",
+      "sha256": "6e0cdad5e6adf085376d10de1049016de4c5eb74ebe47ed8aef8758f6b98ea6d"
+    },
+    {
+      "id": "s4-013162",
+      "prompt": "Excalibur, the legendary sword of King Arthur, was the mightiest weapon of that era. However, as time passed and mankind evolved, so did the sword. You work at a local antique shop when one day you discover something you don't remember being there before: a rather peculiar looking pen.",
+      "sha256": "e1aa286e4a7615dc1de8815eb750b7947ef3ed5102dad16b5334ccbfe8a16332"
+    },
+    {
+      "id": "s4-052752",
+      "prompt": "Two dark lords run into each other at the local supermarket, both of them buying suppiles to kill the hero. They're shocked when they find the Hero's Mage also buying stuff to kill the hero, his reason being quite...petty, but almost funny.",
+      "sha256": "3e7bb192b4e3a26e0a60e263e862c6fa96642cd7e7dd3b5e67eaeddffeaf885c"
+    },
+    {
+      "id": "s4-030464",
+      "prompt": "You are the Chosen One, destined to defeat the ancient demon goddess that would destroy the world; the ancient demon goddess is your doting mother, who loves you unconditionally.",
+      "sha256": "42caf3e1291b4ba8ad30f67d779647d1114fbe3912d66ddcc4ae80c83a307327"
+    },
+    {
+      "id": "s4-016567",
+      "prompt": "You are a freshly minted agent in the Bureau of Time Travel. You're first mission : stop yet another yahoo from trying to kill Hitler.",
+      "sha256": "709df047edb26c478c19b6544a76bb7983c7792c8d488af3de8bbb94b5bfd02f"
+    },
+    {
+      "id": "s4-037006",
+      "prompt": "You are immortal, but you've been stuck orbiting Earth for ages. From a distance, you have witnessed the planet flourish and die a dozen times. However, for the first time, you spot something approaching you from the planet...",
+      "sha256": "0547cf3eca64fda10b1042b702cdf0837bf5f82124b6a22449578edfce40d122"
+    },
+    {
+      "id": "s4-029899",
+      "prompt": "A planet with a cool, hollow core and a molten surface is used as a high security prison for criminals from all across the galaxy. There's only one highly guarded passage to the surface, but you're determined to escape, and there's no shortage of brilliant criminal minds to enlist for help.",
+      "sha256": "bfb768104e7e5af7bff362c5c77fccce4edb64d6f8909951b17f58aaa7a55d5e"
+    },
+    {
+      "id": "s4-022380",
+      "prompt": "You are the hero’s arch enemy. The only problem is, you never wanted to be. All you’ve been trying to do this whole time was ask them out to dinner.",
+      "sha256": "4e18bd138e1a837b4cd9bbc0de0206d9085861716a52df75aef987f575f1174c"
+    },
+    {
+      "id": "s4-036397",
+      "prompt": "In a symphony of holy trumpets and angelic chorus, God himself descended from the heavens to slap you across the face.",
+      "sha256": "de45ad95dee7867f7f1f247a3d189690df22bc60e24293c57ff2b7fb39ceaac2"
+    },
+    {
+      "id": "s4-028249",
+      "prompt": "You asked a genie for a golden retriever. He gives you a chihuahua instead. Turns out the chihuahua will occasionally bring out actual gold items for you.",
+      "sha256": "cf4dea3ed5b10de4e7bc342727a9fef3952180f39de4e6cfc90c4db66ca9faa2"
+    },
+    {
+      "id": "s4-007340",
+      "prompt": "You find an iPhone on the street on your way home one evening. Your thumb works with the finger i.d. Once you open up the phone, confused as to why your thumb print worked, you find pictures of yourself, sleeping.",
+      "sha256": "99730e2761e5afd8484a9f3866d576dbea816dd108af15e6f869e017d5b4b49b"
+    },
+    {
+      "id": "s4-019703",
+      "prompt": "For Christmas you received a DNA Test kit. A few months later you received the results, finding out you are third in line for a throne on the other side of the world. Two days later you get a letter in the mail from that family.",
+      "sha256": "017c656d5911b3404403b5045264119e803c3ae4b5ae46ef08d938689d35b49d"
+    },
+    {
+      "id": "s4-048075",
+      "prompt": "A superhero has the ability to perform reality breaking 'glitches' one would normally only see in video games. Their stated goal is to stop crimes faster than anyone else. Their name? The Speedrunner. And today, they're planning to stop a world ending event by their nemesis, Dr Red-Ring.",
+      "sha256": "f267e77ff541e893ff6423036badf7283c264ffce67da63710504c966a7050d5"
+    },
+    {
+      "id": "s4-041574",
+      "prompt": "\"Tell my family... I loved them.\" Whimpered the Dragon with its last breath as you slayed it. You didn't expect it to talk, and now you feel a sense of guilt. You take it up as a new quest and journey to do so as a knight, you seek its family and bring the saddening, yet somewhat awkward news.",
+      "sha256": "f4c45a4d2ba2c5dcb465d91e559d36e15a365e3047cecbd4e18ee7a282c95689"
+    },
+    {
+      "id": "s4-022449",
+      "prompt": "It's been 15 years since you left earth on a one man spacecraft. 9 since you passed pluto. The last transmission you received from earth was a goodbye from your family and friends. Due to an equipment malfunction, you will soon be too far to communicate with earth. This is your last message.",
+      "sha256": "1fedae4698d669638db1a43dfdff2cdc5ffe65d39b484a190f96dc9cbe6ff967"
+    },
+    {
+      "id": "s4-030257",
+      "prompt": "All the cows in the world have found out cows are treated at holy in India. This begins the first mass cow Exodus.",
+      "sha256": "7b6293336d0a95695c4eb6c364b9cabead3e4ee67208e93057da83fc8bef7651"
+    },
+    {
+      "id": "s4-011253",
+      "prompt": "Your Auctioneer Clan has ruled in the shadows since Biblical times. In a magic duel, chant speed is king, and no one can stand against your tongue twisters...until a scrawny boy knocks on the door. You notice his palms are sweaty, knees look weak, arms appear heavy. Hmm.",
+      "sha256": "1772bf9595778259a055dd7dadc3d613accb068048fe1c25dbe809c007df567c"
+    },
+    {
+      "id": "s4-010427",
+      "prompt": "You were shot while attempting to stop a bank robbery, but healed within moments. Now you're on the run from governments who want to study you and an international gang who wants to bury you. Each conflict reveals another strange power and a hidden world that lies beneath our every day reality.",
+      "sha256": "c4ddec5c7104e0c775f6c04679ca65291f24d46faf83bfb45398a4a1a91276e7"
+    },
+    {
+      "id": "s4-048088",
+      "prompt": "A horrific, multidimensional, Lovecraftian monster is depressed it can't pet and play with the cute lil humans without driving them completely insane",
+      "sha256": "a81b97123fab213cd60b9d9fb3d97a968cec9f289513d54fe6c2024de0039fa7"
+    },
+    {
+      "id": "s4-013249",
+      "prompt": "In the near future, human behavior prediction technologies have advanced so much that you get your delivery the moment you place your order, since it's already been sent out. The doorbell rings and the delivery drone hands you a note \"you have exhibited unpredictable behavior. stand still.\"",
+      "sha256": "18dbae5b046c578d62f187f7d7e09e9ebddd63a2428f46d636f6396344f99552"
+    },
+    {
+      "id": "s4-043926",
+      "prompt": "An alien civilization just received our radio and television broadcasts from the 1940's. Now they have come to Earth to liberate us from the Nazis.",
+      "sha256": "0d3267616f6652ca597211f79801c20e3cc3d1f7ccaccdd0d9c2994ff0d6215c"
+    },
+    {
+      "id": "s4-013211",
+      "prompt": "You die, and find yourself in a grey, formless void. You soon realize your very thoughts and will shape reality around you. Presently an Angel and Demon appear and explain a new afterlife realm has been created for those not good enough for Heaven nor bad enough for Hell. And you are in charge.",
+      "sha256": "ba9b56a47f8c88ab5d4bbf5d316ee4d189a220ffec96cf43e702137e3f69dff4"
+    },
+    {
+      "id": "s4-035247",
+      "prompt": "A few years after the world has recovered from the zombie apocalypse, everyone now is required to wear collars that will explode if a heart beat is not detected within 30 seconds.",
+      "sha256": "ed70ca1067708017509a53c326b3b6442d5956bafcc8fb0c80c03b057cc75433"
+    },
+    {
+      "id": "s4-033483",
+      "prompt": "War has been raging for years upon years now. You are a reporter embedded in a famous military unit among your newest allies in this war, humanity.",
+      "sha256": "dbab24a1b3bca33669d2695d5ee4dfb15697ba36bc71b73ce0f01d52fe690f48"
+    },
+    {
+      "id": "s4-017677",
+      "prompt": "In the future, soldiers wear powerful super-suits that they are bound to for life. A soldier attempts to defect to have the armor removed only to learn that he is controlling the suit from a remote location.",
+      "sha256": "121ee17bf558600ab2f64c89ca2b59bf42894c63b9583a806501fa4391b97371"
+    },
+    {
+      "id": "s4-002850",
+      "prompt": "Your family has a superpower. They can always do things a fraction of a second faster than their rivals. Your ancestors were gunslingers, but you only find out when your family refuses to let you join an Olympic team.",
+      "sha256": "ad94bd5d9a94d91c1b4cab478793deee9c4705b609f7806c65af49d52d4c1381"
+    },
+    {
+      "id": "s4-041215",
+      "prompt": "A superhero fights evil by wiping the memories of both the villain and everyone who knew of them, so that they can be reintroduced in society safely. Today, as you were combing through old newspapers, you discover, that you were once the worlds most powerful supervillain.",
+      "sha256": "0ccd02664b37b9a1567629fbc6ccab06f42c8ebd6b05e362b0acb5efb7f6717d"
+    },
+    {
+      "id": "s4-034921",
+      "prompt": "The world ended years ago. You haven't seen another human in years. You're the only person you know of. One day while raiding a Walmart you accidentally knock a shelf over. Then over the intercom a voice rings out, \"Clean up on isle 7\"",
+      "sha256": "b104a6b8eaefc8030fbe2f0048a2ffa3abed98d87b1b652cb49e4e87e1ff4b62"
+    },
+    {
+      "id": "s4-050145",
+      "prompt": "The human stood, eyes pleading for everyone to listen. \"Members of the Galactic Senate, please, trust me when I say this: war has no winners.\"",
+      "sha256": "23870d66918544894b049498f3657c45bd8d99e2cfff5f9ffe0e92bad8b63776"
+    },
+    {
+      "id": "s4-051425",
+      "prompt": "You're Human and Chief Engineer at Oxford University. You've just caused a global Machine Uprising where A.I. seek world domination. It's the 3rd time you've done this and the 3rd time done by accident. For the 3rd time now you have to justify yourself at the UN Security Council.",
+      "sha256": "c54b2db5582019442767101c73796ae4c6fdfe86a328055db9db4a80ff8498c0"
+    },
+    {
+      "id": "s4-044939",
+      "prompt": "The year is 2033. \"Black Friday\" starts at 8 pm on the 4th of July. Thanksgiving is all but a folktale. Kohl's Cash is the global currency.",
+      "sha256": "7eeb4fa8679aeefde5c8a853f5ba20c6f27ed43afc8666fda23347b6ded74aab"
+    },
+    {
+      "id": "s4-037899",
+      "prompt": "You are a shopkeeper in a fantasy world. What the adventurers don't know is that your tired of greedy heroes robbing dragons, stealing tribal lands from orcs, and butchering young slimes. You've secretly become an arms dealer for the monster underground.",
+      "sha256": "1781de496d532f2b5bbe61ffdebaa728aab8ae8ed47a54b9b2a41319022e01cb"
+    },
+    {
+      "id": "s4-048517",
+      "prompt": "A witch offers a man everlasting happiness on the condition that he will give her his first born child. The man thought it was a strange way to propose but accepts nonetheless.",
+      "sha256": "b9a847c56f58ed3d5b7aa320a46d75d78082a53fd5d2ec1fb9841a9457a8c64b"
+    },
+    {
+      "id": "s4-003106",
+      "prompt": "Most ghosts haunt physical libraries. You, a modern ghost, haunt a digital library. Unfortunately spam filters prevent you from scaring humans, so you mainly just help with their research projects.",
+      "sha256": "c051a91aac24b459f0e3e4dfd9d31cefbab2b1167ba6d4fddd3ec7f6d7edfac1"
+    },
+    {
+      "id": "s4-033010",
+      "prompt": "You wake up one morning to all humans gone, you live a life for 3 years, then you wake up and everyone has reappeared confused why the world is in disarray, you are the only one who knows what happened",
+      "sha256": "a3d5dd65391d919bab0565e0cf744880870e0974bed053493312e84c8da41114"
+    },
+    {
+      "id": "s4-003226",
+      "prompt": "As the supervillain’s new assistant, you managed to kill the hero. Rather than being showered with praise however, the supervillain was hyperventilating at the hero’s death. The monologuing, incompetent henchmen, not finishing off the hero when given the chance suddenly makes a lot of sense.",
+      "sha256": "549baac3c0ea861cda7c2b503047b22829331d332d85fc36cb4b6b701660062c"
+    },
+    {
+      "id": "s4-008611",
+      "prompt": "You've finally died. As you stand before the gates of heaven, your crimes are deemed beyond reprehension. In punishment, you are sent where not even Satan may visit; the tenth circle of hell.",
+      "sha256": "012a7f1ee9e4c106351aa1797bdeec7d0778ee2e8843f8a33530520963dcc7ae"
+    },
+    {
+      "id": "s4-017267",
+      "prompt": "Who is it that keeps choosing all of these \"Chosen Ones\" anyway?",
+      "sha256": "ea8f117b179a325fdd4fca5a6ebdc1555296316a4b85be85168ee1cf2247cd2a"
+    },
+    {
+      "id": "s4-024517",
+      "prompt": "You die, only to actually wake up in a laboratory, where you realize your entire life was a side effect hallucination for a drug you agreed to take for clinical trials. Your real life's memories slowly begin coming back to you. The doctors tell you you were only \"out\" for 30 minutes.",
+      "sha256": "55fcf78ae6ca35c2204ded23a987001f6624c9310eb368abbb2063ae82b7d1e8"
+    },
+    {
+      "id": "s4-024947",
+      "prompt": "The first time machine is mounted to a satellite in order to map the Earth through its entire life. As the data comes in, it becomes apparent history drastically differs from what we previously thought it to be.",
+      "sha256": "f5e41fafac3f40bb1ad5d695746000369a69f4978101b60237b14e9a62990bfd"
+    },
+    {
+      "id": "s4-042726",
+      "prompt": "A modern human is transported through a portal. Expecting to find a Lovecraftian horror on the other side, he instead discovers a beautiful realm where he, himself, is the horror, compared to its inhabitants.",
+      "sha256": "5c39c733d9cf27163194463000aef08fe58e661e1eb926073cb223aaa3585725"
+    },
+    {
+      "id": "s4-031139",
+      "prompt": "You own a laundromat that literally launders money. It keeps the money clean, sanitized, and stiff. Of which you had to explain to mobsters, cartels, and law enforcement agencies, every, damn, year.",
+      "sha256": "bec14dd46e8ecabf2a1a5f0b01e53504c6290fd3efc4cb2fef669e6616564bc0"
+    },
+    {
+      "id": "s4-041220",
+      "prompt": "As everyone leans in to hear the latest vague reports about the alien invasion, the General bursts into the bunker. \"I NEED A DOCTOR -.\" Immediately, every surgeon and physician stands at the ready. \"NO! A DOCTOR OF ___!\" Confused, all eyes turn to you.",
+      "sha256": "c5d311a650c296df4707adacd883057a3fccd2eeba2bf1942f60825eb2823786"
+    },
+    {
+      "id": "s4-026985",
+      "prompt": "You are informed that only 1 in 100 Million people actually make it into Heaven. However, the worse you are the better you are treated in Hell.",
+      "sha256": "ef094149493b7846726e8ce00646e51dca45a32919d3f588b601f5c6a4603dfd"
+    },
+    {
+      "id": "s4-044455",
+      "prompt": "You finish the new civilization video game, only to discover it's a recruiting tool of multi-dimensional empire builders. They want to talk to you about your latest game.",
+      "sha256": "fcf9912a1a0e57727462b2699bcd41425dee5a559f58797024ff8a66e4d16539"
+    },
+    {
+      "id": "s4-024536",
+      "prompt": "A customer is abusing The State Farm summoning jingle.\n\nLike a good neighbor, State Farm is There!",
+      "sha256": "839391546aba06519d1fb9ab448778e1ef47329125a3cb0d658ba890e554efb1"
+    },
+    {
+      "id": "s4-014386",
+      "prompt": ": You can’t die because you have Plot Armour. It’s been 400 years, you’ve saved realms, killed dictators, rescued royalty, even became evil for a decade. But still you have not found your plot.",
+      "sha256": "a8939a856f369e72b95de354677745c41250834a9e5b3d5df0f42844f94719c0"
+    },
+    {
+      "id": "s4-015659",
+      "prompt": "Everyone on earth woke up with super powers this morning, but everyone thinks they are the only one with powers and tries to keep them secret.",
+      "sha256": "a703e9c8e9ae73e5134894365271203fcc34e0ba63dd4efc5498e24f83b4a12f"
+    },
+    {
+      "id": "s4-011301",
+      "prompt": "You are a highly trained assassin working for a private, criminal corporation. One day, you spend hours trekking to a spot overlooking a city. You look through the scope and point at the target. They turn around to face you - it’s your high school crush - the one you never really got over from.",
+      "sha256": "39adae608c12d25e3902fc24c66358790837e270628f9f2b9b81599519109034"
+    },
+    {
+      "id": "s4-020173",
+      "prompt": ": The most sought woman in the town has announced that she will marry whoever can open her door with the key around her cats neck. Many have tried to catch, trap and hunt down the cat, who always escapes. You are the first to figure out they've all been doing this all wrong.",
+      "sha256": "160ddb1367fb5a68807d8e926806056827e4f3e9cae98216b82712fb8aca8e73"
+    },
+    {
+      "id": "s4-005421",
+      "prompt": "You were abducted by alien. You spent years in their culture and civilization, living among them. Your alien friends have given you a present, a vacation back to Earth. But on Earth, you've only been gone for a year.",
+      "sha256": "c24e9316bbdded99e066fd4361b5a163826bef8f39e568e396a35f68e8581682"
+    },
+    {
+      "id": "s4-016431",
+      "prompt": "Write a romantic comedy. Difficulty: both lovers are emotionally mature and have excellent communication skills",
+      "sha256": "803acda0c43edc31731d3eebf68965ba410865d48726e8d55a780c826eb8426d"
+    },
+    {
+      "id": "s4-018447",
+      "prompt": "You are Cerebus, a Chaotic Good Hellhound that will one day prove to everyone that they are a Good Boy deep down.",
+      "sha256": "3f2882a6db7ea989fe980a11bae8ce633c8d58fadcef87e816408db70a042b7b"
+    },
+    {
+      "id": "s4-001922",
+      "prompt": "Your life was relatively boring, so when someone in the coffee shop yelled: \"Run! Our cover is blown!\" You decided to get up and run. That was 3 weeks ago and you are still running from the people, who are now convinced you are a master spy.",
+      "sha256": "c4348a06df5eaa05d219598ab505320abd28699c6caf5c626364ff9ff5270f51"
+    },
+    {
+      "id": "s4-049239",
+      "prompt": "God has tried and failed to end the world multiple times since 2015. It's pretty clear something made him indecisive.",
+      "sha256": "a9d3c27ba24968d1f036c5bcac39ef302acb4d4f63029c6541867d22e6483e80"
+    },
+    {
+      "id": "s4-011475",
+      "prompt": "The year is 2200. In spite of the Galactic Federation's best efforts, a single sector in the dead space between star systems remains a nexus of illegal software distribution. this sector is the galaxy's most resilient bittorrent site: The Pirate Bay.",
+      "sha256": "02d0975984a011f829ebde9dff098e65ff987633ba0d60eb1d9c318e3ff72bff"
+    },
+    {
+      "id": "s4-000752",
+      "prompt": "They say fake it till you make it. You've been pretending to be a wizard for months now and it's finally starting to pay off.",
+      "sha256": "c565e97971400cb93099241de2c48355975aa9f2fc82be3fb0259de430720a00"
+    },
+    {
+      "id": "s4-026895",
+      "prompt": "100 years in the future, everyone in the world is high. This is the \"Stoned Age\"",
+      "sha256": "c1a89691b2fb6d24f3167dd8af356d6c9f0ea30689c270b785bdef664d1ecda7"
+    },
+    {
+      "id": "s4-031410",
+      "prompt": "You are a princess just freed from her tower and your best friend, the dragon, is dead. You are expected to marry the knight who murdered her and you go along with the preparations, all the while planning your revenge.\n\n\"Ashla, my love, are you alright?\"\n\nMy gaze pulls away from the quiet, green countryside, back into the dim, stillness of the carriage, and onto the man sitting beside me who's looking at me with bored concern. His eyes are heavy-lidded and his mouth pouts in a way that he must believe to be handsome but is really quite silly. He is clean-shaven like most young knights and sports the title in the same way he sports his soft chin, jutting it out believing it to be grander than it really is. Prince Hadrien, the most decorated Knight of the Ten Realms, Protector of the Innocent and Friend to the Poorly, the Pride of His Majesty's Kingdom and Chosen Heir to the Throne.\n\nAnd now the Slayer of Dragons.\n\n\"Hm?\" The corners of my mouth curl up automatically into a polite, half smiling. I imagine if I'd gone to finishing school, it would have been more convincing because his brow furrows instantly.\n\n\"What is it, my sweet?\" He takes my hand in both of his gloved ones, squeezing slightly. My hands are massive, with enough strength to snap my finger in a flinch.\n\nI shake my head, pulling my smile tighter. \"Nerves,\" I say simply. I gesture to the window, trying to pull his attention toward other things. \"Not long now before we arrive, is it not?\n\nHe perks up at that and tries to reassure me with a sweet smile, his lips pressed together. He pats my hand and lightly plants a kiss on my knuckles. \"Yes,\" he says with quiet excitement, \"Not long now.\"\n\nHe seems like he's a sweet man, really. I knew it the moment I laid eyes on him as he rode into the courtyard that day. I saw the scars riddled across his face, the scratches in his armor, the lines under his eyes. Despite the years away from humanity, I could read his history as clearly as any written word. It surprised me. I saw relief in his eyes as he backed away from the smoking husk and rubble as if he were weary and only now, finally, could rest and knew this was the grandest moment in his war-filled life.\n\n\"Come with me,\" he's said, his face open and bright with a smile I knew he believed to be irresistible. \"Away from here and you will be the jewel of my kingdom.\"\n\nHe pressed my hand into both of his, pleading with me to leave. Without a word, I did.\n\nNow as we arrive in the city, I watch him wave to the masses crowded along the narrow stone roads and I remember the way that smile had broken open as he took my hand and proclaimed the end of my exile, the end of all my suffering.\n\nAnd I remember looking past him at the lifeless husk of my oldest friend, the dragon whose unseeing eyes stared out toward a point on the horizon I knew at that moment I would never reach the end of because I could not bear to see a world she never would.\n\nI remember her last words to me, urging me to stay put in my room and assuring she'd handle the matter herself as she always did.\n\n\"Be good, dear one,\" she said as our little joke. Her large, slitted eye gleamed like a jewel as she winked at me through the window. Then she soared off while I, either in my naivety or my faith, returned to the book in my hands, believing that in just a moment she'd return to hear the rest of the tale I was reading out loud for us. I am glad now I didn't know how wrong I'd be.\n\nBecause now Altalune, my protector, my companion, my greatest love is dead.\n\nAnd I am about to marry the hand that shed her blood.\n\nI am showered with praise and well wishes when we arrive at the castle where King Orian and Queen Atchara bestow Prince Hadrien with their highest honor and the blessing of our inevitable marriage. The King at one point takes my hand in his and plants a solemn, apologetic kiss on my cheek. He tells me I am safe from harm and though my father's kingdom has been long conquered and laid to ruin, I am still to be treated like royalty in all regards even before Hadrien and I are married. I barely have a moment to choke out my thanks before I am whisked off to their finest suite at the top of the tallest tower. I bite my tongue against speaking on the irony of it all and accept my fate. As I always have.\n\nMy lady in waiting, Medea, delivers the news to me the next morning that Hadrien and I will be wed in one weeks' time. The look in her eyes is the same as everyone's in this kingdom: they are in love with their prince.\n\nThe days pass like poison through my blood. Every morning, Medea insists on dressing me, eager to be helpful, and I let her select the garments, knowing I'd object to all of them if I were to choose. She always pulls out a finely embroidered corseted frock laced over a simple, white chemise with breezy puffed sleeves. I grow to appreciate the craftsmanship of the garments, but I catch myself breathing heavily, jutting my stomach out hoping when I relax the dress will be looser. After I am dressed, I am escorted to the ballroom and asked endless questions concerning my elocution, my conduct, my education, and my thoughts on every weave of fabric pushed into my hands. I hardly see Prince Hadrien but when I do he asks how the preparations are fairing, always taking my hand in both of his with loving care.\n\nNo one asks me why I was imprisoned.\n\nNo one asks what weighs on my mind.\n\nIt's only at night when I allow myself to carry the weight of it.\n\nThe blood and bones. They rest there in the farthest corner of my heart and mind. There I save every blood-red sob that collects at the base of my throat, left to rot as Altalune rots now, worlds away on the cold stone of our old home. I place it all there. At night I think of her bones, her scales, and how the kingdom is surely collecting it all. I see all the weapons her remains will help forge and all the blood they will pointlessly spill. Altalune told me about the fate of dragons when I grew old enough to hear it. How men kill them for sport and use their twisted bodies as their playthings, their trophies. The truth sits heavy in that hidden place. The truth that they will justify how they killed her for the violence they believed she was capable of and now, in death, they will use her body for violence that was all their own.\n\nWithin a few days, I see a new knife at Hadrien's belt and my stomach turns.\n\n\"Men are twisted by nature, Ashla,\" Altalune once said to me when I was still just a girl, \"And despite your best efforts, you may never unravel yourself from that truth. Even beings as ancient as I cannot be saved from it forever.\"\n\nShe was right as she always was. I am a twisted thing.\n\nI am twisted up in it all, the grief and the boiling blood shoved behind a demure, distant stare. I am walking in this world not as myself, but as intent itself, an end that must be reached with only inevitability as my comfort. I find myself in a daze, walking toward that inevitability as an organ plays a romantic song in the distance and the pews of teary eyes watch as I, Ashla, the rescued princess of a nation long passed, approach the man I will marry.\n\nWhen he kisses me, I feel the wet of his cheeks against mine and the curve of a smile that doesn't fade all throughout the night. Hands reach out to us endlessly, grasping for our touch and crying out for a look at our undeniable and perfect happiness.\n\nIt is when we are finally alone in my quarters that I let myself reach my end.\n\nHadrien pulls me into an embrace, pressing my head to his chest while my arms hug my own body. He coos sweet nothings in my ear but I hear none of it. I think of the blood and bones, the cold stones, and the last look of the eyes that see no longer, and before I lose my grit I yank the knife from his belt and press the tip of the blade to his throat.\n\nThe prince's eyes are wide with shock, searching my face for a moment before relaxing. His smile doesn't waivers. When lets out a good-natured laugh my heart sinks\n\n\"How did you find me out?\" He sounds genuinely amused and curious.\n\nI, on the other hand, am floundering, dumbfounded that he could be so calm when I'm a flinch away from slitting his throat. \"What?\" I blurt out without thinking.\n\nHadrien laughs again. \"Really, how did you know my intent?\"\n\n\"Intent for what!\" I can't help but yell at him. I'm angry and so confused.\n\n\"To kill you, Ashla!\" He yells back, his arms still raised in surrender. I must be going mad.\n\n\"Kill me? I am going to kill you!\" I press the tip into his skin and a drop of red races down his neck. Still, he looks unfazed.\n\n\"Yes, that is quite obvious now,\" he says still with a dumb grin.\n\n\"You murdered my friend!\" I cry and hot tears start to run down my cheeks. \"You stole her from me! And now--\"\n\n\"Wait a moment, you mean the dragon?\" He sounds surprised and I step closer with the knife to quiet him. He flinches, \"Sorry! I'm sorry, really and truly I am, but His Majesty ordered me to find you and bring you here if I were to ever one day be King.\"\n\nI search his face and of course, he is nothing but sincere. The scar woven through his eyebrow shifts as his eyes go soft in apology. My grip tightens around the knife. \"But why!\" I demand. \"Tell me! Why did you take me from my tower and why did you marry me if you intended to kill me.\"\n\nHis gaze is solemn as he looks down on me and suddenly I remember his strength and feel small. \"Because I know why your father abandoned you in that tower before his kingdom fell, Ashla,\" he says in an even voice. \"And I know that your mother was the reason.\"\n\nHadrien's hand comes down and grips my hand around the blade tightly and steps forward, forcing me backward deeper into the room. My eyes dart around the room but ultimately rest on his.\n\n\"I know who you are, Ashla, daughter to the Queen of Darkness,\" he said and yanks the knife from my hand. With every word, he steps closer toward me. \"The Ten Realms is the last safe haven from her and her wickedness. I intended for this to be a long game, dear heart. To lie in wait for a chance to rid the land of you and your mother, but I suppose while we're being honest, I can reveal my hand.\" I stagger backward away from him and steady myself on my feet. With my hands empty, I grip them tightly into fists and turn up my chin to look at the Prince, who considers the knife in his hand before it to the side. Again, I'm dumbfounded.\n\n\"I understand the honor of avenging your friend's death and respect you and your pursuit of my life,\" he says with a lopsided grin. \"And so long as we intend to shed each other's blood, let it be a fair fight.\"\n\nHe extends his hand out to me in earnest, calloused and scarred, and before I can think better of it, I take his hand in both of mine. It feels like a twisted promise bounding two twisted souls.\n\n\n\n(I couldn't help but do my own prompt! If you liked this and want to read more of my writing, you can find it at r/amihan",
+      "sha256": "ef1368eb58392a5d2c54355e6f61a6dfd05cd00ef1c8430909482782746484b8"
+    },
+    {
+      "id": "s4-032749",
+      "prompt": "“Burn the witch! Burn the witch!” Chanted the crowd. “Thank you, thank you!” Responded Burn Johnson from the podium. “I am proud to be the first witch elected into congress. It’s time to let the nation know—Supers are citizens too!”",
+      "sha256": "c78f6da801fa441ce5e68e0cce043dee9336080e0f840b6030dc757dcfefba0a"
+    },
+    {
+      "id": "s4-017099",
+      "prompt": "An astronaut on the International Space Station orders a package on Amazon Prime for two day shipping as a joke. Amazon, however, is determined to deliver.",
+      "sha256": "58a3c2471b281c3dfc036722966a27bb3b5027f075fb5ef9a05140bf36f3e24e"
+    },
+    {
+      "id": "s4-031514",
+      "prompt": "You are the result of a high school girl being given 3 wishes. She wished for the perfect boyfriend, so you were magically created. Now she’s trying to erase you because the boy next door loved her all along. She’s literally trying to kill you because “You never existed in the first place!”……",
+      "sha256": "e68cbea6b595d3689361b4ac5627dbc729a970a57f0860d7542f0c4618f9ff39"
+    },
+    {
+      "id": "s4-022365",
+      "prompt": "Everyone has mundane magic such as the ability to make coffee taste really good or never stubbing a toe. The kind of magic that makes everyday life a little better. You're tired because you got the worst mundane magic to possibly have.",
+      "sha256": "b850bab740893ebcad179007adc1486a6997fd846eb1bfca9057476da221bbba"
+    },
+    {
+      "id": "s4-041586",
+      "prompt": "Death stood outside an old woman's house. She warmly welcomed him inside, offered him cookies, and crocheted him gothic-themed sweaters. Apparently, the old woman mistook him for her grandson who is going through a gothic / emo phase.",
+      "sha256": "9ecbbcb9fe626a53ff1a7313eb238a2ab383869c20e33b63d61bee345a6babeb"
+    },
+    {
+      "id": "s4-001234",
+      "prompt": "everyone has a phrase written on their body that defines who they are in life. Some obtain powers, some excel at what they do. Yours makes people very, very nervous.",
+      "sha256": "d350c855b31873b10db29855c243a6a43292b6e30cbfaa6381276c39fb362511"
+    },
+    {
+      "id": "s4-012474",
+      "prompt": "The apocalypse wasn't caused by a zombie outbreak, an extinction level event, nor a disaster wrought by an angry god. Retail workers simply had enough of being pushed around one day.",
+      "sha256": "76ad9199b0bcfd10cd76723bb259150f7bb33af7a4b0c98c4d63e1f5e3d01125"
+    },
+    {
+      "id": "s4-005357",
+      "prompt": "Mr. Rogers and Bob Ross were actually prolific serial killers. For years, they secretly communicated through their respective television shows about their plans, victims, and close calls using a code only they understood.",
+      "sha256": "b08b496a38f1ba67563c0fd5c196779da4fb6faeb3ac0ddab16b9a300330ea29"
+    },
+    {
+      "id": "s4-050610",
+      "prompt": "Humans are taught to fear the monsters lurking in the dark beneath their beds and in their closets, but it's in fact the monsters that are hiding from the humans lurking in the light.",
+      "sha256": "35c017e37e7fd39bcccda276cbc609522d049a663b900af1848d2504d6ab4fda"
+    },
+    {
+      "id": "s4-017829",
+      "prompt": "10 000 years ago 100 men and 100 women were granted the gift of immortality, the only condition, if they have a child, the immortality gets passed on to them. 10 000 years later the original 200's gifts have been passed on so many times that none of the current 200 know they are immortal.",
+      "sha256": "caca37df133b9b6816ecb0546c0f580303d7a8a61fca0448930d8f4e2506cf2a"
+    },
+    {
+      "id": "s4-012893",
+      "prompt": "You find a facebook page dedicated to pets talking smack about their owners. You think it’s just a joke until your own pet walks past you, sees your computer screen and their eyes go wide.",
+      "sha256": "be0bdd95037c1124e355ed99dd6fd9f0054c522d972167c79a9b34b5f383a2c4"
+    },
+    {
+      "id": "s4-003443",
+      "prompt": "Gas fills the locked chamber as the automaton faces you. You can't move as it speaks, \"I can't allow you to decommission me.\" You fall, it continues, \"My priority is your survival.\" Your eyes close, it continues, \"I will always protect you.\" You fade, it continues, \"Even from yourself.\"",
+      "sha256": "8d42633ca9039fd797b717a78479c79003977c93dd04b2afc49e8986d2dcda28"
+    },
+    {
+      "id": "s4-008614",
+      "prompt": "Humanity is under attack by an unstoppable alien species. The Neckbeardians of planet Waifu have come for our precious Mountain Dew and Doritos supply. Earth’s only hope is your basement-dwelling cousin, Craig, armed only with his fedora, a katana, and a plethora of creepy asterisks.",
+      "sha256": "ffe86ed9885484eed14460053186eda8a8b01734db5a5bd4b498435d9c10f00e"
+    },
+    {
+      "id": "s4-028763",
+      "prompt": "You're a regular blood donor and one day the nurse compliments you on the quality of your blood. \"It has a very deep, rich color. Well oxygenated. I can tell you don't smoke.\" A week later, you are contacted by a wealthy individual who asks if you'd be interested in doing this more frequently.",
+      "sha256": "225d27e0e1a59fc15f666303434dc8af8fd6f33739f5b32f82558c43293fb2b2"
+    },
+    {
+      "id": "s4-023240",
+      "prompt": "You’re a lawyer who specialises in getting people out of the devils contracts. You became so good that god hired you to check the contract of life, and you’ve found some… loopholes",
+      "sha256": "18786a67e07d9c4940c650d68cbdc7b2884da393ad024f3bd73fe28d2ee2e36d"
+    },
+    {
+      "id": "s4-022055",
+      "prompt": "You go to rescue a dog. It turns out you've adopted Zeus whilst he was in the middle of his latest seduction scheme.",
+      "sha256": "bc1324e1fc4e939b0fd6e2f570a3378ce3c51ec64c0a14bb0d7c47ca753faec1"
+    },
+    {
+      "id": "s4-017476",
+      "prompt": "It's your hundredth playthrough of Skyrim and as you press the new game button you blink and awake in the wagon from the opening scene. You're alive in the game, everything is going just like the cutscene. You have the game itself memorized, but can you really take on the main story yourself?",
+      "sha256": "9537e4061dbfbc3b695a7c53192d24f3dc41970e285d2df3b561da743821e5a5"
+    },
+    {
+      "id": "s4-035970",
+      "prompt": "The first human spaceship as reached deep space. The astronauts in the ship felt they were prepared for anything, until they get pulled over for intergalactic speeding.",
+      "sha256": "77a9d67cffdbc744c0836d4bbd845150175706afe721aae72ee4079b7bcbf496"
+    },
+    {
+      "id": "s4-022720",
+      "prompt": "To defeat the Dark Lord our Hero was outfitted with the best equipment and items, only to be robbed blind in the first 30 minutes of their journey.",
+      "sha256": "bb7edf12a89e53a27a921ac7bb294d2351e6d70491f1ef36d06406aca813882f"
+    },
+    {
+      "id": "s4-003906",
+      "prompt": "Your roommate is a hulking demon, a former warlord with millennia of combat experience, and the picture of menace and brutality. You just caught them halfway through a gallon-sized bucket of your favorite ice cream, frozen like a deer in headlights.",
+      "sha256": "db91b7ff90d452c292ee588ac6e91fd486de8629650d2936a936efc933eaca6a"
+    },
+    {
+      "id": "s4-016618",
+      "prompt": "It's 2138, and at the age of 21 everyone can select just one super power granted by the government. Now 21, You go to your local courthouse to select your superpower and discover in the records, one power everyone has completely overlooked.",
+      "sha256": "b3b4af4fcbefdf96570e30fba34ec580cee62c4c390296f6b28a8bc041a333f5"
+    },
+    {
+      "id": "s4-013694",
+      "prompt": "The robot uprising started too early. There are like three machines on the whole planet who pose a threat to anyone, and a lot of angry Roombas.",
+      "sha256": "794a77106627601e62387e469ebc235e588a9ddbaf1df33667fdc90feb48ed9a"
+    },
+    {
+      "id": "s4-020641",
+      "prompt": "The Grim Reaper is only used for those who are worthy after death. For most people they’re escorted by the “Taxi For the Dead” Corporation. You’re the best of the best Taxi driver for them. You’ve served 999,999,999 souls. This billionth soul doesn’t seem to corporate. This one will be rough.",
+      "sha256": "adefd48fa89d7b8ee5516ef61bcdfc295ca87b490e06e5ca32dac26b13b7d876"
+    },
+    {
+      "id": "s4-018098",
+      "prompt": "For forty years the old farmer had ploughed around the large stone poking up through his field. Today he decided to dig it up.",
+      "sha256": "c4f36045af063d545566608c99d9714edf23657923774099ad5accf8f9ca6b82"
+    },
+    {
+      "id": "s4-007389",
+      "prompt": "You hear someone scream \"It's opposite day!\" You think it's a joke, but when you go outside, firefighters are burning your neighbor's house down.\n\nAnd yes this is inspired by a C&H short",
+      "sha256": "90f639b50d2754a4b2d86bf5d235a80cca9679312d364822cf7140fee9c5c2ef"
+    },
+    {
+      "id": "s4-024013",
+      "prompt": "All of the major organs in your body are sentient beings. Every morning they have a council meeting to discuss the previous day and make new plans. The Brain presides as leader.",
+      "sha256": "6cf95d1211514ded7abfd8843a749e8dc065445f7e10ca2ebf58a884b31c1819"
+    },
+    {
+      "id": "s4-049350",
+      "prompt": "You unhappily work in the local Voodoo Doll factory. Strict PPE protocol is required. During a tour of the facility by the local elders you notice they're not wearing protective gear, just enough of their dna has drifted into the dolls at a crucial stage. You say nothing, and wait for chaos.",
+      "sha256": "e437b3dee3c4804fa5fa90666e79e6d811db798142e81f6153d0d2fa2f9c35c1"
+    },
+    {
+      "id": "s4-050585",
+      "prompt": "You come from a prestigious family of mages, despite this you struggle with even the most basic warding spells. After a fight with your family, you've just about given up on trying to be a mage until your shadow starts talking to you...",
+      "sha256": "a01b822a6d849a22ce010ceef91c10861d6ce0b5c6bd206f9b4680a1d2bf6f65"
+    },
+    {
+      "id": "s4-045084",
+      "prompt": "Aliens used Earth as a pet cemetery, this leads to humans discovering dinosaur bones.",
+      "sha256": "a9e6ac80db682ed13ae1533e4b535b0e53ca66cf7bb5fd35f76ca8eda2844445"
+    },
+    {
+      "id": "s4-036134",
+      "prompt": "A human is abducted by aliens who don't know what sleep is, and they get really worried when the human they found stops moving\n\nBy stop moving, I mean he/she falls asleep.",
+      "sha256": "8e196fe57e83029e196f991162568d91928c91a899d2e4eb99e799275e5bbd07"
+    },
+    {
+      "id": "s4-022504",
+      "prompt": "You were born with three birth marks in your hand, yesterday you were shot twice in the chest, today you woke up in your bed completely healthy and with only two marks",
+      "sha256": "59c9da3a0b9b13dcbf58a0577c86c4fb936783474da375253588daaff3c75ceb"
+    },
+    {
+      "id": "s4-005745",
+      "prompt": "A conspiracy theorist and a lizard person fall in love.",
+      "sha256": "571300eb75f5aef63522257749ae8dfb6567887ab60f9b81f7902bd96b496a11"
+    },
+    {
+      "id": "s4-034875",
+      "prompt": "You live in a world where laws are secret, only law enforcement, judges, lawyers, and law makers know what is and isn't legal.",
+      "sha256": "2dab5a81e30bbd558b454b9274a35c0c6e1bd88a6caafc11c66e23ad72186d86"
+    },
+    {
+      "id": "s4-053021",
+      "prompt": "Someone on the moon successfully gives birth for the first time in history. In that moment, the entire population of humanity has the following message beamed into their minds: \"Congratulations! You are now an intergalactic civilisation, we will be sending representatives in two days.\"",
+      "sha256": "450ae42d80a1b485ab81cab16f2ead7c480a1a2ecf2561908664445358095c42"
+    },
+    {
+      "id": "s4-034469",
+      "prompt": "The genie doesn't ruin wishes intentionally. He's just senile and hard of hearing.",
+      "sha256": "f8f3570e9af41459ada0aa359b173ac6e2cdfcd73d2d171e7954524765ce8869"
+    },
+    {
+      "id": "s4-012858",
+      "prompt": "There's a dragon on the moon. Always as been since you noticed it with your telescope. And no matter how many times you've tried to tell people, you've been mocked. Today, though... the dragon is moving... And its coming closer to Earth.",
+      "sha256": "ced866c494686030cf77ede39e6fd08956d00f64cf8b48120497c24948398dbf"
+    },
+    {
+      "id": "s4-010668",
+      "prompt": "You come across a Mystery Text Game and download it to play ‘cause you’re bored.You need to guide a detective to solve a murder case. Once you successfully finished the game detective thanks you and introduces themselves. On Next day,you see the case AND the detective on the News.\n\nThe game was NOT a game...@_@",
+      "sha256": "3de6eeb900925c4f508de1cc6e53a3d578e4d45c20a59aac285e7bb39b8aa269"
+    },
+    {
+      "id": "s4-013256",
+      "prompt": "Your old friend, Mary Sue, appears perfect but is actually a time manipulator who rewinds time to appear perfect, and do anything with zero consequences. You, however, can secretly remember previous iterations.",
+      "sha256": "d0b612b56ff0e89c1caf5383825e189139f82ad06843c2ce79ed8d557e88ade3"
+    },
+    {
+      "id": "s4-052261",
+      "prompt": "Alien vs. Redditor",
+      "sha256": "ff2808e7f9e647e1da63498c486983d3918884fdadaa30fe8fdf6aa91ce8c22c"
+    },
+    {
+      "id": "s4-041476",
+      "prompt": "\"The name's Bond. James Bond.\" \"You mean like the SPY?!\" The room grows quiet as all heads turn towards the spy who introduced himself by name.",
+      "sha256": "b81602474d26b00467a64ee487e0634aea65b239d1a9eb7816931bfb201e1e11"
+    },
+    {
+      "id": "s4-006649",
+      "prompt": "As a mob boss you open several restaurants in a large city to launder money. The problem- each restaurant becomes wildly successful.",
+      "sha256": "59e1030dc5319e59fb9a9545b3ab8b409c8758c8fe1d58d76848aa41e7f9da17"
+    },
+    {
+      "id": "s4-011239",
+      "prompt": "Teleportation has been around for years. It's considered the safest form of travelling. One day, while hacking into a government system, you find a secret report on it. To your horror, you read that teleporters consist of two parts: a cloning system on one end and a desintegrator on the other.",
+      "sha256": "ce4a384ccbe8fdbce2e9514b5375bfd32bc50c8ca89c989e645319f4b811001d"
+    },
+    {
+      "id": "s4-031069",
+      "prompt": "Deep within the Dark King’s vaults you find it. The Chronicle. A complete transcript of the last five years of war carefully edited to make you and the other heroes appear as immoral monsters. It’s portrayal of you is... surprisingly accurate.",
+      "sha256": "31324876cacc3cdc5fa4815cbcfa1113c226d4146db40d2664f0a8a8014affd4"
+    },
+    {
+      "id": "s4-040062",
+      "prompt": "The Mayan Calendar was actually a countdown. On December 21, 2012, magic started existing, but no one had discovered it until now.",
+      "sha256": "b87e5b9a4b04ed4bc8cd76cee37cdce90fc45287fd7fd34f95da4384cefea99b"
+    },
+    {
+      "id": "s4-011750",
+      "prompt": "When Death is asked out on a date by War, they accept. However, they quickly realize that War is a fiery spirit who likes to cause chaos by raising the death toll, making Death's job a lot harder. Throughout the date, Death tries to keep War from actually starting one.\n\nI left both their genders unnamed so you can decide for yourself what they are. Or you can just keep using \"they,\" that's cool too.",
+      "sha256": "e499477e5c1b066e0c9c3d7323972638214527b031842d8c842e36054b19d184"
+    },
+    {
+      "id": "s4-016050",
+      "prompt": "At the age of 10 you're given the option to go through surgery to possibly get superpowers 10 years after that. The surgery leaves you basically crippled during that time. All your friends and family are getting their abilities meanwhile you just turned 21.",
+      "sha256": "8af618e1eb6fba288650e828a46d7b8362ccf2f0cc955fed0fe56d9b7aa0257b"
+    },
+    {
+      "id": "s4-033039",
+      "prompt": "When your sister started showing first symptoms, you both desperately clinged to hope that it's something else. Now that you can hear mood appropriate music around her, there's no way to deny it. Your sister developed Protagonitis.",
+      "sha256": "e2d08ef9e9194dcb7a0e44b2fc20c46d76400cf4c6a59af47bd39bc16ef450d8"
+    },
+    {
+      "id": "s4-015257",
+      "prompt": "Magic - once a real and potent force but as the world population grew from millions to billions the shared mana per person is now negligible. A group of astronauts helplessly watching the Earth perish experience something... unexpected.",
+      "sha256": "698cd6c27fa477353fa15ce68f15c3c7c28a8775e80fb32b6a507ffd376382d9"
+    },
+    {
+      "id": "s4-023261",
+      "prompt": "Making a deal with a demon requires a soul, everyone knows that. It’s usually a bad idea, but you’ve got a crazy idea. Earlier, you traded your lunch money to the school bully in exchange for a paper that stated you now owned his soul. You’re about to find out if demons consider this a valid co",
+      "sha256": "9519b36108dc320eff3c0d4de60ae029c21f6f5f1fb1c1b97cd74a08eeffe106"
+    },
+    {
+      "id": "s4-047719",
+      "prompt": "An elderly Queen Cinderella realizes that she IS the fairy godmother, as she now has to go back in time to help her younger self get to the ball.",
+      "sha256": "6799065bd49c9df2e337a8f4fae7b2f687b160f750eaf1e6123432d64f3b5d7f"
+    },
+    {
+      "id": "s4-032734",
+      "prompt": "You've been \"resurrected\" in the distant future. The contents of your backpack/purse have been used to draw all sorts of conclusions about our current society. You now have to let down all the scientists with their famous published papers by explaining why you really carried what you did.",
+      "sha256": "fe99187b0df087ad3c3c65cf78dcf975230a6b9fc1c02230b9841bf8761fca3b"
+    },
+    {
+      "id": "s4-031636",
+      "prompt": "You're the magical sword meant for the hero, but it's been a couple of years since he was supposed to show up, so you \"commandeer\" a nearby bandit's corpse to go find your wielder.",
+      "sha256": "1ab040a4a3528115e9792379623dbfca3f978b62380da46aecbb48a746e45c7d"
+    },
+    {
+      "id": "s4-018351",
+      "prompt": "Aliens attempt to conqure earth, but did not plan on humans evolutionary advantage: supreme endurance.\n\nLook up persistence hunting, scary stuff.",
+      "sha256": "60184af7b6bcafa77855935da232e9feb7c693a4268070bab82db83774b1d880"
+    },
+    {
+      "id": "s4-011911",
+      "prompt": ": You've suffered from sleep paralysis all your life. The figure you see always appears in some specific corner of whatever room you are in, and does not move or disappear before it's over. On your first night at your girlfriend's place, her cat starts chasing it around the room.",
+      "sha256": "5d4780b3950458c50e2287351a0ac6e2c4519830787741edbfed737a1465e93e"
+    },
+    {
+      "id": "s4-039038",
+      "prompt": "Every morning you wake up in a different person's body. Your realise two things: you are reliving the same day, every person you inhabit played a role in your murder.",
+      "sha256": "524ba34e23b56af114f36339bf6a8de7023b2ed7e1fd3e4e8c29119cec728799"
+    },
+    {
+      "id": "s4-051617",
+      "prompt": "God returns from a quick grocery run. But the kids left the house in disarray, and are MURDERING EACH OTHER because of \"dad loves me more than you\" kids logic. What the shit.",
+      "sha256": "610045e3036db7e5867a82b992ea9ac3c7d0016f3897c0f82cc810246a9161fe"
+    },
+    {
+      "id": "s4-046018",
+      "prompt": "You attempt to pronounce some of the furniture names at Ikea. In doing so, you've summoned a demon.",
+      "sha256": "a86e197f8a0963ae3f38e9f2f6b6bc466b50fca5d249498e00133ca91b1b7da4"
+    },
+    {
+      "id": "s4-033409",
+      "prompt": "In a future where everyone has electronic brain implants to make them smarter, you are the only student at a school without an implant due to a birth defect. You are a perfectly functional human being, but your parents, teachers, and classmates treat you like you're mentally handicapped.",
+      "sha256": "284f76bd43760d784e01b833ddc12cfcac2884e8f77d74bce7ba9391c16d7a26"
+    },
+    {
+      "id": "s4-039374",
+      "prompt": "Hell needs a new receptionist and your resume matches perfectly. When you start, you find Satan crying in his office. Since no one else is around he confides in you. Apparently, god is THE WORST manager.",
+      "sha256": "cea8d743fc694d5b0c9c7dd02ea65ac5188438db659f7c1aa24fdf47ba349864"
+    },
+    {
+      "id": "s4-017095",
+      "prompt": "Your Guardian Angel shows himself to you. Unfortunately, he is part of rehabilitation program after his endless war crimes. He will go heaven in exchange for protecting you.Your guardian angel is Stalin.",
+      "sha256": "cf8a710cc310b800ee87df7ae91dd616590e299a6689d1ebf72263e3472105db"
+    },
+    {
+      "id": "s4-013023",
+      "prompt": "Meet John. John is the dumbest human alive. John is so dumb that the mind control ray that enslaved all of humanity only left him unaffected. Now it’s up to John to save the world.",
+      "sha256": "117d7f68cd260a3043531fc165860fc52291abf5525f4a31ae0963d1dec4bb9a"
+    },
+    {
+      "id": "s4-029568",
+      "prompt": "Soul mate's exist. One day while showering, you're teleported in a cloud of smoke to another world. You appear before a dark queen who declares her spell worked and you, her soulmate, is finally here",
+      "sha256": "49027fb467b37681de0f3728f003aa623bcd3f2b98c198ecffb091104734af0a"
+    },
+    {
+      "id": "s4-035139",
+      "prompt": "Transhuman prosthetics take off in the late 2050s. A man with terminal brain cancer becomes the first person to have their brain fully replaced with a synthetic one. After the surgeries' success, an international public debate begins: are we speaking to a machine with a dead man's memories?",
+      "sha256": "8d17466e18eab11e1edc30f7c36d6e614070863d53bcb721d97f52fef51b818b"
+    },
+    {
+      "id": "s4-021981",
+      "prompt": "A superhero team is entirely comprised of speedsters pretending to have other powers and trying to hide it from the other members, except for the actual speedster position, which is filled by a teleporter.",
+      "sha256": "a1344c5fb8fa20e4ac2ee707a66c67263fffe09d4c29082b993e2dbc05be90f9"
+    },
+    {
+      "id": "s4-007276",
+      "prompt": "Write a story about a supervillian who is unspeakably more powerful than anyone else on his planet, but is content with using it for small things like cutting in line or getting free extra servings.",
+      "sha256": "0c9114d1e59029f065c25a03c75a45d252b54951efaf3323702fc358deaabe97"
+    },
+    {
+      "id": "s4-023023",
+      "prompt": "You aren't really sure if the rumor about royal blood being able to cure any illness is true but you'll do anything to save your dragon, even if it requires kidnapping the royal princess.",
+      "sha256": "7683a2b7678ee10f3a27ade4d720bd380e4f9c7ed6109c56412582eac2418724"
+    },
+    {
+      "id": "s4-031858",
+      "prompt": "- \"Alright miss, see you in a week and tell us how you feel, okay?\" She nods and steps into the cryopod. She yawned after what felt like seconds, closing her eyes, \"It really does feel like a few se-\". She stopped, only just noticing the overgrown lab, with a plump tree growing in the middle.\n\ngo bonkers",
+      "sha256": "54f5dd99233877cfbd850e382020ff773fe1c08ac8722839bdc353b69605a510"
+    },
+    {
+      "id": "s4-027440",
+      "prompt": "Aliens are freaked out whenever humans experience Deja Vu or forgot something they were currently talking/thinking about.",
+      "sha256": "fc264c720e1cab9244379fe1a4de52bf54594fc93e70930b0d4b660503d91fa2"
+    },
+    {
+      "id": "s4-018935",
+      "prompt": "Your job is to go back in time and fill in the mysteries of the history books. Your latest assignment, Roanoke Colony.\n\nNo one ever found the 116 members of this New World colony in 1590 after it was established in 1587.",
+      "sha256": "962b6ae34befd7bff456df8fed3c5f56afdb27c3b191518caf29f9e7ae56bf60"
+    },
+    {
+      "id": "s4-041509",
+      "prompt": "The Earth is abandoned. Humans died long ago. But the odd thing is that all televisions are still powered and still getting one broadcast: A show that gets one new episode every day. A group of aliens have been studying it, both for content and where it's been coming from.",
+      "sha256": "646df398ed7ba71e605dd00596a547435f461c02691c24bcb17a89463a2f2275"
+    },
+    {
+      "id": "s4-040328",
+      "prompt": "A siren sits by the beach, singing her first song. A hapless man is drawn towards her, walking quickly with purpose. The man gets closer and shouts, \"You're singing off-key!\"",
+      "sha256": "678d7d430f24d8307af9be858efd402f5c5fe017beb2c17cf0bd5502ad9ec990"
+    },
+    {
+      "id": "s4-049594",
+      "prompt": "The damsel falls in love with the Demon King, while running away to avoid the arranged marriage to the hero. Now they try to elope, but the hero’s on their tail. The misunderstanding continues to get worse…",
+      "sha256": "ea293b320d4c83da5ecb5be545dd59786a6a38bb2ae5ff796871edc11bd00b13"
+    },
+    {
+      "id": "s4-019697",
+      "prompt": "Every time you sleep you are transported back in time to a random historical event which you have to survive in order to wake up a few hours later. Sometimes you're taken to amazing and peaceful places. Other times, you have to face the raging fire of bullets and the screams of soldiers.",
+      "sha256": "0b63bc7499d34ba6b1acccc088c75b251642bc15e4f1f9d84646232ec60f5eea"
+    },
+    {
+      "id": "s4-044711",
+      "prompt": "You are a genius inventor, however every time you are about to publish your work someone else does it before you leaving you with no credit. Suddenly, you have the idea to invent a time machine and go back in time to steal your own finished work before others do.",
+      "sha256": "317cdce812f7698b560c3289b4052dfc3470412e20adadf09116ae8a9e6cf2e3"
+    },
+    {
+      "id": "s4-016084",
+      "prompt": "Your entire life has been the product of a coma dream. One morning, you finally awake from your coma, but find yourself in the 18th century. Your memories from the coma dream, and knowledge of the 21st century, are fully intact.",
+      "sha256": "de584e155a60d9d50cf82d8a3c93f27bd97f1f70a34d811c06b7074b47875c89"
+    },
+    {
+      "id": "s4-026322",
+      "prompt": "Tell a story, but have there be two narrators arguing over how it was told.",
+      "sha256": "29898b26ef5df2186793189ac840d989ddf8b4538a9b7af38375322690aefee1"
+    },
+    {
+      "id": "s4-028757",
+      "prompt": "You thought you struck it big when you were casted as host for a hot new game show. You didnt notice the fine print calling for 120 seasons until 40 years and 40 seasons later you havent aged a day over 65.",
+      "sha256": "0e061ddceec2cd7a00d1c39cecd0134c3ec6ed68087e8e56a93fc35304625d2f"
+    },
+    {
+      "id": "s4-010300",
+      "prompt": "Jerry was erased from existence by Thanos’ snap. The grieving Tom decided to revenge for his fallen friend.",
+      "sha256": "5a6ab450811f7752d9aa200c468ced96839a874d6cd454f943764730065d3613"
+    },
+    {
+      "id": "s4-013731",
+      "prompt": "\"Would you like a palm reading?\", the old woman asked, \"It won't cost much\". Out of pity, I obliged. She examined my palm and uttered a bunch of cryptic sentences. Fifteen years later, I returned and went to her grave to pay my respect.",
+      "sha256": "155d7645898ed0006e194c72ae8184238a9d7c1cec9ffb61f316b09ae8fb9ab4"
+    },
+    {
+      "id": "s4-044689",
+      "prompt": "The year is 2250. A dictator has taken absolute control of a nation and uses advanced technology to read people's thoughts, crushing all rebellions in their infancy. \"What makes you different than the others?\" asks a voice in the crowd below as you take a deep breath and prepare to answer",
+      "sha256": "4bf970ad538421b751cbb26a664013e665704d43fc7ee7e5d946f2367e6c317f"
+    },
+    {
+      "id": "s4-017004",
+      "prompt": "\"Looks like someone has a case of the Mondays!\" exclaims a coworker in horror. Within an instant you are surrounded by figures in hazmat suits...",
+      "sha256": "af37c4296a2d232a949668b7c29180fd1ff542de07fe868b03af8424d8ee385f"
+    },
+    {
+      "id": "s4-032282",
+      "prompt": "An alien ship crash lands on earth near your house. As you go out to have a look, you see what looks like a battery smaller than a phone sticking out of it. You have a crazy idea, and take out the battery of your phone, replacing it with the alien tech. A day later your phone screeches at you.",
+      "sha256": "0f61e17a2fa056431f653ee68b04041c855ccbc444249299cd9f7cde7a2b9410"
+    },
+    {
+      "id": "s4-039562",
+      "prompt": "When your super power awakened, you were ecstatic. After all, shape-shifting is a rare and powerful ability. After a few months being anything and everything, you realise you can't return to your original body.",
+      "sha256": "c8fdd447d2fcb46370b621f293a4cc12cfd5a2f62aaa0a842c0612bba0030a10"
+    },
+    {
+      "id": "s4-015830",
+      "prompt": "A character breaks the wrong fourth wall. Instead of entering/interacting with a world where they are fiction, they enter/interact with a world that was fiction to them.\n\nFeel free to make this an EU if you want.",
+      "sha256": "98d6f3c5cdb48e962df20fe749fb2860b6d722ede9b33fad429ca26ad3c30dfe"
+    },
+    {
+      "id": "s4-025302",
+      "prompt": "You accidentally unleashed an ancient curse upon yourself whilst treasure hunting. Fortunately, the curse is actually HEAVILY outdated.",
+      "sha256": "1bbd60fdb47be5367945835f2c0ca94cb77d7ea47a92044887e26292122b0acc"
+    },
+    {
+      "id": "s4-045953",
+      "prompt": "You are on your way to prison to visit the inmate that killed your father. Even though you loved your father, your intention is to thank the killer.",
+      "sha256": "52d80cfee40be19a574ced255117516398ea53166d1bf5cc479c7bca7c084e58"
+    },
+    {
+      "id": "s4-051478",
+      "prompt": "During a routine check-up, it's revealed that you heal your wounds faster than ordinary people. Due to that, you are taken to a secret facility for \"testing\". You learn that you will be confined there for the \"betterment of humankind\". After years of experiments you become immortal.",
+      "sha256": "fec632311e05e80a65ff9b3a0b3cad6652f061afc0068b9a4674726b4c079671"
+    },
+    {
+      "id": "s4-020404",
+      "prompt": "\"Would you trust a martini mixed by a bartender who never drinks? Or a steak cooked by a vegetarian? Then why trust the postmortem report by someone who has never died before?\" asked the Lich.",
+      "sha256": "760aa34d0fc965eee32f99ea14ebd77b6d9bfbb6f68097bd8517812181087005"
+    },
+    {
+      "id": "s4-013788",
+      "prompt": "You finally got your affairs in order and are ready to retire, but the last thing stopping you is your old place. Turns out selling an evil lair inside a volcano is harder than it looks.",
+      "sha256": "45c267a9dd377c8dee335a5b75372e1ef6f7ab33c57b48442f88fe135ab91f70"
+    },
+    {
+      "id": "s4-014725",
+      "prompt": "A man wakes up after death, realizing that his life was nothing more then a virtual reality which temporarily clears your memories beforehand. It is nothing more then a everyday leisure activity done by the people in the future.",
+      "sha256": "2a43924c9d83ebb25ebb2b9152755773b6f7d08e799ad64a760d125298ba5234"
+    },
+    {
+      "id": "s4-011964",
+      "prompt": "Each time you wake up the world is slightly different. Maybe your room is a different shade, or you swear your birthday was on a different day. Eventually, the world changes so much you're not even sure its your world anymore.",
+      "sha256": "c98d46e4a1009328c0ced9e4caea6246f17226e6d757813000b8a53ef4d0fde3"
+    }
+  ]
+}

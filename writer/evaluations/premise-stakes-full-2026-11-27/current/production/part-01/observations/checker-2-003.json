@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The briefing photograph shows the porter carrying “a stack of empty birdcages,” but after “a terrific flapping,” the agent wonders “what the porter had been carrying in those cages.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The Locksmith says the door takes passengers “one at a time,” but the girl stops “in the doorway” and takes her brother “by the sleeve, and pulled him through” with her before the door is widened.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee4-a5ac-7742-b166-6cfacc15d946",
+  "duration_ms": 8418,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "de58f15516eda49fccd35083a4ae4c37dc2d2259de989e933f2c0d0666d31c25",
+  "started_utc": "2026-11-27T21:23:50+00:00",
+  "finished_utc": "2026-11-27T21:23:59+00:00"
+}

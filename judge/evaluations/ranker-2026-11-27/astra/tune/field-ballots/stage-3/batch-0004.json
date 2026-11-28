@@ -1,0 +1,55 @@
+{
+  "tasks": [
+    {
+      "pid": "s1-045194",
+      "stage": 3,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c073",
+        "c014",
+        "c030",
+        "c044",
+        "c049",
+        "c085"
+      ]
+    },
+    {
+      "pid": "s2-022882",
+      "stage": 3,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c022",
+        "c014",
+        "c013",
+        "c024"
+      ]
+    },
+    {
+      "pid": "s2-052125",
+      "stage": 3,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c006",
+        "c020",
+        "c004",
+        "c037"
+      ]
+    }
+  ],
+  "request_sha256": "725182bdf5b7287833c2c4f2f2d9c835b763808d26f1a34b3e5d9d7d44d52f39",
+  "system_sha256": "477e519ec3d93906f07db6a19a99ed1dd89a0e1318299af93cba9fbb408cf5f2",
+  "started_utc": "2026-11-27T18:07:36+00:00",
+  "finished_utc": "2026-11-27T18:07:59+00:00",
+  "raw": "STORY g001 s01 rank=5 appeal=7 follow=4 heart=4 laugh=2 talk=4 size=3 payoff=4 prompt=4\nSTORY g001 s02 rank=4 appeal=8 follow=5 heart=3 laugh=5 talk=5 size=2 payoff=5 prompt=5\nSTORY g001 s03 rank=1 appeal=9 follow=5 heart=5 laugh=4 talk=5 size=3 payoff=5 prompt=5\nSTORY g001 s04 rank=6 appeal=7 follow=5 heart=4 laugh=2 talk=4 size=4 payoff=4 prompt=5\nSTORY g001 s05 rank=2 appeal=9 follow=4 heart=3 laugh=1 talk=4 size=5 payoff=5 prompt=5\nSTORY g001 s06 rank=3 appeal=8 follow=4 heart=5 laugh=1 talk=4 size=5 payoff=5 prompt=4\nSTORY g002 s01 rank=1 appeal=9 follow=5 heart=5 laugh=4 talk=5 size=4 payoff=5 prompt=5\nSTORY g002 s02 rank=4 appeal=7 follow=3 heart=4 laugh=2 talk=5 size=4 payoff=3 prompt=4\nSTORY g002 s03 rank=2 appeal=8 follow=5 heart=5 laugh=2 talk=5 size=5 payoff=5 prompt=5\nSTORY g002 s04 rank=3 appeal=8 follow=4 heart=4 laugh=2 talk=4 size=5 payoff=4 prompt=4\nSTORY g003 s01 rank=3 appeal=8 follow=4 heart=4 laugh=2 talk=5 size=4 payoff=5 prompt=4\nSTORY g003 s02 rank=4 appeal=7 follow=5 heart=4 laugh=1 talk=5 size=3 payoff=4 prompt=5\nSTORY g003 s03 rank=2 appeal=8 follow=5 heart=5 laugh=2 talk=5 size=4 payoff=5 prompt=5\nSTORY g003 s04 rank=1 appeal=9 follow=5 heart=5 laugh=2 talk=5 size=3 payoff=5 prompt=5",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e31-0053-7e23-a1d1-f35c5c2cd201",
+  "duration_ms": 22568,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

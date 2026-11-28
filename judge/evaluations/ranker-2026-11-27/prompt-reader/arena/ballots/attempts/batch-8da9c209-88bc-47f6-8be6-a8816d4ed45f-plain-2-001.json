@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-27T18:48:11+00:00",
+  "finished_utc": "2026-11-27T18:48:26+00:00",
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "8da9c209-88bc-47f6-8be6-a8816d4ed45f",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "808be1eea8131e91d6e6ab95a24c9b22d852ef3d3bdf6ad1b4f6cea9e281b99a",
+  "error": "Voided a Codex reading that invoked a tool"
+}

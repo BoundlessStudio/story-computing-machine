@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"His daughter fixed the toaster “when she was nine,” and he says, “For thirteen years I’d reached across the kettle to make toast.” That puts her at twenty-two at his hospital bedside, but he later says “she was twenty-seven and had come back into my hospital room for her suitcase.”\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef1-c758-71e2-bd8f-161a4735783f",
+  "duration_ms": 7459,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "bc43c5fa8af705de676d4747922248ed5f339d20005506d9a49fe0eb08e90d69",
+  "started_utc": "2026-11-27T21:38:11+00:00",
+  "finished_utc": "2026-11-27T21:38:18+00:00"
+}

@@ -1,0 +1,1062 @@
+{
+  "s4-002823": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "I smiled at Nell’s dad getting six happy steps with a baby named Nell World.",
+          "Archer letting all six geese through while the man was still choosing made me laugh.",
+          "I grinned when Archer asked about the hyphen again."
+        ],
+        "care": [
+          "Paul saying he’d left a batch in the oven got to me. I was glad the girl asked him what kind.",
+          "Dad coming back those three steps to put his cap on Nell made me worry about his return trip.",
+          "I felt for Will’s mother when she recognized him just from hearing he was climbing a fence.",
+          "I wanted Dad to pull off one more impossible ferry crossing. The cap still on Nell’s head after she pulled the latch hurt.",
+          "Will asking again after supper for his mother’s exact words got me."
+        ],
+        "glad": 10
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "Dad getting six happy steps with a baby called Nell World made me grin.",
+          "I smiled when Archer let all six geese through rather than wait for the man to pick one.",
+          "Archer suddenly needing to know how definite the hyphen was got me again."
+        ],
+        "care": [
+          "Paul watching Nell erase his bakery got to me when all he could think to tell her was what he'd left in the oven.",
+          "Dad coming back those three steps to put his cap on Nell made me want him to hurry back safe.",
+          "I felt for Will's mother when she recognized him just from hearing what he was doing on the fence.",
+          "I was still hoping Dad could get across when Nell pulled the latch. Then there was his cap.",
+          "Will asking again after supper made me feel how badly he wanted to hear his mother's words.",
+          "I felt relieved for Nell when the clerk wrote down that she'd worked at Customs."
+        ],
+        "glad": 10
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-014307": {
+    "reader": [
+      {
+        "lost": [
+          "I paused over “somebody else” before I understood that Prometheus meant his own mortal self."
+        ],
+        "drift": [],
+        "laugh": [
+          "Nell poking him in the thigh and finding a part that still worked made me smile.",
+          "I laughed when he learned what kind of sandwich she'd thrown at the birds.",
+          "I could practically hear Nell's father scraping those supposedly easy eggs out of the pan."
+        ],
+        "care": [
+          "I winced when Nell's attempt at the cuff pulled his shoulder out.",
+          "Wanting to sleep somewhere he could turn over made me want that minute of freedom for him.",
+          "His full weight landing on Nell's harness gave me a rush of relief.",
+          "I worried with Nell when she needed him to keep swearing so she'd know he was alive.",
+          "Finding him asleep on his side in the hospital got to me."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [
+          "At “somebody else” I briefly thought Prometheus intended to put another person in the chain. It took me a beat to realize he meant his mortal self."
+        ],
+        "drift": [],
+        "laugh": [
+          "Nell missing the bird and finding a part of Prometheus that still worked made me wince and grin.",
+          "His quiet regret about what was in the sandwich made me smile.",
+          "I could hear the pan being scraped from across the campsite while Nell's dad insisted the eggs slid right out.",
+          "Prometheus eyeing the hospital egg as a potential predator got a laugh."
+        ],
+        "care": [
+          "I winced when Nell's attempt to free him pulled his shoulder out.",
+          "Wanting to sleep somewhere he could turn over made me ache for him.",
+          "When his full weight hit the harness, I shared Nell's delight for that half breath.",
+          "Nell needing him to keep swearing so she'd know he was alive made me anxious for both of them.",
+          "Finding him asleep on his side in the hospital made me glad he'd gotten the small thing he asked for."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": [
+          "Nell says, “I looked at his bare wrists,” after trying to pry open “the seam of a cuff.” His wrists are still cuffed then. Only after he puts his hand in the fire do “the cuffs click[] open.”"
+        ]
+      }
+    ]
+  },
+  "s4-023559": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "“I was still in the car” made me smile at how personally the realtor took the laughter.",
+          "I laughed when the realtor heard the crack about her crooked parking from the front step.",
+          "I smiled at Mom going to the principal to dispute the rule when everyone agreed her daughter had broken it.",
+          "“Sometimes she was asleep” got one last laugh out of me."
+        ],
+        "care": [
+          "The cold boy and the teacher in his newspaper-photo tie made me worry about the people in those chairs.",
+          "Mom asking the room to give her a second made me want her to have that moment with her daughter.",
+          "I felt for the nine-year-old who'd had to wait thirty years to say she'd brought the firefighters.",
+          "I wanted the chair through the window to work. It hurt that Mom gave her daughter time to look for a way out.",
+          "All the things she wanted to tell her mother made “I have a daughter” catch in my throat.",
+          "Mom silently counting everyone a second time was where losing her hit me.",
+          "I felt a rush of hope when Mr. Velez said “Henry?” and sat down on the gravel."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [
+          "When the narrator said the deed was already hers, I paused to place the realtor. I’d taken this for a buyer’s first viewing."
+        ],
+        "drift": [],
+        "laugh": [
+          "“I was still in the car” made the audience laughing at the realtor’s parking even funnier.",
+          "I smiled at the paint seller taking the request for cheerful yellow personally.",
+          "The realtor overhearing the second dig at her parking got me.",
+          "I liked the mother marching into the principal’s office ready to dispute the rule itself.",
+          "“Sometimes she was asleep” made me laugh with the boy."
+        ],
+        "care": [
+          "I felt for the daughter when her mother dropped the spoon and asked the room to give her a second.",
+          "“I got the firefighters” sounded like something the nine-year-old had been waiting all this time to say.",
+          "The cold boy asking if they could go home made those repeated seconds feel awfully long.",
+          "I ached for the daughter looking for a chair she could put through the window while her mother let her look.",
+          "All the things she wanted to tell her mother coming down to Rose’s name moved me.",
+          "Her mother counting everyone a second time caught me right as I was hoping she’d look up.",
+          "I felt for Mr. Velez when he said “Henry?” and had to sit down on the gravel."
+        ],
+        "glad": 10
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-051081": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "I laughed at how quickly seven swans could conduct a meeting about biting someone.",
+          "Arthur letting Maggie give him credit for rescuing her boots made me smile.",
+          "'A photograph. Good grief, Maggie.' caught me imagining exactly what Maggie had.",
+          "I grinned at the guilty-looking row of swans under orders to look natural.",
+          "The father confidently explaining that Maggie was looking for her glasses made me laugh in a moment that hurt.",
+          "Arthur looking offended by the blackberry and promptly getting another made me smile."
+        ],
+        "care": [
+          "Nell folding the pea bag very small when Will came made me uneasy for her.",
+          "It hurt to hear she'd waited three years thinking love might make him return her skin.",
+          "I felt Nell's delight when Maggie heard her laugh from inside the boat.",
+          "I worried for Nell when she came up for one breath between the hull and the wall.",
+          "Maggie kicking off the shoes when she still had time to run made me ache for her.",
+          "I felt the loss again when Maggie measured her progress by whether she could hear wings without looking up.",
+          "I was glad Nell came back with blackberries and knew a way Maggie could reach the skerries on foot."
+        ],
+        "glad": 10
+      },
+      {
+        "lost": [
+          "“Will took his boat out on the morning tide” made me picture him already at sea. I had to reset when they found the boat at the wall."
+        ],
+        "drift": [],
+        "laugh": [
+          "The swans holding short meetings about whom to bite made me grin.",
+          "“A photograph. Good grief, Maggie” caught me imagining exactly what Maggie had.",
+          "The ice cream seller catching a pea before he remembered himself made me smile.",
+          "I laughed at the guilty-looking row of swans under orders to look natural.",
+          "The father's absolute confidence that Maggie was looking for her glasses got me.",
+          "Arthur looking offended by the blackberry and getting another made me smile."
+        ],
+        "care": [
+          "Nell saying she'd thought Will would give the skin back if he loved her enough hurt.",
+          "When Maggie heard Nell laugh from inside the boat, I wanted them to have that moment a little longer.",
+          "I worried for Nell when the boat rolled away and she had time for just one breath.",
+          "Maggie seeing the light over the park and kicking off her shoes anyway made me ache for her.",
+          "I felt Maggie's loss most when she measured her progress by how seldom she looked up at wings.",
+          "The invitation to walk out to the skerries moved me. Nell had found a way Maggie could come with her."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-040965": {
+    "reader": [
+      {
+        "lost": [
+          "I paused at the coat still skewered to the terrace. I'd pictured Mara lifting it clear to look through the hole."
+        ],
+        "drift": [
+          "Once I knew the sling worked, I wanted to skip the remaining crossings and get back to Mara."
+        ],
+        "laugh": [
+          "The horse eating the tip of the painstakingly trained branch made me smile.",
+          "Nell asking whether he'd ever heard a hinge squeak got me.",
+          "I laughed at Nell accepting “two goats and a criminal” as a complete head count.",
+          "The injured woman taking the watchman up on a second kick in the ear surprised a laugh out of me."
+        ],
+        "care": [
+          "Nell oiling the bow every spring made me feel how well she knew him.",
+          "Mara steadying her father's breathing from across the gap made me proud of her.",
+          "I felt the cost of his decision when he pictured supper in their kitchen and mimed lifting the handle anyway.",
+          "I was scared for Mara in the moment when all he could see was her coat.",
+          "Her shaking only after she'd made sure everyone was safe moved me.",
+          "I felt the loss of their home when the blue roof tipped up whole.",
+          "Both of them running to Nell's supper whistle from six feet away made me happy for the family."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [
+          "I’d pictured Mara hauling the arrow up with the coat, so seeing the coat still skewered to the terrace made me stop."
+        ],
+        "drift": [
+          "With Mara missing, I wanted to get through the account of the duke’s surrender and out to the dam."
+        ],
+        "laugh": [
+          "The horse eating the tip of the painstakingly bent branch made me smile.",
+          "Nell asking whether a hinge had ever squeaked made me grin.",
+          "“Two goats and a criminal” was enough for me to recognize the third goat too.",
+          "I laughed when the injured woman took the watchman up on his offer of a second kick."
+        ],
+        "care": [
+          "Nell oiling that bow every spring moved me when she finally laid it in his hands.",
+          "Hearing the old supper whistle answered across the broken bridge gave me a rush of relief.",
+          "Mara reminding her father how to breathe after his miss made me proud of her.",
+          "I felt for him raising both hands to show her how to flood the home he still wanted supper in.",
+          "I held my breath when the stone fell and all he could see at first was her empty coat.",
+          "Mara finally shaking against him once everyone was accounted for got to me.",
+          "I was glad Will got the larger half of the bun after coming in ready for blame.",
+          "Both of them coming six feet at a run for Nell’s whistle made me unexpectedly happy."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": [
+          "After the arrow goes through the coat, Mara “grabbed it by the collar” and “held it up and looked through the hole.” Later the coat is “still skewered to the terrace by my arrow,” as though she had never lifted it free."
+        ]
+      },
+      {
+        "clash": [
+          "After the arrow goes through her coat, Mara “held it up and looked through the hole.” Later the coat is “still skewered to the terrace by my arrow,” as though it had stayed pinned there the whole time."
+        ]
+      }
+    ]
+  },
+  "s4-003956": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "“You could stand to vary your methods” made me smile at how readily Ruth could still answer Alice’s flirting.",
+          "The jab about making Alice buy the stamp got a laugh out of me.",
+          "Ruth answering the whole confession with “Left knee” made me smile."
+        ],
+        "care": [
+          "I worried for Ruth when Alice found the harness neatly folded beside the list of bills.",
+          "Ruth having to hold up four fingers made me feel how badly Alice must have wanted that answer and dreaded it.",
+          "The stuck shopping cart got to me. I could hear the voice Alice had been missing.",
+          "I felt for Alice over the cheap yellow flowers. Ruth remembered Danny the way Alice wanted him remembered, and it hurt.",
+          "I wanted Ruth to come back alive to answer Danny’s girls.",
+          "The two tugs on the line caught me in the throat when I learned Danny had shared that signal.",
+          "I felt for the niece through the silence before “Put her on,” and for Ruth reaching back for Alice’s hand."
+        ],
+        "glad": 10
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "Ruth telling Alice to vary her methods got a smile out of me.",
+          "I smiled at Alice begrudging Ruth the price of the stamp."
+        ],
+        "care": [
+          "The neatly folded harness beside the bill dates made me want Alice to get back to the ladder in time.",
+          "I felt for Alice when the memory of Ruth unsticking shopping carts came back while she fumbled the buckle.",
+          "The cheap yellow flowers hurt. I could see why Alice wanted Ruth to remember what Danny liked and why it enraged her.",
+          "“Left knee” made me want them both to get those years of complaining.",
+          "The two fishing tugs made me hope for Ruth just when I’d started to think she was gone.",
+          "When the niece said “Put her on,” I felt for her having to hear the rest and for Ruth reaching for Alice’s hand."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-042174": {
+    "reader": [
+      {
+        "lost": [
+          "I paused at “A wreck” to work out how Arthur himself counted as the wreck the sea was owed."
+        ],
+        "drift": [],
+        "laugh": [
+          "I smiled when Nora caught the extra eye sneaking a look at dessert.",
+          "Arthur knowing exactly where he’d filed her dentures made me laugh.",
+          "The paint receipt naming Nora’s favorite green made me grin at Cal’s twenty-year denial.",
+          "“Under the wheelchairs, mostly” caught me by surprise.",
+          "Nora accounting for the new alternator as the water came up the steps made me smile."
+        ],
+        "care": [
+          "Arthur’s longing for an ordinary sandwich trip made me want Nora to invite him.",
+          "His shaking fingers got to me when I learned how little time he’d had ashore.",
+          "I wanted Nora to have that Sunday in the pilothouse when she wondered where else she could talk to Cal.",
+          "I felt the loss with her as she watched the green light underwater go out.",
+          "I was glad she was still holding Arthur’s hand when she suggested walking."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [
+          "While Nora backed past the fuel dock and turned the ferry around, I was already waiting for her to say its name."
+        ],
+        "laugh": [
+          "I smiled when Nora used her glimpse of the extra eye to catch Arthur reading ahead to dessert.",
+          "The very specific whereabouts of Nora's dentures made me laugh.",
+          "Arthur admitting he wanted the Spanish galleon out of the way got me.",
+          "I grinned at the paint receipt that made Cal's twenty-year defense impossible.",
+          "Nora accounting to Cal for the new alternator drew a laugh even as the boat was sinking."
+        ],
+        "care": [
+          "Arthur's longing for a sandwich trip made me want Nora to invite him.",
+          "I felt for Nora when she considered turning back because the pilothouse was still where she went to tell Cal things.",
+          "I wanted the green light to stay visible a little longer as Nora watched from the water.",
+          "I was glad Arthur let Nora sit quietly and that she still wanted him there on Sunday."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-011163": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [
+          "My attention slipped during the explanation of the quarry and gate while Walter was off the page."
+        ],
+        "laugh": [
+          "Elsie charging delivery on a rock she’d sold for a dollar made me grin.",
+          "Eleven years of crow bites sounded like an excellent qualification to Elsie.",
+          "I smiled at the narrator trying to explain hurt feelings to a dragon eating a zipper.",
+          "“That he’s very small now” made me laugh at what Elsie had managed to promise."
+        ],
+        "care": [
+          "Walter falling asleep under the narrator’s thumb won me over.",
+          "I felt the cost of opening the gate when the narrator touched Dad’s last height mark.",
+          "I felt protective of Walter when the tree hit and he tried to burrow inside the jacket.",
+          "I badly wanted those three nails to be loud enough for Walter to hear.",
+          "Elsie collecting buttons at the shelter touched me.",
+          "Walter pulling the thumb back into place felt especially tender after the scare at the gate."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "Elsie charging delivery on a rock she’d just sold made me grin.",
+          "Eleven years of crow bites sounded like a qualification once Elsie put it that way.",
+          "I smiled at the narrator explaining hurt feelings to the dragon still eating the jacket.",
+          "Elsie’s carefully truthful answer that Walter is very small now made me laugh."
+        ],
+        "care": [
+          "Walter putting the hand back with both feet got me attached to him.",
+          "I felt the cost of opening the gate when the narrator had time to touch Dad’s handwriting just once.",
+          "When Walter tried to burrow into the jacket, I wanted him to have that moment under the narrator’s hand.",
+          "Those three nails sounded terribly faint with Walter on the wrong side of the gate.",
+          "The porch light staying on for those last few seconds hurt.",
+          "Elsie collecting buttons at the shelter made me glad Walter had her looking out for him too."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-040693": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [
+          "While the pin was half an inch out of line, I wanted to get past the wheel and see them escape."
+        ],
+        "laugh": [
+          "I smiled at the baker still holding the bin lid while answering Sella.",
+          "I liked hearing that Sella had prepared a whole speech for someone who knew about the gate.",
+          "The father's final height mark, 'probably done,' made me grin.",
+          "The request to turn the cellar light off with her horn on the way out got a laugh."
+        ],
+        "care": [
+          "The lamp left burning to make the walk home nicer made me feel what the baker was agreeing to lose.",
+          "I winced for Sella when the wheel kicked back hard enough to break her nail.",
+          "Watching the lamp fall still lit hurt, even though I'd known it was going.",
+          "I felt tender toward Sella when she stayed shoulder to shoulder with the baker through the crying.",
+          "Counting Sella among the people staying for breakfast made me happy for them."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [
+          "Once I understood the locking pin had to drop, my attention wandered during the description of the walkway and wheel."
+        ],
+        "laugh": [
+          "The bin lid still being in the baker’s hands when Sella asked about the bakery made me grin.",
+          "I smiled at the father writing “probably done” beside the last height mark.",
+          "Mrs. Vale evidently had a history with that bell and the bins.",
+          "Asking Sella to catch the light cord again on the way out made me laugh."
+        ],
+        "care": [
+          "The lamp left burning to make the walk home nicer made me wish the baker could go home one more time.",
+          "I worried for Sella when the pin missed and the wheel started dragging her off her feet.",
+          "Seeing the lamp fall while it was still lit hurt.",
+          "I felt close to the baker when “You can tell me now” finally made room to cry.",
+          "I was glad the baker recognized the hammered corner and had a use for the pan that very morning."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-000215": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [
+          "My attention wandered during the explanation of the ice jam and relief channel, until I learned whose house was in the way."
+        ],
+        "laugh": [
+          "Dad inspecting his glasses after the early goal made me smile.",
+          "I smiled at the premature niece coming for the narrator's record.",
+          "Dad asking someone to tell the bank he was using the road made me laugh."
+        ],
+        "care": [
+          "I felt relieved at the news that the tiny, furious baby was breathing on her own.",
+          "I worried for the passengers when someone stood up in the stalled bus and Dad quietly asked them to sit.",
+          "I held my breath through the count in the dark until Dad's voice came through a second time.",
+          "The kettle he'd left on for their return made the sight of his open front door hurt.",
+          "I felt tender toward the narrator for waiting to let Dad actually ask his question."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "Dad taking his glasses off to inspect them after the goal made me smile.",
+          "Calling the premature baby competition for the family record got a grin.",
+          "I laughed at Dad asking someone to tell the riverbank he was using the road.",
+          "Dad reporting the dog safe and then revising it to a possible goat broke the tension for me."
+        ],
+        "care": [
+          "I worried with the narrator through the ten seconds before the call about the baby.",
+          "Seeing the tops of people’s heads in the stalled bus made me want those wheels to catch.",
+          "I felt for the narrator pressing the button while the monitor still showed Dad in the channel.",
+          "Hearing Dad let them know they were up for the second time was a real relief.",
+          "The kettle he’d put on expecting to come home for tea made the loss of his house sting.",
+          "I was touched that the narrator waited for Dad to actually ask his question before answering."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-033117": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "I smiled at Tom thinking the sculptor could at least have fixed his tooth.",
+          "The twenty-dollar demand in Len's leftover-label lettering made me grin with relief."
+        ],
+        "care": [
+          "The paper pickles in the sandwich made me want Gus to get home to his little boy.",
+          "I felt for Tom giving Len a familiar bet to answer as he went up the steps.",
+          "I worried for the children still chasing fish while the sub was scraping its way out.",
+          "By the sixth pass through the arch I really wanted it to open for them once more.",
+          "Tom hoping someone had made his brother learn to mend that hat himself got to me."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "I smiled at Tom wishing the sculptor had fixed his tooth.",
+          "“TOM, YOU OWE ME TWENTY” made me grin before the relief quite sank in."
+        ],
+        "care": [
+          "The children chasing stranded fish scared me as soon as Tom recognized the wave.",
+          "The paper pickles in Gus’s lunch made me want him home with his boy.",
+          "I felt for both brothers when Tom gave Len a bet to answer on his way up the steps.",
+          "Hearing the bell through the hull was a relief, even while I was worrying about Len.",
+          "Gus quietly finding enough battery to stay longer got to me.",
+          "I wanted what Tom wanted at the end, somebody who’d sit with Len and teach him to mend that hat."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": [
+          "Len is running up to the bell (“get up there without stopping”) and takes the steps “two at a time,” but the bucket “bounced down the steps after him.” Down the steps is the opposite of the direction he is going."
+        ]
+      }
+    ]
+  },
+  "s4-030891": {
+    "reader": [
+      {
+        "lost": [
+          "When the chimney gave way, I paused to picture which part of the rope Mr. Bell was holding and how the boat was still attached."
+        ],
+        "drift": [],
+        "laugh": [
+          "The airline miles line made me smile.",
+          "I laughed at the sofa folding out into a slightly wider sofa.",
+          "Mrs. Alvarez knowing about the saucepan because the handle had melted the trash bag made me grin.",
+          "I laughed when Mr. Bell fixed the sofa and it had been a bed the whole time."
+        ],
+        "care": [
+          "I felt a little relief for the tenant getting that first receipt after what happened to their mother.",
+          "“While you’re eating your crackers” made me nervous for the tenant just as they were about to offer him a wrist.",
+          "I felt for Mr. Bell when he spent one second looking straight up into the daylight.",
+          "I wanted his fingers to come loose from that ladder. The tenant lying over him to keep the coat shut stayed with me.",
+          "Him smoothing the dollar receipt and keeping it made me feel how much being taken in meant to him.",
+          "I was glad Walter finally got to walk in and start dinner."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [
+          "Mrs. Alvarez taking the narrator’s “good hand” made me pause to work out what had happened to the other one.",
+          "When the chimney gave way, I briefly lost track of how the rope, clip, ladder and boat were still connected."
+        ],
+        "drift": [],
+        "laugh": [
+          "Mr. Bell allowing for tenants who collect airline miles made me smile.",
+          "The sofa unfolding into a slightly wider sofa got a laugh.",
+          "I laughed when the melted trash bag gave away the saucepan lie.",
+          "The surgeon figuring three hundred and twelve years was long enough to learn about gloves made me grin."
+        ],
+        "care": [
+          "Knowing what happened to the narrator’s mother made that first rent receipt feel like a relief.",
+          "“While you’re eating your crackers” made me suddenly afraid for the tenant I’d pictured sitting safely in his kitchen.",
+          "I felt a pang when Mr. Bell took that second to look straight up into the sun.",
+          "Having to pry his fingers from the rung one by one made me want him under that coat and safe.",
+          "The way he smoothed the dollar receipt before putting it away touched me.",
+          "Picturing him waiting with the soup made me glad he finally got to let himself in."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-041271": {
+    "reader": [
+      {
+        "lost": [
+          "The scale ending at eighty years made me expect an eighty-year loss. I stopped to work out why the narrator thought even their name might go."
+        ],
+        "drift": [],
+        "laugh": [
+          "The narrator still holding up the wardrobe while the friend corrected the horse count made me laugh.",
+          "“You came out with a chicken” caught me by surprise.",
+          "I smiled at Mara having to write a fishing rule because of the perch in the mayor's chimney."
+        ],
+        "care": [
+          "I felt for the old gatekeeper going home calling for his dog.",
+          "The woman giving away pears during that first bereavement made me ache for what the narrator was about to lose.",
+          "Trying to say the brother's name and managing only a breath hurt.",
+          "I worried for Mara when the scraping stopped and there was only the sound of water.",
+          "For a moment they both remembered the pony, and I wanted that overlap to last.",
+          "“Mine, too, please” made me feel how much the narrator now had to trust Mara with.",
+          "Mara blurting out “Peter” after eleven years moved me most.",
+          "I felt glad for them when the girl got both hands back under the wardrobe."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [
+          "I paused at the eighty-year scale to work out how a gate that took years could strip someone with eight centuries of memories down to a name."
+        ],
+        "drift": [],
+        "laugh": [
+          "I smiled when the friend remembered the pony while the narrator was still holding the wardrobe.",
+          "Coming out of the inn with a chicken got a laugh from me.",
+          "I grinned at Mara having to write a fishing rule after the perch went down the mayor’s chimney.",
+          "“Oh, I did it again” made me laugh as soon as she put her end down."
+        ],
+        "care": [
+          "The old gatekeeper going home calling his dead dog’s name hurt.",
+          "I felt the loss of the woman who gave away pears once I knew the narrator was the last person carrying that memory.",
+          "I worried for Mara out on the landing when the narrator could hear only water.",
+          "It hurt when Mara finally remembered the inn and almost immediately became just the woman sitting in the water.",
+          "“Mine, too, please” made me feel how much trust it took to walk beside Mara.",
+          "I was glad the narrator got Peter’s name back, and touched that Mara had kept trying for eleven years.",
+          "When the girl got both hands back under the wardrobe, I felt the relief of having the friend back."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": [
+          "Mara is sixty-one and has believed “for thirty-one years” that they met on the gatehouse roof, which puts that meeting at about age thirty. Yet the narrator had already told her about their past lives “when she was twenty-six,” and they went fishing “the following Sunday.”"
+        ]
+      },
+      {
+        "clash": [
+          "Mara is sixty-one (“Sixty-two on Tuesday”), so “for thirty-one years she’d believed we’d met” on the gatehouse roof puts that meeting at about age thirty. Yet the narrator had already told her about their other lives “when she was twenty-six,” and she then asked “whether I still had the fishing rod.”"
+        ]
+      }
+    ]
+  },
+  "s4-006859": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "The headstone saying it had Eleanor’s name in writing made me grin.",
+          "Dad telling a headstone to keep the bus aisle clear made me laugh.",
+          "“I’ve seen it done” sounded just confident enough to make me picture the stone driving."
+        ],
+        "care": [
+          "Dad paying extra for “Beloved” got to me as the stone sounded it out.",
+          "I felt for both parents when Dad found an inscription to read beside his winded wife.",
+          "I was rooting for the headstone when Dad called it Eleanor and trusted it to speak for the children.",
+          "I felt for the rock when it offered to take the dam’s weight again after admitting it hurt.",
+          "The unread last page brought home what the operator had just given up.",
+          "I was glad Dad had someone to turn to when the wall asked what was funny."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [],
+        "drift": [
+          "During the explanation of where the water would spread, I wanted to get back to the rock that wanted to sit up."
+        ],
+        "laugh": [
+          "The headstone having its claim to be Eleanor in writing made me grin.",
+          "I smiled at the father instructing a headstone to keep the bus aisle clear.",
+          "The shale’s objection that it had just got up made me laugh.",
+          "“I’ve seen it done” was a wonderfully confident answer from a stone about driving."
+        ],
+        "care": [
+          "The father finding an inscription to read whenever his wife needed to catch her breath made me feel fond of him.",
+          "I worried for the passengers who couldn’t get over the shale on foot.",
+          "I felt for the rock when it volunteered to put the painful weight back down.",
+          "The unread last page brought the loss of the narrator’s house home to me.",
+          "I was glad for the father when he turned to include the stones in the joke."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-025740": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [
+          "I wanted to skip ahead a little as Larry studied the paint and the can-opening scar while the bed was wedged."
+        ],
+        "laugh": [
+          "Larry counting all eight legs twice made me smile.",
+          "“Put that down somewhere else, please” made me laugh at how carefully Larry had to word things around Zac’s foot.",
+          "I smiled at Larry finally accepting his name after six years of trying to correct Zac’s dad."
+        ],
+        "care": [
+          "Hearing how ordinary the message about the peaches was made me want Zac to get his phone back.",
+          "I felt for Larry when Zac’s rescuing hand looked, for a second, like the shoe coming down again.",
+          "Zac making the ignition rattle himself, then trying it again more softly, caught me in the throat.",
+          "I felt fond of them both when they flinched and Zac still made room on the sill."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [
+          "With Zac hanging on to the footboard, I was impatient to get past the history of the scar on his thumb."
+        ],
+        "laugh": [
+          "Larry counting his legs twice after the shoe came down made me smile.",
+          "“Put that down somewhere else, please” got me when Zac lifted his foot.",
+          "I grinned at Larry accepting his name after six years of trying to correct Zac's dad."
+        ],
+        "care": [
+          "Hearing how ordinary the message about the peaches was made me want Zac to keep it.",
+          "When the phone fell and Larry spoke in its place, I felt grateful he'd been listening all those nights.",
+          "I held my breath for Larry when Zac slapped his hand down, then felt the relief when he turned it over.",
+          "Zac trying the little rattle again, softer, got to me.",
+          "I felt fond of them both when they flinched and Zac made space for Larry anyway."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": [
+          "In the recording, the car makes “a little rattle after *peaches*,” before “I’m coming home.” Larry later calls it “the little noise at the end,” and in their replay, “at the end, Zac made the rattle himself.”"
+        ]
+      },
+      {
+        "clash": [
+          "The rattle in the voicemail is first placed “after peaches,” before “I’m coming home.” Larry later calls it “the little noise at the end,” and when they repeat the message, “at the end, Zac made the rattle himself.”"
+        ]
+      }
+    ]
+  },
+  "s4-038404": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [
+          "My attention slipped during the explanation of where the rebuild would write its recovered blocks."
+        ],
+        "laugh": [
+          "Rui claiming he'd installed a branch made me smile.",
+          "Lia denying any knowledge of the sugar with the bowl on her head got me.",
+          "I laughed at the boy deciding the crocodile was in the kitchen."
+        ],
+        "care": [
+          "The loose tooth Lia was saving for a birthday trick caught me just after I learned she'd drowned.",
+          "At “My boys,” I felt the cost of the green check for Rui.",
+          "Rui brushing the ant off his sibling's wrist while they tried to save Lia made me ache for both of them.",
+          "I winced at the memory of telling Lia the overturned beetle could wait.",
+          "Seeing “None” under restore points hurt even with the river back.",
+          "I felt a little relief when the boy asked for that laugh again and got it."
+        ],
+        "glad": 8
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "Rui claiming to have installed a branch made me smile.",
+          "I laughed at the prospect of a phone getting worms from a veterinary socket.",
+          "Lia put the sugar bowl on her head and answered with perfect composure.",
+          "Rui could think of several better plans, all of them starting that morning.",
+          "I smiled when the boy decided there was a crocodile in the kitchen."
+        ],
+        "care": [
+          "Lia saving her loose tooth for the birthday cake made me wish she’d gotten to play that trick.",
+          "At “My boys,” I felt the cost of the green check for Rui.",
+          "Trying to right-click Lia got to me. I wanted it to work, too.",
+          "Rui brushing the ant off his sibling’s wrist made me feel how hard it was for him to ask for anything.",
+          "While the bar hung at ninety-six percent, I ached over the beetle Lia had wanted to turn over.",
+          "Seeing “None” under restore points hurt even with the boat back in sight.",
+          "I felt tender toward the boy asking for that laugh again."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-007691": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "I smiled when the mayor's one objection was that it couldn't have been this particular cone.",
+          "The man ready to take off his hat for the cone's widow got me again.",
+          "Ruth offering the trailer too, then realizing how long she'd had the boat, made me grin.",
+          "I laughed at Ruth thawing a dictionary for three days."
+        ],
+        "care": [
+          "Seeing the yellow blanket over the old man's bare feet made me glad the brother had answered that question.",
+          "My stomach dropped when the wheelchair's front wheels went into the gap.",
+          "I felt for Dad when I learned he'd kept replacing the bulb over the empty coat table.",
+          "Ruth coming back around with her landing light on made me feel proud of her.",
+          "Dad finally handing over the useless ferry keys hurt.",
+          "I wanted Dad to take that offered hand, especially through the pause before he got up."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "The mayor realizing at the podium that he'd brought a medal for the wrong cone got me.",
+          "I smiled at Ruth offering the trailer too, then realizing just how long she'd supposedly kept the boat.",
+          "“It held two hundred and sixty through my whole divorce” made me laugh.",
+          "“I thawed a dictionary for three days” caught me off guard."
+        ],
+        "care": [
+          "Seeing the yellow blanket over the old man's bare feet made me glad the brother had told someone to bring it.",
+          "My stomach dropped when the front wheels of the wheelchair went into the gap.",
+          "The bulb Dad kept replacing over the empty coat table made it hurt to hear him say the Bell had to go.",
+          "When Dad handed over the keys in the bleachers, I felt how little of the boat he had left to hold.",
+          "I wanted Dad to take the offered hand before it went back in the pocket."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-038892": {
+    "reader": [
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "The people who claimed to have no cat buying the little fish made me grin.",
+          "I smiled at Mava making the exact same turn to avoid a kick in the face.",
+          "The narrator understanding the warning about the step by tripping over it got me.",
+          "Mava's sister asking if anyone minded cats made me laugh."
+        ],
+        "care": [
+          "The school sending a song when the ship was out of reach made me feel the distance.",
+          "I felt relief when Mava caught the narrator's wrist and they held on.",
+          "Watering the pear tree that morning because it still needed water made me feel what the narrator was leaving behind.",
+          "I wanted Ada through the cupboard before that loose door swung back.",
+          "Watching the two lights of the ship disappear in silence with Ada hurt.",
+          "I felt comforted when the narrator climbed into the guest bed around Pickle the usual way."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [],
+        "drift": [],
+        "laugh": [
+          "The people who claim they have no cats give themselves away at the fish stall.",
+          "I smiled when Mava knew exactly when to turn her face away from Pickle’s feet.",
+          "The narrator saw the step, understood Mava’s warning, and still tripped.",
+          "Mava’s sister asking if anyone minds cats got me."
+        ],
+        "care": [
+          "The school sending a song got to me once I understood how far short the balloon would fall.",
+          "I felt relief when Mava caught the narrator’s wrist and they held on.",
+          "Watering the pear tree because it was still morning made me feel what leaving it would cost.",
+          "The person shaking too hard to set down the kettle made me feel the fear in that room.",
+          "I felt the loss of the ship watching its two lights go out beside Ada.",
+          "Getting into bed around Pickle felt tender after everything else familiar had gone."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-013378": {
+    "reader": [
+      {
+        "lost": [
+          "At “we are the ones coming up to the library,” I paused to work out what June had misunderstood about the buses."
+        ],
+        "drift": [
+          "My attention wandered briefly during the account of the lab grant and the other capsule contributions. I wanted to get back to the woman with the kettle."
+        ],
+        "laugh": [
+          "Mom’s offer of instant fame for returning her car made me laugh.",
+          "“Then let go of it, please. It’s my chair” made me smile.",
+          "I laughed at “We made the flight.” I liked hearing the same airport dad come right out of this twenty-one-year-old."
+        ],
+        "care": [
+          "“Was I any good at it?” made me want June to give her dad a kind answer.",
+          "June switching to “I could wake him up again” made me feel what she stood to lose that morning.",
+          "The washed car and the pancakes got me when I learned how badly the narrator had wanted Mom at the scan.",
+          "“I would’ve said yes” hurt. I wanted these two to have their breakfast together.",
+          "June starting with the hands the second time, then keeping hold of that warm wrist, made me ache for the morning only she remembered."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [
+          "For a moment I took the hand going through the chair to mean the narrator was incorporeal. The broken armrest made me picture the action again."
+        ],
+        "drift": [],
+        "laugh": [
+          "Mom's suggestion for how to get famous that afternoon made me grin.",
+          "“We made the flight” made me laugh along with June."
+        ],
+        "care": [
+          "“Was I any good at it?” made me feel for a twenty-one-year-old suddenly hoping they'd been a good parent.",
+          "I worried for the driver with his arm hooked through the door handle and only one hand to help the woman down.",
+          "June changing “you” to “him” made me want this particular morning with her to last.",
+          "It got to me that Mom understood the freshly washed car as the request for company her kid hadn't managed to make.",
+          "“I would've said yes” hurt as a goodbye to the breakfast June had planned.",
+          "I felt for June when she started again with the hands, and was glad she got to hold on to that warm moment at the end."
+        ],
+        "glad": 9
+      }
+    ],
+    "checker": [
+      {
+        "clash": []
+      },
+      {
+        "clash": []
+      }
+    ]
+  },
+  "s4-022710": {
+    "reader": [
+      {
+        "lost": [
+          "When Pell's foot stopped at the gate, I paused to work out why the narrator could cross without being sentenced."
+        ],
+        "drift": [],
+        "laugh": [
+          "Pell made a note about the difficulty of getting kangaroos off the highway.",
+          "His concern about the missing brake was entirely about his floor.",
+          "Dad's question about everyone's height made me smile when he explained about the buses.",
+          "I grinned when Pell reminded everyone that the empire owned the carpets."
+        ],
+        "care": [
+          "The baby recorded in the margin of the register made me wonder where she ended up.",
+          "I felt for the cook when her hands shook too hard to pocket Pell's spectacles.",
+          "I wanted Pell to find another way out when he said he knew how many turns the wheel took.",
+          "The cook kneeling to return the spectacles just beyond Pell's sight hurt.",
+          "I felt relieved when the woman in green stopped and the boy ran to her."
+        ],
+        "glad": 9
+      },
+      {
+        "lost": [
+          "When the narrator could put their head through the gate that blocked Pell, I stopped to wonder what sentence the narrator was under."
+        ],
+        "drift": [
+          "I wanted to skip ahead a little through the list of supplies arriving by road to find out what happened to the people I'd followed through the gate."
+        ],
+        "laugh": [
+          "Pell making a note after the answer about kangaroos on the highway made me smile.",
+          "I laughed when Pell explained whose landing the missing brake would have helped.",
+          "Dad thinking about headroom on the buses made me smile.",
+          "“The empire owns the carpets” got me picturing a whole crowd getting to work on the floor."
+        ],
+        "care": [
+          "I lingered on the baby whose whole place in the register was a note beside someone else's conviction.",
+          "I felt for the cook when her hands shook too much to pocket the spectacles.",
+          "When Pell said he knew how many turns the wheel took, I wished the narrator could talk him out of staying.",
+          "The cook kneeling to put the glasses within reach hurt, especially when Pell couldn't see her gift.",
+          "I was relieved when the woman in green stopped and the boy could finally leave his handrail behind."
+        ],
+        "glad": 8
+      }
+    ],
+    "checker": [
+      {
+        "clash": [
+          "The gate restricts passage to “people under sentence,” and Pell’s “foot stopped in midair” when he tried to follow the narrator. Yet the narrator can “put my head through the opening” and later says Pell “made me go through,” without receiving a sentence.",
+          "Pell sends the narrator into the desert, where “Dad and the cook were a hundred yards out.” When the cook runs back from the road, the narrator says, “Through the gap I saw the cook run up beside me.” Both are on the desert side, so the shutter opening cannot be between them."
+        ]
+      },
+      {
+        "clash": [
+          "The narrator is on the desert side (“he made me go through”), and the cook runs back from the road on that same side. Yet the narrator says, “Through the gap I saw the cook run up beside me,” which puts the shutter between them."
+        ]
+      }
+    ]
+  }
+}

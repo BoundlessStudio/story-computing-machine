@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "fresh",
+      "order": 1,
+      "slot": 0,
+      "sides": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "request_sha256": "945f12cdb837777f94b5fbd1801de0a4cb20ce56ea901023f2a1e05aab3123c2",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:02:04+00:00",
+  "finished_utc": "2026-11-27T17:02:09+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=same heart=two laugh=one talk=one size=two payoff=two prompt=same\nPAIR p001 two fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "6e9ee5d5-2024-40e5-b665-35cdbe9f2adf",
+  "duration_ms": 2557,
+  "stop_reason": "end_turn"
+}

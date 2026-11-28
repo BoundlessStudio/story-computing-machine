@@ -1,0 +1,67 @@
+{
+  "recipe": {
+    "writer_model": "gpt-6.2-sol",
+    "writer_effort": "high",
+    "reader_provider": "astra",
+    "initial_drafts": 3,
+    "max_drafts": 5,
+    "mode": "current"
+  },
+  "models": {
+    "writer": {
+      "provider": "astra",
+      "model": "gpt-6.2-sol",
+      "argv": [
+        "exec",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "-s",
+        "read-only",
+        "-m",
+        "gpt-6.2-sol",
+        "-c",
+        "model_reasoning_effort=\"high\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--json"
+      ],
+      "cli_version": "codex-cli 0.171.0-alpha.13.2",
+      "identity_evidence": "Pinned CLI model argument. The event stream does not attest the serving model.",
+      "wire_format": "system_prompt + two LF + request text, encoded as UTF-8 on stdin"
+    },
+    "reader": {
+      "provider": "astra",
+      "model": "gpt-6.2-astra",
+      "argv": [
+        "exec",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "-s",
+        "read-only",
+        "-m",
+        "gpt-6.2-astra",
+        "-c",
+        "model_reasoning_effort=\"low\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--json"
+      ],
+      "cli_version": "codex-cli 0.171.0-alpha.13.2",
+      "identity_evidence": "Pinned CLI model argument. The event stream does not attest the serving model.",
+      "wire_format": "system_prompt + two LF + request text, encoded as UTF-8 on stdin"
+    }
+  },
+  "judge_release": "judge/evaluations/ranker-2026-11-27/active-field-release.json",
+  "judge_release_sha256": "728c85420affd1e6ef92fec7efe5b338ab9cb0a298572db4c3dd78310254bf21",
+  "instructions_sha256": {
+    "writer/brief.md": "0bcf3597ba7e7254b563a6179d007a795bc3488172f6167a10f009d8f25fa9d2",
+    "writer/causal-repair.md": "ea365ddd971b1ea775e7f392ac83578c09ee5abaeba58a6d4fcd632d328d5e2f",
+    "writer/payoff.md": "dad44b1f2b608f7b939f6e9e5ce8a338d0c3d392bcb7c5168fb5cace6396fde5",
+    "judge/reader-notes.md": "93120b6d3f6d8fdaa3e8149c970149feb3649cebe001688e2887734a558da230",
+    "judge/check-figures.md": "a797eab868633fbd5d719d56dce3db83ab40468716e7c25e6eb2da5ad5e8ecc8",
+    "judge/repair-lost.md": "22f3201c476cc03549427372f473ab7181237b731d4df1bb3bd83a65d1f7da59"
+  },
+  "protocol_sha256": "fc3631123328fd2a6fc3e039c160a3c3be8b42008b5794e5f2afef542ddd15d4"
+}

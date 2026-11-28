@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Fen says there are “Seven at my house. Four next door.” The ending calls “eleven children” at her house “as advertised,” although the eleven she described were split between two houses.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"On the bus, Dad uses his power to tell the narrator to “take an umbrella,” and the narrator answers “to the window.” Later the narrator says Dad had been “using an ordinary phone” to speak to them “all morning.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efb-9783-7fb1-817c-752fb9c733ca",
+  "duration_ms": 10329,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "942e5a6f4a63e0bc1c9dd671ff583e43fed51f169acf9d2dade5e2956c72cb24",
+  "started_utc": "2026-11-27T21:48:54+00:00",
+  "finished_utc": "2026-11-27T21:49:04+00:00"
+}

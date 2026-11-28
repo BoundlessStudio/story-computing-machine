@@ -1,0 +1,79 @@
+[
+  {
+    "story": "A New Body",
+    "version": "All My Hands",
+    "observation": "overall rejection",
+    "evidence": "stories/a-new-body/prompt.md:7",
+    "context": "630df243:stories/a-new-body/notes.md",
+    "judged_text": "0aa87180090fab3f85e123ee2b4c764ccf0bdd89:stories/a-new-body/story.md",
+    "git_blob": "ee3a78f900a4e9b2909988fc51a0ea6dc5a5971e",
+    "direction": "Did not enjoy the story and wanted a new direction. No reason was given for the overall rejection."
+  },
+  {
+    "story": "A New Body",
+    "version": "Grand Theft Me",
+    "observation": "qualified approval of the heist premise and a choice in the climax",
+    "evidence": ["stories/a-new-body/prompt.md:15", "stories/a-new-body/prompt.md:21", "stories/a-new-body/prompt.md:27"],
+    "later_text": "6892f15f98340f800db4e50576ad40afe014b870:stories/a-new-body/story.md",
+    "direction": "Liked the heist idea if set up carefully, asked whether Ilex could use both bodies, and wanted Fara's reckless, costly choice retained."
+  },
+  {
+    "story": "The Weight of Falling Up",
+    "version": "pre-rune-shoes final",
+    "observation": "overall rejection",
+    "evidence": "stories/the-weight-of-falling-up-rune-shoes/prompt.md:7",
+    "context": "c6417162:stories/the-weight-of-falling-up-rune-shoes/00-prompt.md",
+    "judged_text": null,
+    "direction": "Still disliked this version and requested magic runes drawn on shoes. The exact rejected text could not be identified."
+  },
+  {
+    "story": "The Weight of Falling Up",
+    "version": "later ending with a levitation peer",
+    "observation": "ending approval with a specific reservation",
+    "evidence": "stories/the-weight-of-falling-up-rune-shoes/prompt.md:11",
+    "context": "c6417162:stories/the-weight-of-falling-up-rune-shoes/04-review.md",
+    "related_draft": "c6417162:stories/the-weight-of-falling-up-rune-shoes/03-draft.md",
+    "judged_text": null,
+    "direction": "Liked the later ending. The levitation peer made the protagonist's idea feel too similar. The surviving draft has this feature, but the record does not establish that it is the reviewed final."
+  },
+  {
+    "story": "The Weight of Falling Up",
+    "version": "wind-rune revision",
+    "observation": "requested change",
+    "evidence": "stories/the-weight-of-falling-up-rune-shoes/prompt.md:15",
+    "later_text": "c6417162:stories/the-weight-of-falling-up-rune-shoes/05-story.md",
+    "direction": "Asked for wind propulsion with a rocket-boot feel. The surviving final implements that later request."
+  },
+  {
+    "story": "What the Town Owed Her",
+    "observation": "restoration request and overall rejection of a later final",
+    "evidence": ["stories/what-the-town-owed-her/prompt.md:5", "stories/what-the-town-owed-her/prompt.md:9"],
+    "original": "32bfb101e232caf29bd79bbd8e0d1f7bc385a23d:stories/what-the-town-owed-her/story.md",
+    "judged_text": "d025441fc61257e4aff085128d81e8fbfb1b7427:stories/what-the-town-owed-her/story.md",
+    "direction": "Asked to restore the original and repair its dialogue. Described the later final as confusing and hard to follow."
+  },
+  {
+    "story": "The Last Thing Heaven Saw",
+    "observation": "rejection of diminished stakes and prompt fidelity",
+    "evidence": ["stories/the-last-thing-heaven-saw/prompt.md:7", "stories/the-last-thing-heaven-saw/prompt.md:19"],
+    "direction": "Wanted the woman's terrifying presence and authority over gods and emperors at the center."
+  },
+  {
+    "story": "The House Beneath the Horns",
+    "observation": "rejection of direction",
+    "evidence": "stories/the-house-beneath-the-horns/prompt.md:5",
+    "direction": "Read the story, disliked its direction and requested another attempt."
+  },
+  {
+    "story": "Gallery of Hours",
+    "observation": "rejection and role clarification",
+    "evidence": ["stories/gallery-of-hours/prompt.md:7", "stories/gallery-of-hours/prompt.md:13"],
+    "direction": "Wanted the technician to remain outside the display system and requested a rewrite."
+  },
+  {
+    "story": "Daughter of the Sun",
+    "observation": "craft feedback across three stories",
+    "evidence": "stories/daughter-of-the-sun/prompt.md:7",
+    "direction": "Found the prose acceptable and the dialogue hard to make sense of. No ordering of the three stories was stated."
+  }
+]
