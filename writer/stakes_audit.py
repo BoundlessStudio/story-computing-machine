@@ -15,6 +15,7 @@ from zipfile import ZipFile
 
 from compare import archived
 from engine import HERE, OPENING, WRITER_SYSTEM, digest, dump, read
+from evidence_inventory import all_evidence, check_inventory
 from stakes_trial import ARMS, ART, MODE, REPAIR, WORK, frozen, prompts
 from writer_judge import draft_text, file_digest
 
@@ -308,8 +309,14 @@ def audit():
         raise ValueError(
             "Individual story ratings do not cover both orders of every distinct pair"
         )
+    verification = ART / "verification.json"
+    # Preserve the provenance of the original count when reproducing its results.
+    audit_hash = (
+        read(verification)["audit_implementation_sha256"]
+        if verification.exists() else file_digest(HERE / "stakes_audit.py")
+    )
     verified = {
-        "audit_implementation_sha256": file_digest(HERE / "stakes_audit.py"),
+        "audit_implementation_sha256": audit_hash,
         "prompts": len(rows),
         "readers": totals,
         "production": production,
@@ -330,7 +337,7 @@ def audit():
         "final_individual_story_ratings": field_marks,
         "ballots_sha256": file_digest(directory / "ballots.tsv"),
     }
-    dump(ART / "verification.json", verified)
+    dump(verification, verified)
     plain, judge = (totals[r] for r in READERS)
     adopt = (
         plain["one_sided_p"] < spec["plain_positive_p_below"]
@@ -363,23 +370,8 @@ def audit():
 
 
 def inventory(verify):
-    path = ART / "EVIDENCE.sha256"
-    files = sorted(
-        p
-        for p in ART.rglob("*")
-        if p.is_file()
-        and p != path
-        and not any(s.startswith(".pending-") for s in p.parts)
-    )
-    text = "".join(
-        f"{file_digest(p)}  {p.relative_to(ART).as_posix()}\n" for p in files
-    )
-    if verify:
-        if path.read_text(encoding="utf-8") != text:
-            raise ValueError("Evidence inventory differs")
-    else:
-        save_once(path, text.encode("utf-8"))
-    print(f"{len(files)} evidence files {'verified' if verify else 'sealed'}")
+    n = check_inventory(ART / "EVIDENCE.sha256", all_evidence(ART), verify)
+    print(f"{n} evidence files {'verified' if verify else 'sealed'}")
 
 
 if __name__ == "__main__":

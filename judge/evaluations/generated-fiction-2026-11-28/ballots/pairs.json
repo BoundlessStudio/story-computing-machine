@@ -1,0 +1,6190 @@
+{
+  "0fa5c3d8-f4bc-45a5-84ed-afdd68fe2f7d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "b6675602-7ccb-48b6-aa31-49c7b15162ec": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": null,
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": null,
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "b5a46ed0-9e74-4b9f-b503-dc72f969adba": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c002",
+        "talk": null,
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "e4f79eaf-2bcf-4069-9068-c0e8b58e3fc6": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "66bf1d03-e995-4d2d-8ce5-d8e4446a1bd7": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "e49a1f2f-171e-4a56-901e-90fd4907d043": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "99273683-aa98-4ea9-a689-9efde0053afd": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "39364a43-1ea8-4a0a-bf49-c6c498c885b2": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": null
+      }
+    }
+  },
+  "6cc9cde4-3d70-4c09-b108-21190a01b5e4": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "a027b7db-72c7-4c88-819b-5bee8c5f5774": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": null,
+        "prompt": null
+      }
+    }
+  },
+  "4f76d80c-4161-4c1c-891e-2e1e907276c5": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": null
+      }
+    }
+  },
+  "5d5391ef-e6bc-4f60-9e6a-5c3f4a25b76a": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "1089f2d2-08d2-429f-bbab-8a225502a048": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "05ed9a29-bf7b-4e2e-a058-121b751e3045": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "f0e47c5a-730c-42f8-9d6d-7bbe6df973cb": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": null,
+        "size": null,
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "ee7d62bf-263a-4db9-946f-82b45dda1ed3": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "3e7e3753-8413-4225-86d8-23abb10767c2": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "49252717-77ef-4973-821b-67b9d034b22d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": null
+      }
+    }
+  },
+  "e6255f3b-6ff3-48f4-bf3b-87b582c121f3": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": null
+      }
+    }
+  },
+  "fc5e60b0-1622-47ab-9637-aa53a2223e65": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "ed9349d8-de78-4fe7-ad5c-5b490b0058a9": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "a45dbfa6-6032-4fe7-9b7c-e16931fcd673": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "bbba3104-87c3-4772-9bb3-824219d38625": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "2bb46455-29c9-4fff-9273-4b6a92f60eb1": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": null,
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "f35e54ca-0159-4679-9fbd-9f49bca74101": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": null,
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": null,
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "c70fbb97-36f2-4891-aebe-7fed0119722a": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "819a5a97-dab4-45bb-bc61-bf6ae601178b": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "f06820b0-edcf-40bd-91b7-684d8a7937ac": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "57c73dae-b9f5-4e35-81fe-3735714331b7": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c002",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "24220295-fdd8-4723-a976-029b5e36c981": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": null,
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": null,
+        "prompt": "c002"
+      }
+    }
+  },
+  "15bf882f-a891-4254-8616-2a4672110b81": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "dc1fa90c-a4c2-4535-a427-0be293c1e4a8": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "09b7829f-d680-412f-ac5c-183851189e8f": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": null
+      }
+    }
+  },
+  "dd6a9150-0c45-40fb-b770-c34d0c7b5fea": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "91897213-53b4-473f-abeb-ffdf19df33e5": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": null,
+            "laugh": null,
+            "talk": null,
+            "size": null,
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": null,
+            "laugh": null,
+            "talk": null,
+            "size": null,
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "dd3a29d3-54ae-4c90-bb23-5b5999be3279": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "c2e9d240-ac3e-42b0-9760-fac9d1d26ce4": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": null,
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "a88eb6f9-2989-4eca-a230-cee01c7d57e1": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "63b65b2e-31fb-488f-a0a5-b72acbf4f373": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "a08c86fc-8e4d-48c7-a99b-66c81e3f5dcf": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "73edc3c2-4601-4d93-b0a0-8c24075a3de7": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "a4c52e99-5d76-420c-8bb5-134a18649af8": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c001",
+        "talk": null,
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "d5430aef-431b-46bc-9a47-720237666616": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "f7b7fb44-2b3e-43c8-81e2-1c852e66d853": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "9ec5660b-6174-4ba7-8b5e-538d9c65bab6": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "f149f614-dc09-4b15-92df-9b256c386b2d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "9dc2f24b-0cc6-4d5d-a4dc-9cb3eb0882a6": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "e4165564-ba49-4c58-b582-a2730116cc1e": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "b2a1353d-3ac3-46c5-bf85-3aadb71ffb03": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": null,
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": null,
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "c5c0e0e1-3db0-4a0c-b362-1c84f9da4fb8": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": null,
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "a2449c4a-701a-4e65-9b1b-d99237b04060": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "a73ae010-2001-4571-9c99-00189a957987": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "04cf0785-9fb4-4f10-97b2-f2ce6a4b51e4": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "1383ebf7-56f8-4273-9f52-0fbb7752c71f": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "c7289cda-a62e-441b-be10-a8ebae9f9cc9": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "3004099f-229d-45b7-9dc4-efee69713a95": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": null,
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": null
+      }
+    }
+  },
+  "acef8dc7-d8e8-4d1c-ae17-8ba3281ad7a1": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": null,
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "62ef601f-89f0-4a0d-9fe4-53772cc2afc6": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": null,
+        "prompt": "c002"
+      }
+    }
+  },
+  "9658d31c-f345-4e65-8b08-27c639daf5e3": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "0b7e8c83-fff5-446e-be12-af1f1fa69627": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "7f057e89-e5e8-498e-875c-bebeec5857fa": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "aab4c450-7b4a-45c6-80bb-0068b2298a1e": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": null,
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "88dba987-1c43-4671-829c-7b0cfdd513c4": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": null,
+        "laugh": "c001",
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "6b5f38d1-0271-417c-a037-2eb50d4db6ae": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "84a90141-c508-4d22-b7e9-8f23ba1e2c46": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "4480bfb4-952c-4761-8208-d513b32d442a": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": null,
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": null,
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": null,
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "f13ede2c-82df-4b9e-968a-a20138a82c40": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c001"
+      }
+    }
+  },
+  "e1900db4-3de8-48b3-baa1-756ef8c4f839": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "d2e749f5-81be-4895-b7e9-6e44f19ce7b7": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": null,
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "dd38e29e-72b2-4851-a3ea-2b3ace0d992b": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "83bf7581-04c6-47d7-899c-9a5e5a562583": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": null,
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "3e00920e-961e-4351-a875-2d7d7987e0e1": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": null
+      }
+    }
+  },
+  "733802fa-675b-4dec-9328-db1fe45b783d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "4eb88908-f76a-4cee-a57c-559755f05f5a": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": null,
+        "heart": "c002",
+        "laugh": null,
+        "talk": null,
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "d0255fdd-4cf1-4fc0-92bd-b04fe13b2258": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "27950f89-f48b-4d7d-b396-db65032103ac": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "e086361c-65f2-49d9-bb02-97e5e52e00ce": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "699ad2cb-9b29-4bc1-b34c-bcf700eb0adc": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": null,
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "a9a9b542-8dda-4227-bfcb-2ac5907e26e8": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "0e9cee31-a053-4e5a-a00b-fe44d4c68834": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "2784b1a2-d473-4d85-8ff2-b0dcb7dbe72b": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c001",
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c001",
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "01b09359-44f5-4c96-a5bf-278901032a95": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "5261fac7-78bd-4dd1-9174-326af6324c3d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "a6bb95ab-4edd-4e1a-9eeb-4594596c9485": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": null,
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "1729b854-fcfb-4d14-bb10-e63234418eff": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "149dc526-a816-4564-89c0-186bf38e0011": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "agreed": null,
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "toss",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c002",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c002",
+        "payoff": null,
+        "prompt": "c001"
+      }
+    }
+  },
+  "5b07c68a-f3fa-4b35-9797-afa9db96d6b2": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c002"
+      }
+    }
+  },
+  "96211bbe-0535-4b7a-b941-845fef762c43": {
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "agreed": "c001",
+      "qualified": "c001",
+      "orders": [
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        },
+        {
+          "candidate": "c001",
+          "eligible": true,
+          "confidence": "sure",
+          "traits": {
+            "follow": "c001",
+            "heart": "c001",
+            "laugh": null,
+            "talk": "c001",
+            "size": "c001",
+            "payoff": "c001",
+            "prompt": "c001"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c001",
+        "laugh": null,
+        "talk": "c001",
+        "size": "c001",
+        "payoff": "c001",
+        "prompt": "c001"
+      }
+    }
+  },
+  "f2909933-2e08-45f4-bbce-22d48edf1f2d": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c001",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": "c001",
+        "laugh": "c001",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "971efd6b-9036-4d1a-9a61-814158478a09": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c001",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c002",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c001",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c002",
+        "heart": null,
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c001",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  },
+  "9b2b1a86-e000-4022-8047-4857b047dc95": {
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": "c002",
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        },
+        {
+          "candidate": "c002",
+          "eligible": true,
+          "confidence": "fairly",
+          "traits": {}
+        }
+      ],
+      "traits": {}
+    },
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "agreed": "c002",
+      "qualified": null,
+      "orders": [
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        },
+        {
+          "candidate": "c002",
+          "eligible": false,
+          "confidence": "fairly",
+          "traits": {
+            "follow": "c001",
+            "heart": "c002",
+            "laugh": "c002",
+            "talk": "c002",
+            "size": "c002",
+            "payoff": "c002",
+            "prompt": "c002"
+          }
+        }
+      ],
+      "traits": {
+        "follow": "c001",
+        "heart": "c002",
+        "laugh": "c002",
+        "talk": "c002",
+        "size": "c002",
+        "payoff": "c002",
+        "prompt": "c002"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\n    \"clash\": [\n      \"The opening says the evidence was “six words long” before counting the second sentence, but “The bridge is out” has four words.\",\n      \"The narrator says “Nine words, if you counted the second sentence” and later repeats “the nine words we’d all heard.” “The bridge is out” and “I have it here” total eight words.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22449-9017-7633-95c3-92daef4da131",
+  "duration_ms": 6917,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "e5d113e20d142abddc0d9172cd3ce2e80063cfb91ea273372a145e41e50a4765",
+  "started_utc": "2026-11-28T22:32:10+00:00",
+  "finished_utc": "2026-11-28T22:32:17+00:00"
+}

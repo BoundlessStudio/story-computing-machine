@@ -6,14 +6,18 @@ The Writer asks for consequences that grow out of the prompt and the characters�
 py -3.13 -X utf8 writer/write.py --prompt path/to/prompt.md --out tmp/my-story
 ```
 
-The command writes `story.md` plus the selection ballots and reader observations. Re-running with the same prompt and output path resumes from the saved requests. It uses the model and effort in the tested recipe and a signed-in Codex CLI.
+The command writes `story.md` plus the selection ballots and reader observations. Re-running with the same prompt and output path resumes from the saved requests. It uses Python 3.11 or later, the model and effort in the tested recipe, and a signed-in Codex CLI.
+
+The plain reader decides between drafts. A second paired reading records the seven questions for analysis. On 96 matched prompts, the full Writer beat one plain draft 72–8 with the plain reader and 81–6 with the seven-question reader. [Plain-reader command](../judge/README.md#comparing-writer-drafts) · [Single-draft benchmark and ballots](evaluations/baseline-2026-11-28/REPORT.md)
+
+The single-draft benchmark archives its acquisition code. Offline replay checks the prose, ballots and decisions exactly. Confidence bounds can differ by up to 10⁻¹² across numerical libraries. [Acquisition source](evaluations/baseline-2026-11-28/acquisition-baseline_trial.py)
 
 ## Verify the Writer tuning test
 
 The [evaluation](evaluations/writer-2026-11-27/REPORT.md) shows the paired outcomes of each change, read by the Judge and the plain reader. The [protocol](evaluations/writer-2026-11-27/PROTOCOL.md) records the choice of prompts, comparison rules and confirmation criterion. Each cohort's `stories.zip` contains the exact generated drafts by mode and prompt ID. Its comparison folders contain the blind story key, raw ballots in both orders, and `tuning.json` with one row per prompt.
 
 ```powershell
-py -3.13 -X utf8 writer/study.py verify
+py -3.13 -X utf8 judge/evidence_inventory.py writer/evaluations/writer-2026-11-27/EVIDENCE.sha256
 py -3.13 -X utf8 writer/study.py replay --split development
 ```
 

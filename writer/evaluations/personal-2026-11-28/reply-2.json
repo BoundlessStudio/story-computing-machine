@@ -1,0 +1,7 @@
+{
+  "response_verbatim": "Pair 1 i like A better Pair 2 i like A better Pair 3 i like B better (but they both good)",
+  "response_sha256": "d5ab68b7023f07b427e4c171f61920b4fbff69227bf97c95c7895287a948ab52",
+  "predictions_sha256": "494fb35c97a10a3c63d3197862b76987b1b806efd4349bed777a5ce8fe1dee1a",
+  "clarifies_reply_sha256": "3cc9efc5b64e784ba1c5b2bf77ba396092f2066c0330e2753f88869979ac64c2",
+  "recorded_utc": "2026-11-29T04:52:07+00:00"
+}

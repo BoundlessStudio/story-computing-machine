@@ -8,8 +8,8 @@ from pathlib import Path
 from brief_writer import MODE as PREMISE_STAKES
 from brief_writer import REPAIR, write_with_brief, writing_brief
 from engine import HERE, ROOT, digest, dump, model_settings, read
+from evidence_inventory import evidence_digest as file_digest
 from flow import MODES, write_versions
-from writer_judge import file_digest
 
 
 def legacy_recipe(evidence, release):

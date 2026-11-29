@@ -9,6 +9,7 @@ from statistics import mean
 import numpy as np
 
 import top1
+from evidence_inventory import check_inventory
 from field_reader import replay_evidence
 from rank_data import ART, HERE, WORK
 from rank_model import local_scores, local_vectors, vectors
@@ -251,7 +252,7 @@ def score_split(split, source=False):
 
 def checksum(verify=False):
     path = ART / "EVIDENCE.sha256"
-    files = sorted(
+    files = (
         f
         for f in ART.rglob("*")
         if f.is_file()
@@ -260,13 +261,8 @@ def checksum(verify=False):
         and f.name != "REPORT.md"
         and not ("personal" in f.parts and f.name.startswith("human-"))
     )
-    value = "".join(f"{file_digest(f)}  {f.relative_to(ART).as_posix()}\n" for f in files)
-    if path.exists() or verify:
-        if path.read_text(encoding="utf-8") != value:
-            raise ValueError("The evidence inventory or its checksums differ")
-    else:
-        path.write_text(value, encoding="utf-8", newline="\n")
-    print("Verified files" if verify else "Sealed files", len(files))
+    count = check_inventory(path, files, verify)
+    print("Verified files" if verify else "Sealed files", count)
 
 
 def opus_partial():

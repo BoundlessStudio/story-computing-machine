@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"Pip’s father looks “over the top of Pip’s head, at the height where he expected to find him.” That puts his gaze above Pip’s head, but “Then he looked up” has him raising his gaze to find Pip.\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22459-68f1-7602-9ee9-f18246ab1a3b",
+  "duration_ms": 8916,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "a682dc773702b8930a47a14030d6ca76ccd68c4bf190432571ab651b4f1b4063",
+  "started_utc": "2026-11-28T22:49:28+00:00",
+  "finished_utc": "2026-11-28T22:49:37+00:00"
+}

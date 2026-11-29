@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"“A suit sends a radio pulse whenever its pressure drops,” but the receiver reports only “those same three” signals, all matched to “three frightened, responsive children.” Pell is still missing, and her suit is also losing air, with “the white cloud appearing each time the damaged shoulder came round into sunlight.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22449-9151-7613-971e-776837f35588",
+  "duration_ms": 8056,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "27b35ad0432c41fbd31028d2e468ae6f842ba86a5af9f13a939ee1dbe39c9844",
+  "started_utc": "2026-11-28T22:32:10+00:00",
+  "finished_utc": "2026-11-28T22:32:18+00:00"
+}

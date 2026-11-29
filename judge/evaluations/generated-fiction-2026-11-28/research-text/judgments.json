@@ -1,0 +1,1549 @@
+{
+  "0fa5c3d8-f4bc-45a5-84ed-afdd68fe2f7d": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.577528715133667,
+      "c002": 1.0523022413253784
+    },
+    "reddit_probabilities": {
+      "c001": 0.4273750308141164,
+      "c002": 0.5726249691858837
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "b6675602-7ccb-48b6-aa31-49c7b15162ec": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8986141085624695,
+      "c002": 1.181429386138916
+    },
+    "reddit_probabilities": {
+      "c001": 0.45654022162931135,
+      "c002": 0.5434597783706887
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "b5a46ed0-9e74-4b9f-b503-dc72f969adba": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.7137866020202637,
+      "c002": 0.930528998374939
+    },
+    "reddit_probabilities": {
+      "c001": 0.46665882791322816,
+      "c002": 0.5333411720867718
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e4f79eaf-2bcf-4069-9068-c0e8b58e3fc6": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.9313420057296753,
+      "c002": 1.4113584756851196
+    },
+    "reddit_probabilities": {
+      "c001": 0.4265845446253357,
+      "c002": 0.5734154553746643
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "66bf1d03-e995-4d2d-8ce5-d8e4446a1bd7": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.7745597958564758,
+      "c002": 0.8279041051864624
+    },
+    "reddit_probabilities": {
+      "c001": 0.49178266619715966,
+      "c002": 0.5082173338028403
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e49a1f2f-171e-4a56-901e-90fd4907d043": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 2.2686238288879395,
+      "c002": 1.3541113138198853
+    },
+    "reddit_probabilities": {
+      "c001": 0.6372732817547486,
+      "c002": 0.3627267182452513
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "99273683-aa98-4ea9-a689-9efde0053afd": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.4606834650039673,
+      "c002": 0.047072142362594604
+    },
+    "reddit_probabilities": {
+      "c001": 0.5633770649230345,
+      "c002": 0.4366229350769656
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "39364a43-1ea8-4a0a-bf49-c6c498c885b2": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.5004608631134033,
+      "c002": 2.133601188659668
+    },
+    "reddit_probabilities": {
+      "c001": 0.40367896580411355,
+      "c002": 0.5963210341958864
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "6cc9cde4-3d70-4c09-b108-21190a01b5e4": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.9743346571922302,
+      "c002": 1.0585126876831055
+    },
+    "reddit_probabilities": {
+      "c001": 0.487034677308831,
+      "c002": 0.512965322691169
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a027b7db-72c7-4c88-819b-5bee8c5f5774": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.3026225566864014,
+      "c002": 1.1727813482284546
+    },
+    "reddit_probabilities": {
+      "c001": 0.5199923055570131,
+      "c002": 0.48000769444298685
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "4f76d80c-4161-4c1c-891e-2e1e907276c5": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.40300384163856506,
+      "c002": 0.9501377940177917
+    },
+    "reddit_probabilities": {
+      "c001": 0.4164995964735526,
+      "c002": 0.5835004035264474
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "5d5391ef-e6bc-4f60-9e6a-5c3f4a25b76a": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.412253737449646,
+      "c002": 1.0435149669647217
+    },
+    "reddit_probabilities": {
+      "c001": 0.5565636874351756,
+      "c002": 0.4434363125648243
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "1089f2d2-08d2-429f-bbab-8a225502a048": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.3035043478012085,
+      "c002": 0.8431767225265503
+    },
+    "reddit_probabilities": {
+      "c001": 0.4176174743129028,
+      "c002": 0.5823825256870973
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "05ed9a29-bf7b-4e2e-a058-121b751e3045": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.2246253490447998,
+      "c002": 0.9994492530822754
+    },
+    "reddit_probabilities": {
+      "c001": 0.5346344397848325,
+      "c002": 0.46536556021516745
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f0e47c5a-730c-42f8-9d6d-7bbe6df973cb": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.4252389669418335,
+      "c002": 1.175827145576477
+    },
+    "reddit_probabilities": {
+      "c001": 0.5383482223412133,
+      "c002": 0.4616517776587866
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "ee7d62bf-263a-4db9-946f-82b45dda1ed3": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.3178611993789673,
+      "c002": 0.902564525604248
+    },
+    "reddit_probabilities": {
+      "c001": 0.4108842891735899,
+      "c002": 0.5891157108264101
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "3e7e3753-8413-4225-86d8-23abb10767c2": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.2315492630004883,
+      "c002": 1.7691329717636108
+    },
+    "reddit_probabilities": {
+      "c001": 0.4179305460833523,
+      "c002": 0.5820694539166477
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "49252717-77ef-4973-821b-67b9d034b22d": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.6881835460662842,
+      "c002": 0.4851903021335602
+    },
+    "reddit_probabilities": {
+      "c001": 0.5312318516816068,
+      "c002": 0.4687681483183932
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e6255f3b-6ff3-48f4-bf3b-87b582c121f3": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6633845567703247,
+      "c002": 0.5838478803634644
+    },
+    "reddit_probabilities": {
+      "c001": 0.6604368328961537,
+      "c002": 0.3395631671038463
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "fc5e60b0-1622-47ab-9637-aa53a2223e65": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.7128239870071411,
+      "c002": 1.0927882194519043
+    },
+    "reddit_probabilities": {
+      "c001": 0.4417297561621299,
+      "c002": 0.55827024383787
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "ed9349d8-de78-4fe7-ad5c-5b490b0058a9": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.40954890847206116,
+      "c002": 1.009748101234436
+    },
+    "reddit_probabilities": {
+      "c001": 0.4085748569182193,
+      "c002": 0.5914251430817806
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a45dbfa6-6032-4fe7-9b7c-e16931fcd673": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.2530494928359985,
+      "c002": 0.6799674034118652
+    },
+    "reddit_probabilities": {
+      "c001": 0.5873811488848398,
+      "c002": 0.4126188511151601
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "bbba3104-87c3-4772-9bb3-824219d38625": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.626309871673584,
+      "c002": 0.9780406355857849
+    },
+    "reddit_probabilities": {
+      "c001": 0.446024495856209,
+      "c002": 0.553975504143791
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "2bb46455-29c9-4fff-9273-4b6a92f60eb1": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8526092767715454,
+      "c002": 1.0401711463928223
+    },
+    "reddit_probabilities": {
+      "c001": 0.4711368723378591,
+      "c002": 0.5288631276621408
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f35e54ca-0159-4679-9fbd-9f49bca74101": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.2573040723800659,
+      "c002": 0.44273728132247925
+    },
+    "reddit_probabilities": {
+      "c001": 0.4714637273368549,
+      "c002": 0.5285362726631451
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "c70fbb97-36f2-4891-aebe-7fed0119722a": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0634732246398926,
+      "c002": 1.2670526504516602
+    },
+    "reddit_probabilities": {
+      "c001": 0.46867819615451767,
+      "c002": 0.5313218038454823
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "819a5a97-dab4-45bb-bc61-bf6ae601178b": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.287959337234497,
+      "c002": 0.7857642769813538
+    },
+    "reddit_probabilities": {
+      "c001": 0.5767551601961179,
+      "c002": 0.42324483980388206
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f06820b0-edcf-40bd-91b7-684d8a7937ac": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6343040466308594,
+      "c002": 1.3643825054168701
+    },
+    "reddit_probabilities": {
+      "c001": 0.5414877422103495,
+      "c002": 0.45851225778965055
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "57c73dae-b9f5-4e35-81fe-3735714331b7": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.420395851135254,
+      "c002": 2.0198440551757812
+    },
+    "reddit_probabilities": {
+      "c001": 0.40868668867121916,
+      "c002": 0.5913133113287807
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "24220295-fdd8-4723-a976-029b5e36c981": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 2.303382158279419,
+      "c002": 1.6202642917633057
+    },
+    "reddit_probabilities": {
+      "c001": 0.6037121912409807,
+      "c002": 0.3962878087590192
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "15bf882f-a891-4254-8616-2a4672110b81": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.7648922204971313,
+      "c002": 1.6657352447509766
+    },
+    "reddit_probabilities": {
+      "c001": 0.36467611136854067,
+      "c002": 0.6353238886314593
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "dc1fa90c-a4c2-4535-a427-0be293c1e4a8": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.07786352187395096,
+      "c002": -0.04277206212282181
+    },
+    "reddit_probabilities": {
+      "c001": 0.5185762235913587,
+      "c002": 0.48142377640864137
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "09b7829f-d680-412f-ac5c-183851189e8f": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.23819127678871155,
+      "c002": 1.2323907613754272
+    },
+    "reddit_probabilities": {
+      "c001": 0.3514539616504805,
+      "c002": 0.6485460383495195
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "dd6a9150-0c45-40fb-b770-c34d0c7b5fea": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6423072814941406,
+      "c002": 0.7394588589668274
+    },
+    "reddit_probabilities": {
+      "c001": 0.635610156358567,
+      "c002": 0.36438984364143295
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "91897213-53b4-473f-abeb-ffdf19df33e5": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0236334800720215,
+      "c002": 1.2140926122665405
+    },
+    "reddit_probabilities": {
+      "c001": 0.47069203864494263,
+      "c002": 0.5293079613550574
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "dd3a29d3-54ae-4c90-bb23-5b5999be3279": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.1079871654510498,
+      "c002": 1.348825454711914
+    },
+    "reddit_probabilities": {
+      "c001": 0.46296508536120085,
+      "c002": 0.5370349146387993
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "c2e9d240-ac3e-42b0-9760-fac9d1d26ce4": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.6000982522964478,
+      "c002": 1.091091513633728
+    },
+    "reddit_probabilities": {
+      "c001": 0.42493077664340023,
+      "c002": 0.5750692233565998
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a88eb6f9-2989-4eca-a230-cee01c7d57e1": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": -0.03996768966317177,
+      "c002": 0.4900735914707184
+    },
+    "reddit_probabilities": {
+      "c001": 0.4190616354358896,
+      "c002": 0.5809383645641104
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "63b65b2e-31fb-488f-a0a5-b72acbf4f373": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.2123955488204956,
+      "c002": 1.059941053390503
+    },
+    "reddit_probabilities": {
+      "c001": 0.5234694500651648,
+      "c002": 0.47653054993483535
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a08c86fc-8e4d-48c7-a99b-66c81e3f5dcf": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.761232852935791,
+      "c002": 1.4299323558807373
+    },
+    "reddit_probabilities": {
+      "c001": 0.5508626790414539,
+      "c002": 0.4491373209585461
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "73edc3c2-4601-4d93-b0a0-8c24075a3de7": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.0477626323699951,
+      "c002": 0.80361008644104
+    },
+    "reddit_probabilities": {
+      "c001": 0.5375426598437637,
+      "c002": 0.46245734015623624
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a4c52e99-5d76-420c-8bb5-134a18649af8": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": -0.050593964755535126,
+      "c002": -0.008660271763801575
+    },
+    "reddit_probabilities": {
+      "c001": 0.49354017305433706,
+      "c002": 0.5064598269456629
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "d5430aef-431b-46bc-9a47-720237666616": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8983843922615051,
+      "c002": 1.2225286960601807
+    },
+    "reddit_probabilities": {
+      "c001": 0.4502286185622843,
+      "c002": 0.5497713814377158
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f7b7fb44-2b3e-43c8-81e2-1c852e66d853": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6819915771484375,
+      "c002": 0.5034894347190857
+    },
+    "reddit_probabilities": {
+      "c001": 0.6739767367919051,
+      "c002": 0.32602326320809494
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "9ec5660b-6174-4ba7-8b5e-538d9c65bab6": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.187633752822876,
+      "c002": 0.6257646679878235
+    },
+    "reddit_probabilities": {
+      "c001": 0.5857054593037887,
+      "c002": 0.4142945406962112
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f149f614-dc09-4b15-92df-9b256c386b2d": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6269036531448364,
+      "c002": 1.3668577671051025
+    },
+    "reddit_probabilities": {
+      "c001": 0.5399764245718459,
+      "c002": 0.46002357542815403
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "9dc2f24b-0cc6-4d5d-a4dc-9cb3eb0882a6": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6106027364730835,
+      "c002": 0.6258810758590698
+    },
+    "reddit_probabilities": {
+      "c001": 0.6472136355496296,
+      "c002": 0.3527863644503703
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e4165564-ba49-4c58-b582-a2730116cc1e": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.139142632484436,
+      "c002": 1.9689674377441406
+    },
+    "reddit_probabilities": {
+      "c001": 0.37487432558068373,
+      "c002": 0.6251256744193162
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "b2a1353d-3ac3-46c5-bf85-3aadb71ffb03": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0632551908493042,
+      "c002": 1.2261722087860107
+    },
+    "reddit_probabilities": {
+      "c001": 0.47492252340592733,
+      "c002": 0.5250774765940727
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "c5c0e0e1-3db0-4a0c-b362-1c84f9da4fb8": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8087234497070312,
+      "c002": 0.9810271859169006
+    },
+    "reddit_probabilities": {
+      "c001": 0.4734802829785594,
+      "c002": 0.5265197170214406
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a2449c4a-701a-4e65-9b1b-d99237b04060": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 55.99195861816406,
+      "c002": 0.3404625654220581
+    },
+    "reddit_probabilities": {
+      "c001": 0.9999999999999987,
+      "c002": 1.2772721680668665e-15
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a73ae010-2001-4571-9c99-00189a957987": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.9161593914031982,
+      "c002": 0.8599926233291626
+    },
+    "reddit_probabilities": {
+      "c001": 0.5086520300651503,
+      "c002": 0.4913479699348497
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "04cf0785-9fb4-4f10-97b2-f2ce6a4b51e4": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": -0.08677046000957489,
+      "c002": 0.1997520625591278
+    },
+    "reddit_probabilities": {
+      "c001": 0.455973465319678,
+      "c002": 0.544026534680322
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "1383ebf7-56f8-4273-9f52-0fbb7752c71f": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6312052011489868,
+      "c002": 0.9667409658432007
+    },
+    "reddit_probabilities": {
+      "c001": 0.6009588550456499,
+      "c002": 0.39904114495435017
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "c7289cda-a62e-441b-be10-a8ebae9f9cc9": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.83407723903656,
+      "c002": 1.292728066444397
+    },
+    "reddit_probabilities": {
+      "c001": 0.58263381419853,
+      "c002": 0.41736618580146995
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "3004099f-229d-45b7-9dc4-efee69713a95": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.7362557053565979,
+      "c002": 1.1403803825378418
+    },
+    "reddit_probabilities": {
+      "c001": 0.43806146866028634,
+      "c002": 0.5619385313397137
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "acef8dc7-d8e8-4d1c-ae17-8ba3281ad7a1": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 56.92630386352539,
+      "c002": 54.80144500732422
+    },
+    "reddit_probabilities": {
+      "c001": 0.7874125753501499,
+      "c002": 0.21258742464985012
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "62ef601f-89f0-4a0d-9fe4-53772cc2afc6": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.2660189867019653,
+      "c002": 1.2073696851730347
+    },
+    "reddit_probabilities": {
+      "c001": 0.5090343625103184,
+      "c002": 0.49096563748968153
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "9658d31c-f345-4e65-8b08-27c639daf5e3": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.3935861587524414,
+      "c002": 1.1215499639511108
+    },
+    "reddit_probabilities": {
+      "c001": 0.5418112592820672,
+      "c002": 0.4581887407179328
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "0b7e8c83-fff5-446e-be12-af1f1fa69627": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.1332075595855713,
+      "c002": 2.13077712059021
+    },
+    "reddit_probabilities": {
+      "c001": 0.3509807484830895,
+      "c002": 0.6490192515169105
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "7f057e89-e5e8-498e-875c-bebeec5857fa": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.46818840503692627,
+      "c002": 0.03034903295338154
+    },
+    "reddit_probabilities": {
+      "c001": 0.5670460613133231,
+      "c002": 0.4329539386866769
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "aab4c450-7b4a-45c6-80bb-0068b2298a1e": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6475965976715088,
+      "c002": 1.6013069152832031
+    },
+    "reddit_probabilities": {
+      "c001": 0.5071307743283842,
+      "c002": 0.4928692256716158
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "88dba987-1c43-4671-829c-7b0cfdd513c4": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.9195637106895447,
+      "c002": 1.4655522108078003
+    },
+    "reddit_probabilities": {
+      "c001": 0.416671150236551,
+      "c002": 0.583328849763449
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "6b5f38d1-0271-417c-a037-2eb50d4db6ae": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.8930402994155884,
+      "c002": 0.7606232762336731
+    },
+    "reddit_probabilities": {
+      "c001": 0.5203884812209448,
+      "c002": 0.4796115187790552
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "84a90141-c508-4d22-b7e9-8f23ba1e2c46": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6409450769424438,
+      "c002": 1.105973482131958
+    },
+    "reddit_probabilities": {
+      "c001": 0.5816778290559155,
+      "c002": 0.41832217094408447
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "4480bfb4-952c-4761-8208-d513b32d442a": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.24453136324882507,
+      "c002": -0.13610383868217468
+    },
+    "reddit_probabilities": {
+      "c001": 0.5583722051382627,
+      "c002": 0.4416277948617373
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f13ede2c-82df-4b9e-968a-a20138a82c40": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.9537194967269897,
+      "c002": 1.3536049127578735
+    },
+    "reddit_probabilities": {
+      "c001": 0.4387046389834609,
+      "c002": 0.5612953610165391
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e1900db4-3de8-48b3-baa1-756ef8c4f839": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.9427111148834229,
+      "c002": 0.7889430522918701
+    },
+    "reddit_probabilities": {
+      "c001": 0.5236713648065743,
+      "c002": 0.4763286351934257
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "d2e749f5-81be-4895-b7e9-6e44f19ce7b7": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.9570325016975403,
+      "c002": 0.8328956365585327
+    },
+    "reddit_probabilities": {
+      "c001": 0.5191148547532269,
+      "c002": 0.480885145246773
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "dd38e29e-72b2-4851-a3ea-2b3ace0d992b": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8074067234992981,
+      "c002": 1.3086332082748413
+    },
+    "reddit_probabilities": {
+      "c001": 0.4233905461417767,
+      "c002": 0.5766094538582233
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "83bf7581-04c6-47d7-899c-9a5e5a562583": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.310593843460083,
+      "c002": 0.22314023971557617
+    },
+    "reddit_probabilities": {
+      "c001": 0.6615300584990274,
+      "c002": 0.33846994150097276
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "3e00920e-961e-4351-a875-2d7d7987e0e1": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.6852097511291504,
+      "c002": 1.5231999158859253
+    },
+    "reddit_probabilities": {
+      "c001": 0.5249380682016943,
+      "c002": 0.47506193179830575
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "733802fa-675b-4dec-9328-db1fe45b783d": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.7495776414871216,
+      "c002": 0.6402556300163269
+    },
+    "reddit_probabilities": {
+      "c001": 0.5168354739281563,
+      "c002": 0.4831645260718437
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "4eb88908-f76a-4cee-a57c-559755f05f5a": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.775314211845398,
+      "c002": 1.3651329278945923
+    },
+    "reddit_probabilities": {
+      "c001": 0.5628570633280052,
+      "c002": 0.4371429366719948
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "d0255fdd-4cf1-4fc0-92bd-b04fe13b2258": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.2898237705230713,
+      "c002": 2.052122116088867
+    },
+    "reddit_probabilities": {
+      "c001": 0.38467538682524205,
+      "c002": 0.615324613174758
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "27950f89-f48b-4d7d-b396-db65032103ac": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.3160486221313477,
+      "c002": 1.3566725254058838
+    },
+    "reddit_probabilities": {
+      "c001": 0.4937419229217346,
+      "c002": 0.5062580770782654
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "e086361c-65f2-49d9-bb02-97e5e52e00ce": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.9787440896034241,
+      "c002": 1.034651756286621
+    },
+    "reddit_probabilities": {
+      "c001": 0.4913878744667551,
+      "c002": 0.508612125533245
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "699ad2cb-9b29-4bc1-b34c-bcf700eb0adc": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.04804265499115,
+      "c002": 0.532219648361206
+    },
+    "reddit_probabilities": {
+      "c001": 0.5788038353761682,
+      "c002": 0.4211961646238319
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a9a9b542-8dda-4227-bfcb-2ac5907e26e8": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.2713145017623901,
+      "c002": 0.5353525876998901
+    },
+    "reddit_probabilities": {
+      "c001": 0.6114760236209517,
+      "c002": 0.3885239763790484
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "0e9cee31-a053-4e5a-a00b-fe44d4c68834": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.2568893432617188,
+      "c002": 1.3215020895004272
+    },
+    "reddit_probabilities": {
+      "c001": 0.49004725749064276,
+      "c002": 0.5099527425093573
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "2784b1a2-d473-4d85-8ff2-b0dcb7dbe72b": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.6465814113616943,
+      "c002": 0.45072704553604126
+    },
+    "reddit_probabilities": {
+      "c001": 0.530136198584722,
+      "c002": 0.469863801415278
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "01b09359-44f5-4c96-a5bf-278901032a95": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0719761848449707,
+      "c002": 1.1046913862228394
+    },
+    "reddit_probabilities": {
+      "c001": 0.4949601590945018,
+      "c002": 0.5050398409054982
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "5261fac7-78bd-4dd1-9174-326af6324c3d": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.8488558530807495,
+      "c002": 0.8886768817901611
+    },
+    "reddit_probabilities": {
+      "c001": 0.493865592515498,
+      "c002": 0.506134407484502
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "a6bb95ab-4edd-4e1a-9eeb-4594596c9485": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 1.5812941789627075,
+      "c002": 1.5343817472457886
+    },
+    "reddit_probabilities": {
+      "c001": 0.5072266935556236,
+      "c002": 0.49277330644437645
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "1729b854-fcfb-4d14-bb10-e63234418eff": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.08151581138372421,
+      "c002": 1.3445384502410889
+    },
+    "reddit_probabilities": {
+      "c001": 0.31468405857713316,
+      "c002": 0.6853159414228668
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "149dc526-a816-4564-89c0-186bf38e0011": {
+    "order": [
+      "c001",
+      "c002"
+    ],
+    "scores": {
+      "c001": 0.8870805501937866,
+      "c002": 0.8861304521560669
+    },
+    "reddit_probabilities": {
+      "c001": 0.5001463694182322,
+      "c002": 0.4998536305817679
+    },
+    "choice": "c001",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "5b07c68a-f3fa-4b35-9797-afa9db96d6b2": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 0.47878122329711914,
+      "c002": 0.974266767501831
+    },
+    "reddit_probabilities": {
+      "c001": 0.42425444950057006,
+      "c002": 0.5757455504994299
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "96211bbe-0535-4b7a-b941-845fef762c43": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0448232889175415,
+      "c002": 1.2468810081481934
+    },
+    "reddit_probabilities": {
+      "c001": 0.4689117128629427,
+      "c002": 0.5310882871370572
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "f2909933-2e08-45f4-bbce-22d48edf1f2d": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.0757315158843994,
+      "c002": 1.169912576675415
+    },
+    "reddit_probabilities": {
+      "c001": 0.48549480282527563,
+      "c002": 0.5145051971747244
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "971efd6b-9036-4d1a-9a61-814158478a09": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.063083291053772,
+      "c002": 1.5454235076904297
+    },
+    "reddit_probabilities": {
+      "c001": 0.42623430966537246,
+      "c002": 0.5737656903346275
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  },
+  "9b2b1a86-e000-4022-8047-4857b047dc95": {
+    "order": [
+      "c002",
+      "c001"
+    ],
+    "scores": {
+      "c001": 1.2526859045028687,
+      "c002": 1.660233497619629
+    },
+    "reddit_probabilities": {
+      "c001": 0.43754230398713195,
+      "c002": 0.562457696012868
+    },
+    "choice": "c002",
+    "recommended": null,
+    "reason": "no independent reading"
+  }
+}

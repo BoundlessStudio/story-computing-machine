@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Atlas’s knee “came to rest against my knee.” The cable then “took me off the chair and slammed me into the lip of the service hatch,” yet his knee is still against Nell’s when the paramedics arrive: “His knee slid off mine.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator tells Mum she has beaten him “Forty-two this week.” When Ellie asks “Did she ever beat you?” he gives the same lifetime total, “Forty-two times,” although he also remembers “The first time my mother beat me at cribbage” and “The second time” when he was nine.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Nell gives two quantities for the contents of the same tin: “Six peach halves” and “Yours had six peaches in it.” Six halves make three whole peaches.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Daniel states “I'd killed eight people,” then identifies an additional victim: “There was a ninth whose name the police had never learned.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2245a-bcaa-7763-9395-b9b72f74c781",
+  "duration_ms": 9912,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "6d4500434ce5a0fb9b9ec3340850e7ae3eb5b03fea62df936d837918d5fbaafc",
+  "started_utc": "2026-11-28T22:50:55+00:00",
+  "finished_utc": "2026-11-28T22:51:05+00:00"
+}

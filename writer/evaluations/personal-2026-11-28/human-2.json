@@ -1,0 +1,8 @@
+{
+  "case": "2",
+  "choice": "A",
+  "response_verbatim": "Pair 2 i like A better",
+  "packet_sha256": "f4db00b2814c993fbd7f6a0146ed5444edf88fe4c83a5233b6ef3ed06f21bb52",
+  "predictions_sha256": "494fb35c97a10a3c63d3197862b76987b1b806efd4349bed777a5ce8fe1dee1a",
+  "recorded_utc": "2026-11-29T04:52:04+00:00"
+}

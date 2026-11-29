@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The evidence before the second sentence is called “six words long,” but “The bridge is out” has four words.\",\n      \"The narrator says “Nine words, if you counted the second sentence” and later repeats “the nine words we’d all heard.” “The bridge is out” and “I have it here” have four words each, for a total of eight.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22449-707d-7832-8edf-e630723cc636",
+  "duration_ms": 8456,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "6c8eba447f16aa818e43f30cebfa2df6a12872a38629e97bb871ad9f876c7f08",
+  "started_utc": "2026-11-28T22:32:01+00:00",
+  "finished_utc": "2026-11-28T22:32:10+00:00"
+}

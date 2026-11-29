@@ -11,7 +11,7 @@ In his words, all from 2026-11-26:
 - "you need to build the best story judge ever based on the dataset if it correctly judge the dataset then we can use it judge our work."
 - On length: "you keep coming back to length but its thing i care about the least". Do not steer by length and do not keep reporting it.
 
-So the order of work is the judge first, tested against the readers' votes, and then a writer, judged by it. The judge was given its sealed test on 2026-11-26 and he wants it made better still, so work on the judge goes on. The writer comes after.
+Test the readers against human votes. Test Writer changes by giving the same prompts to each Writer and comparing finished stories anonymously.
 
 ## How to work
 
@@ -33,14 +33,14 @@ These were said about the judge. Treat them as how he wants the work on the writ
 
 - **The prompts.** `stories/` has one folder for each prompt the user picked: `prompt.md`, and any images that came with it in `art/references/`. In `prompt.md`, plain text is the user's own words and a blockquote is what they were replying to. Dated lines underneath are things they said later, some of them about stories that are no longer here.
 - **The dataset of prompts.** `dataset/` has 5,122 prompts from r/WritingPrompts, each with every story written to it, ranked by readers' votes. `dataset/README.md` says how it is laid out and where it came from. Those stories are other people's writing.
-- **The judge.** `judge/README.md` gives the active commands and links to the saved ballots and independent evaluations. Use `judge/versus.py judge-runs` to compare Writer drafts for the same prompt in both orders, then `judge/writer_tuning.py` to measure a Writer change across prompts. The seven reading traits show how the drafts differed. Automatic replacement requires the independent human-fiction validation and a recommendation that passed the comparison and follow checks. Read the evaluation before using the Judge to tune the Writer.
+- **The Judge.** Use the plain reader to choose between Writer drafts. Give it two anonymous stories for the same prompt in both orders. Give it no rules about what should win. The seven questions describe what each draft did for the reader. A single-story read can locate passages to repair. Its score cannot rank our drafts. The Judge lacks human calibration for ranking our stories against human-authored stories. The Reddit-trained ranker is for research. [Commands and validation](judge/README.md)
 
 - **The Writer.** `writer/README.md` gives the active command and the evidence behind the recipe. Use public dataset prompts for tuning and compare complete outputs from the current recipe and the change on the same prompts. Retain the raw, blind ballots from the Judge and the plain reader.
 
 ## Rules that carry over
 
-- **Nothing is added because it sounds right.** A change to the judge was kept only if it agreed with the readers' votes more often on tuning contests, and none of the thirteen tried did. The same holds for the writer, judged by the finished judge: a step is kept only if the stories come out better by it. The pipeline that was here before was built on argument, and it lost to one writer working alone the first time it was measured.
-- **The sealed split has been used once**, for a test of the judge. No version of the judge is chosen or changed on the strength of what it showed, and sealed prompts are not used for building or tuning anything (`dataset/splits.tsv`). A later version of the judge gets its final test on prompts from a shard of the source that has never been opened.
+- **Test each change against what it replaces.** Measure a change to the Judge against human preferences on matched pairs. Measure a Writer change by plain-reader preference and inspect the seven trait ballots for tradeoffs. Include a single plain draft when evaluating a new Writer recipe.
+- **Seal final tests before looking at the votes.** The historical Reddit split in `dataset/splits.tsv` stays out of building and tuning. All five Reddit source shards have been opened. New prompt IDs from those shards are useful for matched Writer runs. Confirm a frozen Judge for AI fiction on unopened Arena human-vote data and record Jamie’s blind choices separately. Arena shards 0–3 are available for development, 4–5 are the final test of the November 28 readers, and 6 is reserved for one future test. Keep the source files, prompt rules, comparisons and pass criteria fixed before opening a reserve. Use each final cohort for the registered test and record which files were consumed. [Final human-vote protocol](judge/evaluations/generated-fiction-2026-11-28/PROTOCOL.md)
 - **Stories from the dataset are never copied** into anything we write, and are not shown to a writer unless the user decides otherwise.
 - **Commit only when the user asks.**
 

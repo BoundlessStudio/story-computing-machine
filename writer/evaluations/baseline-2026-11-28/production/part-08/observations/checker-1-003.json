@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The man has “two cups” and “set one down on the floor.” He then puts “a cup down over” the mosquito while holding mead “in his other hand,” which puts both cups back in his hands without his retrieving the one on the floor.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"Daniel says “I'd killed eight people,” then says “There was a ninth whose name the police had never learned.” The ninth person still counts toward the number he killed.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Nell describes the contents of the same tin as “Six peach halves” and then says “Yours had six peaches in it.” Six halves amount to three peaches.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2245a-9706-7b03-a828-741c0af0f58e",
+  "duration_ms": 9720,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "919b39db8c5ccebbe4dea75edbef5119dee3a02ad46f910eeb859fb0b19c07b9",
+  "started_utc": "2026-11-28T22:50:45+00:00",
+  "finished_utc": "2026-11-28T22:50:55+00:00"
+}

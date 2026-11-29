@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Ned brings “half a sandwich” and says, “There was a whole one when I left.” His mother says, “I ate it,” and later confirms Ned ate his half. That accounts for both halves, yet Annie is waiting with “the other half of the sandwich.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The narrator writes the receipt outside after Ruth tells Kit “to go inside” and the narrator dismounts: “I got down.” Ruth sets down her basket, takes the form, and watches him sign it. Later he calls the same paper “the receipt I’d written in his aunt’s kitchen.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2245a-b416-7b00-b21f-5b287aa6aa39",
+  "duration_ms": 10030,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8300fdeda825329677dca28c99018cd448112f0957998f245eff086e83a850a5",
+  "started_utc": "2026-11-28T22:50:53+00:00",
+  "finished_utc": "2026-11-28T22:51:03+00:00"
+}

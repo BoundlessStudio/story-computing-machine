@@ -1,0 +1,447 @@
+{
+  "labels": {
+    "s4-049626": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-029070": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-012610": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-017377": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-044901": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-048015": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-006848": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-039771": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-035912": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-003610": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-005444": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-020784": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-020175": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-039742": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022672": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-010766": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022856": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-004698": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-015375": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-013382": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-043797": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-041470": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-034617": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-027852": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-043261": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-013479": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-050509": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-037167": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-024738": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-048963": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-026983": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-003087": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-032556": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-049491": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-038689": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022081": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-052836": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-036343": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-019226": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-038406": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-008416": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-024216": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-036437": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-049245": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-044521": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-030429": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-040238": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-007194": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-019045": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022645": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-005212": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-036505": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-050301": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-017550": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-027264": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-047087": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-010873": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-017125": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-033028": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-035277": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-023376": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-045766": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-033744": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-017057": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-038295": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-003792": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-019780": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-026358": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-004914": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-042715": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-002806": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022634": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-018636": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-008071": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-001743": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-041859": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-002698": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-031977": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-051552": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-031823": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-009390": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-034333": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-033854": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-022424": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-044839": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-049582": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-048577": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-016452": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-036658": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-038184": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-050491": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-014106": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-041800": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-000208": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    },
+    "s4-050530": {
+      "c001": "minimal-repair",
+      "c002": "full-writer"
+    },
+    "s4-048034": {
+      "c001": "full-writer",
+      "c002": "minimal-repair"
+    }
+  },
+  "identical": [
+    "s4-049626",
+    "s4-012610",
+    "s4-017377",
+    "s4-048015",
+    "s4-006848",
+    "s4-039771",
+    "s4-035912",
+    "s4-005444",
+    "s4-020784",
+    "s4-010766",
+    "s4-022856",
+    "s4-015375",
+    "s4-043797",
+    "s4-034617",
+    "s4-027852",
+    "s4-024738",
+    "s4-026983",
+    "s4-038689",
+    "s4-022081",
+    "s4-052836",
+    "s4-038406",
+    "s4-008416",
+    "s4-024216",
+    "s4-036437",
+    "s4-049245",
+    "s4-030429",
+    "s4-040238",
+    "s4-007194",
+    "s4-019045",
+    "s4-022645",
+    "s4-050301",
+    "s4-017550",
+    "s4-027264",
+    "s4-047087",
+    "s4-017125",
+    "s4-035277",
+    "s4-023376",
+    "s4-045766",
+    "s4-033744",
+    "s4-017057",
+    "s4-003792",
+    "s4-019780",
+    "s4-004914",
+    "s4-002806",
+    "s4-018636",
+    "s4-001743",
+    "s4-002698",
+    "s4-009390",
+    "s4-034333",
+    "s4-033854",
+    "s4-022424",
+    "s4-049582",
+    "s4-048577",
+    "s4-050491",
+    "s4-014106",
+    "s4-041800",
+    "s4-048034"
+  ]
+}

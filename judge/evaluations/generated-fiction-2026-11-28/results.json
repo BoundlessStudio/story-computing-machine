@@ -1,0 +1,584 @@
+{
+  "freeze_sha256": "79ea28410b3b125f456ae9741c1b7e77d8103805aa92b6452af38dc9ae15ff98",
+  "pooled": {
+    "pairs": 91,
+    "decisive": 74,
+    "readers": {
+      "plain": {
+        "forced": {
+          "correct": 45,
+          "n": 74,
+          "rate": 0.6081081081081081,
+          "wilson95": [
+            0.49419310534999833,
+            0.7113525155005495
+          ]
+        },
+        "accepted_decisive": {
+          "correct": 38,
+          "n": 60,
+          "rate": 0.6333333333333333,
+          "wilson95": [
+            0.5068276736679672,
+            0.7437926115379172
+          ]
+        },
+        "coverage": 0.8108108108108109,
+        "human_ties": 17,
+        "abstained_on_ties": 1,
+        "mrr": null,
+        "gold_in_first_two": null,
+        "both_orders_same": {
+          "correct": 84,
+          "n": 91,
+          "rate": 0.9230769230769231,
+          "wilson95": [
+            0.8496390398894708,
+            0.9622409790051917
+          ]
+        },
+        "within_field_concordance": null,
+        "near_or_later_concordance": null,
+        "reverse": {
+          "correct": 43,
+          "n": 74,
+          "rate": 0.581081081081081,
+          "wilson95": [
+            0.4674007862451828,
+            0.686758429392728
+          ]
+        },
+        "agreed_decisive": {
+          "correct": 41,
+          "n": 68,
+          "rate": 0.6029411764705882,
+          "wilson95": [
+            0.4841583838253139,
+            0.7107147815830288
+          ]
+        }
+      },
+      "judge": {
+        "forced": {
+          "correct": 48,
+          "n": 74,
+          "rate": 0.6486486486486487,
+          "wilson95": [
+            0.5350055040184238,
+            0.7476197246510794
+          ]
+        },
+        "accepted_decisive": {
+          "correct": 24,
+          "n": 40,
+          "rate": 0.6,
+          "wilson95": [
+            0.44595619827393507,
+            0.7365188938759865
+          ]
+        },
+        "coverage": 0.5405405405405406,
+        "human_ties": 17,
+        "abstained_on_ties": 7,
+        "mrr": null,
+        "gold_in_first_two": null,
+        "both_orders_same": {
+          "correct": 81,
+          "n": 91,
+          "rate": 0.8901098901098901,
+          "wilson95": [
+            0.8094107161611684,
+            0.9392059246378058
+          ]
+        },
+        "within_field_concordance": null,
+        "near_or_later_concordance": null,
+        "reverse": {
+          "correct": 46,
+          "n": 74,
+          "rate": 0.6216216216216216,
+          "wilson95": [
+            0.5077124892691529,
+            0.7235263341877133
+          ]
+        },
+        "agreed_decisive": {
+          "correct": 42,
+          "n": 64,
+          "rate": 0.65625,
+          "wilson95": [
+            0.5340341181762039,
+            0.7607702496453097
+          ]
+        }
+      },
+      "research": {
+        "forced": {
+          "correct": 37,
+          "n": 74,
+          "rate": 0.5,
+          "wilson95": [
+            0.38892400848268727,
+            0.6110759915173127
+          ]
+        },
+        "accepted_decisive": {
+          "correct": 0,
+          "n": 0,
+          "rate": null,
+          "wilson95": null
+        },
+        "coverage": 0.0,
+        "human_ties": 17,
+        "abstained_on_ties": 17,
+        "mrr": null,
+        "gold_in_first_two": null,
+        "both_orders_same": {
+          "correct": 91,
+          "n": 91,
+          "rate": 1.0,
+          "wilson95": [
+            0.959494567784601,
+            1.0
+          ]
+        },
+        "within_field_concordance": null,
+        "near_or_later_concordance": null,
+        "reverse": {
+          "correct": 37,
+          "n": 74,
+          "rate": 0.5,
+          "wilson95": [
+            0.38892400848268727,
+            0.6110759915173127
+          ]
+        },
+        "agreed_decisive": {
+          "correct": 37,
+          "n": 74,
+          "rate": 0.5,
+          "wilson95": [
+            0.38892400848268727,
+            0.6110759915173127
+          ]
+        }
+      }
+    },
+    "paired": {
+      "judge": {
+        "n": 74,
+        "both": 42,
+        "first_only": 6,
+        "second_only": 3,
+        "neither": 23,
+        "delta": 0.04054054054054054,
+        "bootstrap95": [
+          -0.04054054054054054,
+          0.12162162162162163
+        ],
+        "exact_mcnemar_p": 0.5078125
+      },
+      "research": {
+        "n": 74,
+        "both": 27,
+        "first_only": 10,
+        "second_only": 18,
+        "neither": 19,
+        "delta": -0.10810810810810811,
+        "bootstrap95": [
+          -0.24324324324324326,
+          0.02702702702702703
+        ],
+        "exact_mcnemar_p": 0.1849333420395851
+      }
+    }
+  },
+  "shards": {
+    "4": {
+      "pairs": 42,
+      "decisive": 35,
+      "readers": {
+        "plain": {
+          "forced": {
+            "correct": 22,
+            "n": 35,
+            "rate": 0.6285714285714286,
+            "wilson95": [
+              0.4633664048802107,
+              0.7683439263110893
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 17,
+            "n": 25,
+            "rate": 0.68,
+            "wilson95": [
+              0.48409913734576715,
+              0.8279501248310885
+            ]
+          },
+          "coverage": 0.7142857142857143,
+          "human_ties": 7,
+          "abstained_on_ties": 0,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 39,
+            "n": 42,
+            "rate": 0.9285714285714286,
+            "wilson95": [
+              0.8099028671147485,
+              0.9754100364488272
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 21,
+            "n": 35,
+            "rate": 0.6,
+            "wilson95": [
+              0.4357241958151947,
+              0.7444949506669275
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 20,
+            "n": 32,
+            "rate": 0.625,
+            "wilson95": [
+              0.4525410058952512,
+              0.7706633153404079
+            ]
+          }
+        },
+        "judge": {
+          "forced": {
+            "correct": 22,
+            "n": 35,
+            "rate": 0.6285714285714286,
+            "wilson95": [
+              0.4633664048802107,
+              0.7683439263110893
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 12,
+            "n": 20,
+            "rate": 0.6,
+            "wilson95": [
+              0.38657794231520604,
+              0.7811960325858073
+            ]
+          },
+          "coverage": 0.5714285714285714,
+          "human_ties": 7,
+          "abstained_on_ties": 3,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 37,
+            "n": 42,
+            "rate": 0.8809523809523809,
+            "wilson95": [
+              0.7499931819289246,
+              0.9480627323498092
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 23,
+            "n": 35,
+            "rate": 0.6571428571428571,
+            "wilson95": [
+              0.4915164687273671,
+              0.7916850471731107
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 20,
+            "n": 30,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.4877972581383026,
+              0.807697044731538
+            ]
+          }
+        },
+        "research": {
+          "forced": {
+            "correct": 14,
+            "n": 35,
+            "rate": 0.4,
+            "wilson95": [
+              0.25550504933307244,
+              0.5642758041848053
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 0,
+            "n": 0,
+            "rate": null,
+            "wilson95": null
+          },
+          "coverage": 0.0,
+          "human_ties": 7,
+          "abstained_on_ties": 7,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 42,
+            "n": 42,
+            "rate": 1.0,
+            "wilson95": [
+              0.916198387490838,
+              1.0
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 14,
+            "n": 35,
+            "rate": 0.4,
+            "wilson95": [
+              0.25550504933307244,
+              0.5642758041848053
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 14,
+            "n": 35,
+            "rate": 0.4,
+            "wilson95": [
+              0.25550504933307244,
+              0.5642758041848053
+            ]
+          }
+        }
+      },
+      "paired": {
+        "judge": {
+          "n": 35,
+          "both": 19,
+          "first_only": 3,
+          "second_only": 3,
+          "neither": 10,
+          "delta": 0.0,
+          "bootstrap95": [
+            -0.14285714285714285,
+            0.14285714285714285
+          ],
+          "exact_mcnemar_p": 1.0
+        },
+        "research": {
+          "n": 35,
+          "both": 12,
+          "first_only": 2,
+          "second_only": 10,
+          "neither": 11,
+          "delta": -0.22857142857142856,
+          "bootstrap95": [
+            -0.4,
+            -0.05714285714285714
+          ],
+          "exact_mcnemar_p": 0.03857421875
+        }
+      }
+    },
+    "5": {
+      "pairs": 49,
+      "decisive": 39,
+      "readers": {
+        "plain": {
+          "forced": {
+            "correct": 23,
+            "n": 39,
+            "rate": 0.5897435897435898,
+            "wilson95": [
+              0.4341834847334491,
+              0.7292091056459953
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 21,
+            "n": 35,
+            "rate": 0.6,
+            "wilson95": [
+              0.4357241958151947,
+              0.7444949506669275
+            ]
+          },
+          "coverage": 0.8974358974358975,
+          "human_ties": 10,
+          "abstained_on_ties": 1,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 45,
+            "n": 49,
+            "rate": 0.9183673469387755,
+            "wilson95": [
+              0.8081061295851386,
+              0.9677977037582878
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 22,
+            "n": 39,
+            "rate": 0.5641025641025641,
+            "wilson95": [
+              0.4097542347452211,
+              0.7069547583829534
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 21,
+            "n": 36,
+            "rate": 0.5833333333333334,
+            "wilson95": [
+              0.4219996966427768,
+              0.7285966649491272
+            ]
+          }
+        },
+        "judge": {
+          "forced": {
+            "correct": 26,
+            "n": 39,
+            "rate": 0.6666666666666666,
+            "wilson95": [
+              0.5097710432024052,
+              0.7936723389308484
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 12,
+            "n": 20,
+            "rate": 0.6,
+            "wilson95": [
+              0.38657794231520604,
+              0.7811960325858073
+            ]
+          },
+          "coverage": 0.5128205128205128,
+          "human_ties": 10,
+          "abstained_on_ties": 4,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 44,
+            "n": 49,
+            "rate": 0.8979591836734694,
+            "wilson95": [
+              0.782433758350299,
+              0.95562110751296
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 23,
+            "n": 39,
+            "rate": 0.5897435897435898,
+            "wilson95": [
+              0.4341834847334491,
+              0.7292091056459953
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 22,
+            "n": 34,
+            "rate": 0.6470588235294118,
+            "wilson95": [
+              0.4791365883001342,
+              0.7851228510470393
+            ]
+          }
+        },
+        "research": {
+          "forced": {
+            "correct": 23,
+            "n": 39,
+            "rate": 0.5897435897435898,
+            "wilson95": [
+              0.4341834847334491,
+              0.7292091056459953
+            ]
+          },
+          "accepted_decisive": {
+            "correct": 0,
+            "n": 0,
+            "rate": null,
+            "wilson95": null
+          },
+          "coverage": 0.0,
+          "human_ties": 10,
+          "abstained_on_ties": 10,
+          "mrr": null,
+          "gold_in_first_two": null,
+          "both_orders_same": {
+            "correct": 49,
+            "n": 49,
+            "rate": 1.0,
+            "wilson95": [
+              0.9272997032640948,
+              0.9999999999999998
+            ]
+          },
+          "within_field_concordance": null,
+          "near_or_later_concordance": null,
+          "reverse": {
+            "correct": 23,
+            "n": 39,
+            "rate": 0.5897435897435898,
+            "wilson95": [
+              0.4341834847334491,
+              0.7292091056459953
+            ]
+          },
+          "agreed_decisive": {
+            "correct": 23,
+            "n": 39,
+            "rate": 0.5897435897435898,
+            "wilson95": [
+              0.4341834847334491,
+              0.7292091056459953
+            ]
+          }
+        }
+      },
+      "paired": {
+        "judge": {
+          "n": 39,
+          "both": 23,
+          "first_only": 3,
+          "second_only": 0,
+          "neither": 13,
+          "delta": 0.07692307692307693,
+          "bootstrap95": [
+            0.0,
+            0.15384615384615385
+          ],
+          "exact_mcnemar_p": 0.25
+        },
+        "research": {
+          "n": 39,
+          "both": 15,
+          "first_only": 8,
+          "second_only": 8,
+          "neither": 8,
+          "delta": 0.0,
+          "bootstrap95": [
+            -0.20512820512820512,
+            0.20512820512820512
+          ],
+          "exact_mcnemar_p": 1.0
+        }
+      }
+    }
+  }
+}

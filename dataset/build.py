@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the dataset of prompts: each prompt, the stories written to it, and their votes.
 
-    python3 dataset/build.py [--shards 0] [--out dataset] [--min-post 100] [--no-text]
+    python3 dataset/build.py [--shards 0] [--out dataset] [--min-post 100] [--no-text] [--no-mood]
 
 Reddit does not allow automated reading, so this does not touch it. It
 reads a published research collection made from r/WritingPrompts
@@ -39,14 +39,21 @@ edits and plugs for the writer's own page are cut off the end.
 
 The stories are other people's writing, posted on Reddit by their authors.
 
-Needs pyarrow (pip install pyarrow).
+Needs Python 3.11 and pyarrow. Mood measures use the NLTK VADER lexicon.
 """
+from contextlib import contextmanager
+from fractions import Fraction
 import gzip
+import hashlib
 import html
+import io
 import json
+import math
 import re
+import shutil
 import statistics
 import sys
+import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -56,6 +63,14 @@ import storyfiles as sf  # noqa: E402
 import tells  # noqa: E402
 
 SOURCE = "https://huggingface.co/api/datasets/euclaise/WritingPrompts_preferences/parquet/default/train/%d.parquet"
+REVISION = "44c826904b0852a6e3bc6b06c294122d230e92ff"
+SHARD_SHA256 = (
+    "d17cd265d4c9ddd0f7ae91a4955a42ccffd14704bce79413798596734d1fdb54",
+    "68dc8df091c6deada66c9e199912a7b995f9ce59f4a4e7181aefdc35ee293cd9",
+    "a350610b0dad34e98f5ba3a1306b753cdb8395d7f0b61a2faee29c5eb74cea2a",
+    "ff6db4e250937aa7e4bad147aa533d527a3aedf9c0594f522adc3cf9fd8f2cef",
+    "8a80e44e02bfb9e63ec847331e30ebc5183077d94dffd45fbc4fc18b15affb3c",
+)
 WORD = re.compile(r"[A-Za-z][A-Za-z'’]*")
 STOP = set("""a an the and or but if of to in on at for with by from as is are was were be been being it its this that
 these those i you he she we they me him her us them my your his their our not no yes do does did have has had will
@@ -84,10 +99,47 @@ PAST = re.compile(r"\b(?:was|were|had|said|asked|looked|walked|turned|felt|knew|
 def fetch(shard, folder):
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / ("prefs-%d.parquet" % shard)
-    if not path.is_file():
-        print("fetching part %d of the collection (about 270 MB)" % shard)
-        urllib.request.urlretrieve(SOURCE % shard, path)
+
+    def verify(candidate):
+        with candidate.open("rb") as source:
+            if hashlib.file_digest(source, "sha256").hexdigest() != SHARD_SHA256[shard]:
+                raise ValueError(f"WritingPrompts shard {shard} differs from the pinned revision")
+
+    if path.exists():
+        verify(path)
+    else:
+        print(f"Fetching WritingPrompts shard {shard}", flush=True)
+        url = (
+            "https://huggingface.co/datasets/euclaise/WritingPrompts_preferences/resolve/"
+            f"{REVISION}/default/train/{shard:04d}.parquet"
+        )
+        with tempfile.TemporaryDirectory(dir=folder) as temp:
+            pending = Path(temp) / path.name
+            with urllib.request.urlopen(url, timeout=180) as source, pending.open("wb") as output:
+                shutil.copyfileobj(source, output)
+            verify(pending)
+            pending.replace(path)
     return path
+
+
+@contextmanager
+def table_output(path):
+    with path.open("wb") as file, gzip.GzipFile(filename="", mode="wb", fileobj=file, mtime=0) as compressed:
+        with io.TextIOWrapper(compressed, encoding="utf-8", newline="\n") as text:
+            yield text
+
+
+def vader_for_build():
+    from nltk.sentiment.vader import SentimentIntensityAnalyzer
+
+    class CompoundScorer(SentimentIntensityAnalyzer):
+        def score_valence(self, sentiments, text):
+            # Stable summation keeps punctuation emphasis consistent around zero.
+            # Only the compound score is used by the dataset.
+            score = super().score_valence([math.fsum(sentiments)], text)
+            return {"compound": score["compound"]}
+
+    return CompoundScorer()
 
 
 def prompt_body(raw):
@@ -134,8 +186,8 @@ def is_story(raw, pars):
     n = sum(len(WORD.findall(p)) for p in pars)
     if n < 150:
         return False
-    lines = [l for l in (raw or "").split("\n") if l.strip()]
-    short = sum(1 for l in lines if len(l.split()) <= 9)
+    lines = [line for line in (raw or "").split("\n") if line.strip()]
+    short = sum(1 for line in lines if len(line.split()) <= 9)
     return not (len(lines) >= 8 and short > 0.7 * len(lines))      # verse
 
 
@@ -229,11 +281,16 @@ def measures(pars, prompt_stems, vader):
     # how it feels at the start, in the middle and at the end
     if vader and len(all_sents) >= 12:
         k = max(3, len(all_sents) // 5)
-        score = lambda ss: statistics.mean(vader.polarity_scores(s)["compound"] for s in ss)
+
+        def score(sentences):
+            # VADER reports four decimal places. Keep those units exact across Python versions.
+            total = sum(round(vader.polarity_scores(s)["compound"] * 10000) for s in sentences)
+            return Fraction(total, 10000 * len(sentences))
+
         a, b, c = score(all_sents[:k]), score(all_sents[k:-k] or all_sents), score(all_sents[-k:])
-        m["mood at start"], m["mood in middle"], m["mood at end"] = round(a, 3), round(b, 3), round(c, 3)
-        m["ends lower than it starts"] = 1 if c < a - 0.05 else 0
-        m["dips in the middle"] = 1 if b < min(a, c) - 0.03 else 0
+        m["mood at start"], m["mood in middle"], m["mood at end"] = (float(round(s, 3)) for s in (a, b, c))
+        m["ends lower than it starts"] = int(c - a < Fraction(-1, 20))
+        m["dips in the middle"] = int(b - min(a, c) < Fraction(-3, 100))
     return m
 
 
@@ -256,21 +313,25 @@ def main(argv):
     except ImportError:
         print("This needs pyarrow: pip install pyarrow")
         return 2
+    if any(not 0 <= shard < len(SHARD_SHA256) for shard in shards):
+        raise ValueError("WritingPrompts shard numbers range from 0 to 4")
     vader = None
-    try:
-        from nltk.sentiment.vader import SentimentIntensityAnalyzer
-        vader = SentimentIntensityAnalyzer()
-    except Exception:  # noqa: BLE001
-        print("(no sentiment lexicon found: the mood measures are left out)")
+    if "--no-mood" not in argv:
+        try:
+            vader = vader_for_build()
+        except (ImportError, LookupError):
+            print("Install NLTK and vader_lexicon to reproduce the table. See dataset/README.md.", file=sys.stderr)
+            return 2
+    sources = [fetch(shard, out / "raw") for shard in shards]
     out.mkdir(parents=True, exist_ok=True)
     if keep_text:
         (out / "prompts").mkdir(exist_ok=True)
     kept = stories = 0
-    with gzip.open(out / "table.jsonl.gz", "wt", encoding="utf-8", newline="\n") as fh, \
+    with table_output(out / "table.jsonl.gz") as fh, \
             open(out / "index.tsv", "w", encoding="utf-8", newline="\n") as index:
         index.write("id\tprompt score\tstories\ttop story votes\trunner-up votes\ttop story words\tprompt\n")
-        for shard in shards:
-            pf = pq.ParquetFile(fetch(shard, out / "raw"))
+        for shard, source in zip(shards, sources, strict=True):
+            pf = pq.ParquetFile(source)
             row = -1
             for batch in pf.iter_batches(batch_size=500):
                 d = batch.to_pydict()

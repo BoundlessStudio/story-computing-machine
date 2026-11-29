@@ -1,0 +1,1892 @@
+{
+  "control": "minimal-repair",
+  "prompts": 96,
+  "identical": 57,
+  "plain_positive_p": 2.9738061130046848e-05,
+  "readers": {
+    "plain": {
+      "incumbent": 4,
+      "challenger": 26,
+      "unresolved": 66,
+      "net_challenger_preference": 0.22916666666666666,
+      "net_exact95": [
+        0.0616156306237841,
+        0.3760715905880999
+      ],
+      "exact_sign_p": 5.9476122260093696e-05
+    },
+    "judge": {
+      "incumbent": 6,
+      "challenger": 27,
+      "unresolved": 63,
+      "net_challenger_preference": 0.21875,
+      "net_exact95": [
+        0.041772095352739624,
+        0.37661861549098036
+      ],
+      "exact_sign_p": 0.0003240634687244892
+    },
+    "both_readers": {
+      "incumbent": 3,
+      "challenger": 25,
+      "unresolved": 68,
+      "net_challenger_preference": 0.22916666666666666,
+      "net_exact95": [
+        0.06800523258257178,
+        0.36915060861079374
+      ],
+      "exact_sign_p": 2.744048833847046e-05
+    }
+  },
+  "traits": {
+    "follow": {
+      "incumbent": 5,
+      "challenger": 26,
+      "unresolved": 65,
+      "net_challenger_preference": 0.21875,
+      "net_exact95": [
+        0.04704886606577535,
+        0.3710438464334973
+      ],
+      "exact_sign_p": 0.00019219517707824707
+    },
+    "heart": {
+      "incumbent": 1,
+      "challenger": 5,
+      "unresolved": 90,
+      "net_challenger_preference": 0.041666666666666664,
+      "net_exact95": [
+        -0.05033651042956998,
+        0.1275417406312449
+      ],
+      "exact_sign_p": 0.21875
+    },
+    "laugh": {
+      "incumbent": 0,
+      "challenger": 3,
+      "unresolved": 93,
+      "net_challenger_preference": 0.03125,
+      "net_exact95": [
+        -0.03964171206523086,
+        0.09794690338942895
+      ],
+      "exact_sign_p": 0.25
+    },
+    "talk": {
+      "incumbent": 2,
+      "challenger": 13,
+      "unresolved": 81,
+      "net_challenger_preference": 0.11458333333333333,
+      "net_exact95": [
+        -0.014438101609132545,
+        0.2313231148912341
+      ],
+      "exact_sign_p": 0.00738525390625
+    },
+    "size": {
+      "incumbent": 0,
+      "challenger": 2,
+      "unresolved": 94,
+      "net_challenger_preference": 0.020833333333333332,
+      "net_exact95": [
+        -0.04287170536136776,
+        0.08195332393605616
+      ],
+      "exact_sign_p": 0.5
+    },
+    "payoff": {
+      "incumbent": 1,
+      "challenger": 10,
+      "unresolved": 85,
+      "net_challenger_preference": 0.09375,
+      "net_exact95": [
+        -0.018925277233928936,
+        0.19505801224948058
+      ],
+      "exact_sign_p": 0.01171875
+    },
+    "prompt": {
+      "incumbent": 0,
+      "challenger": 3,
+      "unresolved": 93,
+      "net_challenger_preference": 0.03125,
+      "net_exact95": [
+        -0.03964171206523086,
+        0.09794690338942895
+      ],
+      "exact_sign_p": 0.25
+    }
+  },
+  "per_prompt": {
+    "s4-049626": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-029070": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-012610": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-017377": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-044901": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-048015": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-006848": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-039771": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-035912": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-003610": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "full-writer"
+      }
+    },
+    "s4-005444": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-020784": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-020175": {
+      "plain": "minimal-repair",
+      "judge": "minimal-repair",
+      "both_readers": "minimal-repair",
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-039742": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022672": {
+      "plain": null,
+      "judge": "minimal-repair",
+      "both_readers": null,
+      "traits": {
+        "follow": "minimal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-010766": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-022856": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-004698": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-015375": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-013382": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-043797": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-041470": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-034617": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-027852": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-043261": {
+      "plain": null,
+      "judge": "minimal-repair",
+      "both_readers": null,
+      "traits": {
+        "follow": "minimal-repair",
+        "heart": "minimal-repair",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-013479": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "minimal-repair",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-050509": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "minimal-repair",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-037167": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-024738": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-048963": {
+      "plain": "minimal-repair",
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-026983": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-003087": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "minimal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "full-writer"
+      }
+    },
+    "s4-032556": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-049491": {
+      "plain": "minimal-repair",
+      "judge": "minimal-repair",
+      "both_readers": "minimal-repair",
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "minimal-repair",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-038689": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-022081": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-052836": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-036343": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-019226": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-038406": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-008416": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-024216": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-036437": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-049245": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-044521": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-030429": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-040238": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-007194": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-019045": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-022645": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-005212": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-036505": {
+      "plain": "full-writer",
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050301": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-017550": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-027264": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-047087": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-010873": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-017125": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-033028": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-035277": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-023376": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-045766": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-033744": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-017057": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-038295": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-003792": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-019780": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-026358": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-004914": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-042715": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-002806": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-022634": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-018636": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-008071": {
+      "plain": null,
+      "judge": "minimal-repair",
+      "both_readers": null,
+      "traits": {
+        "follow": "minimal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-001743": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-041859": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-002698": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-031977": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-051552": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-031823": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-009390": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-034333": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-033854": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-022424": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-044839": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-049582": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-048577": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-016452": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-036658": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-038184": {
+      "plain": "minimal-repair",
+      "judge": "minimal-repair",
+      "both_readers": "minimal-repair",
+      "traits": {
+        "follow": "minimal-repair",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      },
+      "order_2": {
+        "plain": "minimal-repair",
+        "judge": "minimal-repair"
+      }
+    },
+    "s4-050491": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-014106": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-041800": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    },
+    "s4-000208": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050530": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-048034": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {},
+      "order_2": {}
+    }
+  }
+}

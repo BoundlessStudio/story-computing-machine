@@ -2,36 +2,35 @@
 
 Jamie, 26 November 2026: "you need to build the best story judge ever based on the dataset if it correctly judge the dataset then we can use it judge our work."
 
-The judge is built from the dataset and was tested against the readers' votes in it. `judge/LOG.md` has the whole trail. This page says what the judge is, how far it can be trusted, and how to use it.
+## Comparing Writer drafts
 
-## Rank drafts for the Writer
+The Writer uses the plain reader for draft selection and for the primary count in paired experiments. Give the reader two anonymous drafts written to the same prompt. It reads them in both orders. The optional seven-question reading records flow, heart, humor, dialogue, stakes, payoff and prompt fulfillment without imposing a recipe for which story wins.
 
-Give the trained Judge the prompt and complete drafts. It returns a ranking, the two readings behind its literary marks, and whether the evidence supports a recommendation. The active release and its independent accuracy are recorded in the [Writer Judge evaluation](evaluations/ranker-2026-11-27/REPORT.md).
+Use Python 3.11 or later and a signed-in Codex CLI. The command below uses GPT-6.2 Astra at low effort. The JSON records both choices, agreement, confidence, qualifications and trait marks. Add `--replay` with the same inputs and output directory to verify them offline.
 
 ```powershell
-py -3.13 judge/writer_judge.py rank --prompt prompt.md --draft first.md --draft second.md --out tmp/draft-reading
-py -3.13 judge/writer_judge.py rank --prompt prompt.md --draft first.md --draft second.md --out tmp/draft-reading --replay
-py -3.13 judge/versus.py judge-runs run-a run-b --out tmp/run-comparison --select selected-run
-py -3.13 judge/writer_tuning.py run-a run-b --out tmp/run-comparison
+py -3.13 -X utf8 judge/paired_reader.py --prompt prompt.md first.md second.md --out tmp/pair --diagnostics
 ```
 
-For three or more drafts, the active release puts the seven-question bracket winner first and uses the trained scores to rank the remaining drafts. The bracket chose 171 of 480 Reddit winners on two untouched samples. The plain reader chose 158. On a previous release, replay with the matching `--release` file. The original trained comparison used `judge/evaluations/ranker-2026-11-27/frozen.json`.
+Read our stories in pairs to decide preference. Use single-story readings to locate specific revision problems. Do not use the Judge to compare our stories with human-authored fiction without dedicated human validation.
 
-Use a fresh output directory for each comparison. The Judge saves the anonymous draft key, ballots from both orders, component scores, judgments and checksums. Replay uses the saved readings. Add `--local` in a fresh directory for the standalone text model. The learned probabilities estimate Reddit vote outcomes. The seven literary marks describe what the reader experienced in these particular drafts.
+## Validation on model-written fiction
 
-Run comparison aligns drafts by their dataset prompt ID. A selection starts with every story in the first run. The challenger can replace it when the two readings support the choice, the fitted confidence threshold is met, and the release has passed the independent human-fiction check. An advisory release keeps the incumbent. Omit `--select` to save just the comparison.
+The earlier Arena cohorts had 157 decisive human votes. The seven-question reader matched 99, the plain reader 101, and the Reddit-trained lexical ranker 80. The two later, frozen cohorts had 74 decisive votes. The corresponding counts were 48, 45 and 37. The paired difference between the two readers was within sampling uncertainty. The plain reader is the selection instrument. The seven-question reader stays available for diagnostics. [Earlier evaluation](evaluations/ranker-2026-11-27/REPORT.md) · [Frozen human-vote test](evaluations/generated-fiction-2026-11-28/REPORT.md)
 
-For a Writer change across prompts, run `writer_tuning.py` on the saved comparison. It verifies the draft and ballot digests, then writes `tuning.json` with the two readers’ agreement across both orderings, qualified choices, and changes in each literary trait. Each shared prompt contributes one result. Reader disagreements and identical drafts count as unresolved. The net preference is the challenger’s win share minus the incumbent’s over the shared prompts. The exact interval describes uncertainty across prompts. Keep `JUDGE_DATA` pointed at the same build if the runs came from an alternate dataset.
+The owner's personal votes are a separate check. On the first three blind pairs, the seven-question policy forced two correct choices and gave one qualified choice, which was correct. The machine-language comparison reversed on presentation order. The owner preferred A and liked both drafts. The archived record also includes his rejection of *All My Hands* and his feedback on the ending of *The Weight of Falling Up*. [First personal ballot](evaluations/top1-2026-11-27/personal/human-ballot.json) · [Later personal ballots](evaluations/ranker-2026-11-27/personal/ballot-evidence.json) · [Historical comments](evaluations/top1-2026-11-27/personal/feedback.json)
 
-Inference uses NumPy, SciPy, scikit-learn and threadpoolctl. The full reader uses a signed-in Codex CLI. Heads using passage embeddings also use the pinned MiniLM encoder with ONNX Runtime and tokenizers. Training and source reconstruction add PyTorch and PyArrow. Exact versions are in the [frozen release](evaluations/ranker-2026-11-27/frozen.json).
+## Reddit experiments and the trained ranker
 
-## Picking the Reddit winner from a whole thread
+On the fixed 80-thread test, the seven-question reader and plain reader each picked 26 Reddit winners. The later seven-question bracket took 171 of 480 first places, with 158 for the plain reader. Those two 240-thread batches informed the release choice. Use the 171 as a descriptive comparison. A final accuracy estimate needs data held out from that decision. All five WritingPrompts shards have been opened. [80-thread test](evaluations/top1-2026-11-27/REPORT.md) · [Ranking and selection history](evaluations/ranker-2026-11-27/REPORT.md)
 
-On 80 fresh prompts with 711 qualifying stories, the seven-question Judge and the plain reader each picked the first-place story **26 times (32.5%)**. They both got 21 right, each got five the other missed, and both missed on 49. With two readings required to agree and pass the selection checks, the Judge confirmed 17 picks and got six of them right. The plain reader confirmed 33 and got 13 right. The mean uniform-random baseline was 17.8%. [Full results, ballots and replay commands](evaluations/top1-2026-11-27/REPORT.md)
+The trained models are research artifacts. Reproduce their experiments with the recorded release and archived code. The retained commands include `writer_judge.py --help`, `versus.py judge-runs --help`, `writer_tuning.py --help` and `rank_eval.py verify`. The research programs use NumPy, SciPy, scikit-learn and threadpoolctl. Embedding experiments also use ONNX Runtime and tokenizers. The plain pair command and the Writer's draft selection use no learned ranker.
 
-Jamie also read two new drafts blind and liked both, preferring A. Both readers picked B in the primary order and A after reversal, leaving the pair unsettled. Earlier judgments, including the rejected *All My Hands* draft of *A New Body* and the change of view on the ending of *The Weight of Falling Up*, are recorded alongside their exact scope. [Personal ballot](evaluations/top1-2026-11-27/personal/human-ballot.json) · [Historical feedback](evaluations/top1-2026-11-27/personal/feedback.json)
+## Historical Opus experiments
 
-## What it is
+The sections below record the November 26–27 Opus research and its original commands. Their percentages describe those specific samples and readers.
+
+### What it is
 
 Four readers, each of them a model reading once, with no rules about what makes a story good.
 
@@ -42,7 +41,7 @@ Four readers, each of them a model reading once, with no rules about what makes 
 
 What the votes say about each of his questions, over 435 contests: the readers' story was the easier to follow 79 times in a hundred, the one with the bigger payoff 79, the one that gave more of the prompt 76, the one with more heart 75, the one whose talk made more sense 70, the one with more laughs 67, and the bigger story only 59. So six of the seven are things the site's readers reward too. Size is not: he asks for it and they do not vote for it, so it is counted on its own and nothing fitted to the votes will push a story toward it.
 
-## How far it can be trusted
+### How far it can be trusted
 
 A contest is two stories on one prompt where the readers' verdict is as clean as the data allows: the winner has at least twice the votes and 20 or more, it was posted after the loser, neither story plugs its writer, and the two are about the same size. The prompts were split once into study, tuning and sealed (`dataset/splits.tsv`). The sealed contests were opened once, after the judge was finished.
 
@@ -99,9 +98,9 @@ For `judge-8.md`, over 435 contests with the fresh ones in: right 309 times in 3
 
 The mark out of ten is steady from one reading to the next. Two readers given the same 304 stories gave the same mark 155 times and marks within one of each other 291 times.
 
-For comparison, the published benchmark on this same source (LitBench, 2025) reports 73% for the best untrained model judge and 78% for models trained for the job, on pairs chosen less strictly than these.
+LitBench reported 73% and 78% on its separate benchmark. The historical Reddit tests here used different pairs. [Source check](AUDIT.md)
 
-## What does not improve it
+### What does not improve it
 
 Each of these was tried on the same 152 tuning contests. None raised the score.
 
@@ -131,7 +130,7 @@ Seven plain readings of the same 152 contests agree with each other on 116 and a
 
 The lesson is the one the old pipeline taught: a rule handed to a reader gets applied in place of reading, and the result is worse. The judge is asked questions and never told answers.
 
-## Where it goes wrong
+### Where it goes wrong
 
 - **The judge of two stories follows polish.** When the losing story was rewritten in better sentences, with nothing that happens in it changed, it went from 81% to 70%: it changed its choice to the rewritten loser on 17 contests and away from it on 1. Rewriting both stories brought it back to 74%.
 - **So does the mark, a little.** The same rewrite adds a quarter of a mark on average. That is enough to turn close calls: ranking by mark fell from 76% to 69% when only the loser was rewritten.
@@ -142,7 +141,7 @@ The lesson is the one the old pipeline taught: a rule handed to a reader gets ap
 - **It cannot place our stories against people's.** A plain model writer's stories, given the prompt and nothing else, were chosen over the people's winning stories 36 times in 40 retold and 40 in 40 as written; over the top story on prompts where that story got 500 to 2,200 votes, 24 times in 24 retold; and were marked 8 or 9 nearly every time. Either that is what those readers would have voted, or a judge that is a model rates model-made stories above their worth. Nothing in the dataset can tell which, because nothing in it was written by a model. A reader from another family of model was the first outside check (`codex.py`): Codex chose ours 23 times in 24 and 22 in 24 on the same pairs, so it is not one maker's model flattering its own. A person reading is the real check. On people's contests Codex is right 119 times in 152 where opus is right 123, misses mostly the same contests, and adds nothing to a panel. Between two of ours it confirms the choosing (the picked story beat a fresh one 47 to 15) and does not confirm the brief (it preferred the plain writer 17 to 8 where opus preferred the told one 19 to 12).
 - **Its taste leans literary.** Readers who studied the contests it gets wrong, with the votes showing, agreed on the direction: it rewards sentences, voice and clever conceits and forgives a story that stops at its set-up, where the site's readers reward a story that delivers what the prompt promised, finishes, and lands its last line, and forgive rough prose. Telling it so did not help.
 
-## How to use it
+### How to use it
 
 1. Never give it rules about what wins.
 2. **Two stories of ours** (two ways of writing, or a draft and its revision): `versus.py between --judge judge/judge-8.md`, which has the pair read twice by different readers with the order turned round. **A win stands only where both readings choose the story and neither found it the harder of the two to follow**; `between-score` prints that count, with the doubtful wins (one reading found it harder) and the ones that are no win (both did) beside it. Easier to follow comes first because he asked for it first, because the one story he sent back failed on it, and because the votes agree. On 40 such pairs two readings agreed 34 times, and when the story they preferred was cut off part-way they changed to the other on 31 of 34. Two runs of the same plain writer came out as far apart as 22 to 10 on 40 prompts, because one run wrote the better story more often by luck: use 80 prompts or more, and set any lead against what plain against plain gives. More readings do not help with that: the same pairs read again by new readers gave 11 to 19 after 11 to 18. A story against its own revision is the sharpest comparison there is (40 of 40 on planted faults), so where a change is a revision, compare those. **Where the writer has been told what he wants, have the plain reader (`--judge judge/judge-0.md`) read the same pairs as well, and take its count as the verdict.** The seven-question judge chooses after answering his questions, and a writer told the same questions gets more from it than from a reader who is asked nothing: 57 to 13 where the plain reader said 44 to 22. The seven answers then say what changed.
@@ -156,7 +155,7 @@ The lesson is the one the old pipeline taught: a rule handed to a reader gets ap
 10. **Following along, on the story that was chosen:** have two counting readers read it cold, then give an editor the story and their own notes of where they lost the thread, to mend those places and nothing else (`versus.py repair … --with judge/repair-lost.md`). Two readers who saw nothing of each other name the same place in most stories where both stop, and the commonest is a number, date or count that does not agree with another in the story. On 35 such stories the repair changed seven words at the median, and fresh readers then lost the thread 0.33 times a reading against 0.61 in the same stories as written, with laughs, cares and the mark unchanged. An editor asked to find such places without the readers' notes finds almost none. What the repair does not reach is a story whose own device is hard to hold in the head. Have two checkers read it as well (`versus.py alone … --judge judge/check-figures.md`): they list every place the story disagrees with itself about a count, an age, a date, a time or a name, which readers stop at only some of the time. About half of 80 chosen stories had such a place. Before repair, the two checker rounds reported 43 and 41 clashes, flagging 41 distinct stories between them. After repair, fresh checkers reported six clashes in six stories. One of those stories was newly flagged. Determining whether the edit introduced that issue requires checking the changed passage.
 11. The dataset's stories are other people's writing. Rewritten and retold copies of them are made only to test the judge, stay under `tmp/`, and are never committed or used in anything we write.
 
-## Running it
+### Running it
 
 Everything goes through `python3 judge/contests.py`; run it with no arguments for the commands. A run lives under `tmp/judge/<run>/` (pairs, hand-offs, answers) and its key, which no judge is given, under `tmp/judge-held/<run>/`.
 
@@ -192,7 +191,7 @@ Everything goes through `python3 judge/contests.py`; run it with no arguments fo
 
 Each hand-off is given to a fresh agent, on opus, with one line: `Your instructions are in the file <hand-off>. Read it and do exactly what it says. It is the whole of your instructions.` No more than 20 run at once.
 
-## The files
+### The files
 
 | file | what it is |
 |---|---|
