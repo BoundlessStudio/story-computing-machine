@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] He was obsessed and stalked her for years until one day he went too far and broke into her home. He went around touching all her stuff and entered a room, only to find a hundreds of photographs of him all over the walls with hearts drawn over them, and a small altar with his picture on it...

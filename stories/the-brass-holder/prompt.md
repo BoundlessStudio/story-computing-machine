@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In this world, physical appearance depends entirely on personality. All babies are born identical. Beauty is achieved gradually through good thoughts and deeds, while the opposite is true for ugliness.

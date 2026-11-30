@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Your power is reinforcement, adding a sword to another sword increases it's power by 1%. Due to a lack of swords, you kept reinforcing a pebble.

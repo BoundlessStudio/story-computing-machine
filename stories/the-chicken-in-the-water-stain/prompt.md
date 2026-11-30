@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You never really saw yourself as close to your mad scientist of a sibling, but after a terrible accident, you find them standing over you, having restored you to the best of their ability.

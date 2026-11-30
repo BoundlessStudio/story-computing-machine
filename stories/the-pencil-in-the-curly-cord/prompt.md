@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Every time you hire a baby sitter for your little sister, the baby sitter is always gone by the time you get back, and never returns your calls. Curious, you set up a camera to see what happens...

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The princess was secretly never a damsel in distress. She just didn't want to hurt anyone with her powerful magic...One day, however somebody has gone too far and now that villain will see why that princess never defends herself...

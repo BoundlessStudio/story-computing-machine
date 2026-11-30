@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You're supposed to hate each other, yet every encounter draws you both closer. She's a skilled assassin, just like you, and you're both tasked to take each other out...your feelings get in the way of that though...

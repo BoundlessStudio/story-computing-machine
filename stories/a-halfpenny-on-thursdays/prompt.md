@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Many of the strongest and most virtuous knights have tried their best to pull the sword from the stone but they all failed. Therefore you are quite surprised when you see a peasant just casually pull the sword from the stone, clean it and then stick it back into the stone.

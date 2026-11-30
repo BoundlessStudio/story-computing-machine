@@ -812,6 +812,65 @@ On 96 previously unused WritingPrompts IDs, the released Writer won 72–8 again
 
 Jamie chose A, A and B and liked both drafts in Pair 3. He preferred the single plain draft in Pair 1 and the full Writer in Pairs 2 and 3. Both readers picked B in both orders on Pair 3 and split on the first two pairs. Only the plain reader’s Pair 3 choice met its qualification rule. [Personal ballots and prereading predictions](../writer/evaluations/personal-2026-11-28/results.json)
 
+## 29 November 2026 — 662 prompts suggested for the library
+
+Ranked the 5,122 dataset prompts by resemblance to the 340 in `stories/` and listed the best 662, with 60 reserves. The score averages three prompt readers, each cross-fitted so no prompt is scored by a model that saw it. Held-out library prompts land above the 662 cut 76% of the time, against 13% by chance. Decided: no votes, prompt scores or story text were used; the list follows the library’s subject mix; 32 prompts that depend on a franchise, brand, real person or meme were left out because the library has none. 111 of the 662 are in the sealed historical split and are marked. Nothing was added to `stories/` folders. [The list](../stories/SUGGESTIONS.md)
+
+## 29 November 2026 — writing and editing the archive
+
+The archive held 340 distinct prompts. The released Writer produced a story for each, and the plain reader cast 2,464 blind pair ballots across the production runs. Each manuscript received an editorial reading against its prompt and an independent proof. The edits changed 337 stories. Read the seven groups of linked stories together to check details a single manuscript could leave plausible, including the invasion count at the Bay and what the first vampire stole from the sun. [Reading index](../stories/INDEX.md)
+
+Three alternate revisions went back to both paired readers. In *A Single Grain*, the new climax gives Kit a choice about copying his mind and removes a floodgate sacrifice already used in *All Accounts Due*. The plain reader chose the revision in both orders. The seven-question reader preferred the original, so the established selection rule decided the edition. Replayed the saved drafting, judging and editorial decisions and verified each finished file against its original prompt. [A Single Grain](../stories/a-single-grain/story.md)
+
+## 29 November 2026 — importing the ranked prompts
+
+Imported the 662 ranked prompts as `stories/<dataset-id>/prompt.md`. Each prompt matches its dataset source byte for byte. The ranked list links to each imported file. [Imported prompts](../stories/SUGGESTIONS.md#the-662)
+
+Jamie requested a prompt-only import. The Writer and Judge run was paused, and the 162 stories it had already added to the library were saved in its local run archive. At that point each of the 662 imported folders held only its original prompt.
+
+Jamie clarified that the prompt-only instruction applied to the dataset. Restored all 162 original manuscripts, verified each against its saved editorial version, and resumed the Writer and Judge for the rest of the ranked prompts.
+
+One background worker continued during the pause. It saved 49 drafts and 20 ballot requests in the local run archive. The publication records show zero library additions during that interval. The resumed run used those saved requests.
+
+## 29 November 2026 — original stories for the 662 imported prompts
+
+The Writer produced 2,323 drafts for the 662 ranked prompts. The Judge’s plain reader cast 4,646 blind pair ballots to choose among them. Each selected manuscript received an editorial reading against its prompt and an independent proofread. That pass made 2,726 direct edits across 658 stories. The ranked list links each finished story to the prompt that inspired it. [Read the 662 stories in prompt order](../stories/SUGGESTIONS.md#the-662)
+
+Collection editors also read stories together. Two had the title *The Good Scissors*, and both brought back the family scissors near the ending after an early joke about who would keep them. Both readers preferred the existing cryonics manuscript to a full rewrite in both presentation orders. A direct edit kept the photograph of the sisters and changed what Rita does with it. The story took its title from the immigration officer’s opening question. [Do You Have a Return Date?](../stories/do-you-have-a-return-date/story.md) · [The Good Scissors](../stories/the-good-scissors/story.md)
+
+The prompts were the only dataset text used in drafting or judging. A separate check compared the finished manuscripts with all 43,897 archived responses. It found 48 passages sharing at least 19 consecutive words after normalization. All traced to wording supplied in the prompt, including six cases with a corrected typo or a neighboring article or pronoun.
+
+## 29 November 2026 — checking Claude’s editorial pass
+
+Claude’s editing session produced two pilot reports. Each pilot covered 16 stories. The first recorded edits to 14 manuscripts and the second to 13. Twenty later batch jobs show a failed status, some after editing working copies. The final transfer to the library never ran. I compared all 1,002 manuscripts and 1,002 prompts with Claude’s pre-review backup. Every file matched byte for byte.
+
+Exactly 238 manuscripts begin with *The first*. That includes 75 from the original archive and 163 from the ranked prompts. Counting distinct manuscripts containing each whole word gives 124 for “Ruth” and 94 for “Vale.” Claude reported 61 for “Vale.” Its summary also mentioned two possible title mismatches. Their identities remain unverified.
+
+Two pilot findings hold up on the page. In *A Pet Human*, Ada has one of her father’s boots on, and his next sentence leaves it unclear which boot he lost in the well. In *The Good Tape Measure*, Ruby’s text calls the photograph “Dad’s,” although she calls the man in it Grandpa when she explains how she sent the messages. The proposed change to *A New Body* is a matter of emphasis. Fara already turns her shuttle upright between the sill and the descending gate. [A Pet Human](../stories/a-pet-human/story.md) · [The Good Tape Measure](../stories/the-good-tape-measure/story.md) · [A New Body](../stories/a-new-body/story.md)
+
+## 29 November 2026 — editing all 1,002 library stories
+
+Read and independently proofread the 340 archive manuscripts and the 662 original stories written from ranked prompts. The pass changed the prose in 776 stories and corrected six titles. Four of the retitled stories also received prose edits, bringing the total to 778 stories changed. All 1,002 original prompt files matched the pre-review copies byte for byte. The reading index now shows the revised openings. [Reading index](../stories/INDEX.md)
+
+Claude’s full pilot working copies were unavailable. The recorded findings were checked against the 32 local manuscripts, and the repository’s readers reviewed the other 970. Twenty-seven pilot manuscripts received edits. In *The Good Tape Measure*, Ruby now identifies the photograph by the pear her grandfather is eating. The clue gives her mother the right photograph while preserving the later revelation of who sent the messages. In *A Pet Human*, Ada still wears one of her father’s boots. Cutting the sentence about losing a boot in the well lets that image stand. [The Good Tape Measure](../stories/the-good-tape-measure/story.md) · [A Pet Human](../stories/a-pet-human/story.md)
+
+Of the 238 stories that opened with *The first*, 110 now open differently. *Before She Paints the Ending* begins, “A pirate came through the returns slot.” In *Apes in Orbit*, the first rock lands in the humans’ empty chair, the second knocks down the bell, and Mara tells her crew to hold the next shot. Readers also checked the 19 manuscripts in the seven linked groups against their shared timelines. [Before She Paints the Ending](../stories/before-she-paints-the-ending/story.md) · [Apes in Orbit](../stories/apes-in-orbit/story.md) · [Linked stories](../stories/INDEX.md#linked-stories)
+
+The six corrected titles were listed under their new names in the alphabetical index. The folder names stayed in place until the title-based rename below.
+
+| Previous title | Edited title |
+| --- | --- |
+| The Blue Fires of Bittermouth | [A Knock at Six](../stories/a-knock-at-six/story.md) |
+| The Closed Day | [The Second Rule](../stories/the-second-rule/story.md) |
+| The Hollow Cask | [An R with Four Legs](../stories/an-r-with-four-legs/story.md) |
+| The Last Bus to Briar Hill | [There’s a Goose](../stories/theres-a-goose/story.md) |
+| The Noon Hare | [Within Sandwich Distance](../stories/within-sandwich-distance/story.md) |
+| The Seventh Night | [The Paladin’s Trousers](../stories/the-paladins-trousers/story.md) |
+
+## 29 November 2026 — story folders named by title
+
+Named all 1,002 story directories after their published titles. Renamed the 662 ranked folders and 11 archive folders. The ranked list retains the dataset IDs, and `suggestions.tsv` maps each selected ID to its story directory. Updated links in the reading index, ranked list and editorial log. The story, prompt and reference art files match their previous versions byte for byte. [Reading index](../stories/INDEX.md) · [Ranked prompts](../stories/SUGGESTIONS.md#the-662)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.

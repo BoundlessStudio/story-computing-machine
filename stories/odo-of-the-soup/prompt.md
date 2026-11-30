@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The Evil Overlord has begun his final siege on the castle of the only kingdom not under his control. In a last ditch effort, the Princess performs a ritual to summon the Heroes of Old. However, the ritual doesn't work quite as intended...

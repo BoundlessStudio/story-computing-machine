@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Tonight you get to have dinner with your girlfriends parents for the first time. Should be great... except instead of a shotgun, Her dad has superpowers...

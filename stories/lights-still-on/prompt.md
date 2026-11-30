@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Beyond the orbit of Jupiter, humanity watches as two massive fleets of spacecraft materialize and engage in battle. The two powers most likely didn't even notice the pale blue dot further in system, but in a scant 2000 years, the tech left behind would raise humanity to be their conquerers...

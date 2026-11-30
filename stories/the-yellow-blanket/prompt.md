@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Dragon dad is met with an awful choice. His daughter is BEGGING him for a pet princess for her hatchday. He loves her. He wants her to be happy! However, he doesn’t want to start a war with another kingdom. So, he gets a maiden and tells her to act like a princess.

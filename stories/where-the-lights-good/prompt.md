@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You are the girlfriend of a well-known spy. Your job is to look pretty on his arm when he needs you and sit by the pool when he is busy. No you has caught on yet that he is a womanizing drunkard with a gambling problem while you are the real spy...
