@@ -1,6 +1,6 @@
 # Archive stories
 
-1,002 short stories, listed alphabetically by title.
+1,002 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -212,7 +212,7 @@
 | [The Dancing on Thursdays](the-dancing-on-thursdays/story.md) | At eleven, we made the Third Army invisible. At six minutes past, the Dark Lord opened fire on it. | [Prompt](the-dancing-on-thursdays/prompt.md) |
 | [The Dark Side Down](the-dark-side-down/story.md) | The city paid me forty dollars a year to be available in the event of a toaster emergency. Every January I had to go down to Licensing and demonstrate that I could… | [Prompt](the-dark-side-down/prompt.md) |
 | [A Darkness Written Under Skin](a-darkness-written-under-skin/story.md) | The doctor who delivered me checked the soles of my feet, the roof of my mouth, and, to hear Dad tell it, the inside of the pillowcase. | [Prompt](a-darkness-written-under-skin/prompt.md) |
-| [Daughter of the Sun](daughter-of-the-sun/story.md) | On the four hundredth anniversary of my mother’s mercy, the bakers made three hundred buns with my face on them. I was eating my third when a woman in a leather apron… | [Prompt](daughter-of-the-sun/prompt.md) |
+| [Daughter of the Sun](daughter-of-the-sun/story.md) | I had watched my mother become perfect one anniversary at a time. | [Prompt](daughter-of-the-sun/prompt.md) |
 | [Dead Man’s Entry](dead-mans-entry/story.md) | The first time I won the Long Way, I rode the last hundred miles with a broken thumb. The second time, I was supposed to be in New Jersey meeting my parole officer.… | [Prompt](dead-mans-entry/prompt.md) |
 | [Dear Parts](dear-parts/story.md) | The Can Opener paid me in quarters. He kept getting called to pry people out of wrecked cars on his way home from the laundromat, and he said the quarters were all he… | [Prompt](dear-parts/prompt.md) |
 | [Death’s Patron](deaths-patron/story.md) | The god of death knocked three times, then called through the door. | [Prompt](deaths-patron/prompt.md) |
