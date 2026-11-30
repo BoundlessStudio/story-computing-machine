@@ -871,6 +871,16 @@ The six corrected titles were listed under their new names in the alphabetical i
 
 Named all 1,002 story directories after their published titles. Renamed the 662 ranked folders and 11 archive folders. The ranked list retains the dataset IDs, and `suggestions.tsv` maps each selected ID to its story directory. Updated links in the reading index, ranked list and editorial log. The story, prompt and reference art files match their previous versions byte for byte. [Reading index](../stories/INDEX.md) · [Ranked prompts](../stories/SUGGESTIONS.md#the-662)
 
+## 30 November 2026 — starting a story from chat
+
+Chose a leading `[WP]` for a direct story request. Jamie can use the same tag he sees on the prompts in his collection. This project's chat passes the premise to the released Writer and links to its finished manuscript. A hash of the premise identifies the run so a repeat submission can reuse the saved drafts and ballots. A second submission while the Writer is busy reports the active run.
+
+Tested a multiline prompt from chat text, standard input, and a prompt file. All three reached the same run. A different premise got its own directory. The tests also covered a quoted tag, an empty submission, retry after an interruption, and the existing file command with an explicit output path. All eight Writer tests passed on Windows and Linux.
+
+A live tagged submission produced three drafts. The plain reader cast six ballots, and the Writer finished the selected story after two cold readings and two consistency checks. Submitting it again replayed the saved decisions offline. All 20 run files matched the first run byte for byte. [Start a story](../writer/README.md#start-a-story)
+
+Jamie asked to keep attached images as reference art. The chat instructions now direct both prompt attachments and later images for the same story to its library folder, so the originals stay together across Writer runs. [Story folder layout](../stories/README.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.

@@ -1,15 +1,79 @@
+import io
 import tempfile
 import unittest
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
 from brief_writer import MODE, write_with_brief, writing_brief
 from compare import archive, archived, read_comparison
 from flow import initial_picks, judge_challenge, observations
-from write import write
+from write import main, run_lock, write
 
 
 class WriterTests(unittest.TestCase):
+    def test_tagged_message_stdin_and_prompt_file_reach_the_released_writer(self):
+        premise = "Where did Tuesday go?\n\n“Check the café,” said June."
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("write.RUNS", Path(tmp) / "runs"),
+            patch("write.model_settings", return_value={}) as settings,
+            patch("write.write_with_brief", return_value={"prompt": "June found it."}) as draft,
+            redirect_stdout(io.StringIO()) as output,
+        ):
+            prompt_file = Path(tmp) / "input.md"
+            prompt_file.write_bytes((premise + "\n").encode("utf-8"))
+            main(["[WP] " + premise])
+            with patch("sys.stdin", io.StringIO("[WP]\r\n" + premise.replace("\n", "\r\n"))):
+                main(["-"])
+            main(["--prompt", str(prompt_file)])
+            main(["[WP] Where did Wednesday go?"])
+            first, piped, file_run, changed = map(Path, output.getvalue().splitlines())
+            self.assertEqual(first, piped)
+            self.assertEqual(first, file_run)
+            self.assertNotEqual(first, changed)
+            self.assertEqual(first.read_text(encoding="utf-8"), "June found it.\n")
+            self.assertEqual((first.parent / "prompt.md").read_bytes(), (premise + "\n").encode("utf-8"))
+            self.assertEqual(draft.call_args_list[0].args[0], {"prompt": premise})
+            self.assertEqual([call.kwargs["live"] for call in draft.call_args_list], [True, False, False, True])
+            self.assertEqual(settings.call_count, 2)
+
+            # The existing file command passes its complete contents to the Writer.
+            prompt_file.write_text("[WP] " + premise, encoding="utf-8")
+            chosen = Path(tmp) / "chosen"
+            main(["--prompt", str(prompt_file), "--out", str(chosen)])
+            self.assertEqual(draft.call_args.args[0], {"prompt": "[WP] " + premise})
+            self.assertTrue((chosen / "story.md").is_file())
+
+    def test_discussion_and_empty_tags_do_not_start_runs(self):
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("write.RUNS", Path(tmp) / "runs"),
+            patch("write.write") as writer,
+            redirect_stderr(io.StringIO()),
+        ):
+            for message in ("Should we use [WP]?", "> [WP] An example.", "[WP]  \n"):
+                with self.subTest(message=message), self.assertRaises(SystemExit) as error:
+                    main([message])
+                self.assertEqual(error.exception.code, 2)
+            writer.assert_not_called()
+            self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_second_start_reports_active_run_and_can_retry_after_interruption(self):
+        with tempfile.TemporaryDirectory() as tmp, redirect_stderr(io.StringIO()) as errors:
+            out = Path(tmp) / "run"
+            args = ["[WP] A premise.", "--out", str(out)]
+            with self.assertRaisesRegex(RuntimeError, "interrupted"), run_lock(out):
+                with patch("write.write") as duplicate, self.assertRaises(SystemExit) as error:
+                    main(args)
+                self.assertEqual(error.exception.code, 1)
+                self.assertIn("already running", errors.getvalue())
+                duplicate.assert_not_called()
+                raise RuntimeError("interrupted")
+            with patch("write.write", return_value=out / "story.md") as retry, redirect_stdout(io.StringIO()):
+                main(args)
+            retry.assert_called_once_with("A premise.", out, 6)
+
     def test_new_output_uses_released_brief_and_prior_output_resumes_its_recipe(self):
         previous = {"mode": "causal-repair"}
         active = {**previous, "brief": MODE}

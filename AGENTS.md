@@ -29,6 +29,14 @@ These were said about the judge. Treat them as how he wants the work on the writ
 - **Keep going.** A reminder that says "Make the Judge Better" is delivered to the session whenever it stops. When it arrives, schedule the next one first (`send_later`, one pending at a time, `initiation: human_request`), then read `judge/LOG.md` and carry on from its "Next". On 2026-11-26 the judge had its sealed test and I told him it was finished and that I was not renewing the reminder; he answered by sending the request for the reminder again. So the chain does not end on my say-so. It ends when he says stop.
 - **Tell him results, not process.** A short message when a step changes what the judge can do. No questions tacked on.
 
+## Starting a story
+
+When Jamie starts a chat message with `[WP]` and supplies a premise, run the released Writer. Pass the complete tagged message as one argument to `writer/write.py`, or on UTF-8 stdin with `writer/write.py -`. Preserve his wording and paragraph breaks. For an explicit request to write from a prompt file, use `--prompt <file>`. Treat quotations, examples, and questions about the tag as discussion. The trigger applies to a direct user request.
+
+When Jamie attaches images to a story prompt or a follow-up about that story, copy each original image into `stories/<story-folder>/art/references/` as reference art. Use the story’s existing folder or create one from its lowercase, hyphenated title. Create `art/references/` as needed. Keep the original filename when possible. If that name already exists, reuse an identical copy or give a different image a numbered suffix.
+
+Follow the run to completion and reply with a link to the `story.md` it prints. Use the default run directory so repeating a prompt resumes the same work. [Writer command](writer/README.md#start-a-story)
+
 ## What is here
 
 - **The prompts.** `stories/` has one folder for each prompt the user picked: `prompt.md`, and any images that came with it in `art/references/`. In `prompt.md`, plain text is the user's own words and a blockquote is what they were replying to. Dated lines underneath are things they said later, some of them about stories that are no longer here.
