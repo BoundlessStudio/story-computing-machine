@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The host says, “We always asked the contestant to name the year,” and Dennis chooses “his twenty-third year.” Later the host says, “We always took the most recent years first,” and describes letting contestants choose as something they tried “in season two.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The narrator remembers Len saying “about twelve words in France, all of them about swimming.” He also heard Len say “I can hear you” to Arthur and “She wrote that to me about him” about their mother’s letter.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef0-c93e-7702-9651-bf5827d44282",
+  "duration_ms": 9444,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "f2df6fd121a682afa3f118595c3a2bcb98886a7d4dfaa642325f6a7eb0b2904f",
+  "started_utc": "2026-11-27T21:37:06+00:00",
+  "finished_utc": "2026-11-27T21:37:15+00:00"
+}

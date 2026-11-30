@@ -1,157 +1,163 @@
----
-title: The Weight of a Bell
-created: 2026-09-29
-canon: false
----
+The third time Father Pell tried to save my soul, I was trying to get a crowbar under a school.
 
-# The Weight of a Bell
+“If you ask Saint Orra to guide your hands,” he said, “she will.”
 
-The crack ran from the bell's lip almost to its shoulder. Anwen could put a fingernail into it. Someone had wrapped a strip of white linen around the bronze, as if the bell were a hurt wrist.
+“If you put your weight on the other end of this, you will.”
 
-“My mother used to say it could be heard from her bedroom,” Mikkel said. “Even with the windows shut.”
+He put his weight on it. The cellar grating lifted half an inch and caught. Beneath it, brown water lapped at the bottom of the steps.
 
-He had told her that twice since dawn. This time Anwen looked down through the square opening in the belfry floor. The padded cradle waited far below, between the chapel's empty pews. They had taken out six boards to make a path for the bell. Through the gap she could see the soles of the steward's shoes as he went about collecting hymnbooks.
+“Miss Fen?” I shouted.
 
-“It won't sound the same if they mend it,” she said.
+“Still sixteen,” came the teacher’s voice. “Could you stop asking them to count off? They think somebody’s gone missing every time.”
 
-“They'll cast a new one. This one belongs somewhere people can see it.” Mikkel adjusted the chain hoist over their heads. “You should come back for the dedication. The service, I mean. You might find something there.”
+Father Pell and I let the grating settle. The school had sunk crooked into the old quarry, and the iron steps had folded in on themselves. Even if we got the grating free, the gap below it would barely pass a hand.
 
-Anwen tied the loose end of her red wrist cord beneath her sleeve. She had worn it to work for twenty years. Mikkel had noticed it on their first job together and had been trying, in gentle increments, to find out what would make her take it off.
+Up on dry ground, the fire crew was bringing ropes into the baker’s shop. They’d tried the school roof until they saw the chimney go straight down through it.
 
-“I found the side door,” she said. “We brought the hoist in through it.”
+Father Pell took a little woolen cord out of his pocket. I’d seen the same one twice since the city put us on flood duty together.
 
-He smiled, almost sorry for her. “You know what I mean.”
+“Look,” I said. “Since we’re going to be working together, I’m going to make something very clear. I am not converting to your faith. I already have one. And if you keep trying to change my mind, I’ll summon a demon to drag you down to hell if I have to.”
 
-She set down the pencil with which she'd marked the safe path on the floor. The bell was still on its old wooden axle. Nothing was hanging yet. They had time to settle this.
+He wound the cord around his wrist once and tucked the end in.
 
-“Look, since we're going to be working together, I'm going to make something very clear to you. I am *not* converting to your faith. I already have one. And if you keep trying to make me change my mind, I'll summon a demon to drag you down to hell if I have to.”
+“All right,” he said. “I heard you.”
 
-Mikkel glanced at the empty stairwell, as though she had embarrassed them in front of someone. “Anwen.”
+From below, somebody yelled, “Miss, Edmund’s drinking it!”
 
-“I mean it.”
+“I’m checking how deep it is!”
 
-“I know you do.” His voice softened. “That's why I worry.”
+“Use a ruler, Edmund,” Miss Fen said.
 
-She picked up her pencil. He could worry. He could do it without trying to enter her head. “Pass me the short sling.”
+Pell shouted down that we were still there. A child asked him if he had his magic lantern. He said yes.
 
-They worked through the morning. Mikkel was good with his hands, and careful in most ways. He checked each shackle pin by touch and gave the old axle a slow inspection before they freed it. When the steward brought bread and cheese, Mikkel thanked him and bowed his head over his portion. Anwen sat on a packing crate and ate hers. She spoke the names of those who had taught her to work with weight, too quietly for anyone else to hear. Mikkel did not ask what she was saying.
+“Can you open a door with it?” she asked.
 
-By afternoon the bell hung from the hoist, its mouth a little above the opened floor. The chain held its weight. Two guide lines, tied to a padded band around its waist, kept it clear of the square opening's stone edges. Anwen had the west line around a cleat. Mikkel held the east, its spare length coiled beside a cleat near the stairwell. A broad board protected the west edge of the opening. The bell's crack faced Mikkel across the gap.
+“If I can get to your side.”
 
-“The sling takes its weight a little off center,” Anwen said. “When the mouth passes the floor, it will drift west. Keep that line snug until I say *slack*. Don't haul it back if it moves. The hoist will take the weight.”
+I looked at him. The brass lantern was hooked to his belt, wrapped in his coat against the rain. I’d seen him use it once at a fire. He’d carried it up a ladder and opened a third-floor bedroom door straight into the street. A woman had stepped through carrying a bedspread full of kittens. She’d gone back for her false teeth, and he’d held the doorway for her.
 
-Mikkel nodded. He had helped lower machinery heavier than this. Still, he had rung this bell as a boy; she could see him trying not to look at the linen band someone had wound around it. He touched the line, then the catch at his waist, making sure he could pay out rope without letting it run.
+“Any door?” I asked.
 
-They began the descent. Chain clicked through the hoist, one measured length at a time. The steward had gone outside on Anwen's instructions. Below, the cradle looked too small until she followed its corners with her eyes.
+“There has to be a frame left. I hold up the lantern and name a threshold I’ve crossed.” He nodded uphill. “I came in through the bakery’s back door this morning.”
 
-The bell's mouth reached the level of the floor. Mikkel eased his line.
+“Miss Fen,” I yelled. “How’s the door to the cloakroom?”
 
-“Hold it,” Anwen said.
+“Still there. The children are sitting on the hooks.”
 
-“The cracked lip's too close to the east stone. If I give it room—”
+Something cracked under the grating. The teacher told the children to lift their feet.
 
-“It hasn't cleared the west edge. Hold it.”
+Pell turned to me. “When you said you could summon a demon, were you angry or were you serious?”
 
-He looked at the bronze and not at her. His fingers opened a little. The bell drifted west, as she had warned. Its lip pressed into the protective board. Wood broke with a sound too sharp for its size.
+“Both.”
 
-Mikkel hauled at the east line. The bell swung back across the opening. Anwen locked the chain brake and felt the floor quiver under both feet. The cracked lip struck the east stone. A thin bronze flake jumped free and fell, ticking twice on the pews below.
+“Can it get me into the cellar?”
 
-“Let the line go slack,” she said.
+I took my little iron cup out of my tool bag. My mother had used it to make offerings at the roadside, and I’d drunk milk out of it as a child until I was old enough to understand who else drank from it.
 
-He kept pulling. “It'll hit again.”
+“Come up to the bakery,” I said.
 
-“If you pull, it will.”
+The baker cleared a space on her counter. I poured the last of my tea into the cup, set it down, and called for a driver from the Low Road.
 
-He let out one breath, then one hand's width of rope. The bell stopped moving. Dust drifted into the open square. It hung inches from the east stone, the hoist loaded at a slight angle. They could leave it there for a minute. They could not leave it there for a night.
+A hand came up over the edge of the counter. The demon hauled herself onto a flour sack, picked up the cup and drank. She had a tired face and wore one of her horns filed blunt.
 
-Mikkel stared at the new pale scar in the bronze. “I thought I could keep it off the stone.”
+“You could warm it first,” she said.
 
-“You thought I hadn't seen where the stone was.”
+“There’s a school sinking into the quarry.”
 
-“I didn't say that.”
+“Yes. They’ve sent me for the children.”
 
-“You didn't need to.” Anwen crouched to check the west guide. It had not frayed. “We can raise it a little and reset. Once I see whether the lip will clear.”
+The baker set down the kettle.
 
-Behind her, Mikkel said, “When the floor shook, I thought we'd both fall. I thought about what comes after.” He glanced at the red cord at her wrist. “Come to the evening service with me when we finish. You can hear what we believe and leave if you want.”
+“How long?” I asked.
 
-The invitation might have been bearable on another day, after another accident. Here it followed her answer of that morning and the one before it, and the one on the quarry job when he had offered to bring her to a meeting, and the one in the wagon afterward. He could name the lines and their loads. He remembered the steward's instructions about the chapel door. It was only her refusal that fell out of him as soon as he heard it.
+The demon looked at the clock above the bread ovens. “Four minutes, perhaps. When they’re that young I like to get there early.”
 
-“No,” she said.
+“You can take him with you?”
 
-“I only meant—”
+“I can put him through from below. The road passes right under the room.”
 
-“I know what you meant.” She stood. The bell rocked once, very slightly, on the chain. “I told you what I'd do.”
+Pell unhooked the lantern from his belt. “What do you charge?”
 
-Mikkel's expression changed. Not fear. The same concern he'd shown her all morning, with a little weariness beneath it, as though she had made his duty harder.
+“Where are you going when you die?”
 
-Anwen drew her red cord from under her sleeve. It was the one her father had knotted for her when she began to work. His warning about the old words had been that the speaker must answer for them afterward.
+“Upstairs.”
 
-She wound the cord once around her fingers and spoke the name she had been taught. The air at the stairwell darkened. A figure stepped from it, narrow enough to pass between the railings though its shoulders seemed wider than the door. It wore a coat the color of banked coals. Its feet left ash on the boards, and through the gap below Anwen saw that its shadow continued downward past the cradle, into a distance the chapel could not contain.
+“If you ride with me, you’ll come downstairs. You can have the rest of your life first.”
 
-Mikkel let the east line slip through his palms. Its loose end spilled from the coil, and the bell shifted toward the torn board. Anwen pinned the rope under her boot, then made it fast on the stairwell cleat.
+He’d told me about his sister on our first night of flood duty. He’d run us into a mooring post because he’d been showing me how she used to row, taking both oars in his hands and pulling them twice as hard as he needed to.
 
-The visitor looked first at the loaded hoist. Then it looked at Anwen.
+He rubbed his thumb across the lantern’s little glass pane.
 
-“You called,” it said.
+“Do you know if my sister can see me from upstairs?” he asked.
 
-She had heard that voice in childhood stories, but never with her own ears. She had expected heat. She felt cold at the back of her neck.
+The demon set the cup down. “I’ve never been upstairs.”
 
-“I did.”
+“All right.” He put his coat back over the lantern. “Take me.”
 
-The visitor turned to Mikkel. His heels left the floor. He gripped a timber post with both hands, and for a moment Anwen could see something beneath him that was neither stairs nor chapel. A wind rose out of it with the smell of hot iron. The visitor had not touched him. It had only made the distance possible.
+The demon slid off the sack and held out a hand. Then she looked at me.
 
-“Do you ask me to take him?” it said.
+“You called me. You have to say what you want done.”
 
-Mikkel did not speak. Anwen had wanted him to believe her. She had not pictured his empty hands, with rope burns across the fingers, grasping wood while the bell waited above an open floor.
+Pell was standing close enough that I could see flour on his sleeve where he’d brushed against the counter. It had been easier to say it to his face.
 
-“No,” she said. “I asked you to hear me say that I could.”
+“Drag him down,” I said.
 
-The visitor held her gaze. Anwen felt the plain ugliness of that answer. She had used its arrival to frighten him, whatever else she had called it. The cord tightened around her fingers, not by magic but because her hand had closed.
+The demon caught him by the wrist. The floor opened under them with a sound like a chair scraping back. I saw a yellow road and a line of little lights beside it. Then the bakery tiles met again.
 
-“You can take him,” she said. “I do not want you to.”
+We ran to the back door. It opened onto a yard with sacks stacked against the wall and rain falling into a bucket. I took a rope from one of the crew and looped it around the iron hinge. The baker stood beside me with an armful of aprons to dry the children.
 
-Mikkel's heels settled on the boards. The distance beneath him closed. The visitor regarded the two of them, the bell, the gouge in the east stone. Then it walked to the stairwell. At the top step it brushed ash from its sleeve. The ash fell through the boards and was gone before it reached the pews.
+“Was he trying to convert you again?” she asked.
 
-Anwen waited until the stairwell was only a stairwell. She unwound the cord and put it away. Mikkel still held the post. When he let go, the grain of the wood had left pale ridges across his palms. He watched the bell.
+“He stopped.”
 
-“We have to lift it back,” he said.
+We waited for the lantern.
 
-“A hand's width.”
+I had time to tie the rope wrong, undo it, and tie it properly. The baker put the aprons down and picked them back up. The rain filled the bucket enough to change the sound it made.
 
-He reached for the east line.
+Then the yard vanished. Water hit my knees and knocked the baker against the wall. On the other side of the threshold, Father Pell stood chest-deep with the lantern up against the cloakroom lintel. Children were hanging from a row of iron coat hooks. Some of them had their feet shoved into other children’s pockets to help them stay up.
 
-“Leave that,” Anwen said. “It looks wrong, but pulling it will turn the crack into the stone. Put your hand on the chain brake. When I say *up*, give me three clicks. No more.”
+I tossed the loose end to the nearest child. “Hands on the rope,” I said.
 
-He looked at the line lying against his boot. It was what he knew how to control. The brake was hers; she had worked it all afternoon. He stood with his palm on the lever for so long Anwen thought he was going to argue.
+The first girl came through wearing a paper crown that drooped all the way down to her chin. The baker picked her up and the girl said, quite fiercely, “I can stand.”
 
-“Three clicks,” he said.
+So the baker set her down, and she stood.
 
-She took the west guide to its mark. “Up.”
+The bigger children helped the smaller ones along the rope. One boy asked if he could go back for his shoes. Four children shouted his name in exactly the same voice Miss Fen must have used all year, and he came through barefoot.
 
-One click. The bell shifted, and Mikkel's free hand moved toward the east line. He stopped it on his own knee. Two clicks. At the third, the bronze cleared the torn board. He held the brake where it was.
+Then Miss Fen called from the far end of the row. “Edmund needs a hand.”
 
-Anwen pulled out the damaged plank. She laid a pad of folded canvas on the east edge, then moved to the guide line beside him. “Now give it slack. Slowly.”
+He was the boy who’d been drinking the water. His coat had snagged on a hook behind him. Every time he tried to reach round and free it, his face went under. Miss Fen had his head propped on her shoulder, and she was standing on something that shifted every time she moved.
 
-He did. The bell turned away from the stone. They lowered it through the floor with only the small sounds of chain and rope. When the cradle took its weight, the cracked lip touched its padding without a note.
+I followed the rope into the cellar. Pell held the lantern higher as I went past. His wrist shook so badly the glass rattled.
 
-Mikkel kept his hands on the rope after the chain went slack. “I can still feel where the floor went away.”
+“Give me your arm,” I told Edmund.
 
-“I called it to frighten you,” Anwen said. “I didn't need it for the bell. You should hear that from me.”
+He grabbed my collar with both hands. I got one of his sleeves off. The other wouldn’t go, and when Miss Fen’s footing slipped, the weight of all three of us came down on that coat. I could feel Edmund trying to help by letting go of me.
 
-He rubbed at the marks the post had left on his palms. “I think it was evil.”
+“Hang on,” I said, and got my fingers into the lining and tore until he came free.
 
-She had no wish to try to settle that while its ash might still be on the stairs. “You can think that.”
+Miss Fen caught the rope. We went out together. Somebody got hold of my belt from the bakery side. Behind us, Pell came through walking backward with the lantern raised. The instant he lowered it, the yard was there again and a last sheet of quarry water slid under the bread racks.
 
-“I still believe what my church teaches.” He looked at her then, not at the cord under her sleeve. “You told me this morning. I understood. I asked anyway. I won't keep at you about your faith.”
+The baker counted sixteen wet children and one wet teacher. Miss Fen counted them herself anyway. Then she sat right down on the floor and cried. Edmund sat beside her, still in one sleeve of his coat. He put his hand on her knee and left it there.
 
-Anwen let out the breath she'd been holding. “All right.”
+Pell drained the water out of his lantern. I brought him a chair.
 
-The steward returned as they were stripping the slings. His eyes found the pale mark on the bell.
+“Do you know anybody down there?” he asked me.
 
-“What happened?” he asked.
+“My mother.”
 
-Mikkel looked at Anwen, and she wondered whether he wanted her to make the answer easy for him. She was too tired to guess. The bell had been cracked before they arrived; the mark was new. Anyone could see both things.
+“Would she mind if I asked to sit with her?”
 
-“I gave the east line slack too soon,” he said. “Anwen told me to hold it. Put that in the record before you sign.”
+“She’d ask if you’d eaten.”
 
-The steward went to fetch the work sheet. Mikkel stayed by the bell, not touching it. After a while he bowed his head. Anwen could not tell whether he was praying, and did not need to. She rolled the red cord once between finger and thumb, feeling the knot her father had made, then began to coil the lines for the walk home.
+He looked down at the lantern. “My sister used to do that.”
+
+The baker had put a pot on. When the soup was ready, Pell asked if he could say his prayer. He said his sister’s name in it, and then all sixteen of the children’s, including the two who’d fallen asleep against the flour sacks. He remembered Edmund’s surname even though nobody ever used it except Miss Fen, and only when she was really cross.
+
+Afterward I took my iron cup out to the step and poured a little soup into it. Pell came with me, carrying bread. He tore off a piece to leave beside the cup. Then he thought about it and left the whole heel.
+
+“What’s your mother’s name?” he asked.
+
+“Agnes.”
+
+He said it once to make sure he had it right. Then we went back inside to eat while the soup was hot.

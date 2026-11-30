@@ -1,0 +1,68 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s4-022449",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "d2",
+        "d3"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-030257",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "d2",
+        "d3"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-033483",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "d2",
+        "d3"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-034921",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "d3",
+        "d2"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-048088",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "d2",
+        "d3"
+      ]
+    }
+  ],
+  "request_sha256": "48f1bb0bf5eb49f11f5811ebb3681e4001d55d1618e39b300b2dc5b9449ba3f8",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T21:09:58+00:00",
+  "finished_utc": "2026-11-27T21:10:03+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two fairly\nPAIR p002 one fairly\nPAIR p003 two fairly\nPAIR p004 two fairly\nPAIR p005 one fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ed7-f238-7bc0-8de1-7648abce9df7",
+  "duration_ms": 5243,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

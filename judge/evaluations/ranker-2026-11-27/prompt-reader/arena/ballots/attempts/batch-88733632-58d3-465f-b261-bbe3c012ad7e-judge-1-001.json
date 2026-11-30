@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-27T18:45:06+00:00",
+  "finished_utc": "2026-11-27T18:50:06+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "88733632-58d3-465f-b261-bbe3c012ad7e",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "93cbcb21a715d78a61eef95bf19d19f123b107fd6cbca9b28aeff5a71d056850",
+  "error": "CLI timeout"
+}

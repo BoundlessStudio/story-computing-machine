@@ -1,0 +1,101 @@
+{
+  "predictions_sha256": "494fb35c97a10a3c63d3197862b76987b1b806efd4349bed777a5ce8fe1dee1a",
+  "replies_sha256": {
+    "reply-1.json": "3cc9efc5b64e784ba1c5b2bf77ba396092f2066c0330e2753f88869979ac64c2",
+    "reply-2.json": "3e351f4ec2e4f8fb148ad47332153684567a2bfdeb0e1de6df24327ad2d60fec"
+  },
+  "ballots_sha256": {
+    "human-1.json": "fe65605c4309395546a5213c8c008545254d90cd236192b0f04e64726484e471",
+    "human-2.json": "164a275c775d8de9044dce5e2b6fd9226bd9fbd4ea1dcbc0b90e2f87ed044f96",
+    "human-3.json": "d24d9cb52d905e474268f0a462e422c21adfa29d21e8f2bd4be85f89b10f4b0b"
+  },
+  "pairs": {
+    "1": {
+      "human_choice": "A",
+      "likes_both": null,
+      "preferred_version": "single-plain",
+      "readers": {
+        "plain": {
+          "orders": [
+            "A",
+            "B"
+          ],
+          "agreed": null,
+          "qualified": null,
+          "matched": null
+        },
+        "judge": {
+          "orders": [
+            "A",
+            "B"
+          ],
+          "agreed": null,
+          "qualified": null,
+          "matched": null
+        }
+      }
+    },
+    "2": {
+      "human_choice": "A",
+      "likes_both": null,
+      "preferred_version": "full-writer",
+      "readers": {
+        "plain": {
+          "orders": [
+            "A",
+            "B"
+          ],
+          "agreed": null,
+          "qualified": null,
+          "matched": null
+        },
+        "judge": {
+          "orders": [
+            "A",
+            "B"
+          ],
+          "agreed": null,
+          "qualified": null,
+          "matched": null
+        }
+      }
+    },
+    "3": {
+      "human_choice": "B",
+      "likes_both": true,
+      "preferred_version": "full-writer",
+      "readers": {
+        "plain": {
+          "orders": [
+            "B",
+            "B"
+          ],
+          "agreed": "B",
+          "qualified": "B",
+          "matched": true
+        },
+        "judge": {
+          "orders": [
+            "B",
+            "B"
+          ],
+          "agreed": "B",
+          "qualified": null,
+          "matched": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "plain": {
+      "matched": 1,
+      "disagreed": 0,
+      "split": 2
+    },
+    "judge": {
+      "matched": 1,
+      "disagreed": 0,
+      "split": 2
+    }
+  }
+}

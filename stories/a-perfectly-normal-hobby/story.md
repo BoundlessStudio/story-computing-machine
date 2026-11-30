@@ -1,309 +1,115 @@
----
-title: A Perfectly Normal Hobby
-created: 2026-10-19
-canon: false
----
+I learned a spell to make a needle point at something lost. It worked beautifully on my eyeliner and less beautifully on my house key, which was in my pocket. I followed the needle in two full circles before I figured that out.
 
-The first thing Orson Dacre learned about witchcraft was that he needed a better lamp.
+“What are you doing?” Mum asked from the kitchen doorway.
 
-The little print kept disappearing into the crease of the book. He had spent eleven months making his bedroom suitably gloomy, and now, when the gloom might finally be of some use, he had to turn the desk lamp up and put his glasses on. He angled the light across the carpet toward the old cupboard. His bed and the freestanding clothes rail beside it could stay in the dark.
+“Looking for my key.”
 
-*Elementary Witchcraft* lay inside his chemistry revision guide. The covers were approximately the same size. To make room, he had removed the section on acids, which he understood, and kept the section on chemical bonding, which he did not.
+“Try your pockets.”
 
-Downstairs, his parents were arguing pleasantly about whether a film they'd seen contained a second dog. There had been one dog. Orson had counted. He had been waiting six days for them to find something else to discuss.
+This was going to be easier to hide than I’d thought.
 
-He bent over the page.
+I’d started studying witchcraft with Ruth, who ran the secondhand record shop. I went in one Saturday to ask if she had any Siouxsie, and while she was checking a stack behind the counter, I watched her whisper to a price tag. A faded one in front of the two turned black. She looked up and caught me staring.
 
-*Keep an ordinary light at your back. Make a seam in your own shadow. Invite one witchlight. Close the seam before attending to your guest.*
+“It said twelve,” she told me. “The one just needed reminding.”
 
-Below this was a small illustration of a moth, and below that a pronunciation guide considerably longer than the invitation.
+I came back the next Saturday with a notebook.
 
-Orson had bought the book from a box marked HOME AND GARDEN. Its previous owner had underlined things in brown pencil. One sentence in the introduction had been underlined twice: *Admiration is not instruction.*
+At home I kept it inside the sleeve of a battered Sisters of Mercy record. Dad had borrowed a record from me exactly once. He’d put it on at breakfast, listened for thirty seconds, and asked whether the singer was all right. I figured my notes were secure.
 
-He had admired the book for a week. At sixteen, he already knew how long he could admire something before his mother offered to laminate it.
+I needed them to be. Mum worked in a bank and had spent a fortnight helping a woman whose psychic told her to pay nine hundred dollars to lift a curse. All Mum would hear in the word *witchcraft* was the beginning of that story. And actually making a needle turn in front of Dad would be worse. Dad would want a bigger needle and a whiteboard. I wanted to get one thing wrong in private before we put it on a whiteboard.
 
-He'd met his closest friends at an all-ages goth night, under a speaker that made his boots hum with bass. They sent one another songs long after midnight and never asked who he was dressed as.
+Then Dad lost his wedding ring.
 
-His parents liked the goth thing. They liked it so much that his father had made a family-chat album called Our Little Prince of Darkness. It contained Orson in his secondhand velvet coat, Orson learning eyeliner, and Orson standing beside a cake whose black icing had turned everybody's teeth green. His mother had once asked whether he wanted to bring a friend to the cemetery, then suggested making it a picnic.
+He took it off to do the washing up, and between putting it on the windowsill and reaching for it again, it vanished. We pulled out the fridge and found enough dry pasta to make dinner for a mouse. Dad took the sink trap apart. Mum made us tea and said they could buy another ring.
 
-They meant well. That was the difficulty.
+“I know,” he said.
 
-If they found the book, there would be themed bookmarks. There would be a photograph. His father would use the word *warlock* in front of a cashier.
+She went to bed. When I came downstairs an hour later, he was on his hands and knees with a torch, looking under the radiator again.
 
-Orson wanted time to be terrible at this in private.
+I hadn’t thought he cared about the ring all that much. It was plain gold with a flat spot where he’d once shut his hand in the car door. He wore it to paint the fence, and for two summers there had been a fleck of green on it. He could have scraped it off whenever he liked.
 
-He stood with the lamp behind him, facing the old cupboard he'd turned into a clothes alcove. His shadow fell across a row of black shirts, the velvet coat, and a pair of boots still being paid for in birthday money. He pressed his thumb into the shadow's middle and pulled sideways.
+“Your mum put it on the wrong hand at the wedding,” he said from the floor. “I switched it over during the pictures. She still says I could’ve told her.”
 
-Nothing happened.
+“You could’ve.”
 
-He tried the invitation. The last sound caught somewhere behind his teeth. He started again, followed the pronunciation guide, and kept pulling.
+“There were a lot of people watching.”
 
-A white line opened between the shirts.
+I brought my needle down after he went to bed. It pointed straight at the gap below the radiator. From the hall it pointed through the wall at the same spot. I lay down with Dad’s torch and put my hand there. The needle pointed at my fingers. All I came up with was dust.
 
-Orson stopped breathing. The line widened. Behind it stood pale tree trunks, wet black leaves, and stars that were not on his ceiling.
+On Saturday I told Ruth about the dust.
 
-Something small came fluttering through.
+“Things can fall all the way out of the world,” she said. “You can visit the place they end up. You need a door and something of your own that you’d hate to lose.”
 
-The moth settled on his raised hand. It had a white furry body and broad blue wings marked with silver crescents. Light sifted from it onto his black nail varnish. He could feel its six tiny feet.
+“How much would I have to hate losing it?”
 
-He had wanted something strange enough to deserve the room he'd made for it. Now that it was here, he couldn't think of anything suitably solemn to say.
+She waited.
 
-“Hello,” he whispered.
+“Oh,” I said.
 
-The moth cleaned one antenna.
+“You can come home with what you brought or with what you went for. Keep a grip on what you brought until you’ve got the other thing. You’ll need one of them to find the door again.”
 
-Orson held out his other hand. The book had said to offer a direction with one finger and a slow breath. He did, and the moth floated across to it. His shadow swelled and swept along the shirts.
+I thought about asking Dad what he’d give for the ring. Then I imagined him offering me anything I asked for because he thought I was upset on his behalf. I went home and put on my jacket.
 
-He tried again. The moth followed. There was no wire, no battery, no sensible place for the light to come from. He was grinning so hard that his eyeliner felt tight.
+It had started out as a grey denim jacket from a charity shop. I’d dyed it black in a bucket, and the seams had stayed grey. On the back I’d sewn a bat cut from an old velvet skirt. The week before my first goth night, I tried it on and realised the bat had one wing higher than the other. Dad found me at the kitchen table picking out the stitches. He’d held the velvet flat while I sewed it back down.
 
-“Orson?” Dad called from the stairs. “Found you something.”
+When it came time to go, I’d stood outside the venue for ten minutes pretending to check my phone. Then a woman coming out for air said she liked my jacket. I went in while she was still holding the door. Two of my best friends were on the other side, though I didn’t know their names yet.
 
-He clapped the book shut.
+I waited until Mum and Dad were upstairs watching a detective show. I tied a length of black cotton from the jacket’s zipper to the kitchen doorknob, held the needle flat against the door, and turned the handle.
 
-The moth startled upward. Orson pointed frantically behind the velvet curtain beside the alcove, and it went there. Blue light showed through the gap. He pulled the curtain across it, shoved the chemistry guide onto his desk, and turned to the door.
+On the other side, rain was falling through an enormous room. It made the soft sound of rain landing on clothes hung out to dry. The floor was covered in single gloves.
 
-A hanger clicked behind him.
+The thread ran from my chest into the darkness behind me. I pulled on it once and felt the kitchen door tug back.
 
-The thing emerging from the seam in the alcove was too large to have been concealed by the curtain.
+The needle pointed through the gloves. I stepped over a row of lunchboxes with their lids open. There were keys everywhere, some still turning in locks that had nothing attached to them. Under a dripping school blazer, I found a little heap of rings.
 
-Its head came first: a narrow hound's head, carried low, with branching black antlers above the ears. Then a long back, then forelegs so thin they seemed drawn in ink. One paw touched the carpet. The room smelled suddenly of leaves left in a closed bag.
+I’d expected to pick Dad’s out straight away. There were dozens of plain gold bands, and a surprising number of people had shut theirs in car doors. I got down on my knees. The needle swung every time I moved and finally settled on a ring half buried in the wet cuff of a glove. There was a speck of green deep in the crease by the flat spot. I could just get my thumbnail against it.
 
-Orson snatched a shirt from the bed and threw it at the animal's head.
+From a long way off, I heard Mum say, “Did you leave the kitchen door open?”
 
-The hound ducked. Orson made a small, entirely unsolemn sound. The shirt caught on the corner of the desk. In the lamplight its falling sleeve swung an enormous arm over the bright carpet and up the wall.
+The thread jerked. I grabbed the ring and got my jacket halfway off before I stopped. I could still put the ring down. I could go home in my jacket. Mum and Dad would buy another ring, and she could put it on the wrong hand over breakfast and make him laugh.
 
-The hound sprang sideways.
+Then I remembered him on the floor with his cheek against the tiles, holding the torch as still as he could.
 
-Its whole body flattened against the moving shadow, black muzzle snapping at the sleeve's outline. Cloth slithered off the desk. The shadow vanished. The animal spilled back down the wall and gathered itself in the darkness beneath the clothes rail.
+I put the jacket down on top of the glove. One of the velvet wings folded under. I fixed it before I let go.
 
-There was a knock.
+The thread fell loose. For one breath I couldn’t see anything except the bit of wet floor where I was kneeling.
 
-Orson stood between the door and the rest of the room, opened it a hand's width, and said, “Thanks, you can leave it there.”
+Then the ring warmed in my fist. From somewhere to my left came the rattle of our kitchen radiator, the one Dad had been promising to bleed since April. I got up and followed it. The closer I got, the warmer the gold felt, until my whole hand was hot and the kitchen door swung open under it.
 
-Dad, in his mustard jumper, held up a folded phone tripod.
+Dad had the fridge open. Mum was standing at the counter, picking apart a knot of black cotton she’d pulled off the doorknob.
 
-“For your outfit pictures. Found it at the back of the cupboard. You'll get the whole boots in.”
+“Have either of you seen the butter?” Dad asked.
 
-“Great. Thanks.”
+I put the ring down next to Mum’s hand.
 
-“Here, I'll just—”
+Dad shut the fridge. He picked up the ring and turned it around until his thumb found the flat spot.
 
-Dad nudged the door wider with his elbow. Orson moved with it. Beyond his father's shoulder the landing was bright and empty.
+“Where was it?”
 
-The hound waited beneath the clothes. Only the tips of its antlers showed, among buckles and hangers. Behind the curtain, the moth's light was hidden in thick black folds.
+“Under a glove.”
 
-“No room on this desk,” Dad said affectionately.
+“What glove?”
 
-He reached past Orson, turned the lamp aside, and put the tripod down.
+“How would the butter get under a glove?” Mum asked. Then she saw what he was holding.
 
-The bright strip of carpet between the clothes rail and the desk disappeared. Their shadows joined, a dark road running to the open door.
+She took the ring from him and slid it onto his right hand. Dad looked down at it. This time he left it there.
 
-The hound poured onto it.
+It took him a week to notice the jacket was gone. By then I’d gone to another goth night in a cardigan and discovered that everyone still knew who I was. The friend who’d held the door for me said she missed the bat. I said I did too.
 
-Orson caught the lamp by its hot metal shade and swung it back.
+Dad asked where I’d left it while we were putting away the shopping. I told him I’d lost it.
 
-Light struck the carpet. The animal recoiled into the rail's shadow. A cold black nose had been less than a foot from Dad's slipper.
+“Have you looked under the radiator?” he said.
 
-“Careful,” Dad said. “That's hot.”
+I laughed so hard I had to put the eggs down. Then, to my horror, I started crying.
 
-“Yes. Thanks. Please don't come in. I've got something balanced.”
+Dad set the milk on the counter and waited. He did that better than I’d ever given him credit for. After a minute he asked if I wanted him to come with me to the charity shop.
 
-“What sort of something?”
+We found a black denim jacket that Saturday. It fit better than the old one and had deeper pockets. At home I laid it out on the kitchen table and took out what was left of the velvet skirt.
 
-“Something I really need you not to knock over.”
+Dad reached for the Sisters of Mercy. When he took the record out, my notebook slid into my lap. It fell open to the page that said *HOW TO RETURN FROM THE PLACE OF LOST THINGS* in my best handwriting. I shut it while he was lowering the needle.
 
-Dad withdrew his hand.
+“Is this the one where he sounds like he’s dying?” he asked.
 
-“Fair enough. Dinner in five.”
+“Which one are you thinking of?”
 
-Orson shut the door and pressed his back against it. On the other side, his father began whistling as he went downstairs.
-
-The hound lifted its head.
-
-Orson held still. It lowered its head again, staring at the thin, bright strip it hadn't crossed.
-
-He couldn't leave it here. He couldn't let Mum come in. If it got onto the landing, he would have to shout for them to get out of the house, and hope they did that before asking what he meant.
-
-He edged along the lit side of the room and retrieved the primer.
-
-The sentence about closing the seam had a small brown arrow beside it. He followed the arrow down to a footnote.
-
-*The light attracts other inhabitants. Shadehounds move wherever shadows meet. Keep your own shadow small, and do not run.*
-
-“That,” Orson whispered, “should be at the top.”
-
-The book explained closing on the next page. Hold both edges of the seam and smooth them together, from top to bottom, without stopping. He could do that. The hound, however, was on this side of it. He would be shutting a large hungry animal in his bedroom.
-
-Across the room the sleeve of his fallen shirt stirred in the breeze from the alcove.
-
-The hound's ears turned toward it.
-
-Orson looked from the sleeve to the lamp. Then he looked at his velvet coat.
-
-“Dinner!” Mum called.
-
-“One minute!”
-
-“You said that yesterday, and we found you asleep.”
-
-“I'm awake!”
-
-“Then come and eat while it's hot.”
-
-He put the book open on the bed. He read the closing instructions again, slowly, while the coat hangers ticked together in the wind.
-
-“I'm in the middle of something.”
-
-“Bring it down.”
-
-Orson looked at the hound.
-
-“Can't.”
-
-There was a pause.
-
-“All right,” Mum said. “I'll bring yours up in a minute. You needn't stop, but you do need to eat.”
-
-He had perhaps sixty seconds.
-
-He eased the curtain aside and offered the moth his finger. It came down, brushing his cheek with light. The hound pressed itself lower beneath the rail.
-
-The coat was the first thing he'd owned that made him look exactly as he meant to look. Orson took it off the hanger anyway. His throat felt small and dry. He stood close to the alcove so his shadow fell into it, rather than toward the door, and made himself look past the shirts.
-
-The seam had spread to the width of the cupboard. One edge ran down its wooden side. Beyond the threshold, a short stretch of open ground led between the trees. A broad pale stone stood upright at the far side, with black branches tossing above it.
-
-He held his coat up by the shoulders. It cast a long, empty-headed figure onto the leaves beyond the opening.
-
-The hound rose.
-
-Orson pointed above his shoulder, his breath trembling. The moth hovered behind him. Its blue light caught the coat's spread sleeves and made the figure on the leaves darker still.
-
-The hound watched it.
-
-The bright strip barred the hound from the alcove as well as the bedroom door. He would have to let it across.
-
-He backed toward the desk and switched off the lamp. The barrier vanished. Before the hound could turn toward the bedroom door, Orson jerked the coat up. Its blue-lit shadow slid ahead into the wood. He sidestepped back to the alcove and across the threshold.
-
-Cold struck through his socks. His bedroom carpet ended in a sharp line against damp earth. He could still see the corner of his bed, the chemistry guide, the stupid helpful tripod.
-
-The hound came after him.
-
-It flowed through the opening, a long dark body passing without a sound over the wooden sill. Orson retreated sideways, keeping the moth behind his shoulder and the coat's shadow sliding ahead of him over the leaves.
-
-The hound followed the moving outline.
-
-Seven steps took him to the stone. It was taller than Dad, smooth and white on one face. He hung the coat from two low twigs in front of it and brought the moth down until its light cast the coat's outline onto the stone. Wind flapped the empty sleeves. On the white surface, a huge stooping figure beckoned.
-
-The hound crouched.
-
-The wind dropped.
-
-So did the coat's empty sleeves.
-
-For a moment everything was still except Orson's breath. The animal turned its head. It looked at him.
-
-From the square of his bedroom, he heard a plate clink.
-
-“Orson?”
-
-He didn't answer. He crouched close beside the stone, keeping his shadow small against its base.
-
-Mum knocked.
-
-Any moment she'd shift the plate to one hand and try the handle.
-
-The hound's hindquarters bunched.
-
-Orson caught an empty cuff and whipped it upward.
-
-A giant arm lashed across the stone.
-
-The hound sprang. Orson let go and ducked. An antler ripped through the coat as the animal leapt past him. It struck the coat's moving shadow on the stone and spread flat across it.
-
-“Just a second!” he shouted.
-
-He ran for his bedroom.
-
-The moth streaked after his pointing hand. Behind him the coat fell from the twigs. Its shadow shrank and folded. He heard leaves shift as the hound peeled itself away from the stone.
-
-Orson crossed the sill, caught both edges of the opening, and pulled them together.
-
-They dragged at his palms like heavy curtains. He smoothed down from above his head, stumbling onto his knees as the seam narrowed. Through the remaining gap he saw the hound racing toward him along the shadow of a tree.
-
-He pressed his hands to the floor. A dark muzzle struck at the last inch of opening with a dull thump.
-
-The wood disappeared.
-
-He was kneeling among his boots. A hanger rocked against his ear.
-
-“What was that?” Mum asked.
-
-“Coat fell.”
-
-He looked up. The moth hovered over his shoulder.
-
-He clicked the desk lamp on, slid the primer back into its chemistry cover, and offered the moth his wrist. He held very still until it settled. Then he folded the loose black cuff of his shirt over it. The blue light vanished beneath two layers. Tiny feet tickled his skin.
-
-He opened the door.
-
-Mum stood on the landing with a covered plate. She had her green cardigan buttoned wrong, and a tea towel over one shoulder. Beyond her, the ordinary house smelled of roast potatoes.
-
-“You all right?”
-
-“Yes.”
-
-She looked at the tripod, the fallen shirt, the hangers on the carpet, and his socks, which were muddy.
-
-“Are you doing one of those little films?”
-
-Orson swallowed. “Trying something.”
-
-“Well, don't rush on our account. It's nice to see you getting interested in the technical side.”
-
-He took the plate in his free hand.
-
-“Please don't tell the family chat I'm making a film.”
-
-Mum glanced at the folded tripod. “You haven't even made your film yet, have you?”
-
-“No. Not yet.”
-
-She reached up and straightened his glasses.
-
-“Eat first. And open the window if you're getting that hot.”
-
-He waited until she had gone downstairs before letting his breath out. Then he shut the door, set the plate on the desk, and unfolded his cuff.
-
-The moth emerged, shook out its wings, and settled on the edge of the chemistry guide.
-
-“Sorry,” Orson whispered.
-
-It cleaned its antenna again.
-
-He ate three potatoes with his fingers before he remembered the fork.
-
-Later, after carrying his plate down and answering several questions about frame rates with noncommittal noises, Orson returned to the alcove. A ragged piece of velvet lay caught on the sill. The rest of his coat was still in the wood. He drew the scrap free and rubbed his thumb over it before laying it beside the book.
-
-He moved the desk lamp until its bright strip lay across the carpet. He checked the page on closing. Then he checked it again.
-
-This time he made the seam no wider than his thumb.
-
-Stars shone between the shirts. Beyond the pale trunks, high above the clearing, something vast and blue moved slowly across the sky. It had too many wings to be a bird.
-
-The moth left the book and settled on his shoulder.
-
-Orson watched until the blue shape passed behind a cloud. Then he pinched the top of the seam and smoothed it shut, all the way to the bottom.
-
-Dad's voice came through the door.
-
-“Your mum says you're making films. We've got that little microphone somewhere, if you want it.”
-
-Orson looked at the moth. Silver crescents opened and closed against his black sleeve.
-
-“I've got everything I need, thanks.”
-
-“All right. Don't stay up all night.”
-
-Dad went away. Orson took *Elementary Witchcraft* out of the chemistry guide and opened the next chapter.
-
-It was called *Finding Your Way Back*.
+He considered this. Then he sat down beside me and held the velvet flat.

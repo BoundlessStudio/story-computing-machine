@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The old dictator boards “at the last stop,” but the bus makes another stop on the same ride: “At the next stop, he gave [his seat] to a woman carrying two bags of groceries.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e8f-17b3-7b02-82ed-c83c9ed956f4",
+  "duration_ms": 7788,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "9a53f78694abbcde4c0397b5a4b5b40b7694ab7dda143c54e306b00ce13045d3",
+  "started_utc": "2026-11-27T19:50:23+00:00",
+  "finished_utc": "2026-11-27T19:50:31+00:00"
+}

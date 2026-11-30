@@ -1,0 +1,162 @@
+{
+  "field": {
+    "text-raw": {
+      "type": "text-raw"
+    },
+    "text-adjusted": {
+      "type": "text-adjusted"
+    },
+    "semantic": {
+      "type": "semantic"
+    },
+    "semantic-adjusted": {
+      "type": "semantic-adjusted"
+    },
+    "local-top": {
+      "type": "local-top",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.3418013004454266,
+        0.07281616300810363,
+        0.12680793988989109,
+        -0.058694110282711834
+      ],
+      "scale": [
+        0.4661337442092981,
+        0.5184716249154105,
+        0.261970708895835,
+        0.2314889715960825
+      ],
+      "training_exposure": 0.0
+    },
+    "local-joint": {
+      "type": "local-joint",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.3012938077237305,
+        0.09464019377828328,
+        0.15127065599008735,
+        -0.06386671310383248
+      ],
+      "scale": [
+        0.4661337442092981,
+        0.5184716249154105,
+        0.261970708895835,
+        0.2314889715960825
+      ],
+      "training_exposure": 0.0
+    },
+    "local-equal-exposure": {
+      "type": "local-equal-exposure",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.09375972284376889,
+        0.3816533480941413,
+        0.23288096154859275,
+        -0.12458468834754448
+      ],
+      "scale": [
+        0.4661337442092981,
+        0.5184716249154105,
+        0.261970708895835,
+        0.2314889715960825
+      ],
+      "training_exposure": 1.6140471322266587
+    }
+  },
+  "pair": {
+    "text-raw": {
+      "type": "text-raw"
+    },
+    "text-adjusted": {
+      "type": "text-adjusted"
+    },
+    "semantic": {
+      "type": "semantic"
+    },
+    "semantic-adjusted": {
+      "type": "semantic-adjusted"
+    },
+    "local-top": {
+      "type": "local-top",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.11220642038596229,
+        0.12169862845529351,
+        0.01808667921256949,
+        -0.03141610408875961
+      ],
+      "scale": [
+        0.34814331597665926,
+        0.3692796822577609,
+        0.18830191069746618,
+        0.17356266350894986
+      ],
+      "training_exposure": 0.0
+    },
+    "local-joint": {
+      "type": "local-joint",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.11236685275724526,
+        0.12203190569919507,
+        0.018424623634246337,
+        -0.03191551115334465
+      ],
+      "scale": [
+        0.34814331597665926,
+        0.3692796822577609,
+        0.18830191069746618,
+        0.17356266350894986
+      ],
+      "training_exposure": 0.0
+    },
+    "local-equal-exposure": {
+      "type": "local-equal-exposure",
+      "features": [
+        "raw",
+        "adjusted",
+        "semantic",
+        "semantic-adjusted"
+      ],
+      "weights": [
+        0.08972792689169776,
+        0.21741114777264184,
+        0.03128542493604334,
+        -0.039728522259372394
+      ],
+      "scale": [
+        0.34814331597665926,
+        0.3692796822577609,
+        0.18830191069746618,
+        0.17356266350894986
+      ],
+      "training_exposure": 0.6164279457651698
+    }
+  }
+}

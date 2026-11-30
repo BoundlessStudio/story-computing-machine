@@ -1,363 +1,145 @@
----
-title: "The Unopened Ring"
-slug: "the-unopened-ring"
-created: 2026-09-15
-created-at: 2026-09-15T21:11:26-04:00
-canon: false
----
+“By the time my mother told it,” I said, “Annet had cut off all three of your heads.”
 
-# The Unopened Ring
+The queen set down her spoon. “Did she do them one at a time, or did she get a good swing in?”
 
-Merovel had practiced the kneeling part in the carriage. A pause before the word, a glance around the table afterward: that was how her mother had done it, and her grandmother before her. Ildren had gone to one knee before the immortal queen, yes, but only to retrieve his sword. He had never begged.
+“One at a time. There was a speech between each head.”
 
-The ring was harder to manage. Wrapped in her mother's handkerchief, it made a lump inside her evening glove. She had meant to bring a little box, but all the boxes at home had looked either too grand or too much like an apology.
+“How very like her.”
 
-The invitation had been addressed to her mother, who had declined it before the winter was out. Merovel had written in the summer to say she would come instead. She had not explained why.
+I had practiced that part on the train. My mother had practiced it on me whenever I was sick enough to be allowed supper in bed. She used to do a different voice for each head. The middle one had a cold.
 
-Queen Vessarine received her beside a fireplace tall enough to roast the carriage.
+The queen picked up her spoon and asked what Annet’s companions had done while all these speeches were going on.
 
-“You have your mother's mouth,” she said.
+“They fought your wolves.”
 
-“My mother never came here.”
+“Ah. We acquired the wolves at the forty-third dinner. Before that it was geese.” She glanced at the empty chairs along the table. “Your mother was going to come with you, I think.”
 
-“No. She sent a miniature with her letter declining. She disliked travel.”
+“She died in February.”
 
-“She disliked being sick in carriages.”
+The queen put down her spoon again. “What was her name?”
 
-“She didn't say so. How is she?”
+“Ruth.”
 
-Merovel had prepared for questions about the ring, her ancestry, even her modest widow's allowance. “She died in the spring.”
+“I'm sorry about Ruth,” she said, and waited while I got a drink of water down.
 
-“Oh, my dear. I'm sorry.”
+I’d brought the ring in a tin that said GOOD BUTTONS. I pushed it across the table. Inside, under two mother-of-pearl buttons and a safety pin, was a gold band with a hinge so fine you could miss it if you were looking for a crack. The crest stamped into our oldest family papers was half a pear. The ring had the same design, with little cuts in the gold for the seeds.
 
-The queen waited. Merovel found she had nothing ready to put into the space.
+“We were forbidden to open it,” I said. “My mother made me promise twice. Once when I was twelve and once when she was dying. Then she told me to bring it to dinner.”
 
-“Thank you,” she said, and was shown to dinner.
+The queen took her glove off. She wore a gold band, worn almost smooth on the palm side. When she turned her hand over, I saw the other half of the pear. The stem on hers bent toward the stem on mine.
 
-There were three guests, one for each of the heroes who had tried to kill their hostess six thousand years earlier. Invitations went out every hundred years. Families lost their names, acquired children by marriage or adoption, divided into branches that would not speak; the queen's secretaries followed the arguments and invited whoever presently possessed the family relic. Osmer had brought his ancestor's horn. Pelcira wore an arrowhead on a chain. Neither object was subject to a prohibition about opening it.
+“Ours was stolen from you,” I said. “That's what I was told.”
 
-The queen sat at the head of a table shortened, by discreet additions of flowers, to accommodate four. Behind her rose black columns and tall windows in which the moon lay snagged among distant spires. Her hair was redder than the wine. Fine white lace covered her wrists, and when she smiled at a servant, Merovel saw the points of her teeth.
+“I gave it to Annet when we married.”
 
-She wore very little jewelry for a queen. A red stone at her throat, earrings, a thin gold ring on her left hand. Merovel, who had sold most of her own jewelry during her husband's illness, noticed the ring's worn surface. Its face had been rubbed down to something like a small flower.
+The queen crooked a finger and held the two halves together. They made a lopsided pear. There was even a little bruise worked into the gold.
 
-“I understand we may begin with the deeds of our ancestors,” Osmer said, before the soup had entirely settled in its bowls.
+“I bought it from a woman who sold fruit outside the barracks,” she said. “Annet always took the bruised ones. She said if you ate around the bad bit there was usually a perfectly good pear left. Then she'd eat the bad bit on the way home.”
 
-“Certainly.”
+I looked at the ring and tried to fit the woman who ate bruised pears around the woman I'd been raised on. The woman I'd been raised on would have made a speech to the pear.
 
-“Mine led the charge.”
+“Did she really try to kill you?”
 
-Pelcira put down her spoon. “Yours was the cook.”
+“Yes,” the queen said. “She brought five people with her. One of them was her brother. One was a boy who worked in our kitchen. There was a fire in the lower city and I'd barred the west gate against the army outside it. People were burning on the steps. Annet and her friends came for the key.”
 
-“A captain of provisions.”
+“Did she get it?”
 
-“A cook.”
+“She cut my throat and took it off my belt. It took me a little while to get up. By then she was holding the gate open.”
 
-“Who armed himself with a roasting spit when all other weapons failed.” Osmer leaned toward the queen. He had a magnificent voice, which he had been preserving throughout the carriage journey by declining conversation. “At the head of seven hundred men, he broke your outer gate.”
+The old windows rattled in their frames. Somewhere below us somebody dropped a pan.
 
-“Seven hundred,” said Vessarine. “Please, go on.”
+“I took a sword from one of my guards,” the queen said. “I came up behind her. I could see her bracing herself against the gate and I thought, quite clearly, that I wanted her to feel what she'd done to me. I could have looked past her shoulder and seen who she was holding it for. I put the sword through her back.”
 
-He described the gate's destruction, the slaughter of the queen's wolves, and his ancestor's advance across a bridge of burning bones. Her Majesty listened without interrupting. For the wolves he got to his feet and lowered his voice, and she leaned forward.
+She touched the hinge on her ring.
 
-When he finished and sat down, she thanked him.
+“The rings open a little room between them. We used to go there when we wanted an hour to ourselves. As long as both rings were open, you could stay as long as you liked, and when you came out the candle on your bedside table hadn't burned down an inch. If you shut either ring, time stopped in the room, too. Open them both again and whoever was still inside came out wherever the rings were. I put her in there. I slipped her ring off her finger and shut them both. She was still breathing.”
 
-“Were there really seven hundred?” Pelcira asked.
-
-“At the dinner before last there were two hundred,” the queen said. “Last century, five hundred. Your family has recruited well, Osmer.”
-
-He laughed, after checking her expression. “Numbers do suffer in the telling.”
-
-“Your ancestor came through a kitchen window. He had brought two friends and a ladder.”
-
-“Then why hear me out?”
-
-“I hadn't heard the wolves.”
-
-Osmer looked pleased despite himself. He helped himself to more soup and asked whether she had liked that part.
-
-The queen said she had.
-
-Pelcira's ancestor had once been an archer. In the version she told over the fish, he could split a hair with an arrow in darkness. She demonstrated its flight with a breadstick and nearly struck Osmer's glass.
-
-“He was blind, of course.”
-
-“Eventually,” said the queen.
-
-“We say from birth.”
-
-“He read a note aloud to me.”
-
-“Perhaps someone had taught him the words.”
-
-“Perhaps.”
-
-Vessarine turned her fish with delicate, exact movements. She seemed capable of granting Pelcira a blind archer for the length of a meal. Merovel wished her mother could have seen this. She would have collected enough small absurdities to enliven the rest of her life.
-
-The room itself, Pelcira learned, was only nine hundred years old. The oldest chandelier had been bought secondhand. Vessarine disliked the stone angels beside the windows but had grown accustomed to hanging winter greenery on them. At the first dinner, the guests had sat on cushions and eaten from a common dish. At the twentieth, everyone had considered it indecent for a woman to show her ears.
-
-“I spent forty years with a toothache because no dentist would see me without the veil,” the queen said.
-
-“You can have toothache?” Merovel asked.
-
-“Those at the back are quite ordinary.”
-
-She smiled, and for a moment Merovel could imagine forgetting the points of the others.
-
-By the time the roast arrived, she had taken the ring out of her glove. It lay in its handkerchief on her lap. She rubbed the small gold hand that formed its face, feeling the shallow grooves between the fingers.
-
-Her mother had permitted her to hold it only once. Merovel had been a newly married woman then, proud of her husband, annoyed by his habit of arriving late. Her mother had told the story of Ildren's fidelity: how he had worn his dead wife's ring into the queen's hall, how he had resisted beauty and terror alike, how he had knelt only to retrieve his sword.
-
-Merovel had remembered that story through a marriage considerably less grand than Ildren's. Sometimes with comfort, sometimes with irritation. Her husband had never become punctual.
-
-“And now,” Osmer said, “the kneeling.”
-
-“Ildren brought her to her knees,” Merovel began.
-
-“I thought it was the other way round,” said Osmer.
-
-“Do let her tell it,” Pelcira said.
-
-Merovel started again. She described the blade against the queen's throat, the refusal of a crown, the offer of a thousand years of life. Her mother had always made the offer sound almost reasonable. Merovel heard herself rushing through it, eager to reach the part she knew best.
-
-“He knelt,” she said, and paused. “But only to retrieve his sword. He never begged.”
-
-Vessarine looked at the handkerchief on Merovel's lap.
-
-“Your mother told you that?”
+I looked at the two rings. “She's in there now?”
 
 “Yes.”
-
-“Did she tell you anything else about him?”
-
-“A great many things.”
-
-“I'd like to hear them.”
-
-Merovel disliked the careful kindness in her voice. “Was Mother right that he didn't beg?”
-
-The queen placed her knife beside her plate. “He did ask me to spare his friends.”
-
-“But he didn't beg.”
-
-“Merovel, they were going to be hanged.”
-
-Osmer lowered the horn he had been about to show Pelcira.
-
-“He was wounded,” the queen continued. “Standing hurt him. I remember wishing he'd sit down.”
-
-“And did you spare them?”
-
-“Yes.”
-
-Merovel pulled the handkerchief onto the table. “Then perhaps the rest is true. We still have the ring. He never took it off.”
-
-She unfolded the linen. It was a narrow hoop, slightly crooked, with one tiny hand laid across its face as if guarding something. A worn nail caught the candlelight.
-
-The queen reached for her wine, missed the stem, and left her hand on the cloth.
-
-“You brought it.”
-
-“It came to me when Mother died.”
-
-“May I see it?”
-
-Merovel moved the handkerchief toward her. Vessarine touched the gold with the tip of one finger, turning it so the little hand lay palm-down.
-
-“He wore it hard,” she said.
-
-“He wore it faithfully.”
-
-“Yes.”
-
-There was finally something they agreed on. Merovel felt a foolish wish to take the ring back before the queen could spoil it.
-
-Instead Vessarine slid the linen toward her. “It's yours.”
-
-“It opens,” Merovel said. “The hand lifts. But we aren't allowed.”
-
-“Who told you that?”
-
-“Everyone. My mother. Hers. There's something of you shut inside it. If we open it, you can have him again.”
-
-The queen stared at the gold hand.
-
-Merovel looked from the ring to her. “Can you?”
-
-“No.”
-
-Merovel had expected amusement. The answer was so plain that she could not immediately find another question.
-
-Osmer turned a hand in the air. “It may be a figure of speech.”
-
-Pelcira pressed his sleeve down against the table until he stopped.
-
-“Ildren gave it to his eldest daughter when his fingers swelled,” Vessarine said. “Near the end. I knew she'd kept it. I didn't know what she'd said about it.”
-
-“You were there?”
-
-“Yes.”
-
-The hand was no larger than Merovel's smallest fingernail. She could see the hinge at the wrist now, almost filled with dark material. She had seen it before and avoided looking closely. Her mother had died in bed, calling for a sister dead since childhood. During the last hours, Merovel had obeyed instructions that no longer made sense because obedience was still something she could give.
-
-She put her nail under the little fingers.
-
-“At the thumb,” said the queen. “Don't pull. Press it inward first.”
-
-Merovel looked up.
-
-“I used to do it for him.”
-
-The thumb moved. The lid rose reluctantly, exposing a hollow no deeper than a drop of wine. Letters had been cut into the sheltered gold.
-
-Merovel knew the old letter forms from the copied inscription on Ildren's tomb. She sounded them without meaning to.
-
-Vessarine.
-
-Her hostess took off her own ring.
-
-It, too, bore a hand. Seen alone, its curling fingers had looked like a worn flower. Merovel lowered the lid of her ring until the catch held. The queen set her hoop beside it, turned it once, and fitted their uneven edges together. The hands clasped. What had looked like a crooked ring became half of a wide, neatly joined band.
-
-There was no flash or music. One edge clicked against the other. The queen had a pale groove around her finger.
-
-“He was my husband,” she said.
-
-Merovel rubbed the groove the little lid had left beneath her nail.
-
-“He had a wife.”
-
-“She died before he came here.”
-
-“We come from her.”
-
-“Yes.”
-
-“So you aren't—”
-
-“No.” The queen waited until Merovel looked at her. “I'm not your grandmother.”
-
-That should have made it easier. Instead Merovel thought of her mother reciting the tale, pleased with the pause before *knelt*, and felt suddenly angry with the woman whose name was inside the ring.
-
-“You let us say all that.”
-
-“I did.”
 
 “For six thousand years?”
 
-“At the first dinner, his granddaughter would not believe me. At the second, they knew he'd lived here but said I'd bewitched him. By the third, he'd escaped me. I grew tired of arguing with people who took every point I won as proof I'd enchanted them.”
+“For her it's been the length of a breath.”
 
-“You could have shown them your ring.”
+I got up. I had no idea where I was going. I made it as far as the window, which was too high to see the ground from unless you put your forehead against the glass.
 
-“I did. A piece of jewelry wasn't much of an argument against a dead mother.”
+“My mother thought there was poison in it,” I said.
 
-Merovel folded her hands below the edge of the table. On the linen, the two gold hands remained clasped.
+“I gave that ring to Annet's daughter, Nella. She was nine. I told her she must never open it, and she asked when her mother was coming home. I said I would tell her when I knew.”
 
-“Did you offer him a thousand years?”
+“Did you ever go back?”
 
-“I couldn't. I've never known how to give anyone this.” Vessarine touched the bare place on her finger. “I offered him the rooms next to mine. He said they faced the wrong way for morning light.”
+The queen looked down at the tin. “I went back when she was eighty. She took my hand and said she would fetch the ring if I could bear to open mine. I asked her to give me another day. She died that night. At the first dinner I thought I would ask her grandson what she'd done with it. He was so pleased to tell me about the geese.”
 
-“After he tried to kill you?” Pelcira said.
+“Were there even geese?”
 
-“Eleven years after.”
+“One,” she said. “It belonged to the kitchen boy. It was a foul-tempered animal and I would happily have fought it.”
 
-Osmer let out a breath. “There must have been rather a lot in between.”
+I laughed. It came out badly. I pressed my forehead to the glass.
 
-“There was a truce. His friends went home. He came back as an envoy, and then he came without a message.”
+“Why keep inviting us?”
 
-“Were you beautiful then?” Merovel asked, and immediately wished she hadn't.
+“Your family tells good stories. And every hundred years I could see that something she'd loved was still in the world.”
 
-The queen considered her with something close to her earlier amusement. “Much as I am now. My hair was shorter. He said it suited me better.”
+Outside, the roofs ran down the hill in rows. My mother had bought a new dress for this. She'd hung it on the wardrobe door in its bag, and in her last weeks, when she could scarcely cross the bedroom, she'd still turn her head whenever I brushed past it. I had spent three months wishing I could go back to one of the evenings when she could eat, when she could laugh without coughing. I could see how a person with a room like that might keep finding reasons to leave the door shut.
 
-Merovel looked at the enormous red fall over her shoulder.
+I went back to the table and picked up Annet's ring.
 
-“He was very insistent,” Vessarine added. “We were married for thirty-four years. I let it grow for most of them.”
+“Will she die if we let her out?”
 
-Pelcira laughed once, uncertainly. The queen smiled at her, then looked down at the rings again.
+The queen nodded. “I've had every physician in the kingdom describe to me what can be done for that wound. They all ask how long ago it happened.”
 
-The servants came to take the roast away. Plates lifted, a fork fell, somebody asked whether the guests would like the sweet wine. Merovel was grateful for these people who could still remember what they were doing. She wanted the whole table cleared and everyone sent out; she wanted Osmer to begin the wolves again so she would not have to say anything.
+I thought about the two things my mother had asked me to do. I'd brought it to dinner. I dug my thumbnail into the seam opposite the hinge. It gave with a small click.
 
-She settled for asking, “Why would his daughter forbid it?”
+The queen held her own ring between her thumb and forefinger. For a while I could hear the fire settle in the grate.
 
-“She hated me.”
+Then she opened it.
 
-“Because you were his enemy?”
+A woman sagged against her. The queen caught her under the arms and went down with her onto the carpet. Annet had gray coming in at her temples, and a damp streak of soot across her face where she'd wiped it with the heel of her hand.
 
-“Partly. Because I had him here when she wanted him at home. Because he was happy, and she thought that insulted her mother. She told me those things herself. She may have had other reasons.”
+“The gate,” Annet said.
 
-“Did you try to be kind to her?”
+“It stayed open. Four hundred and six people came through.”
 
-“I bought her things.” The queen rubbed a spot of wine from the table with her thumb. “She asked me to stop.”
+Annet closed her eyes for a moment. Then she saw me, kneeling across from her with the open ring in my palm.
 
-Merovel thought of the miniature her own mother had sent, and of the queen still keeping it somewhere in this house when Merovel and everyone who had known her mother were dead.
+“You have Nella's ears,” she said.
 
-“You still invite us.”
+I put a hand up to one of them. They stuck out. I'd spent twenty years arranging my hair over them.
 
-“I like hearing what survives.”
+“I'm her great-granddaughter,” I said. “A lot of times over.”
 
-“Even the wolves?”
+Annet looked up at the queen. The queen told her how long it had been. Annet's face changed. She turned it into the queen's sleeve, and the queen bent over her and said, very quietly, “I should have brought you home.”
 
-“Sometimes especially those. I've had some very dull centuries.” She looked toward Osmer, but he was occupied with the clasped hands. Her attempted smile faded. “There used to be more little things. His granddaughter knew how he peeled an apple. Once a boy came who had the song the cook used to sing. Only half of it, but I'd forgotten there was a song.”
+After a while Annet asked me if I knew anything about Nella.
 
-“My ancestor?” Osmer asked.
+I knew almost nothing. I'd heard a thousand things about the woman on the carpet and could remember exactly two about her daughter.
 
-“Yes.”
+“She taught all her children to read,” I said. “And we still make her honey cake.”
 
-He sat back, evidently making room for this.
+“Oh God,” Annet said. “Does it still sink in the middle?”
 
-Merovel could remember nothing about apples. Their family did have a saying about leaving one boot where a person could find it, but no one had ever explained it, and this did not seem the moment to mention boots.
+“That's where you put the cream.”
 
-“Mother said Ildren never laughed at a woman,” she said. “She thought that was the proof of a gentleman. A man might be brave and still laugh at you.”
+Annet laughed once. It hurt her. The queen held her closer, and I told her about the cake anyway. I told her how my mother used to make me eat the edges first so there'd be something left to hold the cream in. How she'd give up halfway through and get us spoons.
 
-The queen's mouth moved.
+By the time I finished, Annet had stopped breathing. I sat with the queen until the fire went out.
 
-“He did?”
+At dawn a clerk came in for the account of the dinner. He carried a book with sixty ribbons sewn into the spine. He turned to a fresh page and asked me for the names of the heroes.
 
-“Oh, yes.”
+I looked at the queen. Her dress had dried stiff where she'd held Annet.
 
-“Cruelly?”
+“Start with the boy from the kitchen,” she said. “His name was Tom. I'll tell you what I did to him.”
 
-“Once. I had tried to sing something. I was proud of it.”
+It took most of the morning. She remembered the names of all five who had come with Annet and which of them had made it home. When the clerk read it back, she made him put in the part about borrowing the sword. Then she signed her name and gave me the book to take to my family.
 
-Merovel waited.
+At the door she asked whether I thought they'd come to the next dinner.
 
-“I didn't sing in front of him again for a long time.”
+“My niece turns nine on Sunday,” I said. “There'll be honey cake. You could come to that.”
 
-Beyond the windows, clouds had covered the moon. The queen's face had changed in the candlelight, though Merovel could not have said how. She had the same smooth skin, the same red eyes. It was her mouth, perhaps, held still around something she had not intended to remember.
+She looked down at the ring, still open on her hand.
 
-“My husband laughed when I fell off a horse,” Merovel said. “Before he came to help me.”
+“Will your niece mind if I bring pears?”
 
-“Were you hurt?”
-
-“Not badly. I was furious. He kept saying he wouldn't have laughed if he'd known I was hurt, and I kept saying that was exactly the difficulty.”
-
-Pelcira nodded with such vigor that her arrowhead struck her glass.
-
-“He was usually kind,” Merovel said. “My husband.”
-
-“Ildren too.”
-
-Merovel thought she might cry, but the feeling passed while she looked for her wine. She had used the handkerchief for the ring. Her mother's initials lay underneath the little gold hands.
-
-“May I have my half back?” she asked.
-
-“Of course.”
-
-Vessarine separated the hoops. She moved slowly, turning them until the fingers disengaged, then lifted the little hinged hand once more. For a moment she looked at the name inside. She left it open and placed the ring on the linen.
-
-The queen put her own half back on. It settled into the pale groove.
-
-“Did he ever hear you sing again?” Merovel asked.
-
-Vessarine looked up, surprised. “Yes. He got so deaf in one ear that I could sit on that side and sing anything I liked.”
-
-Osmer made a small sound into his wine.
-
-“He could still see me,” she said. “He knew perfectly well. He'd pretend I was making conversation and give me the most unsuitable answers.”
-
-“What sort of answers?”
-
-“I can't remember. No, wait. There was something about a goat.”
-
-Pelcira drew the dish of preserved cherries toward her. Osmer, who had stood up for the wolves, stayed in his chair. Merovel closed the little hand over the name, pressed the thumb until it caught, and slipped the ring onto her own finger. It was too large; she held it in place with her thumb.
-
-The queen began with the goat, stopped because she had begun too late, and went back to explain a quarrel over a ruined pair of slippers. She confused which winter it had been. She laughed before she reached the part that was funny and had to try again.
-
-Merovel leaned forward. This part she wanted to get right.
+“She'll eat the good bits,” I said. “You'll have to see to the rest.”

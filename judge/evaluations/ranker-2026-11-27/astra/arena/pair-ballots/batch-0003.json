@@ -1,0 +1,118 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "30188d0e-f401-48bd-9dc4-c8f80e78a96b",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "305a4d3b-1e1c-4b38-b48e-84d87ed78b46",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "3acfa223-389f-43cf-8c65-96ef9e3f2dab",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "3b779990-9573-4248-b691-597a3d065ad1",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "3e017a27-ac91-42d6-a1b8-7c1c1fe9d566",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "4162872b-0258-4105-b437-09fd3222415f",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "44b8085b-d699-47ae-ad65-c73c8a19c829",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "4740a40c-b293-4e07-aa10-cb4970c97a24",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "49ca5c5f-d52b-42d4-940f-701ac4a4b62d",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "4ec36041-23a2-4a50-89c9-cc2c7fec9105",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "f2bc3568ffcbc15f0a897f9af6365dd4def9fa1d57c5e9cb70cfdb036176dfe9",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:16:35+00:00",
+  "finished_utc": "2026-11-27T18:16:51+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=one heart=two laugh=same talk=one size=two payoff=two prompt=two\nCMP p002 follow=two heart=two laugh=two talk=same size=two payoff=two prompt=two\nCMP p003 follow=one heart=two laugh=same talk=one size=one payoff=one prompt=one\nCMP p004 follow=two heart=one laugh=same talk=one size=one payoff=one prompt=one\nCMP p005 follow=two heart=one laugh=two talk=two size=two payoff=one prompt=one\nCMP p006 follow=one heart=two laugh=two talk=two size=two payoff=two prompt=two\nCMP p007 follow=two heart=two laugh=same talk=two size=one payoff=two prompt=two\nCMP p008 follow=two heart=one laugh=one talk=one size=two payoff=two prompt=one\nCMP p009 follow=two heart=two laugh=two talk=two size=two payoff=two prompt=two\nCMP p010 follow=two heart=one laugh=same talk=same size=one payoff=one prompt=one\n\nPAIR p001 two fairly\nPAIR p002 two sure\nPAIR p003 one sure\nPAIR p004 one fairly\nPAIR p005 one fairly\nPAIR p006 two fairly\nPAIR p007 two fairly\nPAIR p008 one toss\nPAIR p009 two sure\nPAIR p010 one sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e39-394f-71e3-a5de-c34c0479a53d",
+  "duration_ms": 15996,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

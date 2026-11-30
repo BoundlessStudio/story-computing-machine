@@ -1,359 +1,97 @@
----
-title: Late Onset
-created: 2026-10-19
-canon: false
----
+My sister was warming up my coffee with her thumb when I had my first hot flash.
 
-The first thing I levitated was a Number Six bus. This was inconsiderate of me. It was already running late.
+“Oh,” I said, and grabbed her wrist. I thought I was going to faint. What I actually did was make a sound like a dog being let into a room it had spent all day trying to get into.
 
-I had just come from the doctor's, where we had discussed my sleep, my periods, and the sudden conviction, several times a day, that someone had installed a furnace behind my breastbone. Menopause, she said. We made a plan. I put the leaflet in my handbag beside the train tickets for my walking holiday and went out into the afternoon.
+“You can take your cardigan off,” Ruth said.
 
-At the bus stop the heat came again. I pulled off my green raincoat and put one hand against the bus while I untangled the sleeve from my watch.
+“I’ve got a bra and a grocery receipt on under this.”
 
-Its tyres left the road.
+She poured me a glass of water. By the time I’d drunk it, my coffee had gone cold again. Ruth stuck her thumb back in.
 
-For a moment I thought I was fainting. The whole bus seemed to move strangely against the stationary shelter. A man inside rose out of his seat, still holding his newspaper open. The driver's cap hovered above his head.
+We waited.
 
-My hand slid up the warm metal. I snatched it away. The bus bobbed a little higher, then came down hard enough to make the shelter rattle.
+“Maybe use a clean finger,” I said.
 
-The driver opened his window.
+She gave me a look, then tried every finger on both hands.
 
-I said, "I'm terribly sorry."
+Ruth had been warming drinks that way since she was thirteen. She’d made a small business of it at hockey games until the concession guy complained. When my daughter was a baby, Ruth used to warm a bottle in the dark without getting out of the rocking chair. I’d come downstairs and find the two of them fast asleep, the bottle still in Ruth’s hand.
 
-He looked at me. He looked at the tyres.
+I was fifty-two. I’d carried the mutation all my life. At twelve I used to spend whole afternoons trying to push quarters across my desk with my mind. At seventeen I spent one last afternoon doing it, in case I’d been a little hasty about giving up.
 
-"Was that you?"
+The doctor found six cases like mine in a registry. All in women whose periods had gone irregular or stopped. All first noticed during a hot flash. In the longest case, the person who’d lost a power had been without it for eleven years.
 
-I was fifty-three. I had owned a bookshop for twenty-seven years. I had brought up a daughter, learned to dance reasonably well, and finally sold my share of the shop to a partner who enjoyed ordering calendars. I had never, before that afternoon, been a plausible answer to this question.
+“Does that person miss it?” Ruth asked.
 
-"I don't think so," I said.
+The doctor scrolled down a little. “It doesn’t say.”
 
-Then my watch rose away from my wrist, taking my hand with it.
+I bought Ruth an electric mug warmer. She thanked me and plugged it in. A week later she told me she kept leaving it in the wrong room.
 
-*
+“I had this thing in every room,” she said, holding up her thumb.
 
-I had tested positive for the mutation at thirteen. My parents had bought fire blankets and taken the glass out of my bedroom door. At school I wore a yellow wristband for three years, so a teacher would know to press the red button if I became unusual during a lesson.
+At home I took to wearing cotton gloves. My daughter, Tess, drew a little black bow tie on each one.
 
-Nothing happened. The glass went back. By twenty, when even the slow starters had started, I was delighted to be ordinary. The girl who sat behind me in chemistry had spent her sixteenth birthday giving an interview about the ethics of lightning. I had spent mine failing to kiss a boy behind the bowling alley. Nobody had asked me to defend this publicly.
+“For when you have to handle a fancy document,” she said.
 
-Thirty-three years later, the agency physician turned my old screening record toward me on her desk.
+She was sixteen and could jump from one place to another. She had spent three years learning to take things with her. A backpack had been easy. A full bowl of cereal had taken most of a summer. For her driving test she wanted to jump into the passenger seat and ask the examiner if they could skip straight to parallel parking.
 
-"Same marker," she said. "It's active now."
+There was one jump she’d never had to learn. Whenever she passed out, she went straight to her own bed. We’d found that out when she fainted during a blood draw. The nurse still had the elastic band in her hand when Tess texted me a picture of our cat and asked if she could stay home for the rest of the day.
 
-"Bit late."
+After the appointment with the doctor, she caught me watching her button her coat.
 
-"Yes."
+“I like it,” she said. “I know Aunt Ruth’s was small, but she liked hers too.”
 
-"The other doctor said menopause."
+“She did.”
 
-"Another major transition. It may be relevant. We don't know enough yet."
+“I want to keep mine.”
 
-She did not sound pleased to be handed an interesting case. She sounded annoyed that the screening system had no box for it, which I appreciated.
+I told her I wanted her to keep it. She pulled my hand out of my pocket and straightened the bow tie where it had gone crooked across a knuckle.
 
-My daughter rang while I was waiting for the induction officer.
+The fire started in the downstairs apartment on a Saturday. I was at the hardware store wearing my fancy gloves and trying to work the little plastic bag dispenser in the aisle with the loose screws. By the time I got home, there was smoke coming out of the eaves and a fire engine parked across our driveway.
 
-"Are you hurt?" she asked.
+Tess was on the front walk with our downstairs neighbor, Mr. Bell. He was in his socks. Tess had one arm under his and was trying to get him to sit. He kept asking her where his glasses were. They were in her free hand.
 
-"No. Neither is anybody on the bus. They've checked."
+I saw her pass them to him. Then her knees bent and she vanished.
 
-"Good. I've watched it eleven times."
+I told the first firefighter I reached where she’d gone. He looked up at her bedroom window. Smoke was coming out around the air conditioner. He called to somebody on his radio and two people swung a ladder off the truck.
 
-There was a pause.
+Then Tess was kneeling on the front walk again. She drew in one breath and coughed so hard she put both hands on the ground. I got down beside her.
 
-"You're not cancelling your trip, are you?"
+“You got Mr. Bell out,” I said. “He’s right over there.”
 
-I looked down at my handbag. Six weeks until the sleeper train, then eleven days crossing the ridge country on foot. I had chosen the route myself. I had paid extra for a room with a bath at the far end. Nobody was coming with me.
+She tried to look. Her head dipped and my hand closed on a patch of warm concrete.
 
-"I don't know," I said.
+I’d spent twelve years standing outside that bedroom calling her down for dinner. When she got old enough to want a lock, we’d let her pick it out. She chose one with a keyhole big enough to slide a note through, which I’d done whenever we fought and I ran out of ways to sound reasonable through the door. Now I watched a firefighter knock the glass out of her window with the end of a tool.
 
-That was the first part of the afternoon I truly resented.
+He went in. I heard somebody tell him over the radio that she could disappear on him. Then the smoke shifted and he was at the window with Tess under the arms. I saw her purple sock catch on the sill. She tried to kick it loose. He freed it with his glove.
 
-*
+He got one boot onto the ladder. Tess went limp in his arms, and then he was holding air.
 
-Joss Bell came into the waiting room with a tablet and a pencil behind his ear. He had short black curls, a yellow flight jacket, and the narrow, unfinished look of someone who might yet grow into his own elbows.
+The back of my neck was getting hot under my hair. I thought of Ruth in the doctor’s office asking a question nobody had thought to put in the registry.
 
-"Delia Moss? I'm your instructor."
+“Tess,” I called. I’d done this when she was learning, stood in the driveway with my eyes closed so she could try arriving exactly where my voice was. I kept my voice level the way I used to then. “Same spot. Right here with me.”
 
-"How old are you?"
+She landed half across my lap. I could feel her ribs working against my arm.
 
-"Nineteen."
+“Mom,” she said. “Take it.”
 
-I managed to stop before asking whether his mother knew where he was.
+My gloves were still on. I pulled the right one off with my teeth. My hand felt cold against her cheek.
 
-"How long have you been flying?"
+The firefighter was going back through the window. I kept my hand on her face. I remember thinking how I’d barely touched her in a month. We’d both gotten good at making a joke of it.
 
-"Four years. Professionally, two."
+Then the heat ran up under my collar and across my scalp. There was a brief tug against my palm, like the moment a little kid decides to take back her hand at a crosswalk.
 
-He handed me the tablet. The first field asked for my parent or guardian.
+Tess’s eyes closed.
 
-"Sorry," he said, reaching for it. "Wrong form."
+I felt her full weight settle into my lap.
 
-"I think it may be the right form with the wrong question."
+For weeks afterward she’d reach for a jump the way you reach for a light switch in a house you used to live in. I’d see her pause on the far side of the kitchen in our temporary apartment, and then she’d walk over to get a fork. Once I got up to get it for her. She said, “Please sit down, Mom,” and I sat.
 
-He considered that, then sat beside me and opened a blank page.
+Ruth took her shopping for a bus pass. This turned out to involve riding four buses and eating a cinnamon bun at the station. Tess came home with a map folded small enough to fit in her wallet.
 
-The agency used an old airship hangar at the exhibition grounds. Beyond its great doors lay an oval arena, empty for the season. Along the north side, a grandstand climbed the steep bank in tiers, topped by glass-fronted rooms. The public cable cars crossed high above the arena's western end on their way from the lower town to the ridge station. I had sold postcards of the view for years.
+In August she asked if we could go see Mr. Bell. He’d moved across town to a building with an elevator. She worked out the route. On the second bus it started to rain, and she leaned against me to look out my window.
 
-Inside, the hangar smelled of rubber mats and cold metal. Joss brought out a trolley, put a padded training dummy and a crate on it, and asked me to hold the handle.
+“Do you still miss it?” I asked.
 
-"What did you do to the bus?"
+“Every day,” she said. After a while she added, “I’m getting pretty good at this bus, though.”
 
-"I wanted some air."
-
-"Did you imagine it moving?"
-
-"I wasn't thinking about it at all."
-
-He tapped his pencil against his teeth.
-
-"Try wanting it to go up. A little."
-
-The hangar was cool. I had no furnace in my chest, no particular emotion beyond doubt. I put my hand on the trolley and thought about its wheels leaving the floor.
-
-It rose. The dummy and the crate rose with it. A loose strap floated above the crate, neither falling away nor dangling down.
-
-"Keep touching it," Joss said quickly.
-
-I did. He drew the whole assembly toward him with two fingers.
-
-"And stop it."
-
-I stopped wanting it to rise. It kept coming. Joss caught the handle before the frame struck his shins.
-
-We spent most of that first lesson establishing that removing gravity did not remove the motion something already had. By the end I had driven the trolley into a crash mat twice and learned to pull it the opposite way before it reached what I wanted to avoid. The dummy looked reproachful. Joss kept moving the mat back into position.
-
-The power took the whole trolley and everything on it. It did the same with a closed equipment box and the things inside. It could also take just me, although we discovered that rather abruptly when I made the wrong choice while sitting on the trolley.
-
-Joss caught my ankle before my head reached a light fitting.
-
-For a few seconds I floated above him. My cardigan had migrated over my face.
-
-"Take your time," he said. "Tell me when you're ready to let your weight come back. I'll lower you."
-
-I had to trust that he could. I pulled the cardigan away from my eyes and looked at him, his hand secure around my ankle, his boots clear of the floor.
-
-"Ready," I said.
-
-He brought me down without a jolt.
-
-Afterward, sitting on a mat, I had a thoroughly ordinary hot flush. Joss offered me water. The trolley stayed where we had left it.
-
-"I can get you an interview slot," he said. "They're very interested."
-
-"I don't want an interview slot."
-
-"Okay."
-
-"Just like that?"
-
-"It's optional. They don't make that clear."
-
-I fanned my face with my appointment card. He lay back on his elbows, considering the lights I had nearly hit.
-
-"They asked me to do an advert for trainers last month," he said. "I don't run."
-
-I laughed. He looked pleased.
-
-Before I left, I asked whether I could safely walk alone in the mountains in six weeks.
-
-He sat up again.
-
-"I don't know yet," he said. "You need to be able to choose nothing even when you're frightened. And choose normal without dropping yourself."
-
-I wanted a reassuring answer. That one was more useful.
-
-*
-
-On the third afternoon I managed to float myself from one end of a low practice lane to the other. I spent most of the journey facing backward. Joss flew beside me and called corrections while I discovered how little my ears cared for a floor that had become a wall.
-
-Rain swept across the hangar doors. The ridge had vanished into a low bank of cloud. We were putting the trolley away when a sound came from outside, a great metallic crack that brought every conversation in the hangar to a stop.
-
-Joss was in the air before his radio spoke.
-
-Through the open doors I saw one of the red cable cars hanging at an angle above the arena. The others had stopped along the line. This one dangled below it, suspended from a thin emergency sling, its broken hanger swinging against the cabin roof.
-
-Joss went straight up. I heard his breathing on the hangar radio.
-
-"Eight inside. Ninety metres above the field. No injuries I can see. Sling's separating."
-
-The duty officer asked how many he could take.
-
-"One a trip. I don't think I've got that long."
-
-A strand flashed loose above the car.
-
-I went to the duty officer's desk.
-
-"Tell him I can take the weight off it."
-
-She looked from me to the open doors. She had seen my lessons.
-
-"You'd have to get inside."
-
-"Yes."
-
-She pressed her transmitter.
-
-Joss came down so fast he bent his knees on landing, though his boots never touched the concrete.
-
-"If I get you there, can you keep a hand on it?"
-
-"I can. Can you carry me?"
-
-"Yes."
-
-He put a harness over my shoulders and drew the straps snug. His fingers moved quickly; mine kept trying to help with the wrong buckle.
-
-"You've lifted a bus," he said. "This is lighter."
-
-We went out into the rain.
-
-He carried me facing outward, one arm through my harness. The arena opened beneath my shoes. My body wanted to clutch him and climb over his head. I kept my hands where he had put them.
-
-Above us, faces filled the cable car's windows.
-
-Joss brought me up beside the open service hatch in its roof. The torn hanger struck the metal a few feet from his head. He caught the edge, lowered my legs through, and put me inside.
-
-I dropped onto a bench beside a woman holding a little boy. Across from us, a man in a grey suit was gripping his briefcase with both hands.
-
-"She's with me," Joss said through the hatch.
-
-I got my palm flat against the vertical rail beside the door. He passed down a rescue strop, looped it around my wrist and the rail, and pulled it tight enough to keep my hand in place.
-
-Then the last sling broke.
-
-The car fell out from under my feet.
-
-I had been going to take its weight away. That thought vanished. There was only the field below, sickeningly far away, and the sudden certainty that it was coming to meet us.
-
-Up.
-
-The loose end of the strop rose beside my face. The woman's boy came off her lap, still in her arms. My own legs drifted away from the bench.
-
-I had selected all of us, car and contents. For an instant the stillness inside was so complete that I almost let it go.
-
-"Keep up," Joss said. He had caught a rail inside the hatch. "We're still falling."
-
-"I can't feel it—"
-
-"Look at the station. Red roof."
-
-Beyond the window, the roof of the lower station was climbing toward us.
-
-I kept wanting up. The roof rose more slowly. The duty officer's voice came over the radio, a string of numbers I could not make into anything useful.
-
-The red roof stopped.
-
-"None," Joss said.
-
-I took the pull away.
-
-We were hanging above the western end of the arena. We had lost much of our height. The grandstand roof was no longer something to look down on.
-
-Rain hissed against the glass. A blue scarf drifted from one end of the cabin to the other. The man in the suit let go of his briefcase, then tried to retrieve it by swimming.
-
-"There's a restraint under each seat," Joss told the passengers. "Pull the red tab. Pair up. Keep hold of each other."
-
-He moved down the cabin, giving people something solid to catch and guiding them toward the seats. Nobody cheered. The woman had both arms around her boy and was whispering into his hair. A teenager near the far door kept saying, very quietly, "Oh, no. Oh, no."
-
-I wanted to tell them I knew what I was doing. Instead I checked that my palm was still against the rail.
-
-The wind pushed us toward the grandstand.
-
-At first I noticed only that the grandstand's windows were growing larger. Then the roof began to fill the view.
-
-"The field," I said. "We need to get over the field."
-
-"White flagpole," Joss said. "Pull toward that."
-
-I found it at the far edge of the grass, leaning in the wind. I chose that way, and the grandstand slowed its approach.
-
-A gust caught the side of the cabin. The whole view swung, and my mouth filled with the sour taste of the practice lane. I kept the flagpole in sight and pulled until Joss said, "Now none."
-
-The car drifted away from the grandstand. Below us, people in orange jackets were shutting the arena gates. There was room to land. There was an enormous amount of room, if I could stop thinking about the places we must not go.
-
-"Back toward the stand now," Joss said.
-
-"We're not over the middle."
-
-"We will be by the time you stop."
-
-I remembered the trolley and its reproachful passenger embedded in the mat.
-
-I pulled back. The far side of the field kept coming, but more slowly, until Joss told me to stop.
-
-Another gust sent the painted centre circle sliding sideways beneath us. I pulled against it while the circle was still under the car. It slid a little farther, then stopped.
-
-The wind did not pause to let us be clever. I kept correcting against the circle while he watched our height. My forearms ached from clenching the rail. The strap would have held my right hand in place if I relaxed. I could not persuade either hand of this.
-
-Heat ran up my chest and into my face. Of all the possible times. Sweat slipped down behind my glasses. I could not make myself let go to wipe it.
-
-"My glasses," I said.
-
-Joss took them off, dried them on the inside of his jacket, and put them back on my nose.
-
-The field was still beneath us.
-
-"I'm bringing us down," I said. "Tell me how far to the grass."
-
-Joss leaned through the open door. "Twenty metres."
-
-I wanted earth to be down again, wanted it with an intensity that frightened me. I let it pull for a moment, then sent us up to brake. We sank in a series of ugly little stages, down, up, then no pull while I listened for his next distance.
-
-"Five metres. Two."
-
-The man in the suit had recovered his briefcase. He hugged it against his chest. The boy's mother had her eyes shut.
-
-The car's lower skirt brushed the grass. We slid a foot to the side, caught, and settled.
-
-I restored ordinary gravity.
-
-Everyone came down into their seats. The scarf dropped onto the boy's head.
-
-Outside, someone knocked on the glass. Two responders had hold of the door. One was laughing, though she seemed to be trying to stop.
-
-I undid the strop. My fingers stayed curled for a moment after I took them off the rail.
-
-Joss sat on the floor.
-
-"You all right?" I asked.
-
-He nodded, then shook his head, then put his forehead against his knees.
-
-I sat beside him while the passengers got out.
-
-*
-
-There were interviews afterward, most of which I declined. There were examinations and questions I could not answer. Somebody asked if the car had been difficult because it was heavy. I said it had been difficult because it was moving, which seemed to disappoint him.
-
-My daughter sent me a photograph of the red car sitting in the middle of the arena. Under it she wrote: Still going?
-
-I sent back a photograph of my train tickets.
-
-Joss and I kept our lessons. He stopped telling me where I was going before asking where I wanted to go. I stopped pretending I could judge a landing by how brave I felt.
-
-Four weeks after the bus, we met on the practice field before sunrise. My walking boots were broken in, the bags were nearly packed, and I had been awake since three. The early waking was still a nuisance. That morning, at least, I had somewhere to take it.
-
-Joss wore his yellow jacket. I had my green coat buttoned and my hair tucked into a wool hat. He checked my radio and stood back.
-
-"A lap of the field?" he asked.
-
-Beyond the grandstand, the ridge lay black against a pale strip of sky. There was a notch near its eastern end that I knew from the walking map. My train would pass beneath it in a fortnight, through a long tunnel. I had been looking forward to coming out the other side.
-
-"That gap," I said. "Can we get high enough to see through it?"
-
-He looked up at the clouds, then toward the ridge.
-
-"Yes. We'll want to stay south of the cable line."
-
-I put my handbag on the bench. The hat itched against my forehead. My heart was going much too fast for a woman standing perfectly still on grass.
-
-I chose myself, and up.
-
-The ground loosened its hold. At the height of Joss's shoulder I let the pull go, then corrected while there was still time, and came gently to a stop.
-
-Joss lifted his own feet off the grass. I chose up again, and we rose side by side. Neither of us spoke until the grandstand lay below our feet.
-
-Through the notch in the ridge, the first sunlight reached the far slopes. There were whole folds of country beyond them that my map had flattened into a page.
-
-I turned toward the gap and began to fall that way.
+She reached past me to pull the cord. As we got up, she took my bare hand. I thought it was for the wet step, but she kept it all the way to Mr. Bell’s door.

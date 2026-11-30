@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\n    \"Cinderella quotes the fairy godmother as saying “I can stay until midnight.” When she lives the encounter as the fairy godmother, her words are “You can have until midnight.”\",\n    \"Cinderella says the old woman “had stood by the hearth with the spoon clenched in her fist the whole time,” but during that same visit “she knelt to put them on the girl” and later “sat with one foot on the fender.”\"\n  ]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-523c-7403-b667-5ba1ce857d28",
+  "duration_ms": 9004,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ed4a8d3ba07d7ee5e5891f798e647c3f66a8c1c21839e32ad900c5f067c0ac01",
+  "started_utc": "2026-11-27T21:51:53+00:00",
+  "finished_utc": "2026-11-27T21:52:02+00:00"
+}

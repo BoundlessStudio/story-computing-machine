@@ -1,75 +1,141 @@
----
-title: A Turn at Tallow Gate
-created: 2026-11-12
-canon: false
----
+From the old watchtower, Princess Ada could see all the way to the place where the river turned silver and left her kingdom. Closer in, thousands of lanterns lined the streets of the capital. Fiddlers played under striped awnings, and children danced in the market square with the grave concentration of people attempting something their parents had specifically forbidden. A butcher and his wife were sharing a paper cone of hot chestnuts. Each time she reached into it, he pretended to bite her fingers. Each time, she laughed.
 
-# A Turn at Tallow Gate
+Behind them, the royal castle shone gold from its lowest terrace to the tops of its seven towers. Ada’s father would be receiving the weavers’ guild about now. If the musicians kept to the schedule, she had another quarter of an hour before anyone expected her to dance with the ambassador’s son.
 
-At the top of Tallow Gate’s watchtower, Catrin stepped out of her shoes. She climbed into a gap in the battlements and rested her heels on the ledge, on grey stone the weather had hollowed out at the rim. The cold went straight through her stockings. At the castle she had made it to the end of the dance before admitting the shoes were too small, and the knowledge had been an agreeable secret all the way down through the streets of Vendrel. Now she could spread her toes.
+She unlaced her left shoe. It was the first decision she’d made all day that had gone into effect immediately.
 
-Across Vendrel the towers of her family’s castle rose clear of the other roofs. Every year for the Festival of Lights they set lanterns in the open galleries and in the narrow windows of the round tower, right up under the silver weathercock. The castle was more beautiful from here than it was from anywhere inside it. She followed the row of tall hall windows to the end, where she knew the low door was. She’d put on her old cloak there and let herself out while the coppersmiths showed the company a lantern in the shape of a pike.
+A firework opened pink against the moon. As its sparks fell, a girl’s voice rose from the stairs.
 
-The moon hung high enough to clear the roofs when the first rocket went up. It broke in a red wheel and shook out sparks the green of apple skin. The crack took a breath to reach the watchtower. Catrin followed one red spark down, and when it faded her eye found another that went on travelling long after she thought it was bound to go out. She was smiling by the time it did. She’d brought the thick cloak so that when the gold fan went up at the end she could sit here and watch the whole of it, all the way to the last thread burning over the roofs.
+“If you’re kissing somebody, cough.”
 
-Down by the horse fair the lanterns swung one by one across the mouths of the alleys as people went home or found a better place to stand. Thousands more lined the housefronts, and wherever a lane widened, families had brought their lights out into the road. Beside the arch, the candlemaker had turned his emptied box on its side to set out cups for his friends. The lids came off the sweet sellers’ tins and a smell of hot ginger rose in the cold.
+Ada leaned over the battlement. “I’m eating an orange.”
 
-At the foot of the watchtower a woman with a white braid had stood a little girl on the candlemaker’s bench to hang up a blue lantern in the shape of a bird. She guided the child’s hand past two iron hooks in the wall to a crooked third one, which she found as quickly as she might have found the latch on her own door. Catrin had seen the bird there other years, its wire tail bent at the same angle under the new paper. Whenever the bird turned on the hook, it put the same blue on both their faces.
+“That’s fine. I’m only particular about kissing.”
 
-Then the fiddler struck up a tune. Catrin’s toes moved against the stone for the first three notes. Her mother had tapped the count on the inside of her wrist when they danced that evening, so lightly that anyone looking on would have missed it. She’d done the same when Catrin was little and learning the measure. Back then Catrin thought the company kept such beautiful time because they could all hear her mother’s taps. One year a lapdog ran out under Catrin’s skirt and she lifted a foot over it. By the time the dog went peacefully to sleep on the queen’s train, sixteen pairs of dancers had added the step to the measure. Somebody might still be teaching it.
+The girl emerged with a wooden tray slung around her neck. On it sat a single red paper lantern. Ada could see the candle flickering inside its long, crooked neck.
 
-Below, the woman set the child down and took her hand. When the long note came, the pairs along the street raised their joined hands and held them there while the fiddle sang on. At the castle they’d have been round by now. The child was already under the woman’s arm, turning so fast one foot slid sideways, and the woman brought her boot down with a crack Catrin heard from the tower. The white braid flew out as the woman went round after the child, and the next pair had to go wide around them. Catrin heard the woman laugh. There was a catch at the end of it as if she’d remembered some reason to stop, and then the laugh came again, even louder, and a man who’d had to move his cup called out for them to do it twice. They did.
+“Is it a goose?” she asked.
 
-They passed under the arch and came out where Catrin could see them again, the child still holding up her arm as if it were she who had given the turn to the whole street. At the castle that evening Catrin had told a woman pink from the effort of keeping up to go and get her breath. The woman had stood smiling, her hand still out, waiting for the heir to put hers down.
+“It’s a swan. You can tell because it costs more.”
 
-Two rockets went up on the far side of the castle. Catrin heard them burst and kept watching the street until the child disappeared among the bigger people. A dancer held out his hand and somebody made a sideways rush to join him. Catrin’s fingers opened on her knee. She wanted someone down there to hold out a hand to her, and to see what her feet would do when nobody in the line knew enough about her to follow them.
+Ada had left her purse with her gloves in the palace. “I can’t buy him,” she said. “Would you like half my orange?” The girl considered it, then sat down beside her and took it.
 
-There would be time to come back for the gold. Catrin drew her heels off the ledge and felt for her shoes, and by the time she was on her feet, the street looked a very long way down.
+“I’m Tamsin,” she said. “I came up to see if my brothers get across the bridge. See those two green caps? They’re supposed to bring my mam her supper at the ferry steps, and I’ve just watched them dance past the same sausage stall three times.”
 
-* * *
+Ada found the boys by their matching green caps. They had linked elbows with a woman old enough to be their grandmother. All three were kicking in different directions.
 
-The stair at Tallow Gate turned inside the thickness of the wall. For the last few steps Catrin could hear the drum perfectly and the fiddle hardly at all. She came out beside a woman warming both hands on a cup, into a press of people and the smell of hot tallow. They’d seen the same rockets she had. Their talk was all of how far the red had spread. A boy showed her with his arms, without taking any particular interest in whether she’d been looking. She had to turn sideways to let him pass.
+“Do you dance down there?” Ada asked.
 
-The child had gone. Catrin found the candlemaker’s bench again by the blue bird hanging above it. From below she could see a dark rib of wire in the lantern where a patch on its wing had come loose. People perched along the bench with parcels on their knees. At one end a gingerbread seller about Catrin’s age was working the side of a spoon into the last piece on a board lined with paper, her long black plait over one shoulder. She steadied one end of the board on a barrel and propped the other across Catrin’s forearm.
+“Sometimes. My mam says I dance like I’m trying to get out of a sack.”
 
-“Hold that end a minute, will you? There’s a square in it somewhere for my older sister.” She pushed till the piece broke and held out the ragged end. “Here. You get the bit that was right up against the tin, which is where all the good goes. She likes four straight sides to a piece of anything, even something she’s going to bite the corner off.”
+“Do you mind?”
 
-The gingerbread was so dark it looked burnt. Catrin bit through the hard crust and found a soft middle that stuck to the roof of her mouth. The girl watched till she saw Catrin’s eyebrows go up. Then she slid the board onto the bench, where a woman reached past her for the square piece without looking up. Somebody near the arch called out for Bess to bring her feet if she was bringing them. Bess picked a crumb off her apron and put it in her mouth.
+“Being told, or being watched?”
 
-“Listen to him. He’s only got there first because he’s been next to the fiddle since supper.” She had got one apron string loose and was pulling at the other. “I thought I’d have a go at taking them round myself. You can get a good turn at the far end if they give you the room. My sister says I go too far out, but she’s had her turn at the front. I’d like her to see it done my way while she’s still got her eyes open. Could you dance in those shoes?”
+Ada had to think about it. “Being watched.”
 
-Catrin glanced down. She had been tapping the toe of one thin court shoe on a bit of raised paving.
+“Depends who’s watching. You can come with me, if you like.”
 
-“I think I could,” she said.
+It was the casual way she said it that made Ada want to say yes. Tamsin was already peeling a strip of pith from her orange. If Ada turned her down, she would finish eating and go dance anyway.
 
-Bess took the apron off over her head and flung it onto the board. “You were doing it while you ate. Here, leave that foot where it is. We’ll start with the other one.”
+Across the fields, three red lights appeared in a row.
 
-They joined the line. Bess’s hand was warm, with a grain of sugar in the fold of one knuckle. Catrin took a long step to catch up and Bess, feeling her do it, took a longer one herself. They grinned at one another. The fiddler struck the long note and Catrin was already turning. Her toe caught on the edge of a sett. She flung out a hand and got hold of a man’s sleeve. By the time she got round she was in just the position to drop a curtsey. She very nearly dropped it. The man held his cup of ale up to see how much was left.
+Ada stood up so quickly that her loose shoe dropped into the stairwell.
 
-“Come round here,” Bess said. “Len, you can stand where you like, but if you stand there you’ll be drinking your ale out of your collar next time.” She was laughing as she put out her hand again. Catrin felt the heat go up into her face and wanted the next thing she did to be one she knew how to finish.
+“The mill,” she said.
 
-“I’ve kept you long enough,” Catrin said. She gave Bess her hand as she said it.
+“Those aren’t fireworks.” Tamsin put the orange down.
 
-“All right. Mind that stone on your way out.” Bess put Catrin’s hand down gently. She stepped past her to call to a girl coming the other way and was carried off with the line. Her sleeve disappeared behind somebody’s lantern, and then Catrin caught sight of the end of the plait, swinging away again.
+Every spring, the royal riverkeeper made Ada walk the banks with him. He was a man who could locate a culvert by smell, and who had never been impressed by her ability to recite anything. Once, on a perfect sunny morning, he’d pointed to the posts on the mill roof and asked what three red lamps meant. She said it meant a flood was coming. He made her look upstream, beyond the bright water at their feet, to where the river bunched and darkened between the hills.
 
-Catrin walked back past the bench to the stair. Somebody had turned the paper over on the board, and the white side shone under the blue bird. The man whose sleeve she’d taken was telling his friends how near he’d come to a bath. At the mouth of the stair she put a hand on the stone and started up. There was time to get to the top and settle herself in her place. The next rocket went up with a sound like cloth tearing, and through the first slit in the wall she saw a streak of white thin as a needle, which bent at the tip and vanished. It would be fine to have the sky whole again, with room to watch the gold go down over every separate roof. She could take those shoes off and stay as long as she liked.
+*It means the flood is already here.*
 
-Her fingers were still curved from having held out her hand. She flattened them on the wall. If Bess had called after her she could have gone back with a smile and said, oh, very well, if you’re quite sure. She’d said that so many times that she knew how lightly to touch the word *quite*. Bess had believed her without the smallest difficulty. And Catrin had walked all the way back to the stair in those wretched shoes waiting to be contradicted.
+Now she could see the bend below the mill. In the moonlight, the river seemed to be carrying a whole hedge sideways. Then the hedge rolled over, and she saw the roots of a full-grown tree.
 
-Someone below the stair began beating time on the bench while the fiddler tuned up. She could still taste the ginger at the back of her teeth. She tried saying the question to herself and got as far as imagining Bess looking her straight in the face to say she’d found somebody. It was extraordinary how much easier it would be to go all the way home and ask a ballroom full of people to dance. She took her hand off the wall. There were only three steps back down to the place where she could be seen.
+“The bridge will catch that,” Tamsin said.
 
-Bess was at the head of the line. A boy was holding his hand out to her while she folded her plait up against her neck and pinned it there. When Catrin came near, Bess pushed the pin home and looked up with her fingers still on it. Catrin had to look her in the eye for as long as it took to say the whole thing.
+They both looked down at the ferry steps. Lanterns hung from every rail, and people had settled all the way down to the water to watch the fireworks. When the river struck the narrow arches of the bridge, it would back up the steps and into the streets behind them. A string of children was dancing there, holding hands.
 
-“I’d like to dance with you again. Will you?”
+Ada grabbed the bell rope. The watchtower bell rang once, harsh enough to hurt her teeth. A dozen faces lifted. Then a burst of green fire opened over the castle, and everyone turned to look.
 
-Bess glanced at the boy’s hand, then at his face. Catrin felt her own hands hanging and made herself leave them there.
+“The spillway,” Ada said.
 
-“Find me for the next one, will you?” Bess said to the boy. Then she held out her hand to Catrin. “I’ve got the front this time. If my sister wants to say I go too wide, she might as well have something to point at.”
+At the bottom of the tower was an iron wheel. It raised a gate that would let the river cut across the hillside and rejoin its course below the bridge. Ada had seen the channel drawn in blue on the riverkeeper’s map. She had also seen it from the palace windows, where it was dry and green and her mother had built a garden full of orange trees under glass.
 
-“Put that down a minute and look,” Bess called as they went by the bench. Her sister drew up her feet and leaned forward, chewing and smiling. Catrin felt Bess’s arm lift just before she took a long step. Their feet came down so neatly together that Catrin heard one step where there ought to have been two. When she missed the next one, Bess waited and took a shorter step to get them even again.
+She knew how fast water moved through a channel that steep. She had spent her seventh birthday floating orange peels down it in the rain.
 
-At the bend in the gate passage Bess’s arm lifted. Catrin heard the start of the long note and then the gold went off, so hard she felt it against her chest. The fiddle was gone. Her foot wanted to come down in the old place. She’d meant to see every thread of the gold, and it must already be spreading across the roofs, while under the arch she balanced on one foot and felt through her thin sole the groove that other feet had worn in the stone. She kept her other heel up until the note would have ended. Then Bess turned under their hands.
+Tamsin took a step toward the stairs. Ada still had hold of the bell rope.
 
-When Bess went wide, the pull on Catrin’s arm surprised her, and the only place to put a foot if she wanted to go with her was an absurd distance past Bess’s heel. She planted her foot hard enough to hear it strike the stone and felt the strain go out of Bess’s fingers. The music came back to her from the other side of the stone.
+“Where does it go?” Tamsin asked.
 
-As they reached the mouth of the gate, gold threads hung above the roof tiles opposite. Catrin tipped her head back for the rest of the fan. The arch cut off the view. She was still trying to see when their swing took her out from under the stone and turned her face towards the old tower, lit right up to the hollow at the edge of the battlements where she’d sat. Catrin laughed hard enough to have to hold on, and right against her ear Bess was laughing too. The pairs behind them came out one after another and caught the light, and when Bess turned again Catrin raised their hands and went with her.
+“Through my mother’s garden.”
+
+Tamsin looked from Ada to the castle. “Oh,” she said. Then, after a moment, “Have you got a key?”
+
+Ada did. The riverkeeper had given her one on her sixteenth birthday, wrapped in a scrap of cloth with half an oil stain on it. She wore it on the same chain as the little gold portrait of her mother. She had always thought the two things looked odd together.
+
+“Get your family up the hill,” she told Tamsin. “Take the people on the steps with you. Tell them I’m opening the spillway.”
+
+“What if they ask who told you you could?”
+
+Ada pulled the chain over her head. “Tell them they’ll find me at the wheel.”
+
+Tamsin picked up the swan and ran.
+
+The lock at the foot of the tower turned easily. The wheel took both hands. Ada put one stockinged foot against the wall and hauled until the mechanism caught. Far below, something heavy rose an inch, then another. Cold water struck her through the grate. She hauled again.
+
+From the ferry steps came a shrill voice she recognized.
+
+“Green caps! Get up those stairs! You can be embarrassed when you’re dry!”
+
+The wheel spun free so suddenly she fell. For a second she thought she’d broken it. Then the rumble came up through the soles of her feet.
+
+Water shot out of the hillside and ran white down the old channel. It took the garden wall in one piece. The glasshouse stayed standing for a breath, lit from inside by the lamps Ada’s mother had hung from the rafters so they could play cards out there in winter. Then the first pane broke, and the rest went in a glittering rush.
+
+There had been eleven trees. Ada counted three as they went through the gap in the wall, their dark crowns rolling in the water. After that she had to look away.
+
+Across the city the fireworks stopped. In the quiet she could hear people calling to each other. The cry of *up the hill* passed from the ferry steps to the market and up the streets beyond it. Shopkeepers lifted their lanterns off their hooks and stood at the mouths of alleys, holding the lights high. On the bridge the tree hit the middle arch and lodged there. Water surged over the lowest ferry step, then the next. It reached the benches where the musicians had been sitting and held there, shivering in the light, while the greater part of the river roared down through the garden.
+
+By the time Ada reached the market square, someone had counted the ferrymen and someone else had counted the children. One of Tamsin’s brothers had a split lip from trying to carry two children at once. He was telling the story to anyone who would listen, and the number of children was steadily increasing.
+
+Ada’s father came down from the castle in his festival coat with the riverkeeper beside him. Mud covered both men to the knee. Ada felt for the key, then remembered she’d left it in the lock.
+
+“I opened it,” she said.
+
+“I gathered.” Her father looked down at her feet. “Where’s your shoe?”
+
+“I know where it is.”
+
+This seemed to satisfy him. He sat beside her on the edge of a dry horse trough. For a little while they watched people find one another.
+
+“I brought your mother the first of those trees in a bucket,” he said. “She made me hold it all through supper because she’d found a snail in the soil and wanted to see where it was going.”
+
+“I remember the snail.”
+
+“You can’t possibly.”
+
+“She told me about it every time we ate an orange.”
+
+Her father rubbed his thumb along a seam in his muddy trousers. “Did you have time to think?”
+
+“Yes,” Ada said. “I wish I’d had less.”
+
+He reached over and took her hand. She had seen him do that for someone in public exactly once, when her mother was too ill to get down the chapel steps.
+
+On the far side of the square, a fiddler put his bow to the strings. He played four bars, stopped to turn a peg, and began again. Tamsin appeared in front of them holding the red lantern by its wire. The paper was torn across the breast. A small handprint in mud covered most of one wing.
+
+“Your swan,” Ada said.
+
+“A boy bit it. He was having a difficult evening.” Tamsin bobbed halfway into a curtsy, seemed to reconsider, and held out her free hand. “I’m going to dance now.”
+
+Ada looked at her father. She had meant to ask him something. She could feel the familiar shape of the request, with its reasons and its promise to be back at a certain hour. For a moment he looked as though he was waiting to hear it, too.
+
+She squeezed his hand and stood up.
+
+“I’m going to dance with Tamsin,” she said.
+
+Her father looked at the girl, who still had her hand out. “Is that a goose?”
+
+“Your Majesty,” said Tamsin, with great patience.
+
+Ada laughed so hard she had to lean on her. Then they went out among the other dancers, carrying the battered swan between them. The stones were cold through Ada’s stocking. She got the first turn wrong and the second one right, and when the tune ended, she asked the fiddler to play it again.

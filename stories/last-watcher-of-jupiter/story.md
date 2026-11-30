@@ -1,461 +1,127 @@
----
-title: "The Last Watcher of Jupiter"
-slug: "last-watcher-of-jupiter"
-created: 2026-08-20
-created-at: 2026-08-20T08:42:14-04:00
-canon: false
----
+The first machine to kneel was Caliban. Mara knew because she was looking straight at it, waiting for its pilot to finish a story about a dog.
 
-# The Last Watcher of Jupiter
+“And the vet says, ‘That’s not your—’”
 
-Jupiter filled the lower half of Varai Tzur's canopy, banded cream and rust beneath the faint green mesh of the quiet lattice. She brought Cairn Nine through the last three degrees of its watch turn by hand. The old frame answered in the order it always did: left ankle, right hip, then the shoulder emitters, each correction arriving a fraction late.
+Caliban turned its back on Jupiter. One knee struck the station deck hard enough to send Mara’s coffee up past her ear. All the way around the ring, the other machines turned and went down, each with its hands open on its thighs.
 
-Eight years with the analog integrator, and she still counted that lag in her teeth.
+Mara’s machine, Number Six, stayed on its feet. The cable in its right hand went taut.
 
-“Nine on mark,” she said.
+“Liu,” Mara said. “Finish the joke.”
 
-Twelve mecha hung around Jovian Station's outer boom, all facing down. Their long legs were folded under them to clear the habitat ring; their emitters aimed through the storm tops toward the electroplasma mass moving below. It had no name. The field team had measured it across a span larger than a continent, rising and sinking through charged hydrogen, branching when the lattice tightened, closing again when it relaxed. Romesh Ival called it alive. She would not call it intelligent.
+“I can’t move my hands.”
 
-For thirty years the watch had kept its upper currents below inhabited orbit. Varai thought of it the way she thought of Nine's shoulders under load: a weight that stayed where it was only while someone kept bracing it.
+“Your actual hands?”
 
-“Seal check,” Idris Pawel said from station command.
+A pause. “Those are fine.”
 
-The responses came around the formation, some crisp, some tired. Varai pressed two fingers to the rim of her collar.
+“Good. Use them to get out.”
 
-“Nine sealed. Suit feed at ninety-eight.”
+She heard him pop his harness. Around the ring, eleven cables went snaking down toward Jupiter. Their glowing tips vanished into the clouds. Six held the last one.
 
-“Four sealed,” Nadja Sile said. “Left glove's cold again.”
+For thirty years the cables had held something beneath the storms. Every new pilot saw the same piece of footage, taken before there was a station, when the survey ships still flew low enough to throw their shadows on the clouds. Something rose through one of those shadows. The picture went white. Forty-three people died.
 
-“Noted for turnover.” That was Naveen Okoro in engineering. “Don't flex the wrist past—”
+Mara’s mother had been one of them. Her father had gone on to build the winches.
 
-“I know where it leaks, Naveen.”
+He came over the radio now, breathing hard. “Mara, look where they’re facing.”
 
-“It doesn't leak. It conducts.”
+She swung Six’s head as far as it would go without shifting its feet. Past the kneeling machines, a patch of stars was going out. Something vast and dark had come between the station and the rest of the sky.
 
-“My hand is cold either way.”
+“Tell me that’s been there all morning,” she said.
 
-Someone laughed once over an open mic. The sound was more breath than amusement. Then Idris called coolant figures, Romesh gave the organism's upper margin, and the watch settled into its ordinary work.
+“I’d have put it in the bulletin.”
 
-At 03:17 station time, eleven machines turned their backs on Jupiter.
+The station sounded the evacuation alarm. Her father had recorded it years ago in the same mild voice he used to announce that dinner was getting cold. *Please proceed to the ferry.* It seemed unfair that he could be in her ear twice at a time like this.
 
-There was no warning motion. One instant Varai held the phase marks of Cairns Eight and Ten at the edges of her canopy; the next their shoulder arrays crossed like shutters. All along the boom, white frames rotated in exact unison. Heels swung toward the planet. Knees opened. Arms lowered with palms out, the hard-braced posture used when a carrier took hold of a machine in deep space.
+“Why am I still standing?” she asked.
 
-Every departure thruster showed amber.
+“Six has the spare controller. The other eleven still have that black glass in their heads.”
 
-Cairn Nine stayed where Varai had put it, facing down.
+“You made me carry ours down four flights.”
 
-“Abort rotation,” Idris said.
+“We thought it was a mineral. I chipped a corner off it for the lab. By morning it had grown the corner back.”
 
-Varai already had both hands on her controls. The quiet lattice fell away so quickly that Jupiter's horizon seemed to brighten. Nine's emitter load climbed through yellow.
+“Dad.”
 
-Voices struck the shared channel together.
+“I think the other eleven just heard somebody they know.”
 
-“Three, no response—”
+Below her, the clouds parted.
 
-“My sticks are live, actuators aren't—”
+Mara had seen pieces of the creature before. A wet black ridge. Something like a finger, thick enough to have weather along its length. Now a round, dark face pressed up through the clouds. There were pits along its crown where the cables had been fixed. Six’s line disappeared into the smallest of them.
 
-“Six has launch arm. I did not—”
+Beyond the station, the great dark shape spread itself. A thin seam of blue light traveled across it. On the deck, all eleven machines lowered their heads together.
 
-“Clear the channel,” Idris said. “Pilots, bodies first. Can you move inside your cabins?”
+The face in the clouds tipped up toward the light. The last cable jerked so hard that Six’s left foot tore through the deck.
 
-Answers came unevenly. Yes. Yes, but the turn had thrown a knee against a console. One pilot had lost a tool bag. Another couldn't see past a shoulder plate now blocking the station lights.
+For an instant Mara heard the sound that lived in the old survey footage just before it went white. She’d heard it in her sleep as a kid, after her father had made the mistake of letting her see the tape. Listening to it now, she could hear it falter and start again, like somebody calling out and pausing to listen for an answer.
 
-Nadja breathed close to her microphone. “Four's harness caught me. I can move. Rotation override shows accepted and does nothing.”
+“Oh,” she said.
 
-Varai looked down. Without the other eleven emitters, the green field had shrunk to a cone beneath Cairn Nine. Far below, a pale seam opened in the storm. It was too straight to be weather. Romesh's organism plot rose beside it, the upper edge advancing.
+On the radio, her father said, “Yeah.”
 
-“Romesh, rate.”
+The line pulled again. On Mara’s display, the station’s orbit dropped another kilometer.
 
-“Not yet.”
+“How long for the ferry?”
 
-“You have the plot.”
+“Four minutes to clear the ring. I’m at the door. There are still people coming down the stairs.”
 
-“I have six seconds of it.”
+“I can give you two before the deck comes up.”
 
-Nine's hips trembled as the single emitter pushed against a current built for twelve. Varai let the frame drift half a degree east, caught the bucking phase, and returned. Coolant temperature climbed.
+He took a breath. “If you let it go, it’ll come up through us.”
 
-Idris's voice sharpened. “All traffic below the inner ring is halted. Habitat sections two through five are sheltering. Thrusters?”
+Mara could see that. The ring had been built directly over the place the creature always tried to surface. There were apartments over that spot now, and a swimming pool her father complained was too cold, and a row of pear trees that had taken eighteen years to bear fruit. The ferry was docked on the far side of all of it.
 
-“Still amber,” Nadja said. “Arming bars at sixty.”
+Six’s hand began to shake.
 
-“Mine too,” another pilot said.
+Sometimes on night watch the cable went slack and then tugged twice. The manual said this was turbulence. Mara had started tapping back during her first winter, when she was new and lonely and the radio was full of people who had known one another since they were children. She’d tap the thumb of the giant hand twice against the line. On good nights something would answer. She had never told her father. He’d designed the damn thing.
 
-“Confirm no one has a departure burn loaded.”
+She tapped twice.
 
-The confirmations tangled. Idris called the frame numbers again until each pilot answered separately.
+The creature stopped calling. Its face rolled in the clouds until one of the broad dark hollows in it was pointed at Six.
 
-Naveen cut in on the engineering channel. “Varai, Nine's command log is clean.”
+“Mara,” her father said. “The deck under you is peeling.”
 
-“I know. It didn't turn.”
+“I know.”
 
-“That's not what I mean. No rejected command. Nothing reached the analog integrator.”
+She opened Six’s hand.
 
-Varai checked the outer formation. Eleven machines knelt toward the same empty patch of black, their braces squared as if something waited there to receive them. Stars showed between their fingers.
+The cable fell. It went down in loops, almost lazily at first, and then the full length of it was gone. The station rose a little on its thrusters. The cloud tops bulged. Mara gripped the sides of her seat and watched a black ridge come level with the old survey altitude.
 
-“What reached the others?” she asked.
+The ridge stopped.
 
-“Something's coming in from deep space. I'm pulling it apart.”
+Two small tugs came up a line she no longer held. She felt them in her hand anyway.
 
-Romesh said, “Ascent rate now. Point four kilometers a second and increasing. That is the organism's upper current, not the storm front.”
+“Keep loading,” she said.
 
-“Cause?” Idris asked.
+Her father must have seen the same thing on the monitors. For a moment he didn’t answer. Then she heard him tell somebody that yes, there was room for a cat, get on.
 
-“The lattice collapsed.”
+Mara stayed on her feet. Above and behind her, the seam of blue light opened wider. Jupiter was reflected in it, enormous and striped and whole. The small one moved in the clouds. Twice it began to rise, and twice it settled again. Mara had the wild idea that she ought to be making conversation.
 
-“Cause beyond that.”
+“The vet says that’s not your dog,” she said into the radio.
 
-“I don't have one.”
+Liu answered from the ferry. “That’s not your *vet*.”
 
-Varai watched Nine's emitter temperature cross the first red line. “One frame buys how long?”
+“I don’t think I heard enough of the story.”
 
-Romesh took two more returns before answering. “At this load, four minutes before your field degrades. Less if the current keeps narrowing.”
+“I don’t think you did.”
 
-“Naveen?”
+The ferry cast off. For a long time nothing seemed to happen. Then its lights appeared beyond the rim of the ring, moving sideways against the stars.
 
-“Three and a half before the shoulder loops soften their mounts.”
+“We’re clear,” her father said. “Pop your seat.”
 
-“Three and a half, then.” Varai rolled Nine two degrees and spread the field. The upper current bent with it, not much, but measurably. “Romesh, tell me what it follows.”
+Mara eased Six’s left foot out of the torn deck and turned the machine toward the dark. She lowered it onto its left knee and put both its open hands on its thighs. Then she pulled the ejection handle.
 
-They gave the organism a pulse: one shallow contraction, then release. The pale seam slowed after the contraction reached it and resumed when the field relaxed. Romesh asked for a second pulse at a different interval. Varai supplied it while the others knelt behind her.
+The safety seat fired her out over the deck. By the time she’d found the ferry’s beacon and thumbed her little steering jets, the creature was coming up through the ring.
 
-“Response follows field arrival,” Romesh said. “It tracks our pulses. It doesn't track whatever the machines are facing, not within measurement delay.”
+There had been six thousand people’s worth of wear on the station. Mara knew the step where everybody lifted their foot too high because a pipe had been moved years ago. She knew which pear tree you could stand under to get the good signal from Earth. As the ring broke, all that familiar light spilled out into the dark, room after room still lit as it turned away.
 
-“Then the thing below and whatever took the machines aren't acting together,” Idris said. “Confirm.”
+The creature rose through the wreckage trailing lightning. Out in the open it drew in its ragged limbs. It looked very small beside the shape that had come for it. The blue seam closed gently around it, and the two of them moved off together, taking a pocket of Jupiter’s weather with them. For a while Mara could still see lightning flicker in the distance.
 
-“It's rising because the field's gone. I can't tell you anything about the other thing yet.”
+Her father was at the ferry’s airlock when they reeled her in. He was holding the cat. It had got one claw into his collar and was looking around with the air of someone who intended to file a report.
 
-Varai stopped checking the kneeling frames and kept Nine's field on the seam.
+“Did you ever hear it knock?” Mara asked him.
 
-Naveen's first analysis arrived as three traces laid over one another. A radio packet repeated an authenticated station codeword. An optical source pulsed along a rotating plane of polarization. Under both, a slow magnetic sweep crossed the formation.
+“Every night for the first year.” He looked down and worked the claw loose. “I used to go out and check the bolts.”
 
-“All three agree on a vector,” Naveen said. “Standard correlators treat concurrence as recovery authority.”
+Mara took his free hand. His fingers closed on hers, and she felt his thumb tap twice against her knuckles.
 
-“Recovery for what?” Nadja asked.
-
-“Docking-brace and retrieval alignment. Then departure preparation.”
-
-“Whose recovery code?” Idris asked.
-
-“The codeword is ours. The optical sequence isn't in current service. The magnetic shape looks—hold on. No, that's my own filter ringing. I can't date any of it.”
-
-“Can it hear us?” Idris asked.
-
-“At the measured range, any answer takes minutes to get there. If there's something there to answer. The signal is not speech.”
-
-Varai widened a cooling valve. It stuck at seventy percent, then yielded with a knock she felt through her seat.
-
-“Why Nine?” Idris asked.
-
-Naveen was silent for two breaths. “Because I made it worse eight years ago, after the micrometeor tore through its correlator bay.”
-
-Varai almost smiled. “You made it fly.”
-
-“I replaced a destroyed correlator with a slow analog stack. It requires Varai to acquire formation manually. It also can't authenticate three simultaneous channels.”
-
-The repair had cost Cairn Nine autonomous navigation and made Varai argue for its continued place on every watch roster.
-
-“Then make the others worse,” she said.
-
-“Working on it.”
-
-Idris directed a freight shutter across the deep-space line. The station's outer freight galleries had armored leaves for loading under radiation storms. One leaf crawled over the black patch toward which the machines knelt.
-
-As it crossed Cairn Four's sightline, Nadja's amber thruster bars flickered.
-
-“Four lost optical,” Naveen said. “Command confidence falling.”
-
-“My right hip is back,” Nadja said. “No—gone. Locked again.”
-
-The shutter covered the optical pulses, but radio still arrived around it, and the magnetic sweep passed through the station's thin frame. The correlator restored concurrence as soon as its internal model filled the missing channel.
-
-Each cockpit had a mechanical service link below the pilot's seat. Pull it, and the correlator lost its path to the drive frame. Under maintenance conditions it was a heavy red handle and a nuisance. Under full joint load, Naveen said, the sudden transfer could shear an actuator collar and let a limb whip free.
-
-“That was less than a second,” Nadja said. “I can't get my link out in a second.”
-
-“Detach the eleven frames from the boom,” Idris said.
-
-“No,” Naveen answered before Varai could. “Their docking braces are carrying rotation load. Release clamps now and the frames leave with thrusters half-armed.”
-
-“Can we cut correlator power?”
-
-“Same bus as local control until the service link is out.”
-
-“Can the pilots pull under load?”
-
-“They can. They may lose their frames.” Naveen corrected himself. “Or a pressure hull, depending on which joint fails.”
-
-Idris said nothing for a moment. The station commander had thirteen thousand people behind his risk windows and eleven pilots in machines pointed away from safety.
-
-“No service pull without an unloaded indication. Confirm.”
-
-Some pilots answered at once. Others did not.
-
-“Confirm,” Idris repeated, calling numbers.
-
-Nadja's reply came last. “Four confirms. I don't like it.”
-
-“You don't have to.”
-
-Varai looked along the outer boom. The magnetic sweep was slow, its baseline clean because eleven frames held the same brace. Cairn Nine had not entered that geometry. It could.
-
-“If I cross the baseline while the shutter blocks optical,” she said, “does concurrence fail longer?”
-
-Naveen began, “Moving Nine through the outer formation will couple your emitter into—”
-
-“How much longer?”
-
-“I need the path.”
-
-Varai sent him one: out from the lattice cone, over the freight spine, down the line of kneeling machines. Cairn Nine would become a moving magnetic error between the source and each correlator.
-
-Romesh said, “Leaving your current position releases the upper seam.”
-
-“For how long?”
-
-“At least twenty seconds before you can reestablish useful counterphase. The ascent may accelerate.”
-
-“Idris, I need the freight shutters moving. Shadow windows down the line.”
-
-“Moving the freight leaves means taking power from the habitats.” He was talking to someone off-channel. Figures flashed onto Varai's display: occupied sectors, shelter counts, power margins. “I can brown out three habitat sections for forty-two seconds. Then life support circulation loses priority.”
-
-“Forty-two is enough for one pass.”
-
-“Forty-two, then those three sections get circulation back. Whatever state you're in.”
-
-“If it's short, I come back and hold.”
-
-Idris took three more confirmations before he gave the order. Habitat lights vanished from the ring in broad dark wedges. Freight shutters began moving, not all together but in a sequence that cast shadow windows across the kneeling frames.
-
-Varai folded Nine's emitter to minimum. The pale seam below immediately sharpened.
-
-“Cairn Nine leaving hold.”
-
-She kicked away from Jupiter.
-
-The frame rose past the boom with its old fractional delays, too slow in the ankle, stubborn at the shoulder. Varai flew it as she always had, through anticipation instead of correction. Behind her, the single green cone disappeared. Ahead, eleven machines presented their backs, close enough now that she could see frost whitening the edges of their radiator vanes.
-
-“Four entering shadow,” Idris said. “Magnetic error rising. Four, report unload.”
-
-“Right knee falling. Hip still—still loaded.”
-
-“Nine, two degrees outward,” Naveen said from engineering. “No, hold. Your left emitter is coupling. Fold left, not both.”
-
-Varai folded the left shoulder array. Cairn Nine slipped between the boom and Four.
-
-Inside Four, Nadja grunted. “Hip free. Service is behind my right thigh. I have to get under the harness.”
-
-“Window six seconds,” Idris said.
-
-“Don't count yet.”
-
-“Five.”
-
-“I said don't—” Nadja's breath turned rough. Something struck metal inside her cabin. “Got it. Pulling.”
-
-“Load?” Naveen asked.
-
-“Knee clear. Hip clear. Pulling now.”
-
-The service link came out with an audible crack over her microphone. Cairn Four's thruster bars went black.
-
-“Four local,” Nadja said. “Left side answering. Right emitter control is under the brace.”
-
-“Can you dog it inward?” Varai asked.
-
-“If you stop moving the floor.”
-
-Varai held Nine against the magnetic push while the shutter window moved past. Nadja let go of the harness strap, cursed once in a small voice, and hauled her emergency emitter lever through its detent.
-
-Cairn Four's shoulder array turned toward Jupiter.
-
-“Four inward,” Nadja said.
-
-Green light opened below her machine.
-
-It was only a narrow panel of lattice, uneven beside the seam, but the organism's upward edge spread instead of sharpening. Varai brought Nine around and joined it. Two emitters now. Coolant alarms multiplied across both displays.
-
-“Next sector,” Idris said. “First three sections get circulation back. I'm taking three more dark for the next forty-two.”
-
-The release did not become smooth.
-
-Frame Two missed its first window because its pilot had lost feeling in two fingers and refused to pull until she could hook the handle with her whole hand. She freed it on the second shadow. Frame Six reported unload, then corrected: left ankle still at twelve percent. Its pilot waited until Varai crossed the baseline again and the number fell to zero. Idris held the shutter while station lights dimmed to embers. Naveen changed Varai's approach by half a degree, then changed it back when the boom flexed under magnetic load.
-
-At Frame Seven, two pilots talked over the count.
-
-“Stop,” Varai said. “Seven owns the channel.”
-
-“I don't have shoulder unload,” Seven said. “Not pulling.”
-
-Idris's count ended.
-
-“Window closing,” he said.
-
-“Then close it,” Seven's pilot said.
-
-They let the signal take Seven's frame again and moved on.
-
-At the next shadow, Seven's pilot rolled her body against the restraint to reach a manual trim wheel. It did not move the machine, but it shifted enough hydraulic pressure to clear the shoulder indicator.
-
-“Now,” she said.
-
-Naveen answered, “Condition good—wait, right collar is climbing. Pull before twelve. Before—”
-
-The link released at eleven.
-
-They recovered Three and Ten in overlapping windows. Nadja, breathing more steadily, walked each waiting pilot through the awkward reach under the harness. She never said it would not hurt. She said which buckle to slacken and where the handle would strike the thigh when it came free.
-
-“Count inward emitters,” Idris said.
-
-Answers collided.
-
-“Five—”
-
-“Six if Twelve holds—”
-
-“Twelve is not local.”
-
-“Again,” Idris said. “By frame. Nine?”
-
-They counted seven.
-
-Below them, the upper current had broadened across the storm, brighter but no longer needle-straight. Romesh's projected band still touched the station's orbit.
-
-“Seven emitters don't stop it,” Romesh said. “The rate is falling, but the wake remains hazardous.”
-
-“What does one more buy me?” Varai asked.
-
-Romesh enlarged the uncertain band. “A slower upper edge, possibly. Nine emitters sustain the lattice. A safe reshape takes ten.”
-
-They freed Twelve on the third pass. Its pilot pulled cleanly, dogged the emitter inward, and called the phase before Idris asked.
-
-Eight green planes met above Jupiter.
-
-The pale seam stopped climbing.
-
-No one cheered. Romesh waited through two sensor returns and said, “Upper rate below zero point zero two. That is slowed, not contained.”
-
-“Need ten,” Varai said.
-
-“Confirmed,” Idris replied. “I have thirty seconds of shutter reserve left across the dark sections. Confirm occupied maintenance sector on the outer boom is clear.”
-
-The confirmation came late. Idris asked again. A maintenance chief reported two workers still crossing an access tube.
-
-Varai could see the next shutter ready above Frame One. “I can take the window.”
-
-“Negative. Sector occupied.”
-
-“Their tube is shielded.”
-
-“Sector occupied. Hold.”
-
-The organism's current pressed against the eight-part field. Cairn Nine's analog traces swelled across Varai's display, growing bright at the edges. She could feel the integrator warming through the console beneath her palm.
-
-They held.
-
-When the maintenance chief called clear, Idris opened the shutter. They released One, then Eleven. Ten emitters faced down, their fields ragged and mismatched after the forced turns.
-
-Varai took the center phase because Cairn Nine was already there. “Four, shorten west edge. Three, you're pushing through Seven.”
-
-“Three correcting.”
-
-“Too far. Back half.”
-
-“Seven sees it.”
-
-“Eleven, don't copy the formation average. Your shoulder is hot.”
-
-“Then give me a lower phase.”
-
-Varai did. The lattice ceased being a set of separate green panels and became one warped plane, tilted away from the habitat ring. Jupiter's storm tops flashed as the organism's charged wake met it. The field bent the rising current sideways, spread its charge through a longer reach of atmosphere, and lowered the hazardous edge below their orbit.
-
-Romesh watched three returns. “Wake band below station minimum. Still falling.”
-
-Idris said, “Confirm below minimum.”
-
-Romesh waited for a fourth return. “Confirmed.”
-
-Only then did Varai notice the smell in her cabin, hot resin and old insulation.
-
-“Nine integrator temperature is past scale,” Naveen said. “Varai, break center phase.”
-
-“Two frames still under signal.”
-
-“The others can hold it until Eight's in. You are burning the stack.”
-
-“Eight and Five still have armed bars.”
-
-“Their shadow windows are next. Two frames can't hold a clean magnetic baseline, so shadow's enough now. You don't need to carry center.”
-
-Varai moved to break phase. Cairn Nine answered at the left ankle, then the right hip.
-
-The shoulders did not move.
-
-A white spark crossed the edge of her console. The analog trace collapsed into a flat line.
-
-Cairn Nine's emitter went dark.
-
-The lattice shuddered. Frame One took center without being asked; Four widened west; Eleven cut its overheated shoulder and compensated with the other. Nine green planes held, then Eight's pilot pulled her service link in shadow and brought a tenth online.
-
-Frame Five's correlator isolated cleanly, killing its thruster arm, but an emitter interlock had fused during the kneel. The frame was safe and dark.
-
-“All departure bars black,” Idris said. “Confirm all twelve.”
-
-He called them one by one. Every pilot answered. Some answers came with coughing, some after checks of seals and coolant, one after a confused search for a microphone knocked loose in the first turn.
-
-“Deep signal persists,” Naveen said. “Correlators physically isolated. It has no command path.”
-
-“Source motion?” Idris asked.
-
-Romesh answered. “Insufficient baseline.”
-
-“Intent?”
-
-“No evidence.”
-
-Jupiter rolled below them, its bands sliding at different speeds beneath the geometry they had repaired. The organism's upper current spread under the lattice and slowly descended. It had responded to pressure and release. That was all they knew.
-
-Forty minutes after the machines knelt, the next watch took formation.
-
-There were ten working emitters instead of twelve, the fewest that could still reshape the lattice safely.
-
-Varai remained strapped inside dark Cairn Nine while Naveen walked her through manual cooldown. Without the integrator, the frame had no formation sense at all. Her canopy showed only Jupiter, the boom, and the green edges of other people's work.
-
-“Coolant bypass open?” Naveen asked.
-
-Varai leaned past the dead console and put her glove on the physical wheel. “Half.”
-
-“It needs three quarters. The lower line may stick.”
-
-“It always sticks.”
-
-“The upper one sticks. Lower is—no, you're right. Lower started after the last seal change.”
-
-She put both hands on it. The wheel moved one notch.
-
-Nadja came onto the private channel. “Four is stable. My hand's warm now.”
-
-“Good.”
-
-“It's swollen.”
-
-“Can you make a fist?”
-
-“Most of the way. Medical's meeting me at the lock. They asked whether I pulled the link against load.”
-
-Varai looked at the flat trace where Nine's old lag used to live. “You didn't.”
-
-The channel stayed open. Varai heard her breathe out, then the click of a harness buckle. “Okay. Four to the lock.”
-
-Idris began the formal handoff on the shared channel. Ten frames answered inward. Two reported safe offline. Habitat circulation returned section by section. Traffic remained stopped. The distant signal continued repeating its three-part command into correlators that were no longer connected.
-
-When Idris reached Cairn Nine, Varai turned the coolant wheel another notch.
-
-“Nine safe offline,” she said. “Pilot remains aboard.”
-
-“Relief tug will reach you in fourteen minutes.”
-
-“Copy fourteen.”
-
-Below her, the field held without Nine. Varai watched its uneven edges settle as the new pilots corrected one another, some too quickly, some after a repeated count. She listened until the corrections came further apart.
-
-Then she took her hands off the wheel and waited for the tug.
+She tapped back.

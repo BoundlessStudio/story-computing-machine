@@ -1,0 +1,112 @@
+{
+  "fresh": {
+    "judge": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": true
+        },
+        {
+          "order": 2,
+          "choice": "A",
+          "confidence": "toss",
+          "eligible": false
+        }
+      ],
+      "confirmed": null,
+      "primary_matches_human": false
+    },
+    "plain": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "B",
+          "confidence": "toss",
+          "eligible": false
+        },
+        {
+          "order": 2,
+          "choice": "A",
+          "confidence": "fairly",
+          "eligible": true
+        }
+      ],
+      "confirmed": null,
+      "primary_matches_human": false
+    }
+  },
+  "body": {
+    "judge": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "A",
+          "confidence": "toss",
+          "eligible": false
+        },
+        {
+          "order": 2,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": false
+        }
+      ],
+      "confirmed": null
+    },
+    "plain": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": true
+        },
+        {
+          "order": 2,
+          "choice": "A",
+          "confidence": "fairly",
+          "eligible": true
+        }
+      ],
+      "confirmed": null
+    }
+  },
+  "town": {
+    "judge": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": false
+        },
+        {
+          "order": 2,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": false
+        }
+      ],
+      "confirmed": null
+    },
+    "plain": {
+      "ballots": [
+        {
+          "order": 1,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": true
+        },
+        {
+          "order": 2,
+          "choice": "B",
+          "confidence": "fairly",
+          "eligible": true
+        }
+      ],
+      "confirmed": "B"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"Mara first calls while inbound, saying “We’re coming from the asteroid belt.” Len then sees her ship cross the sky, yet later he calls the runway “the strip she’d first called me from.”\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea9-3056-7843-8355-b054a56d80d9",
+  "duration_ms": 7676,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "322536baabbdcb4228aee1e1fcfdd0fcbafc19e50db09ae236c29e0734f11b99",
+  "started_utc": "2026-11-27T20:18:53+00:00",
+  "finished_utc": "2026-11-27T20:19:01+00:00"
+}

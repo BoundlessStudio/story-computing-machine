@@ -1,349 +1,125 @@
----
-title: "What the Wind Wanted"
-slug: "what-the-wind-wanted"
-created: 2026-09-09
-created-at: 2026-09-09T22:47:31-04:00
-canon: false
----
+“Is it good when they stop crying?” the wind asked me.
 
-# What the Wind Wanted
+I had understood every human language for about twenty minutes. I’d spent most of that time at the harbor café, discovering that the two men I’d always assumed were arguing about politics were arguing about which one of them had lent the other a stepladder in 1998.
 
-By noon, Zerune had discovered that the mysterious book in the fishmonger's window was a collection of insults for use at weddings. She bought it anyway. Yesterday she had spent an hour copying three of its hooked letters through the glass; today she could read even the cramped addition beneath the price: *Let it go cheap. It smells.*
+So I turned around, looking for a person.
 
-The fishmonger spoke to his sister in the language of their childhood. Zerune understood that, too. He told his sister he'd meant the little note for her, and hoped this customer would not ask for a discount.
+“Down here,” said the wind. It came up through the boards of the old ferry pier and lifted the hem of my coat. “She was making a great deal of noise before.”
 
-“I won't,” Zerune said.
+“Who was?”
 
-He examined her face. When she tried to explain in his language, the sounds would not come. She knew what he had said, but knowing how to move her mouth was apparently a separate accomplishment. She paid the full price in silence and carried the book into the market.
+“The girl with one boot.”
 
-At the cloth stall, two women were signing a dispute about the length of a sleeve. The quick movements were as clear as speech. One woman glanced at Zerune, caught her following, and tucked her hands under her arms. Zerune hurried on, ashamed. She was thirty-two; she ought to have better manners than a child who had learned to read over shoulders.
+I got down on my stomach. Through the boards I could see gray water bulging around the pilings. The storm had gone inland, but it had left us a high tide and a swell that made the whole pier move under my ribs.
 
-Still, every passing cart brought her something. A curse. A direction. A man assuring a tethered hen that they would be home soon. The hen's answer remained a squawk. A wheel squeaked without meaning anything at all.
+“Where is she?”
 
-She sat on the low wall beside the grain sellers and opened her book. Her afternoon stretched before her, full of available things: the inscriptions above the old playhouse, the letters her grandmother had kept but could not read, the poet with the blue binding whom she had loved for his pictures. All at once she had too little afternoon.
+“Here,” said the wind. Then it blew through six gaps at once.
 
-The book's leaves lifted beneath her fingers.
+“Pick one.”
 
-“Up there,” someone whispered.
+It blew cold against my left ear. I crawled that way and found a split board, wide enough to get my cheek against. Underneath, in the dark, a small hand was curled around a bolt.
 
-Zerune looked toward the windows over the stalls. A woman was shaking out a rug. Beyond her, laundry hung almost motionless in the heat.
+I shouted to ask if she could hear me.
 
-“I need to go up there. Which way do the walkers go?”
+“Please don’t tell my mum,” the girl said in Polish.
 
-The whisper moved past Zerune's cheek. She twisted to look behind the wall. There were broken baskets, a sleeping dog, no crouching child.
+“I’m going to tell her absolutely everything,” I said, in an accent that apparently came free with the ability. “What’s your name?”
 
-“Who said that?”
+“Basia.”
 
-Her pages flickered from front to back. The sound was paper scraping paper, and within it the voice asked, with a sudden concentration, “Can you hear me?”
+“Can you climb?”
 
-She clapped the book shut.
+A pause. “I tried.”
 
-For a moment there was only the market. Then the loose end of her headscarf lifted and stroked her ear.
+I could see why. She was standing on a diagonal brace, and the next thing she could put a foot on was the underside of the pier. Every few seconds water broke over her knees. At the rate the tide was rising, she’d soon have to hang from the bolt.
 
-“That stopped the noise. It didn't stop me.”
+I called for rescue and gave them the pier number. Their boat was coming from the far side of the headland. The dispatcher asked me to keep talking to Basia.
 
-Zerune held very still. The scarf rose again, stirring air against her neck in three small pulses. The words arrived with the touch: *You can. You can hear me.*
+“Is that something humans need?” asked the wind.
 
-She put the book down carefully. “Do that again.”
+“Sometimes.”
 
-The pulses returned, each quite distinct. All morning understanding had opened ordinary things. Here was something she had never thought to try to understand.
+“I told her about a chimney I found with a tree growing in it. She didn’t say anything.”
 
-“You're the wind.”
+“She can’t understand you.”
 
-“Some of it.”
+“Oh,” said the wind. It sounded embarrassed. “I told her twice.”
 
-A boy sweeping outside the grain stall sent a fan of chaff toward her feet. Part of it continued across the paving. Part rose into a loose ring at knee height, revolved twice, and shed a few flakes.
+My father was in his shed at the shore end of the pier. He was winterizing the skiff, a job he performed every November with the solemnity of putting a child to bed. An envelope from a man who wanted to buy it sat unopened on the bench. Dad had moved it out of the way so many times there was a clean rectangle in the sawdust.
 
-“This much,” the whisper said through the chaff. “At present.”
+I told him about Basia. He reached for the boat hook.
 
-Zerune reached toward the ring, stopped, and asked if she could touch it. It moved over her hand. The chaff fell away, leaving a cool pressure that ran around her wrist and returned beneath her palm. She could feel where it passed without feeling its edges. Then it left her for a sunlit stone, where a little dust began turning.
+“Too far down,” I said. “We need the skiff.”
 
-“Do all winds speak?”
+He looked out at the end of the pier. There was room for the skiff to get under the crossbeam now. At the top of a swell there would be about six inches between the beam and the water.
 
-“I don't know all winds.”
+Since the stroke, it could take Dad a while to get a word out. I’d acquired the habit of supplying it. That morning I’d offered him *toast* three times before he took my coffee away and drank it.
 
-“But you understand me.”
+Now he held up a finger. I waited.
 
-“You walkers say things constantly. Down by the boats, all through the night. How long have you been listening?”
+“In,” he said at last. He pointed beneath the beam. Then he drew a line with his finger, farther along the pier. “Up.”
 
-“To you? Since you asked the way. To everything else, since breakfast.”
+The old freight hatch. Two big hinged panels they used to haul crates through. If I could get Basia into the skiff and pole it another ten feet beneath the pier, Dad could pull her straight up through the deck.
 
-The dust stopped turning. For one dismayed instant she thought she had lost it, but her book opened and shut a finger's width.
+Dad laid the boat hook in the skiff and took the pry bar off the wall. Then he pulled his good yellow life jacket off its peg and thrust it at me. It was big enough for Basia and me to get into together, provided we were on speaking terms.
 
-“Then you heard the other one.”
+I rowed around the pier. Down low, I could see the whole lift of the water coming in from the bay. It looked slow until it reached something.
 
-“I don't think so.”
+“Can you feel the waves before they get here?” I asked the wind.
 
-“Up there. Beyond the white ridge.”
+“I can feel where they push me up.”
 
-She followed the direction of the page as it lifted toward the hills behind the town. The ridge was high enough to retain a dark fold of snow below its summit, though the orchards on its lower slopes were in leaf.
+“Tell me when there’s a gap big enough for the boat.”
 
-“Is that where you're going?”
+It blew out toward the bay. I waited with the oars braced, watching the beam sink almost to the water and rise again.
 
-“It called when the sun came over. I caught the edge of it above the water. A long rising turn, with a hollow in the middle. I want to turn in that hollow.”
+“After this one,” the wind said. Then, sharply, “This one has a friend.”
 
-The breeze left the book and sifted through a basket of oranges. Their seller waved it away as if it were a fly.
+I backed water. A second swell came tight behind the first and hit the beam hard enough to shudder the nails overhead.
 
-“You're looking for a lover,” Zerune said.
+“Now,” said the wind.
 
-“I'm looking for that wind.”
+I pulled hard, shipped the oars and ducked under the timber. The skiff slid into the dark.
 
-She had been about to ask what it remembered of the drowned temples along the shore. “And you want directions.”
+Basia was smaller than she’d sounded. One bare foot, white with cold, was wedged against the brace. When I brought the skiff alongside, she sprang for it so fast she landed on me. I took an elbow in the teeth. It was the happiest I’d been all day.
 
-“Yes.”
+“Where’s my boot?” she asked.
 
-There was nothing disappointed about its yes. It circled her warm wrist again, expecting an answer.
+“If your mum asks, I lost it.”
 
-Zerune knew a path to the ridge. She had gone partway up it once with a party of cousins, before they settled under an almond tree and forgot their destination. She told the breeze about the path, and it brushed upward along her arm, then fluttered uncertainly against the book.
+She considered that. “She’ll believe you.”
 
-“Show me the beginning.”
+Ahead of us, Dad got the hatch open. Gray daylight dropped onto the water. His face appeared in the square, then a loop of rope. I poled us over with the boat hook until the middle seat was under the hatch.
 
-She looked at the open page, where someone had written a furious objection to the author's remarks about bridegrooms and dated it two hundred years earlier. It would keep.
+I got the life jacket around Basia and told her to stand on the middle seat. The skiff lifted just enough for Dad to grab the back of the jacket. Then the water fell away. For an awful second she hung between us by the yellow straps. I shoved on the soles of her feet, and she went through the hatch on her belly.
 
-She tucked the book into her shoulder bag and set off for the last houses. A little dust followed her uphill.
+“Another pair,” said the wind.
 
-At the last house the path passed an open cellar. The breeze, skimming ahead, drifted across the doorway. Its whisper broke into a thin, meaningless rattle. Dust spread on the doorstep.
+I caught the loop hanging from the hatch, but the first wave swung the skiff sideways. An oar slid out from beneath the seat and went through a gap between the pilings. The skiff hit the underside of the pier. I heard a crack I felt through my knees.
 
-“Are you there?” Zerune asked.
+“The second one is bigger,” said the wind.
 
-The dust gathered slowly toward a bright patch of paving. She waited while its circle tightened.
+The bow had swung toward the gap beneath the crossbeam. If I stayed aboard, I might still pole the skiff out the way I’d come. I put a hand on the gunwale where Dad had sanded away a burn I’d made at sixteen, trying to fry an egg on a camp stove. For years afterward you could still see the pale patch.
 
-“Cold in there,” it said at last. “Don't take me under the trees.”
+Dad clapped once above me. He had wrapped the rope around his forearm. Basia lay flat beside him with both hands out, as if she meant to catch me herself.
 
-“What happened?”
+I climbed onto the seat and let the wave bring me up.
 
-“I nearly came apart.”
+Dad caught my wrist. I got an elbow over the edge of the hatch. Below my feet the skiff turned, struck a piling broadside, and broke open. The noise was so ordinary. A board breaking in a shed.
 
-She crouched by the patch of sunlight. The moving air trembled against her knee. “Would you have died?”
+For a while the three of us lay on the pier. Basia had both arms around Dad’s neck. He was patting her back with the hand that didn’t work very well. She was crying again.
 
-“I would have scattered. Come on. The stone's giving me plenty now.”
+“Is that good?” the wind asked.
 
-It rose in a little spiral and went ahead, leaving her to straighten more slowly.
+“Right now it is.”
 
-For a while the path ran beside a low orchard wall. The breeze avoided the shade of the trees, crossed sunny gaps, and waited on pale stones while she caught up. It could turn the youngest leaves, but when Zerune asked it to give her a push up a steep stretch, it did no more than lift the cloth between her shoulders.
+By the time the rescue crew reached us, the skiff’s bow had washed up on the beach. Dad and I watched it from the pier while Basia, wrapped in a blanket, explained to her mother that the boot was my fault. Her mother came over and kissed me so hard on the forehead that my eyes watered.
 
-“You're heavy.”
+Dad nudged me. He pointed down at the wreckage. There was something he wanted to say. I waited while he got his mouth around it.
 
-“So I'm discovering.”
+“Buyer,” he said. He took a breath. “Can have it now.”
 
-Her shoes had been suitable for the market. Gravel entered them at every bend. Below her the harbor diminished into boats and bright spaces between boats; above, the white ridge had resolved into rock, a saddle, and the dark mouth of a tunnel.
+I laughed. Dad did too. The wind went off down the beach to see what else had washed up, then came back to ask if it could tell Basia about the chimney again.
 
-“The old temples along the shore,” she said, between breaths. “The drowned ones. Have you been inside those?”
-
-“Holes in stone? Yes.”
-
-“They're supposed to be written all over. Nobody alive can read it. Is there writing? Did you notice?”
-
-“Dripping. Wings. Once another wind that wouldn't let me leave by the way I'd come.” It ran over a clump of thyme and returned smelling of it. “I could bring this.”
-
-“To the wind you're meeting?”
-
-“Does it cling?”
-
-She inhaled. “Very strongly.”
-
-It took more, combing the thyme against its stems. Her next breath tasted green and bitter.
-
-“Enough,” she said, coughing.
-
-The breeze had already left the path. She found it above a rock, practicing a turn that lifted dry flower heads in a narrowing spiral. It began telling her about the routes it had traveled: between two waves before they struck together, up the hot back of a sleeping bull, through a row of freshly washed shirts. As it spoke, little pressures along her arms indicated turns and dips. She understood the words for those movements. She could no more imagine their pleasure than she could smell a color.
-
-“Will you show me the wave one?” she asked.
-
-“This is the wave one.”
-
-She watched the flower heads swing around the rock. “Oh.”
-
-“There was more room between the waves.”
-
-It swept the flower heads away and went farther up the path.
-
-By the time they reached the tunnel, Zerune had pulled off her scarf and was carrying it bunched in one hand. The afternoon sunlight stood on the ridge's western face. A cold stream of ordinary air poured over the saddle above the tunnel, dragging tatters of mist off the snow. Nothing whispered in it.
-
-The breeze stayed low against the sunny rock.
-
-“Through there,” it said.
-
-The tunnel cut straight through a narrow spur of rock. Zerune could see daylight at its far end, green within the white glare. The floor was level, worn smooth along the middle. Inside, water gleamed on the walls.
-
-“Why haven't you gone through?”
-
-“Put your hand in.”
-
-She did. The tunnel air was cold enough to tighten the skin along her arm.
-
-She looked up at the saddle, where the mist was streaming off the snow. “Then go over. It's hardly higher, and it's all open air.”
-
-The breeze touched her scarf. “That's colder, and it pours. It would pull me out long and thin. I'd lose the turn that keeps me together.”
-
-“You can't go around the ridge?”
-
-“I can go down again. Along the shore. Away from here.” Its speech rustled in the scarf, impatiently at first, then more slowly. “The other wind will change when the sun goes off its side of the ridge. I don't know if it will come back the same.”
-
-Zerune eased her bag off and sat on a flat rock. She could feel her pulse in her heels. She had climbed far past the almond tree without recognizing it, and she had brought the creature all this way only to find it needed something she could not provide.
-
-She drew breath and got as far as “I'm sorry, I don't think” before the breeze pressed against her lips.
-
-She flinched, spat, and pulled the scarf across her mouth. “Don't do that. You've been through the chaff and the oranges and half the dust on this hill.”
-
-It withdrew so quickly that her hair fell across her eyes.
-
-“You're wet inside,” it said. “Warm. When you let air out, I can feel it.”
-
-Zerune lowered the scarf a little. “You want to get in my mouth?”
-
-“Farther. Where you keep your breath.”
-
-She looked from the patch of turning grit beside her shoe to the tunnel. “I'd have to hold my breath the whole way. I don't even know how long it is.”
-
-“You walk. You let me out on the warm side.”
-
-“Can you even fit?”
-
-The grit spread. A narrow current entered the loose curl of her hand and went around inside it, brushing one knuckle after another.
-
-“I leave most of the air. I keep moving. Feel?”
-
-She felt. The small circuit tickled her skin. When she closed her hand a little, it moved within the smaller space, quicker and less regular.
-
-“Too small,” it said, and slid free.
-
-She went to the tunnel mouth again. It didn't look very long. She counted the visible seams in the floor, then gave up trying to judge the distance from here.
-
-“Wait here.”
-
-“I am waiting.”
-
-She crossed without it, counting her steps. Twenty-six. The floor held no loose stones, and the damp stayed against the walls. She emerged onto a grassy shelf overlooking a shallow basin. Sun lay on its far slope and on the tall grasses surrounding a pond. Warm air brushed her forehead. Far below, from among the grasses, came a rising sound that meant *here, this way through me*, although it wasn't addressed to her.
-
-She stood listening. A second phrase moved through the reeds at the pond's edge. She understood it perfectly and could not have followed its instruction without becoming wide and lifting at three separate points.
-
-On the return she walked at an easy pace, watching the bright entrance grow. She had room to swing her arms. No step required a climb.
-
-“I heard it,” she told the breeze.
-
-It came up off the stone so abruptly that grit struck her stockings. “What did it say?”
-
-She tried to reproduce the rising sound. The breeze waited.
-
-“It said, *here, this way through me*. It wasn't saying it to me. I just can't make the sound.”
-
-“But it's there.”
-
-“Yes.”
-
-It pushed gently against the inside of her wrist. She had wanted its whole attention all afternoon. Now she had it, and found herself trying to describe the three separate lifts of the second phrase before she remembered that none of it would get the breeze through the tunnel.
-
-“Listen. I can walk that far holding my breath. But if I need to breathe, I will. Even if we're still inside.”
-
-The pressure left her wrist.
-
-“Could you get back to this end?” she asked.
-
-“Maybe. Close to it.”
-
-“If I have to breathe halfway?”
-
-The breeze passed once across the tunnel mouth, no farther than her outstretched arm. It returned with a falter she could hear.
-
-“I don't think so.”
-
-Zerune sat down again. She drank from her flask, wiped the water from her chin, and let her breathing settle. She could take her book down to the almond tree. She could lie there and read until the stones cooled. Instead she listened to the little wind circling beside her, rehearsing and abandoning the beginning of its wave turn.
-
-“Will I hurt you?” she asked.
-
-“If you keep me too long. I can't stay folded like that.”
-
-“I couldn't keep you long if I tried. I'll need my breath back.”
-
-She pushed the scarf and flask into her bag. “I'd like to hear what it says to you,” she said to the bag. “When you get there. If you don't mind.”
-
-The breeze went on circling by her shoe. She lifted the bag and loosened the strap so it didn't press her chest. The breeze rose with her.
-
-“I'll breathe you in at the entrance,” she said. “Slowly. I'll say when.”
-
-It waited against her lower lip while she took two ordinary breaths. “Now,” she said, and breathed in. It entered with a faint taste of salt underneath the thyme. Her throat wanted to reject it. She stopped, let it wait, then finished the breath.
-
-Something turned behind her breastbone.
-
-It was no larger a sensation than the flutter that sometimes came when she drank too much strong tea. It was also entirely wrong. She shut her mouth and stepped into the tunnel.
-
-Her bag brushed her hip. First one foot, then the other; the familiar work of walking, with her body trying to draw her attention elsewhere. Coolness gathered under her sleeves. She looked at the far opening. From here she could see the top of a grass stem beyond it, bending in the sun.
-
-The movement in her chest tightened. A delicate vibration reached her throat, and meaning came through it, as plain as the signs at the cloth stall.
-
-*Too close. All around.*
-
-She could not reassure it. She kept her pace even, resisting the desire to run and use up everything at once. Water clicked somewhere to her left. Her soles crossed a seam in the rock, one she had already stepped over twice. The far opening widened; light touched the floor ahead.
-
-Now her chest wanted to open. The wind was still turning, cramped into her, and she wanted it out with an urgency that briefly displaced all her fascination. She reached the seam where the ceiling ended. One more step put her face in warmth.
-
-She exhaled.
-
-The breath came out ragged. Her next went in too sharply, and she coughed, bent over with her hands on her thighs. The flutter was gone. She lifted her head before she had quite recovered, searching the grass at her feet.
-
-There: a pair of pale seed husks, circling each other. They climbed, parted, drifted down. A warm touch crossed her cheek.
-
-“It smells of stone here,” the breeze said. Its voice had resumed its ordinary eagerness. “And deep water. Can you smell the water?”
-
-“Give me a moment.”
-
-But it was already moving down the shelf.
-
-Zerune followed far enough to sit in the grass. The basin lay below her, perhaps two hundred paces across. A grove of short trees occupied one side; on the other, the pond reflected a bright slice of ridge. She could hear the larger current in the trees now, a phrase passing from one crown to the next, continuing far beyond what she would have been able to say on one breath.
-
-The little breeze entered it with a shiver of thyme.
-
-“I went between two waves. Both breaking. I turned lengthwise and came out before they touched.”
-
-The trees continued their phrase. Grasses on the far side of the pond bowed toward the bank, then straightened. Zerune waited for an answer, feeling an absurd need to make sure the breeze was heard.
-
-“It came all the way from the shore,” she called.
-
-The little breeze doubled back through the grass below her. “Don't tell it. I'm telling it.”
-
-“Sorry.”
-
-It went out again, carrying its salt and thyme, and began the wave turn over the pond. Water dimpled. The dimples curved around one another in a fleeting pattern she recognized from the flower heads. This time it was beautiful, though she could not have said whether the wind performed it better or she had learned where to look.
-
-“There is a way through me here,” the basin current said, “and here, and here, low where the reeds begin, if you come in under.”
-
-The pond's surface moved from the far bank toward the near one in three narrow bands. The breeze attempted to cross them. Its turn broke, reformed, and broke again. A sharp little eddy rattled the reeds.
-
-“Those are not waves.”
-
-“No. They are what I have down here, where the water lies and the slope comes up out of it, and the sun stays on the one side all afternoon. They are what I have.”
-
-The little wind tried again before the phrase had finished. Zerune took the book out, laid it in her lap, and tucked the bag behind her back. Out on the pond the water quieted, and the breeze moved into the spaces between the three bands. The reeds bowed. From the trees came a sound so low that she felt it in her teeth.
-
-“Come through me again. The same way, only slower, as slow as you can bear to.”
-
-It did, more slowly.
-
-This exchange went on until the shadow of the ridge had crept past the tunnel behind her. The breeze shed its thyme. Zerune could no longer pick out its scent when a current strayed up to her, but she knew its touch: the small, hasty return, the way it gathered around a warm place before leaving. Once it swept along the pond's edge and lifted a procession of gnats. The basin current turned them back. The breeze left the gnats alone. Returning over the reeds, it began a tight inward movement, broke it off, and stretched itself into a long curve.
-
-Then the larger voice asked, “There is a turn you begin over my reeds and fold away before it is finished. Every time you come back across them you fold it away. What is that turn?”
-
-The little wind faltered over the reeds.
-
-“A tight one.”
-
-“Make it here, over the grass, where I am quiet. I will keep still for it.”
-
-It drew into itself. A handful of grass stems tilted inward beneath it, their tips describing the little cramped space. Zerune sat forward. The movement loosened, almost resumed the wave turn, then contracted again.
-
-“That one,” said the basin current, and went on after the grass had straightened. “That one, the small one. The one you fold away.”
-
-The tight circuit shivered. She felt the remembered flutter in her own chest, though she knew she had let all of it go.
-
-“I couldn't turn out,” the breeze said. “There was warmth on every side. I had to keep coming back.”
-
-The leaves nearest the pond began to move inward. Farther away, tree after tree took up the curve. The big current was making a hollow for the small one, a space held in motion. Zerune could follow the invitation across the whole slope. For once she knew exactly what was being offered, and still the scale of it bewildered her.
-
-The breeze entered.
-
-The two patterns met above the pond. For a while the reeds spoke first, the trees answered, and the little wind's quick returns passed between them. Then a movement began in both places at once. Zerune heard a new inflection: *we*, with a precise meaning she had never heard in a human mouth. Both speakers were still there. One hurried; one extended the turning long after Zerune expected it to end. Together they were asking whether to rise.
-
-They tried. The first attempt spilled into the trees. Leaves flashed pale undersides and a few snapped loose. The little voice objected to the widening at the top; the larger one wanted more space underneath. They came down across the water and began again.
-
-Zerune pulled her feet under her to make room as a cool edge of their conversation crossed the grass. She could hear them perfectly, and sat with her book unopened while the turning gathered below her, spread, and carried its two voices up the sunlit slope.
+“Go ahead,” I said. “I’ll tell her with you.”

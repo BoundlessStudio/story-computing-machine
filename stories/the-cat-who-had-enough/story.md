@@ -1,235 +1,111 @@
----
-title: "Nine Lives of Excuses"
-slug: "the-cat-who-had-enough"
-created: 2026-08-11
-created-at: 2026-08-11T19:54:31-04:00
-canon: false
----
+My mother left me her cat, a half share in her alterations shop, and a note that said, in its entirety, “Walter has already eaten.”
 
-# Nine Lives of Excuses
+I read it aloud in the kitchen after the funeral. Walter looked up from his empty bowl. “She might have put a date on it,” I said.
 
-At 8:13 on Tuesday morning, Mizzle was sitting on the signature page of my personal guarantee.
+“She wrote that on Tuesday,” he said.
 
-Mizzle sat on anything that was both rectangular and important, a preference that had survived all ten months since I inherited her. The guarantee had only become important at midnight, when I moved it from beneath a cookbook to the kitchen table. Before that it had been paperwork, which was a different category entirely.
+I sat down hard enough to hurt myself.
 
-I drank my coffee and discovered it was cold.
+“And you ought to eat the egg sandwich in your coat pocket,” he added. “Your sister made it. She’s been watching you carry it around for four hours.”
 
-"Mizzle, this is disgusting."
+I ate the sandwich. Walter watched me with the professional interest of a man waiting for a table to clear.
 
-She opened one green eye. "You poured today's coffee onto yesterday's and then forgot it beside the sink. Make fresh coffee."
+It took us a week to establish the rules. I could ask Walter where I’d left my keys until I was blue in the face. The moment I said this bloody house ate everything I owned, he’d say, “Blue coat. And hang it up this time.”
 
-Her eye closed.
+His advice tended to come in pairs. The first part solved your problem. The second part was work.
 
-That was how her advice worked. A sincere complaint, spoken directly to her, bought one reply. It could be six words or six minutes; the length belonged to Mizzle. Questions got silence. Praise got silence. Fake grievances got the kind of silence that included slow washing between the toes. In the first weeks after she came to me, I had treated the rule like a coin-operated wisdom machine. I complained about sleep, work, whether to buy cheap shelving, and the woman downstairs who practiced scales at seven in the evening. Mizzle advised blackout curtains, sending invoices on time, wall anchors, and growing up.
+When I complained that a customer was being unreasonable about a pair of trousers I’d lost, Walter said, “They’re in the dry cleaning bag with your funeral dress. Call him and tell him you forgot.”
 
-Mostly, she was useful.
+I called and told him we’d had a mix-up with the dry cleaner. Walter, who had spent the whole call washing his backside, paused to look at me.
 
-My phone buzzed beneath the sugar bowl.
+“What?” I said. “He’s coming to get his trousers.”
 
-My sister's message read: FOUR O'CLOCK. If you're in, bring the signed guarantee. If you're out, tell me by noon so I can ask for the back unit. After four they keep the whole $8,400. I won't chase you again.
+My sister Anna and I had agreed to try keeping the shop open until Christmas. I could do hems and zippers, and she could do the books. By February, I was opening three days a week and Anna was paying the building insurance out of her salary. In March, she found someone who wanted to buy the place. He ran a bakery two streets over and needed a bigger kitchen.
 
-The message made it sound as if the decision had been sitting around waiting for me. It had, technically. There had been the first lease packet, and then revised numbers, and then the contractor's estimate, which altered the numbers enough that anyone sensible would have paused. My sister's answer to the estimate had arrived nineteen days earlier. A person could hardly be blamed for wanting the dust to settle around a life-changing decision.
+I lived above the shop. I asked for a week to think. Then I asked for another week. The baker gave us until noon on Friday.
 
-Mizzle shifted. The corner of the guarantee appeared beneath her flank, already creased.
+On Friday morning Anna came in while I was trying to get a ring off the counter where I’d left a wet mug. Mum had cut fabric on that counter for thirty-two years. I’d managed to damage it with chamomile tea.
 
-"She's cornered me," I said. "Mizzle, I can't believe my own sister would put me under this kind of pressure."
+“I signed,” Anna said. She set her phone down beside my elbow. “It should be in your email.”
 
-Mizzle stood.
+“I haven’t even had breakfast.”
 
-She was a small gray cat, round through the ribs, with one white paw and a dark stripe down her nose that gave her face the look of a document someone had tried to amend. Her tail expanded to twice its ordinary width. She stepped off the guarantee, leaving four warm dents in the paper, and looked up at me.
+“It’ll be in your email after breakfast, too.”
 
-"Your sister did not corner you this morning," she said. "You drew the corner and furnished it and sat down in it, and now you complain that the room is poorly designed.
+I rubbed at the ring with my sleeve.
 
-"You have been waiting to say this happened to you. I have watched you prepare. Six weeks ago you brought home the shop keys and slid them across the floor for me because you were happy. You said the front room could hold six tables, the ovens would go along the east wall, and your sister's morning buns would pay the rent before the lunch trade even began. You called her at eleven forty-eight at night. You told her you had found the place. You told her not to be afraid of the deposit because there were two of you.
+“I’m going to get coffee,” she said. “I’ll bring you one.”
 
-"Then there were two of you when she paid eight thousand four hundred dollars, but only one of you when the landlord asked for signatures.
+She took her phone and left. Walter was asleep on Mum’s coat in the window. I could see one ear through the sleeve.
 
-"I slept on the first packet for three days. Each time you lifted me off, you stared at the last page, took a photograph of it, and put it back under the green cookbook. You complained that legal language was meant to trick people. I told you to mark what you did not understand and call a tenant adviser. You marked two paragraphs. You did not call. When your sister found one for you, you complained that the appointment was too early. It was at ten thirty. Ten thirty. I am awake at four every morning waiting for you to remember that I eat, and ten thirty was too early for you.
+“I can’t believe she expects me to decide where I’m going to live in the next forty minutes,” I said.
 
-"Ten months I have listened to this. The shelving, the woman with the scales, the client, the landlord, and now your sister. It is the same complaint wearing different trousers, and I must sit and hear every pair, because you are the one who remembers water and food and the box in the laundry cupboard. I cannot leave. I cannot tell you in words that my dish is empty unless you first make my need about your inconvenience.
+The ear turned.
 
-"The contractor's estimate was higher. That was a real problem. Your sister came here with the cinnamon rolls you left uncovered until they hardened, and the two of you cut the plan. She removed the second oven. You kept the painted sign. She asked you to choose between six tables and a longer counter. You said you needed to see both versions. She sent both versions. You opened neither for five days. On the sixth day you complained to me that spreadsheets make your eyes swim. I told you to read one line at a time. You spent forty minutes choosing a color for the bakery calendar instead.
+“Closing’s at the end of June,” he said. “Ask for sixty days after that. The baker can’t get his ovens until August. He’ll say yes.”
 
-"Whoever names the thing that must be done becomes your new problem. The client was greedy until you found the invoice in your drafts. The landlord was neglectful while the pipe dripped under the sink, and you had not sent him the photograph. The plumber cost too much because you waited until the cabinet floor swelled and the door would not close. And yesterday it was me. I yowled through your call because my water dish was empty, and you complained that I always need something at the worst time. You asked me what would make me stop. Water made me stop.
+That would get me almost to September. I stopped rubbing the counter. “There must be some way to get Anna to give me until September to decide.”
 
-"Four times you asked me whether to sign this guarantee, and four times I said nothing, because a question does not open my mouth. You know that. So this morning you complained about your sister instead, to make me answer, so that whatever you did next would be my advice and not your choice."
+Walter got out of the coat. One of his back feet caught in the lining and he had to shake it free. This took a little of the force out of what he said next.
 
-"Mizzle, I—"
+“You are such a waste.”
 
-"You are not cornered." Her tail lashed once across the tabletop. "You are the source of the pressure in this room. Your sister sent soft messages first, and I watched you turn the phone face down on every one. You spent the safe days imagining how trapped you would feel on the last one, and now it is the last one. Her money is at risk because you asked her to risk it and then treated your name as the only expensive part.
+I waited for him to tell me what I’d wasted. The morning, maybe.
 
-"You are a waste. You waste food, work, sleep, favors, money, and every answer you drag out of me. You waste your sister's competence by turning it into rescue. You waste your own talent by keeping it theoretical, where nobody can reject it.
+“You can talk a woman through taking her measurements after she’s cried in the fitting room. I’ve seen you do it. You can take apart a zip and put it back together with a pair of eyebrow tweezers. You have a sister who would come over at three in the morning if you rang, and you use every ounce of ingenuity you possess to make her ring you first.”
 
-"Perhaps you do not want the bakery. Perhaps you only wanted to be the person who was brave enough to propose one. I do not know. You have hidden so thoroughly behind delay that even you may no longer know. But do not stand over that guarantee, for a shop you talked her into, and tell me your sister built this morning."
+“Walter.”
 
-Her mouth closed. The refrigerator hummed. Down the hall, a neighbor's door shut.
+“I’m speaking. I’ve been speaking in two sentences at a time for six months because that’s about when you stop listening. You had a shop full of work in December. You stopped answering the phone because you were behind, and then you were behind because nobody could tell you which things they needed by Saturday. So they called Anna at her job. You had me find her a cheaper roofer. You had me tell you when she’d be in a good enough mood to hear what the roof cost. And when she offered to put it on her credit card, you let her. You’ve since complained to me twice about how often she brings up the roof.”
 
-I realized I was gripping the handle of my mug hard enough to ache.
+“She does bring it up a lot,” I said. It came out astonishingly small.
 
-"That was vicious," I told the mug.
+“She’s still paying for it. Things keep happening after you leave the room.”
 
-Mizzle's whiskers angled forward. She said nothing.
+He jumped down onto the counter. He put a paw directly into the wet ring.
 
-"The pipe was rotten before I ever moved in, Mizzle. I hate how you turn every bad thing into evidence against me."
+“You didn’t kill your mother. You didn’t make the roof leak. You are the reason your sister sat in her car for twenty minutes this morning working up the nerve to walk into a shop she owns. I watched her through the window. She had two cups of coffee. She drank yours while she was sitting there, and now she’s gone to buy you another one.”
 
-"The pipe was rotten," she said. "The soaked cabinet was seven days of you not sending one photograph. I used the examples I have. You selected the one with a rotten pipe and ignored the draft invoice, my empty dish, your sister's six messages, and the paper I was lying on."
+I looked out at the empty space by the curb.
 
-"The invoice got paid."
+“I don’t know how to sell it,” I said.
 
-Mizzle blinked at me, slowly.
+“With your finger, apparently. She showed you twice.”
 
-"It's unfair that you get to decide when something counts as a real complaint."
+I laughed, which hurt somewhere under my ribs. Walter sat down and licked his wet paw. He’d got so worked up that the fur between his shoulder blades was standing in two little peaks.
 
-Mizzle sat down. "You decide that. I only hear it. Your voice changes when you mean it."
+When Anna came back I pulled out the chair by the fitting room. She put the coffee down and stayed standing.
 
-I hated that answer partly because I could hear the change she meant. I tried, "Mizzle, the weather is persecuting me," in a tone of theatrical despair.
+“I want to ask for sixty days after closing,” I said. “To find somewhere to live. If he says no, I’ll still sign.”
 
-She began washing her white paw.
+She sat.
 
-"Should I sign?"
+“And I want the roof and the insurance and everything else you paid for to come out of the sale before we split it. Can you show me what it adds up to?”
 
-The paw passed over one ear.
+Anna took the lid off her coffee. “I’ve been trying to show you since January.”
 
-"You just spent all that time telling me I caused this, and now you won't even tell me how to fix it."
+“I can look now.”
 
-"I will not choose whether you bind yourself to a business," she said.
+She opened a spreadsheet on her phone. There was a charge for eleven dollars and forty cents from the hardware shop. I remembered sending her out for a new latch for the fitting room because a customer’s little boy kept pushing the door open. I’d been so grateful when she came back with it. I’d gone upstairs that evening and forgotten she’d ever left.
 
-"Then what was the point of any of that?"
+We went through every line. I emailed the baker to ask for the sixty days. At eleven fifty-three, before he’d answered, I signed my name with my finger. It looked like a seismograph reading.
 
-Question. Silence.
+“Do you want to see what mine looks like?” Anna asked.
 
-I picked up the guarantee. The last page asked for my signature beneath a paragraph stating that I understood what I was undertaking. My sister had placed a yellow tab beside the line. The tab said SIGN. She had once watched me return an unsigned tax form.
+Hers was worse. We put the phones side by side and laughed until Anna took a breath that hitched. I moved my chair closer. She put her head on my shoulder and told me she’d been dreading having to come here on her birthday to do the quarterly accounts. I’d forgotten her birthday was Monday.
 
-"You act like signing is the honest answer," I said. "But I can't stand the idea of being there at five every morning, smelling fryer oil in my hair, smiling at people who say a five-dollar pastry is too expensive. I don't want to spend the next five years pretending the rush is exciting. I don't want it anymore, and that makes this whole thing impossible."
+“Dinner?” I asked.
 
-Mizzle stopped washing.
+“Somewhere that does chips.”
 
-"Then tell her," she said. "Leave out the five years and the fryer oil if you need to. Tell her you do not want it."
+We went somewhere that did chips. I booked it on my own.
 
-"That's easy for you to say. You won't be the one watching her face when she finds out the drawings were for nothing. And maybe in a year, once the build-out was done and I'd had some sleep, I'd want it again, and then I'd have thrown away—" I didn't finish.
+The baker gave me the sixty days. On the last afternoon, after Anna and I had carried out the sewing machines, I found Walter in the front window. Mum’s coat was in a box in the van. He was lying on the bare wood with his chin on the sill.
 
-Mizzle looked at the guarantee instead of at me. "I cannot see next year. I saw you slide the keys across the floor, and I saw you stop opening the plans. Your sister was not here for the second part."
+“I hate it here without her,” he said.
 
-"So tell me what to do."
+In all the time I’d had him, I’d never heard him complain.
 
-Mizzle looked at me for a long moment, then jumped down. I had given her an order, not a complaint. She walked to the bedroom, pushed her head through the door I had left almost closed, and disappeared.
+“Do you want me to sit with you for a minute?” I asked.
 
-I flattened the signature page over the rest of the packet. My pen was in the key bowl beneath three dead batteries, a grocery receipt, and the brass ring holding the temporary shop keys.
-
-Ninety minutes passed. I read the guarantee twice, opened the bakery projections, and answered no messages.
-
-Signing would have solved the immediate problem. Mizzle could hardly call me a waste with my name on the guarantee, and my sister would have been right to trust me. In a few years the morning might even look like an ugly but useful shove, the kind successful people later thank someone for.
-
-I wrote the first stroke of my name.
-
-Then I saw what I was doing: letting an angry cat choose, only in reverse.
-
-At 10:26, I tore off the corner with the first stroke of my name and printed a clean signature page. At 10:41, I put the guarantee, the two shop keys, and the contractor's revised plan into my canvas bag. I did not send my sister a message saying we needed to talk. I had sent three of those already.
-
-The shop was a forty-minute walk if I cut through the park. I left at 10:47.
-
-Outside, the morning had the chilly brightness of a day that resented coats. Delivery trucks occupied half the curb. At every crossing, I composed explanations in which the estimate had changed, the lease was aggressive, retail was unstable, and my sister had moved too quickly. Every sentence was true enough to be useful. None included the fact that nineteen days ago, while we stood in the empty shop with blue tape marking the counter, I had imagined arriving before dawn and felt not fear but absence, no warm leap at the room becoming ours, only the wish to go home.
-
-I had known then. I had let her order the electrical drawings twelve days ago.
-
-The brass keys knocked against my water bottle all the way there.
-
-My sister was kneeling inside the front window when I arrived. She had a tape measure stretched from the wall to a strip of blue tape on the floor. In the bare room, every sound returned thinner. The previous tenant's sign brackets remained above the window, and flour-colored dust from the ceiling repairs lay in the corners.
-
-She looked at the canvas bag. "Did you sign it?"
-
-"The guarantee puts a lot of exposure on both of us. With the revised build-out, there are concerns that I don't think we've fully—"
-
-"Yes or no?"
-
-Her hand stayed flat on the metal tape.
-
-"No," I said. "I'm not signing. I'm not opening the bakery with you."
-
-The tape snapped into its case. My sister stood.
-
-"When did you know?"
-
-"It wasn't one moment."
-
-She waited.
-
-The room offered no hum to fill the space, no refrigerator, no neighbor's door. Even the traffic outside seemed sealed behind the glass.
-
-"Nineteen days," I said. "The morning we taped the counter. I knew enough then to tell you."
-
-"Twelve days ago, I paid twelve hundred and eighty dollars for the electrical drawings."
-
-"I thought it might come back."
-
-"Did it?"
-
-"No."
-
-She walked past me and locked the front door, though nobody had tried it. "The holding loss is eighteen hundred if we withdraw before four. After four, it is eighty-four hundred. The back unit was available at eight this morning. It may still be available. It has no front window and no customer seating. I can do wholesale and pickups there."
-
-"You could still do that."
-
-"I could have done it three weeks ago."
-
-"I know."
-
-"Three weeks ago, you let me keep spending."
-
-There was no useful answer. I took the keys from the bag and set them on the sill. She picked them up immediately and put them in her coat pocket.
-
-"I'm sorry," I said.
-
-"All right."
-
-I had prepared answers for anger and for forgiveness.
-
-She took out her phone and called the rental office. Her voice narrowed to dates and square footage. She gave the shop number, asked whether the back unit could still be transferred under the existing application, and listened without looking at me. Once, she closed her eyes. Then she asked for the transfer form before three and said she would return it within half an hour.
-
-When she ended the call, she opened the contractor's plan on the windowsill and drew a line through the front counter.
-
-"They'll transfer sixty-six hundred of the deposit," she said. "They keep eighteen hundred. The smaller unit needs different drawings. The twelve-eighty is gone. Your half of those two losses is fifteen-forty."
-
-"I can pay you Friday."
-
-"Have you looked at your account?"
-
-I had not.
-
-"Then don't give me another date. Check it. Send me a schedule you can keep."
-
-"Okay."
-
-She folded the plan along a line that had not been meant as a fold. "The release will come to your email. Sign it by three. Not four. I'm not using the last hour."
-
-I wanted to ask if she needed help measuring the smaller room, if I should revise the logo, if we could have dinner after this. All three would have let me feel useful before she had asked anything of me. She had already turned back to her phone.
-
-"Do you want me to stay?" I asked.
-
-"No."
-
-At home, Mizzle had pulled one of my socks from the laundry basket and was asleep with her chin on the heel. She opened her eyes when I came in, but she did not get up.
-
-The release arrived at 1:36. I read all four pages. At 1:51, I signed. At 1:53, the portal marked the withdrawal received. My sister replied with two words: Got it.
-
-My bank balance was $2,318.44. Rent and the phone bill would take $1,706. I transferred four hundred dollars to my sister and wrote: First payment toward $1,540. I can send $380 on each of the next three Fridays if the overdue invoice for last month's brochure job clears this week; if it doesn't, I will message Thursday with the revised dates.
-
-The typing box showed that she was answering, stopped, then started again.
-
-Her reply was: I'll hold you to Thursday.
-
-Mizzle came into the kitchen and sat beside her water dish. There was water in it, but a crescent of kibble dust floated along one edge. I emptied it, scrubbed it with the rough side of the sponge, and filled it to the blue line on the bowl. She drank for long enough that the refrigerator motor switched off around us.
-
-While Mizzle drank, I sorted the lecture without asking her help. Rotten pipe: not mine. Seven days without sending the photograph: mine. Higher estimate: not mine. Nineteen days without telling my sister: mine. Her risk: hers. My promise that persuaded her: mine. *Waste* did not belong in either column, so I left it out.
-
-Mizzle finished drinking and looked up at me.
-
-I did not complain to her.
-
-In the bedroom, my laptop still held the half-finished menu layouts for the client whose invoice had been late because I had sent it late. Three options were due the previous Friday. I opened the email I had been avoiding, attached the one complete layout, and wrote that the other two would arrive by ten the next morning. Then I checked the calendar before I sent it.
-
-At 2:17, I set a forty-five-minute timer and began the second layout. Mizzle jumped onto the desk, stepped across the keyboard, and settled on my right forearm.
-
-"You're in the way," I said.
-
-She stayed there. I moved the mouse with my left hand and kept working.
+“Yes,” he said, and moved over about an inch.

@@ -1,83 +1,107 @@
----
-title: The Fox That Stood Up
-created: 2026-09-28
-canon: false
----
+My father bought two tickets for his last run on the night tram. One for me and one for my fox.
 
-# The Fox That Stood Up
+“He rides free,” I said.
 
-Mica followed me through the night market. Through my augmented eyes, a blue nose kept close to my cuff and a brush of pink light followed every movement of my arm. Without the augments, I would have seen an empty space beside me. Mica would still have been there. Above the market roof, lift cars climbed the faces of the neon towers. Augmented menus floated beside the cooking pans; the older stalls still chalked their prices for people who took their lenses off.
+“He takes up a seat.”
 
-My mother had first seen the fox on the day I was born. Some children came with brilliant horses or birds that filled the birthing room. Mica had been small enough to curl in my mother's palm, and had stayed that size for twenty-seven years. In the crowded lane, a luminous stag put its antlers through a noodle stall without disturbing a bowl. A girl's moth beat its wings around her head like a second halo. When the crowd thickened, I held out my cuff. Mica climbed in. We had done it so often I no longer watched to see if they would.
+“You can’t even see him.”
 
-I liked knowing where to find them. In the years when everything else had changed address, Mica had kept that place.
+“I’ve been watching you tell people that seat is taken for twenty-six years.”
 
-We were passing the last row of food stalls when the paw tapped twice. Mica did that before trouble. As a child I had followed their stare to a bicycle cutting across the pavement; last winter, to the loose heel of a stair. Often the trouble was nothing worse than a dropped cup. I stopped anyway.
+Pickle was occupying most of it, if you counted the tail. He was made of amber light and had never grown bigger than a loaf of bread. Through my augmented eyes I could see his paws twitch as he dreamed. Dad had ordinary eyes. He could see a spectacular amount of dirt on a windshield, but he’d never seen Pickle.
 
-Above the lane, a broad illuminated sign hung from two arms of the market roof. Its letters rolled through advertisements, painting the steam from the stalls blue, then red. At the right arm, a fastening rocked loose. Metal made a thin, high sound.
+Dad slipped both tickets into his shirt pocket and went forward to drive.
 
-"Move back," I called.
+We’d barely cleared the platform when the front of the tram dropped.
 
-The cook beside the sign's left support looked up. A little boy in a yellow coat did not. He was turning a sugar-glass bird in his hands to catch the sign's changing colors, and the crowd had folded around him. I caught his coat and pulled him toward the cook. The fastening gave way with a crack that swallowed my shout.
+I hit the seat ahead of me. Pickle went through it. The windows filled with the pink sign of the noodle shop thirty stories below, and for two or three seconds the tram swung like a bell. Then something above us caught with a bang.
 
-The boy slid from my hand into the cook's arms. I stepped after him, but someone's packing crate had rolled against my ankle. I fell in the middle of the lane. The sign came down from the right, turning on its remaining arm. Its edge filled my sight. All its beautiful colors went white.
+“Rear hatch,” Dad said over the speaker. His voice was steady. I’d heard him use that voice on a passenger who’d brought a lit barbecue aboard. “Climb the seats. People on the platform will help you out.”
 
-Mica sprang from my sleeve.
+There were six other passengers. I counted them as they went past me, climbing from armrest to armrest. A woman went up one-handed with her baby inside her coat and a white light rabbit running up and down her shoulder. When she reached the hatch, someone took the baby and someone else took her wrists.
 
-For an instant, Mica was still small, a blue fleck between me and several hundred kilos of metal. Then their outline opened. They stood upright, taller than the stalls, with long legs and narrow shoulders beneath their vast ears. Light streamed from them in long tails, blue at their roots and rose at their ends. Hair like neon smoke swept across a face so dark it held the points of two star-bright eyes. Hands appeared where paws had been, five fingers spread toward the falling sign.
+I waited for Dad to come up behind her. Then I heard him breathe into the microphone.
 
-The sign stopped a hand's breadth above my head.
+“Dad?”
 
-Loose bulbs hung in the air around it. A fork, knocked from the cook's counter, floated beside my cheek. Behind the giant fox, the whole lane had gone quiet in the strange way a crowd does before it remembers how to scream.
+“My foot’s caught.”
 
-Mica looked down at those new hands. Surprise crossed that familiar face before pain did. The fingers shook. One bulb fell and burst on the pavement. The sign dropped the width of that bulb.
+I started down. A man at the hatch shouted that the tram was hanging by one wheel assembly. I shouted back that there was still somebody inside. We both knew what the other man meant.
 
-"Get out!" the cook shouted. He had the boy behind him now.
+At the bottom, Dad’s boot had gone through a split in the floor. The metal had folded over the leather. I got one arm around a seat post and pulled on his ankle with the other.
 
-I dragged my ankle free of the crate and crawled left, away from the sign's lowered edge. Once clear, I stood and looked for Mica. People with augmented eyes stared at the huge figure under the roof. Others stared at the sign held up by nothing they could see. Mica's tails had spread across the lane like a piece of the night sky, but their light frayed at the tips. My cuff hung empty, and for the first time I could imagine it staying that way.
+“Laces,” he said. “Undo the laces.”
 
-"You can let it down over there," I told Mica. The row of packing stalls on the right looked empty. Their owners had run at the first crack. "I'm out. Put it there."
+They were double-knotted. Of course they were. This was a man who checked that his front door was locked, walked to the corner, and came back to give the handle one more good rattle.
 
-Mica did not move the sign. Their head turned toward me, ears low. I pointed again, impatient with my own fear. A line of silver cracks went through the sign's face.
+I got the first knot loose. Above us, the last wheel assembly shifted. The seat post tore out of the wall.
 
-"Mica, please."
+I fell through the windshield.
 
-A blue hand reached down. Two fingers touched the inside of my wrist, without weight. The old warning. Then Mica pointed past the sign to a striped packing awning.
+I had time to think that the noodle shop would be closed by now. Dad always said we should go there after a shift, and I always said next time.
 
-I ducked to see beneath it. A woman's shoe stuck out from under a collapsed folding table. One of its braces had locked across her boot, and the far corner of her stall was under the sign's waiting edge. The place I had told Mica to drop it was not empty.
+A hand closed around my wrist.
 
-"There's someone here," I called to the cook. He started toward us with the boy still holding his apron. "Take the boy back to your counter."
+It had five fingers, long knuckles, and amber claws. The arm it belonged to reached out of the broken windshield. Behind it crouched a fox in the shape of a man, so tall his ears bent against the ceiling of the cab. His shoulders shone through the steel.
 
-The woman beneath the table turned her face toward my voice. "I can't get my leg out."
+*You’re very heavy when you’re scared,* he said inside my head.
 
-I looked at Mica. Their hands were still raised, but their elbows had begun to bend. The sign sank another inch. They had seen the woman before I had, and chosen to hold it there.
+“Pickle?”
 
-"I'm coming," I said to her.
+*Who else do you let call you heavy?*
 
-Mica's eyes flashed to mine. The blue hand came between me and the awning, palm outward. I knew that gesture too: stay. I shook my head. Mica's mouth opened a little, though no sound came. Their hand returned to the sign.
+He hauled me in with one arm. The tram dropped another foot. Pickle looked up the aisle, and every loose screw in the cab rose into the air. I felt his mind reach past them, past the windows and the twisted frame, and close around the tram.
 
-I went back beneath the sign.
+It stopped falling.
 
-The awning smelled of hot sugar and singed cloth. A crate of glass jars had fallen across the table, weighing the brace down. I pushed the crate over. Jars rolled against my knees. I pressed the release with my thumb and lifted the brace off her boot. She pulled her leg free.
+At the top of the aisle, daylight would have shown bare track between us and the platform. In the dark I could see the gap by the blue light from the station sign. The people at the hatch were gone. They’d made it to the other side.
 
-Above us, the sign lurched. Mica made a sound like a breath forced through clenched teeth. Forks and wrappers that had been hanging in the air scattered across the lane.
+Pickle held out one hand toward the platform. The tram began to rise.
 
-"Can you stand?" I asked.
+Behind my eyes, something got hot.
 
-"If you help."
+It was the same feeling I got when Pickle was hiding and I knew which cupboard to open. I’d felt it the day I left home, when he spent the whole bus ride looking back at Dad’s house and I could tell, without ever having asked him, that he wanted me to wave. Now it burned. The blue letters on the station sign blurred together.
 
-We got up together. She leaned hard on my shoulder, and for three steps I could see nothing but the paving directly ahead. I wanted to look at Mica. I could not afford to lose my footing. The woman and I reached the cook's counter just as the boy's sugar-glass bird, abandoned on the ground, lifted briefly and rang against the steel leg of a stool.
+Pickle let the tram settle. We were still several feet short. My eyes cooled.
 
-"Clear!" I shouted.
+*I can get you across the gap,* he said. *Just you.*
 
-Mica looked at the woman, then at the empty packing stalls. Their hands closed. The sign's free right edge swung down on the remaining arm, its light sliding backward across the roof. Mica checked its fall until it reached the stalls. The stall frames broke under the weight, and the sign went dark.
+I looked at Dad. He’d got the second knot loose himself. He pulled his stocking foot out, pressed it to the floor, and went white.
 
-The loose bulbs came down at once. The air smelled of broken glass and cooking oil. Mica stood in the emptied lane, staring at the long blue fingers of their hands. Their tails thinned to ribbons. The light folded inward, and the figure was a small fox again.
+“How much to move the tram?” I asked.
 
-I hurried over. Mica sat beneath the empty roof arm, breathing fast, their fur faint around the edges. I sat on the paving beside them while the market found its voices: the cook calling for someone to bring a chair, the boy asking his mother if she had seen the fox too, the woman from the stall assuring three different people that her leg was all right.
+Pickle looked straight at me. I knew the answer before he spoke. The heat came from the link that had let me see him since my first pair of augmented lenses. He could draw on it until it burned through.
 
-The woman limped over, her augmented eyes following Mica. She crouched carefully. "Thank you," she said to Mica, and held out her hand.
+*After that, you can get new eyes if you want. You still won’t see me.*
 
-I had already raised my arm for Mica to climb aboard. I lowered it. Mica crossed to the woman and set one small paw against her palm. She held still until Mica stepped back.
+“Will you be there?”
 
-Then Mica came back to me. They climbed the familiar seam but stayed outside my cuff, facing the lane. Their paw came to rest over my pulse.
+His ears twitched. *Where am I going to go? He bought me a ticket.*
+
+Dad caught my sleeve. “Who are you talking to?”
+
+“Pickle. He’s got us.”
+
+Dad’s grip loosened a little. “Good,” he said, like I’d told him the fire department had arrived.
+
+I put his arm around my neck and looked at the platform.
+
+“Go on, Pickle.”
+
+The tram rose. The nose came up first, and the loose screws went rattling down the aisle. When the floor was level enough, Dad got a hand on a seat back. He hopped on his good foot and I went sideways with him, one row at a time. Once he put his bad foot down and made a sound through his teeth. By the time we reached the rear hatch, hands were reaching out across the gap. Pickle kept lifting until the edge of the hatch struck the platform hard enough to chip the tile.
+
+The station sign went dark. For one breath I could see Pickle by his own light, both arms raised, his jaws clenched, his feet still the little black paws I knew. Then I could see the station sign again.
+
+I couldn’t see him.
+
+People pulled us out by our coats. Dad kept hold of my sleeve. The tram slid away almost gently, and a few seconds later the noodle shop’s pink sign went out.
+
+We sat on a bench while the paramedics wrapped Dad’s ankle. He asked one of them if she could see spirit animals through her glasses. She took them off and handed them over.
+
+Dad put them on upside down. He turned them around and spent a while looking at the platform, then under the bench.
+
+“Is he here?” I asked.
+
+Dad shifted over, leaving a space between us. “He’s waiting for his seat.”
+
+I moved my hand. A moment later the bench dipped. Something small and warm rested its chin on my knee.

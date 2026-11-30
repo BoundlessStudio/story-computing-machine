@@ -1,0 +1,8 @@
+{
+  "full_beat_single_plain": true,
+  "results": {
+    "single-plain": "0f0b5eb6748e3c2a7fb822c0cbfa89cb84b4e6d587d83443fd357a9cae7ac387",
+    "single-brief": "6068e75cf8c7f051a09c53bf226ef658e163a469c8421a793e88add659874cc9",
+    "minimal-repair": "ca7a0032faf4ca21c34bfc44c708d2d09d6036bd5628a12f1ce39571c7b2a014"
+  }
+}

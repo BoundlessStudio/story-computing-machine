@@ -1,399 +1,227 @@
----
-title: "Storm Warning"
-slug: "storm-warning"
-created: 2026-09-19
-created-at: 2026-09-19T21:37:45-04:00
-canon: false
----
+The night I let my wife out, I had to find somebody to cover my shift.
 
-# Storm Warning
+“Put down food poisoning,” I told Murray.
 
-Mabry counted out the money for Viveca's murder while her father held the envelope open.
+“You had food poisoning last Thursday.”
 
-The driver got three hundred for a delivery. This was fifteen hundred, the same amount Mabry had paid him in June, when a man who wouldn't go back to his employer had disappeared from the holding house. The driver had returned his clothes. There had been a bullet hole in the collar, and Mabry had folded the coat with the hole underneath.
+“I eat at the same place.”
 
-"Her things as well," Renwick said, putting his keys beside her hand. "Empty the cupboard. Nothing for you to sort out tomorrow."
+He looked at the rain hammering the dispatch windows. Then he looked at the empty hook where we kept the key to the storm room.
 
-Beyond the office windows the rain was beginning to bounce off the pavement. They had waited eleven dry nights for it. On the twelfth, people hurried under awnings and her father's men came out of the garages.
+“Cal,” he said. “Whatever you’re doing, take your good coat. I’m tired of hearing you bitch about the zipper.”
 
-Viveca had tried to take a guard's keys two weeks ago. He'd needed stitches. Renwick had called a driver, then cancelled him when the weather cleared. Mabry had gone on carrying the meals upstairs. She hadn't told Viveca about the driver.
+I took my good coat.
 
-"Will she need a coat?"
+Downstairs, I put the key in the wall and turned it. The bolts pulled back. All over the city, the signs above the avenues lit up red.
 
-"The car's heated."
+**STORM WARNING**
 
-He touched the back of Mabry's neck as he passed. At twenty-seven she still stood motionless for that, as she had when he checked her collar before school. He was going to the holding house to collect the night's payments. He left the envelope on her desk for the driver, who went out to bring his car to the side entrance. Her father trusted her with the keys and fifteen hundred dollars, and she had earned his trust.
+People called us every time those signs went on. They wanted to know when it would be safe to go out, whether the buses were still running, whether it counted as going out if you only had one foot on the porch. Everybody knew about the things you could see in a downpour. Few people knew the signs were wired to a door.
 
-She took the envelope too.
+Ada came out barefoot in the gray dress she’d worn to our daughter’s funeral.
 
-Through the upstairs meal hatch, Mabry saw Viveca sitting on the bed in her grey clothes. She had already been locked up for ten months when Mabry came home, eight months ago. A small radio stood on the bedside table. Mabry had brought it upstairs inside a bundle of clean laundry; its cord was too short for Viveca to take it to the window, where the reception was better.
+“You brought my shoes,” she said.
 
-"It's tonight," Mabry said.
+I hadn’t. She was looking at the paper bag under my arm.
 
-Mabry held the keys in the hatch. Viveca looked at them. "Yes."
+“Frankie’s boots,” I said. “They came back from the morgue yesterday.”
 
-"You knew?"
+Ada reached into the bag. She put a finger through the loop on the back of one boot. I’d tied both loops out of kitchen string so Frankie could pull them on with mittens. The string was still there. Her name, in my handwriting, was still inside.
 
-"He stopped having the sheets changed."
+“Rusk is giving a press conference at the Bellweather,” I said. “They’re going to let him talk about what happened on Lyle Street for a whole goddamn hour.”
 
-Mabry couldn't get the key into the lock. She steadied it with her other hand. In her coat pocket was a train ticket for the morning, bought with money she had taken from the petty cash. She had meant to leave before the office opened. She had meant to do several things that would still have left Viveca in this room.
+“I know. They gave me a radio.”
 
-The door opened inward. Viveca didn't immediately stand.
+“You want to hear it again from where he can see you?”
 
-"Get dressed," Mabry said. "I can pay the driver. There's enough."
+She put the boot back.
 
-"That one? No. Get my red dress. It's in the cupboard. And the knife."
+“Yes,” she said.
 
-Mabry had seen the blade when she inventoried the confiscated belongings: broad as her palm, with coarse teeth along its back. Her father kept everything he took, though he sometimes threw away shoes.
+I thought I’d come to get her because she was the one person in the city with less to lose than I had.
 
-"The driver will kill me if I go out without it," Viveca said. "Then he'll take you to your father."
+The Bellweather was six blocks away. We made it three before we saw the first monster.
 
-The dress smelled stale. There were no shoes in the cupboard. Under the folded hem lay Arvid's wedding ring and the paper that certified his death. Renwick had brought them to Viveca himself. When Mabry asked why he kept her locked up, he showed her the scar Viveca had left beneath his jaw that day.
+It stood under a busted streetlight with water falling through the holes in its cheeks. It wore a white shirt buttoned wrong at the throat. I could see the traffic signals change through its chest.
 
-Mabry fetched the knife in its oilcloth and stood outside while Viveca changed. From behind the door came the same small request she'd heard through the hatch for months.
+Ada lifted a hand. The thing lifted one too.
 
-"Stay there."
+“Go on,” she told it. “You know the way.”
 
-"I'm here."
+It stepped off the curb and went down the gutter flat as a reflection.
 
-They used to sit on opposite sides after the staff went home. Viveca told her about Arvid, who had hummed answers during the radio music quiz before the presenter finished asking the question. He sang tunelessly and with absolute confidence. On bad nights she still turned toward the empty end of the bed to tell him to shut up.
+“New trick?” I asked.
 
-Mabry had told her about the ticket before she'd bought it. She had once asked her father for the money he owed her, and he'd fetched the bills he'd paid when her dressmaking shop failed. She was still working off those bills. With Viveca there had been no counting. She hadn't laughed or asked how Mabry expected to manage alone. She had said to take a window seat, even if it cost more.
+“Old trick. You always stayed in the car.”
 
-Now she came out barefoot, her white hair loose over the red shoulders of the dress. The knife sagged in her hand for a moment. She adjusted her grip.
+She used to come home after a release and put her city coat straight in the bathtub. Frankie would wait up on the pretext that she needed help with fractions. Once she asked what her mother did in the rain and Ada said she worked for a man who believed every problem could be solved by getting it wet.
 
-"The switch beside the front door," she said. "For the warning. Turn it on."
+“Like you with the spaghetti pot,” Frankie said.
 
-The red sign hung above the office, high enough to be seen from the junction. Mabry had never seen it lit. She knew it belonged to the business; her father had charged its repairs to security. She'd asked what it was for in her first week, and he'd told her she had enough to learn downstairs.
+I told her to do her fractions.
 
-"Won't that bring them here?"
+We passed a bakery where a man was bringing sandbags in through the door. I knew the yellow scarf wrapped twice around his neck. I’d bought it for Frankie at a church sale. She’d said it made her look like a banana with a criminal record, then worn it every day for two winters.
 
-"They'll know I'm out. They won't touch us."
+“Mr. Bell,” Ada called.
 
-"And then we go to the station."
+He looked up. He was hard of hearing. Ada went closer and touched him on the sleeve.
 
-Viveca brushed a crease from Mabry's collar. "First I need your father to tell me where he buried my husband."
+“I’ve been meaning to bring this by,” he said, seeing me look at the scarf. “She wrapped it around my hand. I cut it breaking the window. No idea where a kid learns to tie a bandage like that.”
 
-Mabry looked at the knife.
+“She had a book,” I said.
 
-"Don't kill him."
+Frankie had tried a tourniquet on me once. I’d let her get it good and tight before I mentioned that I was holding her ice cream in that hand.
 
-"He's going to answer me."
+Mr. Bell started unwinding the scarf. Ada laid her hand on his.
 
-Mabry went downstairs with her.
+“There’s weather coming in under your door,” she said. “I’d keep it on.”
 
-***
+We helped him with the last two bags. Then Ada took me by the elbow and walked me out into the road.
 
-When the switch clicked, red filled the puddles outside.
+“Did you know she went back for him?” I asked.
 
-**STORM WARNING.**
+“Yes.”
 
-A shopkeeper across the street let his shutter fall with customers still inside. A man sheltering under the office awning stepped into the rain rather than stand beside Viveca. Cars hissed past. In the back of one, a man held an open umbrella flat against the side window so that nothing behind it could be seen. In a downpour you couldn't tell whether someone bent over a car door was helping a drunk or forcing a head down. Mabry had heard her father explain this to a new driver. She had been ordering lunch for them.
+“When did you find out?”
 
-The hired driver saw Viveca and stopped halfway round his bonnet. She held out her empty hand.
+She let go of my arm. “Before you did.”
 
-"Keys."
+At the Bellweather, reporters were smoking under the awning. Behind the glass, Commissioner Rusk stood on a little platform with a silver water pitcher and a photograph of the west stairs on Lyle Street. Forty-one people had died on those stairs. The photograph had been taken the following morning with the water gone and the bodies off to the right, where you couldn’t see them.
 
-He looked past her at Mabry, then up at the sign.
+That night, I’d been on dispatch. Rusk had called down and told me the east stairs were blocked. I’d sent every call from Lyle Street to the west stairs. The east stairs turned out to be dry. Rusk had stationed two men there to send anybody who tried them back.
 
-"Your father's going to want those lights off."
+I’d spent three weeks getting one of those men to tell me that much. The next morning he moved his family out of the city. I’d helped him load the truck. He had two little girls who fought over who got to ride up front.
 
-"Then he can come back and turn them off," Viveca said.
+Through the glass I could see Rusk take a sip of water. He’d told the papers both stairs were open. Nobody had been told which way to go. I wanted Ada to go in there and make him afraid to swallow.
 
-The hired driver dropped his keys on the bonnet and backed away. A second car came through the junction and slowed when the man at its wheel saw Viveca beneath the sign. Its rear window was open an inch. Someone inside was crying. Viveca left the keys where they lay. With someone in the back, the second car was going to the holding house anyway, and nobody there would stop it at the door.
+She took the paper bag from me, walked past the awning to a drain in the middle of the drive and set the bag in the lee of a concrete planter.
 
-She bent to the returns driver's window. "Holding house. Now."
+“Stay close,” she said. “I might need you to carry something.”
 
-"I saw. I'm going." He looked at Mabry and the office keys still in her hand, then back at Viveca. "He's let you out, then."
+Then she called Rusk by his first name.
 
-"We're coming with you," Mabry said.
+She said it quietly. He stopped in the middle of a sentence and looked through the glass.
 
-He opened the locks. Viveca took the front seat, laying the knife across her knees. Mabry climbed in beside a woman whose wrists were tied together beneath an open raincoat. She was perhaps forty. One of her shoes had come off, and she kept trying to cover her bare foot with the other.
+He came out with his microphone still clipped to his lapel. A woman with headphones held the door open behind him.
 
-"I went back to him last time," the woman said when she saw Viveca. "I did what you said."
+“Dispatch said there’d been an unauthorized release,” he said. “Were you going to tell me you had the key, Cal?”
 
-Viveca turned. Rain ran from the ends of her hair onto the seat.
+“I was going to mail it to you.”
 
-"Keep your voice down."
+He walked as far as the edge of the awning. Water ran off the canvas between him and Ada.
 
-Mabry reached for the woman's hands as the car pulled out. The woman pulled them away.
+“Go back downstairs,” he told her. “I can still write this up as a mistake.”
 
-"I'm trying to untie you."
+“Who was in the car you sent for Frankie?”
 
-The returns driver slowed. "Not in the car."
+He glanced at me. “What has he told you?”
 
-"Keep driving," Viveca told him.
+“I’m asking who was in the car.”
 
-Mabry worked a fingernail into the wet knot. Through the windscreen she saw another car turn across traffic and follow them. A radio crackled under the dashboard.
+“Dwyer. He went around twice. She wouldn’t get in.”
 
-"Red's on. All returns to the house. No deliveries."
+The rain hit the awning hard enough to make the poles shake. Ada stood there with her hands open at her sides.
 
-"Why are they bringing everyone in?" Mabry asked.
+“You had a car,” I said to her.
 
-The returns driver glanced into the mirror. "For her to inspect. That's what she had the sign put up for."
+“For Frankie,” she said.
 
-Viveca watched the road.
+The woman in the headphones reached up and pressed one ear cup closer to her head. Inside the lobby, people were turning toward the speakers.
 
-"You made me call his men in," Mabry said.
+Rusk noticed. He pulled the microphone off his lapel. Before he could do anything with it, the woman took it out of his hand.
 
-"Let them hear him answer me. They used to take my orders."
+“My mother lived on Lyle Street,” she said. “I’d like to hear the rest.”
 
-The knot was too tight. Mabry's nails were splitting. Her father had never used Viveca's name on the accounts she'd copied. He called her the upstairs problem. Viveca had told her she'd worked for him before Arvid's death, that she'd hurt people trying to find him. Mabry had not asked which people.
+He went for the door. Something in the wet glass moved against his reflection, and he stumbled back.
 
-"You used to make them do this?"
+It was the man in the white shirt. He pushed through the door without opening it. Water struck the concrete in the shape of his shoes. From the downspouts, from the lip of the awning, from the rain lying an inch deep in the drive, more people came. A woman with a dish towel tucked into her waistband. A boy holding three playing cards. A man whose leg bent halfway down the shin.
 
-"I needed someone found. Renwick charged me for every night his men went out. I couldn't keep paying. He was only selling addresses then. I offered to bring people back. The clients paid twice as much."
+I looked for Frankie.
 
-The woman beside Mabry began to rock against the door.
+“He’d been trying to clear those buildings for a year,” Ada said. “He said one bad flood and the city would condemn the whole block. I told him I’d do the stairs if he got her out.”
 
-"You said I could have a week," she said. "Last time. A week before I went back. You said a week."
+For a second I could still make that mean she’d been stationed at the stairs, or that she’d agreed to look the other way. I think she saw me trying.
 
-"Your week isn't my concern tonight."
+“I went down into the street,” she said. “I came up under them.”
 
-Mabry took her nail out of the knot. A little piece stayed behind.
+The people in the drive stood with their faces turned toward her. The same thin line of water ran out of the corner of every mouth. It ran out of hers, too.
 
-"Pull over," she told the driver.
+“The first time the city opened that door for me, Rusk was a patrolman,” she said. “I picked the man that night. I told myself I could live on men like that.”
 
-He didn't answer. Viveca said, "We're nearly there."
+“You could,” Rusk said. He sounded almost angry with her. “You did for years.”
 
-They passed a cheap hotel with a dead strip of blue light over its entrance. Viveca leaned forward to look up at a window.
+Ada nodded. “Then I wanted to live upstairs with Cal. And I wanted a girl. Every time you gave me something to do, I had one more reason to come home afterward and hang up my coat.”
 
-"That's where Arvid stayed. Six nights. I was going door to door with his photograph, and he was here."
+I’d held that coat open for her. I’d carried the groceries so she could get her arms into it. I’d sat beside her at the funeral while she let people tell her what a good mother she was. I’d told Frankie to do her fractions.
 
-"Hiding?"
+Rusk took one step into the rain. All the faces turned toward him, and he backed under the awning.
 
-"Waiting. Your father sold him a way out of the city. Then he sold me the address. The room was empty when I got there."
+“Is this what you let me out for?” Ada asked me.
 
-Mabry remembered the suitcase in Viveca's cupboard. Inside had been a man's yellow shirt, shaving things, slippers. Nothing of hers. She had assumed Renwick's men had packed it after his death, but there had been a train timetable folded into the shirt.
+“No,” I said.
 
-"Was he leaving you?"
+She waited.
 
-Viveca's fingers tightened over the handle.
+“I wanted you to kill him.”
 
-"He left the house. I was bringing him home."
+“Would’ve been easy,” she said. “I could’ve had him when he stepped out.”
 
-Mabry pressed her shoulder against the car door. There was no handle on the inside. She had paid the garage bill when her father had them removed.
+“Why didn’t you?”
 
-At the holding house, she would get this woman out. She could think that far.
+“I’ve had them in me since Lyle Street. I let them out to talk. If I open up to take him, they’ll go right back in with him.”
 
-***
+The first thing the man in the white shirt did when the reporter held out the microphone was ask whether his sister could hear him. The reporter said the station was carrying it live. He gave his sister’s phone number anyway. Then he said he’d been on the fourth step when the water stood up. He held his hand above his head to show how high.
 
-Renwick waited in the front parlour of the old boardinghouse. Mabry knew the house from delivering wages: a narrow hall from the front door to the foot of the stairs, the parlour opening off it through a wide doorway on the left, the old dining room opposite, and the same flowered carpet running through all of it. The rooms upstairs were kept off her accounts; her father paid those expenses himself.
+The boy with the cards said he’d tried the east stairs and a cop had put a hand on his chest. He remembered the cop’s name because it was stitched on his raincoat. The woman with the dish towel said she knew my voice. I’d told her to take her mother down the west stairs and leave the wheelchair behind. She wanted me to know she’d gone back up for it.
 
-Drivers were bringing people into the former dining room across the hall. Viveca told them to wait outside. One looked to Renwick, who nodded. The woman from the car clung to Mabry's sleeve until a driver pushed her through the dining-room door. He shut it and slid a bolt home.
+“She could walk a little,” the woman said. “The chair was for when she got tired.”
 
-"Mabry," her father said. "Go and wait in the kitchen."
+The reporter turned the microphone toward me. I gave my name and said I was the man who’d answered the phone. Then I told her who had called me and what he had said. Rusk stayed under the awning until two of the hotel porters came out and stood beside him. One of them had walked through the line of the dead to get there. He was crying. He took Rusk by the arm very gently.
 
-She stayed beside the front door. It had a thumb latch, no keyhole on this side. She put a finger under the latch without lifting it.
+The rain was letting up when Frankie came out of the drain.
 
-Viveca crossed the parlour. Renwick retreated until the edge of a table struck the backs of his legs.
+She had one sock on. For a moment that was all I could think about. How many times we’d got to the front door with one sock on and had to go back.
 
-"You want the money? It's there. You can have it."
+Ada fetched the bag. I knelt and held one of the boots open. Frankie put her foot in and pushed down while I pulled the string.
 
-"Where is he?"
+“Mr. Bell’s all right,” I told her.
 
-"Upstairs."
+“Good.” She got her heel down in the boot. “He kept asking me to go back for his teeth.”
 
-Viveca stopped.
+“He does have nice teeth.”
 
-"Alive," he said. "Sit down, please. I'll bring him."
+“They were in a glass, Dad. He could’ve got new ones.”
 
-She caught his jacket and drove him back onto the table. The knife cut through his sleeve. He cried out, holding his arm crookedly against himself, blood running down his fingers.
+I laughed, and she laughed, and for the length of that laugh I could have been on my knees in the hall at home.
 
-"Call him," she said.
+Frankie looked up at Ada.
 
-Renwick shouted Arvid's name. A chair scraped overhead. Mabry looked up the stairs and saw an older man on the landing, one hand cuffed to a guard's wrist. His beard had been cut very close, badly. He stopped when he saw the red dress.
+“Did you ask him to send a car for anybody else?”
 
-Viveca let go of Renwick. For a moment she bent forward with both hands on her knees, as if she'd been hit in the stomach. The blade touched the carpet.
+Ada took some time with that. The rain was down to what I’d have called heavy on any ordinary night.
 
-"You took his ring," she said.
+“No,” she said. “Just you.”
 
-Renwick was winding a tablecloth round his forearm. "I brought it to you myself. You'll remember that. I didn't send a boy."
+Frankie watched her for a moment. Then she put a hand on my shoulder and lifted her other foot.
 
-"The certificate."
+“Can we do the other one, Dad?”
 
-"I paid for it."
+I got it on her. She took three steps in them before the water went out from under her. The boots fell over one at a time.
 
-She made a sound Mabry had never heard through the hatch. It rose until she saw Arvid, on the landing, put his free hand over his own mouth. Then she stopped.
+By morning there were copies of the broadcast in three newsrooms and a line down the block at the courthouse. People wanted charges brought against Rusk. People wanted to know how long Ada had been doing it. Some came with photographs of people who’d disappeared years before Lyle Street. I stayed until a clerk found a table big enough to lay the photographs out.
 
-Renwick sent the guard down with him. "Take those off him and give them here. Then you can wait outside with the others. Thank you."
+Ada was sitting on the floor of the storm room when I got back. The door was open. I sat down across from her and set the boots between us.
 
-The guard unlocked the cuffs. Arvid rubbed his wrist but remained on the bottom step. Renwick put the cuffs in his pocket.
+“There’s a woman at the courthouse with a picture of a man in a bowling shirt,” I said. “His name’s Louis. She’s been looking for him since before we got married.”
 
-"He's been here all this time?" Mabry asked.
+“Green shirt?” Ada asked.
 
-Her father looked at her. "He's been fed. He's had a bed, and I had a doctor look at his chest in March. Nobody's been unkind to him. I needed something she'd listen to, that's all."
+“Green and gold.”
 
-"You were going to kill her tonight."
+She closed her eyes. I waited for her to tell me he’d done something to deserve it. I could feel how badly I still wanted her to.
 
-"Afterwards he could have gone wherever he liked. I'd have bought his ticket myself."
+“His name was Louis,” she said. “I never knew that.”
 
-Viveca went slowly out into the hall toward her husband. "They told me you were burned. That there wasn't anything to see. I kept thinking you must have been calling for me."
+The next time the rain came down hard, Louis’s sister was waiting on the steps outside dispatch. She had two paper cups of coffee going soft in her hands. The sign over the avenue lit up red. I’d left the key with Ada. Louis’s sister asked if she could come down with me.
 
-Arvid looked at Renwick. "You said she was dead."
-
-"Things can be put right," Renwick said. "The two of you could have a house. I have work again, if you want it, Viveca. Good work."
-
-Mabry opened the front door. Wind forced rain across the tiles. Beyond the steps, the drivers stood smoking beneath the shallow porch roof. She couldn't send Arvid into them. She closed the door and turned back to her father.
-
-"Tell them to go."
-
-"Sweetheart, this has nothing to do with you."
-
-"You gave me the money. You gave me the fucking keys."
-
-Viveca was smoothing the front of Arvid's shirt. He held himself very still.
-
-"Tell them," she said to Renwick. "So he can see nobody's keeping him here."
-
-Renwick went to the parlour window and signalled. Viveca brought Arvid in to watch. Two cars drove away. The guard joined the remaining driver, who moved his car round the corner, out of view. Mabry waited until she heard its engine stop. They could get Arvid out the other way, if they were quick.
-
-Viveca's hand settled at the back of Arvid's neck.
-
-"I'll cut your hair," she said. "When we get home."
-
-He ducked his head away from her hand. "Please don't touch me yet."
-
-She let him move away. "All right."
-
-Mabry had expected tears, an embrace, some private thing she would have to look away from. Arvid kept watching the front door. She recognized that look. She had checked the office clock in the same way all week, measuring the hours until her train.
-
-"You can go," she told him. "I'll come with you."
-
-Viveca turned toward her. "He doesn't have a coat."
-
-"He can have mine."
-
-Mabry took it off and carried it into the parlour. The ticket fell from its pocket. Her father bent for it, then winced and left it on the floor.
-
-Arvid accepted the coat, and Mabry went back to the front door. As he pushed his arms into the sleeves, Viveca went to the parlour doorway, between him and Mabry.
-
-"I waited eighteen months," she said. "I thought you were in the ground."
-
-"I know."
-
-"We can leave. Right now. You said you wanted to get away from this city."
-
-He worked at the top button of Mabry's coat. His fingers wouldn't manage it.
-
-"I said I wanted to leave you."
-
-Viveca didn't answer, and her husband kept talking.
-
-"Before any of this. At the kitchen table. I told you."
-
-"You were upset."
-
-"I bought a ticket. I packed my things."
-
-Mabry opened the door again. The porch was empty. No one moved to stop her. Across the hall, the bolt on the dining-room door was two steps away.
-
-Arvid looked at the gap between his wife and the doorframe.
-
-"Will you move, please?"
-
-Viveca's bare foot slid back. He hesitated, then stepped past her into the hall. Mabry caught his elbow and guided him toward the open door.
-
-"Arvid."
-
-He turned. Viveca stood several paces away, with the knife down by her leg.
-
-"If you go now, I won't know where you are."
-
-He rubbed his newly freed wrist. "That's what I want."
-
-Viveca stood still long enough for Mabry to hear a car door slam round the corner. Arvid took another step toward the street. Mabry went with him.
-
-Viveca came up behind them and pushed the front door shut over Mabry's shoulder.
-
-Mabry reached for the latch. The blade struck her forearm. At first it seemed like a hard slap. Then her sleeve opened and blood ran over her hand.
-
-Arvid said his wife's name. She turned him by the shoulder, almost tenderly, and drove the knife into him below the ribs.
-
-Mabry seized her wrist. Viveca wrenched free. The torn sleeve dragged across the wound; Mabry's knees struck the floor. Above her, Arvid caught at the red dress. He wasn't holding Viveca. He was trying to keep himself upright.
-
-She pulled the blade out and put it into him again.
-
-When they fell, she went down beneath him, cradling his head against her shoulder. His breath rattled close to Mabry's ear. He had lost a slipper. One thin foot scraped the flowered carpet and stopped.
-
-Renwick said, "Oh, Jesus Christ."
-
-Mabry crawled to the front door. Viveca was whispering into Arvid's hair. Mabry couldn't hear the words and didn't try.
-
-She got the door open with her good hand.
-
-"Mabry. Stay here."
-
-Viveca was looking at her over the dead man's shoulder. Mabry turned away and lifted the bolt across the hall.
-
-***
-
-There were seven people in the dining room. They stared at Mabry's bleeding arm.
-
-"Go," she said.
-
-The woman from the car pushed forward. Mabry held her bound hands against the doorframe and worried the loosened knot apart. This time, when the woman tried to pull away, she let her. The cord fell at their feet.
-
-"The front," Mabry said. "They're round the corner. Run the other way."
-
-The woman went. Three others followed, knocking against one another in the narrow hall. Renwick caught Mabry's shoulder as she turned back for the rest.
-
-"Come away from there."
-
-She hit him in the cut arm. He let go with a shout. For once she didn't look to see how badly he was hurt.
-
-The last prisoner was an old man with his ankles tied together. Mabry knelt, pulling at the wet cord. He kept saying sorry for making her wait. She could hear her father behind her, breathing through his teeth.
-
-"Get the cars," Viveca said.
-
-Mabry looked back. Arvid lay alone on the carpet. Viveca stood beside Renwick with her blade against his throat and his shirt gripped below the collar.
-
-"Call them off," Mabry said to him. "Please. Let us go."
-
-Her father's eyes dropped to the old man, then returned to her face.
-
-"She's my daughter," he told Viveca.
-
-"Then bring her back. I want her here."
-
-"If they bring her, you leave her alone."
-
-Viveca moved the knife enough to let him swallow. "You can look after her yourself."
-
-Mabry tore the cord over the old man's heel. He kicked his other foot loose. Together they lurched through the front door, her arm under his, into rain so thick the parked cars looked empty.
-
-Behind them her father shouted for the drivers.
-
-"Mabry! Bring my daughter back. Nobody hurts her. Do you hear me?"
-
-She took the old man to the corner. The woman from the car was waiting there, bent over with her hands on her knees. She straightened when she saw them and took his arm.
-
-For a moment Mabry reached toward her. The woman backed away.
-
-"You work there," she said.
-
-"Yes."
-
-The woman turned with the old man and went down the narrow passage beside the hotel. He was dragging one foot. They couldn't outrun the two men coming round the corner. Mabry stayed at the passage mouth, and the first man to reach her ran into her outstretched arms. She clawed his face with her good hand and screamed hard enough to hurt her throat.
-
-His companion caught her from behind. They carried her to the car and took the office keys from her pocket. Through the open door she could see the passage. No one else came out.
-
-***
-
-The car took her back to the office, and they put her in Viveca's room. Her father brought a doctor upstairs. The doctor stitched her arm and accepted an envelope without looking inside. Then Renwick washed the blood from her fingers. He had done the same thing when she cut her hand on a broken glass at nine. This time he had to hold her wrist.
-
-Outside, the rain was easing. The red sign showed through the wired glass. Viveca stood in the corridor wearing a man's overcoat over her dress. There were dirty crescents under her bare toenails. Mabry could see them from the bed.
-
-"The others got away," Mabry said.
-
-Renwick wrung out the cloth. "We'll talk when you've had some sleep."
-
-"I want to leave."
-
-He laid the cloth in the basin. For several seconds neither of them moved. The room was open, and her father's hand was empty.
-
-"Dad."
-
-He got up. Viveca held out her palm for the keys. He put them into it and stepped into the corridor beside her.
-
-Mabry was still looking at him when Viveca shut the door.
+I took one of the cups so she could use the railing. Downstairs, Ada heard us coming and opened the door herself.

@@ -1,141 +1,105 @@
----
-title: The Cat Who Kept Up
-created: 2026-09-29
-canon: false
----
+The licensing clerk watched Pickle climb into the tray marked COMPLETED APPLICATIONS.
 
-# The Cat Who Kept Up
+“He needs to keep up with me,” Mina said.
 
-By the time the crossing light turned green, Sena and Button were on the other side of the avenue.
+“The speed enhancement has a companion collar. It works within six metres.” The clerk lifted Pickle out of the tray. Pickle went limp, adding several kilos through an act of will. “Most people use it for dogs.”
 
-Sena had taken the high rail, three strides over the roofs of the stalled cars. Button had taken the space beneath them. He shot out between two axles, his gray and white fur puffed around the little thrust harness on his back. Its blue jets gave one indignant cough. He landed ahead of her and kept running.
+“He can do most things a dog can do.”
 
-“You could have gone over,” she told him.
+“Can he come when called?”
 
-Button looked up at a moth on a streetlamp and ignored her.
+Mina took a tin of sardines from her coat and cracked the lid. Pickle stood up in the clerk’s hands.
 
-Every licensed courier in the city chose one enhancement. Sena had chosen speed. The spring in her legs and the quickness in her eyes were part of the same choice, and she had learned to brake before the world put a wall in her way. The harness was something she had bought and altered until Button could come along. Some nights he put his head through its collar before she finished fastening her shoes. Other nights he slept on the shoes. She never took him on those nights.
+Two years later, there were restaurants in the neon stacks that asked for Pickle by name. Mina did the invoices and most of the running. Pickle rode in her hood when the weather was bad, ran beside her when it was fine, and went through kitchen windows when the front door was locked. There was a bakery on Forty-Ninth that paid him in butter and still owed Mina for March.
 
-Tonight he had climbed onto the dispatch counter and sat squarely on the job slip.
+On the night the river came up, they were delivering noodles to a man who had entered his address as *the blue building*. There were eleven blue buildings in sight. Mina was calling him for the third time when the borough emergency line rang through her earpiece.
 
-**DELIVER BY 00:00. PLATFORM SIX. RECIPIENT: INA VARR.**
+“Mina? It’s Sal. I need you down at River Street.”
 
-It was 23:50. The last northbound train began boarding at midnight.
+Sal ran the floodgate there. During Mina’s first winter as a courier, he’d let her eat lunch in the gatehouse whenever she wanted. The heating pipes ran under the bench, and if she showed up without lunch he usually found he’d made too much of his.
 
-The sender was waiting in a workshop no larger than a train compartment, among clocks that each disagreed with the others. He held a bird made of folded silver, not much bigger than Button’s paw. A tiny key protruded beneath one wing. An open glass case waited on the bench.
+“What do you need?”
 
-“My daughter’s going tonight,” the man said. He was out of breath, though he had only crossed the room. “I got the wings working again.”
+“A fuse. The gate motor blew its last one. There’s a spare at the tram depot, and they’ve got someone waiting at the door.” Behind him she could hear the station alarm. “I’ve got four minutes before the river comes over the sill.”
 
-He gave the key two turns and set the bird under the glass. It twitched once against the restraint. On its brass base, someone had cut a child’s name into the metal. The letters had been worn smooth by a thumb. He pressed the case into Sena’s hands.
+Mina looked down through the scaffolding. River Street was six levels below her, where the old city met the water. The laundrette where she’d found Pickle had its lights on. Above it, people were looking out of their windows.
 
-“Keep it shut,” he said. “It has a mind for flying when it’s wound.”
+“I’m going,” she said, and set the noodles under an awning. She sent their owner a picture. He replied immediately to say that the awning was green.
 
-Sena tested the latch. It clicked firmly. She set the case in the padded pocket against her ribs and pulled the flap across it.
+At full speed the rain felt like handfuls of dry rice thrown into her face. She took the tram stairs in three strides and came out by the depot with Pickle level with her left knee. A woman in slippers handed her a ceramic fuse about the size of her thumb.
 
-“Platform six,” she said. “Before midnight.”
+“Fragile,” the woman said. “It’s the last one we’ve got.”
 
-Button stretched up the sender’s leg to sniff at the pocket. Sena lifted him down. The man knelt and rubbed the white patch behind his ears. Button endured three strokes and then went to the door.
+Mina wrapped it in her scarf and put it in the little zippered pouch on Pickle’s harness. He carried eggs there on Sundays. She had once fallen down a flight of stairs with a dozen eggs in her bag, and Pickle had stood at the top watching her as if he’d been expecting it for some time.
 
-Outside, at 23:51:18, rain had left every level of the city shining. Neon signs floated in the street’s dark reflection; trains crossed between buildings like lines of light drawn and erased. Sena checked her route. Four point eight kilometers. Six minutes and forty seconds. She could do it with room to spare if she used the roof crossings and cut over the old market.
+They reached River Street with a minute and forty seconds left. The footbridge to the gatehouse had washed away.
 
-Button sprang to the rail beside her. His harness gave two short blue flashes, just enough to carry him across a gap. He landed, glanced back, and turned left into a narrow run between the signs. That was his signal for a clear line. Sena followed without checking her map. He knew the spaces between the city’s proper streets better than she ever would.
+Across the channel Sal stood in the gatehouse doorway, his trousers rolled up. The gate hung in its tracks above the water. Mina could hear the motor trying to start, a click every few seconds, like someone turning a key in a car.
 
-At the first roof crossing she took the long jump. The case knocked lightly against the padding at her ribs. The bird made a sound too high for her headphones to pass through, and Button whipped his head around in midair. He landed on a sign bracket and stared at her pocket.
+“Other way in?” she asked.
 
-“No,” Sena said as she passed him. “It’s somebody else’s.”
+“Road entrance. Through the rail yard.”
 
-He sprang after her.
+Even at speed, that was three minutes. Mina bent over the rail. Below the missing bridge a square metal duct crossed the channel, venting air from the gatehouse through a louvred box on her side. She remembered Pickle sitting on that box in winter, warming his backside while Sal told him he was blocking a vital piece of civic infrastructure.
 
-Ahead, a crossing board counted down the time to the next traffic sweep. Sena waited until the board blinked amber, then flashed across the open span. Button boosted alongside her, a gray streak with a blue tail. A courier with adhesive palms was climbing the wall of the opposite tower, parcel held in his teeth. He waved one hand as they went by. Sena had already passed him when she waved back.
+“Can you open your end of the air duct?”
 
-Button landed on her shoulder instead of the next rail. He put a paw against the flap over the case.
+There was a pause. Then Sal vanished from the doorway. “Give me a second.”
 
-“I know.” She caught his harness and set him down. “It sounds like dinner.”
+Mina pulled the louvre loose. Pickle stuck his head in. Air came out smelling of warm dust and Sal’s coffee.
 
-Through her courier headphones came dispatch beeps, crossing alerts, the station’s changing platform notices. Nothing else. She pressed the case through the pocket until she felt the latch seated. Button pawed once more, then sprang to the next sign.
+The duct was fifteen metres long. Its floor pitched up toward the gatehouse, and running water inside it meant there was a hole somewhere near the middle. The gate itself took a minute to come down. That left Pickle very little time to explore the hole, wash himself, and reconsider the entire undertaking. Mina needed to stay close enough to keep his collar live.
 
-The market crossing was the fastest way east: three broad leaps over the delivery lanes, the last onto a roof sloping toward the station. Sena planted a foot on the first railing and went. The city widened beneath her. Hot food stalls and bright umbrellas slid backward in a blur. Button took a lower string of awnings, his jets pulsing so briefly they looked like sparks.
+Under the bridge rail, a maintenance ladder led down to a narrow ledge. The ledge followed the concrete wall until the wall curved away from the gatehouse.
 
-The final landing jarred Sena up through her teeth.
+Sal’s voice came back. “Grille’s off.”
 
-Something struck her elbow from inside the pocket. The case lid snapped open and pushed up the flap. A point of silver appeared, followed by two wings that beat with a noise she heard even through the headphones.
+“Open a tin of sardines.”
 
-“Button!”
+“Mina, it’s a little late for lunch.”
 
-The little bird flew.
+“They’re behind the kettle. He knows the sound.”
 
-It did not fly toward platform six. It reeled west, away from the station, past a row of stacked signs. Its wings beat too quickly to see. Sena lunged, caught only air, and nearly went over the roof’s edge.
+She climbed over the rail. Already the water was slapping the soles of her shoes. Above her, Pickle put one paw into the duct, then withdrew it and shook it dry.
 
-Button was already after it.
+From across the channel came the small, sharp pop of a tin opening.
 
-He sprang from an awning to a blue advertisement and vanished into the gap behind it. Sena could see the bird one last time, a flash against a red noodle sign, still flying west. The station clock on her wrist read **23:56:45**.
+Pickle went in.
 
-She could run after that flash. The broad roof continued west above the signs, a good route for her legs, but it would carry her past anything that landed below. Button had dropped into a slit behind the signs, no more than the width of her shoulders.
+Mina ran the ledge with one hand on the wall. She could hear his claws rattling along the duct overhead. Then she came to the bend and his collar gave the faint double chirp that meant he was at the edge of its range. The ledge curved left. The duct went straight.
 
-Another silver flicker showed above the noodle sign. Then nothing. Its wings had stopped. Four stories of signs, walkways, and windows held a bird small enough to fit in her hand.
+An old bridge support jutted out from the bend toward the gatehouse, a flat iron bracket with two bolts where the deck had been. The far bolt was a metre below the duct and five metres short of the gatehouse. If she could reach it, she could keep Pickle in range all the way to Sal.
 
-Button knew where it had gone.
+She jumped. Her ribs hit the iron and the water took her feet sideways. She got her fingers around the far bolt.
 
-Sena turned off the broad roof.
+Above her the rattling picked up again. Halfway across, it stopped.
 
-She dropped to a lower walkway and slipped sideways through the gap, one shoulder scraping a warm panel. At the far end she could see Button’s white tail above her, tucked behind the blue advertisement. He had stopped. Whatever he saw was holding him so still that even his tail did not move.
+“Pickle,” she said.
 
-Sena pulled off her headphones. The city came at her in a hundred separate sounds: pans striking metal, vendors calling, a train humming on the distant curve. Under them was a tiny, diminishing tick. She followed it with her eyes and found the brass point of the bird’s beak on a ledge behind the sign. Button crouched two handspans away.
+Through a split seam in the duct, she could see his face. His ears had flattened at the sound of the water. He looked down at her and began to turn around.
 
-The ledge was six meters above her. A support pole rose beside it, slick with rain. She could climb, slowly, and Button would make his choice before she reached the top. Or she could get to the same height by the market’s old pedestrian ramp. That meant running west, around an entire block, with the station east and the clock moving in only one direction.
+She knew what would happen if he came back. He’d find a way down to her. He had followed her into a bath once and they’d both had a terrible time.
 
-Button lowered his chest to the ledge. He loved the moment before a pounce more than the pounce itself. Sena had watched him wait a full minute for a piece of foil to twitch in the wind. She had also watched him change his mind in an instant.
+“Go on,” she said, as she did at every kitchen window. “I’m right behind you.”
 
-“Keep looking,” she whispered.
+Sal tapped his fork against the tin. Pickle’s ears came forward. For a second all Mina could see through the seam was the tip of his tail. Then the duct boomed under four very fast feet.
 
-He did. Not for her. For the bird.
+“I’ve got him,” Sal said.
 
-Sena ran west.
+Mina shut her eyes. “Pouch on his back.”
 
-The ramp rose west around a car park in two wide turns. There were people on it, returning from the late market with paper bags and umbrellas. She slipped between them, calling apologies that landed behind her. Button’s harness lights would have flared if he had jumped. They stayed dark.
+“I know where he keeps things.”
 
-At the top, a level walkway doubled east behind the signs. Sena hit it so fast that she had to grab the rail to bend around its corner. Now she was coming at the bird from the far side. Through the glass back of the advertisement she could see Button’s shape, flattened and patient, and just beyond him a silver wing.
+The motor caught. The gate descended with the steady sound of a freight elevator. Water rose cold around Mina’s waist, then slowed. Across the channel, the last strip of light under the gate narrowed to nothing. On River Street, the laundrette sign threw pink light onto dry pavement.
 
-She did not hurry the last three steps. The bird sat where its spring had left it, beak pointed toward the drop. Button’s ears went back. His hindquarters gave the smallest lift.
+Sal came down the gatehouse bank and threw her a rope. By the time he got Mina onto the pavement she was shaking too hard to work the buckle on her helmet. He sat beside her and got it for her. For a while they watched water come out of her shoes.
 
-Sena slid her open hand along the ledge from behind the bird. Button sprang. She closed her fingers around cold silver and tucked it against her palm as his paws struck her wrist.
+Pickle came out of the gatehouse carrying a sardine. He laid it beside Mina’s hand, looked at her, and took one bite from the middle.
 
-For a moment all three of them held still.
+“He ran past a whole tin to bring you that,” Sal said.
 
-Then Button sniffed the space between her fingers. His whiskers brushed the bird’s motionless wing. He looked offended.
+Pickle stepped over the fish and climbed into Mina’s lap, wet paws and all. Her earpiece chimed. She fished it out of her collar, expecting the man with the noodles.
 
-“You found it,” Sena said. “That counts.”
+It was the borough delivery system asking for the name of the courier who had completed the order. She typed *Pickle*. The system asked for his surname.
 
-The case latch hung crooked from the pocket, and the bird’s wings would catch on its edge. She wrapped it in the soft cloth she used to clean Button’s harness and held it inside her jacket with one arm. With the other she clipped Button’s harness strap to her wrist. He shook the strap loose before she had taken a step.
-
-“Fine,” she said. “Your way.”
-
-The station was six hundred meters east. Her wrist read **23:58:35**.
-
-She could make that distance. With the bird against her ribs, she could not make it by jumping off roofs. She took the walkway level, raced the long lit arcade, and let Button choose openings ahead of her. His blue jets flashed across the pedestrian knots. She followed on foot, fast enough that faces became patches of color but slowly enough, between each stride, to feel the bird settled in her hand.
-
-At the station entrance Button stopped dead.
-
-Sena nearly tripped over him. A maintenance cart rolled across their path, piled high with folded seats. Button ducked under it. She swung around its front, heard the driver shout, and met the cat on the other side. The clock above the ticket gates read **23:59:42**.
-
-Platform six was up one flight. She took the stairs four at a time. Button came through the gap between the banisters and landed beside her as the departure board began to chime.
-
-There were twelve people on the platform. A woman with a green suitcase stood near the sixth carriage mark, looking at her phone.
-
-“Ina Varr?”
-
-The woman looked up. Sena opened the cloth. The silver bird lay still in her palm, one wing scuffed from the sign ledge.
-
-“From your father,” Sena said.
-
-Ina took it with both hands. Far down the track, the northbound train began to round the curve. The platform clock changed to **23:59:53**. Sena’s wrist marked the delivery as the bird passed into Ina’s hands.
-
-Ina turned the little key beneath its wing. The bird’s wings beat softly against her cupped hands. Its beak opened. Four clear notes came out, then a gap where the fifth should have been, then the rest of the tune.
-
-Sena’s stomach tightened. She thought of the landing, the opened case, the scuff on the wing. Ina wound the key once more. Again the fourth note was followed by silence.
-
-“He left that gap,” Ina said softly. “I thought he’d fix that one.”
-
-She smiled down at the bird before the tune had finished. Behind her, the train rolled in and filled the platform with wind.
-
-Button put his front paws on Sena’s shoe. He had found an opening between the passengers and was waiting for her to see it. She reached down to scratch the white patch behind his ears. He allowed exactly two strokes, then sprang ahead.
+She gave him hers.

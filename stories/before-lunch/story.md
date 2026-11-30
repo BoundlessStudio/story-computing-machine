@@ -1,449 +1,277 @@
----
-title: "Before Lunch"
-slug: "before-lunch"
-created: 2026-09-15
-created-at: 2026-09-15T15:15:32-04:00
-canon: false
----
+At eight in the morning, Sal Bellomo asked if I still did private jobs.
 
-# Before Lunch
+“Sure,” I said. “How many people?”
 
-The notice in the hotel window promises cash and a meal. You go in through the nearest door, which is already a mistake, and tell the man blocking the stairs that you have an appointment.
+“Just one.”
 
-“With Mr. Dott?”
+I’d reopened my mother’s diner three weeks after her funeral. So far I’d sold eleven breakfasts, six of them to the same man, who had started bringing his own toast. I was willing to cater for one person.
 
-“That's right.”
+“Any dietary restrictions?”
 
-You have never heard of Mr. Dott. But the notice says to ask for the manager, and you have found that people are much more helpful once they believe you know someone. At thirty-four, you possess no qualifications that fit neatly on an application. You can, however, talk a furious wedding guest into a taxi, persuade a caterer to pay you in cash, and carry three plates provided nobody speaks to you.
+Sal looked at his brother. His brother looked at the floor.
 
-The man consults his watch. Eleven past eleven.
+“Jesus,” Sal said. “My dad told me you were cold.”
 
-“He expected you earlier.”
+He put an envelope on the counter. Inside were five thousand dollars and a school picture of a boy with one of those smiles you can keep up for about a second before your whole face starts to hurt.
 
-“Well, I'm here now.”
+“We’ll bring him at noon,” Sal said. “You still go by the Cook?”
 
-It is an excellent answer. It contains no information anyone can dispute.
+I was wearing an apron that said THE COOK. My mother had embroidered it herself, in letters big enough for a man to read from a getaway car.
 
-Upstairs, Mr. Dott sits at a little table in a very large office. Behind him are photographs of himself with people whose smiling faces suggest they would like their arms back. A second man stands beside an empty chair.
+“That’s me,” I said.
 
-“No bag?” Dott asks.
+Sal shook my hand with both of his. “Nineteen jobs. They never found so much as a shoe. It’s an honor.”
 
-“Was I supposed to bring something?”
+I had the wit to wait until he was out of sight before sitting down.
 
-The standing man looks at Dott, who makes a small movement with his fingers. The man steps away from the chair.
+At nine, Ruth came in to do the books. She’d kept them for my mother and had agreed to stick around until I could pay her. At the rate I was going, she’d be there when the sun burned out.
 
-You sit. Good upholstery. This morning is improving.
+“Good morning,” she said. “Why are you holding a photograph over the toaster?”
 
-“I need a guest removed from my private dining room,” Dott says. “Before lunch. Quietly.”
+I put it down. “Do you know anything about a hitman called the Cook?”
 
-“Of course.”
+“Nineteen confirmed kills, according to Sal’s father. Your mother used to complain he’d counted one of them twice.”
 
-“Permanently.”
+I waited for her to laugh. She took off her coat.
 
-“If you don't want him back, don't let him back in.”
+“What exactly did you think your mother did on Thursdays?” she asked.
 
-Dott studies you. You give him the calm, attentive face that once got you an entire week's work supervising a warehouse. You learned a great deal about warehouses during that week.
+“Stocktake.”
 
-“My people have tried,” he says.
+“Did she ever have any stock on Thursday?”
 
-“Sometimes a fresh face helps.”
+“She told me we were very efficient.”
 
-“He hurt one of them.”
+Ruth sat on a stool and rubbed her eyes. She’d been doing that a lot since the funeral. For a while I’d thought it was because I put the receipts in the bread drawer. Then one morning I caught her talking to my mother’s empty chair.
 
-You glance at the thickset man behind your chair. A security job. You had hoped for waiting tables, but the right words can make a security job mostly administrative.
+“Before we get into whatever this is,” I said, “I wanted to give you something.”
 
-“The important thing is not to make it physical,” you say. “I've cleared whole rooms without laying a finger on anyone.”
+I’d had a spare key cut. I put it on a red napkin because I’d been brought up to put things on a napkin if they were going in front of somebody.
 
-At a wedding, this involved mentioning that the free bar had closed. It worked so well the bride's mother left.
+“Half of everything I have is yours,” I said. “If you’ll have it.”
 
-Dott glances at the man behind you. Something passes between them that makes you wish you had claimed a little less.
+Ruth stared at the key. A little blue flame went all the way around the napkin, leaving gold lettering along the edge.
 
-“You won't be searched,” he says. “No offence was intended.”
+“Oh,” she said. “You idiot.”
 
-“None taken.” You have not noticed an offence, but it would be unprofessional to admit it.
+The lettering spelled out my full legal name and hers. She had seven middle names. The last one was *daughter of Lucifer, Prince of Darkness*.
 
-He pushes an envelope across the table. “Half now.”
+“You said your dad was in waste management.”
 
-You take it with a nod, resisting the urge to count it in front of him. The standing man opens the door. Clearly the interview is over. You rise, remembering the most important point just in time.
+“He is. What did you think you were asking me?”
 
-“This includes lunch?”
+“To be business partners.”
 
-For a moment Dott looks almost pleased.
+“You might have mentioned the business.”
 
-“If you have an appetite afterwards, you can eat anything in the building.”
+“I thought the key to the business would do that.”
 
-In the corridor, you look in the envelope and stop walking.
+She pushed the napkin back toward me. “In my family, a key and half your worldly goods is a proposal. I’d have to accept first. You can breathe.”
 
-The escort stops too. “Problem?”
+I breathed.
 
-It is more money than you have ever been handed at once, including the time somebody handed you the wrong pay packet and you spent seven glorious seconds considering a train journey.
+“Although,” she said, “you could have waited half a second before looking that relieved.”
 
-“Just checking.”
+Something knocked three times under the kitchen floor.
 
-“The broker said you'd be like this. Ordinary. No equipment.” The escort keeps his voice low. “Is it true you did six men with a spoon?”
+Ruth picked up her coat.
 
-You look up at him.
+“Please tell me you’re going to get help,” I said.
 
-“I'm sorry?”
+“I’m hanging it farther from the floor. Have you fed him yet?”
 
-“The Velvet Goodbye. Every crew in the city has a story about you.” He laughs, apologetically. “You probably hate the name.”
+My mother had left a list of opening chores taped beside the griddle. The last one was *Downstairs. Oatmeal. Salt*. I’d assumed it was for a mouse she was sentimental about. I had been putting a dish on the cellar stairs every morning and congratulating myself on running the cleanest mouse operation in town.
 
-There are two possibilities. Either this is an elaborate interview for a washing-up job, or you have just accepted a murder from a man whose staff think you are a legendary assassin.
+I made oatmeal. The second I set the bowl down, something reached up through the floorboards and took it. The hand had too many joints. The next hand had more.
 
-The escort pulls back his jacket to adjust the gun at his belt.
+An eye opened in the wall behind the pie case. Somewhere far below us a wave broke.
 
-One possibility.
+“Cook,” said a voice. “You remember.”
 
-“People talk too much,” you say, because a sentence is required, and he nods as though you have said something he will be able to repeat for years.
+“Extra salt,” I said. “Same as always.”
 
-“I'll wait right outside. Mr. Dott wants me to bring you straight back when it's dead.”
+The eye filled with water.
 
-Not *he*. *It*.
+“I have stayed in this hole since the sea went cold,” it said. “I thought you had forgotten me.”
 
-You put the money away. Your mouth has gone dry. On the other side of the door, someone is delicately ringing a spoon against a glass.
+“I remember when this was all dry land,” I said. It was what I told customers who complained about the soup being thin.
 
-“Can I wash my hands first?”
+“Tell me something, then. What was there before the sea?”
 
-“Certainly.” The escort opens the door for you. “There's a basin inside.”
+“Mostly rock?”
 
-He closes it behind you with considerable respect.
+“I knew it,” the thing whispered. “I knew there was somebody older.”
 
-***
+Ruth reached past me for a spoon. “Eat before it sets,” she told the wall.
 
-The dining room is set for twelve. Its only occupant sits at the far end, wrapped in a grey coat with a collar that hides most of its head. The curtains are drawn. Beneath a small lamp, a spoon circles the inside of an empty ice-cream dish.
+The spoon disappeared. We heard it scrape the bottom of the bowl.
 
-“Finally,” says the occupant. “Another.”
+“You have her apron,” the thing said.
 
-“Another what?”
+“I do.”
 
-It turns towards you. You can make out a narrow face and two pale hands. A film producer, perhaps. Someone who has become accustomed to a private dining room and doesn't know how to stop having it. You have worked parties for such people. One demanded that you take the stairs out of a photograph.
+“Is she coming back?”
 
-“Another little person who believes I shall leave because it asks me to.”
+I’d been fielding that question for three weeks. It was easier when people knew enough to ask it some other way.
 
-“They do need the room.” You try the door handle behind your back. It turns, but the escort clears his throat on the other side. “Are you waiting for something?”
+“No,” I said.
 
-“More of this.” It taps the dish with its spoon. “The kitchen refuses to send it.”
+The eye closed. After a moment the empty bowl came up through the floor, held very carefully in both hands.
 
-“Well. That's a fairly strong hint.”
+There was a postcard stuck to the underside.
 
-The spoon stops.
+It showed a ferry terminal in Nova Scotia. On the back, in cramped writing, somebody had written *Dear Cook, I got there. My sister was waiting. She’d kept my room.*
 
-“I am Vhulcren.”
+Ruth pulled an old coffee tin down from the shelf above the griddle. Inside were more postcards. One had a picture of a baby clipped to it.
 
-You wait for the name to become helpful.
+“Sal’s father used to pay your mother to make people disappear,” she said. “She fed them lunch and took them down the cellar stairs.”
 
-“I do not take hints.”
+“Where do the stairs go?”
 
-“Right.” You loosen your collar. There is a second door near the far end of the room. Light shows beneath it. “Let's go and talk to someone about your pudding.”
+“Depends,” said the thing in the wall. “Where do you need them to go?”
 
-Vhulcren leans forward. The collar shifts. What you took for a face is a small flat area above a mouth that continues well past the edge of the lamplight.
+I looked at the school picture on the counter.
 
-“I ate kings before your people had houses.”
+At eleven fifty, Sal sent his brother around to the back door. Sal came in through the front with the boy, whose name was Danny and who was wearing a grocery-store uniform. The little plastic badge said he’d been there six months.
 
-You have begun edging towards the second door. The table is reassuringly wide. Everything else about the room is becoming less so. Nevertheless, the voice is that voice: the special, carrying voice of a customer who has discovered that volume can obtain things unavailable on the menu.
+“You’re early,” I said.
 
-You answer it on habit. “Yes, and I've been dealing with spoiled little monsters since before you had teeth. Come on. Up you get.”
+“He saw something last night. He’s had all morning to tell himself what a big man he is.”
 
-Vhulcren rises.
+Danny looked about fifteen. “I’m seventeen,” he said, to nobody who’d asked.
 
-Its coat drops to the floor. The body unfolding above it has too many joints to count while you are moving backwards. Pale limbs plant themselves on the carpet, one after another; the ceiling presses down on a smooth, breathing bulk. A hanging light tilts against its side.
+Sal took a gun out of his coat and sat where he could see the cellar door. He set his phone on the table beside him.
 
-You hit a chair and sit involuntarily.
+“My father liked to give you privacy,” he said. “I need to bring back a picture. Wherever he goes, I go.”
 
-“Before teeth?”
+I’d planned to get Danny downstairs with the excuse that I kept my tools there. That was as far as I’d got. The gun made it seem like a very short way to have got.
 
-The voice is softer now, coming from several places. You cannot tell which is nearest your ear.
+“What do you want for lunch?” I asked Danny.
 
-“I—”
+He looked at Sal.
 
-“When I was fed through the soft seams.” A long, jointed limb slides across the table. “You knew me then?”
+“I’m asking you,” I said.
 
-You grip the chair. The limb stops just short of your hand, as if awaiting permission to touch it.
+“Grilled cheese?”
 
-“In the nursery dark,” Vhulcren says. “Before they uncovered us.”
+“You want the crusts on?”
 
-It bows its enormous body. Dust drifts from the ceiling onto the laid plates. “I had thought no one older remained.”
+He nodded. His chin started to go, so he nodded harder.
 
-For the second time this morning, somebody has supplied you with qualifications.
+I went behind the counter and buttered two slices of bread. The floorboards lifted at my feet. I bent down like I’d dropped something.
 
-You would like to correct the mistake. You would also like to be outside. The latter is a much stronger wish, especially since one of Vhulcren's lower mouths is opening and closing against the tablecloth.
+“Can you move the stairs?” I whispered.
 
-“It's been a while,” you manage.
+“I can open them anywhere there’s salt water. The top step is part of the house.”
 
-“What form did you wear? I remember so little clearly. Such a long time in that miserable nursery, with the others shoving, always shoving. Were you our keeper?”
+“Can you move the house?”
 
-You shake your head quickly. *Keeper* sounds like a job with obligations.
+A pause. The black water between the boards went still.
 
-“No. No, let's not go into all that.”
+“I could if it were mine,” it said.
 
-“Of course.” The limb withdraws. “Forgive me.”
+I looked down the counter. My mother had spent thirty years there, listening to people talk as she filled their coffee. There was a chip in the Formica where I’d dropped a plate the first time she trusted me to carry two. I’d been touching that spot every morning since I reopened, on my way to turn the sign to OPEN.
 
-The door opens behind you. Your escort peers in, takes one look at the ceiling, and begins shutting it again.
+I’d told her I’d keep the place going. It had cost me nothing to say it in a hospital room and just about everything I had since.
 
-“Stay,” Vhulcren says. “You will bring a fresh dish for my elder.”
+“Would you want it?” I asked.
 
-The escort looks at you. It is very hard to project mastery while gripping the seat of a dining chair.
+A wet fingertip touched the toe of my shoe.
 
-“Actually,” you say, “we were just going through there.”
+“Could I have a window?”
 
-You point at the far door.
+“You can have all of them.”
 
-“The lounge?” the escort asks.
+I put the sandwich on the griddle. Then I took the spare key and its scorched napkin out of my apron. Ruth slipped the napkin out from under the key and folded it into her pocket.
 
-“Yes.” Thank goodness it has a name.
+“Ruth,” I said. “What happens if I give somebody *all* of what I’ve got?”
 
-“I'll tell Mr. Dott.”
+“You’ll be out on the street.”
 
-“You do that.”
+“I mean in your family.”
 
-He leaves at a brisk walk. You stand, with the chair still briefly attached to your hands, and put it down. Vhulcren has to ease several limbs out from beneath the table before it can follow. The table rises six inches and lands with a crash of cutlery.
+“Oh. That’s a gift.” She looked down at the floor and understood. “Say what you’re giving him. He has to hear it and say yes.”
 
-“I have become clumsy,” it says.
+Sal tapped his phone. “Can we get on with it?”
 
-“These rooms are badly laid out.”
+I flipped the sandwich. My mother had taught me to wait until I could smell the toast, a little before I thought I should check. For once I got it right.
 
-“They are.” The relief in its voice is astonishing. “They are too small.”
+“Danny,” I said, sliding the plate across. “Is there somebody you want to see?”
 
-You open the lounge door and slip through while it gathers its coat.
+“My aunt. She lives in Halifax. She works nights on the ferry. She’ll be home by now. Her place is the one with the little dock.” He put a hand on either side of the plate. “Am I allowed to eat this?”
 
-***
+“Yes,” I said.
 
-The lounge has windows, chairs, a large clock showing twenty-seven minutes to twelve, and a door with a brass push plate. You cross straight to that door. Locked.
+Sal stood up and set his phone on the counter in front of me. “Cook.” I slid his envelope back to him. He put it in his coat.
 
-You press harder, which sometimes helps with cheap locks. This is a very good hotel.
+“My name’s Frank,” I said. “The Cook was my mother.”
 
-“It leads to the service stairs,” says a woman behind you. “They keep it locked.”
+He studied me for a second. I could see him thinking back to the apron and the handshake. It was a familiar look. Normally I’d have rushed in with another lie before he got all the way there.
 
-She has come out of a little washroom. Her white suit fits her beautifully, her dark hair is swept away from her face, and she looks about your age. She is holding a handbag open and frowning into it.
+I knelt and laid the key on the floor.
 
-“I was looking for the lobby,” you say.
+“The diner’s yours,” I told the thing underneath it. “The land and the building and everything in it. Will you take it?”
 
-“Through the dining room.”
+“The pie case too?”
 
-Something large scrapes against the other side of that door.
+“The pie case too.”
 
-“A different lobby.”
+“Yes,” it said, in a voice I could feel in my teeth.
 
-She looks up from the bag. Then at the door. “That's Vhulcren. I heard it through the washroom wall, calling someone its elder.”
+The little brass key sank between the boards.
 
-“It gets carried away.”
+The whole diner lifted about six inches. Sal fell backward into his booth. The diner kept rising. Through the front window I saw his brother run out from the alley and look up at the gutter, which was now at the height of the streetlight. Then the diner tilted toward the sea.
 
-“I've noticed.” She shuts the bag. “I'm Sathrie.”
+We were four hundred miles from the sea.
 
-You introduce yourself with your actual first name. It comes out a little croaky. For once, nobody seems to require a title.
+“Hang on to your plate,” Ruth told Danny.
 
-“What are you doing for lunch?” she asks.
+The front door swung open. There was still a sidewalk on the other side of it, a few feet down. Sal looked at the sidewalk and then at the water climbing the windows.
 
-“Leaving.”
+“Your picture,” I reminded him.
 
-She laughs and opens the bag again, rummaging in a different pocket. “I'd like to. My father chose this place. We used to come here when I was little, and he's never accepted that I might want to eat somewhere else.”
+He jumped. The door shut behind him. His phone slid down the counter and landed in the oatmeal bowl.
 
-An ally. A prosperous ally with a grievance against the premises. You move towards her, stepping around a low chair, and catch a flash of gold beneath it. A ring lies against the back leg, set with a red stone almost the size of your thumbnail.
+For a minute there was green water on every side. Fish flickered in the headlights of the old pie case. Danny ate his sandwich in small, determined bites, with both elbows braced against the counter.
 
-Nothing ingratiates you with a rich person like returning an expensive object you could have stolen. You bend to pick it up, discover your arm is just too short, and go down on one knee. Your trousers pull unpleasantly tight.
+I put my palm on the chip in the Formica. It was going to belong to somebody else when I took my hand away.
 
-“We could go somewhere else,” you say, reaching.
+“Did she really get nineteen people out?” I asked Ruth.
 
-“You and me?”
+“Eighteen.” Ruth hooked her foot around a stool to steady herself. “A woman came back once because she forgot her dog.”
 
-“Why not?” Your fingertips close around the ring. You turn towards her, still kneeling because the chair arm is across your shoulder. “I can't imagine anyone I'd rather go with. Will you have me?”
+The diner came up in a harbor under a gray sky. On the dock, a woman in slippers was staring at us. Danny set down his crusts and ran for the door.
 
-You hold out the ring.
+“Aunt Jean,” he said, and his voice broke on the second word.
 
-She looks up from the bag. Her gaze moves from your face to your bent knee and back. She sets the bag down very slowly.
+She got both arms around him. One of her slippers went into the harbor. She let it go.
 
-“Yes,” she says.
+I untied my mother’s apron and hung it by the griddle. The new owner had opened an eye in every window. He was watching the gulls.
 
-You smile. What a recovery. Dott's envelope may be more trouble than it is worth, but you have found a way out, possibly a lunch companion, and—
+“Do you know what those are?” he asked.
 
-“Yes. I'll marry you.”
+“Gulls,” I said. “If you feed one, you’ll have forty.”
 
-—a use for the large clock, which you stare at in the hope that you have somehow missed several important intervening months.
+He considered that. “Will they come back tomorrow?”
 
-“Oh,” you say.
+“Every day,” I said.
 
-She takes the ring and looks at it properly for the first time. She turns it over, sees the little nick on the back, and laughs in delight.
+He opened a window.
 
-“It's mine! I've been looking everywhere. You proposed with my own ring.” She holds it out towards you again. “Go on, then.”
+Ruth and I stepped out onto the dock. Behind us, something with a great many hands started tearing sandwich bread into little pieces.
 
-“I was just—”
+“I suppose I owe you an answer,” she said.
 
-The dining-room door strikes the wall. Vhulcren squeezes through sideways, one long limb reaching for you. You jerk upright and Sathrie catches your arm.
+“You can give me back the napkin.”
 
-“Careful,” she tells it. “We're having a moment.”
+“I’m keeping it. I want to show my sisters.”
 
-Vhulcren stops. Its nearest mouths close.
+We stood there a minute in the cold, listening to Danny tell his aunt about the sandwich. He seemed to be able to talk about that much.
 
-“Daughter of Satan.”
+“Would you have lunch with me?” I asked Ruth.
 
-You look at her.
+She tucked her arm through mine. “What have you got left?”
 
-“Sathrie,” she tells it. “We've discussed this.”
+I checked my pockets. “Eleven dollars and a coupon for my own diner.”
 
-“Satan,” you repeat.
-
-“My father. I mentioned him.” She slides the ring onto her finger herself. “He'll be here at twelve. Oh, he'll have plenty to say about us getting married.”
-
-Two small horns push up through her dark hair. She reaches up and tucks a loose strand around one of them, smiling at the prospect.
-
-You have not moved from beside the chair. Your knee hurts. Somebody appears to have turned the heating up, although that may be the hand she has tucked through your elbow.
-
-“I did not know you were betrothed,” Vhulcren says to you.
-
-“Neither did I,” you say, accurately and uselessly.
-
-***
-
-Dott arrives through the dining room with both of the large men. He is carrying an open napkin, as if his hands began doing something ordinary and haven't been told about the rest of his morning.
-
-He sees Vhulcren. He sees you. His escort gestures at you with the helpless annoyance of a man whose report has just been proven correct.
-
-“We had an arrangement,” Dott says.
-
-“We've just become engaged,” Sathrie tells him. “Do congratulate us.”
-
-The escort moves towards you, one hand held out for your arm. A blue flame runs across Sathrie's knuckles. Dott catches his man's wrist before he reaches you, and the flame goes out.
-
-“Congratulations,” Dott says. His eyes stay on you.
-
-“I hope the old gentleman will be pleased,” Vhulcren says. “He has always admired seniority.”
-
-“You can tell him so at lunch,” Sathrie says.
-
-Vhulcren's pale limbs shuffle nearer the dining-room door. “I had not intended to remain.”
-
-Dott hears this too. You can tell by the tiny change in his face: the first suggestion that the morning might contain an outcome he wants.
-
-Sathrie pulls gently at your sleeve. “Come and sit down. You're shaking.”
-
-“It's been quite a morning.”
-
-“I'll get you a drink.” She releases you and turns to Dott. “Something cold.”
-
-Dott ignores her and beckons you a little way aside. You go because both men have spread themselves across the doorway, and because Sathrie has begun examining the bottles on a sideboard.
-
-“I didn't pay for a social visit,” he says beneath his breath.
-
-“You're going to get your room back.”
-
-“I paid for a dead thing.”
-
-You glance past him at Vhulcren. It is trying to get a sleeve onto a limb that has acquired an extra joint. It could kill Dott very easily. It could probably kill everybody in this room without ceasing to be annoyed by its coat. You take out the envelope.
-
-“Then you can have this back.”
-
-He doesn't reach for it.
-
-Your hand hangs between you. The money is enough to pay your rent for a long time. You bring it closer to him before you can think about that properly.
-
-“Every penny,” you say. “And Vhulcren leaves. Now.”
-
-Behind Dott, Sathrie puts down a bottle with an impatient clack. “Are you two going to be much longer?”
-
-Dott holds your gaze for another second. Then he takes the envelope and puts it inside his jacket.
-
-“Don't bring it back.”
-
-You turn before he can decide to qualify this.
-
-“We're going out,” you announce. “Vhulcren, would you join us?”
-
-“For lunch?” Sathrie asks.
-
-“For a walk. First.” You put a hand on her arm, with all the intimate assurance of someone who has managed seven minutes of engagement. “Before your father gets here. Just a little time without an audience.”
-
-She looks towards Vhulcren.
-
-You are not yet good at being engaged.
-
-“It was leaving anyway,” you add.
-
-“I would not intrude upon a family occasion,” Vhulcren says quickly. “I can accompany you as far as the street.”
-
-“Wonderful. Mr. Dott, the service stairs?”
-
-You point to the brass plate. A short route. No lobby staff to stop you. No father arriving through the front doors.
-
-“Too narrow,” Dott says, looking at Vhulcren. He snaps his fingers at the escort. “Clear the front.”
-
-You walk beside Sathrie through the dining room, around the table where one plate has been crushed into glittering powder. Vhulcren follows, stooping beneath the lintel. Nobody applauds. You had not expected anybody to, but some entirely unhelpful part of you thinks it has been rather well done.
-
-At the stairs you offer Sathrie your hand. Vhulcren takes your other one. Its touch is cool and softly ridged, and its weight obliges you to descend very carefully while the escort stares up from the bottom.
-
-“I had forgotten,” Vhulcren says quietly, “what it was to be the younger.”
-
-You cannot look at it without looking away from the stairs.
-
-“Watch that last step.”
-
-“Yes.”
-
-The escort holds the front door. As you pass, he murmurs, “Not a mark on it. I don't know how you do it.”
-
-You are tempted. Even now, with your shirt wet under the arms and Satan due at any moment, you are tempted to give him something to remember.
-
-Sathrie tugs you out into the daylight.
-
-***
-
-On the pavement, Vhulcren releases your hand and draws its coat together. It has folded itself into a shape that almost passes for a tall person carrying too many umbrellas.
-
-“We shall speak again,” it says. “When you are less occupied.”
-
-“No hurry.”
-
-“Indeed.” Several parts of its face turn towards the approaching cars. “Please convey my good wishes to the bride's father.”
-
-Before she can answer, it steps off the kerb and spreads two pale membranes from beneath its coat. The downstroke knocks your hair into your eyes. By the time you brush it away, Vhulcren is above the opposite rooftops, beating vigorously towards somewhere else.
-
-Sathrie watches it go. “He isn't that bad.”
-
-You don't ask which of them she means.
-
-The street clock reads eleven fifty-six. A bus rattles past. You have enough money for the next one, and Sathrie is no longer holding your arm.
-
-“About the ring,” you say.
-
-She turns to you.
-
-“I found it under the chair. I was giving it back. When I said, will you have me, I meant lunch. Or a walk. Getting out of the hotel, mostly.”
-
-Her smile disappears. She takes a step back and looks you over, from the cheap shoes to the collar you have pulled out of shape.
-
-“You weren't proposing.”
-
-“No.”
-
-A delivery driver honks at a taxi. Behind you, the escort carefully shuts the hotel door.
-
-“Oh, that's embarrassing,” she says.
-
-“I'm sorry.”
-
-She rubs her forehead between the horns. “I told Vhulcren.”
-
-“And Mr. Dott.”
-
-“Yes, I remember.”
-
-You shut your mouth.
-
-She looks down at her ring, then across the road towards the bus stop. You could go. A pleasant nod, an apology, fifty yards. You are much better at finding opportunities than recognizing when to leave them alone.
-
-“I did mean I'd like to go with you,” you say.
-
-“You don't know anything about me.”
-
-“I know where you don't want to have lunch.”
-
-She considers you. “There's a place round the corner. The chairs don't match and the bread's good. Nobody there will ask about the wedding.”
-
-You look at the hotel. “Won't your father be waiting?”
-
-“I'll call him.” She takes out her phone. “If you're coming, you can carry my bag while I do it.”
-
-You take the bag. It is unexpectedly heavy. The bus stop is still there, perfectly accessible, with an entirely ordinary future queueing beside it.
-
-“What should I say you do?” she asks, thumb poised over the screen.
-
-“Guest relations,” you say, and follow her round the corner.
+She took the coupon. “Let’s see if the new guy honors it.”

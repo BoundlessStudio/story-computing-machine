@@ -1,0 +1,20 @@
+{
+  "field-ballots/stage-1/batch-0001.json": "2c16b92c837f848ebf015a5d7e82f166365a4020a2a51fafbb7e1e399ed8bd7a",
+  "field-ballots/stage-1/batch-0002.json": "0b10b8522282aa646747ed267e1e921d02ec1ab8520d7dea64643613238fc71e",
+  "field-ballots/stage-1/batch-0003.json": "54ca856bb6ef66ee47c42b41e0207ad87cb8925d552edb443172d98378911f35",
+  "field-ballots/stage-1/batch-0004.json": "ce850b6c082288debc35c28393898d5a9a6f1442e29f77dd48e6cb8c9a2c8ff2",
+  "field-settings.json": "18c8951b2c4a64d7dc2ca62768f084f0dca0b3fcef3a4c2545fb941b536b10de",
+  "incumbent/pair/baseline-pairs.json": "7e19f9c673cacaa483a65a88622421a2594ccde02bb491ee9c134d03aec754a4",
+  "incumbent/pair/pair-ballots/batch-0001.json": "291936301a5e4824a3d3a9968985d271dfff4d8fd7487a309cc9d4bd1dd7f927",
+  "incumbent/pair/pair-ballots/batch-0002.json": "f8519f90e8aeda6373e28284b8aa493b1741d25d95d6f7dce2367bbde0203271",
+  "incumbent/pair/pair-ballots/batch-0003.json": "669d0ef27d08246bb767b487d75d0b273997963400ae2afc617581724986e4b1",
+  "incumbent/pair/pair-ballots/batch-0004.json": "886a8f9dd7299df13151cbde79b7ed10acfc084a9c020f25c2eb414a315791d3",
+  "incumbent/pair/pair-ballots/batch-0005.json": "438cc737b585331da4b36a5eb39f57b25aa47be76565ade5623788b1456bcd2a",
+  "incumbent/pair/pair-ballots/batch-0006.json": "5c3beb42639023263b7c0ba1a44c335d83b106ed4f64754cb06f880ae9872f38",
+  "incumbent/pair/pair-ballots/batch-0007.json": "e3cd70cfce94f4f6ac4f85b24e5088aad7548fc0a95a6055dfd9ea12cddadc45",
+  "incumbent/pair/pair-ballots/batch-0008.json": "392ee978dba3083c0e584e6ec4743333e90e4cab8e8360790a3f8c7340fc6baf",
+  "incumbent/pair/reader-settings.json": "c03e4cea337b339707dee230095d4543237b823f066e307e7119eec65e6bcfa1",
+  "input-key.json": "0b030b5eb27638ae8c68e12605a706de2950c55c81fc2bf176602ce1119c0f04",
+  "judgments.json": "fa17df6043add9f425d09324f02b29941efad721e6533096d62912e49d4d64b9",
+  "text-signals.json": "564aecbdd09350f7fc7fe45553ed4537358e5017548571add0e2aa88c09df66f"
+}

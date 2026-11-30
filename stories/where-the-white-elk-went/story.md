@@ -1,259 +1,127 @@
----
-title: "Where the White Elk Went"
-slug: "where-the-white-elk-went"
-created: 2026-08-23
-created-at: 2026-08-23T18:02:05-04:00
-canon: false
----
+At the southern edge of the forest stood a white stone with a deep groove in it. My elk had spent eleven hundred years leaning over that stone to scratch his chest. I was in the saddle the morning he stepped over it.
 
-# Where the White Elk Went
+“Birch,” I said.
 
-At the western stone, Winterbough did not turn.
+He brought his other hind leg across.
 
-The white elk had made the turn every ninth morning of autumn for longer than Avarra could measure without borrowing the names of dead kings. He would pass close enough for the lichen to brush his left shoulder, lower his antlers beneath a crooked yew, and begin the northward part of their circuit. Avarra usually leaned with him before he moved. That morning she leaned, and Winterbough went straight.
+I’d tried everything over the centuries. I’d held apples just beyond his reach. I’d walked to the stone and pretended to be in distress. Once, when a king wanted the elven guardian of the forest at his wedding, I’d laid a carpet across the boundary. Birch had eaten the tassels off our half of it.
 
-A yew branch caught her across the chest and tugged the chain woven behind one pointed ear.
+Now he was walking downhill through the bracken with his ears forward, and the white stone was getting smaller behind us.
 
-“Ow. Very dignified,” she said, freeing a strand of black hair from the bark. “Now turn.”
+I tightened my knees. “Come back if I fall.”
 
-His ears tilted back. He had heard her. Then his right forehoof came down on the strip of brown grass beyond the stones.
+He flicked an ear. That meant he’d heard. Agreement was a separate matter.
 
-Avarra’s hand closed in the dense fur at the base of his neck. There was no bridle to take up, no rein hidden under the long pale shag. There had never been one. His shoulder stood half again as high as hers when she was on the ground; from his back she usually needed only the weight of a knee, the angle of her body, and a word spoken more from courtesy than need.
+From the ridge I could see the town and the work they’d done to the river. Last autumn, when I’d watched from the trees, men with wheelbarrows had been tipping gravel into the old channel. Now there was a straight cut beside the mill, deep enough for barges, and a road ran over the place where the ford had been.
 
-“Winterbough.”
+People stood along that road in their nightclothes. A woman with her hair in a braid held a little boy by the hand. On the other side of her stood the same little boy, wearing the same yellow nightshirt. I knew which one was dead because his bare feet cast shadows through the gravel.
 
-He crossed the boundary.
+The living boy said something. His brother leaned close, listening.
 
-The stones were no wall, only a procession of waist-high slabs sunk among the roots. Their faces bore no threats or blessings. Moss had eaten whatever marks had once been cut into them. Still, they described the edge of Elderweald as faithfully as shore stones described a lake. Inside: beech, oak, yew, silver fir, and the deep-linked roots that carried the forest’s slow rhythm. Outside: kingdoms, roads, fires, fields. Change.
+Birch started down the hill.
 
-Winterbough had walked beside those stones in thaw and drought, beneath banners whose colors Avarra had forgotten and beneath skies empty of any smoke at all. He had never put a hoof past them.
+A girl at the foot of the slope was trying to hand a cup to a man sitting on a milestone. Her hand went through his knee. She drew it back and tried again, gripping the cup harder, as if that might help.
 
-Now three of his hooves stood outside.
+When she saw Birch, she got up. Her eyes traveled from his hooves to his antlers, then down a little to me.
 
-“There may be a ditch,” she told him. “Or hunters. You dislike hunters. Stop here, and we will consider it.”
+“Can he find the ford?”
 
-His hide shifted under her bare calf. He took another step.
+“He found where it used to be.”
 
-She twisted to look behind. Elderweald waited in its familiar dimness. From this side, the boundary seemed absurdly small: a few stones vanishing between trunks. Avarra could slide from Winterbough’s back, walk home, and let his sudden foolishness be his own. The thought lasted until he stopped.
+She looked back at the man. “My dad says he can hear his mother calling from the other side. He keeps walking up and down, trying to get nearer.”
 
-He turned his head as far as his antlers allowed. One dark eye found her through the pale tines. Then he bent his forelegs.
+“Is that your father?”
 
-Avarra knew that motion. He had lowered himself for her on mornings when ice stiffened her knees, after the summer lightning split the hill oak, once when a boar’s tusk opened her calf. This time he was offering her the ground.
+She nodded. “He fell off the mill roof on Tuesday. He keeps asking if I finished putting the tiles on.”
 
-Not carrying her away, then. Not refusing to release her. Asking something, perhaps, though asking was her word for it.
+“Did you?”
 
-“You could have knelt before the branch.”
+“No. It’s a bloody stupid roof.” She rubbed her nose on her sleeve. “I told him I did.”
 
-Winterbough waited.
+Birch lowered his nose to the man’s hair. The man shut his eyes. For a moment his face had the ease of someone sitting in his own kitchen.
 
-Fear made her want to list duties. The southern springs needed checking. A dead fir leaned above the red-deer track. The circuit did not keep itself, although this was plainly untrue: for three thousand autumns and perhaps many more, Winterbough’s feet had chosen the path while Avarra named the work.
+“How many?” I asked.
 
-She shifted her weight forward. “Go on.”
+“Twenty since they closed the ford. There’s a woman having a baby up the road. Her husband keeps coming down to see if anything’s changed.”
 
-He rose, and the stones slipped between the trees behind them.
+In the old days, before they made a road of it, the ford had been easy to find. The dead followed the prints of the first dead foot that had touched the far bank. Every year the river filled those prints with silt, and still the dead found them.
 
-Beyond Elderweald lay no field.
+“The prints were on the far bank,” I told her. “That’s the bit they dug up for the new channel and hauled away by the cartload.”
 
-Young birches crowded a shallow slope, their white trunks thin as unlit candles. Hazel whipped at Winterbough’s chest. Thorn caught in his shag and tugged loose in showers of yellow leaves. Avarra watched for a roofline, a woodcutter’s blaze, the straight black wound of a recent road. She smelled damp bark and mushrooms. Somewhere ahead, water moved over stone.
+“Could we find one if we dug?” the girl asked.
 
-“This was pasture,” she said. “The boar-crowned kings pastured black cattle here.”
+I could see men doing just that. They’d scraped a pit in the road deep enough to stand in. One of them was down there with a kitchen colander, sifting stones.
 
-Winterbough stepped over a fallen birch.
+“We can make another,” I said. “Someone dead has to reach the far bank and leave a footprint.”
 
-“Unless it was the kings with the bronze mouths. They pastured something. Horses, possibly.”
+She looked at her father’s feet. He’d drawn them up onto the milestone. I could see the inscription through his heels.
 
-His ear turned toward her.
+“They could leave prints when the world was young,” I said.
 
-“They were kingdoms, Winterbough. They cannot all be expected to remain distinct.”
+Birch turned his head as far as his antlers would allow. One dark eye settled on my boot.
 
-A mile beyond the boundary, a road surfaced under the thicket. Two parallel banks ran between the trees, but their paving had heaved into humps and cups. Ferns grew in the joints. Winterbough took it west, though west had never been part of their circuit.
+I had drowned when I was nineteen. The river had carried me past the ford at night, and Birch, who was young then too, had waded in after me. I remembered his teeth closing on my coat. I remembered losing a shoe.
 
-Avarra pressed one palm to his neck. Beneath his heat and muscle came the familiar interval: a gathering too slow to be called a beat, then release. Elderweald’s living rhythm passed through root into hoof, through Winterbough into her. In spring it quickened. In winter it sank so deep that she sometimes woke afraid it had ended. It carried no message. It did not speak of distant trees or remember the dead. It was only life answering life, and while Avarra remained within it, the years could find no clean place to take hold.
+In the forest my lungs had started working again. I could climb down and walk wherever the roots reached. On hot days I could sleep with my face in the moss and wake with a fern stamped on my cheek. All the years since, I’d kept one foot firmly in the stirrup whenever Birch leaned over that stone. Out here I could feel his heart going under the saddle. I put two fingers to my throat and felt nothing.
 
-Here the pulse was faint, but it was not gone.
+I looked down at the girl. “I can leave one.”
 
-She sat straighter. Winterbough halted at once.
+She glanced at my boots, then up at my face. “Oh,” she said.
 
-“You feel that.”
+We went along the cut looking for a place where Birch could get down into the water. The near bank had been shored with timbers. On the far side, downstream of the mill, a tongue of soft ground came out among the reeds. Between us the water went by carrying a whole fence panel.
 
-He lowered his nose toward the road. Between two slabs, a hazel root as thick as Avarra’s finger had buckled the paving upward.
+I took my feet out of the stirrups and put them back in.
 
-“That proves a hazel is tenacious.”
+For a long time I’d had a plan for the day I died. I was going to take Birch to a glade where the grass grew sweet around an old lightning-struck oak. I’d get down in the shade and sit against his leg awhile. In all the years I’d thought about that day, I’d always stopped the story there.
 
-Winterbough touched his nose to the lifted stone, then moved on.
+The girl had followed us, still holding the cup.
 
-By afternoon, the road had become a channel for rain. Alder filled its ruts. Beyond it, a wall rose under green mounds, shoulder-high in places and vanished in others. Winterbough passed through a breach too narrow for a gate. A pear tree leaned within, its fruit small, hard, and furred with brown scab.
+“There’s a little orchard beside the mill,” she said. “I could fetch him an apple when he gets back.”
 
-Avarra picked one as they passed. It tasted sour enough to draw her mouth tight.
+“Two. He drops the first one on purpose so you’ll give him another.”
 
-“A surviving achievement of the outer world.” She offered Winterbough the bitten pear.
+“Then why fetch two?”
 
-He smelled it and turned away.
+“He likes to think it works.”
 
-“Coward.”
+She nodded solemnly. Behind us, her father had got off the milestone. He was walking toward her with the two boys’ mother, and the dead boy was holding on to his sleeve.
 
-She ate the rest.
+I leaned forward until my forehead touched the back of Birch’s neck.
 
-Near dusk he left the drowned road and climbed onto a shelf of dry ground. He scuffed leaves away until dark soil showed, then folded his long legs and settled. Avarra dismounted stiffly. Her soles, accustomed to Elderweald’s moss and packed paths, objected to every hidden pebble.
+“You can take me home,” I said.
 
-The old forest lay less than a day behind them. She could still feel its direction without looking, a gentle inward weight in her bones. If she left now, she would reach the boundary before midnight. Winterbough could follow when his mood improved.
+He stood still. For a moment I was furious with him for coming all this way and leaving that choice to me. I could feel him breathing against my knees.
 
-She laid both hands against the earth.
+Then I asked him to go down into the water.
 
-Nothing at first. Then the slow gathering came through a mesh of fine roots: weak, broken by spaces, yet unmistakable.
+The drop was steep. He went in on his hindquarters and came up with water running off his muzzle. A few strides out, the current took his feet. I’d seen him swim with a stag tangled in his antlers once. He’d come out furious and eaten a bush. Here he swam with his nostrils just clear, and twice I felt his front hooves strike the steep bank and slide away.
 
-Winterbough watched her from beneath the branches.
+“Downstream,” I told him. “A little more.”
 
-“Very well. You were right about the hazel.”
+I could see mud through the reeds. There was a shelf under the water there. He got one forefoot onto it, then the other, and stood with his back sloping away beneath me.
 
-One ear flicked at a gnat.
+I tried to say something to him. I had eleven hundred years to account for and all I could think of was a winter when he’d stood over me in the snow while I slept. I’d woken dry in the small space between his feet.
 
-He put his head down.
+I put a hand on his wet neck and slid down.
 
-Avarra gathered deadwood. The fire smoked, the ground sloped, and a root placed itself precisely under her hip no matter where she lay. Winterbough slept with no visible regret. Sometime before dawn, rain tapped its way through the leaves and extinguished the fire.
+The mud was cold through my boot. When I lifted my foot, the print filled slowly with clear water. From the heel of it a line of pale stones showed under the surface, stretching back across the cut. The current went on dragging branches past. Between the stones the water lay still.
 
-“I hope,” Avarra told his broad white back, “that you are having an instructive night.”
+The dead boy came first. Halfway across, he looked back at his brother, who had both hands up to wave. The dead boy put up both of his. Then he ran, taking the last three stones in one jump, and somebody in the reeds laughed and caught him.
 
-His breathing did not change.
+The man from the milestone came next. His daughter walked along the near bank as far as she could go, keeping pace with him for a few steps.
 
-She moved closer for warmth and slept with one hand buried in his fur.
+“I left the tiles in the yard,” she called.
 
-In the morning Winterbough faced west, away from home.
+“I know,” he said. “I saw.”
 
-Avarra stood beside him with wet hair, smoked clothes, and the remains of the pear arguing in her stomach. “We could go back.”
+He stepped onto the mud beside me. For the first time since I’d seen him, his weight bent the grass.
 
-He did nothing.
+Birch swam back. He dragged himself out by the timbers and shook so hard the girl had to turn her whole body away. Then he stood dripping on the bank, looking across at me.
 
-“Winterbough. Home.”
+I raised my hand. He waited. I’d raised a hand a thousand times from the ground to ask him to lower his head so I could climb up.
 
-Still nothing.
+I lowered it again.
 
-When she placed a hand between his eyes, he leaned into it hard enough to make her take a step. Then he lowered himself for her to mount.
+The girl came back from the orchard with the front of her nightdress gathered up. She held out an apple. Birch took it delicately between his lips, looked straight at me, and let it fall.
 
-Affection, apparently, and no concession at all.
-
-“One more day,” she said.
-
-Winterbough rose before she had settled properly, and she grabbed his fur with both hands.
-
-The road gave them ruins in pieces. A line of dressed stone appeared beneath ivy, disappeared into a hill, then emerged as the foundation of a shepherd’s hut built with poorer mortar. Beyond that, a broad stair descended into a pond. Minnows wavered above the fifth step. Someone had scratched a boundary cross over carvings already worn too shallow to read.
-
-Avarra had expected devastation. She knew devastation: charcoal in the soil, lime-split stones, arrowheads under bracken. Here no single wound explained the emptiness. A hall had been dismantled to make farm walls. The farm walls had sunk beneath an orchard. Oaks grew through the orchard, some old enough that four of Avarra with linked arms could not have circled them. A later road had bent around those oaks before vanishing under beech.
-
-“This could be the river court,” she said at midday, though the roof tiles in the stream were the wrong blue. “Or the eastern end of the horse-banner kingdom. They had lions on their mileposts.”
-
-Winterbough stopped beside a broken pillar lying on its side. The relief on it might once have been a lion. It might also have been a basket of reeds.
-
-“Do not encourage me.”
-
-He rubbed an antler against the pillar. Stone flakes pattered into the moss.
-
-The ridiculousness of scolding an elk older than the language she used struck her all at once. Avarra laughed. Winterbough lifted his head sharply; a torn streamer of ivy hung from his third tine.
-
-“Oh, no. Keep it. You have improved the monument.”
-
-He shook himself. Ivy whipped Avarra across the cheek.
-
-Her laughter followed them down the slope, less dignified than the yew branch had been.
-
-It ended when the pulse vanished.
-
-Winterbough had come to the edge of a broad paved court. Moss silvered the flagstones, but no root had yet pried them apart. At his first step onto it, the slow rhythm under Avarra’s hand ceased.
-
-“Back.”
-
-Winterbough set his other forehoof down beside the first.
-
-“Back, Winterbough. The roots end here.” She drove her knee against his shoulder, an old signal for a close turn. He stopped, his hind feet still in the moss at the court’s edge, but he did not turn.
-
-Ahead, the court stretched between roofless walls. Its far side lay in shadow. Thirty paces, perhaps forty. Nothing moved there but rainwater under a skin of leaves.
-
-Avarra slid down behind his shoulder, onto the moss. Under her soles the pulse came back as a thread, too faint to have reached her through him, and it went no farther than the first flagstone. Without Winterbough’s warmth under her, the day felt suddenly cold.
-
-“We go around.”
-
-She took hold of the fur beneath his jaw and pulled to the right. He could have dragged her without effort. Instead he lowered his head until his nose nearly touched the stone, then looked across the court.
-
-Not looked, she corrected herself. Faced. Or happened to face. She had made a life from differences she believed she understood: the impatient stamp, the warning stillness, the shoulder lowered in invitation. Perhaps she knew those. Perhaps she had merely been lucky for a long time.
-
-“I cannot tell what you mean.”
-
-Winterbough waited.
-
-Rainwater slid off the ivy and ticked onto stone. Avarra loosened her hand.
-
-“I cannot.”
-
-He stepped forward. She did not.
-
-After three paces he stopped and looked back.
-
-Avarra put one foot on the paving. No rhythm rose to meet it. She crossed to him anyway.
-
-They walked the court together, Avarra’s hand against his shoulder. Halfway across, Winterbough shortened his stride to hers. He had to; his legs were absurd. She nearly told him so, then kept the thought.
-
-At the far wall, a fig tree had opened a crack wide enough for them to pass. The pulse returned under the first mat of roots, faint but steady.
-
-Winterbough lowered his head. She pressed her forehead to the warm hollow above his eye.
-
-“One more day,” she whispered.
-
-They slept that night in the shell of a room where swallows had plastered nests beneath an arch. Avarra dreamed no visions. She woke twice with cold feet and once because Winterbough was chewing beside her ear.
-
-The third morning brought thicker woodland. Sapling stands gave way to young oaks, then to trunks scarred by fires that had burned and healed before any living kingdom had named the land. Winterbough no longer followed a road. He threaded westward through hollows where stonework showed only when a root lifted it.
-
-Avarra walked for a while to spare her bruised legs. When she drifted toward easy ground, Winterbough angled across her path. When she tried the north side of a bramble brake, he stopped on the south and waited. His choices irritated her most when they proved better. Beyond the brambles lay a dry streambed whose loose stones would have turned her ankle. Southward, the ground held firm.
-
-“You might enjoy being right less visibly,” she said.
-
-He tore a mouthful of leaves from a branch.
-
-By noon they reached a ridge made too straight to be natural. Earth covered it, and trees covered the earth, but beneath both ran a foundation broader than a city wall. Its stones had kept the oldest roots to either side. Along its crown, the woodland changed: behind them stood oak and beech; ahead, pale birch spread across the lower country in waves.
-
-Winterbough climbed the ridge and turned along it. His hooves struck buried stone with a muffled note. Avarra felt the pulse falter, recover, falter again.
-
-Then he stopped at a raw break.
-
-One of the young birches had fallen in a recent storm, wrenching up a plate of soil. Beneath its lifted roots, frost and weight had split the ancient foundation. The opening was narrow and full of fresh earth. From the wooded ground behind them, dark roots entered the gap, thick, many-branched, old. From the birches ahead came a lace of white tips no wider than threads. They met inside the broken stone.
-
-A beetle crawled over one root and under another.
-
-Winterbough placed his forehooves on either side of the break.
-
-Avarra put her palm to his shoulder.
-
-The rhythm rose through him with a strength she had not felt since the boundary. It gathered. Released. Beneath it came smaller pulls and yieldings: the young roots holding water, the old roots giving under stone, all of it joined closely enough for life to answer life. The pulse ran east toward Elderweald and west beneath the birches as a single rhythm.
-
-The change had not come all at once. It had taken abandoned fields, fallen roofs, seed carried in the bellies of birds. The growth nearest Elderweald had joined its roots a little at a time, but this buried foundation had kept the vast young woodland to the west apart.
-
-But sometime after their last circuit—perhaps in the storm that toppled the birch, perhaps with one pale root’s blind growth through the crack—the forest had joined across the thing that had divided it.
-
-Winterbough had put his foot beyond the stones because, to his feet, there was no beyond anymore.
-
-The certainty came so neatly that Avarra distrusted it. She looked at the elk: his head raised into the wind, ivy long gone from his antler, his eye reflecting a small dark shape that was her.
-
-“Is this what you brought me to see?”
-
-His ear turned toward the birches below.
-
-It could mean yes. It could mean wind.
-
-Avarra left her hand on him until the need to choose between those answers eased.
-
-They climbed above the broken foundation. From higher ground, she could see what the old roads and walls had hidden. Woodland rolled westward across the former kingdoms, youngest and brightest near the ridge, deepening to green in the distance. Here and there a tower or chimney stood above the canopy with no roof to serve. Farther still, sunlight caught a river. No banners marked its banks.
-
-Winterbough bent his forelegs.
-
-The offered place between his shoulders waited, warm and familiar. From there Avarra could see farther.
-
-She laid a hand in his fur but did not climb.
-
-“I don’t know where we’re going.”
-
-Winterbough rose. He waited until she stood beside him, then took one step toward the young trees.
-
-Avarra looked back. The boundary stones lay three days away, out of sight within the old dark woods.
-
-“Go on,” she said.
-
-Winterbough walked downhill. This time Avarra did not lean before he moved. She matched her shorter stride to his, her hand resting lightly against his shoulder, and went with him into the forest outside.
+She gave him the second one. I heard the crunch from across the river.

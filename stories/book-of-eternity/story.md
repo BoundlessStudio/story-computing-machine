@@ -1,377 +1,135 @@
----
-title: The Unburnt Hour
-created: 2026-10-26
-canon: false
----
+My father brought the Book of Eternity to the river in a flour sack. He set it on the winch platform and shook the sack out over the side. A little white dust drifted down onto the flood and stayed there.
 
-The order said the book was to be burned unopened.
+Everything that touched the flood stayed where it touched. There were eighteen years of dead leaves on the water. In the spring, birds nested in the branches of a willow that had been tumbling root over crown when my father stopped the river.
 
-Ysabet had approved that precaution herself. She had seen what came out of the king’s other collections. Now she stood below his burning library with a lantern in one hand and the order in the other, while an old man told her he had guarded this particular volume for twenty-three years.
+“Good sack,” he said, folding it.
 
-“I don’t get it. If this Book of Eternity is so dangerous, why do you have it under lock and key? Why couldn’t you simply have it destroyed right then and there?”
+I had spent that morning hanging from the winch in a leather harness while he lowered me to within arm’s reach of my sister. I had learned two things. I could get my right hand around her wrist as soon as the water moved, and I was still afraid to look her in the face.
 
-“We could have.”
+“Will it get wet?” I asked.
 
-The old man’s name was Orrel. He wore a grey coat with shiny elbows, and his white hair grew in two unruly wings above his ears. Nothing about him suggested the terror promised by the iron door, the three dead bolts, or the warning cut into the stone above them.
+“The sack?”
 
-“Then why didn’t you?”
+“The Book.”
 
-He looked at her lantern.
+“It’s been wet before.”
 
-“Will you hear a witness first?”
+It was larger than I’d expected. Its covers were black and thick, with little dents in the gold along their edges. My father showed me how a thumb fit one of the dents. The thumb that had left it must have belonged to somebody twice his size.
 
-Behind him, the book lay on a sloping stone stand. It was as wide as a paving slab and thick as Ysabet’s fist. Its covers were black and translucent, with stars suspended at different depths beneath their surface. Some were no more than dust. Others shone through the nearer constellations with a cold, steady brilliance. Bands of ancient gold crossed that darkness in great intersecting circles. At their center, a worn figure raised both hands beneath seven concentric halos. Its face had been struck away.
+“The gods had trouble getting it shut,” he said.
 
-An iron cradle enclosed the volume. The cradle’s clamps and locks looked crude against the old gold, like a manacle fitted around the wrist of a colossal statue.
+A lock went straight through both covers. It was the plain iron kind we used on the henhouse. I’d seen my father oil it at the kitchen table my whole life. When I was little, I thought he was exceptionally worried about foxes.
 
-Ysabet raised the lantern. Its flame moved across the iron. The stars remained where they were.
+“I don’t get it,” I said. “If the Book of Eternity is so dangerous, why keep it under lock and key? Why couldn’t they destroy it right then and there?”
 
-She had taken the carvings on the chamber walls for cracks. In the Book’s light they became ranks of kneeling figures, each with a crown of rays. The palace masonry had been laid across their heads. A bracket for a royal banner pierced one upraised hand.
+“Where would you put what’s inside?”
 
-Above them, something heavy fell. The floor quivered beneath her boots. They had taken the palace by dawn; now the men were opening cupboards, bringing down portraits, discovering how much of a king could be made to burn.
+I looked down at the river. A fish hung above the broken parapet, bright as a dropped coin. I’d been six when the dam burst. My sister, Nell, had thrown me over the wall into a hay cart. For years I’d told people she’d carried me to safety. In fact, she’d got one hand in the seat of my trousers and thrown me hard enough to break a rib.
 
-Ysabet folded the order along its existing crease.
+“How much is inside?” I asked.
 
-“One witness. I have people waiting upstairs.”
+“All the forever there was before the gods made time. They kept enough out for themselves.” He took the key from his pocket. “One of them tried a chisel. The others could hear it ringing for three hundred years, and then they built a mountain over it.”
 
-Orrel set a low stool before the stand, then placed her lantern on it. He opened the shutter enough to light the book.
+“Can you still hear it?”
 
-“Stay behind this. Whatever you see, keep your hands to yourself.”
+“If you put your ear to the mountain.”
 
-“Is that the danger?”
+He said this in the tone he used to explain why a cupboard door wouldn’t close. I wondered how long he’d known it, and how long he’d had to wait for someone to ask.
 
-“Part of it.”
+He turned the key. The covers rose a fraction on their own.
 
-He unlocked the cradle’s two iron clasps. A toothed rail ran beside the spine. He raised the cover two inches and drove a pin through the rail to hold it there. Light slipped between the leaves: a thin gold horizon, a green one, a line of blue so fierce it laid a second shadow beneath the stool. Then the light of the topmost leaf spread across the chamber, filling it with afternoon.
+Three or four lights spilled through the gap. They took their time falling. One went round another, drawing a thin white ring in the air, and for a moment I could see a dark speck moving along the ring. Then the lights went through the planks and disappeared.
 
-She expected writing.
+“Mind what you say while it’s open,” he said. “It hears you.”
 
-There was a street.
+Eighteen years ago he’d come out of his shop to find the river already over the road and Nell still on the bridge. He’d opened the Book where he stood. The page he showed me now held one line in his handwriting.
 
-It lay below the edge of the cover, farther down than the book was thick. A stone stair descended from the opening. Its nearest step was broad enough for Ysabet’s boot; the lower steps narrowed into the distance. Red roofs crowded one another above a steep cobbled slope. The light came from somewhere to the left: a late sun, although dawn had scarcely passed outside. A cart stood crooked across the street. Two men were arguing over which of them should move it.
+*Let the river stay where it is.*
 
-Ysabet bent forward.
+He’d meant to give her a chance to get off the bridge. By the time he finished writing, the water had reached her.
 
-The men stopped arguing and looked up.
+My father shut the Book and turned the key.
 
-Behind the roofs rose a white bell tower with three clock faces. The fourth face had been bricked over. Ysabet knew the absurdity of that tower. As a child she had walked around it with her father, trying to find the clock that people on the north side were supposed to use.
+It took eleven years to move the old village uphill. Moving the living took two summers. Moving the graveyard took nine more, partly because a man called Peverell insisted his first wife would want the high ground and his second wife would want whatever he had offered the first. The new river channel was finished in May. At a signal from us, the miller would open its gates and the flood could run through the old village and out into the marsh. With any luck, we’d have a river again by evening.
 
-“Harrowick,” she said.
+We had been ready since May. My father had found something wrong with the harness each time we came down.
 
-Orrel watched her face.
+I put it on. He tugged the buckle, then tugged it again.
 
-“The army report said it was abandoned.”
+“Suppose you get her by the wrist,” he said. “Suppose it slips.”
 
-“The army found an empty hill.”
+“Then I get her by the coat.”
 
-She put the order down. She had carried it all morning without once wanting both hands free.
+“And if the coat tears?”
 
-At the bottom of the slope, a yellow-coated woman came out of a doorway. She had close-cut black hair and something white tucked under one arm. As she hurried toward them, she kept looking over her shoulder and shouting. More people appeared at the windows.
+“Then I get her by the seat of her trousers.”
 
-“Orrel!”
+He laughed before he could help it. He held on to the buckle.
 
-The voice was small, but not faint. Ysabet heard the catch in it.
+From the platform he could see Nell’s left boot. That was all. When they built the winch, he’d asked to have the platform put six feet farther downstream, where he could see her face. The miller told him the rock there wouldn’t take the bolts. My father had spent an afternoon drilling the rock himself before he believed him.
 
-“What is that smell?”
+“We could wait for Tom to bring his boy,” he said. “Another pair of hands.”
 
-“The palace library is burning, Edris.”
+“Dad. Look at the buckle.”
 
-The woman stopped.
+He looked at it.
 
-“Again?”
+“You made that,” I said. “It’ll hold.”
 
-“Not here.”
+He let go.
 
-“That’s what I was told last time.”
+I climbed over the rail, and he took my weight on the winch. As he lowered me, the old stone bridge came level with my knees. Nell had her cheek turned toward me. A little air showed between her lips and the water. She had lost a front tooth the week before the dam burst. I’d forgotten that. I’d spent years trying to remember her voice and here was a hole in her smile that I knew as well as the gap under our kitchen door.
 
-Orrel did not answer immediately. In the silence, Ysabet heard a child asking somebody to lift him high enough to see.
+Her right hand was open. Up close I could see the red marks the seams of my trousers had left across her fingers.
 
-“Show her,” Edris said.
+I put my hand where hers would come through.
 
-“I was going to.”
+“Ready,” I called.
 
-“Then do it.”
+The miller rang his bell. Upstream, the new gates groaned open. My father had tied the winch brake down so he could use both hands to strike through the line. I heard the lock click open.
 
-Orrel moved to the other side of the stand. Ysabet shifted the stool and followed, keeping it between herself and the opening.
+Then I heard him draw a breath.
 
-A black crescent had been eaten out of the leaf. There were no houses in it. The city stopped in the middle of streets, at half a courtyard, along the straight, clean edge of a room whose wallpaper was still blue. Beyond those cuts was a blackness that the afternoon light did not enter.
+I knew what I could ask for. I could ask for the water to go around her. I could ask for my hand never to slip. I looked at her fingers in the water and thought about a hand that could never open.
 
-The margin around it was brittle and brown. Where it had not burned, the leaf was silver-grey, fine as the skin inside an eggshell. It trembled in the draft from the stair.
+“Dad,” I said. “Cross it out.”
 
-Ysabet had seen enough burned towns to know what was missing. There should have been rubble, tiles, the stubborn shapes of fireplaces. Here there was nowhere for those things to lie.
+The fish struck me in the mouth.
 
-“Who?” she asked.
+The river hit a heartbeat later. My harness jerked so hard the whole length of my back went hot. My hand closed on water. I saw Nell go by underneath me, her coat ballooning up around her ears.
 
-“The keeper before me. He thought the same as you.”
+I caught the hem. Two buttons flew off. She twisted inside the coat and caught my thumb, and I got my other arm around her before the river could pull her out of her sleeves.
 
-“And the people?”
+Above us, my father hauled on the winch. The rope took us high enough for my feet to clear the parapet. Below, the bridge went in three pieces. The middle one turned over so slowly I could see the date the masons had cut into its underside.
 
-Orrel’s hand rested beside the black edge, careful not to touch it.
+Nell coughed against my neck.
 
-“The ones who were left told me where their families had been.”
+“Where’s my brother?” she said.
 
-Edris had climbed the narrow stair from the distant street to the book’s open fore-edge. At the top she was only an arm’s length away, looking over a low parapet. The white thing under her arm was a folded shirt. She laid it down and flattened it with both palms, as if she had remembered she had been carrying it.
+“You’ve got him.”
 
-“My husband was at the south gate,” she said. “Ask him where the south gate is.”
+She raised her head. Her eyes went from my beard to my ears, which had always stuck out, and back to the beard.
 
-Ysabet looked at Orrel. He pointed into the crescent.
+“Oh,” she said, in a small and deeply offended voice. “You got tall.”
 
-She stepped back so sharply that her heel caught the stool.
+On the platform my father lifted her out of my arms and set her on the boards. He took his coat off for her. She reached under it and put her palm flat against his cheek, where there was a white patch in his whiskers that hadn’t been there the morning she went to the bridge. He stayed very still while she had a look at him.
 
-“The king is dead.”
+The Book lay open by his knee. Across his old sentence he’d drawn one ragged line. The ink was still wet.
 
-“Yes.”
+I shut the covers and turned the key.
 
-“Then what is holding them?”
+“Can we go home?” Nell asked.
 
-“They are. He bound them to the leaf. Their hearts keep it.”
+My father looked out at the old village. The water had reached the eaves of our house. You could just see the upstairs window where Nell used to set a saucer of milk for a cat we didn’t have.
 
-Ysabet looked at the distant people crowding the windows. The thought had nowhere decent to go. Every sign that they were alive was also proof that the prison was working.
+“We’ve got a different house,” he said. “You still get the room at the top of the stairs.”
 
-“Then take this leaf out,” she said. “Keep it whole. Could we destroy the rest?”
+“Have we got a cat?”
 
-Orrel looked at her.
+“We’ve got three. Your brother feeds them.”
 
-“The royal inventory names Harrowick,” she said. “One recorded use. Nothing earlier.”
+Nell leaned into him. “He used to say it was a stupid idea.”
 
-“It records what the king put in.”
+“It was,” I said. “Now we’ve got three.”
 
-He took a long steel ruler from the stand’s shallow drawer.
-
-“Keep back.”
-
-He slipped the ruler under the leaf and raised it into the shadow beneath the cover. Harrowick disappeared. Edris’s voice cut off in the middle of a question.
-
-Underneath was night.
-
-A city of circular white terraces descended toward a square crowded with people. Blue lamps stood along its walls. Two figures on a rooftop looked up; one began waving a pale board, and the other ran down a stair. More faces appeared. Far above them, at the crown of a sky dense with unfamiliar constellations, a blue star burned inside a halo of gold.
-
-Ysabet knew its shape. She had copied it at school above the first number of the calendar: the Year Star, whose disappearance marked the beginning of the count. There were thousands of years between that night and the oldest kingdom she could name.
-
-Its light fell across her hand.
-
-She turned her palm up, then over. The shadows changed. The cold blue lay in the creases of her knuckles.
-
-“That went out.”
-
-“Outside,” Orrel said.
-
-In the square below, people were pointing toward the opening. Someone had brought out a second board. The marks on it meant nothing to Ysabet. She held up her hand and the people on the rooftop raised theirs.
-
-A moment ago, while they were living beneath that lost light, she had called them the rest.
-
-“How many?”
-
-“I have never reached the last leaf.”
-
-Ysabet looked at the narrow stack beneath his ruler. At its edges lay more horizons, fine as threads. The stars in the cover were their light, escaping through the dark.
-
-On the front of the stone stand, beneath a disk of rays, ran a line of deeply cut characters. Orrel rested a finger beneath them.
-
-“Keeper of the hours that time would take. That is the old name.”
-
-“Book of Eternity.”
-
-He nodded.
-
-“The palace was built above this shrine. The king found the way down. He learned how to dedicate an hour to it.”
-
-“Dedicate.”
-
-“He made an offering of Harrowick.”
-
-The pale boards moved urgently below. Ysabet could not read them, but she could no longer look at the open book and see a weapon that had begun with the man they had killed.
-
-Orrel lowered the first leaf. The blue star vanished from the opening. Afternoon returned, and Edris was still on the stair, looking from one face to the other.
-
-“Are you finished?” she demanded.
-
-“Not yet,” Ysabet said.
-
-She turned from Edris to Orrel. “Twenty-three years?”
-
-“Since I came here. The city was taken five years before that.”
-
-She was thirty-nine. She remembered the tower from a spring journey when she was nine. The army had come two years later.
-
-“That woman can’t be more than thirty.”
-
-“She was twenty-seven when they took the city.”
-
-Edris heard him.
-
-“Don’t tell it as though I haven’t been here.”
-
-Orrel bowed his head.
-
-The three clocks all showed the same time. Nothing moved in the sky above them. It had been that late afternoon while Ysabet grew tall, learned to ride, buried her father, took her first command. Somewhere in the city was the child who had asked to be lifted. She did not ask how old he was.
-
-“You can open it,” she said. “There must be a way out.”
-
-“There is a way to exchange.”
-
-At the top of the stair, Edris had taken off her yellow coat. She laid it over the shirt. Without it, she looked narrower and older, though Ysabet could not have said why.
-
-“The held hour cannot give up a life without receiving one,” Orrel said. “That rule was here before him. He used it. Sometimes he demanded a relative. Sometimes somebody who displeased him. Touch a prisoner through the opening and the passage begins. Let them come all the way through, and you take their place.”
-
-Edris climbed onto the parapet.
-
-“Get down,” Orrel said.
-
-She did not look at him. She looked at Ysabet, put one foot outside the parapet, and pitched forward toward the opening.
-
-Ysabet had spent the morning pulling people out of broken masonry. Her hand was already moving when she remembered the warning.
-
-Edris’s outstretched hand came through the gap. Ysabet caught it.
-
-For one instant it was only a hand: warm, with hard skin at the base of the fingers. Then Edris gripped her wrist and pulled.
-
-Ysabet’s cuff went flat. Beneath it, her arm thinned into rows of black strokes. She could feel her fingers, but she could no longer see where one ended and the next began. The street rose toward her. Someone was shouting from below, a voice suddenly as large as her own.
-
-She braced a boot against the stand and pulled back. Edris clung to the iron clasp at the cradle’s lower lip with her free hand and hauled herself toward the gap. One of her elbows was outside the cover.
-
-Orrel hooked the steel ruler beneath the fingers gripping Ysabet’s wrist.
-
-“Let go!”
-
-Ysabet did not know which of them he meant. She opened her fingers.
-
-He levered Edris’s fingers up, forcing the flat steel between her palm and Ysabet’s wrist. The contact broke.
-
-The street fell away. Ysabet struck the floor with her shoulder. Her arm was heavy and solid again, and she clutched it against her chest while Orrel pulled the pin and brought the cover down.
-
-He locked both clasps before he helped her up.
-
-She could hear herself breathing. She could hear the library burning overhead. The voices had stopped.
-
-“Did you hurt her?”
-
-“She was back on the stair.”
-
-“That wasn’t what I asked.”
-
-“I don’t know.”
-
-Ysabet looked at the book. Her wrist ached where Edris had held it. She remembered the coat and the folded shirt, set out on the parapet. Edris had left them where somebody else could find them.
-
-Orrel stood with the ruler hanging at his side.
-
-“I should have kept it shut.”
-
-“Then I would have burned it.”
-
-Boots sounded on the stair. Sergeant Pellan came through the doorway carrying an iron fire pan, followed by two soldiers with a sack of kindling between them. The sergeant’s sandy moustache was grey with ash.
-
-He looked at Ysabet’s bare wrist, then at the old man. His gaze caught on the Book. He lowered the fire pan a little, though he had not yet been told to put it down.
-
-“Trouble?”
-
-“Put the pan down. We’re taking the book out intact.”
-
-Pellan put it down, but he did not let go of the handle.
-
-“That’s expressly forbidden.”
-
-“There are people in it.”
-
-He waited. She could see him making room for one more impossible thing. They had found a room upstairs in which every mirror was somebody else’s window.
-
-“Alive,” she said. “Harrowick. The people who disappeared. And others from before the first year.”
-
-Pellan looked again at the depths beneath the gold seals.
-
-“The king didn’t make it,” she said. “He put a city into something that was already keeping other lives.”
-
-“Can they come out?”
-
-“By taking somebody else’s place.”
-
-Pellan’s eyes returned to her wrist. The soldiers behind him shifted away from the stand.
-
-“Then we don’t carry it through our lines.”
-
-“Locked. Nobody touches it.”
-
-“The order says every royal weapon is to be destroyed on recovery. No exceptions by field command.”
-
-“I know what it says.”
-
-“You helped write it.”
-
-“We only knew what he’d used it for.”
-
-The two soldiers watched their boots. Orrel moved nearer the stand, as though his body would be useful between the fire pan and the book.
-
-Pellan let go of the handle. “I can put a guard on this door while you take it to the council. But I can’t help you take it away against a sealed order.”
-
-There was another crash overhead. Dust slid down the curve of the chamber ceiling, catching in the stone crowns beneath the palace brick. Waiting here while she rode across the city would leave the book under a burning building. Its cover had outlasted kingdoms; one flame had still taken a street, a gate, a man standing at his work. All those other thin horizons were under the same roof.
-
-Ysabet unbuckled her sword belt.
-
-Pellan looked up.
-
-“You can arrest an officer who refuses the order,” she said. “You can seize what she refused to destroy. Take us both before the council.”
-
-“As evidence.”
-
-“Yes. The people in the older leaf have messages we can’t read. I’ll ask the council for someone who can.”
-
-Pellan lifted the order from the stand and read it again.
-
-“They may say I helped you save it.”
-
-“They’d be right.”
-
-He folded the paper and put it inside his coat. “That isn’t a pardon for either of you.”
-
-“I’m asking you to carry it out of the fire.”
-
-She held the belt toward him. After a moment, he took it. The weight leaving her hands was worse than she had expected. She unfastened the red cord from her shoulder and laid that across the sword.
-
-Pellan passed them to a soldier.
-
-“You’ll come under guard. He comes too. I take the keys.”
-
-Orrel nodded.
-
-“Let us tell them first,” Ysabet said.
-
-The sergeant looked at the book for a long time. Then he moved the fire pan against the wall and told his men to stand back.
-
-Orrel unlocked the iron clasps, raised the cover to the same notch, and set the pin. This time Ysabet stayed well beyond an arm’s reach. Pellan stood beside her with one hand on his sword.
-
-Edris was sitting on the stair. Her yellow coat lay across her knees. People had gathered below her, looking up. Ysabet could not see whether her hands were hurt.
-
-“We’re taking the book out,” Ysabet said. “It will go to the council intact. I’ll tell them what I saw.”
-
-Edris lifted her head.
-
-“When do we get out?”
-
-“I don’t know.”
-
-“He’s been saying that for years.”
-
-“I heard him.”
-
-“And now you have the keys.”
-
-Ysabet looked at Pellan. “Pellan will take the keys. I’ll be with you. Under guard.”
-
-The woman’s gaze moved from her face to the plain shoulder of her coat where the officer’s cord had been. She stood and put on her coat. Down in the street, somebody began passing her words back to the people who could not hear.
-
-“What’s your name?” Edris asked.
-
-“Ysabet.”
-
-Edris said it twice. Ysabet waited while the name travelled down the stair.
-
-“Put out that lamp, Ysabet.”
-
-She knelt beside the stool and turned the wick down until the flame dwindled and went out. The little street remained bright with its own afternoon. Beneath its leaf, the Year Star’s blue light still threaded the edges of older hours.
-
-Orrel pulled the pin. Before the cover closed, Ysabet saw Edris pick up the folded shirt and take it down to someone waiting below.
-
-The old man locked the cradle and gave Pellan the keys. The soldiers took its iron handles and lifted the volume between them with the care they would have used for a wounded man. The Year Star shone through the old cover, blue across their hands.
-
-Ysabet held out her wrists into that light.
+She took my hand for the walk up the hill. She held it tight where the path was muddy, and when we reached the dry road she let go and ran ahead.

@@ -1,411 +1,165 @@
----
-title: "A Curse Before Breakfast"
-slug: "a-curse-before-breakfast"
-created: 2026-09-21
-created-at: 2026-09-21T22:11:15-04:00
-canon: false
----
+At nine on Tuesday night I got down on both knees in front of my sister and begged her to curse me.
 
-# A Curse Before Breakfast
+Nora tucked her feet under her chair. “Last time you got down there you tied my shoelaces together.”
 
-At eleven thirty I turned a page in my pirate novel and found the notice about the mathematics examination. I had been using it as a bookmark.
+“I need to be suddenly ill tomorrow.”
 
-The examination was tomorrow. It covered the entire term, lasted two hours, and accounted for a third of our final mark. I knew all this because I had written it on the notice myself, underneath the teacher's printed instructions, and boxed it twice.
+She lowered her tissue. Her nose was pink and shiny. “How suddenly?”
 
-I opened my mathematics book. There were triangles in it that I remembered liking. There were other things I had apparently done in my own handwriting. For perhaps three minutes I tried to work out how much I could revise before morning. Then I went to wake my sister.
+“Before Dad knocks on my door. I have the algebra final and I forgot to study.”
 
-Coris answered her bedroom door with the blanket still round her. Her hair was caught under one armpit.
+“How do you forget an algebra final?”
 
-"I need a favour," I whispered.
+“I remembered it as a thing that was going to happen to me eventually.”
 
-"Tomorrow."
+Nora folded her tissue into a small white boat. It sailed off the table and sank neatly into the wastebasket. “Well,” she said, “I happen to have a fever going spare.”
 
-"It has to be before tomorrow. Could you curse me?"
+She put her wrist against my forehead. She was hot enough that I drew back.
 
-She stopped shutting the door.
+“You can give me yours?”
 
-"With an illness," I said. "A sudden one. I've got the whole-term test and I forgot to study. If I stay home tomorrow, I'll have a whole extra day."
+“I can lend you the whole cold. Fever, aches, the bit where a sneeze gets all the way up your nose and changes its mind.” She picked up another tissue. “If you want to give it back, say my full name and tell me to take it. You can do that from anywhere. Otherwise it wears off whoever has it when it would have worn off me.”
 
-She looked at the book under my arm.
+I’d pictured a red thermometer and an agreeable day in bed with my calculator. “Will I be able to study?”
 
-"That's pirates."
+“I was able to read the back of a cereal box this morning. I did cry when I got to the maze.”
 
-I had brought the wrong book. "Yes. That's partly how it happened."
+I started to get up. Then I saw the envelope under her elbow. The city seal showed through a wet ring from her mug.
 
-She took it from me, checked my place, and held it out again. "You were nearly finished."
+“Is that tomorrow too?”
 
-"I know."
+Nora slid it out and smoothed it flat. She’d been trying to get a municipal witch’s license for three years. With a license she could bid on work keeping water out of subway tunnels and pigeons out of ventilation shafts. At present she sold charms to people who were quite sure they’d already paid her.
 
-"Poor you. Night."
+“Practical starts at eight,” she said. “I was going to call in the morning and see if they’d defer me again.”
 
-I put my foot against the door before she could close it. She was twenty-one and a witch, but there were still things she had to do with a door like everybody else.
+“Again?”
 
-"Please, Coris. Nothing serious. Just enough to get me off school. Something where I can eat."
+“Remember when you broke your wrist?”
 
-"You could pretend."
+I remembered Nora at urgent care drawing a penguin on each of my fingers because I wouldn’t stop looking at the swelling. I remembered her phone ringing in her coat until she turned it off.
 
-"Mum always catches me. This way, when she rings, you can tell her I'm ill. You can tell the school too. There wouldn't have to be any pretending."
+“You said you took the day off.”
 
-"Except about how you got it."
+“I did.” She put the letter back under her mug. “You can still go to school, Cal. I can take this thing in the spring.”
 
-"They don't ask that."
+“What time would you be done?”
 
-She leaned her forehead on the doorframe. I could see the warm hollow she had left in her bed. Her room smelled of the dried orange peel she kept in little cloth bags among her clothes. I had always thought that was witchcraft until I tried it with my socks and she told me to wash them.
+“Noon, if I pass the first two stations.”
 
-"I'll swap you," she said. "My ghost-show seat for yours."
+I thought of all the algebra I could learn in an afternoon, starting at noon. I thought of Nora calling the city again from this same chair.
 
-"No."
+“Give me the cold,” I said.
 
-She lifted her head.
+“Go get a blanket first.”
 
-"I've got the front row," I explained, as if she didn't know. "That's where the head comes down."
+“I’m fine.”
 
-The travelling ghost show was here on Saturday. In the last act, according to the poster, the beheaded duke floated his head along the front row and asked somebody to hold it. I had queued before breakfast for my ticket. Coris had stayed in bed and bought hers that afternoon. From her seat she would mostly see the back of a pillar.
+“That’s what I said yesterday. I was in the bath at the time. Go get a blanket.”
 
-"Then move your foot."
+I got two.
 
-"You weren't even going until you saw my ticket."
+She wrote our names on either side of a teaspoon with her finger. Hers glowed orange. Mine was dark until she turned the spoon over.
 
-She pushed the door against my toes. I withdrew them and spoke through the narrowing gap.
+There was a second when I could feel every hair on my legs. Then my teeth started knocking together.
 
-"I'll do your washing."
+Across the table, Nora breathed in through her nose. She did it again, eyes closed.
 
-"You shrink things."
+“Oh,” she said. “I’d forgotten you could do both sides at once.”
 
-"I'll stop borrowing your headphones."
+By seven Dad had called the school, left me a thermos, and gone to work. By eight I’d opened my algebra book. By nine I’d put the thermos on top of it because the book was cold and I could feel the cold coming through the duvet.
 
-The door opened again, a little. "You've got my headphones?"
+My teacher emailed to say I could take the final Friday. I tried the first problem on the review sheet. It featured a man who drove ninety kilometers toward his brother, who drove seventy kilometers toward him. I wrote *call your brother* and fell asleep.
 
-It cost me the headphones just to continue negotiating. I brought them from my room and held them out with both hands. She inspected the cord, wound it round her fingers, and waited while I said please again. This time I left the arrangements to her. I was fifteen; I could still make my voice do something embarrassing if I needed to.
+At eleven fifty-eight I put my phone beside my pillow and waited for Nora to text. At twelve eleven she called.
 
-"I can't learn it all tonight," I said. "I did understand it in class. I just need to go over it. Please. I'll leave you alone after this."
+“I passed the first two,” she said. I could hear voices and a shopping cart sort of rattle behind her. “The last station’s running late. A woman turned the pump into a horse.”
 
-Coris rubbed one eye with the heel of her hand.
+“Was she supposed to?”
 
-"I can give you a day ague. Fever, sneezing, green spots. It isn't catching. It'll end at sunset."
+“I hope so, for her sake.”
 
-"Could you leave out the fever?"
+I tried to laugh and wound up coughing into the duvet. Nora went quiet.
 
-"Not with the one I know."
+“Give it back,” she said. “I’m outside. I can get the bus.”
 
-"Could you do it for an hour? Just while you telephone?"
+I had been waiting all morning to tell her to take it back. I’d practiced once with her middle name left out, just to see if anything happened. I knew exactly where the bus stop was. She could be home in twenty minutes. She’d get under the duvet and I’d go downstairs and make her tea and be a very good brother in all the ways I already knew how to be.
 
-"Sunset, Philip. Once I've put it on you, I can't change the symptoms or shorten it. I could draw it back into myself, but then I'd be the one with the ague. On my day off. So don't count on that."
+“What’s your last station?” I asked.
 
-I considered green spots. They sounded convincing. I had been sick before, and the parts I chiefly remembered were toast in bed and being allowed to read.
+“Keeping a cellar dry. They give you an inflow pipe and a sump pump. You mark where the water’s going to rise to and set a ward at that height.”
 
-"Sunset's fine."
+“Do they give you numbers?”
 
-"You will actually feel ill."
+“Yes, Cal. Even the horse lady got numbers.”
 
-"Yes. I understand."
+I dug the review sheet out from under my leg. On the back was a swimming pool problem I’d skipped because it had a diagram.
 
-"Go to bed, then. I'll do it after Mum leaves. And if you wake me again before that, I'm having the ticket."
+“My sheet has a pool with a leak,” I said. “I don’t know what to do with the leak.”
 
-I went away before she could improve the terms.
+“Read it to me.”
 
-* * *
+So I did. The pool had three hundred liters in it. The hose added twelve liters a minute and the leak let seven out.
 
-At seven the next morning Coris sat on the edge of my bed and asked whether I still wanted it. Downstairs, Mum had left a note about leftovers and remembering to lock the back door. Her early shift had saved us an audience.
+“How much is in it after one minute?” she asked.
 
-I had put my exercise books on the desk in the order I intended to conquer them. There was a clean stack of paper beside them, two pencils, and a biscuit on a saucer. The biscuit was for after algebra.
+“Three hundred and five.”
 
-"Do it," I said.
+“Two minutes?”
 
-Coris put her warm palm against my forehead. With her other hand she held my wrist. She took a breath, paused with her lips parted, and let it out through her teeth. Something cool seemed to gather under her palm. It went through my scalp and down behind my eyes.
+“Three hundred and ten.” I sat up a little. “Oh. I can just do this.”
 
-"That's a horrible feeling."
+“You could. How many minutes are they asking for?”
 
-"Hold still."
+“Two hundred.”
 
-She breathed out again, this time with a low humming sound that made my teeth ache. When she lifted her hand, a green spot had appeared on the bridge of my nose. I could just see its edge if I went cross-eyed.
+“Up to you.”
 
-"Mirror."
+I could hear her smile. In the background, somebody called a name that wasn’t hers.
 
-She passed me the little mirror from my desk. Five more spots were coming up, round and unmistakable, as if someone had pressed peas under the skin. I turned my head to admire the ones on my cheek. Then I sneezed into the mirror.
+“Go back inside,” I said. “Call me when you’ve done the cellar.”
 
-Coris took it away.
+“You sound awful.”
 
-The next sneeze folded me almost in half. I pulled the duvet up. A moment earlier the room had been warm enough; now cold kept finding bits of me I hadn't tucked in properly. My knees hurt. I touched my forehead and found it hot, which was unfair when the rest of me was freezing.
+“I feel awful. I’d like there to be a point.”
 
-"School," I reminded her.
+She stayed on the line for a second. Then I heard the rattle again, and the change in the sound of her footsteps when she went indoors.
 
-"I'm going."
+I got four problems done that afternoon, two of them right. I also discovered that the thermos lid worked as a cup if you unscrewed the little stopper first. There was soup down the front of both blankets by the time I found this out.
 
-"Could you bring the thick blanket?"
+Nora got home at three. She came into my room in her good boots, which were wet almost to the tops. There was a little pewter badge pinned crookedly to her coat.
 
-She fetched it before taking the telephone into the hall. Through my open door I heard her give my name, say she was my sister, and describe my symptoms with none of the pleasure I had put into imagining them.
+“How high was the water supposed to get?” I asked.
 
-"Yes, a day ague. No, it isn't contagious. Yes, I'm staying with him."
+“Ankle.”
 
-There was a pause. I clutched the blanket under my chin. The school might say I could do the test at home. They might send somebody round with it.
+I looked at her boots.
 
-"Tomorrow morning," Coris repeated. "At the usual time? I'll tell him. Thank you."
+“I set my ward perfectly,” she said. “Then I stepped over it to shake the examiner’s hand.”
 
-She came back, picked up my biscuit, and took a bite.
+She sat on the edge of my bed and took the thermos from me. She poured what was left into the cup and held it while I drank.
 
-"That's my reward."
+Then she said, “Cal, I want my cold back.”
 
-She put the rest back on the saucer.
+“You just got rid of it.”
 
-"You can do the examination tomorrow. Different paper, same topics. Your teacher said to rest today."
+“And I have nowhere to be tomorrow. Give it here.”
 
-"Put the algebra book here."
+I said her full name, including Mildred, which I had been expressly forbidden to do since I was six. “Take it back.” Her face went slack. I felt the weight lift out of my arms so quickly that I nearly knocked the soup out of her hand.
 
-She put it on the bed, along with what was left of my reward.
+Nora sneezed four times. On the fourth, the pewter badge flashed and every drop of soup rose out of the blankets and hung in the air.
 
-For the first ten minutes everything went reasonably well. I recognized the first example. I understood why the brackets were there. Then I sneezed just as I was writing an equals sign, which became a long accusing scratch across the page. I started again. By the fourth attempt I no longer knew what I was trying to make equal to what.
+We both looked at it.
 
-Coris appeared with tea and toast. She was dressed now, in her loose striped trousers, with her hair twisted up round a pencil.
+“Water out of subway tunnels,” she said thickly. “Soup out of bedding. Same principle.”
 
-"How's it going?"
+She got most of it into the cup.
 
-"Can I have another pillow?"
+On Friday the last question on the final was about two trains. I drew them, figured out how long it would take them to meet, and went back to check that I’d answered in minutes. When I got home, Nora was at the kitchen table in her dressing gown, making a list of city jobs she could apply for.
 
-She wedged one behind me. I slid down it. She pulled me up by the shoulders, and for a second I wanted to lean against her and stay there. Instead I pointed out that she had trapped my sleeve.
+I set two mugs of tea beside her and opened my planner to Monday.
 
-"Sit forward a bit."
+“I have a history quiz next week,” I said. “Will you help me study?”
 
-I sat forward. She freed it, put the toast within reach, and opened my pirate novel. She had read it twice already.
+She looked down at my feet.
 
-"You can't read that here."
-
-"Why?"
-
-"I'm trying to concentrate."
-
-"I'll read quietly."
-
-She settled in the chair. She really did read quietly, which meant I could hear the little snort she made when she reached something funny.
-
-"What?" I said.
-
-"Nothing."
-
-"Which page?"
-
-She showed me. I hadn't got that far.
-
-I returned to the algebra. The toast smelled good until I bit it. Then it seemed to consist entirely of corners. I chewed one mouthful for so long that Coris looked up and asked if I was going to finish it. I said yes and made her go downstairs.
-
-Without her there, the room was boring as well as unpleasant. I read the same example three times. I couldn't remember the first line by the time I got to the last. At nine fifteen I had used six tissues and completed half a question, incorrectly.
-
-I called her back.
-
-"It's too much," I said.
-
-She felt my forehead. "That's about right for it."
-
-"Too much illness. Not enough studying. Can you stop the sneezing?"
-
-"I told you. I can't alter it now."
-
-"There must be something you can do."
-
-"I can get you more tissues."
-
-"I mean with magic."
-
-She stood with the empty tissue box in her hand until I remembered what she had said outside her room.
-
-"You could take it."
-
-"I could."
-
-"It's not that bad," I said.
-
-Her eyes went to the six tissues on the duvet, then back to me. I sneezed again. She handed me a corner of the sheet.
-
-After she brought the new box, I tried to work. I really did. I moved to the desk, thinking bed was the problem, then moved back because I was cold. I took off the thick blanket because I was hot. Coris found me trying to drag it off the floor without putting my feet out.
-
-"Help."
-
-She picked it up and spread it over me.
-
-"I haven't done anything," I said.
-
-She moved the book out from under the blanket. "I can see."
-
-I shut my eyes. The test would be starting now. Everybody else would be turning over the first page. My clean stack of paper still had square edges, apart from the top sheet where I had dribbled tea.
-
-"I can't do this all day."
-
-Coris stopped folding the corner under my feet.
-
-"Well, neither can I."
-
-For a while she stayed on the bed without offering anything else. I lay there holding the edge of her trouser leg, which I hoped she would take for an accident. Her knee was conveniently warm.
-
-"You could have the ticket," I said.
-
-She looked down at me.
-
-"We swap. You take the ague and I'll take your seat behind the pillar."
-
-"Beside the pillar."
-
-"Fine. Beside it."
-
-She put her fingers against one of the green spots. She didn't look as pleased as I'd expected.
-
-"There's most of the day left."
-
-"I'll bring you things. Like you brought me. And you can have the sofa."
-
-"The quilt from your bed."
-
-I nodded. It was the good quilt, with the soft lining.
-
-"And you don't get to moan when I ask for things."
-
-I hesitated. "Some things. I do have to study."
-
-She thought about this, stroking a crease in the blanket with her thumbnail.
-
-"Drinks. Food. Pillows. Ordinary sick things."
-
-"Yes."
-
-"Fetch the tickets first."
-
-* * *
-
-We sat facing each other on the sofa with the tickets on the little table. Coris had examined my front-row one for damage, although I had scarcely dared touch it since I bought it. The printed duke was holding his head out of the corner of the picture. Even the tiny version looked worth holding.
-
-She took my wrists.
-
-"I'm drawing back what's left," she said. "It still ends this evening. This isn't another whole day."
-
-"Are you going to be able to stop halfway if you hate it?"
-
-"No. Don't wriggle."
-
-This time she breathed in. Her hands tightened on my wrists. The coolness behind my eyes came forward so suddenly that I blinked, and a green stain spread across the back of her hand. It divided into round spots. My nose cleared. I could breathe through both sides at once.
-
-Coris let go and sneezed all over her lap.
-
-"Oh," she said. "Oh, I don't like that."
-
-She sank sideways against the arm of the sofa. The blotch on my nose had gone. Hers appeared while I watched, followed by three on her cheek. For the first time that morning, I felt hungry.
-
-"Quilt," she said.
-
-I ran upstairs for it. When I returned, she was curled up with her feet tucked under her and my ticket in her fist.
-
-"You don't have to hold it."
-
-She slipped it inside the pillowcase. I tucked the quilt round her and offered to make tea.
-
-"And toast. With butter right to the edges."
-
-I made four slices, two for her and two for me. She ate one corner and left the rest. I asked whether she wanted it cut smaller. She shook her head, then changed her mind, so I cut it into fingers and put the plate back by her elbow.
-
-I set my books out on the table. The page hadn't become easier, exactly, but the first line remained in my head while I read the second. I did a question. The answer agreed with the one in the back. I put a small tick beside it and went on before anything could happen.
-
-"Philip."
-
-I closed my eyes.
-
-"What?"
-
-"My feet are cold."
-
-I fetched her socks.
-
-"The thick ones."
-
-I fetched the thick ones. When I returned she was attempting to blow her nose without taking her arms out of the quilt. I held the box for her until she managed it.
-
-Three questions later she wanted the curtains half closed. Then the book. Then the tea she had left on a side table six inches beyond her fingers. I moved the table closer. She watched this with the air of somebody who had been waiting for me to show a little intelligence.
-
-At lunchtime I heated the leftovers. Coris said the smell was horrible. I took her portion back to the kitchen, ate mine standing up, and brought her a plain biscuit instead.
-
-"On a plate."
-
-"It's one biscuit."
-
-"There'll be crumbs in your quilt."
-
-I got a plate.
-
-She asked me to put the telephone within reach, in case Mum called, and to take the other end of the sofa so she wouldn't have to keep shouting. I brought my geometry there. For nearly half an hour she let me work. Once she reached over and ran a hot finger along the seam of my sleeve, a little way up and down. I left my arm where it was.
-
-Then she began turning from side to side. Her pillow thumped against my elbow.
-
-"What's wrong now?"
-
-"I'm uncomfortable."
-
-"You're taking up most of the sofa."
-
-"I know. I can't get comfortable on it."
-
-She sat up, cross and flushed, and tried to move the quilt out from under herself. I was about to say she was making a performance of it when she sneezed three times without quite getting a breath between. Tears spilled from her eyes. She looked at me, startled and miserable, with a tissue stuck to her lip.
-
-I moved my books and helped her sit forward. I shook the quilt out, put her pillow at the other end, and let her lie with her feet against my thigh.
-
-"Better?"
-
-"Don't move yet."
-
-I stayed. After a while I pulled the geometry back onto my knee.
-
-The afternoon went in pieces: a page of examples, a drink; another page, a search for the softer tissues; one long problem about a cone while Coris complained that the people in my pirate novel should put on dry clothes. I had attended the lessons. Under the panic and the sneezing, some of the work was still there. The pieces began fitting together, although one sort of equation kept coming out wrong and I had to go back two chapters to find out why.
-
-Coris fell asleep with the book open on her stomach. I slid a finger between the pages as I lifted it, then caught myself beginning to read. I closed it, keeping her place with the examination notice.
-
-By five I had filled nine sheets. There were things I hoped wouldn't be on the test. There were also things I hoped would, which was new.
-
-Mum rang to say she was going to be late. Coris, awake again, told her I was improving and asked if we could have money for a takeaway. She didn't mention whose forehead was hot now. When she put down the telephone, she gave me a weak thumbs-up from under the quilt.
-
-Near sunset I sat on the floor with the last of the revision questions. Coris had begun watching the window. The room darkened gradually, then a spot on her wrist shrank to a pinprick and disappeared. She threw the quilt off.
-
-"Finally."
-
-She sat up slowly, testing it, and rubbed her bare cheek. Then she stood and stretched with an enormous, ordinary yawn.
-
-"I want chips."
-
-"Your toast's still there."
-
-She looked at the cold plate and began hunting inside the pillowcase for the ticket.
-
-* * *
-
-Next morning I came down dressed for school, with two sharpened pencils and a reasonable chance of knowing what to do with them. Coris sat at the kitchen table in her dressing gown. There were green spots on her cheeks.
-
-I stopped in the doorway.
-
-She coughed a little and pointed at the bread. "Toast?"
-
-"Your spots went last night. I watched them go."
-
-"I may be having complications."
-
-One of her spots was an oval. Another had a scratchy tail. On the table, beside her cup, lay the green pencil she used for drawing on her eyelids.
-
-I picked it up.
-
-"That was here already," she said.
-
-"You missed a bit." I held the pencil out to her. "Under your nose."
-
-She reached for it. When she saw my face, she pulled her hand back. I put it down and lifted my schoolbag onto my shoulder.
-
-"I was very ill yesterday," she said.
-
-"So was I."
-
-"I took yours."
-
-"And my seat."
-
-She looked at the bread again. "One slice. I'm already sitting down."
-
-I took a slice from the bag and put it in her hand.
-
-"You haven't toasted it." She took a bite anyway.
-
-"You haven't sneezed."
-
-She tried, immediately and unconvincingly, with her mouth full of bread. I was still laughing when she threw the crust.
+“You can stay standing up,” she said. “Let me see what you’ve got.”

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Ellie asks “Did she ever beat you?” and he answers “Forty-two times.” But he already counts “Forty-two this week,” and his mother also beat him at least twice in childhood: “The second time she beat me at cribbage, I was still nine.”\"\n    ]\n  },\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2245a-9748-7ae1-8866-ff8b828142af",
+  "duration_ms": 7541,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3a6cac049d468801b6f7768ca50eeca7c2339280d339479c0ddca719bf8ee967",
+  "started_utc": "2026-11-28T22:50:45+00:00",
+  "finished_utc": "2026-11-28T22:50:53+00:00"
+}

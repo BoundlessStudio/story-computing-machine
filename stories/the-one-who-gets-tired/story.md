@@ -1,341 +1,141 @@
----
-title: "The One Who Gets Tired"
-slug: "the-one-who-gets-tired"
-created: 2026-09-07
-created-at: 2026-09-07T19:00:59-04:00
-canon: false
----
+The morning I left for nursing school, my father asked how much crying looked normal at a bus station.
 
-# The One Who Gets Tired
+“As much as you feel like,” I said.
 
-When I got home from the bakery, Braulio was on the stairs practicing being out of breath. He leaned on his knees and hauled air through his mouth. Behind him, the youngest was copying him, though with the addition of a small, unnecessary scream.
+He thought about that. “How many people can a bus station hold?”
 
-“What happened?” I asked.
+“Two tears, Papá. Start there.”
 
-He straightened. “Does it look real?”
+He went into the bathroom to practice. My stepmother had already packed me a lunch, which I’d unpacked when I found six raw trout lying side by side in my good pillowcase.
 
-“It did until she started.”
+“They’ll keep,” she said.
 
-“She's not coming running with us.” He waved our sister back upstairs. “The boys keep saying I'm letting them win.”
+“I know they’ll keep. They’re still breathing.”
 
-“Are you?”
+I was the oldest of nine and the only one with a human mother. This made me the family authority on packed lunches, crying in public, and which noises a person was supposed to make when they stood up from a low chair. My father had been a mountain in the Andes before there were roads over the pass. My stepmother remembered when the river ran on the other side of the valley. They’d been pretending to be people for twenty-three years. They’d gotten quite good at keeping houseplants alive, although for a while Papá had understood this to mean keeping the same basil plant alive through six changes of address and a direct lightning strike.
 
-“I waited halfway up the hill yesterday.”
+My youngest brother, Nico, was seven. He’d been a god of doors since he was four. We found out when he told the bathroom door to stay shut until it was his turn again. Dad spent most of a Sunday in there before Nico remembered where he’d left him.
 
-I set down the bag of unsold rolls. I'd been on my feet since four, and a piece of sock had folded itself beneath my heel. Braulio, sixteen and incapable of exhaustion, looked particularly offensive against the stair rail. He had grown taller than me over the summer without, so far as I could tell, experiencing any inconvenience.
+At breakfast Nico asked who was going to walk him to school.
 
-“Agree on a longer route for you before you start,” I said. “Then run it properly. Or play cards.”
+“Papá.”
 
-“I like running.”
+“Who’s going to tell him when to stop waving?”
 
-“Longer route, then.”
+“You can tell him.”
 
-He considered this while taking three rolls. Our smallest sister reached into the bread bag with both hands.
+“He does it when I’m facing the other way.”
 
-“Leave some for me,” I said, but Braulio was already calling up the stairs to tell the twins they were wrong: he didn't have to stop running with his friends.
+I buttered a second piece of toast and put it on his plate. He ate the crust first, a habit he’d picked up from watching me leave mine. He’d assumed that if I was saving them, they must be the best part.
 
-I liked that part. They argued for hours, then asked me, and a word from me settled it. Sometimes I continued explaining after the useful bit was over, just to keep their attention a little longer.
+My suitcase was by the apartment door. Downstairs, Nora had the bakery open and I could smell the first batch of rolls. I told everybody I had time to go down for some before the taxi came.
 
-In the kitchen my mother was fastening a bracelet with one hand and pinning the seven-year-old's sleeve to the table with the other. He had got his cuff in the jam. Celso took my workbag, kissed the flour above my ear, and nudged a chair out for me with his foot.
+Nico set his toast down.
 
-“Eat before they find the cheese.”
+“Nobody leaves this house until I’m ready,” he said.
 
-To our neighbors they were Nélida and Celso: seven children, too much laundry, a loose tile above the entrance that my stepfather said he would fix. Under their older names, Mamaquilla and Inti, there were still people who worshipped them, and they still held authority over moon and sun. Mother could lay moonlight across her palms. Celso could make the courtyard burn white with his presence. They had to take care when they quarreled in it.
+Every latch in the building dropped at once. Six apartments, the bakery, the laundry in the yard. It sounded like somebody had spilled a drawer full of cutlery down the stairs.
 
-Their six children had inherited enough power to make pretending to be ordinary difficult. I had my mother's eyes in moonlight, and my human father's need for eight hours of sleep. A mere demigod, Braulio had called me once during an argument about who should fetch something from the roof. Celso made him fetch it himself.
+Papá came out of the bathroom with wet cheeks. “What did you say?”
 
-A row of small toothmarks ran down one edge of the cheese. I cut that bit off and took the rest.
+Nico repeated it for him, helpfully.
 
-Zulema appeared carrying a pillow.
+I turned the handle. It moved fine. I pulled until the bottoms of my slippers slid on the tile. The door stayed where it was.
 
-“Can we do sleeping now?”
+“Say you’re ready,” I told him.
 
-“After I eat.”
+“I’m ready,” Nico said.
 
-“I'll get the blanket.”
+I pulled again.
 
-She was nine. She had been invited to spend the night at a school friend's house, and the permission slip from Mother had scarcely interested her. What she needed was a convincing performance after the lights went out. My siblings slept occasionally, like people taking up a hobby. Zulema couldn't remember the last time she had done it.
+“I’m ready,” he said, louder. Then his face folded. “I’m trying to be.”
 
-I took my bread to the sofa. She arranged the pillow, pulled off my shoes, and tucked the blanket around my feet with a briskness she had learned from watching Mother. For half a minute I was grateful without reservation.
+Our upstairs neighbor started pounding on her door. From the courtyard came the sound of somebody trying a window, then another window. My stepmother opened the kitchen tap. The water hit the basin hard enough to bounce over the rim.
 
-“Your eyes,” she said. “Do they stay pointed forward?”
+“I can get out this way,” she said. “I can fetch someone.”
 
-“I don't know. I'm asleep.”
+“Who do you fetch for this?” asked Papá.
 
-“Can I look?”
+From downstairs, Nora screamed.
 
-“No. Lie down.”
+We all stopped talking. A moment later the bakery’s smoke alarm went off.
 
-She lay on the other cushion and squeezed her eyes shut. All her front teeth showed.
+“Kitchen fire,” Nora yelled. “The oil caught. I can’t get to the back.”
 
-“Less face,” I said. “You're resting. Nothing hurts.”
+My stepmother shoved both sleeves above her elbows and reached into the tap. Her fingers thinned into the stream. Downstairs a pipe hammered, then another, and I heard Nora shout in surprise. The pounding at the other apartments got louder.
 
-Her forehead smoothed. A stripe of pale light beneath her lashes faded when I touched her wrist. She already knew how to hide it; she forgot whenever she concentrated on something else.
+“I can keep it in the bakery for a little while,” my stepmother said. She had gone very still. Water was running out of both her eyes. “Tell them to get down on the floor, Inés.”
 
-“That's good. Now stay there.”
+I did. I sent one sister to call the fire brigade and the others to the bedroom to call out the windows, which would open two fingers’ width before they jammed. My brothers took turns yelling down the stairwell through the gap under our door. Nora answered each time, until she said she needed to save her breath.
 
-For a while there was only the kitchen tap and Celso asking who had put a wet spoon in the sugar. Zulema's feet pushed against mine under the blanket. I chewed the last of my bread and let my head sink.
+Papá put one hand on the wall. The plaster puckered around his knuckles.
 
-“Leonor?”
+“I could open a way through this,” he said.
 
-“Mm.”
+“How much of a way?”
 
-“Is that the noise I make when somebody talks to me?”
+He took his hand down. Where his fingers had been, the wall bulged like the start of a landslide.
 
-I opened one eye. She opened one too.
+Nico was under the kitchen table, pressing his forehead to his knees. I got down beside him. From there I could see my stepmother’s bare heels slipping on the wet floor as the water pulled at her.
 
-“You can just not answer.”
+“I’ll stay,” I told him. “I’ll miss the bus. I’ll stay right here.”
 
-She settled back. I watched her trying not to smile, and we both began laughing. When I tried to settle her again she made my sleepy noise back at me, and I had to hide my face in the pillow.
+He looked up. “Forever?”
 
-I might have had twenty minutes if the twins hadn't come through looking for hair clips. One wanted the other to braid her hair; the other wanted to finish watching a trailer on my phone. The trailer belonged to the film Papa and I were going to see that afternoon, an old adventure they were showing again. We had watched it on his small television so often that I knew when the courier would lose his hat between the carriages. I wanted the train to be huge for once. Papa wanted to hear it.
+I’d spent the whole spring doing this. Yes, there would be somebody to cut his apple the way he liked. Yes, I’d come back for his birthday, and for school concerts, and if he asked for me when he was sick. I’d even told him my room would still be mine, though two of my sisters had already measured it for bunk beds. Every time he’d found another thing to be afraid of, I’d promised to be there for that, too.
 
-The twin with my phone let out a noise at the jump from the moving train. Braulio came back downstairs. The seven-year-old fitted himself between the sofa and my knees.
+“No,” I said.
 
-“You can come,” I said.
+He started crying. Upstairs, someone yelled for a towel to put under the door. Papá got the whole stack from the hall cupboard and stood there holding it. “Use your shirt,” he called up. Then he knelt beside my brothers and pressed a towel into the gap under our own door.
 
-All four faces turned toward me. Zulema sat up.
+“What if I do something awful while you’re gone?” Nico asked.
 
-“Really?”
+“You did something awful while I was here.”
 
-“If your parents take you.”
+He gave a little hiccup that might have been a laugh on any other morning.
 
-“That's us, apparently,” Celso told Mother from the kitchen.
+“Come out,” I said. “I need help with my suitcase.”
 
-She looked at the clock. “If everyone has lunch and gets dressed without a fight.”
+“It’s got wheels.”
 
-There was immediately a fight about whether the youngest could wear her new boots. I said she could sit next to me if she put on the comfortable ones, and for this promise she pressed a wet kiss against my nose. I let her watch the jump twice more. By the time I remembered to put my own shoes on, I'd missed the chance to lie down again.
+“It’s also got that stupid handle that only goes down if somebody pushes both buttons.”
 
-Papa and Mother had divorced when I was five. Celso had been in my life since I was six, carrying me uphill, coming to school meetings, once sitting patiently through a very long explanation of why he was not invited to my wedding when I grew up. I loved him. I still liked going places with Papa, where nobody needed telling whose daughter I was.
+He knew the handle. He’d spent a whole afternoon riding the suitcase around the kitchen while I tried to pack it. He came out and pushed the buttons. The handle slid home.
 
-I could have sent Papa a message about the children. Instead I went upstairs to find the youngest's other comfortable shoe.
+“What else?” he asked.
 
-Outside, Cusco had warmed in the sun while the shaded side of the street stayed cold. Celso carried the youngest down the steps to the bus stop. She kept asking to be put down, then protesting when her feet touched the pavement. I went ahead with the twins, who wanted a photograph together until one decided the other was standing in her light.
+“My coat.”
 
-On the bus Braulio offered me a seat. I was already waving Zulema into it before he finished asking. She grinned her thanks, and I spent the journey holding the overhead rail and being jostled into a man's shopping bag.
+He went to get it from the hook. He was too short and had to drag a chair over. I put the coat on. Then he stood at the door with both hands gripping the handle of my suitcase.
 
-Papa was waiting outside the cinema with two bottles of water. His shirt was freshly ironed, his hair still wet at the temples. He saw me and raised a bottle; then the youngest ran around my legs and took it out of his hand.
-
-“Hello, Eusebio,” she said, offering him the cap to unscrew.
-
-“Hello.” He opened it for her. “Everybody came.”
-
-“They saw the trailer.”
-
-“Ah.”
-
-Celso shook his hand, Mother kissed his cheek, and for a moment we blocked both doors. I moved us toward the queue. Papa stayed beside me until Braulio took my elbow and pulled me back to look at something on his phone.
-
-“I asked someone to come too,” he said quietly.
-
-The message had gone out an hour earlier: *We're going to the film this afternoon. Want to come?* Under it was the reply: *Maybe. I'll ask.*
-
-“Someone from running?”
-
-He nodded.
-
-“Have you heard anything else?”
-
-“That's why I'm showing you.”
-
-“You could send the time.”
-
-“I sent the time.” He scrolled down. He had also sent the name of the cinema, a picture of the poster, and a second question mark.
-
-“Then leave it for now.”
-
-“What if he comes and can't find us?”
-
-“We're right by the doors.”
-
-He looked at them. I hadn't made him happier, but he stayed in the queue.
-
-There were ten seats together in the matinee. While Mother bought the tickets, I took the youngest to see the cardboard train in the lobby. She stood with her face in the hole meant for the driver, ordered us all aboard, and demanded a photograph of every passenger. Papa took the pictures. In his, Braulio had one foot off the ground and his coat held out behind him, fleeing an imaginary pursuer. I doubled over laughing while he complained that Papa had caught him before he was ready. We made him do it again.
-
-At the snack counter, Celso bought four tubs of popcorn and tried to put everything else on the same tray. Chocolate softened where he held it against his chest. He noticed my stare and passed the bars over before he could melt them completely.
-
-“I forgot.”
-
-“Use your jacket.”
-
-He folded it over his arm, and I laid the bars on top. When I was little he used to warm my pajamas between his hands. Later, when Mother said he was spoiling me, he did it only on the coldest nights, which I learned to claim before he checked the weather.
-
-I gave the twins the first popcorn tub. One wanted caramel and the other salted, so I held a fistful of napkins while they sorted a mixed portion with great suspicion. The seven-year-old wanted to carry his own drink. I showed him where to grip it below the lid, then caught myself explaining again when he already had it right.
-
-“I've got it,” he said.
+“I still want you to stay,” he said.
 
 “I know.”
 
-I was still hovering.
+Outside, somebody was calling up to us that the firefighters were there. My stepmother was breathing in little gasps. I held out my hand. Nico let go of the suitcase with one hand and took mine.
 
-Papa stood at the entrance holding his ticket between two fingers. He had offered to take something three times. I gave him my bag, then took it back because Zulema had put her cardigan in it and was cold.
+“You can let me go anyway,” I said.
 
-Inside, I arranged myself where I thought I would be most useful: Braulio on one side, Zulema on the other. The youngest had abandoned her claim on me to sit with Mother, who had the chocolate. They sat at the far end with our seven-year-old brother. Beyond Braulio and the twins, Papa took the aisle seat; Celso lowered himself into the one beside him. I could see them talking as people filed in. Whatever Papa said made Celso laugh.
+He stood there so long I felt him squeeze each of my fingers in turn. Then, in a voice so small I could barely hear it, my brother said, “You can go, Inés.”
 
-I leaned across Braulio. “What?”
+The door fell open against the suitcase. Below us came the clatter of the street door banging wide and boots pouring up the stairs. I grabbed Nico under the arms and took him down two steps at a time. Papá came behind us with my stepmother leaning on his shoulder. On the first landing Nora was sitting between two firefighters, gulping air through a mask, with flour in her hair and one shoe on.
 
-Papa turned toward me. “The fellow upstairs from my shop brought in a fan. Said it only worked when he shouted at it.”
+Nico twisted until I let him down. He went to stand in front of her.
 
-“Leonor, do we get more if this runs out?” asked a twin.
+“I shut your door,” he said.
 
-“No. What was wrong with it, Papa?”
+Nora pulled the mask away. “Did you open it, too?”
 
-He began to answer, but Zulema had unfolded the cardigan over her head and was asking me whether sleeping under a blanket was allowed at her friend's house. By the time I had pulled the wool away from her face, the lights were going down. Papa settled into his seat. I had popcorn salt on my hands and had eaten none of it.
+He nodded.
 
-For a good twenty minutes I forgot to mind. The cinema filled with the knock and rush of the train, far bigger than it had ever sounded in Papa's room. When the courier ducked beneath a carriage, Zulema seized my arm. I knew he would roll clear on the other side; she didn't. I watched her watching, her fingers tightening, then her open-mouthed delight when he emerged still clutching his parcel. Braulio laughed so hard at the lost hat that I missed the next line. I had wanted them to see this. They were seeing it.
+“Good,” she said, and put the mask back on.
 
-Then the youngest needed the toilet. Mother took her out. Our seven-year-old brother, left in his seat, began trying to attract my attention past Zulema. I leaned over, thinking he was frightened.
+The bakery was closed for eleven weeks. Papá spent most of that time rebuilding it. He mixed every batch of mortar by hand after Nora caught him asking a pile of bricks to put themselves back. My stepmother took orders for Nora’s bread from the neighbors and brought them over to our kitchen, where my sisters learned how to tell a loaf was done. They sent me a video of themselves knocking on the bottom of a roll. Off camera I heard Nico call, “Come in.”
 
-“Can I have her popcorn while she's gone?”
+I missed my bus the morning of the fire. There was another one at four. By then the firefighters had let us back in for my suitcase, and Nico had gone quiet again. When the taxi pulled up, he asked if he could come to the station. I said of course. He held my hand all the way there. When they called my bus, he walked me right up to the driver and asked if he could be the one to give her my ticket. She waited while he got it unfolded.
 
-“Ask her when she comes back.”
+Just before I got on, he shoved a paper bag into my hands and went back to stand with Papá. By the time the bus pulled out, they were both waving. Papá kept at it until we turned the corner, which was fine. I was looking.
 
-He slumped, thwarted. I sat upright in time to see the courier standing somewhere I couldn't account for. The train had apparently reached a town. I had missed the arrival, though I knew it perfectly well, and this irritated me much more than losing something unfamiliar.
+In the bag were two buttered pieces of toast, wrapped separately. Nico had written FOR THE WAY THERE on one and FOR IF YOU HATE IT AND COME BACK on the other.
 
-Zulema laid her head on my arm. “Check me.”
-
-“You're fine.”
-
-“You didn't look.”
-
-I looked. Her eyes were closed, her face peaceful. I gave her two pats. She began breathing so carefully that each breath ended with a pause to consider the next.
-
-On my other side, Braulio's pocket lit up. He took out his phone and held the bright screen low against his stomach.
-
-“Not in here,” I whispered.
-
-“It's him.”
-
-“Put it away.”
-
-He tilted it toward me. The boy couldn't come. He was at his cousin's. Braulio had already typed *You should have said* and wanted me to inspect it.
-
-Behind us, somebody shushed. On screen the courier had found the ladder beside the mail van. My favorite sequence was coming. I pushed the phone down; Braulio pulled it back, and Zulema raised her head to ask what was happening.
-
-“Come outside,” I said to Braulio.
-
-I led him past the twins, Celso, and Papa, whispering apologies. Zulema followed, clutching her cardigan. I nearly told her to go back, then thought of the additional journey past everyone's knees and kept going.
-
-The lobby was bright enough to make my eyes water. Behind the snack counter a machine kept turning fresh popcorn through its own steam. Braulio stood beside the cardboard train and held out his phone again.
-
-“So should I send that?”
-
-“I don't care.”
-
-He lowered it.
-
-“Send it. Don't send it. Can you decide one thing without asking me?”
-
-Zulema stopped winding the cardigan around her wrist. Braulio looked toward the counter, where the young man serving popcorn had glanced up.
-
-“You didn't have to say it like that.”
-
-“I want to see the film.”
-
-“So do I. You brought me out here.”
-
-“Because you wouldn't put the phone away.”
-
-“Fine. It's away.” He pushed it into his pocket. “You said we could come. Now everything I do annoys you.”
-
-I had an answer ready. It involved all the things he'd done since breakfast. Then Mother came out of the toilets with our smallest sister, who was drying her hands on Mother's skirt.
-
-“What's the trouble?”
-
-“He's upset because his friend wouldn't come, and he keeps—”
-
-Braulio stepped back from me. I stopped.
-
-“I'm tired,” I said.
-
-“You need some sleep.” Mother reached to feel my forehead. I moved before she touched it, and her hand stayed in the air for a moment. “Shall Celso take you home?”
-
-“I don't want to go home.”
-
-Zulema leaned into Mother's side. The youngest wanted to know why we were all standing around when her popcorn was inside. Mother told her to wait.
-
-Papa came through the auditorium door. He looked at Mother, then at me.
-
-“I thought you might be sick.”
-
-“No.”
-
-“Sit down a minute, then.” He pointed to a bench beneath the posters.
-
-I sat. My feet throbbed as soon as I took the weight off them. Papa lowered himself beside me, leaving a small space. I wanted to lean on him, and resented the space, although I was the one who had put four people between us.
-
-“I wanted to watch it with you,” I said.
-
-He nodded. “That's what I came for.”
-
-“Just us.”
-
-“I'd have liked that.”
-
-The youngest was pulling Mother toward the auditorium. Braulio stood by the cardboard train, picking at the seam between two sections. I wanted Papa all to myself and somebody else to do the disappointing.
-
-“I did want them to come,” I said. “When I asked.”
-
-Papa took a tissue from his pocket and offered it to me. I hadn't begun crying, but there was flour in the crease of my wrist and melted chocolate on two fingers. I wiped my hands.
-
-“Next time tell me before we get here,” he said.
-
-“I will.”
-
-Mother looked at the closed auditorium door. “I'll put Celso in your seat. You sit here with your father until you're ready, then take Celso's seat.”
-
-“But she was checking me,” Zulema said.
-
-“I'm here. Show me.” Mother took the cardigan off her wrist and held it open. “Put this on first.”
-
-Zulema thrust one arm into it and began explaining the problem with breathing. Mother listened while guiding the youngest away from the cardboard driver's hole.
-
-“Braulio,” I said.
-
-He stopped picking at the cardboard but didn't come closer.
-
-“I'm sorry I snapped. And I shouldn't have said your friend wouldn't come.”
-
-“He didn't say he wouldn't come. He can't.”
-
-I nodded.
-
-He wiped his nose with the back of his hand. Then he went to hold the door for Mother. Zulema made a small beckoning motion to me. I shook my head, and she disappeared inside.
-
-Papa waited while I rubbed the place the sock had pressed into my heel. He drank from the remaining bottle of water, passed it to me, and looked up at the posters. I finished the water.
-
-“What was wrong with the fan?” I asked.
-
-“Loose connection. He'd shout, then hit the table. It was the table that did it.”
-
-I could picture him demonstrating this to his customer, solemnly, without once raising his voice. I laughed. Papa smiled at me and got up.
-
-“Come on. You'll miss the jump.”
-
-Celso was already in my old place when we went back. He caught my eye and lifted the popcorn tub in greeting. Zulema was talking into his ear; he turned his head to listen. His folded jacket lay on the seat beside Papa, and I pulled it across my knees. There was a faint chocolate thumbprint on the lining.
-
-On screen, the woman who kept being told to stay behind had got into the locomotive. I found Papa's elbow and squeezed it.
-
-“Here she goes,” I whispered.
-
-“Best bit.”
-
-“Better than the jump?”
-
-He nodded firmly. The locomotive shrieked. She leaned out of the window, hair coming loose, and laughed at the men running along the platform after her. Papa laughed too.
-
-I reached for popcorn. Papa held the tub where I could find it without looking down. The salt was sharp on my tongue. Beyond him was the lit strip along the aisle; beyond me, one twin was picking caramel pieces out for the other. I had meant to tell them to stop rustling the tub. I ate another handful instead.
-
-The courier hauled himself onto the roof. I settled against Papa's shoulder to watch, and he shifted his arm so the seam of his shirt wouldn't press into my cheek. There was still plenty of time before the jump. First came the bend, then the tunnel, then the long stretch with the river beside it.
-
-When I opened my eyes, names were moving up the screen. Somebody further along the row was arguing about which sister had eaten more popcorn. Papa was still sitting at the same angle.
-
-“Did I miss all of it?” I asked.
-
-“The jump? Yes.”
-
-“Was it good?”
-
-“Very.”
-
-I was sorry. I could hear people getting up, feel each freed seat knock back into place. Zulema leaned out to look at me, caught Mother's hand, and was led toward the aisle. I stayed against Papa's shoulder a little longer, until the people had finished passing our knees.
+I ate them both before we reached the coast. I ate the crusts first.

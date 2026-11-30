@@ -1,355 +1,151 @@
----
-title: "A Beginner of Considerable Age"
-slug: "a-beginner-of-considerable-age"
-created: 2026-09-20
-created-at: 2026-09-20T10:43:21-04:00
-canon: false
----
+The last knight to come for Brindle’s treasure had asked if she could break a five.
 
-# A Beginner of Considerable Age
+She could. She had a drawer for it. After he left, she sat looking at the drawer and wondered when she’d become the sort of dragon who had change.
 
-Orsugal had been listening to three adventurers describe a disastrous encounter with a manticore, and he was jealous.
+The next morning she went down to the Adventurers’ Guild. Its clerk brought the forms out to the street, where Brindle could hold the pen between two claws.
 
-They sat outside the inn sharing a loaf. One had lost a boot. Another kept interrupting to explain that the tree had been much higher than the others remembered. Every time they reached the part about the trousers, all three laughed so hard that the story stopped.
+“What sort of adventure are you after?” he asked.
 
-Orsugal could have swallowed their manticore. He could have swallowed their tree. He lay across the opposite hillside, his chin between two apple orchards, and tried to remember when anything had last happened to him that required telling twice.
+“The sort where I don’t know how it ends.”
 
-That afternoon he presented himself at the temple of the district's two adventuring gods. They came outside to receive him, warm and breathing, one with antlers woven through with votive ribbons, the other with six hands. Worshippers knelt on the temple steps and offered little bundles of food for luck on dangerous journeys. The towns of the district had entrusted their adventurers to these two, and their charter was carved over the door.
+He gave her a page to sign. Brindle signed it.
 
-Orsugal liked the part about discovering wonders. He approved of the part about recovering treasures. When the six-handed god unrolled the compact, he read as far as *dangers commensurate with your abilities*, which seemed a pity, but perhaps they had some exceptionally large dangers in reserve.
+A moment later she was looking up at a pigeon.
 
-"I have brought my own equipment," he said, spreading wings that put the temple in shade.
+“Shoo,” she told it. Smoke came out of her nose in two little threads. The pigeon walked closer.
 
-"Read the terms before you sign," said the god.
+“Level one,” said the clerk. He bent to pin a tin badge to her chest and, finding nowhere to pin it, hung it around her neck. It touched the ground. “You get one spark a day. Flight comes at level five.”
 
-Orsugal examined the space for his name. It was scarcely wider than one of his scales. Below it, further clauses crowded together in very small letters.
+“I came here at level eighty-three.”
 
-"I have made treaties," he said, and signed with the point of a claw.
+“You came here as a dragon. You’re leaving as a new adventurer. It’s in the small print.”
 
-The antlered god touched his forehead.
+“It was all small print. From where I was standing, so were you.”
 
-The temple shot upwards. His stomach dropped; his chin struck the ground. For a moment Orsugal thought the gods had buried him. Beside his face, something he would once have mistaken for a speck of dust had become an acorn.
+The clerk had the grace to take a moment over that. Then he showed her the relevant line. There was even a little illustration of a dragon, beside a little illustration of the same dragon looking considerably less pleased.
 
-He stood up. He was the size of a lean hound.
+“I’d like to speak to whichever god is responsible.”
 
-"No," he said.
+The clerk pointed up. Brindle looked up. So did the pigeon. Nothing happened.
 
-The gods waited while he said it again.
+A woman came running down the street in an apron with flour on it. She had a copper penny clenched in her fist.
 
-He spread his wings and sprang into the air. They flapped hard enough to stir the dust. He landed on his nose with an involuntary honk, and a woman on the steps made a noise inside her helmet.
+“My son went up to the dragon’s cave,” she told the clerk. “His friend said they were going to steal back my thimble. His friend came home.”
 
-Orsugal swung round. "Was that laughter?"
+Brindle knew the thimble. Silver, with a dent where the woman’s husband had once hammered it back into shape. The woman had told her about the dent when Brindle came collecting tribute. Brindle had given her time to finish the story, which at the time she’d considered generous.
 
-"No." The helmet made the noise again. She took it off. She was a grown woman with a narrow face, a bright red cloak, and armour apparently bought for a much broader person. "Yes. Sorry. It was the noise you made."
+“The door’s shut,” the woman said. “I called through it. He says there’s water coming in.”
 
-He turned his back on her and approached the compact. He could read the small letters now.
+“How long ago?” Brindle asked.
 
-*Every new adventurer begins at level one. Native endowments exceeding that level are suspended for the duration of enrolment.*
+The woman looked down, found her, and said, “You.”
 
-His fire emerged as a short, blue-tipped flame, barely enough to light a candle. The effort left him panting.
+“How long?”
 
-"I am over two thousand years old."
+“An hour. Maybe more.”
 
-"And newly enrolled," said the six-handed god.
+Brindle had tested the trap with a sheep once. The cistern had taken three hours to fill the room. She’d made a note to widen the pipe and forgotten about it.
 
-"Make an exception."
+The woman held the penny out to the clerk. He looked from it to the empty benches inside the guild.
 
-"We make none. You may retire here, and we will release you from the compact. Until then, its limits hold wherever you travel."
+“I’ll take it,” said Brindle. “Wait for us at the millpond.”
 
-Orsugal looked towards the hillside. His outline remained in the flattened grass. He could go back to it. There was a cave full of gold beyond the ridge, and by evening he could be asleep on it, having moved three irritating coins out from under his elbow.
+The woman closed her hand. “Bring him back first.”
 
-The woman put her helmet back on.
+The clerk folded the form for her. Brindle tucked it under her wing so she could find out, at a more convenient time, what else she’d agreed to.
 
-"I'm Melicent," she said. "Also one. Though I was more or less this size already."
+The road up the mountain had looked smooth from the air. On foot it was composed almost entirely of stones that rolled backward when Brindle stepped on them. By the time she reached the cave, her badge had worn a sore spot under her chin. She took it off and laid it by the door. The slab used to swing in at a shove from her shoulder. This time she only hurt her shoulder.
 
-Orsugal faced the gods. "Where do you keep the adventures?"
+“Can you hear me?” she shouted.
 
-***
+“Yes,” a boy called back. “Are you from the guild?”
 
-The task Melicent wanted involved a silver festival cup, a picnic hamper, and a tusked badger that had carried both into an abandoned hunting lodge.
+“Yes.”
 
-"How large a badger?" Orsugal asked.
+“Have you killed the dragon?”
 
-The woman who had lost the hamper held her hands apart, considered, and moved them farther apart.
+Brindle leaned her forehead against the stone. “I’m the dragon.”
 
-"It frightened my pony. I don't want anyone hurt over a cup."
+There was a long silence.
 
-"Ponies are frightened of wheelbarrows," said Melicent. "Let us try."
+“Are you still cross about the thimble?”
 
-She reached for the task slip at the same time as Orsugal. Her gauntlet and his claw pinned opposite ends.
+“I’m getting less cross about it by the minute. How high is the water?”
 
-"I have experience with treasure," he said.
+“I’m on the gold. I can stand if I go right up to the top.”
 
-"And I've got a sword."
+“Stay there. I’m coming through the smoke hole.”
 
-"I have teeth."
+She had made the smoke hole so she could cook indoors on wet days. She’d always thought of it as a crack. From her present height it was a black chimney dropping straight down into the cave. She put a foot over the edge, opened her wings, and discovered that they could slow her down just enough to give her time to think about the landing.
 
-Melicent looked at his teeth. He closed his mouth before she could comment.
+She hit the water. It was cold enough to drive the breath out of her. She came up sideways, beating her wings, and went under again.
 
-The six-handed god set two wooden counters beside the slip. "You may undertake it together. Return the cup and you will both earn advancement. Killing the animal is unnecessary."
+A hand caught her by the tail.
 
-Melicent slid one counter towards Orsugal. "You get the cup. I'll hold it off."
+“Ow,” she said when she could breathe.
 
-He was going to object to the distribution of glory, but she had already borrowed a coil of rope and was striding down the steps. He had to hurry to catch her. His legs had become absurdly numerous for the speed they provided.
+“Should I let go?”
 
-On the woodland road she tried a sword flourish. The point caught her cloak and pinned it briefly to an oak.
+“No. Thank you.”
 
-"A difficult manoeuvre," Orsugal observed.
+The boy dragged her up onto the mound of gold. He was barefoot. One shoe had floated off and the other was wedged heel-up between two bars of silver. He had the thimble on his thumb.
 
-"It works without the cloak."
+“I was going to bring it back before supper,” he said. “She sews by the stove after supper. Her finger’s got a hole in it.”
 
-"Then why wear the cloak?"
+Brindle had never wondered what people did the day after she took something from them. She looked at the thimble. It was too big for him.
 
-She pulled the blade free. "I've had it nine years. I bought it when I first meant to leave. I'm wearing it."
+From the top of the mound she could see the faint square of daylight above the smoke hole. There were good footholds going up. She could climb out that way. One look at the boy’s shoulders told her he would get stuck.
 
-He had been about to suggest that she abandon the sword instead. Something about the way she shook the leaves from the red cloth made him keep that suggestion to himself.
+“Can you swim?” she asked.
 
-"What detained you?"
+“In the millpond.”
 
-"My father's shop. Then my own shop. Then finding somebody who'd buy the shop. What detained you?"
+“Good. There’s a sluice into the millpond.”
 
-"Nothing."
+He peered over the edge of the gold. “Where?”
 
-She looked down at him.
+“Under us.”
 
-"I was occupied," he added.
+She’d piled the treasure on the sloping floor in front of the sluice. If she died in the cave, she’d meant to open the gate with her last breath and send everything down the mountain, so whoever killed her would have the pleasure of watching it go. She remembered how much she’d enjoyed arranging that. She’d spent a whole afternoon making sure the gold would slide.
 
-"With what?"
+A dry ledge jutted from the far wall just above the water. The gate’s counterweight hung there from a tarred rope. Burning through the rope would drop the weight, lift the gate, and empty the cave.
 
-Orsugal stepped over a root. It grazed his belly, and he stopped to inspect the pale scratch it left between two scales.
+She could hear coins sliding into the water below her. The boy had climbed as high as he could.
 
-"We should concentrate on the expedition."
+“When the gate opens, this pile goes with it,” she said. “You’ll have to hold on over there until the gold’s through.” She pointed to the ledge.
 
-***
+“Will it all go?”
 
-The lodge stood in a clearing, its roof sagging over a single long hall. Behind it was a kennel run enclosed by high stone walls. An iron gate connected the run to the back of the hall; a feeding hatch, knee-high to Melicent, opened through the run's outer wall.
+She started to say she could come back for some of it, and realized whom she was trying to reassure.
 
-They approached from behind. Orsugal looked through the hatch. The run was empty. Beyond it, through the open gate, he could see a table, a torn hamper, and a great deal of striped fur.
+“Yes,” she said. “It will.”
 
-"As big as a boar," he reported.
+They swam. The boy carried her the last stretch with one hand under her belly. She found a hold on the ledge, scrambled up, then bit down on the back of his collar while he got an elbow over the lip. They lay side by side on the rock, breathing hard.
 
-Melicent bent to look over his head. "Can you get through that hole?"
+Brindle took the guild form from under her wing. The outer folds were wet. She tore out the dry middle, twisted it into the rope, and drew in a careful breath.
 
-He squeezed his shoulders into it, his horns brushing the upper stone. A twist would get the rest of him through. He backed out.
+One spark. It caught the corner of the paper. She cupped her claws around the flame until the tar began to bubble.
 
-"Obviously."
+Below them a gold cup tipped off the pile. It was from a riddle contest. The woman who’d beaten her had given it to her anyway after Brindle spent forty years insisting her answer ought to count. She’d forgotten the answer. She could remember how the woman had laughed.
 
-"You could creep in and fetch the cup while it sleeps."
+The rope parted.
 
-Through the gate he could see the silver handle beneath the badger's forepaw. Its tusks rose beside its muzzle, yellow and thick as Melicent's thumbs.
+The counterweight struck the rock, and the gate lifted with a sound Brindle felt in her teeth. The pile gave way from the bottom. For a few seconds she could pick things out. The cup. The change drawer, still closed. Then everything was moving too fast.
 
-"I shall require it to surrender the cup."
+The boy reached for her as the ledge shook. She put her claws over his fingers. They stayed there until the clatter of gold died away and all they could hear was the water. The cistern was still pouring into the cave.
 
-"You'll wake it."
+There was just enough light at the far end of the sluice to swim toward. The boy put the thimble in his mouth. Brindle climbed onto his back, and he slid into the water. Halfway through the sluice his head went under. Brindle caught his collar and hung on. The boy kicked hard, came up sputtering and swam the rest of the way.
 
-"I should prefer it awake when it surrenders."
+His mother was waiting at the millpond. She waded in up to her waist and pulled him out. He spat the thimble into his palm and held it up to her.
 
-Melicent considered this, then drew her sword. "All right. I'll stand beside you."
+She closed his fingers around it and pulled him against her. For a while all she said was his name. Brindle hadn’t known it until then. It was Will.
 
-They went round to the front. The entrance was half blocked by a fallen door. Inside, sunlight slanted across the table and two benches. The badger slept underneath, its nose in the wreckage of the hamper. At the far end of the hall the iron gate stood open into the room, leaving a narrow space between its bars and the side wall. Its lifting latch faced the hall.
+On the bank, Will’s mother took the penny from her apron and set it on a stone beside Brindle. Brindle had to put both front feet on it to stop them shaking.
 
-Melicent held out her flat palm. Orsugal stopped. She swept it towards the opening. He started forward, just as she stepped through herself. Her breastplate caught against the fallen door; her boot came down on his tail.
+“Is that enough?” the woman asked.
 
-His cry woke the badger. "You waved me on!" he said, hauling his tail free.
+“For the job, yes,” said Brindle. “I’d take a bowl of soup if you’ve got one.”
 
-"I meant follow me."
+“Come home with us, then.”
 
-The badger came out from beneath the table. Crumbs clung to its whiskers. It lowered its head.
-
-Orsugal planted his feet. "I am Orsugal. You are in possession of—"
-
-It charged.
-
-Melicent swung her sword too late. A tusk caught the flat and knocked it spinning under a bench. She scrambled onto the table, dragging her cloak clear. Orsugal inhaled, braced, and breathed fire directly into the approaching face.
-
-His little flame singed three whiskers. The badger sneezed into his open mouth.
-
-He ran.
-
-***
-
-The table was just large enough to keep between himself and the badger, provided he never stopped moving. His claws skidded at the corners. He could hear its feet on the flagstones, the scrape of its tusks against the legs, his own breath coming in small, disgraceful squeaks.
-
-"Up here!" Melicent shouted.
-
-He leaped, beating his wings. His foreclaws caught the table's edge, slipped, and he fell against a bench. Pain spread through his left wing. He had struck harder things without noticing. This pain stayed.
-
-The badger rounded the corner. Orsugal shot beneath the bench and came out on the other side. Its tusks struck the wood behind him.
-
-"Up here!" she shouted again.
-
-"I can't!"
-
-She thrust her hand down. He seized the cuff of her gauntlet with both foreclaws and felt himself lifted clear just as the badger's teeth snapped beneath his hind feet. Halfway up, the gauntlet began to slide off.
-
-"The gauntlet's coming off!" said Melicent.
-
-"Pull me!"
-
-She caught him under the forelegs with her other arm and heaved him onto the table. He struck her breastplate headfirst. They collapsed together. Her helmet bounced against the boards and rolled over the edge, vanishing beneath a trestle.
-
-For several breaths he could do nothing but lie across her knees. Below them, the badger scratched at a table leg.
-
-"You could have told me you couldn't fly," she said.
-
-"You saw me fail outside the temple."
-
-"I thought you'd get it right next time."
-
-"So did I."
-
-She sat up, helping him off her lap. His wing hurt when he folded it. One scale on his flank had lifted, and beneath it was an alarming tenderness he did not want the badger to investigate.
-
-Melicent peered over the table's edge. "We can jump down together. It can't chase both of us."
-
-"It only needs to catch one."
-
-She brought her foot back from the edge.
-
-Orsugal looked towards the front door. Once, without even getting up, he could have destroyed this building. Now twenty feet of floor separated him from the daylight, and he could not cross it. He looked at those twenty feet with a concentration he had not bestowed on anything in years.
-
-The badger thrust its snout over the edge. Melicent snatched her cloak from its teeth. She kicked at it, missed, and nearly slid off. Orsugal caught a fold of red cloth in his mouth and leaned back until she regained her seat.
-
-"Thank you," she said, very quietly.
-
-He released the cloth. It tasted of dust and oak leaves.
-
-Under the table, the badger went back to the hamper. Orsugal crouched to look. The cup had rolled against the far leg, handle uppermost. Beyond it lay a clear strip of floor leading to the iron gate. Beyond the gate, the run. Beyond the run, the hatch.
-
-"I can get out through that feeding hole," he said.
-
-"I can't."
-
-"I know. I need you at the gate."
-
-She looked from him to the opening, then down at the badger.
-
-"You'd have to make it follow you."
-
-"It has shown some willingness."
-
-"And I'd shut it in?"
-
-He nodded. A loud crack came from below. The badger was worrying the end of a wooden peg out of the trestle.
-
-Melicent drew her legs beneath her. "I can do that."
-
-"Wait until it's all the way through. Then shut it and drop the latch."
-
-"Yes."
-
-He stared at the gap between the table and the gate. "Don't let it turn back on you. If it turns, get up here again."
-
-"I said I can do it."
-
-Her voice was loud enough to lift the animal's head. She drew a breath which caught halfway in, then drew another.
-
-"I know," he said, though he knew no such thing. "I need you to."
-
-She swallowed, then took the rope from her shoulder.
-
-"I'll tie this to the latch. We can let it out when we're away."
-
-Orsugal would gladly have left the badger in the kennel until it died of extreme age. But she was already uncoiling the rope. He shifted his sore wing out of her way.
-
-***
-
-He lowered his tail over the front edge of the table and flicked it.
-
-The badger lunged. He whipped his tail up; its teeth closed with a click. Behind him, Melicent dropped to the floor. He flicked his tail again. It was a repellent use for a tail that had once felled siege towers, and he wished very much that it were somebody else's.
-
-Melicent reached the back of the hall. She crouched in the gap behind the open gate, tied one end of the rope to the latch lever, and passed the rope over a roof beam above the gate. She tugged; the lever rose. She let it drop again, leaving the coil at her feet.
-
-Orsugal waited for her to look at him. She put up her thumb. He pointed a claw at himself, then at the cup, and she nodded vigorously.
-
-The table lurched.
-
-He had meant to descend gracefully on the far side. Instead, one trestle folded, and he slid down the tilting boards in a cloud of dust. The badger backed away from the crash. Orsugal landed beside the cup, caught its handle in his teeth, and ran for the gate.
-
-The cup banged against his knees. He could not see the badger, but the sound of its pursuit filled the hall. He passed Melicent's boots and plunged into the kennel run.
-
-Iron scraped stone behind him.
-
-He turned. She was shutting the gate already. It struck the badger's rump, leaving its hind legs in the hall. The animal twisted back towards her.
-
-Orsugal dropped the cup. "Wait! Its back legs!"
-
-Melicent shoved the gate open again. The badger's head swung towards the movement of her arm.
-
-He slapped the silver cup with his forefoot. It rang against the flags, and the badger turned. For an instant he could see the full width of its open jaws, the strands of spit between its teeth. He had called it back. It was coming because he had called it back.
-
-He seized the cup and fled.
-
-The hatch waited ahead, square and bright. He ducked his head, pushed through, caught his injured wing on the jamb. His back feet scrabbled at the stone. Behind him the gate clanged shut. He heard the smaller clack of the latch dropping, but the badger was on his side of it.
-
-Fold the wing. Fold it.
-
-He did, and pain shot along his ribs. His body slid through. A tooth snagged the tip of his tail and pulled him backwards half an inch. He kicked, tore free, and tumbled into the grass with the cup still in his mouth.
-
-The badger's nose filled the hatch. Orsugal rolled out of reach and lay still. His heart thumped so hard that he could feel it in his horns. The sun was hot on his face. A green beetle climbed across his front foot.
-
-He laughed around the handle of the cup.
-
-It hurt. He laughed again.
-
-Melicent appeared round the corner with her recovered sword. She had lost her helmet. There was a new dent in her breastplate and a pale stripe across her nose where dust had stuck to sweat.
-
-"Are you bitten?"
-
-He put down the cup. "A little."
-
-She crouched beside him and examined his tail. Her hands were shaking. They made his tail shake too, which set him laughing again.
-
-"Stop that. Hold still."
-
-"You shut the gate on its bottom."
-
-"I know. I was there."
-
-He tried to stop. She pressed her lips together, but a laugh escaped her. Then both of them were helpless, which made the badger snort through the hatch and send them scrambling farther away.
-
-She led him back round to the front, picked up the coil she had dropped in the doorway, and paid out the rope as they retreated behind a boulder beyond the clearing. Melicent pulled. Through the front doorway, Orsugal saw the latch lift and the gate swing into the hall under the badger's weight. They stayed behind the rock until the animal returned to its ruined picnic.
-
-"My helmet's in there," Melicent said.
-
-Orsugal looked at her. She looked at him.
-
-"I'll buy another."
-
-***
-
-The owner of the cup met them on the temple steps. She took one look at the scratches and torn cloak and brought out the food she had saved from the picnic. Orsugal gave her the cup, ate a honey cake in three bites, and accepted another.
-
-The gods heard their account. They had some difficulty, because Melicent kept acting out the gate and Orsugal objected to the height at which she held her hand to represent him.
-
-"Second level," said the antlered god when they had finished, touching each in turn.
-
-A warm pressure passed through Orsugal's bones. His claws lengthened a fraction. He spread his wings, hopefully, and discovered that the left one still hurt. He remained the size of a hound.
-
-Melicent lifted her sword. "Feels lighter."
-
-She tried the flourish again. Orsugal stepped well back. This time the blade missed her cloak.
-
-The six-handed god knelt beside him. "Do you wish to retire?"
-
-"Certainly not."
-
-Melicent glanced down at him and put her sword away.
-
-"Come on, then. I want to sit somewhere with a back on it."
-
-She headed towards the inn. Orsugal limped after her, carrying the remaining cake. Outside, the three adventurers were still at their table. The one without a boot moved a chair aside to let him through.
-
-"Rough afternoon?"
-
-Orsugal put his cake down. "We were beset," he began, "by an animal of extraordinary ferocity."
-
-Melicent sat down so hard that the chair creaked. "It was a badger."
-
-"A tusked badger. Show them the dent."
-
-She turned in the chair to display her breastplate, and one of the adventurers whistled. Orsugal climbed onto the chair beside her. From there he could see all their faces.
-
-"First," he said, "there was a misunderstanding about who was to go through the door."
-
-Melicent began to laugh before he had even reached the badger. He waited, impatient and delighted, for her to stop.
+Brindle picked up the penny. A day's work, and it was all she had. She turned it over once in her claws. Then she asked Will to carry it for her, because they had a hill to get down and she was beginning to understand what people needed pockets for.

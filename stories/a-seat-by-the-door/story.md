@@ -1,361 +1,167 @@
----
-title: A Seat by the Door
-created: 2026-11-01
-canon: false
----
+The fourth time I died, the gods offered me a chair.
 
-The eighteenth time I died, the gods had put out a chair for me.
+It had my name on it. All four of my names, one underneath the other, right down to Peter, which I’d only had for eleven months.
 
-It was a good chair. Carved walnut, green cushion, arms broad enough to balance a plate on. Someone had considered my comfort. I found this alarming.
+“Peter shouldn’t count,” I said. “I never even walked as Peter.”
 
-I went to the window.
+“You made it up the stairs at your funeral,” said the god of death.
 
-Lethra got there first.
+“I crawled.”
 
-“That's a long drop,” she said.
+“We counted it.”
 
-“I was admiring the view.”
+There were three gods at the table. I recognized Death from the other times. The one with flour on her sleeve turned out to be Birth. The third introduced himself as the god of measures. I asked him what that meant.
 
-Below the window lay the orchard of the dead, its white trees bent under ripe fruit. Beyond it was a wall. Beyond the wall was another wall, which was new.
+“How long have you got?” he said, and all three of them laughed. I got the impression he’d been telling that joke for a very long time.
 
-“I thought you might,” said Lethra.
+Death pulled out the chair a little farther.
 
-The goddess of death wore a plain violet gown and a silver pin through her black hair. Nothing about her rattled. I had always found that disappointing. If you were going to take the trouble to frighten everybody, you might at least enjoy dressing for it.
+“We’d like you to join us.”
 
-Behind us, the other gods watched from their thrones. A man with bronze hands was rubbing a dent out of one knuckle. A woman whose hair moved like wheat had brought her own sunlight. It lay in a square across the floor and stopped precisely short of my chair.
+“As a god?”
 
-“Am I being tried?” I asked.
+“We considered a bell around your neck,” said Birth. “We thought you might prefer this.”
 
-“No.”
+I looked behind me. The street where I’d arrived was paved in warm brick. Along one side stood the wall between the dead and the living. When I’d first come here, there had been a hairline crack near the ground. I’d gone down on my stomach and heard my daughter, Nell, telling me she’d finally worked out how to draw the legs on a horse.
 
-“Because that looks like a place for the accused.”
+She was six. I’d been dead five days. She’d asked me to look at the horse on the morning I died, and I’d said I would when I got home.
 
-“It is a place for a colleague.”
+I put my fingers in the crack and pulled.
 
-I looked at the chair again.
+There’s a little while, just before a baby takes its first breath, when there’s room for somebody to get in. I found that out by accident. I found out the rest over the next nine years, including how far it is to walk to another town when you have four dollars and your new mother thinks you’re at a birthday party.
 
-“Whose?”
+Nell opened the door in her school uniform. I told her who I was. She called for her mother.
 
-“Yours.”
+Then I knocked twice on the doorframe.
 
-The bronze-handed god closed his eyes.
+We’d had a game when she was little. She’d get into the narrow cupboard under the stairs and ask if I wanted to buy anything from her shop. I had to knock twice for yes, and then she’d sell me something I already owned.
 
-I had never seen a god brace himself before. It made me stand a little straighter.
+At the door she stared at my hand.
 
-Our priests teach that a person gets one life. When you die, you enter Lethra's orchard, lay down your sorrows, and remain there. Reincarnation is a foreign superstition, a doctrinal error, and, according to a priest I married in my eleventh life, a gross insult to the entire arrangement.
+“You owe me a whisk,” I said.
 
-I had loved that man. We had argued magnificently.
+She sat down hard in the hall. I sat down with her. A while later she said, “You missed my birthday,” and burst into tears.
 
-I also knew the orchard better than any priest. The fruit was excellent. There were people there I would have crossed deserts to see, and had. I generally stayed a while.
+This last time around, I’d lived long enough to get gray hair. Nell had some of her own by then. She sat beside my bed at the hospital and fed me ice chips out of a paper cup while I tried to explain how I’d find her again.
 
-Then somebody in the living world would invent a new instrument, or a ship would set out for a coast nobody had reached, or I would remember a thing I had meant to say and find myself looking for a way over the wall.
+“You always think that’s going to be the hard part,” she said.
 
-Getting through was difficult. Getting back into the world meant starting at its beginning: a body that grew with me, milk, teeth, the whole business. My memories returned in awkward pieces. Once I had remembered three languages before I possessed any front teeth. I spent a furious year being congratulated on my babbling.
+“The bus fares have gone up.”
 
-The gods had tried guards. They had tried persuasion. On one occasion Lethra had given me a lovely house in the orchard with no doors.
+“Dad.”
 
-I had been a mason twice by then.
+She put the cup down. I remember her pinching the rim where it had gone soft.
 
-Now they were trying a cushion.
+“Do you remember me asking Peter if he wanted to buy a whisk? Eleven months old, knocking twice on the side of his pram. After Peter died, I thought every baby I passed in the street might be you. I used to look in their prams. For months. One woman asked me if I’d lost something.”
 
-“We offer you a place among us,” Lethra said. “Power. Recognition. A living body that does not wear out. You would have an office, a voice in this council, and a name by which we could always find you.”
+I turned my head on the pillow. Nell had brought in a photograph of herself and her boys at the seaside. I’d spent the afternoon looking at it, wondering how old the boys would be by the time I could speak again.
 
-“Ah.”
+“I want to be able to miss you,” Nell said. “Can you let me do that?”
 
-“Yes,” she said. “Ah.”
+I’d asked her for another ice chip. She gave me one.
 
-I leaned against the window frame. She did not move aside.
+Now there was a sound like a heavy cupboard being dragged across the floor. The gods all looked toward the wall.
 
-“So it's the finding me.”
+The crack was wide enough to see through.
 
-“When you return, you have a different face. A different name. By the time we discover which child has begun correcting the local funeral rites, you have usually moved.”
+On the other side, rain shone in the headlights of a passing car. I smelled wet pavement. I could have put my head out and felt the rain on my face.
 
-“Only once because of that.”
+A dead man in slippers had hold of a bench beside the opening. His feet slid out from under him. Birth caught his elbow, and Death went over to help her walk him back. One slipper went through. The man watched it go with the affronted look of somebody who’d already lost quite enough.
 
-“There are seventeen of your graves in the world. Some have become places of pilgrimage. We receive complaints at all of them.”
+“How long has it been doing that?” I asked.
 
-“From the pilgrims?”
+“Since you came through last,” said Measures. “It widens every time someone on the other side calls to one of the dead.”
 
-“From the priests whose walls they scratch.”
+I looked along the street. People sat on benches with their backs against the wall. Farther down, where the bricks still met, a woman had set a cushion on the pavement and was kneeling with her ear pressed to the mortar.
 
-She held out her hand. A little patch of air between us opened onto a street.
+“What happens to him if he falls in?”
 
-I knew that street. Sunlight slanted through its market arch. Someone had hung red peppers from the upper stones, and beneath them, low enough to touch without breaking stride, somebody had scratched a circle with a gap in it.
+“A baby, if there’s one about to take its first breath. Otherwise he’s out there in the rain until there is.” Measures went after the bench, which had begun to scrape sideways. “Could you get the other end?”
 
-An old woman passed through the arch. She brushed two fingers against the gap, touched her lips, and went on.
+We pulled it back together. It was heavier than it looked. Someone had carved initials into the seat.
 
-“The One Who Got Out,” Lethra said.
+Death came back to the wall carrying a brick.
 
-“That's a wheel.”
+“You can fix it?” I said.
 
-“It is your sign.”
+“I can close it. All the way along.”
 
-“I drew it on a prison wall. A door would have upset the warders.”
+I looked at the woman on the cushion. “Will she still be able to hear?”
 
-“You drew it in six prisons.”
+Death turned the brick over in his hands.
 
-“Seven. I escaped the first before anyone could write it down.”
+“What’s she listening for?” he asked.
 
-More places flickered in the air: a mark beneath a barred window, one cut into a saddle, one painted inside a child's little fist. The child was singing a song I had taught somebody in my last life but two. The woman I taught had been seventy when she died.
+I went down to find out. The woman sat back on her heels when she saw me coming. She had the flattened red cheek of somebody who’d been asleep on a train.
 
-“They invoke you,” Lethra said. “Before an escape. Before a dangerous journey. When a corner looks particularly tight. There is worship enough. You have demonstrated power. We are offering the authority.”
+“My husband reads the paper to me on Sundays,” she said. “I’ve told him a hundred times I don’t want the football. He gets to it eventually anyway.”
 
-The small street remained open beside her hand. Beyond the arch, a cook turned something in a black pan. I leaned closer.
+It was a Sunday. I went back to the table.
 
-“Were those pepper cakes?”
+“What would I be a god of?”
 
-Lethra closed her hand.
+“We had you down for Measures,” said Death.
 
-“We are discussing godhood.”
+Measures looked up. “Did you?”
 
-“I was on my way to buy one when the roof tile hit me.”
+“As an assistant.”
 
-“I know.”
+“I see.”
 
-“I'd waited all morning for him to heat the oil.”
+“Could I have the opening?” I said.
 
-She drew a breath. I watched it lift the fabric at her shoulders. The gods were alive. They could fill their lungs, bruise a knuckle, bite an apricot. I had to remember to breathe in the orchard; nothing happened when I forgot.
+Behind us came another long scrape. Measures put a foot on the bench.
 
-Lethra picked an apricot from the small tree beside the window and gave it to me. A small warmth ran from her fingers into mine. For a few breaths my chest rose by itself. When I bit, sharp juice filled my mouth.
+“What would you do with it?” asked Birth.
 
-I had been dead for less than an hour. I wanted the whole tree.
+“Keep it small enough to talk through.”
 
-For a moment I said nothing. I ate around the stone.
+Death set the brick on the table. “You’d have to stay here. Any time someone spoke through the wall, you’d be called to it. People talk to their dead at all hours.”
 
-“Like that,” she said. “Without borrowing my breath. Without beginning again.”
+“How long before I could take a day off?”
 
-I had spent the better part of a thousand years getting old. There had been good knees and bad knees, strong backs and weak lungs, one extraordinarily useful pair of shoulders. In my fourth life I had become a dancer at fifty-six and made a fool of myself until I got good. In my fifteenth I had finally learned to draw a horse that looked like a horse. I was sixty-three this morning, and I had just begun learning the fiddle.
+“We could ask Measures.”
 
-I looked past Lethra at the chair.
+“Don’t,” said Measures.
 
-“What would I be god of?”
+I went back to the opening. The rain had stopped, and someone on the living side was running a tap. I heard Nell clear her throat. It was the little sound she made before saying something she’d rehearsed.
 
-The wheat-haired woman smiled.
+“Dad,” she said. Then, after a while, “Oh, I don’t know what to call you.”
 
-“Rest has been proposed.”
+The gap opened another inch. I put my hand on the edge. I could go through right then. I thought of a new body and how good it felt the first time somebody picked you up. I thought of learning to read again, which was always fun, and learning to tie my shoes again, which for some reason got harder every time. I thought of all the people I’d loved who had known only one of my names.
 
-“For whom?”
+On the other side, Nell turned off the tap.
 
-Somebody behind the bronze-handed god coughed. Lethra's mouth twitched.
+I took my hand off the wall.
 
-“The title is negotiable.”
+“Bring the chair,” I said.
 
-“Escapes,” I said.
+Measures brought it. I sat. Death asked me to say what I’d stay for, in words I could remember on a bad day.
 
-The bronze-handed god dropped his face into both palms. They rang.
+“I’ll keep it open for anyone who comes to talk,” I said. “Just wide enough for that.”
 
-Lethra studied me. “You would hear those who called on you.”
+The legs of the chair sank into the brick pavement. The wall drew together with a soft, gritty sound. I could still hear water running out of Nell’s sink. Then the gap got so fine I could only find it by holding my palm up and feeling where the air was cool.
 
-“I've been hearing people ask me to get them out of things since I was first tall enough to open a window.”
+Down the street, a dead woman began to laugh.
 
-“This would be different.”
+“Straight to the football,” she said.
 
-“So would having knees that worked.”
+By the time Nell spoke again it was dark on her side. I could hear one of her sons in the kitchen asking where she kept the tea. She told him, and then he asked which cupboard that was. She got up and showed him. I waited. I was getting the hang of it.
 
-She looked at my legs. “You may keep your present appearance if you wish.”
+When she came back she said, “I found that horse, you know. Mum kept it in the biscuit tin with your watch.”
 
-“I earned this face.”
+Paper rustled close to the wall.
 
-“Then keep it.”
+“I gave it six legs,” she said. “I remember doing that. I thought if I put enough on, some of them were bound to be right.”
 
-My hands were broad and brown and creased. A long grey braid lay over my shoulder. I had been prettier, but this was the face in which people had begun taking my advice about horses. I was fond of it.
+I laughed and heard it echo off the wall on my side. Nothing came back from the kitchen. I tried putting my knuckle against a brick. A dull little tap on my side, and from Nell’s kitchen the hollow sound of a knock at the back door.
 
-I put the apricot stone on the window ledge.
+She went quiet.
 
-“All right,” I said. “Tell me about leaving.”
+“Do you want to see it, Dad?”
 
-Lethra walked to the great black table in the middle of the hall. I followed her. My chair stood beside it, facing the other thrones.
+I knocked twice.
 
-The world's coasts were inlaid across the table in silver. Tiny lights shone on the mountains and cities. One, a pale blue point on the coast, moved a short distance while I watched.
+For a while all I could hear was her breathing. Then she dragged a chair across the kitchen floor and sat down.
 
-“Our brother,” she said. “At his temple.”
-
-“Does he know you're watching?”
-
-“He could watch me. We know where the others are. The world has become large, and we have work in different parts of it.”
-
-The blue light moved again.
-
-“Gods can go there?”
-
-“Of course.”
-
-“Themselves? With feet?”
-
-“With whatever feet they possess. Where people make us welcome, we can step into their world. A temple. A household shrine.”
-
-I thought of a thumb brushing the scratched stone beneath the market arch.
-
-“A mark in a wall?”
-
-“A sincere one.”
-
-“Then I accept.”
-
-Lethra raised a finger.
-
-My hand stopped on the back of the chair.
-
-“One year here,” she said. “First.”
-
-“No.”
-
-“To learn your office. To understand what you can do. Under my eye.”
-
-“You can teach me while walking.”
-
-“Orra.”
-
-That was the name I had worn in this last life. Lethra said it very softly. The light in the room dimmed a little, except for the square of sunlight. Its owner drew her feet into it.
-
-“You walked out with the midsummer procession wearing a mask,” Lethra said. “I had to keep the living out of the orchard for seven years while we established how you had done it.”
-
-“The dancer was sick.”
-
-“You knew the dance.”
-
-“I practised. They came every year.”
-
-I remembered the mask's heavy tassels brushing my neck, the living dancers' hands hot in mine. We had passed through the gate singing. I had nearly wept at the smell of their sweat.
-
-Outside the gate, the living had gone on in their bodies. I had had to be born into mine. My next triumph was learning to sit up.
-
-“You persuaded your mourners to put your favourite song into the funeral rite,” Lethra went on. “You waited for the next singer to take a breath and followed it back.”
-
-“That one took longer.”
-
-“Forty-one years.”
-
-“He had a difficult voice to learn.”
-
-“I have closed those ways. The visitors are counted going in and coming out. Nobody sings your song at the gates now. The orchard has been examined from its roots to its highest branch.”
-
-She let me look at the new wall through the window. There was no vine on it, no tree growing near it. Along its top, small figures walked in pairs.
-
-“I believe you can find another way,” she said. “That is why I am making this offer. I also believe it may take you a very long time.”
-
-The chair waited, solid and beautifully made. A thousand years, and they had finally found something I badly wanted. I imagined getting up in the morning without having to plan the order in which I bent my joints. Learning the fiddle properly. Going to see what was on the other side of the mountains without calculating how old I would be when I got home.
-
-One year here was a cheap price.
-
-Lethra knew it. She was watching my face now, not the window.
-
-I took my hand off the chair altogether.
-
-“It's a lovely offer,” I said. “But I've lived through several arrangements that were supposed to become more reasonable next year.”
-
-“This isn't a prison.”
-
-“Then let me leave.”
-
-The bronze-handed god lowered his hands. Nobody spoke for a while.
-
-“Today,” I said. “With the knees. I'll come when the council calls, the same as the rest of you. I'll learn what I need to learn. But if I take a place here, I take it as one of you.”
-
-Lethra looked at the table. The blue light had reached the edge of the coast.
-
-“You can find him whenever you want,” I said.
-
-“Yes.”
-
-“No guards.”
-
-“No.”
-
-“No wall.”
-
-She looked out at the orchard. One of the figures on the new wall had stopped to adjust a sandal. His companion waited, facing the other way.
-
-Lethra shut her eyes for a moment.
-
-“If I can always find you,” she said, “I can teach you wherever you are.”
-
-I waited.
-
-“There will be rules.”
-
-“Yours too?”
-
-“Ours too.”
-
-“And you will always know where I am.”
-
-She opened her eyes. “Always.”
-
-I considered that. There were disadvantages. I had liked being difficult to find. On the other hand, after seventeen lifetimes of being searched for, it would be interesting to make someone keep up.
-
-“Then,” I said, “we have an arrangement.”
-
-“Sit down, Orra.”
-
-I sat.
-
-The cushion was as good as I had feared.
-
-Lethra set her hand against my chest. Something warm opened beneath it. I dragged in a breath, not because I remembered to, but because my lungs insisted. My heart struck so hard that I caught the arms of the chair.
-
-The wood pressed against the soft pads of my fingers. My knees were warm. I straightened one leg, then the other, and began to laugh.
-
-“Orra,” Lethra said, and her voice had changed. There was room in it now for mine. “Will you hold the office you have asked for?”
-
-“Yes.”
-
-“Then we acknowledge you.”
-
-The other gods spoke after her. Beneath the many voices, I heard a little click.
-
-All around me were ways out.
-
-I felt the room's doors and windows, the narrowness beneath the eaves, the space between a guard's attention and the thing he believed he saw. Farther off, little gaps opened in the dark: scratched circles, chipped doorposts, a roughly drawn wheel beneath a market arch. I could feel where hands had touched them.
-
-On the black table a new golden light burned.
-
-The wheat-haired woman stood. “Welcome, sister. We have prepared—”
-
-“Thank you,” I said. “I shall want to see all of it.”
-
-I reached for the small broken circle I remembered. My fingers met hot stone. A man on the other side of it swore as my hand appeared above his basket of peppers.
-
-I put my other hand through, took hold of the arch, and pulled.
-
-For once I did not have to grow teeth first.
-
-My feet landed on dusty paving. The sun hit the parting in my grey hair. I could smell peppers and frying batter and a mule that had been doing its best on a hot day.
-
-Behind me, through the gap I had made, Lethra bent over the black table. My golden light had moved to the city. She laid a finger beside it.
-
-We looked at each other.
-
-Then I let the way close and went to buy a pepper cake.
-
-The cook wanted three coppers. I had no money, which felt like an oversight in a goddess. While I was considering my credit, Lethra laid six coins on his counter.
-
-“Two cakes,” she said.
-
-She had arrived in a doorway across the street. Above it hung a little earthen figure of a woman with a silver pin in her hair. I had passed it for years without once considering where it might lead.
-
-The cook looked from her to the coins. He put an extra cake on the plate and retreated to the far end of his pan.
-
-I carried the plate to a low table in the shade. Lethra followed with two stools. She set mine where she could sit opposite me.
-
-I moved it a little nearer the street.
-
-We ate. The cakes were too hot. I burned my tongue and was delighted.
-
-Lethra took a careful bite of hers. A flake of crisp batter fell on her violet gown. She picked it up and ate that too.
-
-“Well,” she said. “I know exactly where you are.”
-
-“How are the knees?”
-
-She looked down. “Mine?”
-
-“There's a mountain north of here. People have begun climbing it from the other side. Apparently the top isn't where we thought.”
-
-“You have been a god for less than five minutes.”
-
-“And you've already found me. We're both doing splendidly.”
-
-I finished my cake, licked the pepper from my fingers, and stood up.
-
-Lethra looked at the comfortable stool I had left her. Then she folded the last cake in a scrap of paper and came after me.
+“Right,” she said. “This one here is the tail.”

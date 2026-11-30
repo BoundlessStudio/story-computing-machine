@@ -1,953 +1,191 @@
----
-title: The Sky in His Teeth
-created: 2026-10-16
-canon: false
----
+My first familiar arrived three years late and slept across my face for five nights before I found out how much he weighed. I took him down to the fish market and put him on a scale.
 
-My familiar arrived three years late, ate the fish I had been saving for supper, and spent his first two nights asleep across my face.
+“Twenty pounds even,” said the fishmonger.
 
-On the third morning I found the basket.
+The cat reached into the tray of herring without getting up.
 
-He watched me put his blanket inside it. He was long-haired and white beneath, gray above, with cream behind his ears and a tail that appeared to require a separate spine. The produce seller downstairs had weighed him for me: twenty pounds, not including the stolen fish.
+“Twenty pounds and a herring,” said the fishmonger.
 
-“In,” I said.
+At sixteen I’d done the familiar rite in a room full of girls who left with hawks and foxes and, in one case, a little green thing that gave excellent legal advice. All I got was a tug on the silver thread around my wrist. My examiner said it was probably a draft and gave me the shears.
 
-He stepped onto my bed.
+I’d felt two more tugs while she was talking. At the second one I let a little thread slip through my fingers. I gave back the shears. After a while I started using the thread to tie back my hair.
 
-“I am returning you.”
+Three years later it came loose while I was mapping the lunar craters. It ran up through the slit in the observatory roof, went taut, and hauled a large orange cat into my lap. He licked the inside of my wrist once, walked across the wet ink, and went to sleep.
 
-“Put your hands out.”
+I called him Turnip. I’d had a long shift.
 
-“No.”
+He took an immediate interest in my work. I’d been trying to qualify to send survey instruments through gates, which meant learning to fit a gate around an object closely enough that the air pressure on the far side wouldn’t blow out the windows. Turnip kept sitting in the practice frame. The first time, I picked up the whole frame to tip him out. He settled his chin more firmly on his paws and let the frame slide right over him. I finally chalked a circle around him and said the word to open it.
 
-“Then you will learn nothing.”
+He took a breath. His ribs brushed the chalk, and the gate shut.
 
-I had waited three years to hear a familiar say that. I put the basket down harder than necessary and held out my hands.
+I made the circle wider. He cuffed my chalk out of my hand.
 
-The cat stood on the coverlet. His front paws were enormous, the left one turned slightly outward. There was a pale green eye on either side of a pink nose. Nothing about him suggested remorse.
+After the third time I got the idea. I drew the circle snug against his fur and kept the chalk moving as he breathed. The line moved with my hand. He stepped through, one shoulder dipping and then the other, and I found I could adjust the circle fast enough to let him pass without so much as ruffling his fur.
 
-“Close your eyes.”
+He came back through headfirst, grabbed the chalk in his teeth, and scratched a line through my best lunar map.
 
-“You'll run away.”
+I put him in a basket and took him to the Familiar Office.
 
-“I am not running anywhere.”
+I was trying to get him off the return form when Vale came in.
 
-This was true. He preferred to be carried between places less than six feet apart.
+Everyone in the kingdom knew Vale by sight. During the war he’d bound an enemy fleet to the surface of the sea. The tide had gone out from under it. There was a painting of the admiral coming down a rope ladder to surrender, with thirty-seven ships hanging overhead.
 
-I closed my eyes. He stepped into my arms, first the broad weight of his chest, then his hindquarters. I had to draw him against me. His purr shook my breastbone. Each time it settled into a rhythm there was a small hitch, as though he were remembering something amusing.
+The clerk stood so quickly that her stool hit the wall.
 
-“Know where I am,” he said.
+Vale looked at me, looked at the silver thread, and then bent down until his eyes were level with Turnip’s.
 
-“On me. Again.”
+“Master,” he said. “Are you accepting apprentices again?”
 
-“More particularly.”
+Turnip removed one paw from the return form. Under it, in the box marked REASON FOR RETURN, he’d left a damp pink print.
 
-His left paw was on my wrist. His ribs moved against the inside of my elbow, and one hind foot braced against my stomach. The weight was familiar already. At night it had pressed the backs of my earrings into my neck and pushed my long dark hair, blue ends and all, into my mouth.
+“I’ve got one,” he said.
 
-When he climbed down, my arms remained in their awkward curve.
+I’d heard him make plenty of noises. I’d never heard him make a consonant.
 
-“Open your eyes.”
+“You can talk?”
 
-He was on the windowsill across the room. Below him his shadow lay long on the floor.
+“Yes. I’d rather have been asked how I was getting on.”
 
-“Now bring me back.”
+“How are you getting on?”
 
-“How?”
+“You were about to return me.”
 
-“Let the shadow open where you felt me. Hold it open until I step through.”
+Vale pulled a folded chart from his coat. He spread it on the counter and weighted the corners with the clerk’s inkpots. I recognized my own lunar map, copied by the day staff. The line Turnip had scratched through it had been copied too.
 
-“I called you three years ago.”
+“Eleven degrees across at dawn,” Vale said, putting a finger on the scratch.
 
-“Try a shorter distance.”
+Turnip leaned over the chart. “It was six when I marked it.”
 
-I knew a pattern for making a thing go where it was wanted. I had used it to bring a needle off the floor. I shaped it between my palms, put a cat into it, and pulled.
+I went to the window. I’d made that map during daylight, from measurements taken earlier in the week. The moon was up now, a chalky crescent above the western roofs. Something had taken a bite out of its lower tip. As I watched, the bite deepened. A strip of blue sky went with it.
 
-A white shape rushed up from the shadow. I closed my hands.
+“The moon’s still there,” Turnip said from the counter. “It’s eating the sky between us and the moon. It’ll get to the ground eventually. We should go upstairs.”
 
-For an instant there was a magnificent cat in my arms: long-tailed, green-eyed, perfect as a painted familiar in a college prospectus. Then my fingers met through its chest. It came apart into cool gray wisps.
+The clerk pushed his basket across the counter. Vale picked it up. Turnip hopped down and walked past him.
 
-The actual cat remained on the sill.
+On the observatory stairs I asked whose apprentice I was supposed to be.
 
-“You shut it,” he said.
+“Master Sorel’s,” said Vale.
 
-“I had you.”
+I looked down at the cat.
 
-“You had a picture.”
+“Turnip’s fine,” he said. “I’ve answered to it this long.”
 
-“What was I supposed to wait for?”
+Three years earlier, a star had fallen toward the capital. I remembered the bells and my mother dragging our mattress into the cellar. I remembered being called out of bed the next morning to take my familiar exam. By then the sky was clear, and the city had been told that Master Sorel had seen to it.
 
-“Me.”
+“I sent the star into a place outside the sky,” Turnip said. “I made a little hole to put it through. Something on the other side took hold of the edges.”
 
-He jumped down. I looked at my empty hands, then at the basket. At nineteen I had failed the college examination over a jug, with a brown stray watching from the examiner's sill. The examiner had passed my copy, but then I noticed that it lacked the maker's thumbmark beneath the original's handle; I tried to put it in and broke the handle off. Perhaps an animal capable of answering a question would have helped.
+“What did you do?”
 
-The cat stopped in the middle of the floor.
+“Left my body stretched across it. I could make myself another one. I needed whiskers to feel my way along the tear. A cat seemed sensible at the time.”
 
-His shadow kept going.
+“Why didn’t you come straight back?”
 
-It flowed toward the window in a thin black strip. The bed's shadow followed. So did mine.
+“I went after what it had already swallowed. Took me a year to find it all. The way back took two.” He paused on a step to bite at a burr between his toes. “I could hear the familiar calls in there. Most of the threads pulled hard for a minute and snapped. Yours gave me a little slack when I pulled.”
 
-I looked outside.
+“I thought there was something on the other end that might be scared.”
 
-A piece was missing from the morning.
+“There was.”
 
-Above the opposite roof, a clean black wound had opened in the pale sky. A cloud passed behind it and did not come out. Along one edge shone a row of stars, hard and bright in daylight. As I watched, the last star slid sideways and vanished.
+I took the burr out for him. He let me.
 
-The cat's ears went flat.
+On the roof, the observatory’s brass instruments were all pointing west. Wind rattled through their tubes. Below us, people had stopped in the streets and were looking up at the dark that ran from the moon to the horizon. The far end of it had reached the mountains. One by one, the snowy peaks went out of sight.
 
-He made a sound I felt in my teeth.
+Vale unbuttoned his sleeves.
 
-Somewhere far away, something answered.
+“How long can you hold it?” Turnip asked.
 
-“Get your boots,” he said.
+“Come back while I still have both hands up.”
 
-***
+Turnip turned to me. “I’m going to put the sky back. I need you to make me a way home.”
 
-I was still working a knot out of the second bootlace when a line of fire opened down the middle of my door.
+I looked at the spreading dark. “I can barely make a gate for a telescope.”
 
-The wood divided without burning. Through the narrow gap I saw a mountain under stars, then a green sea, then a man standing on a black stair. He stepped into my room. The door closed behind him.
+“You made one for me yesterday. Do it again when I pull the thread. Keep the gate close to my skin. Any room you leave around me is room for that thing to come through.”
 
-He wore a dark coat lined with red. His mustache was streaked with gray, and there were white scars across the knuckles of both hands. Around his right wrist ran a chain whose links were little burning animals. They moved their heads as he passed.
+He put a paw on my wrist. The thread tightened. Through it I felt a small pressure beneath my own ribs, then the expansion of a breath that belonged to him.
 
-I knew his face. Everybody knew Lord Varras's face. In the cheap woodcuts they put broken fortresses behind it.
+I knew that breath. I’d spent five nights with my nose jammed up against it. There was a quick second lift after the first, from the effort of getting air past his purr.
 
-His eyes went first to the window.
+“You could have slept next to my head,” I said.
 
-Then he saw the cat.
+“I tried that the first night. You rolled away.”
 
-The chain tightened around his wrist.
+Vale stepped onto the parapet. He raised his left hand and named the mountain at the northern end of the range. I felt the whole tower shift under my feet. A white line came up from the stone at its base, ran along the streets and out across the plains, and climbed the mountain to its peak.
 
-“Master Thrum?”
+He named the river mouth next. Another line went out across the fields. When it struck salt water, the tide jumped high enough to show silver in the evening light.
 
-The cat sat down on my rejected basket.
+He named four more places. The lines rose off the earth together. He brought his hands apart, and the dark overhead stretched until I could see its edges. All across the city, windows burst outward. Vale’s boots slid to the lip of the parapet. His arms stopped moving, and the dark stopped halfway down a mountain.
 
-Varras bowed. It was not a court inclination. He bent so far that I could see a burn through the shoulder of his coat.
+Turnip sprang onto the empty air.
 
-“Are you accepting apprentices again?”
+For a moment I could see him from below, all four feet spread, his belly hanging in its usual generous curve. Then he caught the underside of the sky with his claws and climbed in.
 
-I had one boot in my hand.
+Inside, something glittered. I thought it was the few stars that had come out in the west, reflected off the observatory glass. Then Turnip caught one of the lights in his teeth and backed away with it. A whole winter constellation unrolled behind him. Its stars came apart from one another, gaining a hundred light-years of distance in the time it took him to turn his head.
 
-“He's mine,” I said.
+He put a foot out and caught a pale curve. He walked it around until it met the severed tip of the moon. The crescent came whole. People in the street cheered, and I wanted to yell at them to save their breath.
 
-Varras looked at me.
+Turnip reached deeper. A blue sky came out of the hole in a great twisting sheet. Daylight ran over the mountains and down their flanks. Snow shone where the evening had already gone dim. For a moment the capital had sunlight from two directions, and every chimney cast two shadows.
 
-“My familiar. I'm returning him.”
+The thing in the dark closed on his hind leg.
 
-For a moment the most feared sorcerer in the kingdom looked genuinely at a loss.
+Vale shouted a word I felt in my teeth. The river below us stopped. Every boat on it lurched forward on dry stones. The whole length of the river rose, twisting bright above its bed, and Vale drove it across the mouth of the hole. The dark bit down on water. Turnip tore his leg free.
 
-Thrum got up, stepped into the basket, and settled on the blanket.
+The hand Vale had used to lift the river dropped to his side. Blood came out of his sleeve and ran down the wall.
 
-“It has reached the upper sky,” he said.
+“Now,” he said.
 
-“I know.” Varras opened his hand. Three of the little animals on the chain had gone dark. “I drove it off the western roads. It learned to feed between them.”
+I felt for a tug. There was none. Turnip had both front paws hooked into the two edges of the sky. He was pulling them together. Everything he’d brought back was sliding toward the join. He needed to hold it until the edges caught.
 
-“How long?”
+His hind leg was dangling. Even if he let go, there was nothing under him to push off from.
 
-“Since the winter you died.”
+I thought of him sitting perfectly still while I lifted the practice frame over his head.
 
-I lowered the boot.
+I looped the thread over my chalk. It ran out from the roof to the far side of the tear. I had a way to put a gate there. I’d been thinking all along of opening it in front of him.
 
-Thrum's tail moved once.
+“Keep your paws where they are,” I called.
 
-“You were dead?”
+I drew around the tip of his tail.
 
-“Eighth life.”
+The gate caught there, a little ring of light out in the dark. I walked the chalk forward along the thread and felt the tail come through into the air beside me. It lashed against my sleeve. I widened the gate at his hindquarters. His good leg pushed out straight. He tucked the injured one in tight, and I brought the line in under it. Something pressed through at the hock, cold enough to stick my fingers together. I tightened the line until it let go.
 
-I looked from him to Varras. The sorcerer was looking at the cat as though he were both someone he had missed and someone he had never seen before.
+The gate reached his ribs. I felt a breath coming and made room for it. A second rise followed. He was purring in there, a small thin grind I’d have missed if I’d only ever heard him do it when he was pleased.
 
-“He was brown,” Varras said softly. “Small enough to sit inside my coat.”
+As his head came through, I pinched the line shut beneath his chin. The thread ran hot across my fingers. I had a ring around each front leg now. His paws were still far apart in the dark, each set of claws buried in a piece of sky.
 
-“Ninth,” I said.
+“Nearly,” he said.
 
-Thrum flicked an ear.
+Above us the suspended river came apart. Water fell on the city in long glittering ropes. Vale caught the parapet with his good hand and said the name of the smallest hill in the kingdom. I knew it from the surveys. Two children could race each other to the top. A line came up from it and went taut.
 
-“That's why you were late?”
+Turnip closed his front paws.
 
-“Milk. Mice. Remembering my name. It takes time to grow.”
+Across the capital, the two shadows of every chimney drew together. The sunlight on the mountains went slowly pink. I drew the gate down to two little circles around his wrists, then two around his toes, and then there was twenty pounds of cat falling into my arms.
 
-A cold wind came through my window. Outside, someone shouted. The cloud was still vanishing into the black gap, steadily, like cloth being drawn through a ring.
+The sky held.
 
-Varras flexed his wrist. Far above the roofs, a line of silver fire drew taut.
+I sat down hard on the roof. Turnip climbed up my chest and tried to get his chin onto my mouth. I put a hand under his injured leg. He stopped climbing.
 
-“Can you hold it?” Thrum asked.
+“Are you going to keep me?” he asked.
 
-“If I can get the Hart around its throat.”
+“I paid the fishmonger for that herring. You owe me three pennies.”
 
-“Then do that.”
+“I have money buried under the palace.”
 
-“And afterward?”
+Vale sat down beside us, cradling his arm. “How much money?”
 
-“We go inside.”
+“You can come and dig, apprentice.”
 
-Varras's expression changed. I thought it might be relief, until I saw him swallow.
+Vale laughed once. He looked out over the city, where the bells had started ringing and water was still spilling from the gutters. Then he put his good hand out and rubbed Turnip between the ears. Turnip closed his eyes. Neither of them said anything for a while.
 
-“Of course,” he said.
+We went back up to the roof two nights later. Vale had his arm in a sling. Turnip had a splint, which he’d already learned to use to knock things off my desk.
 
-The chain uncoiled.
+He asked for my lunar map. I spread it on the parapet, using his basket to hold one end down.
 
-It passed through the window and kept passing. Link after burning link slipped over the sill, though there had never been enough chain around his wrist to reach the door.
+“See that ridge?” He planted a claw just inside the ragged edge of a crater. “Set a gate there.”
 
-Thrum jumped onto the bed.
+I waited for him to tell me what we were sending through. He sat down and put his tail over his feet.
 
-“Pick me up.”
+I set the gate wide enough for the three of us and stopped with the chalk still on the stone. I could feel the whole weight of the air at my back. I drew a second line, close against the first, and let a bubble of our air swell out between them. When it settled over the ridge, I opened the gate. Dust came through first and hung in the lamplight. Then I saw the ridge, sharp and white, and beyond it the long shadows of mountains no one had ever stood on.
 
-“Inside what?” I asked.
+Turnip got up. I bent to carry him over the sill, but he went through on his own, lifting his splint high with every step. He stopped a little way up the ridge and looked back.
 
-The wound in the sky opened a little wider. For the first time I could see teeth.
-
-***
-
-Varras walked up the outside of the house.
-
-He did not climb. He stepped from my sill onto empty air, turned his foot, and put it against the wall. His coat hung sideways. He looked back at me.
-
-“Keep your hands on your master.”
-
-Thrum was heavy against my chest.
-
-“I have no intention of dropping him.”
-
-“Keep hold so you'll know where he really is.”
-
-The cat put one paw on my shoulder and looked over it. My shadow rose from the floor, climbed the wall, and spread itself across the open window.
-
-Through it I saw a narrow road under an unfamiliar night.
-
-“Step,” Thrum said.
-
-I stepped.
-
-My boots struck something hard. I was standing above the roofs on a strip of darkness no wider than a footpath. On either side, the town fell away into daylight. Ahead, the road curved upward into the wound.
-
-The air smelled of cold iron.
-
-I tried not to look down. This proved difficult because looking straight ahead meant looking at the thing eating the sky.
-
-It had no eyes. Its head was a black wedge, smooth as wet stone, and its mouth opened along half the horizon. Inside were stars. Not reflected stars: some went out as its jaws worked, and others flared through the thin skin beneath its throat.
-
-I could hear them. A high, continuous singing came through the dark, with gaps where voices stopped.
-
-Varras stood on the point of the college tower.
-
-He raised both hands.
-
-The daylight above him broke into twelve bright pieces.
-
-They turned, and I understood that they were antlers.
-
-A creature unfolded from the heavens, its shoulders towering above the eastern hills. Stars burned beneath its translucent skin. Its great chest expanded, and wind flattened every tree in the court below us.
-
-The Hart lowered its head.
-
-Varras threw his chain.
-
-It passed between the antlers, looped around the devourer's throat, and pulled tight.
-
-The sky struck back.
-
-I fell to my knees. Thrum's claws caught in my coat. The road bent under me like a branch.
-
-The devourer rolled. Its mouth swept across the morning. An entire ridge of cloud disappeared, leaving a hard blue edge behind it.
-
-Varras did not let go.
-
-His boots cut grooves in the tower stone. He drew one hand toward his chest, slowly, as though dragging a loaded cart by a single rope. The living Hart braced its front legs across the sky. I saw the muscles move beneath its stars.
-
-Another link went dark.
-
-“Master,” Varras said.
-
-It was not loud, but I heard it.
-
-Thrum sprang from my arms.
-
-He landed on the road in front of me, crouched, and put his teeth into the dark beneath his feet.
-
-For a moment he looked absurd: a fat cat trying to bite his own shadow.
-
-Then he pulled.
-
-The road split.
-
-Through the opening came a light so fierce that I covered my face. In it I saw a sea standing on its edge, a ringed moon caught in black reeds, and something long and golden beating against a membrane.
-
-The cat dragged the opening wider with both front paws.
-
-“Inside,” he said.
-
-I crawled after him.
-
-
-***
-
-We came down on a ledge that ran along the inside of the creature's throat.
-
-Beneath it hung the sea I had glimpsed. Waves rose and broke downward into a depth full of blue fire. Above us, the ringed moon turned slowly among black strands thicker than trees. Light from it moved across my brown hands.
-
-Thrum shook himself.
-
-“Stay where things resist you.”
-
-“What?”
-
-He pushed his head against my shin.
-
-“That is me. That is you. Something happened between us. Remember.”
-
-Ahead, the ledge broadened into a staircase.
-
-At the top of it was my room.
-
-The door stood open. My bed was made. A small, elegant white cat sat on the windowsill, and there was a letter on the coverlet with the college seal in blue wax.
-
-I stopped so abruptly that Thrum's tail struck my leg.
-
-The little cat turned. It had clear green eyes and an expression of tender intelligence.
-
-“That's not you,” I said.
-
-“Test it.”
-
-I reached through the doorway.
-
-My hand met a flat, cool surface. The room remained perfect behind it. The cat moved its head again, exactly as before.
-
-I pressed harder. Nothing pressed back. The image of the letter had no thickness.
-
-“It makes places where you want to go,” Thrum said. “Then it swallows what steps toward them.”
-
-The stair folded shut.
-
-A row of small teeth closed where the doorway had been.
-
-I pulled my hand back. Thrum hooked one claw into my trouser leg and led me on.
-
-We walked beneath the inverted sea. I could see ships in it, their sails hanging motionless in the wrong direction. Behind the moon were other lights: a red sun no larger than a house, a great turning wheel of birds, a city whose towers were bells.
-
-“Are those real?”
-
-“Some.”
-
-“How can you tell?”
-
-“I have been there.”
-
-He sprang onto a narrow ridge and waited while I climbed after him.
-
-“Did you used to be a man?”
-
-“No.”
-
-“Ever?”
-
-He looked back at me.
-
-“No.”
-
-I put a hand against the wall. It was warm and slightly yielding. Far beyond it, Varras's chain made a sound like a thousand doors being dragged open.
-
-“But you're a sorcerer.”
-
-“Yes.”
-
-“Who taught you?”
-
-“Several people. A fox. Something under a mountain whose name I cannot pronounce in this mouth. I paid attention.”
-
-He set off before I could ask about the other mouths.
-
-The ledge trembled.
-
-Through a long opening in the wall I saw Varras outside. He was no longer on the tower. He stood between two points of the Hart's antlers, one foot on each, with the chain wrapped round both arms. The creature's throat had begun to slide through the binding.
-
-Varras pulled the antlers toward one another.
-
-The Hart bellowed.
-
-Stars spilled from its open mouth, struck the chain, and became new links. They ran down the binding in a blaze, tightening it around the black flesh.
-
-The pressure lifted me off my feet.
-
-Thrum caught my sleeve in his teeth. For a moment I hung over the inverted sea with a twenty-pound cat holding me by my coat.
-
-I found the ledge with one boot, then the other.
-
-Outside, Varras lowered his head between his shoulders and took another turn of chain.
-
-Blood ran from one palm. He did not look at it.
-
-“He can't hold that forever,” I said.
-
-“No.”
-
-Thrum moved faster.
-
-“What was it before?”
-
-“A thing under roots. I hunted it in my fourth life. In my eighth it found a tear in the night and swallowed its way through.”
-
-“You stopped it?”
-
-“I bound the tear shut.”
-
-“Then you died.”
-
-“Yes.”
-
-Below us, something enormous moved beneath the sea. Its passage drew whole islands across the underside of the waves.
-
-“I didn't do that to you,” Thrum said.
-
-“What?”
-
-“The three years. They were not a lesson.”
-
-I had not thought he was capable of hearing something I had not said.
-
-“I know.”
-
-“I had to learn where my feet were again.”
-
-He jumped a gap in the ledge. I put one hand down to follow, and the stone beneath my fingers vanished.
-
-The passage lurched.
-
-Thrum landed on the far side. Between us there was now thirty feet of open dark. The inverted sea was falling through it in slow, bright pieces.
-
-I backed against the wall.
-
-“Don't try the jump,” he said.
-
-“I wasn't.”
-
-“Good. Bring me back.”
-
-I stared at him.
-
-The sea gave a deep cracking sound below us.
-
-“Now?”
-
-“Now.”
-
-I held out my arms. They were shaking.
-
-“Not a picture,” he said.
-
-I remembered his weight against me. The left paw on my wrist. The uneven purr. I let my shadow open across the inside of my forearms.
-
-It felt like letting go of something I had been clenching all my life.
-
-At the far side, Thrum's shadow lengthened toward mine.
-
-I felt fur.
-
-I nearly closed my hands.
-
-“Hold,” he said.
-
-There was no weight in the fur. It was only the shape I had supplied.
-
-I made myself open my fingers again.
-
-“Where are you offering to put me?”
-
-“Here.”
-
-“Then make room.”
-
-I lowered one forearm, the way I had learned to do at night when he insisted on fitting between my cheek and my shoulder.
-
-Something pressed against the new space.
-
-A paw hooked my sleeve. I felt his chest turn, much heavier than the smooth, comforting picture had been. His purr began against my wrist, stopped while he made an adjustment, then returned with its familiar hitch.
-
-The shadow opened.
-
-Thrum came through it all at once.
-
-My knees hit the ledge. I held him against me, his hind feet digging into my stomach. Behind him, the far side of the passage broke away and fell into the sea.
-
-“When?” I gasped.
-
-“When I am here.”
-
-He pressed his forehead under my chin.
-
-I felt him settle, completely. Then I let the opening close.
-
-For a moment I could do nothing but sit with my face in his fur.
-
-“I did it.”
-
-“Yes.”
-
-“I actually—”
-
-The wall burst open beside us.
-
-A section of chain thicker than a road drove through the dark. Its links were blazing stags, each one running inside the next. Between them I saw Varras's raised hands and the devourer's jaw lifting against the sky.
-
-Thrum climbed onto my shoulder.
-
-“Be pleased while moving.”
-
-I got up.
-
-***
-
-Beyond the broken wall the creature opened into a country of captured heavens.
-
-There was no floor. Roads ran between pieces of night: a curve of white desert, the underside of a forest, steps cut into the rim of a pale sun. Each island of matter carried its own wind. The air was full of bells and wings and voices I could not understand.
-
-Far overhead, the blue morning of my own town showed through a narrow slit.
-
-Varras's chain crossed it.
-
-He was holding the creature's jaws apart.
-
-Thrum sprang from my shoulder onto a strand of dark stretched toward the center.
-
-“What do we do?”
-
-“We put back what it ate.”
-
-“You know all of it?”
-
-“No. Enough to find the way out.”
-
-He looked up.
-
-The star I had seen vanish above the roofs hung in front of us. It was a small golden beast, tightly curled, with six legs folded against a body like molten glass. Its light pulsed between my fingers when I raised a hand against it.
-
-A black membrane held it in place.
-
-Thrum touched the membrane with his nose.
-
-“This one. I slept beside her fire in my second life.”
-
-The golden creature opened an eye.
-
-Thrum put his front paws against the dark.
-
-Lines of white appeared beneath them.
-
-They spread.
-
-I watched a sky begin to assemble itself where his claws rested. First a curve of cloud, then a blue so deep that looking into it hurt. The membrane stretched across it, resisting.
-
-The cat bared his teeth.
-
-The golden beast uncurled.
-
-A foreleg came through the membrane, then a long bright head. Warmth struck my face. Its body followed, unfolding to a size that made the night road sway beneath us.
-
-It leaped.
-
-For three strides it ran across the air. Then it passed through the slit above us and became a point of gold in the morning.
-
-The wound in the sky grew smaller.
-
-Thrum's back rose and fell.
-
-I could smell singed fur.
-
-“Only what you knew,” I said.
-
-“Only what I knew.”
-
-He stepped forward.
-
-The roads around us began to turn.
-
-Beneath their broken edges I glimpsed older roads, thinner and stranger, laid beneath the stolen ones. Thrum walked among them with his tail high. Each time his paw came down, a dark seam opened, and something trapped behind it began to move.
-
-The wheel of birds broke free.
-
-Their wings struck together like hammered shields. They poured through the slit in a torrent of white, dragging a long stream of daylight behind them.
-
-The road beneath us caught in their wake and swung sideways toward a deep crease in the dark.
-
-The devourer screamed.
-
-The sound went through my bones. I fell onto my hands, and my shadow nearly tore away from my wrists.
-
-Thrum turned back.
-
-“Here.”
-
-He stood at the edge of the crease. No light reached its bottom.
-
-“I have to go down.”
-
-“Then I'll—”
-
-“No. Keep the return outside the jaws. Don't follow me in.”
-
-I looked into the crease. Along its walls were thousands of pale curves. Jaws, I realized. The creature had folded its first wound around everything it swallowed.
-
-“I knew it before that opened,” Thrum said. “I can close it. But the things inside must come out first. Then Varras must bind the seam to the Hart. My binding died with me.”
-
-His whiskers were shining.
-
-“If the fold shuts behind me, I cannot make an outside from within it. Varras has no free hand. You hold the return.”
-
-I held out my arms.
-
-He stepped into them again. His fur was hot. Beneath it his breathing was fast, but the weight was the same weight that had woken me in the dark.
-
-I pressed my cheek against the back of his head.
-
-He allowed this for a moment.
-
-Then he wriggled until I let him down.
-
-“Why me?” I asked.
-
-“Because you noticed the thumbmark.”
-
-I stared at him.
-
-“The examination. You had already passed. Then you took your work apart because something particular was missing.”
-
-“The handle broke.”
-
-“Yes. I thought you needed teaching.”
-
-“There was a brown cat on the sill.”
-
-“Yes.”
-
-He put one paw into the dark.
-
-“I didn't choose you for this,” he said. “We are here now.”
-
-Then he went down into the fold.
-
-
-***
-
-At first I could follow him.
-
-His white back moved between the pale curves. Each time he passed beneath one, a line of light spread behind him. The folded jaws shuddered.
-
-Then the darkness filled with cats.
-
-A brown cat crouched on a ledge below me. A thin black one stood on a moonlit stair. Farther down was a red cat with a torn ear, and beyond it a gray one scarcely larger than a kitten. They looked up together.
-
-The white cat kept walking.
-
-I fixed my eyes on him.
-
-Something struck the creature from outside. Through the slit overhead I saw the Hart's antlers drive beneath the lower jaw. Varras stood between them with both arms spread, holding the jaws apart as the devourer tried to swallow the constellation.
-
-Its teeth came down around one antler.
-
-A star burst.
-
-Varras pulled his right hand free of the chain.
-
-I thought he had lost it. Then he reached into the wound in the Hart's crown and closed his fist around the escaping light. He dragged it into a new point of the antler, white fire running between his fingers.
-
-The constellation lifted its head.
-
-The devourer's jaw rose with it.
-
-Down in the fold, Thrum became a small, brilliant outline.
-
-I felt him in my arms.
-
-Relief came so violently that I almost sobbed.
-
-His fur lay against my wrists. His chest was heavy. The purr had its little hitch. I drew him toward me, already imagining how I would get back to the road.
-
-Then I saw the white cat below.
-
-He had not turned.
-
-The weight in my arms settled, perfectly, into the position in which I had last held him.
-
-I remembered the cat in the college prospectus.
-
-My fingers began to close. The ledge shook under me. Somewhere below, an island of captured night broke free and rose like a sail.
-
-I wanted the cat in my arms to be him.
-
-I lowered my left elbow.
-
-The weight did not change.
-
-The purr went on exactly as before.
-
-At night Thrum had always objected to that movement. It took away the shelf on which he laid his chest. He would brace his left paw, twist his back, and shove his hindquarters into the space I had made. I knew because he had done it six times while I was trying to breathe.
-
-The thing in my arms only purred.
-
-I opened my hands.
-
-For a moment I was holding nothing, and I had never been so frightened.
-
-Below me, the white outline vanished.
-
-The other cats watched.
-
-The ledge cracked beneath me.
-
-A narrow path ran along the outer rim of the fold. I took it, keeping my forearms curved around the open return. Wind came up through the break and pulled at my hair. The blue ends struck my lips.
-
-“Thrum.”
-
-My voice came back from everywhere.
-
-Thrum. Thrum. Thrum.
-
-I did not call again.
-
-The path ahead rose into a smooth white floor. At its far end my room stood open once more. I could see my bed, the blanket, the safe, familiar basket.
-
-I kept my weight on the black edge and tested the white surface with the toe of one boot.
-
-There was no resistance.
-
-I drew my foot back.
-
-A weight tugged at the opening across my arms.
-
-Not settled in my hands. Far away, dragging downward.
-
-I moved toward it.
-
-The black edge led out over the center of the fold. Beneath it I could see the pale jaws closing. There was no white cat now. The light between them was widening into a dawn.
-
-Thrum was still casting.
-
-I held my arms out over the closing jaws.
-
-The answering weight struck my wrists and slipped.
-
-I almost pulled.
-
-Instead I moved my right arm, giving the space a different shape. I remembered the way his hind feet searched for purchase against my stomach. The weight rolled, clumsy and annoyed. One claw caught the seam of my sleeve.
-
-That was new.
-
-I held.
-
-The edge beneath me broke.
-
-I fell.
-
-The shadow stayed open across my arms. The jaws rushed up beneath my boots.
-
-Something drove its forehead against my wrist.
-
-Then a chest pressed through, the left paw found my sleeve, and twenty pounds of living cat hit me hard enough to knock the air out of my lungs.
-
-He was hot. His purr had stopped. His ribs moved against me in quick, rough breaths.
-
-I did not close my hands.
-
-He twisted, planted a hind foot against my belly, and settled the whole of his weight into the crook of my arm.
-
-Here.
-
-The white jaws were still below my boots when I let the return shut.
-
-“Got you,” I said, though I could scarcely hear myself.
-
-Thrum looked up.
-
-Between his teeth was a thin blue line.
-
-“Hold,” he said around it.
-
-***
-
-The line widened.
-
-I was falling with the cat against my chest, and the edge of a morning was opening from his mouth.
-
-Wind struck us from below.
-
-It smelled of grass, salt, hot stone, rain on dust. I saw the first road he had torn open beneath my room, then older roads beneath it, unrolling from the fold like roots drawn out of earth.
-
-One came up beneath my boots.
-
-I landed on it and staggered. Thrum sprang from my arms onto the dark in front of me, still holding the blue edge in his teeth.
-
-He pulled.
-
-The first wound opened all the way.
-
-The stolen heavens began to come out.
-
-The ringed moon rolled free of its black reeds. Its rings swept through the chamber, a vast bright plane passing so close that I saw boulders turning in the light. They were mountains, I realized, and the dust around them was made of mountains too.
-
-The moon passed through the creature's mouth.
-
-Behind it came the sea.
-
-It rose whole, carrying its ships, its islands, its deep slow shadows. Water swept upward beside our narrow road. I saw the hull of a ship pass a few feet from my head, its green copper plates shining. Faces stared from its rail.
-
-Then the sea spread across an opening in the sky and was gone.
-
-Thrum braced all four feet.
-
-The blue edge ran between his teeth and out through his whiskers. Each whisker held a different light. Some were colors I could not look at directly.
-
-I could feel the road buckling under his paws.
-
-He was not making the things that escaped. They came out as themselves, moving toward the openings he was restoring. Birds found their own winds. The bell-towered city turned until its foundations lay beneath it again, then passed above us.
-
-Thrum's head shook.
-
-He took another grip.
-
-The dark around the fold drew inward.
-
-The pale jaws became smaller, fewer. Light poured between them. At the center I saw something moving that was not black at all: a narrow, translucent creature with a red seam along its belly.
-
-Thrum lowered his nose.
-
-Along the seam, two edges met.
-
-The devourer convulsed.
-
-The road tilted nearly upright. I dropped to my knees and caught the dark between my hands. Thrum dug his claws into it. Below us, the red seam closed another inch.
-
-He remembered the creature before the wound.
-
-I could see that memory becoming flesh.
-
-The terrible mouth outside began to shrink. Its black skin folded back around a body no longer large enough to hold a single star.
-
-The last of the stolen light rushed past us.
-
-Then Thrum let go of the blue edge.
-
-It snapped upward, spread, and became the morning sky.
-
-We were outside.
-
-The road ran beneath us into open air. Far below were the town, the college tower, and the narrow window of my room.
-
-Above us, the devourer twisted inside the Hart's antlers.
-
-It was still the size of a house. Its body had become almost transparent. Through it I could see the red seam trying to open again.
-
-Varras saw it too.
-
-He came down the antler toward us, each step leaving a print of fire. His coat was gone. His right sleeve hung in black strips, and the chain had cut into both wrists.
-
-“Clear of the belly,” he said.
-
-Thrum turned.
-
-He looked at the open space between our road and the Hart's shoulder.
-
-“Can you step?” I asked.
-
-“No.”
-
-I picked him up.
-
-His weight was simply weight now. I held him with one arm and reached out with the other. The road was unraveling beneath my boots.
-
-The Hart lowered its head.
-
-One point of an antler came beneath my hand.
-
-I stepped onto it.
-
-Varras passed me going the other way.
-
-The chain followed him, all its burning animals running toward the place where his hands were joined. He wrapped it round the devourer once, twice, then caught both turns in his fists.
-
-Varras braced one foot against its belly and hauled the chain tight.
-
-The chain sank into the closing edges.
-
-The seam shone through his body. I could see the lines of his ribs, his heart beating among them, and beyond him the living stars of the Hart.
-
-He spoke a word that made every hair on my arms stand up.
-
-The constellation lowered its mouth to his hands.
-
-Its breath went into the binding.
-
-The devourer's body arched.
-
-The black fold opened a finger's width.
-
-Then the links drew tight.
-
-I heard a sound like a lock being turned deep beneath the world.
-
-The fold was gone.
-
-Where it had been, a line of small stars lay sealed beneath the creature's skin. Its mouth opened and shut. There was only a mouth inside it.
-
-Varras took his hands away.
-
-The Hart lifted the creature between its antlers, turned its enormous head toward the east, and began to run.
-
-We went with it.
-
-The town fell away below us. The restored sky opened ahead, deeper than any sky I had looked at from the ground. Roads curved between its lights. Some were narrow as threads; others were broad enough for the walking cities I could see far beyond them.
-
-The Hart leaped.
-
-For an instant we passed a shore of black sand under three low moons. Something with wings like folded mountain ranges slept beside the water. Beyond it stood a door made of running fire.
-
-I could not speak.
-
-Varras sat down against the base of an antler.
-
-“The wound is bound to the Hart now,” he said to Thrum. “Not to either of us.”
-
-The cat's eyes were almost closed.
-
-“Good.”
-
-“It will keep it beyond the feeding roads.”
-
-“Good.”
-
-I sat against the antler and tipped my head back. The running sky opened above me.
-
-I looked down at him. A little patch of fur beside his nose was singed. His left front paw still turned outward against my arm.
-
-“You should have told me,” I said.
-
-“What?”
-
-“Any of this.”
-
-“I was beginning.”
-
-Varras laughed. It hurt him; I could hear it. He laughed anyway.
-
-Thrum opened one eye.
-
-“Tomorrow,” he said, “we will work on keeping your endpoint steady.”
-
-“Tomorrow?”
-
-“You fell.”
-
-“I brought you back.”
-
-“Yes.”
-
-The Hart ran on. Beneath us the black shore dwindled to a silver curve, and another road opened beyond it. I had never seen anything so beautiful. I wanted to know where it went with an appetite so fierce it frightened me.
-
-“Can we go there?” I asked.
-
-Thrum looked.
-
-“Not today.”
-
-I held him closer. He let me, for once.
-
-For several breaths I had the whole restored heaven in front of me.
-
-Then he climbed onto my shoulder, settled across my face, and began to purr.
+“Bring your chalk,” he said.

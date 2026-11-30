@@ -1,351 +1,179 @@
----
-title: The Last Passenger
-created: 2026-10-04
-canon: false
----
+The city had given Mrs. Vale a medal for keeping the Mercer Bridge up. She used it to level her kitchen table.
+
+“Other leg,” she told me when I bent down to look. “The gold one’s from the province. The city only paid for silver.”
+
+Her kitchen was inside the west pier, forty feet above the river. It had a kettle, two chairs, and a window too narrow to climb through. On the table was a cake with twenty candles and a paper sign that said TEMPORARY ACCOMMODATION.
+
+I knew that sign. In school we’d been shown a photograph of Captain Incredible hanging it over the hatch after the earthquake. He was twenty-three in the picture, grinning. Mrs. Vale had one hand against the cracked pier and was telling the photographer to get out of the way.
+
+“Is it your birthday?” I asked.
+
+“It’s the sign’s.”
+
+There were six of us in the containment team, though only two had come down the ladder. The other four were on the bridge stopping traffic. My partner, Lyle, had a padded case with a tranquilizer gun in it. I had a clipboard because the officer handing out equipment had asked what my power was and I’d said doors.
+
+Mrs. Vale looked at the case.
+
+“If I fall asleep, the bridge stays where it is,” she said. “If I die, it comes down. You might want to know the difference before you open that.”
+
+Lyle set the case on the floor.
+
+Mrs. Vale could tell one thing at a time to stay put. Twenty years ago, with the center span coming down and people still climbing out of their cars, she’d told it to stay. The city had put up a temporary kitchen for her while they figured out how to replace the bridge. Then they’d paved over the cracks, turned the lights back on, and started charging a toll.
+
+Three days ago she’d opened her window and dropped a letter into a passing tour boat. That was how the city found out she intended to let the bridge go at noon.
+
+“What happens at noon?” I asked.
+
+“The tide’s high. Less of a drop.”
+
+“I meant why today.”
+
+She picked up the knife beside the cake. Her hand shook so badly that the tip ticked against the plate. She put it down.
+
+“This morning I couldn’t get the milk open,” she said. “How long do you suppose you can keep something up by being scared to die?”
+
+My radio came alive.
 
 “Attention all heroes, attention all heroes: Switch from subject containment to evacuation. I repeat, evacuate all civilians immediately. Captain Incredible is en route and he is extremely pissed off.”
 
-Copperjack took his hands off Vane's armoured shoulders.
+Mrs. Vale closed her eyes.
 
-He had spent twelve minutes getting them there. The studio floor was littered with copper scales, broken clasps, one whole sleeve of Copperjack's suit. Now he backed out through the hole where the control-room window had been and pressed his earpiece.
+“Oh, good,” she said. “He got my other letter.”
 
-“How long?”
+Something hit the deck overhead. Dust came out of the light fixture. A few seconds later Captain Incredible came down the ladder so fast I heard his palm squeal against the rail.
 
-I couldn't hear the answer. Whatever it was made him look up.
+He had a supermarket cake under one arm. It said HAPPY RETIREMENT, HELEN in blue icing. The cake had slid halfway out of its tray.
 
-“Skylark. Who's left?”
+“The lady at the shop wanted to know what you did,” he said.
 
-“Two staff. The man in the kitchen, and her.”
+“What did you tell her?”
 
-I stood in the control room with a woman who had taken off her shoes. One foot was swelling so quickly you could watch it happen. She held both shoes by their straps and stared through the broken window into the studio.
+“Civil engineering.”
 
-“Mal's in there,” she said.
+She laughed. He put the cake down and looked around the room. He saw the strip of daylight where the pier had cracked away from the ceiling. He saw the three dead kettles lined up on a shelf for parts. Then he saw the case at Lyle’s feet.
 
-Copperjack looked at me.
+Lyle picked it up and handed it to him, which was smart. The Captain folded it in half. There was a little pop as the tranquilizer dart went off inside.
 
-I shook my head.
+“They told me you’d gone to live with your sister,” he said.
 
-The armoured man sat against the far wall with his legs straight out. Copperjack had folded the suit's knee joints backwards. Its helmet was on the floor, and without it the man looked almost bored, except that he couldn't stop wetting his lips.
+“I asked to go live with my sister.”
 
-Behind him, beneath the broadcasting desk, Mr Davitt lay dead. Mal to the woman with the shoes. Captain Incredible's father to everyone who would be talking about this tomorrow.
+“I sent flowers to her house.”
 
-“The living first,” Copperjack said. His voice had gone thin. “I'll get the kitchen man. How's the route?”
+“Yes. She brought them down. You could have come with her.”
 
-“Clear.”
+He turned away. For a moment I thought he was going back up the ladder. Instead he pulled out the other chair, sat, and laid both hands flat on the table. The medals rattled under the legs.
 
-“Finish up. Don't come back.”
+“I told you I’d come get you Friday,” he said.
 
-He left us. I heard him force the kitchen door, heard someone cry out, and then the glass doors onto the roof flew open. Copperjack ran for the parapet with a man over his shoulder. He jumped, and a moment later his remaining plates clattered on the roof across the avenue.
+“You were young. You thought Friday was a long way off.”
 
-“Arm round my shoulder,” I told the woman.
+My radio reported the deck clear. The market beneath the west approach was taking longer. Someone had chained the loading gate shut, and the crowd had backed up against it.
 
-She kept looking into the studio.
+“I can open a door to the street,” I said. “I need to see both places first.”
 
-“You can take your shoes.”
+“Go,” the Captain said. “Helen, how much of this thing comes down with the middle?”
 
-That reached her. She put the arm with the shoes round my shoulder and let me pick her up.
+“The west approach will peel off the pier. It’ll go back toward the bank. That’s where all the people are.”
 
-My costume was blue, with a yellow bird sewn over the breast. It hadn't come with pockets. Halfway across the roof she asked if she could put her shoes down somewhere and I said yes, any minute, hang on.
+“Can you hold it another ten minutes?”
 
-The jump always looked worse than it was. Seven storeys to the street. Across the avenue, the furniture shop had a broad third-floor roof and a door down to the loading yard. I could take one person there. The shop staff and two ambulance people would get them downstairs and into the vehicles. We'd been doing it since Vane's first shot brought down the station's main stairwell. The passenger lift had stopped between floors with nobody in it, thank God. The woman was my ninth passenger.
+She looked up at him.
 
-I could fly about as fast as a person rode a bicycle. On my own, I could go for hours. Carrying someone, I got a little distance, a little height, and then a feeling like holding a sneeze which became steadily harder to bear.
+He rubbed a hand over his face. “I’m sorry. That’s a rotten thing to ask you.”
 
-The woman buried her face in my neck when we went over the edge.
+“You can ask,” she said. “You have to let me answer.”
 
-Captain Incredible had taught me to carry people. One arm behind the shoulders, one under the knees. Don't hang them by the armpits. Don't let them look down if they don't want to. And if they were heavier than I'd thought, come straight back. No shame in putting someone down safely.
+We waited.
 
-During my first drill I had tried to lift a sack of sand before they let me near a volunteer. I'd got six feet up, lost it, and dropped myself with the sack still hugged to my chest. He'd caught me.
+“Five,” she said.
 
-The examiner had said, “You mustn't rely on that.”
+The Captain took me up the ladder so fast I left one boot on a rung. Lyle came up behind us, tossed me my boot, and ran to help the police on Water Street. The Captain pointed down to the market and across to the street, where they were clearing a lane.
 
-The Captain had given me a little shake, still in his arms. “Next time, let go of the sand.”
+“Can you come back for her?” the Captain asked.
 
-For months afterward, I had wanted him to laugh at something I'd said.
+“If you get her somewhere I can see from the bank.”
 
-I set the woman down on the furniture-shop roof. A medic with a shaved head took her elbow, and she swung away from me into the doorway, shoes still dangling. From below came the scrape of a stretcher being loaded.
+He nodded and stepped over the railing.
 
-“That's the last,” I said.
+“Captain,” Mrs. Vale called up through the hatch.
 
-“You too,” the medic said.
+He caught the rail with one hand.
 
-I reached up to tell dispatch the station was clear of survivors. My right hand was shaking so much I missed the earpiece.
+“Are you coming back?”
 
-Across the avenue, someone banged on the roof doors.
+“Yes,” he said. “I’m going to move the bridge first.”
 
-The first blow made them jump. The second pushed one open.
+He dropped.
 
-Vane came out bent at the waist, staggering, without his armour.
+I opened a door from the deck to the lane the police had cleared. I stepped through, closed it behind me, and made another door in the market wall beside a fish stall. It opened next to a police cruiser on Water Street. A man tried to wheel an entire display of smoked trout through it. A woman in an apron picked up one end of the display and tipped the fish onto the pavement.
 
-For a moment I watched without understanding. His suit was a room somebody could climb out of. Of course it was. I'd just spent twelve minutes wanting Copperjack to break the room open.
+“Now it fits,” she told him.
 
-Under it, Vane wore a grey vest and trousers tucked into heavy boots. A pair of restraints joined his wrists in front of him. Copperjack's field case had been open beside the studio door. Vane raised his hands above his head so that I could see.
+He left the cart and helped her carry a woman who’d fallen in the crowd.
 
-“I've surrendered!”
+Above us came a long, high sound I recognized from my first car accident, when the fire crew cut the roof off. The Captain was braced against the west pier with both feet. He had his fingers under the edge of the approach, bending the whole roadway toward the river. Asphalt split. A lamp post leaned far enough to light the water in broad daylight.
 
-I pressed my earpiece properly this time.
+My radio picked up a voice from the city emergency office.
 
-“Vane's on the station roof. Out of the suit. Hands restrained.”
+“Captain Incredible, you are authorized to extract the subject. Do you copy? The bridge is a separate matter.”
 
-Copperjack answered from somewhere with an engine running. “Keep coming. We can't wait for him.”
+He had enough breath to answer.
 
-Vane reached the parapet. His hair was slicked flat by the helmet. He looked along the street, up at the sky, and then at me.
+“Put your name on that.”
 
-“Don't leave me here!”
+There was a burst of static. Then the voice began to give its name. I heard the Captain laugh once, without much pleasure, and he pulled harder.
 
-The medic had one foot inside the doorway. She looked over my shoulder.
+The last people through my door were the woman in the apron and the trout man. He’d gone back for her cash box. She’d gone back for him. I closed it, and the market wall was brick again.
 
-“Is that him?”
+Across the water, the Captain had bent the approach far enough to miss the market. All he had to do was let go. Then I saw why he hadn’t. The road had folded over the top of the pier and covered the hatch.
 
-I nodded.
+Mrs. Vale’s little window was still there.
 
-She let the door fall against her heel.
+I got down to the river wall. From there I could see through the glass to a sliver of kitchen floor. I opened a door in it, with the other end flat on the sidewalk at my feet. I looked down through my end and saw Mrs. Vale peering down through hers.
 
-I had heard Mr Davitt die. When the microphone had stopped working, he'd leaned out from under the desk to tell Vane that he could use the spare one. Vane had asked him his name. Then he'd made him repeat it. Then he'd said, very clearly, “Tell your son I came looking for him.”
+“Can you make it a little less like a hole?” she asked.
 
-There'd been no time for Mr Davitt to tell anybody anything.
+I turned both ends upright. She stepped onto the sidewalk holding both cakes, one balanced on the other. She handed them to me and turned back.
 
-The shot had come through the station speakers. We were in the next room.
+The Captain still had his feet planted against the pier. The bent approach was bearing down on his hands. He tried to shift one foot and a slab of concrete came away under it. If he let go now, he’d go into the river under the bridge.
 
-I knew Mr Davitt a little. He'd recorded my first safety announcement, because dispatch needed something clear to play when my radio wasn't working. We'd done it nine times. I kept laughing at the part where I said my own name.
+Mrs. Vale put her hands around her mouth.
 
-He'd shown me a picture of the Captain at ten, skinny knees and a ribbon for coming third in something.
+“Arthur!”
 
-Vane was still shouting.
+He turned his head.
 
-“I'm going back,” I said.
+“I’ve got you,” she called.
 
-“You can barely stand,” the medic said.
+She looked once at the bridge. I was close enough to hear her say, “All right. Go on.”
 
-“It's downhill on the way home.”
+For an instant everything moved. The center span sagged. The west approach tilted out over the water. The Captain dropped the width of a hand.
 
-She didn't smile. Neither did I.
+“Stay,” said Mrs. Vale.
 
-“Leave him,” Copperjack said in my ear. “There's no time.”
+The bridge fell away from him.
 
-“I'm taking him.”
+He hung in the air with his knees bent and his hands still raised. The center span struck the river, then the west approach went in after it. Water burst up over the empty market, blew out the windows of the fish stall, and washed a bright school of smoked trout down Water Street.
 
-“Skylark.”
+When the water fell back, the Captain was still there. One of his sleeves had torn. His feet were bare. We could hear him breathing from the bank.
 
-Someone called up the stairs for help with the stretcher. The medic looked at me. “We'll be in the yard,” she said, and went downstairs.
+“Give me a minute,” Mrs. Vale said. “I’ve never seen him sit still.”
 
-I stepped off the roof before Copperjack could say anything else.
+I made a door in the pier beside him, with the other end just above the river wall. He looked through at the top of the wall, a hand’s breadth away. She let him go. He caught the wall with both hands, climbed through, and sat on the curb at her feet.
 
-The crossing back took too long. Empty arms didn't help much now. My right shoulder ached deep in the joint, and I had to think about flying instead of just doing it.
+She took the retirement cake from me. Most of the icing was on the lid. She scraped some up with a finger and offered it to him.
 
-Vane met me halfway to the doors.
+“Is your sister expecting you?” he asked.
 
-“What were you waiting for?”
+“She’s been expecting me for twenty years. I imagine she’s gone out by now.”
 
-“Sit down.”
+“I can take you.”
 
-“He's coming.”
+“You can call her first. She likes a bit of notice.”
 
-“I know. Sit down so I can pick you up.”
+He got his phone out. It had a crack across the screen, and he had to try twice to get it to work. When her sister answered, he handed the phone up to Mrs. Vale with both hands.
 
-He sat, badly, with his boots skidding on the roof gravel. I knelt beside him and checked the restraints. Both were locked. I felt round his waist and under his arms; the gun had stayed with the suit.
+“It’s me,” she said. “Could you put the kettle on?”
 
-“Put your hands on your stomach. Keep them there.”
-
-“Can you actually carry me?”
-
-I got an arm behind his back and the other under his knees. He was heavier than the woman. There was a buckle or a fastener in the back of his vest which pressed into my wrist.
-
-“Don't move around,” I said.
-
-He brought his joined hands up towards my neck.
-
-“On your stomach.”
-
-“I need to hold on.”
-
-“Then hold your trousers.”
-
-He gripped a fold of fabric between his cuffs.
-
-I stood. Everything in me asked to put him down.
-
-The station's aerial had a red light on top. All evening it had blinked on and off above the roof, keeping its own time through the shooting and the calls for help. I glanced up at it as I took my first step.
-
-The whole aerial bent sideways.
-
-It didn't fall. Something beyond the light caught it, held it against the sky, and twisted it free of its mountings. The sound arrived after the movement, a long metallic tearing followed by a crack that I felt in my teeth.
-
-Window glass burst out along the upper floors. The roof doors blew shut. For a second the gravel lifted around our feet.
-
-Then Captain Incredible was standing where the aerial had been.
-
-There was a strip of cloud across the moon. I could see the front of him by the light from the studio's broken windows: navy suit, red cape, the white insignia that had been printed on my schoolbag. One of his hands was wrapped round the aerial's broken stem. He let it drop off the edge.
-
-It struck the empty avenue below.
-
-Vane tried to climb over my shoulder.
-
-“Stay still.”
-
-“Go! Go!”
-
-I jumped.
-
-For a few yards we flew. The pressure inside me wavered and caught again. The furniture-shop doorway was open; a yellow light showed the top of the stairs. I aimed for it.
-
-The Captain came in front of us.
-
-I stopped so suddenly Vane knocked his forehead against mine.
-
-The Captain hung in the air without appearing to do anything. I had never been that close to him in flight. We weren't permitted to share his airspace during exercises.
-
-He was looking at Vane.
-
-“Put him down.”
-
-“I can't. We're over the street.”
-
-He glanced at the roof behind me.
-
-“The station roof.”
-
-We were below the station roof now. I couldn't get us up there. I could barely go forward. For one stupid moment I thought of how annoyed the examiner would be with me for having to explain that.
-
-“I'm taking him to the other roof.”
-
-“Cerys.”
-
-He knew my name. He'd remembered it.
-
-The pleasure of that came up in me, fast and sickening.
-
-“Let go,” he said.
-
-Vane's heels dug into my thigh. I was holding him too tightly. I tried to loosen my arm behind his back and the lift sagged. Both of us dropped a foot.
-
-“He'll be arrested,” I said.
-
-The Captain reached for him.
-
-I turned with my passenger. It wasn't an attack or anything I had practised. Just a turn away from a hand.
-
-His fingers closed on Vane's vest. He pulled.
-
-My right arm was still beneath Vane's knees. The Captain's hand came down to get it out of the way.
-
-There was a hard click inside my shoulder. My arm went strange and loose, and for an instant I couldn't find it.
-
-Then I found the pain.
-
-The lift vanished.
-
-We fell out of the Captain's grasp. Vane's vest tore at the collar, and he cried out and twisted against me. I tried to fly. Nothing answered. The broken aerial lay across the street, getting bigger.
-
-The Captain was above us, his hand still closed on a scrap of grey cloth.
-
-I had let go of the sand. The examiner had explained it again, and I had let go on every drill afterward.
-
-Vane was looking at the street with his mouth open.
-
-“Catch us!” I shouted.
-
-The Captain moved.
-
-“Both of us!”
-
-I saw him coming for me. I held Vane with the arm I could still feel, knowing what I was putting within his reach.
-
-Then he was beneath us, taking our weight. He caught my back in one arm, our knees in the other. Vane's boot struck his chin hard enough to turn his face. He barely seemed to notice.
-
-He brought us to the furniture-shop roof.
-
-I kept saying “My arm,” until he put me down.
-
-He lowered me onto the gravel with a care I could feel all the way through him. Then he took Vane by the front of the vest, carried him three paces away, and stood him against the parapet.
-
-Vane pressed his wrists against his stomach.
-
-The Captain put his left hand on the wall beside Vane's head.
-
-Brick dust sifted out beneath his palm.
-
-I pushed myself up with my good arm. My right hand trailed across the roof and I nearly screamed.
-
-From below somebody called, “Are they down? Is she down?”
-
-The Captain drew his right hand back.
-
-His shoulders were moving. It took me a moment to understand that he was breathing hard. I'd never seen him out of breath.
-
-“Captain.”
-
-He didn't turn.
-
-I got onto my knees, then stood. Nobody was coming through the doorway. They were still calling to each other in the loading yard, trying to work out whether they should leave.
-
-“Vane.” My voice didn't carry. I swallowed. “Come here.”
-
-Vane looked at me over the Captain's shoulder.
-
-I went towards the door. Not towards the Captain. I couldn't have made myself do that.
-
-“Come here.”
-
-“Cerys.”
-
-I stopped.
-
-“I know he killed your father.”
-
-The Captain looked at my arm.
-
-I wanted to say something else. Something he could answer. I couldn't find it.
-
-His fist came down slowly. He held it against his thigh.
-
-Vane edged sideways along the parapet. His torn collar hung open down his chest. He took one step, watched the Captain, then took another.
-
-The Captain could have stopped him with a finger.
-
-Vane reached me. I caught the back of his vest with my left hand and steered him at the door. He tried to push past, but the hem caught on the handle. He turned wildly to see if the Captain had him.
-
-“Stop pulling,” I said.
-
-I got the fabric loose.
-
-I pushed the door open with my hip.
-
-“We're coming down,” I called to the people below.
-
-Vane went through first. I kept hold of his vest until my shoulder touched the doorframe. Then I had to let go and turn sideways to get my useless arm through.
-
-For that moment I couldn't see either man.
-
-I stepped onto the first stair.
-
-Vane was already half a flight below me, clattering down as fast as he could manage. Someone told him to slow down. Someone else shouted that his hands were tied, watch him, don't let him into the ambulance.
-
-Behind me, the Captain said, “Wait.”
-
-I stood on the stair. My arm throbbed all the way to my fingers.
-
-“I can take you to the hospital.”
-
-He was just outside the doorway. The roof light made it hard to see his face.
-
-At the drills, he had always told us before he picked us up. Even when I knew he was going to, he'd asked. I'd liked that about him. I'd thought about it for weeks after the first time.
-
-He started to bend down.
-
-I pressed my back against the wall.
-
-He stopped.
-
-The medic was coming up towards me. I could hear her shoes squeaking on the stairs. I looked down for her shaved head.
-
-“I'm going with her,” I said.
-
-The Captain stayed where he was. The medic reached me, looked at my arm, then up through the doorway. She didn't ask what had happened.
-
-“I'll take this side,” she told me. “Nobody's going to touch that arm.”
-
-I held her shoulder with my good hand. It was a bony, ordinary shoulder. She turned so that we could go down together, one step at a time.
-
-The Captain stepped back to give us room.
+Then she sat down next to him on the curb and asked how her sister had been. The Captain held the cake in his lap. A little river water ran out of his trouser cuffs. When Mrs. Vale reached for a piece, he steadied the tray for her.

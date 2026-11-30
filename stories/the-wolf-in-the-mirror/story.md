@@ -1,345 +1,103 @@
----
-title: "The Wolf in the Mirror"
-slug: "the-wolf-in-the-mirror"
-created: 2026-08-16
-created-at: 2026-08-16T19:19:44-04:00
-canon: false
----
+I had a tranquilizer, a silver collar, and six pounds of ground beef. At ten past midnight, I went upstairs for a glass of water. When I came back, Sam was still chasing his tail.
 
-# The Wolf in the Mirror
+“You’re going to be so mad I saw this,” I told him.
 
-Forty-three minutes before moonrise, my partner moved the water basin six inches to the left and ruined my diagram.
+He stopped, looked at me, and caught sight of his tail over his other shoulder. Off he went again.
 
-"If you come around the west corner fast," I said, "you'll hit it before you see it."
+He’d spent the afternoon making me promise things. We stretched the chain out and chalked a line on the floor to mark how far he could reach. I was to stay on my side of it. If he got loose, I was to close the cellar door and drive to my sister’s. If he sounded like himself, I was to remember that nobody could tell me whether a werewolf could imitate a human voice. If I had to shoot him, I was to aim for the big part.
 
-They nudged the basin again with the side of one bare foot. "So I get wet. I've been wet before."
+“What’s the big part?”
 
-"Not with four feet."
+“I don’t know. I haven’t seen it yet.”
 
-They looked at me. The laugh arrived in their eyes, then stopped at their mouth. "Don't start doing that."
+He’d been bitten three weeks earlier, trying to get what he thought was a stray dog out of a soccer net. I could still make him laugh by asking how the dog had got on with the rest of the season. That afternoon I asked twice, and he laughed the first time.
 
-"Doing what?"
+The collar had come from a woman who made them in her garage. She’d fitted it on Sam while he was human and shown me where to clip the chain.
 
-"Making everything I choose sound like a defect you have to compensate for. The basin goes here. I can reach it from the blue light, and I won't have to drink with my back to the gate."
+“The wolf pulls, it tightens,” she said. “So give him plenty of room. It opens at sunrise.”
 
-That was true. I erased the basin from the floor plan on my clipboard and drew it again where they had put it.
+“What if I have to open it sooner?”
 
-The room had once been a ground-floor studio with a mirrored wall. During the past three weeks it had acquired a second skin: reinforced panels behind the plaster, a floor that would yield under a fall but not tear under claws, and an observation vestibule where the door to the hall had been. Two gates, one at each end of the vestibule, separated the inner room from the rest of the house. Neither looked domestic. We had tried covering them with curtains and discovered that curtains made them worse.
+She put my thumb on a little silver catch. “Press here and hold until it opens. The curse will take you too.”
 
-The mirror was fixed to the wall in a frame built to take an impact. A dark cover waited in a ceiling track above it. In the test runs, the glass had doubled the blue lamp, so that a second pool of light seemed to glow inside the wall. I could draw the cover from inside the vestibule without opening the gate, but only if my partner cleared the strip of floor beside the mirror.
+Sam took my hand off the catch. He waited until we were in the car to tell me that if it came to that, I was to go upstairs and shut the door.
 
-"We could start with it covered," I said.
+At eleven he’d turned into something the size of our kitchen table. I’d watched his fingers fold under and come down as paws. When he raised his head, I could see a little scar on his muzzle where, as a boy, he’d tried to open a bottle of orange soda with his teeth. I’d kissed that scar every morning for nine years. I put my hand over my mouth so he wouldn’t hear me cry.
 
-"No."
+Then he saw his tail.
 
-"It removes one variable."
+For two hours he chased it with a persistence I normally associated with him trying to get a fitted sheet onto a mattress. He took breaks for water. Once he sat down on it by accident and seemed quite pleased to have solved the problem. At one minute past one he caught it, yelped, and looked around to see who’d bitten him.
 
-"It's my room every night but one. I'm not waking up to find you've hidden it because I might be ugly."
+We might have made it to dawn if he’d lain down right there.
 
-"That wasn't the variable."
+Instead, he got up and walked past the old wardrobe. We’d shoved it against the wall to clear a space for him. I’d forgotten the mirror on the inside of its door. The door had swung open when we moved it, and there, in the glass, was an enormous wolf.
 
-"I know." They pressed both palms to the cool glass and checked the frame for movement. "Still no. If it gets confusing, put the amber on and I'll go sit in the blue. Then you can pull the cover."
+Sam barked.
 
-I put a check beside MIRROR TRACK.
+The other wolf opened its mouth at exactly the same time.
 
-"You could just say yes."
+Sam barked again, louder. Then he looked over at me. It was the look he gave me when somebody knocked and he was in his underwear.
 
-"Yes," I said, and underlined the check.
+“Yes,” I said. “I see him.”
 
-They rolled their eyes and turned from the mirror. "Show me space."
+He stepped toward the mirror. The wolf stepped toward him. Sam lowered his head and wagged his tail experimentally. For one lovely second I thought they were going to get along.
 
-I held one palm upright at shoulder height: I see you; I am not coming closer.
+Then the wardrobe door creaked. The wolf in the glass moved sideways without moving its feet, and Sam sprang back.
 
-"Orientation."
+The chain snapped taut. I heard a click from the collar.
 
-I closed my hand and touched the knuckles to my chest.
+He tried to get away from the sound. Another click.
 
-"Approach request."
+“Sam. Come here.”
 
-I lowered my open hand, palm up. It was a request. If the wolf chose to cross into the blue pool of light near the water and remain there, I could work the mirror cover or come to the inner gate. If they stayed where they were, I stayed where I was. We had practiced the shapes at odd moments all week: while carrying laundry, while waiting for toast, once in the middle of an argument about the cost of the floor.
+I was still outside the chalk line. He tried to reach me anyway. The chain caught him short, and the collar clicked again. This time when he opened his mouth there was hardly any sound.
 
-My partner answered the last shape by walking to the blue-lit patch and sitting cross-legged in it.
+I picked up the tranquilizer. I had it pointed at him before I realized I was about to put him to sleep in a collar he couldn’t breathe through.
 
-"Satisfied?" they asked.
+He dropped onto his belly. Both front paws went to his throat. From where I stood, I could see him and the wolf in the mirror doing the same thing.
 
-"With the response, yes. Your attitude remains outside the scope of the test."
+I set the gun on the floor and stepped over the line.
 
-"There you are."
+He snapped when I reached for his neck. His teeth met so close to my hand I felt the air move. Then he dragged himself backward, away from me. The chain went slack, but the collar stayed tight against his throat. His mouth opened. I couldn’t hear a breath.
 
-The two tones came from a brass box bolted high in the vestibule, ugly and unlike any sound in the house. One low note meant orient toward me. Two descending notes meant break attention and find the blue light. We did not pretend either sound was a sentence. The specialist who had built the box had been careful about that, and my partner had been more careful.
+I lay down on the concrete and slid my hand toward him, palm up. When we first started sleeping in the same bed, Sam used to put his chin in my hand to wake me. He always claimed it was gentler than saying my name. It was a surprisingly heavy chin even then.
 
-"Thresholds," I said.
+For a moment he just stared. Then he put his head down in my hand.
 
-They groaned, but held up a hand before I could apologize. "No, go on. Last time."
+The little catch was hot. I pressed until I felt it give, then held it down another second because I’d been told to hold it down, and I’d spent all afternoon promising the wrong thing.
 
-"I use the emergency partition if you strike the same surface twice without backing off, if you can't recover your footing, or if your breathing doesn't ease during the ninety-second blue interval. I call for outside help for blood, gate displacement past the marks, or loss of response to light and sound together. I don't open the inner gate before dawn. After dawn, I don't open it just because you look like yourself. You ask, and you give me space."
+The collar fell open. Sam took a breath that shook his whole body.
 
-They studied my face, making sure I had not merely completed the verbal part of the checklist. Then they nodded. "And if I do something embarrassing?"
+My thumb had a red crescent on it. While I watched, the crescent sank into my skin.
 
-"I report accurately."
+Sam could reach the stairs now. He could reach any part of me he liked. He stayed where he was while I got up and closed the wardrobe door. Then he followed me over to the pile of old blankets, turned around three times, and lay down with his head in my lap.
 
-"Privately."
+At dawn he woke up human with a blanket stuck to his cheek. He saw the open collar. Then he took my hand and turned it over.
 
-"Privately."
+“Oh,” he said.
 
-The small safety camera over the gate showed a green live-feed light. Its storage would erase itself after dawn. My partner could choose afterward to preserve a section, but nothing survived by default.
+He sat there rubbing the mark with his thumb. I could feel him working up to something terrible to say about himself.
 
-They pointed at it. "That doesn't go to the specialist. Or into some training reel with my face blurred." They rubbed the back of their neck. "And don't tell your sister. She does voices for everyone at dinner. I'm not getting a voice."
+“You caught it once,” I told him.
 
-"She doesn't know about the curse."
+He looked up. “Caught what?”
 
-"She'd make one up anyway. She did one for your dentist."
+“Your tail.”
 
-I set down the clipboard. "Live feed only. It expires. You decide afterward."
+He considered this. “Did I let go?”
 
-"Let it delete." They were looking at the camera, not at me. "If I want something kept, I'll tell you in the morning."
+“You made a noise like somebody stepping on a rubber duck.”
 
-"All right."
+His laugh came out ragged. He put his forehead against mine, and we stayed like that until the washing machine woke up for its scheduled cycle and scared the hell out of both of us.
 
-They exhaled. "And you watch. Don't go sit in the hall to be polite about it."
+We spent the next month getting the cellar ready for two wolves. Sam took the wardrobe upstairs in pieces. I put a bolt on the inside of the door, low enough that either of us could work it before our hands went. On the evening of the full moon he brought down two bowls of water and found me sitting on the blankets, staring at my fingers.
 
-"I watch."
+He put the bowls down and sat beside me.
 
-The moonrise alarm buzzed on the vestibule ledge. My partner's shoulders rose toward their ears.
+“Does it hurt?” I asked.
 
-"Vestibule," they said.
+“Yeah,” he said. “For a little while.”
 
-I stepped through and shut the inner gate behind me. Its latches seated with three heavy clicks; the outer gate was already locked at my back. Through the clear panel, my partner seemed suddenly farther away than the width of the room allowed.
+I leaned my head against his shoulder. “What do I do after?”
 
-They put a folded robe in the recovery bench and faced me. "Turn around for the change."
-
-I turned.
-
-Behind me, their breathing lost its human measure. Cloth whispered over the floor. The panels gave several soft complaints as weight shifted against them, and then there was a long interval in which the only sound I could identify was my own thumb rubbing the edge of the clipboard.
-
-One scrape against the floor. A breath, deep enough that I felt it through the soles of my shoes.
-
-I waited for the agreed knock. None came. Human hands were no longer part of the arrangement.
-
-When I looked back, a wolf stood where my partner had been.
-
-Power had changed the scale of the room. Their back was level with the lower hinge of the inner gate; their winter-dark coat rose high over the shoulders, and each breath opened the ribs under it. They did not look at the water, the mirror, or me. Their nose worked over the floor as if the room had been rebuilt out of smells.
-
-Then they hit the gate.
-
-The clear panel flexed in its frame. I stepped backward so hard my shoulder struck the outer gate. The wolf landed, skidded half a body length, and came forward again with their head low.
-
-"Gate contact once," I said aloud. "Recovered footing. No displacement."
-
-The wolf's ears twitched. Mine might have, too, if they could.
-
-I pressed the first tone.
-
-The low note filled the vestibule and went on filling it after the box fell silent. The wolf's head turned. Their eyes found the brass box, then moved to my fist at my chest.
-
-For one second, perhaps two, they held there.
-
-Recognition was too generous a word. I wrote ORIENTED, because that was what had happened. The wolf huffed, paced the length of the barrier, and put their nose near the seam without striking it. I kept the gate between us.
-
-At 9:18, after eleven minutes of mapping every corner by scent, the wolf noticed their tail.
-
-It happened behind them. Their hindquarters flicked away from something; the something followed. They spun, fast and clean, jaws closing on empty air. The tail vanished behind the other hip. They reversed and missed it again.
-
-I watched a third circle before I understood.
-
-"Oh," I said.
-
-The wolf stopped and looked at me, mouth open.
-
-"No commentary. Sorry."
-
-Their tail swept once across the floor. Their head snapped around to follow it, and the chase began in earnest.
-
-Our preparations had included a floor plan for pacing, a response tree for gate impacts, and three different ways to summon help without taking my eyes off the room. Nothing on my clipboard addressed a creature powerful enough to bow a reinforced gate pursuing a body part attached to their own spine.
-
-The first five minutes were almost graceful. The wolf tightened into a dark wheel, paws placing themselves with astonishing precision. Then speed made precision expensive. A hind paw slipped. Their shoulder struck the yielding wall with a sound that emptied the joke from my chest.
-
-They regained their feet immediately and stood panting, tail low.
-
-I lifted the upright palm. Space. No entry.
-
-The wolf looked toward the water. I turned on the blue lamp. They crossed to it, drank long enough to darken the fur under their jaw, and stood with their sides working.
-
-The rest interval began. I watched the clock rather than guessing at their breathing. It eased before the interval ended.
-
-Then the tail moved across the blue light.
-
-The wolf lunged after it.
-
-At 9:34, I used the orientation tone. They stopped with their body wound almost in a knot, stared at me, sneezed, and resumed in the opposite direction.
-
-At 9:47, they caught the fur at the tip for less than a second. Surprise broke their grip. They jumped sideways and barked once at the floor.
-
-I laughed. It escaped before I could decide whether it was kind.
-
-The wolf went still.
-
-Every line of their body aimed at me. Their mouth had closed. The room seemed to remember the first gate strike.
-
-I set the clipboard down and raised the space sign. "I am here. I'm staying out."
-
-Human words meant little or nothing, but the voice was mine and the distance was the distance we had chosen. After a moment, one ear turned away. Their attention loosened. They shook from nose to tail, paced to the water, and drank.
-
-I picked up the clipboard. If they asked after dawn, I would tell them I had laughed.
-
-By ten, the chase had stopped looking like a single event. It had phases. There were tight, efficient circles in the middle of the room; broad loops around the recovery bench; sudden ambushes when the tail appeared beside a hind leg as if it had broken a treaty. There were also pauses in which the wolf stood with their head down and saliva shining at the edge of their mouth, and those pauses kept my finger near the emergency partition control.
-
-At 10:08 they lay down without a cue. I began the rest interval. Their breathing eased. They chose the water, drank, and remained still while I counted another minute.
-
-The plan said voluntary recovery reset the threshold.
-
-My fear said fifty minutes was already too long and I should stop it.
-
-My partner, forty-three minutes before moonrise, had told me not to make everything they chose sound like a defect I had to compensate for.
-
-I did not touch the control.
-
-The wolf rose, took three measured steps, saw their tail curl past a back foot, and whirled after it again.
-
-"Rest interval complete," I told the empty clipboard stand. "Voluntary resumption."
-
-At 10:29, the wolf changed tactics. They backed toward their tail while turning their head the other way, creating a slow sideways crescent that should not have worked and did not. At 10:41, they sat abruptly on the offending part. The resulting stillness lasted twelve seconds. At 10:42, they stood, looked behind themselves, and began again with renewed conviction.
-
-I did not laugh that time. I put both hands over my face, which was not one of our signals, and felt my shoulders shake.
-
-When I looked through my fingers, the wolf had stopped. They stood watching me from across the room, tongue out, sides heaving, both ears turned my way.
-
-I lowered my hands. "Accurate report," I said. "No editorial additions."
-
-They turned away before I finished.
-
-At 10:56, one front paw dragged on the turn. I pressed the low tone too quickly. Then, because the wolf did not look up at once, I pressed it again.
-
-"Orient. Orient toward the vestibule. Blue is available. Water is available."
-
-The wolf kept circling, slower now. I reached for the tone a third time and stopped with my finger above it.
-
-The tail crossed in front. The wolf's jaws snapped, missed, and they stood there swaying slightly.
-
-I lit blue and waited.
-
-After eight seconds they walked to the water. After drinking, they lowered themselves into the blue pool with a graceless collapse that sent my hand to the control. Their head stayed up. Their breathing eased. One paw stretched, then the other.
-
-I sat on the vestibule floor so they would not have to watch me hover.
-
-At 11:16, the wolf stood. For the first time since the chase began, their tail moved without taking the rest of them with it. They walked away.
-
-The clock read one hour and fifty-eight minutes. They crossed the room at an angle, passed the recovery bench, and entered the bright length of the mirror. The reflected wolf appeared all at once, and my partner froze.
-
-The wolf in the glass froze with them: shoulders high, tail rigid, mouth partly open. It gave off no scent and made no sound, yet it occupied the room perfectly, huge and close and staring straight back.
-
-My partner barked.
-
-The force of it struck the clear panel. They barked again, deeper, and the mirror answered in exact silence. I had asked for that cover because of glare, so the lamps would not put a second blue pool in the glass. In three weeks of floor plans, I had never once drawn a second wolf.
-
-I pressed the orientation tone. Nothing.
-
-The wolf advanced. Their reflection advanced. They stopped with their nose a hand's width from the glass and jerked sideways; the other wolf matched them. A paw scraped the floor.
-
-"One surface," I said. "No impact. Footing stable." I repeated the conditions under my breath until they nearly became permission for whatever happened next.
-
-The wolf dropped their head and gave a rolling warning that I felt in my sternum. The reflection did the same. They feinted left. It followed. They feinted right, faster, claws finding the floor.
-
-I killed the overhead white lights. Blue remained near the water. Amber waited dark above the vestibule. With the room dimmer, the reflected animal lost some detail but none of its size.
-
-My partner struck the mirror with one forepaw. The frame took it, and the panel held. One impact. I pressed the two descending notes once.
-
-The wolf's ears flattened. Their head turned halfway toward blue, then snapped back when the reflection turned too. They barked until the sound frayed. I kept my hands visible and still and left the tones alone.
-
-After a while, they began to test the thing in front of them. They backed away. The rival gave ground. They stepped toward one edge until only a shoulder and one pale eye remained in the glass; the fragment tracked them. They approached from the other side. Nose high, they sampled the air beside the frame, along the floor, under the recovery bench. There was nothing for me to name as understanding. Their body simply stopped preparing to launch.
-
-At last they looked toward the vestibule. I touched my fist to my chest. The wolf's ears shifted forward, and behind them the mirror-wolf's did the same.
-
-I turned on amber and lowered my open hand: the request to cross into blue and stay there. If they went, the strip beside the glass would be clear and I could pull the cover.
-
-They looked at the amber lamp. They looked at the blue pool across the room. Then they looked back at the mirror and barked once, sharp enough to make me flinch.
-
-They did not move to blue.
-
-So I did nothing. The wolf paced in a tight line between the mirror and the middle of the room. Twice they glanced at me. The second time I repeated the open hand, slower. My mouth wanted to add the rule, the threshold, the correct response. I bit the inside of my cheek and let the shape stand alone.
-
-They crossed into blue. Not neatly: one hind foot remained outside the light, and their head stayed angled toward the mirror. But the strip beside the glass was clear. They lowered their chest to the floor.
-
-I pulled the cover lever. The dark fabric traveled down its sealed track. The reflected wolf narrowed to a dark muzzle, one eye, a stripe of fur, and disappeared.
-
-My partner sprang up. I let go of the lever, ready to stop the cover where it was, but they did not charge. They crossed the room, smelled the fabric from end to end, and pushed their nose against the place where the rival had been. The cover swayed. Nothing answered. They returned to blue on their own.
-
-At 12:07, the wolf lay down facing the vestibule. Their tail curved along one hind leg. They did not chase it.
-
-The rest of the night did not become safe. Once, a vehicle passed outside and they struck the floor hard enough to wake me from a blink. Once, they stood over the water and stared toward the covered mirror for eleven minutes. At two, they paced the whole perimeter, testing the seams with their nose. At three-thirty, they slept, but lightly, their paws twitching against the floor.
-
-I remained in the vestibule. The camera's green light remained on. Every hour, the storage indicator lost another bar.
-
-Near dawn, gray light collected around the edges of the blackout panels. The wolf woke before the alarm and stood with their head lifted. I moved into the corner they had chosen for me and turned my back.
-
-The change announced itself in breath and shifting weight. I heard the recovery bench open. Fabric dragged over skin. A long time passed before my partner spoke.
-
-"Open the gate."
-
-Their voice was scraped thin with exhaustion.
-
-I turned. They wore the robe, sitting with their back against the bench. I waited.
-
-Annoyance tightened their mouth. Then they raised one palm at shoulder height. Space.
-
-I opened the inner gate and retreated to the outer one. They got to their feet, waited until the passage was clear, and entered the vestibule, smelling of sweat, damp fur that was no longer there, and the plain soap from the robe pocket. Only when they lowered their hand did I touch their arm.
-
-"Water," they said.
-
-I gave them my bottle. They drank half, sat on the outer threshold, and looked through the gate at the covered mirror. The live-feed light had gone from steady green to a slow blink. Seven minutes until deletion.
-
-"Tell me," they said.
-
-"You tested the gate once. The first tone oriented you. You found water without help."
-
-"You're leading with the good news."
-
-"I'm giving them in order."
-
-"You're delaying."
-
-I sat beside them, leaving the width of the bottle between us. "You chased your tail."
-
-They closed their eyes.
-
-"For one hour and fifty-eight minutes," I said.
-
-"Two hours." They didn't open their eyes. After a while they tipped their head toward the gate. "Why's the mirror covered?"
-
-"You walked in front of it and barked at it. There was one paw impact. You checked angle, distance, and scent. I requested the cover. You cleared the track. I lowered it."
-
-They opened their eyes and studied my face the way they had before moonrise.
-
-"You waited?"
-
-"Yes."
-
-"Even after the hit?"
-
-"It was one. You backed off."
-
-Their shoulders came down a fraction. "Good."
-
-The camera blinked faster.
-
-"Do you want any of it saved?" I asked.
-
-They watched the light through two flashes. "Did the tail part look funny?"
-
-I thought about lying. They waited.
-
-"Yes."
-
-"Delete it."
-
-I passed them the small control from the wall. They pressed the recessed key themselves. The blinking stopped.
-
-We sat in the new quiet. Their knee leaned against mine, whether from fatigue or choice I did not ask. Beyond the inner gate, the basin waited six inches left of where I had first drawn it, beside a fan of wet pawprints.
-
-"Next month," I said, "what do you want to do about the mirror?"
-
-"Cover it before moonrise."
-
-I nodded.
-
-They rested their head briefly against my shoulder, then pushed the empty bottle into my hands.
+“See if you can get yours going the other way,” he said. “We could make a little more room.”

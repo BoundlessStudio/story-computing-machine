@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"June says she “took the keys” from the bus driver, but “seven minutes later” the same driver was “moving it across the yard,” with no return of the keys in between.\",\n      \"June’s parents “kept that up for thirty-one years” with the print shop clock, but the gate had been shut for only “twenty-six years,” and it was “in that time” that her mother’s print shop took its lease on Mill Lane.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The granddaughter “counted to three, and ran,” which puts the run after the count, but the same sentence says she “ran before she got to two.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e98-8416-71a3-bf83-2f4253b251e8",
+  "duration_ms": 12390,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "5a2e28cbf92cf76ce880faece84f667ba2e0794f7b5636fb96188f55566c3c40",
+  "started_utc": "2026-11-27T20:00:41+00:00",
+  "finished_utc": "2026-11-27T20:00:53+00:00"
+}

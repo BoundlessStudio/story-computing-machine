@@ -1,383 +1,153 @@
----
-title: "When the Eagle Bowed"
-slug: "when-the-eagle-bowed"
-created: 2026-08-17
-created-at: 2026-08-17T07:26:59-04:00
-canon: false
----
+The eagle landed on the rock above Yavren’s head while she was trying to get a boot full of snow off without letting go of her bow.
 
-# When the Eagle Bowed
+“If you’re after the hare, I missed,” she told it.
 
-Yavren had the mountain goat open from breastbone to pelvis when the eagle dropped into the blood-wet grass.
+The eagle folded its wings. It stepped down until its talons were level with her bare toes, then lowered its head so far its beak touched the rock. On the ridge path a shepherd stood staring at it. When Yavren lifted a hand to him, he turned and ran downhill.
 
-It landed too close. A wild eagle did not give a hunter spear reach unless it meant to take her eyes. Yavren left one hand inside the carcass and closed the other around her knife. The bird's wings folded without haste. Gold irises fixed on her face. No dragging pinion, no clouded eye, no thread around either foot. Its feathers lay clean except for limestone dust along the breast.
+Somewhere inside the mountain, metal scraped against stone.
 
-Then it bowed.
+Yavren got her boot on just as a bronze hand punched through the ledge.
 
-It lowered its whole body, far past the quick head-dip of a bird gauging meat, until the hooked beak nearly touched the turf. Its wings opened a handspan and trembled there.
+She went home by the goat path. The eagle followed. So did the hand, dragging the rest of the armor behind it. It climbed on its gauntlets and the hooked toes of its boots, a feathered bronze breastplate hanging between them with nobody inside. Twice it fell far enough that Yavren lost sight of it. Twice the scraping started again.
 
-"Wrong woman," Yavren told it.
+Her foster brother Iven was in the yard splitting kindling. He looked at the eagle, then at the ridge behind her.
 
-The eagle remained bent.
+“Did you get a hare?”
 
-Her right hand came out of the goat. Blood shone to her wrist. Before she knew what she meant to do, she turned that hand palm down and crooked two fingers toward the ground.
+“I’m beginning to think the hare got off lightly.”
 
-The mountain answered.
+By dusk, riders from all three kingdoms had reached the village. Yavren watched from the loft while Iven stood in the doorway and let them read their orders. Each carried a different royal seal. Each wanted the huntress who had seen an eagle bow. The last rider offered gold for her head, with double if it came before she remembered.
 
-Scree jumped under her knees. Thirty paces uphill, a black point punched through the slope. Another hooked beside it, and another. Each flexed at a pale joint and clawed free, dragging a braid of dark filaments after it. Plates followed by the hundreds, mineral-bright backs overlapping, small as thumbnail scales at the edges and broad as shovel blades at the center. They worried limestone apart as roots worried a wall.
+“Remembered what?” Iven asked.
 
-Yavren snatched up her bow. The living mass swung toward the heat of her body.
+The rider took the offer of double back.
 
-Far down the western ridge, a horn gave three blunt notes. From the ash woods to the south came a five-note answer. Last, beyond the switchback road, a brass call climbed bright and leisurely through the valley.
+After they left, Iven fetched the ladder. “Ma used to tell us the Eagle Queen would come back when the valley needed her.”
 
-Three answers to one buried thing.
+“Your ma also said you could get warts from lying.”
 
-The eagle launched. It did not circle Yavren. It beat upslope toward a ledge where the rock had begun to shed gray dust.
+“I was a very handsome and truthful child.”
 
-"Pelka!" Yavren shouted.
+“You had gloves.”
 
-The talonmail came faster.
+She was smiling when the armor reached the yard. It crawled to the chopping block and bowed until the rim of its empty collar touched the wood. Bronze feathers opened around the rim like the fingers of a hand.
 
-* * *
+Yavren knew, suddenly, how those feathers would feel against her throat.
 
-Pelka, Yavren's foster sister, emerged from the dwarf pines carrying six empty snares and half a grouse pie wrapped in cloth. She took in the opened goat, Yavren's bow, and the black plates flowing downhill.
+She knew the names of the three men who had signed the orders. She knew that King Hadran picked the raisins out of his bread and that King Sorel sang so loudly in the bath his guards knew every verse. King Vey had held her hand on the scaffold. He had said he wanted to spare her the shame of dying alone, and for a moment she had been grateful. Then she had understood that he was holding her still for the knife.
 
-"Tell me that's shale."
+None of the three had been kings then. They had been her captains, and she had given them long lives to spend in her service. They had spent a hundred years dividing her valley between them.
 
-"It has knees."
+Yavren sat down hard on the ladder.
 
-The nearest plate reached the goat. It passed over hide and meat without pausing, but curled around the iron buckle on Yavren's game strap. The buckle dulled, softened, and disappeared beneath rasping mouth-parts. The plate's back thickened by a hair.
+Iven put a hand on her shoulder. “Say something.”
 
-"It eats iron," Pelka said.
+“Vey signed the one that offered double.”
 
-"It went round the meat." Yavren's hand went to her quiver. Every head in it was iron. So was her knife.
+“What are you going to do?”
 
-"Leave the goat."
+She remembered Vey wiping the knife on her sleeve. She remembered waking at six years old in this very loft, with Iven’s mother picking burrs out of her hair and asking whether she liked her porridge thick or runny. It had been the first question she’d trusted herself to answer.
 
-They ran across the slope. Pelka caught Yavren's pack strap and yanked her away from the usual descent.
+“Get the village across the river,” she said. “They know where I live.”
 
-"West horn," she said. "Weir riders."
+“And you?”
 
-They had reached a rib of bare rock when one of the small plates sprang. Yavren knocked it aside with her bow, but its inner hooks caught her bracer. Cold bit through leather.
+She looked at the armor. It had crawled down half a mountain to reach her. On the snow behind it lay the shadow of a bird, although the living eagle was perched on the chicken coop halfway across the yard.
 
-The mountain vanished.
+“I know where they live, too.”
 
-Her wrists lay in bronze hollows. Smoke stung her eyes. Three men stood below a scaffold: one in water-blue, one with ash painted across his mouth, one wearing gold disks sewn down his sleeves. None yet wore a crown. They wanted the living mail taken through the valley and put on soldiers. She had refused them once at the eyries and once before their gathered companies.
+Before dawn the kings shut the gates of the old capital and brought their armies inside. Each had a palace of his own, but all three kept a house in the city where they had killed her. The houses faced the same square. In the middle of it stood the scaffold, maintained at public expense for a hundred years. Someone had replaced the steps recently. The pale wood shone in the morning light.
 
-The man in blue lifted a hand.
+Yavren saw it all from the ridge. She also saw people crowding the river gate, where Hadran’s soldiers were turning them back.
 
-A blade fell.
+Iven came up panting. “The village is across. The ferry can take a dozen at a time if they open that gate.”
 
-Yavren came back on her knees with Pelka striking the hooked plate off her arm using a fist-sized stone.
+“Then open it.”
 
-"Look at me. Where are we?"
+He looked down the long slope. The towpath ran under the river wall almost to the gate. The last few yards were in plain sight of several hundred men in red coats. “I preferred it when you asked me to reach things on shelves.”
 
-"The east gallery. The postern is below the mews."
+She took his wrist. “They’ll be watching me.”
 
-Pelka gripped her jaw. "We're above the goat meadow. There is no gallery."
+“You’d better give them something to look at.”
 
-Yavren smelled smoke that was not there. She knew a passage behind the western face, narrow enough for one armored bearer, descending toward the lower gatehouse. She could feel its cool draft against a dead woman's cheek.
+Yavren sat on the high rock and let the armor come to her.
 
-"There's a way through." She pointed toward a cracked wall of stone. "Below that spur."
+The breastplate climbed into her lap. The gauntlets took her hands. Bronze feathers settled against her neck one at a time, each with a small familiar click. Overhead the living eagle tipped sideways into the wind. Down in the city a horn sounded, and Yavren felt the shadow turn its head.
 
-"That spur fell before we were born."
+She lifted an arm.
 
-Hooves struck the lower track.
+A wing swept down the mountainside. Its edge struck a watchtower. The tower buckled, taking a stretch of wall with it, and the roof came off whole. Men threw themselves flat as it sailed over their heads and broke apart on the far bank.
 
-Pelka dropped the stone and unwound the short rope from her shoulder. "Fresh sign, then. Not memories. What crossed here today?"
+Every soldier at the river gate looked up.
 
-Yavren made herself look down. Wind had combed the grass southward. Goat pellets, still wet. Two scuffed crescents where a hoof had tested shale. The herd had not used the old passage. It had crossed above them, through a slanting crease hidden by juniper.
+Yavren walked down into the city through the breach where the watchtower had stood. The first rank of spearmen held long enough for her to see how young they were. One had tied a strip of wool around his spear where the shaft had split. She put her palm out. A black wing slid along the cobbles and pressed a hundred men gently against the wall. Their spears fell in a clatter. The boy kept hold of his, eyes squeezed shut. Once she was past him she closed her fist. The wing folded and she heard him let out his breath.
 
-"There." Yavren took the rope. The familiar hemp roughness steadied her fingers. "Loose ledge halfway. Step where I step."
+Vey stood on the scaffold with Hadran and Sorel. In the old days, the three of them had shared a tent. Now each wore a crown tall enough to make the other two look ridiculous.
 
-They climbed as the first arrows arrived.
+“You remember,” Vey said.
 
-One struck sparks from the talonmail. The colony changed direction at once. Plates reared toward the bowman below, filaments tightening between them. The next arrowhead hit the mass and came out wood-bare. Black scales surged down the shaft.
+“I remember you held my hand.”
 
-The weir officer on the track swore and ordered every bow lowered.
+A little relief came into his face. Perhaps he had spent a century telling himself that part of the story.
 
-"Clear the two houses under the shelf," he called. "Everyone out, and count them. You, huntress—stand away from it. If it follows you, take it north."
+“Hold it again,” Yavren said, and climbed the steps.
 
-A gray-clad rider reined in beside him. Ash marked the rider's veil from lip to chin. He spoke to the hunters behind him. "Her first. Then anyone who saw that thing come out of the rock for her. Shepherds too. My king wants no one left to tell it."
+Hadran drew his sword. She caught it in the bronze fingers and felt it break. Beneath the scaffold, the shadow opened its beak. Hadran’s shadow stretched toward it, thin as a thread drawn through a needle. His cheeks sank. His red coat folded around him. By the time it touched the boards, there was scarcely enough left of him to make a sound.
 
-From the road came the snap of weighted nets opening. Men in yellow leather spread below the traverse, iron sinkers glittering around each mesh.
+Then Yavren understood what the armor had come to collect.
 
-Their captain pointed at Yavren. "Alive. Whatever that is, it's crawling to her. Let it finish dressing her, then net her with it on. The mail's worth more than her head."
+Sorel tore off his crown and flung it at her feet. “Take it. The western towns are yours.”
 
-An opened ivory warrant tube hung at each officer's belt, its present king's seal cracked. Three kings, three versions of the same hundred-year order.
+“I gave you a hundred and eighty years on the morning your heart failed,” she said. “You asked for enough time to see your daughter grown. Did you ever go back to see her?”
 
-Pelka looked from one force to another. "They've thought about this."
+His mouth opened. Even now she wanted him to say yes.
 
-"For a hundred years."
+Vey put two fingers to his lips and whistled.
 
-The sentence came out in a voice Yavren had never used: level, cold, accustomed to being heard across a chamber. All three detachments looked up.
+From the roofs on three sides of the square, crossbowmen rose. Yavren spread both arms. The shadow rose with her, larger now, its wings reaching all the way to the crossbowmen. She felt the bolts strike as little pricks in her palms. She swept her arms down.
 
-So did Pelka.
+The fronts of the three houses buckled. Stone poured into the square. The scaffold pitched, throwing the two kings against her, and in the choking dust Yavren caught Vey by the wrist.
 
-Yavren crouched and studied the traverse. "Net line leaves a gap beside the split pine," she said, forcing the words through the shape of her own mouth. "No. Too obvious. They'll close it when we move. We need—"
+“I was afraid of dying,” he said.
 
-Her eyes had fixed on a dark gully below the net line, but the word for it would not come. In its place rose *the old sally path*, and with it a picture of cut steps buried for a century.
+“So was I.”
 
-Pelka followed her stare. "The wet cut," she said. "Say the thing you can see."
+She held on while his years ran out. Sorel grabbed at her other hand as the boards gave way beneath him, and she held him too. For a moment the three of them stood together in the dust, the way they had on winter mornings when the war was going badly and there was one cup of hot wine to pass between them. Then their shadows slipped into the eagle’s beak.
 
-"Wet cut. Rope around the juniper."
+The scaffold fell. Yavren stepped down through it.
 
-They descended three body lengths, swung beneath the road men's net, and landed hard in the cut. Pelka's boot slipped. Yavren caught her forearm before her knee struck stone.
+In the hush afterward she could hear the ferry bell. Iven had got the river gate open. People were coming back through it already, calling names into the dust. A woman in a flour-streaked apron climbed over a fallen lintel and asked Yavren whether she could lift one end.
 
-Above, the road captain shouted for the gap to close. The weir officer shouted back that iron would draw the creature across the shelf. The ash rider sent two hunters after Pelka instead.
+She could. Together they got the woman’s husband out.
 
-The talonmail reached the first raised spear.
+By the time Yavren returned to the square, soldiers from all three armies had laid their weapons across the broken steps. The boy with wool on his spear came forward carrying Vey’s crown. He had brushed the dust from it with his sleeve.
 
-It did not strike the man holding it. It folded around the head, stripped iron from ashwood, and followed the weapon's thrust toward his chest. The soldier dropped the shaft and rolled away. Plates cascaded over the place he had been, tearing a new seam in the rock.
+“Who do we answer to now?” he asked.
 
-Yavren's left arm lifted. Her fingers shaped a cutting gesture she had made before three warlords and their banners. The living mass gathered itself.
+Yavren looked at the three roads out of the square. Each led to a different part of the valley. Each had a tollhouse where a king’s men took wheat from people who had grown it and coin from people who had earned it. She had crossed all three with game under her coat, hungry enough to eat it raw.
 
-Below lay men who had come to kill her. Behind them lay two roofs, a hay shed, and a woman dragging a child toward the stream.
+“To me,” she said. “Open the other gates. Get the wounded under a roof.”
 
-Yavren seized her own wrist and forced the arm down.
+She took the crown and set it on her head.
 
-The talonmail hesitated. Then it resumed climbing toward her heat, consuming every buckle and arrowhead in its path.
+The boy knelt. One after another, the soldiers behind him went to their knees. Across the square Iven was hauling a door off its hinges to use as a stretcher. He saw her looking and gave her a short, awkward bow with the door still in his arms. She laughed. She could hear herself over the square, and for the first time that day she sounded like herself.
 
-"What did you almost do?" Pelka asked.
+Then the living eagle screamed.
 
-Yavren was still gripping her own wrist. "I don't know. I've done it before. I've never—"
+Yavren looked down. The shadow was still feeding. It had drawn a black thread from the spear boy’s heels. His hands had begun to shake.
 
-"Would it get us out alive?"
+She closed her fist.
 
-"Maybe. Not them." She was looking past the soldiers at the roofs.
+The thread tightened. The boy’s first gray hair showed at his temple.
 
-Pelka took her by the collar and held on. "Then don't. Yav. Don't." She pushed her at the rock. "Climb."
+Yavren seized him by the shoulders and pulled him into the patch of sunlight at her feet. He fell against her, breathing hard. Under the bronze she felt her own heart racing.
 
-* * *
+The shadow lifted its head. It looked at the boy in the sunlight, then up at the sun.
 
-They gained the narrow ground above the pines at dusk. The slope shuddered every few breaths. Dust lifted from three ledges where eagles nested; one slab had already tilted away from the mountain, leaving a wedge of dark air beneath it.
+Yavren felt her armor go cold.
 
-The wild eagle returned with a strip of wool snagged around one talon, landed on a boulder between Yavren and the eyries, and bowed again.
+Across the ruined city, darkness climbed wall after wall. She stood with both arms wrapped around the boy as the great wings rose above the rooftops. They spread across the sun until only a ring of red burned at their edges. In the sudden dark every person in the square cast a shadow toward the eagle.
 
-Yavren's older memory reached first: banners lowering, petitioners prostrate, the ritual submission of lesser houses.
+From the river gate came the sound of the ferry bell, ringing for another load.
 
-But the bird's head stayed turned toward the cracking ledge. Its beak opened with exertion. Behind it, a half-grown eaglet flattened itself into the nest.
-
-"It's the nest," Yavren said. "That ledge is going."
-
-Pelka was wrapping a strip torn from her undershirt around a slice on her calf. "So which way do we go?"
-
-Yavren didn't answer. She was watching the eagle.
-
-The bird launched, banked past the eyries, and vanished behind a limestone fin. It returned along the same line, bowing on the boulder once more before repeating the flight.
-
-Yavren followed the line with a hunter's eye. The eagle was not pointing at the nest itself. Its wings changed pitch over a hollow behind the fin, where warm air lifted feathers along its belly.
-
-"There's a chimney."
-
-"Big enough?"
-
-"For smoke. Maybe not us."
-
-"The fin has a goat crawl on the far side." Pelka tied off the bandage with her teeth. "We found droppings there last autumn. You said we'd check it when the snow went."
-
-Behind them, men shouted as the three detachments fought over the last safe approach. The weir force had begun cutting harness from pack animals before driving them downslope. The road men were replacing iron weights with stones. Ash hunters moved quietly along the upper timber, not toward Yavren now but toward the shepherds evacuating below.
-
-"Can you climb?" Yavren asked.
-
-Pelka tested her leg. "If you stop asking. What about your arm?"
-
-Four black plates had fixed themselves beneath Yavren's torn bracer. They pulsed with her heartbeat. On the stone beside her, the shadow of that arm ended in splayed feathers. She flexed her fingers; the feathers closed a moment later.
-
-Every pulse brought another fragment: wind through a high audience slit; an eagle's feet gripping her glove; a map incised into wet clay; a tunnel called the molting cleft, where old talonmail could shed its spent plates, and its bearer, onto a pale shelf without breaking the outer mountain.
-
-And beneath those fragments, waiting with terrible patience, a plan.
-
-"We need the hollow," she said. "It was built for this."
-
-"Built when?"
-
-"Before they killed me."
-
-Pelka glanced at the plates on her arm and did not argue about the pronoun. She shoved the grouse pie into Yavren's pack. "Eat while we climb."
-
-"I'm not hungry."
-
-"Half now or all of it goes to the crows."
-
-Yavren took a bite. It tasted of onion, cold grease, and the morning they had expected to have.
-
-They climbed.
-
-* * *
-
-The goat crawl narrowed behind the limestone fin until Pelka had to turn sideways. Yavren went first, testing each hold. The eagle passed overhead twice, never landing near them. It carried the wool to the nest on its second pass and did not look back.
-
-At the end of the crawl, a vertical cleft opened into the mountain. Its walls were scored with thousands of parallel hooks. At the bottom, scarcely visible, a pale shelf curved around a black vent.
-
-The talonmail poured around the fin.
-
-There was no more room to outrun it. Plates climbed Yavren's boots and calves. Their hooked edges did not cut at first; they fitted. Dark filaments wove behind her knees, across her hips, along her ribs. Their cold changed to feverish warmth as her body supplied what the colony lacked.
-
-Pelka struck at a plate with the wooden handle of her knife.
-
-"Stop," Yavren said. "It'll follow that knife into you, like the spear. Put it down."
-
-"It's closing over your neck."
-
-"Rope me. Under the arms."
-
-"Yavren—"
-
-"Pelka. Rope. Then lower me to the shelf."
-
-Pelka laid the knife flat. Her first pass with the rope snagged on the plates. The second went under Yavren's arms. She dragged it beneath the advancing plates and cinched it twice.
-
-When the talonmail closed over Yavren's skull, memory ceased arriving in pieces.
-
-She stood again in the cleft, a century younger and no younger at all, wearing the colony after its last clean molt. Below, three warlords waited with armies and bright new theories of peace. Give them a cohort of talonmail bearers, they had said, and the valley would never know invasion. They had already chosen whose valleys to invade.
-
-The Eagle Queen was no blood sovereign. She settled grazing limits beneath the eyries, carried the living colony between molts, and made enemies wait where eagles could see them. She refused the warlords. When they bound her on the scaffold, she left a final movement impressed in the colony: wake when I return, open the old fault, travel beneath their keeps, and bring the mountain down through all three crowns.
-
-Living bodies that had once lain against hers had carried that intention for a century.
-
-Now it lay against Yavren, intimate as rage.
-
-The plates had not put a dead stranger inside her. Their impressions had struck against a life already hers and opened it. The scaffold belonged to her. So did Yavren's childhood in the foster house, and every hungry winter Pelka had shared with her afterward.
-
-She saw the route. Three deep roots of limestone. Three towns full of people who had never watched the blade fall. The old Queen had known there would be towns. She had planned the fall anyway.
-
-The colony tightened. Yavren's right hand had risen into the first familiar sign.
-
-Beyond the face-plates, Pelka said, "Your feet are off the edge."
-
-Yavren caught a scored groove with one armored heel. Through the cleft's mouth she saw an ash hunter lifting his bow toward Pelka's back. The old gesture waited in her fingers. This time she completed it.
-
-Plates leapt from her shoulder, stripped the arrow in flight, and struck the hunter against the rock. He fell out of sight. The ash rider shouted for another bow.
-
-"Pull me up," Yavren said.
-
-"Can you get out of it?"
-
-"Yes."
-
-Pelka hauled until Yavren's hands reached the lip. "Then do it."
-
-Yavren looked down the slope where the hunters were still driving shepherds away from the safe path. They would burn the foster house next. Every winter after this would belong to whoever carried a king's warrant.
-
-"I'm going down to their keeps."
-
-Pelka stopped hauling. "With that?"
-
-"It knows the rock beneath them. I can break their walls."
-
-"And the houses?"
-
-The Queen's old plan offered all three towns in one convulsion. Yavren could feel the fractures separately through the colony, as distinctly as she could feel her own fingers.
-
-"You'll have to get people clear. I'll take one keep at a time."
-
-"You want me to help you become her?"
-
-Yavren remembered the executioner's hand pushing her head into place. She remembered Pelka at twelve, hiding their last flour when a tax rider came up the path. Neither memory loosened its hold.
-
-"I want the kings dead," she said. "And I want the valley."
-
-Pelka stared through the narrow eye gaps. Then she resumed pulling.
-
-"If you bring a house down with someone in it, I stop helping."
-
-* * *
-
-Yavren climbed out wearing the mountain.
-
-The road men's nets tightened around her and broke. She walked through three spear thrusts; iron crumbled against her ribs while the wooden shafts drove her half a step backward. She caught her balance, raised her hand, and the colony spread between the soldiers and their officers. The ash rider drew a sword. Black plates closed over him. When they parted, he did not rise.
-
-The weir officer dropped his weapon and ordered his men to follow him off the ridge. Yavren let them go. The road captain ran after them without his nets.
-
-Before descending, she turned the rest of the colony into the mountain's opened seams. Broad plates braced the loosened eyries while the living braid withdrew through the deep roots. For the first time since afternoon, the ground held still. On the nest ledge, the wild eagle settled over its young.
-
-By morning Yavren was on the western road. Behind her, a feathered shadow crossed the stones, though the rising sun should have thrown it ahead.
-
-It kept pace with her for eight days.
-
-The weir officer met them on the road on the third day, his men behind him. At the first keep, Pelka brought him to the gate. He asked his king to dismiss the warrant and open the lower yard to those fleeing the walls. The king ordered his own archers to shoot him. Yavren caught the officer under one arm as talonmail surged through the arrowheads and into the gate hinges. She carried him clear; then she entered alone. The king died trying to drive an iron lance through her throat.
-
-The road king offered the armor its weight in silver. When Yavren kept walking, he retreated behind a portcullis and dropped it on her. She stood beneath its grinding teeth until the colony had eaten a gap above her shoulders. His guards fled through it after she passed. She killed him in his counting room. By dusk his crown lay in her pack beside the first.
-
-At night she could no longer sleep on her back. The colony strained against the ground beneath her. Once Pelka pinched out the lamp, leaving only moonlight through the open flap, and the dark wings remained spread across the tent floor.
-
-"Make it fold," Pelka said.
-
-Yavren lifted her hand. The wings folded. "It still follows."
-
-Pelka did not relight the lamp, and Yavren watched the tent floor until morning.
-
-* * *
-
-The ash king waited in the chapel where his grandfather's grandfather had knelt after the Queen's execution. The old scaffold had stood outside its doors. Yavren recognized the lintel as she climbed over the gate she had broken.
-
-Behind her, Pelka and the weir officer were bringing the last servants out through the kitchens. Ahead, the king's remaining guards stood on a low timber gallery above the royal tombs. Their spears had stone heads. The chapel doors were bound with bronze, and the king wore no iron at all.
-
-"You can have the other crowns," he called. "Leave me this one and I'll recognize your claim."
-
-Yavren stepped into the aisle. "You renewed the warrant."
-
-"I can revoke it."
-
-"Your hunters came for my sister."
-
-He glanced toward the kitchen passage, then signaled the gallery.
-
-The guards drove down with their spears while men behind them heaved a stone coffin lid over the rail. Yavren flung herself sideways. It smashed through the paving where she had stood, opening a burial vault. Plates broke against the falling stone. She felt the living braid tear beneath her shoulder.
-
-"Back!" she shouted to Pelka, who had appeared in the passage just behind her. "Get outside!"
-
-The king was retreating toward a narrow stair behind the throne. A guard on the gallery turned his spear toward Pelka.
-
-Yavren's shadow lay across the aisle, its hooked beak touching the first stair. She knew the sign that bound it to her feet. She remembered making it each night before the old Queen slept. Holding the colony's reach inside the bearer's shape had once been as ordinary as tying back her hair.
-
-She opened that hand.
-
-The eagle shadow rose from the floor.
-
-It passed through the gallery's supports. Timber split without flame. Men dropped their spears and clung to the rail as the whole structure tipped inward. Yavren dragged Pelka into the shelter of a tomb; beams struck the aisle, and the king's stair folded against the wall.
-
-He tried to climb the wreckage. The shadow reached him first. Its beak closed around his shape on the plaster, and his body jerked backward from the steps. Yavren felt warmth rush into the torn colony beneath her shoulder. She shut her hand, but the beak held until the king stopped moving.
-
-Then the shadow sank flat.
-
-Yavren waited for it to fold against her heels. A wingtip remained on the far wall. When she moved her foot, it followed.
-
-Pelka crawled out from beside the tomb. She checked the king, then looked up at Yavren.
-
-"There are men alive under the gallery."
-
-Yavren bent and lifted the first beam. The plates obeyed her. Together they pulled out three guards, none carrying a weapon now. Outside, bells began to ring.
-
-* * *
-
-They crowned her before sunset beside the broken gallery.
-
-The third king's circlet was too wide. Pelka folded a strip of cloth inside it, hands shaking with fatigue, and fitted it above Yavren's brow. Beyond the open doors stood soldiers from all three armies. Their surviving captains had surrendered their seals and gates. The two captured crowns lay at her feet.
-
-When the weir officer knelt and called her Queen of the Valley, Yavren accepted. She made him rise, then ordered the century-old warrants brought into the square and burned. No king remained to renew them.
-
-From the chapel step she could see the breach in the outer wall, smashed carts, people searching the road for someone who had not come back. There would be days enough to count what she had broken.
-
-Pelka touched her wrist. "Yav. Don't move."
-
-The sun was behind the chapel. Yavren's shadow lay forward across the square, an eagle with its wings shut. As she watched, its head turned toward a wounded standard-bearer resting beside the doors.
-
-She made the binding sign.
-
-The head kept turning.
-
-The man saw it and tried to stand. His empty hand brushed the dark beak. Frost whitened his sleeve, and Yavren felt warmth enter her armor. Pelka caught his belt and hauled him backward. The shadow struck the place his head had been.
-
-"He hasn't got a weapon," Pelka said.
-
-"I know."
-
-Yavren pressed both hands against her breastplate and forced the closing movement again. Plates drew tight enough to stop her breath. Beneath them the living colony pulsed, pouring darkness across the stones. The eagle's feet were still joined to her heels. Its head had reached the far side of the square.
-
-She backed into the chapel, trying to drag it away from the people. The shadow lengthened.
-
-Pelka stayed in the doorway with the wounded man behind her.
-
-Across the square, the shadow began to lift one wing.
+The eagle shadow turned toward it. Yavren dug her heels into the rubble and felt the bronze take its first step without her.

@@ -1,291 +1,101 @@
----
-title: "The Morning Her Hand Moved"
-slug: "the-morning-her-hand-moved"
-created: 2026-08-09
-created-at: 2026-08-09T18:58:22-04:00
-canon: false
----
+The morning the goddess moved her hand, the bridge between her thumb and forefinger fell into the valley. My father watched it go from our kitchen window.
 
-# The Morning Her Hand Moved
+“Well,” he said. “Your aunt will have to come the long way.”
 
-The plumb at the heel post was hanging toward the fingers.
+Then the hand moved again. It had lain palm-up for a thousand years, with a market in the hollow and little temples on the fingertips. Now the fingers scraped at the hillside. I saw a temple slide off its finger, turn once in the air, and burst against the rocks below.
 
-Zunel noticed because the brass bob, which should have rested over the dawn mark, had swung against the eastern bars of its cage and stayed there. The two waterkeepers on the post watch were already staring at it. Beyond them, the whole right palm lay in blue half-light: nearly two miles of crease roads, basin wards, and steep knuckle temples, all carved into stone that had been level since the oldest survey. The four fingers made a low black horizon. Between their roots, bells waited for sunrise.
+My father put his cup down.
 
-The goddess lay supine beneath every place anyone knew: rib towns, throat stairs, ankle quarries, the gardens on this forearm. For a thousand years, the ledgers had said her death came before their beginning. They preserved neither a name nor an origin for her, only the work of living on what remained.
+We had streets along both her arms, a courthouse in the hollow of her throat, and gardens wherever our grandparents had found enough of a ledge to hold soil. The priests said she had died before anyone was alive to see it. When I was little I’d asked how they knew, and my father had said they’d had a thousand years to come up with a better answer than the one they gave him when he asked.
 
-“Wake the finger wards,” Zunel told the keepers. “Door to door. Don't ring anything yet.”
+I kept the city’s water. The goddess’s head lay tipped back against the mountain, her mouth open to the sky, and we’d dammed the corners of her lips and run a channel in from the high springs. At midsummer you could row from one end of her mouth to the other. I had done it with the mayor aboard, which made me the only person in the city who had ever been asked to row more quietly.
 
-One of them looked at the bob. “What do we tell them?”
+I ran uphill to shut off the intake. I was halfway there when the stones beneath my boots gave a little jump. Out in the valley, the goddess drove the tips of her fingers into the earth.
 
-“That the heel post moved. Nothing else.”
+At the mouth, people were streaming down the keeper’s stairs. A woman passed me carrying a child under each arm. One of the children had hold of a fishing rod and was yelling at her to go back for his fish.
 
-The other keeper was already running. Zunel set her tool case down and knelt. The street under her palm was warm before any sun had reached it, a shallow heat moving just beneath the polished gray surface. It passed under her hand toward the fingers. Dust lifted from the joints between paving cuts and hung there.
+I shut off the intake. Water surged over the lower lip. Then it rushed back, hard enough to drag the landing stairs off their bolts. My boat went spinning toward the dark at the back of the mouth. For a moment it caught sideways between two teeth. It splintered there, and the pieces came floating back on a swell of bubbles.
 
-A bell rang once behind her. No one stood at its rope; the bronze mouth had swung on its own.
+When I was eight I fell into the irrigation tank. My father went in after me with his boots on. I could still remember the sound I’d made when he got my head above water, and the terrible little silence when I went under again.
 
-“Zunel!”
+I heard that silence now. Then I felt the next breath begin.
 
-Aksor came down from the wrist gardens without his dawn mantle, carrying one of the red clay bowls in both hands. Water lapped over its rim at every step. Yeshal followed with a plumb reel bouncing against one knee.
+The pipes that supplied the city would take a week to empty the mouth. The old spillway gate could do it in minutes.
 
-“The first bowl warmed up-arm,” Aksor said. He was trying for the measured cadence he used at the garden tables. “Then every one down to mine at the wrist, in the order we fill—”
+The spillway ran down the goddess’s left cheek. My father had spent thirty years turning it into a pear orchard.
 
-The stone struck the soles of their feet.
+I went up to the bell and rang it three times. Three meant get to high ground. We still used it for rockslides. Down among the trees, I made out two pickers climbing the side stairs, a white apron flashing between the branches. I rang again until I saw both of them come out above the wall.
 
-It was not an impact from above. The pressure came lengthwise through the goddess, from the unseen torso beyond the forearm gardens, and compressed the palm so broadly that the plumb cage gave one clean iron note.
+My father was coming up the keeper’s stairs. He had brought my coat. He held it out to me even though it was warm and I was already soaked to the waist.
 
-“One,” Yeshal said. She caught her plumb reel before it fell. “From up-arm. My back foot took it first. I think my back foot.”
+“She’s drowning,” I said.
 
-The second wave slammed the bob against its bars. All along the heel ward, shutters rattled inward.
+He looked past me into the mouth. The water drew away from the lip, and for a moment we could see fish beating their tails against the stone.
 
-“Two. Already. That came so fast.”
+“How much do you need to let out?”
 
-Aksor lowered his bowl to the street. Tiny rings ran across its water before the third compression arrived. That one made the crease road sound: a deep tone under the paving, too low to be heard in the ears alone.
+“I’ll know when she gets a breath.”
 
-“Three,” Yeshal said. “Is it stopping?”
+He looked down the spillway. From up there you could see how crooked the first rows were. He’d planted those with my mother, who had been of the opinion that a straight line was something you could settle on after lunch. The fruit was two weeks from ready. He’d made me eat one the previous evening and watched my face while he insisted it was sweet.
 
-Zunel did not answer. She looked from the leaning bob to the black finger horizon and counted seconds aloud, the way she counted a span under test load, waiting for a fourth.
+“Give me a minute,” he said.
 
-At seven, the eastern bells began to swing.
+I thought he meant a minute to look. Then he started down the narrow stairs beside the gate.
 
-At eight, the middle finger rose.
+“Dad.”
 
-Its three joints changed angle without crumbling. The temple on its first knuckle tipped toward the palm, every lamp in its colonnade drawing a bright diagonal. Then the ring finger followed, and the smallest finger after that, slow enough for Zunel to see streets becoming slopes and fast enough that people spilled from doorways before any alarm keeper reached a rope.
+“The wheel sticks after the first turn,” he said. “Get on the other handle.”
 
-She seized the heel bell and struck evacuation.
+We leaned into the wheel. It went half a turn easily, then another half with a squeal. After that it stuck just as he’d said. He wedged his shoulder under his handle. I hauled down on mine. Below us, the nearest pear tree brushed the wall. There was a strip of blue cloth tied to one branch where he’d grafted it in the spring.
 
-* * *
+The wheel gave. Water struck the spillway so hard I felt the blow through my teeth.
 
-The first plan lasted eleven minutes.
+The first tree bent almost flat. For a second I thought it might come back up. Then the soil went out from under it, and the whole row followed. Water took the low walls my father had built without mortar, then the shed, then the ladder he’d lent me when I moved into my own house and had been asking for ever since.
 
-Zunel ran for the main wrist avenue with her tool case hammering her thigh. Its broad bridge crossed the deepest wrist crease from the palm heel to the first forearm gardens. Four black counterweights hung beneath its forearm end, balancing the deck. If the avenue held, every litter and cart could leave on a road six abreast.
+We kept turning. Above us the mouth made a sound like wind getting under a door.
 
-“Bring the cross-braces,” she told the bridge crew. “Clamp both lips before the heel rises.”
+The goddess took a breath.
 
-Behind her, Polaq was coming down the avenue against the first stream of residents, his register cords looped from shoulder to wrist.
+It went on for so long that I had time to sit down on the step. I watched the dust lift off the dry stones around her lips and blow inward. Far below, the bells in the courthouse rang as her throat rose. When she breathed out, the air was warm.
 
-“The finger relays are emptying,” he said. “Small knuckle sent two hundred six. Middle sent four hundred eleven but the temple undercroft hasn't answered. A woman at the dye steps says her father can't climb.”
+Her fingers came free of the hillside. Soil poured between them. Slowly, with a care that made me want to cry, she laid her hand down where it had been. People were still standing in the palm. Now that the hand was steady I could see them begin to move, picking their way around the overturned market stalls.
 
-“Put him on a shutter. Keep everyone up-arm.”
+Something shifted behind me. My father put a hand on my back and drew me up two steps as the spillway gate groaned.
 
-“She needs four carriers.”
+“Are there people on me?” the goddess asked.
 
-“Then find four.”
+Her voice shook a pear loose from somewhere above us. It hit the step and rolled against my boot.
 
-The palm shifted beneath them. The heel had not lifted yet; the curling fingers were dragging at it. Loose grit ran across the paving toward the center crease. Fruit carts rolled sideways until their owners caught the shafts.
-
-Aksor reached the avenue as the crew laid the first iron cross-brace over the wrist crack. He put one bare foot on each side, then stepped off at once.
-
-“Those sides don't rise together,” he said.
-
-“They don't need to. The brace shares the load.” Zunel drove a holding pin through the near shoe. “West anchor first.”
-
-“When I set the bowls along the crease, I level each side alone.” Aksor crouched and pressed his fingertips to one lip, then the other. “This one is tipping toward the palm.” He tilted his flat hand to show her. “This one is drawing away.”
-
-“I heard you.”
-
-She had not. Polaq was listing unanswered terraces, Yeshal was calling intervals off her plumb line, and the avenue was still the only route wide enough for the infirmary carts. Zunel fastened the second shoe. The brace bowed as the gap widened beneath it.
-
-“No more weight on the center!” she shouted. “Carts to the edges.”
-
-“Hold the carts.” Aksor was still crouched, a hand on each lip. “The palm lip is dropping. Set a bowl on it now and it would run. This one hasn't moved.”
-
-The palm began to cup.
-
-It happened first as a change in water. The rain pools of the basin wards ran out of their hollows and slid toward the palm center in silver sheets. Farther away, whole streets turned to runnels, carrying roof tile, baskets, and garden soil into the deepening hollow. Then the street itself bent. The palm-side lip rolled down while the wrist-side lip stayed high.
-
-The cross-brace did exactly what Zunel had ordered: it fastened surfaces moving apart.
-
-Its west anchor tore a slab from the avenue. The slab struck the bridge deck; a bright crack raced across the paving toward the rail. One bridge worker fell to her knees, still holding the pin maul.
-
-“Cut it,” Aksor said.
-
-Zunel was already sawing through the brace lashing. The iron sprang free hard enough to take her case into the widening crease. Half her instruments vanished without reaching bottom.
-
-“Main avenue closed!” she called. “Crew off the deck. Everyone forearm side.”
-
-Yeshal caught her sleeve. “My line's swinging thumb-side now. It's the same strain, moving outward. The thumb is next.”
-
-Zunel pulled loose. “Which route remains?”
-
-Polaq answered first. “Outer-wrist ledge. Single file past the lamp quarry, two abreast after. The medicine cart won't fit. The goat pens will jam the turn. There are still one hundred thirteen in the heel ward, not counting whoever came down from the fingers.”
-
-“Empty the cart into hand bundles. Release the goats up-arm one pen at a time.”
-
-“People will go back for their water jars.”
-
-Zunel looked at the cracked deck. A length of its rail broke away and dropped into the crease.
-
-“No one goes back.”
-
-* * *
-
-The outer-wrist ledge had been cut for lamp trimmers, not a city.
-
-It ran along the little-finger side of the hand, skirting the heel above a drop into the wrist crease, then climbed to the forearm gardens. As the palm deepened, the first half leaned inward. As the wrist began to flex, the last half narrowed. A path that had been six feet across at dawn pinched to three, then less, its outer curb shedding chips into the dark.
-
-Zunel moved against the evacuation, one shoulder to the wall. “Eight at a time through the pinch. Space the litters. No carts.”
-
-“My sister has the fever medicine,” a man said. He held a sleeping child and nothing else. “She was behind us.”
-
-Polaq touched the seventh knot on one register cord. “Herb vault group. They have six bundles and the blue fever case. Keep moving. I'm tying the child's knot in with theirs, so you'll be counted together when you reach them.”
-
-At the turn, a girl had wrapped both arms around a horned garden goat that refused the dark ledge.
-
-“He won't leave me,” she said.
-
-Aksor reached for the lead rope. The phrase he began had the shape of a bowl blessing, but dust shook from the wall and the goat lunged.
-
-“No. Put your foot flat,” he told the girl. “Flat. Hip to the wall. Give me the rope.” He drew his sleeve over his free hand, covered the goat's eyes, and pulled it through.
-
-Above them, stone columns broke from the smallest knuckle temple. The residents had emptied it minutes before. Its bell struck twice as the columns slid, then stopped when the whole portico went down toward the palm center in a cloud of pale dust.
-
-The thumb turned inward next.
-
-Zunel saw the change across the palm: the broad thumb mound rising like a hill pushed from below, the thumb itself sweeping over the inner stair. That stair had been the secondary road from the basin wards. Its upper landing touched the moving thumb for one breath and shattered. Water, benches, and a row of blue doors slipped into the new seam.
-
-“Inner route gone,” she said.
-
-She was still looking at the empty landing when Polaq coughed dust into his sleeve. “The basin wards are off it. They turned at the potters' arch. I counted them onto this ledge: forty adults, thirteen children, seven carrying litters, two carrying the old dog in a grain sling. Sixty-two.” His next breath hitched. “But the undercroft group still hasn't joined the middle-finger count.”
+“Yes,” I said.
 
 “How many?”
 
-“Seventeen by the temple register.”
+I thought of the census the mayor had sent around in spring, and all the forms my neighbors had filled in wrong because they thought the city meant to tax their chickens.
 
-The ledge gave a brittle snap under the people between them. The outer curb dropped away for twenty feet, leaving a tilted strip scarcely wider than a bed plank.
+“About forty thousand.”
 
-Zunel lifted both hands. “Stop the rear.”
+The goddess was quiet for a while.
 
-Nobody could hear over the bells. Polaq turned and shouted names instead.
+“May I sit up?”
 
-“Temru! Hold your six at the quarry! Burmik, sit the litter down! Iveni, don't bring the water jars into the pinch!”
+My father and I looked at each other. I could see the roof of our kitchen from the steps. There was still a cup on the outside sill where he left it to cool.
 
-The crowd stopped in pieces, one known group at a time.
+“Could you give us some time?” I asked.
 
-Yeshal lowered a weighted line over the broken curb. It swung toward the forearm, then back toward the palm. “Lifting and turning. It'll pinch again. Thirty seconds. Maybe less.”
+“How much?”
 
-“Send them all,” Zunel said. “No spacing.”
+Down in the palm, someone had pulled the market awning straight and was tearing it into strips for bandages. The woman with the two children had reached the courthouse steps. She still had both children, and one of them still had his rod.
 
-“No.” Aksor had both hands on the litter at the pinch. “The strip kicks when the wrist pulls. Four, then wait. Knees bent. Watch my foot.”
+“Six weeks,” I said, although I’d never moved a city before.
 
-“We don't have time.”
+“All right,” said the goddess. “Tell me when.”
 
-“Then stop talking and hold this corner.”
+It took seven. The goddess spent them learning the names of the streets. She called up to ask whether anyone was still in a place whenever it went quiet. By the second week people were calling back to her by name, although the name varied by district and she answered to all of them.
 
-Zunel took the litter pole. The first group crossed while Aksor counted through his fingers against the wall: touch, release, touch, release. The stone tightened under the fourth pair, relaxed under the fifth.
+On the last morning my father and I rode down with the last load of belongings, in the palm where the market had been. We had two suitcases, a kettle, and a pot with a pear sapling in it. He’d found the sapling growing out of a crack above the old orchard wall.
 
-They staggered the crossing. Four residents moved; the bearers set a litter down; three goats were hauled through blind; a water carrier abandoned two jars and kept one. At every pull in the wrist, the ledge thinned another handspan. Zunel stopped calling the whole route and began listening for Aksor's “Now.”
+The goddess lowered us until her fingertips touched the valley floor. I stepped off with the kettle. My father picked up the pot, then stood there looking back at the bare run of stone down her cheek.
 
-When the last visible group reached the forearm side, Aksor kept his palm on the wall a moment longer, as if the count had not finished. Then he looked past Zunel to the end of the ruined avenue, where the four counterweights still hung under the broken deck.
+“Come on,” I said. “I know a place we can put that.”
 
-“Those weights,” he said. “Let them down on her. One at a time.”
-
-Zunel was looking for the tally post. Polaq was not at it.
-
-“Where's Polaq?”
-
-“He went up-arm,” Yeshal said. “To the west herb shelter. Somebody chalked seventeen at the lamp gallery, and he said chalk isn't a count.”
-
-Zunel looked toward the bridge releases, then away. “No weights until he closes the register.”
-
-The stone moved under her boots. Wrist first: the palm heel lifted, increasing the ledge's slope until discarded jars rolled down-hand. Then the change traveled into the forearm. Garden terraces that had faced the sky tilted a few degrees toward the body's outer side. Loose soil slid from one bed into the next. The forearm remained broad and comparatively level, but every old straight line on it had become an argument with gravity.
-
-Aksor caught Zunel's belt as the terrace lurched. “Knees loose. Don't fight the turn.”
-
-She almost pulled away. Routes, failure, load: those were hers. Then her heel slipped toward the outer bed, and she let him pull her against the wall.
-
-A brass hand bell sounded up-arm—three quick, one late—and Polaq appeared at the top of the garden steps.
-
-“Seventeen,” he said, and had to stop for air. “Crossed before the avenue failed. Temru sent them up-arm through the lamp gallery. Six undercroft keepers, four lamp children, three old residents, two cooks, the copyist, and the copyist's son. West herb shelter. I saw them. I touched every register tile.”
-
-“Full count?” Zunel asked.
-
-Polaq swallowed and ran his thumb down his cords. “Five thousand two hundred eighty-one on last night's tiles. Five thousand two hundred sixty-four through my hands, ledge and avenue.” He breathed. “And Temru's seventeen. That's everyone.”
-
-Only then did Zunel look back toward the bridge counterweights.
-
-* * *
-
-The counterweights were blocks of dense black stone, each taller than a person. In ordinary use they balanced the bridge deck. Dropped, they would strike an exposed shelf of the goddess's wrist. The impacts would travel inward. The deck, relieved of their pull, would roll into the crease and make return impossible.
-
-Aksor took a bowl from the forearm dawn table, still set from before sunrise, and put it on the garden wall above the releases. Half its water had slopped out.
-
-“Four,” he said. “Let me have four. At the tables I touch the shelf once at every bowl, for her. Touch, wait, touch. A tray falls once. Four with waits between is somebody on her hand.”
-
-Yeshal checked her plumb against the new angle of the terraces. “The waves this morning came down the arm from her body. These would go the other way, into the stone, and past the shelf I can't follow them.”
-
-Zunel didn't look at the releases. She looked at Aksor. “At the brace,” she said. “You told me, and I said I heard you.”
-
-Aksor moved the bowl a finger's width along the wall until its water lay level.
-
-Polaq came along the wall, still dragging air between sentences. “Nobody's past the bridge. Two of the crew want their tool chest. One of the heel-post waterkeepers wants his gate keys.”
-
-Zunel looked across the wrist. The former avenue ended in air where her brace had torn out the slab. Beyond, the palm ward lay at an impossible angle, its water gathering in a shining lake along the central crease. The fingers curved above it. No path home remained that she could certify.
-
-“Release one,” she said.
-
-The bridge crew knocked out the first catch. The black weight fell twelve feet and struck.
-
-The tone passed through Zunel's boots and continued down-arm into the cupped hand, a clean pulse distinct from the long grinding of the wrist.
-
-Aksor watched rings widen in his bowl. He waited until they vanished. “Second.”
-
-The second impact followed. The bridge deck lifted on one side.
-
-Yeshal counted under her breath. At her raised hand, Zunel freed the third catch. The weight struck; the deck's outer rail twisted down into the crease.
-
-“Last,” Aksor said. He had both palms around the bowl.
-
-Zunel pulled the fourth release.
-
-The final weight hit warm stone. Four separated tones had gone inward. The bridge rolled off its remaining balance shoes and settled steeply between the parting wrist surfaces, closing the return as completely as a fallen gate.
-
-No one spoke for a while. The wrist went on rising, and dust streamed from the crease. Across the palm, the thumb finished its sweep and lay still over the ruin of the inner stair. Then, later—long enough that Yeshal checked two plumbs and reset one—the stone tone lowered. The forearm's gradual turn slowed. Water in Aksor's bowl crept toward its new edge and stopped there without spilling.
-
-“It's slower,” Yeshal said. “Since just after the fourth. The thumb stopped about then.”
-
-Aksor laid his palm flat on the garden wall and left it there.
-
-The hand rested cupped below them, holding floodwater, broken roofs, and the long shadows of its own fingers.
-
-* * *
-
-By late morning, the forearm gardens had become a settlement of awnings and counted cups.
-
-The terrace keepers objected when Zunel marked the seed sheds for families, and one refused to move a tray of winter shoots until Polaq found dry wall space for it. No one voted. No proclamation traveled down the arm. Work moved by argument, bell relay, and whatever width remained between the garden beds.
-
-Zunel drew new routes in charcoal on the terrace wall.
-
-“Fever shelter first,” Aksor said. He had divided the bowl's water among four infants before starting on the carried jars, which stood along the terrace with their stoppers out. “Then a cup each. I'll pour. Anyone carrying a child drinks twice.”
-
-“The west terrace can't take sleeping platforms and a line for the jars,” Zunel said. “Put the line along the second garden wall. Keep the center clear for litters.”
-
-Polaq followed the charcoal with one finger. “The copyist's son can't manage those steps. The old dog won't either. Give them the lower seed shed, and the blue fever case needs a runner every hour.”
-
-“Mark the shed and the hourly run.”
-
-Yeshal had set three plumbs where the forearm began to curve toward the wrist. “I need people who can call intervals without rounding them.”
-
-“The two waterkeepers from the heel post,” Zunel said. “They saw the bob move first.”
-
-“Not the one who wants his gate keys,” Polaq said. “He's gone down the garden wall to look for them.”
-
-Zunel's first answer rose sharp: have him hauled up by the collar and struck off the watch rota. She stopped it.
-
-“Put a barrier at the broken avenue,” she said instead. “Then bring him back. The keys don't open anything we can reach.”
-
-Aksor pressed the charcoal into her hand before it rolled from the tilted wall. “And if the bowls warm?”
-
-Nobody answered at once. Zunel closed her fingers on the charcoal. Down the terrace, the girl's goat was complaining at its tether.
-
-“Then you come and tell me,” she said. “Before anyone rings anything.”
-
-Yeshal spoke from beside her plumbs. “Warmth first. Then every wave on its own, with the gap after it. Nobody calls it moving until a joint moves.”
-
-“One bell for each wave,” Zunel said. “The evacuation bell stays separate. Polaq, set runners from here to the upper gardens. No one uses the wrist ledge without my inspection.”
-
-Polaq looked toward the cupped hand, then down at his full register cords. “The copyist wants to know when he can go back for the books.”
-
-“Tell him not today.”
-
-He went to find the runners. Aksor carried the ration bowl to the next awning. Yeshal knelt beside her plumbs with a water clock between her knees. Zunel remained at the wall, assigning shelter loads and drawing the forearm as it now lay, with two ways to water and one clear way for the litters.
+He handed me the pot and took the suitcases. When he stepped off her hand, I called back, “You can sit up now.” We walked across the valley to where the city was waiting. Behind us, slowly enough for everyone to turn and see, the goddess sat up. She rested both hands in her lap and watched us carry our things home.

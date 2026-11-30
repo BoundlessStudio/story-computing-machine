@@ -1,153 +1,135 @@
----
-title: A Penny to Boo
-created: 2026-11-05
-canon: false
----
+On my day off, I found Prince Tomas at the servants’ gate wearing a hat I’d thrown away on Thursday.
 
-On my day off I meant to go into the city and tell Prince Cader exactly what I thought of him. For a penny I could get a seat at the puppet show in Saffron Square, close enough to do it without raising my voice. The prince had fallen off his horse in public that summer. The puppet had fallen off his every week since.
+“It was on top of the bin,” he said.
 
-I'd wound my red scarf twice around my throat and got as far as the lower gate when somebody called my name. Prince Cader was coming down the steps two at a time. His copper hair had a flat place above one ear. One of his bootlaces was loose.
+“I put it there so the cat could sleep in it.”
 
-“It's my day off, sir,” I said. He could have found five other maids between his room and the head of the stairs. I wondered what he'd broken.
+He took it off, looked inside, and put it back on. “That explains the hair.”
 
-“I know. Where are you going?”
+The night before, while I was shaking crumbs out of his bed, he’d asked what I meant to do with my Sunday. I told him I was going to see my sister’s play in the city. He’d asked if he could come. I’d said he could if he was at the gate at eight, which I’d considered a sporting way of saying goodbye. I’d worked in his rooms for three years. As far as I knew, there was only one eight o’clock in his day.
 
-“Into town.”
+He held the gate open for me. “I brought money.”
 
-He stopped beside me and took a moment to get his breath. “Can I come?”
+“How much?”
 
-I looked up the steps for whoever generally came out with him. There was just a leaf blowing back and forth across the top one. If the prince wanted a maid to help him with something in town, it was a very roundabout way of asking.
+He showed me a gold sovereign.
 
-“As far as the square,” I said. I'd find out soon enough what he was after.
+“Keep that in your pocket until we buy a house.”
 
-The gatekeeper started to open the gate and put a hand out to stop me. “Run and get His Highness's cloak first, Rilla. It'll be cold down there.”
+We made it as far as the baker’s before he told anyone we were on a date.
 
-“I've got the day off,” I said.
+The baker had asked whether His Highness wanted his usual order sent up to the palace. Tomas said, “Just two buns, please. We’re on a date.”
 
-“It'll only take a minute.”
+I had already bitten into a sample of the plum filling. By the time I could speak, the baker had given us two buns and a third one “for later,” with a wink that suggested she knew more about later than I did.
 
-“We're on a date,” said the prince.
+“What,” I said on the pavement, “was that?”
 
-The gatekeeper took his hand away. He looked at me, then at the prince, and muttered that he begged my pardon. Usually I'd be half turned towards the stairs before anybody finished asking for a cloak. Both my feet still pointed at the gate. I took advantage of it. Cader caught up to me halfway down the hill.
+“The one with the sugar is yours.”
 
-“Does that work with all the gatekeepers?” I asked.
+“The date.”
 
-“I've only tried it with that one.” He looked terribly pleased with himself, and I had to bite the inside of my cheek. I'd have been pleased too if I'd found a word that opened a gate.
+“Oh,” he said. “I thought you knew what I meant when I asked to come.”
 
-He followed me down the narrow steps between the dyer's wall and the backs of the houses. I was wearing shoes I could run in for once and went down fast enough that he had to turn sideways to get his feet on the treads. At the bottom there was a smell of hot currants. I stopped, and he walked into my elbow.
+“You asked if you could come while I was picking a chicken bone out of your sheets.”
 
-“I always stop here,” I said.
+“I’d been trying to ask all week. By then it seemed like I should take whatever opening I got.”
 
-“I know now.” He backed up about an inch.
+It was a surprisingly good answer. I wished he’d given me time to like it.
 
-The bun woman had a board out over the street with twelve currant buns on it. There was usually one where the sugar had bubbled up black at the edge. I had just found it when she saw who was standing at my shoulder and reached under her board for the palace ledger.
+“Until I say yes,” I told him, “you’re a man in a cat’s hat.”
 
-“How many do they want up there today, love?”
+He took that seriously enough to go quiet. After half a block he asked where my sister was performing, and I told him about the Bell. It was a little theatre behind the fish market. Nell had been hired to mend costumes, but the woman who played the landlady had run off with the man who played her least solvent tenant. The manager had given Nell one performance to prove she could do the part. If the audience laughed, she’d earn a speaking wage for the rest of the summer.
 
-“We're on a date,” said Cader. He'd had the whole hill to think of something else. He'd used it to get better at saying it.
+“She’s funny at home,” I said. “She’s funny when she’s furious. The trouble is, she gets up in front of people and starts saying everything as if she’s reading out the names of the dead.”
 
-The woman laid the ledger down. “Are you now.” She took the bun I pointed to, reached for a second, and started to fold the paper around the pair of them.
+“What are you going to do?”
 
-“Two lots,” I said. “He can get his own crumbs on himself.”
+“Sit where she can see me. We’ve been practicing in the kitchen.”
 
-“I'd like that one, please.” He pointed to a bun with a dark edge almost as good as mine. The woman grinned at me as if she'd just seen us choose names for our children.
+“You laugh on cue?”
 
-I paid for mine. Cader put down his penny and bit into his bun as soon as she handed it over. He'd got himself very nearly as far as the burnt sugar when a woman at the next stall leaned between two buckets of flowers to see him better.
+“I’m the one she practiced throwing out of the house. I know where it hurts.”
 
-“Guess who's on a date,” said the bun woman.
+By the time we reached the Bell, the baker’s boy had beaten us there. I recognized him by his floury elbows. He was at the front of the queue, giving a full account of the third bun.
 
-The flower woman caught the sleeve of a boy who'd just taken a bunch of carnations off her. She whispered something and he looked straight at us. A moment later he was halfway to the square.
+The manager came down the steps at a run. “Your Highness. If we’d had word, we could have arranged a private performance.”
 
-“She'll tell everybody who buys a flower,” I said to Cader as we walked on.
+“Please don’t,” said Tomas. “We’re only here on a—”
 
-“How many flowers does she sell?”
+He caught my eye.
 
-“It's a very good corner,” I said. I was trying to work out who he wanted to hear about us. The gatekeeper I'd understood, and even the bun woman if he'd got a taste for paying for his own things. There were people from the palace at both ends of the street on any given day. If he was trying to let somebody know he was spoken for, there were easier ways than catching up to me in those shoes.
+“On second thought,” he finished, looking at me, “I’ll let you talk.” I asked the manager for two tickets. Tomas paid with his sovereign and handed me mine.
 
-At the square, a girl in a green apron was carrying two dining chairs out from behind the puppet booth. She set them side by side in front of the benches. From where I stood I could see that the leather on one seat had worn through and she'd put a little cushion over it. There were carnations in a jar at her feet. I thought someone must be getting married after the show.
+A woman in the queue laughed. Then a whistle sounded from the fish market, and four palace guards came around the corner. I knew their captain. She’d once stood perfectly still while I sewed a missing button back onto her coat with her still in it. I’d thought she had tremendous patience until I saw her face now and realized I’d simply never tested it.
 
-“There's the pair of them,” a man said.
+“Sir,” she said. “Your rooms were empty.”
 
-The girl looked up at us. “Is it true, then?”
+“Yes,” said Tomas. “I left them.”
 
-“We're on a date,” said Cader. Somebody behind us whooped. The puppeteer came round the edge of his screen, one hand still inside a horse, and waved us towards the chairs. I stayed where I was. The bench I'd come for was right in front of the stage, where I could see up the horse's nose.
+Her eyes moved to me. “Were you instructed to accompany His Highness?”
 
-“We could give you the lovers' song,” the man said. “How would that suit Your Highness?” He glanced at me and lowered his voice to the one people used when they wanted advice from a maid. “Or you'd know what he'd like, miss.”
+“No,” I said.
 
-“I'd like the riding scene,” I said.
+“He’s on a date!” shouted the baker’s boy.
 
-The man looked at Cader to see if I'd got it right. I thought of the gatekeeper that morning, his head swinging from me to Cader. You could have pulled them both with the same string. Cader opened his mouth. I took hold of his sleeve and walked him around the corner of the booth.
+The captain took this with the same expression she’d worn when I stuck her with the needle. Then she asked the manager to empty the theatre. Before the prince could take his seat, her guards would have to search the building and check everyone coming back in.
 
-“Who are you trying to tell?” I asked.
+“How long?” I asked.
 
-He looked down at my hand, and I let go. “You, chiefly.”
+“An hour, if there’s a list of names.”
 
-“You could have started with me. I thought you wanted to walk into town.”
+There was no list. Half the people inside had paid in coppers at the door. Behind the manager, a family with three children was already coming down the steps. I knew the father from the palace kitchens. He’d traded shifts to bring them.
 
-“I did. With you.” He picked a bit of sugar off his cuff. “Do you remember telling the girl with the long plait what my horse thought of the goose?”
+Tomas started to speak. I could see the order coming. I’d heard him use that breath before, usually when someone wanted to tell him a horse was too spirited to ride.
 
-I remembered doing it in the linen room. I'd put my head through a towel as if it were a bridle. It had taken me a month to get the voice where I wanted it, deep enough to come from a chest that size and cross enough for a horse that had carried princes all its life.
+“Come here a second,” I said.
 
-“A pillow with a grievance,” Cader said. He did it an octave too high, but it was my line.
+He followed me to the foot of the steps.
 
-“You heard that?”
+“At rehearsal Nell counted how many seats she could see from the stage,” I said. “Last night in the kitchen she asked me how many I thought she’d have to look at empty.”
 
-“I stood in the passage. I wanted to hear what the horse said next, but you were both laughing too hard.” He looked at me properly then. “I saw you coming down the steps today and ran after you. I thought I might ask you on a date when I caught up.”
+He looked up at the doors. Someone inside had started ringing the little handbell for the audience to take their places. They must have been ringing it while the guards were telling people to stand up.
 
-“How did that part go?”
+“If I leave,” he asked the captain, “can they go back in?”
 
-“I asked if I could come. Then I told the gatekeeper. I liked saying it. And when I said it to him, he let you go. You almost laughed on the hill. I thought you might say it back.”
+“Yes, sir.”
 
-“I told him I was off. It was you he listened to.” I nodded towards the chairs. “I asked for the riding scene and the man out there looked straight at you for his answer.”
+“All right.” He handed his ticket to the baker’s boy. “You can tell that part, too.”
 
-Cader leaned far enough around the corner to see the chairs. The girl was smoothing down the cushion. People were waiting in a little semicircle with an opening where we were supposed to come through.
+The captain directed two guards to the mouth of the alley. Tomas took a step after them, then turned back to me.
 
-“I can go back up the hill,” he said.
+“Could I wait for you out here?”
 
-Through the canvas I could hear the knock of the horse's wooden feet as the puppeteer put it away. I'd been saving up a speech for it about getting paid the same amount whether it brought its rider back or left him in a ditch. I had half a mind to see what Cader would make of that.
+I looked at the upper windows. The theatre kept them propped open in summer. Last week Nell had complained that an entire rehearsal had been audible from the fish stalls.
 
-“I'm going to buy a seat and boo you,” I said. “You can get a seat beside me if you like.”
+“If you stand under that window,” I said, pointing, “you’ll hear the play. You’ll miss some of the jokes with the bucket.”
 
-“How much is a seat?”
+“I’ll make my peace with that.”
 
-“A penny. Tie your boot first or you'll be giving them the riding scene for free.”
+“And you can ask me again afterwards.”
 
-I put my penny down in front of the girl in the apron. Cader came up beside me a moment later and put down his own. When I went round the good chairs to sit on the bench, he sat so close that I could feel him trying to make room for me and failing. It was the narrowest bit of the bench. It had the best view.
+I got my seat just as the lights went down. Nell came on in a brown dress she’d spent two nights taking in. Her hands were shaking. From the second row I could see her press them against her skirt.
 
-The cloth went up. Out came the puppet prince, in a fine embroidered coat with a crown sewn straight onto his head. A second puppet came up beside him with a sprig of silk roses. The man behind the screen drew a breath to sing.
+Her first line was, “I’ve come for the rent.”
 
-“Your Highness,” I called in my horse's voice. “Next time you want to ride out with a goose, get it to carry you home.”
+She said it exactly as she’d said it to me when we were fifteen and I’d spent our laundry money on a piglet. I laughed before I remembered I was supposed to. Nell found me in the dark. Then she turned back to her tenant and looked him slowly up and down, giving him plenty of time to account for the silk dressing gown he was wearing over his bare knees.
 
-A boy laughed, high and sudden, and hid his face in his mother's sleeve. The puppet prince turned his head very slowly until he was looking at Cader. I took a breath for the speech about my wages. A noise like a rusty hinge came from the bench beside me. Cader had put one hand up like a long neck with a beak at the end of it.
+The woman next to me snorted. By the time Nell got to the bucket, she had to wait for the room to quiet down before she could speak.
 
-“I'd have left him alone,” said the goose, “if he hadn't stuck a currant bun in his pocket.”
+After the bows, she came out to find me with her summer contract folded into a little square in her fist. We stood on the steps while she read me the weekly wage twice. Then she went to show the woman who’d lent her the brown dress.
 
-I leaned around the beak to look at Cader. “You took a bun on parade?”
+I found Tomas under the upstairs window. He’d taken his hat off and put the third bun in it for safekeeping. The captain was eating half.
 
-The goose swiveled to face me. “I took a bun *off* a parade.”
+“He asked,” she told me, brushing sugar off her gloves.
 
-He held the beak open for one more solemn instant, and I lost the rest of my speech. I could see it all. Cader at the head of the parade, sitting up as straight as he did for a portrait, with breakfast sticking out of his coat. The goose must have thought it was its birthday.
+When she moved away, Tomas stood up. “Would you like to go on a date with me?”
 
-“Do you take commissions?” I asked.
+“Yes,” I said. “I’d like to go down to the river and put my feet in the water. You can come with me.”
 
-“What are you offering?”
+“May I tell anyone?”
 
-“One bun if you get him off my back. Two if he lands in the fountain.”
+“You can tell Nell. Quietly. After she’s finished telling everyone what she earns.”
 
-Cader leaned his goose close to me. “Can he swim?”
+He held out the hat. I took my half of the bun, and he asked me what she’d done with the bucket. I showed him, with the hat and a loose cobblestone, right there in the alley.
 
-“It's a very shallow fountain,” I said.
-
-At that the mother laughed too. The roses went down out of sight. Up came the horse, and the boy came out of his mother's sleeve long enough to shout that His Highness should look behind him. Of course His Highness was too busy waving. A goose with a chipped wooden beak shot out from under the horse and seized the puppet prince by the pocket. Someone on the back bench yelled, “The fountain!” The prince went sailing into a tin basin that somebody behind the cloth hit with a spoon. The whole square cheered. For a while it was all I could do to stay on the bench. Every time I got hold of myself Cader would lift a finger to his mouth like a man who knew the terrible punishment for laughing at a prince, and then he'd go again.
-
-After the show, he stood by the end of the bench while I got my scarf back round my neck. The girl in the apron stacked the two dining chairs. Cader started to step aside as if he meant to let me go ahead without him.
-
-“I'm going back for a bun,” I said. “Want to split one?”
-
-“I'd like to.” He said it quite softly. We had to go single file out of the square between two boys taking turns falling off an imaginary horse. When we got to the bun stall he was still right behind me.
-
-The woman lifted the corner of the cloth over her board. “Separate again, love?”
-
-“One will do. We're on a date.”
-
-Cader looked up from counting his pennies. The woman had saved me one with a good black edge, the kind you could snap like toffee. I broke it in the middle and gave him half of the burnt part. We ate it standing close enough to hear each other crack the sugar.
+That was the fourth thing the baker’s boy told everyone. By Monday, according to the kitchens, I’d knocked the prince clean off his feet. Tomas helped that version along. He asked me first.

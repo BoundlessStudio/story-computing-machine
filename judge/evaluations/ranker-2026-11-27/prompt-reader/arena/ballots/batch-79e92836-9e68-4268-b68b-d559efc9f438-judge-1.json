@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "79e92836-9e68-4268-b68b-d559efc9f438",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "8620d005d544ba5c87e40269f17d00123027fbf3d20eea18c837cd06e15707bd",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:43:29+00:00",
+  "finished_utc": "2026-11-27T18:43:37+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=one heart=one laugh=two talk=one size=one payoff=one prompt=one\nPAIR p001 one sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e51-d8bb-7a80-9c39-29a1fef6400e",
+  "duration_ms": 7490,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

@@ -1,0 +1,118 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "8147fa08-75de-4b14-b727-bdaf615361d7",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "8a2ebc2b-f46b-4b09-9619-7e42b0596659",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "8c44f028-68d8-4368-bfc6-12b56362f61c",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "8d320007-55f2-4208-a2f7-99da69642464",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "8d9114a5-c2f4-409b-a4f5-ea8023b0437f",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "9029172a-98f9-4c34-ad7f-a45dfa980973",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "921534de-9318-4dfb-add7-ee6ddf5733d7",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "93b0c3e2-a52f-4789-917f-d4330e05565a",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "93e07822-e94d-486c-8b79-8d7edac876a1",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "9e514780-671b-46c7-ba6e-ec2aa46c546b",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "b8563f315445aa8c448423b7e9e2b88cae67ceaac6afa0c3b6069121339dc723",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:26:10+00:00",
+  "finished_utc": "2026-11-27T18:26:20+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two fairly\nPAIR p002 two sure\nPAIR p003 two toss\nPAIR p004 one fairly\nPAIR p005 one fairly\nPAIR p006 one fairly\nPAIR p007 two sure\nPAIR p008 one sure\nPAIR p009 two toss\nPAIR p010 one fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e41-ffc2-79a3-bdd3-2fd51a4f6bfd",
+  "duration_ms": 9202,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

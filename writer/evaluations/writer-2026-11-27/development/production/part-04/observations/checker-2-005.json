@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"“I put it in my coat pocket with the handcuffs” places the gauze and handcuffs together. When Art pulls out the handcuffs, the narrator directs him to the “Other pocket” for the gauze.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-4243-7b63-bf52-6af203d9a796",
+  "duration_ms": 8140,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "6af9806f17aa29a318c44ffb009ed3d034182f8afbece3b58ff9fc23950db216",
+  "started_utc": "2026-11-27T20:13:30+00:00",
+  "finished_utc": "2026-11-27T20:13:39+00:00"
+}

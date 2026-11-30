@@ -1,619 +1,185 @@
----
-title: Professional Courtesy
-created: 2026-11-04
-canon: false
----
+The first supervillain the Marigolds caught asked for a lawyer. June gave him a hug.
 
-At the exchange-program handover, Rose Absolute presented Highguard with a pink folder, a silver bell, and a warning about anything that offered to make him happy forever.
+It was a very good hug. It smelled like bread coming out of the oven, and for as long as it lasted, Deadbolt could hear someone he loved telling him he was going to be all right. He put his face in June’s shoulder and cried.
 
-“Don't answer it,” she said.
+Then he took her handcuff key.
 
-“Even to refuse?”
+“That was his second escape this month,” said the woman behind the desk at the Glassport police station.
 
-“Especially if you think you've found a clever way to refuse.”
+“Did he cry the first time?” June asked.
 
-Highguard put the bell in a compartment of his navy suit. He was a broad man with a gold shield on his chest and a white streak in his beard. Rose had seen him hold a falling office block together until the last window cleaner climbed down. He received the pink folder as seriously as he received everything else.
+“He had a sandwich the first time.”
 
-His own briefing came on three encrypted tablets.
+June looked down at the incident report. At home in Bellweather, the darkness sometimes made itself a body out of old coats and stood outside a person’s window for weeks. If you could get it to cry, you were usually within ten minutes of getting your coats back.
 
-“Don't destroy a vehicle just because the driver has escaped,” he told her. “And keep prisoners' hands where you can see them.”
+The woman slid a second sheet of paper across the desk.
 
-“We can do ribbons,” said Rose.
+“More room for the hug,” she said.
 
-Blue Vow demonstrated. A blue loop tied itself around a luggage trolley. She considered it, then added a bow.
+The exchange was supposed to last a week. June had written *Learn a new approach to community safety* on her application. At the other end of the sign-up table, Bulwark of the Civic Guard had written *Professional development* and then, after seeing what June had written, added *and friendship* in smaller letters.
 
-Relay, the woman in the gray coat beside Highguard, leaned down to examine it. Her orange instrument case gave a pleased little chirp.
+On their first night in Bellweather, Bulwark and his team found sixty people sheltering in the basement of a library. A black tide had come halfway down the stairwell. Bulwark braced one hand against each wall and called up his shield, a gold plane thick enough to stop a runaway train. The tide stopped.
 
-“Does that collect fingerprints?”
+“It’s getting in around your thumbs,” said a boy on the stairs.
 
-“Why would it?” said Blue.
+Bulwark looked. It was.
 
-They all laughed, although not at precisely the same thing.
+From the other side of the shield, in the voice of his partner Keel, the darkness said, “You can put your weight on me.”
 
-It had taken six months to arrange the exchange. Bellflower's council had worried about insurance. Steelfall's council had wanted to know whether transformation sequences counted as duty time. Now there were two welcome receptions, a week of unfamiliar beds, and an express shuttle reserved for emergency recall. Thirty minutes between cities. A sensible precaution which everyone expected someone else to need.
+Keel was at the bottom of the stairs, splinting the librarian’s leg with two rulers and a copy of *The Times Atlas of the World*.
 
-Rose was looking forward to opponents with addresses. You couldn't interview the All-Consuming Night's neighbors.
+“Did you say something?” Bulwark called.
 
-Highguard, watching Starling Smile's yellow feathered cape lift in a breeze, was looking forward to a threat that announced itself by turning the sky purple. Last month he had spent eleven nights determining which of four identical shell companies owned a murderous satellite.
+“Yeah. I said I need another ruler.”
 
-“Anything we haven't covered?” he asked.
+Bulwark had left the exchange handbook on a chair upstairs. He remembered the first page because it had a picture of a girl eating a sandwich and the caption *Eat Before You Need To*. He wished he had paid more attention to the second page.
 
-Rose thought of the darkness pressing its face against her bedroom window when she was seventeen. She thought of Blue holding her hand under a desk, neither of them able to sleep. It seemed too large a thing to put into the remaining minute before a train.
+His phone rang. The boy fished it out for him and held it up to his ear.
 
-“Call us,” she said. “You don't have to wait.”
+“Deadbolt got away,” said June.
 
-Highguard nodded. He meant it.
+“Did you see where he went?”
 
-They exchanged folders, shook hands for the photograph, and took trains in opposite directions.
+“He was very sad.”
 
-***
+“Sure. Did anybody see where he went?”
 
-At noon on the first day, a mechanical crab tore the front off Steelfall's Merchant Bank.
+June looked up. Beyond the station doors, her teammate Tansy was sitting on the curb beside the maintenance worker who’d called in the break-in. He had a paper cup in his hands. Tansy was making a little umbrella out of light to keep the rain out of it.
 
-Rose arrived in a sweep of scarlet ribbons. Blue Vow's clear blue shields caught a shower of masonry before it reached the pavement. Starling Smile swooped through the bank's broken windows and came out carrying a cashier under each arm.
+“We’ve been here twenty minutes,” June said. “Nobody’s asked him.”
 
-It was an excellent beginning.
+“Good place to start,” said Bulwark. His right thumb had gone numb. “While I’ve got you, the dark says it can help me hold my shield.”
 
-The crab stood three stories high, its brass claws snapping above a crowd trapped behind an overturned bus. Rose landed on the bus's roof, planted her white boots, and lifted her heart-shaped wand.
+June stood up so fast her chair fell over.
 
-“Those who prey upon the hopes of others—”
+“What exactly did it say?”
 
-The crab shot her off the bus.
+“‘You can put your weight on me.’ In Keel’s voice.”
 
-Blue caught her in a shield six inches above the road.
+“Tell Keel. Whatever it offers, you tell the person whose voice it used. Tell them why you want to say yes, too.”
 
-“I was speaking!” Rose shouted.
+“I don’t want to say yes.”
 
-A loudspeaker crackled. “I could hear you.”
+“Okay,” said June. She waited a beat. “Tell him that if it’s true.”
 
-Rose got up. The crab was turning toward a woman trying to free a pushchair from the crowd. She forgot the speech, drove a ribbon through the joint of its forward claw, and pulled. Blue braced the ribbon; Starling flew it around the crab's legs. Together they dropped the machine onto its side, where it kicked holes in the street with furious, diminishing taps.
+Outside, the maintenance worker turned out to be called Dennis. He’d caught Deadbolt coming out of the changing room at the bridge department’s yard, wearing one of the orange coats they issued to operators. June had been so busy surrounding Deadbolt with a ring of healing light that she’d missed Dennis shouting about the coat.
 
-Its hatch opened. A man in green spectacles and an immaculate pinstripe coat climbed out with his hands up.
+“Anything in the pockets?” she asked.
 
-“Overdraft,” said Blue, checking a tablet. “Number seven.”
+“Couple of mints, probably. He used to work the South Lift. Back when he went by Ellis.” Dennis turned his paper cup in his hands. “That’s what I was trying to tell you. He took Arlo’s coat. Arlo’s about his size, and he’s the one due on the bridge tonight.”
 
-“I've had a difficult year.” He looked from one of them to the next. “I surrender.”
+June went back inside. The woman behind the desk was already on the phone. Arlo had called in sick that morning. His replacement had reached the booth at nine, seen Arlo’s orange coat through the glass and gone home.
 
-Rose could feel the people watching. The torn bank, the overturned bus, the man standing alone beside the thing he had made: here was the part where they gave someone back to himself.
+At nine seventeen, every phone in the station rang. Someone had begun raising the South Lift with cars still on it. The toll camera showed a city bus halfway up the moving span, its tires sliding in the rain. A man in an orange coat leaned out of the operator’s booth and held up a handwritten sign asking for five million dollars.
 
-She offered him her hand.
+“His handwriting’s lovely,” whispered Tansy.
 
-“Whatever has hold of you,” she said, “you don't have to carry it anymore.”
+It was. You could read the amount from the far bank.
 
-“That sounds lovely.”
+In Bellweather, the people in the basement had found a window. Keel smashed it with a chair. There was a drop on the far side into an alley, and the librarian, white around the mouth, was talking him through how to make a sling out of the story-hour rug.
 
-Blue and Starling took their places. Scarlet, blue, and gold light gathered around the three girls. This time Blue's shields intercepted the crab's last indignant shot.
+Bulwark’s arms began to shake. The black tide pressed against the shield with enough force to bow it inward.
 
-“Morning Comes for Everyone!”
+“Give me some of that,” said the darkness, in Keel’s voice.
 
-The light passed through Overdraft. His coat fluttered. A paper receipt drifted out of his pocket.
+Bulwark had heard the real Keel say those words at four in the morning in a hospital parking lot. They’d just spent eleven hours pulling people out of a collapsed hotel. Bulwark had been trying to fit three cardboard trays of coffee through a door, and Keel had taken two of them and held the door open with his foot. One of the coffees had been for a firefighter who didn’t make it. Neither of them had known what to do with it. Keel had sat down on the curb with Bulwark and drunk it cold.
 
-Nothing black rose from him. Nothing screamed.
+The dark had even got the tired little rasp at the end right.
 
-He took off his spectacles and rubbed his eyes.
+“All right,” Bulwark said.
 
-“Oh, that is pleasant. Can you do migraines?”
+His arms stopped shaking. Eight black fingers curled around the inside of his shield.
 
-Rose stared. Beneath her magic he felt perfectly whole: frightened, excited, greedy, alive.
+At the South Lift, June landed on the roof of the bus and slid straight off. She caught a side mirror with one hand. Through the windshield she saw the driver pumping the brakes.
 
-“You wanted to rob the bank?”
+“Can you get it in reverse?” June shouted.
 
-“Very much.”
+“Can you get it on a road?” the driver shouted back.
 
-An enormous grinding noise came from behind it.
+Fair enough. June blew her whistle.
 
-Starling rose above the roofline. “There's another crab.”
+Three pink ribbons snapped out across the span. Tansy caught one and wrapped it around a concrete pier. The other Marigolds caught the next two and ran them under the bus. June had used the ribbons to cradle babies, lost dogs, and a darkness that had taken the shape of an elk with a human hand at the end of every antler. The bus weighed more than all of those put together. The pier shed a corner with a sound like a dinner plate breaking.
 
-“Naturally,” said Overdraft.
+Above her, a side door opened in the operator’s booth. Deadbolt came out.
 
-Rose snapped a ribbon around his wrists. Too late, she noticed two small steel hands slipping back beneath the tails of his coat. The second crab backed out through the bank's rear wall carrying a steel vault between its claws.
+“Tell the city it can keep the money,” he called down. June thought that was generous until she saw the blue lights coming up the far bank.
 
-Then the overturned bus began to slide.
+He raised a hand. The padlock on a maintenance ladder popped open, and he kicked the ladder down toward a waiting motorboat.
 
-Rose could have held the prisoner or caught the bus. She caught the bus. By the time the people beneath it were safe, Overdraft was a dwindling green flare above the rooftops, and the second crab had vanished down a freight ramp.
+June could reach him. She could get there in two jumps, and she knew exactly what the cuffs would look like on him this time.
 
-The police inspector who arrived was grateful for the saved lives. She said so twice.
+Then the driver reached down through her open window and grabbed one of the ribbons with both hands. June saw what she was doing. The front end of the bus was sliding out of the sling.
 
-She also said that four bank employees had taken shelter in the stolen vault.
+June let Deadbolt go and swung down to help.
 
-Rose's ribbons went slack.
+“Boat under the east pier,” she said into the police radio clipped to her collar. “Blue stripe. One person waiting for him. I can see the registration.”
 
-***
+“Go ahead,” said the woman from the station.
 
-Bellflower gave Highguard a quiet first day. Quickstep rescued a cat, then had to rescue it again because it wanted to be on that roof. Relay examined the city's silver warning bells and could find no circuitry to improve.
+June read it out, one number at a time.
 
-At a quarter past five the following afternoon, an object like a black glass chrysalis appeared above the shopping square.
+In the library, Bulwark’s shield grew a mouth.
 
-It was wider than the bandstand. People stopped beneath it with their parcels in their hands. Its shadow fell toward the sun.
+“Go help with the window,” it said to the boy, in Bulwark’s own voice.
 
-Highguard was already running when the first support of the bandstand snapped.
+The boy took one step. Bulwark caught his sleeve. Along the basement wall, their shadows were reaching for the people climbing out.
 
-He made a shield beneath the descending thing and drove it upward. The chrysalis hit the unyielding gold surface. A crack crossed it from end to end.
+“Keel,” Bulwark said. He had to say it twice to get above the noise. “It offered to hold the shield in your voice. I said yes.”
 
-For an instant he saw something inside, folded into too many layers.
+Keel looked up from the window. “How do we get it off you?”
 
-Then it broke.
+“I wanted it to be you,” Bulwark said. His jaw hurt with the effort of keeping his mouth his own. “I wanted you to come up here and see that I couldn’t hold it. I didn’t want to have to call you.”
 
-Black splinters rang against the paving. The silver bell in Highguard's belt began to ring.
+Keel put the end of the rug into the librarian’s hands. She wound it twice around the foot of a radiator and handed the loose end to the woman beside her. “Can you lower me?” she asked. Keel came up the stairs.
 
-“Clear the square,” he said.
+“I can hold about a third of what you can,” Keel said, bracing one hand against each wall above Bulwark’s shoulders. “If you give me the top, can you work with that?”
 
-Quickstep became a blue blur. Relay unfolded her scanner.
+Bulwark could feel the dark bracing his elbows. He could stand there forever. He could send Keel back to the window and keep everybody’s hands free. All he had to do was trust the thing that had learned to sound so glad to help.
 
-Each splinter cast a different shadow. They stretched across the stones, met, and continued to stretch.
+“Take the top,” he said.
 
-Highguard caught a fragment in a shield, holding it above the pavement. The blackness remained on the ground.
+He drew his hands away.
 
-“Gas?” he asked.
+For one breath there was no gold anywhere on the stairs. The boy took hold of the back of Bulwark’s belt and pulled. Bulwark fell a step, got his feet under him, and put up a shield the size of a kitchen table. Keel’s pale blue one came down to meet it. The darkness hit the seam and squeezed a thin black hand through. The boy stamped on it. A noise came from the tide like someone sucking a burnt finger.
 
-“No.” Relay turned a dial. “Radiation, no. Nanomachines, no. I'll keep going.”
+“Again,” said Bulwark.
 
-The bandstand creaked. He caught that too.
+The boy stamped again.
 
-Of course they had brought the wrong team. These people had trusted him, and he had broken the thing above their heads.
+The woman at the window lowered the librarian in the rug, then climbed down after her. The boy and the two heroes went out last. The librarian caught the boy’s ankles as he came down. By the time Bulwark dropped into the alley, the tide had withdrawn far enough for him to see the library clock through the front doors. The chair where he’d left his handbook was upside down on the ceiling.
 
-He could still protect them.
+The South Lift closed for eleven days. The bus driver spent the first of them in hospital with a dislocated shoulder and wanted to know if she’d get her lunchbox back. Tansy found it lodged under a seat. Inside was half a pear and a note in a child’s handwriting that said *Mum please buy cat food*. The driver read the note, laughed once, and borrowed Tansy’s phone.
 
-That was his own thought. There was nothing strange about it.
+The harbor patrol picked Deadbolt up at the fuel dock. When June came in to give her statement, she saw him sitting in a plastic chair with his cuffs threaded through a steel hoop in the wall. Someone had given him a paper cup of tea. He had his head bent almost to his knees to drink it.
 
-“I can protect them,” he said.
+June asked the desk officer if she could move the chair a little closer. The officer came over and did it herself.
 
-“Yes,” said Relay, studying her scanner. “You are.”
+“Was it real?” Deadbolt asked June. “The thing I heard.”
 
-He could protect them from the falling bandstand, and the splinters, and the traffic rushing toward the square. Beyond that were burning houses, armed men, bad doctors, staircases, years. Every person Quickstep carried away was being delivered to a place where Highguard could not keep them safe.
+“It was a memory,” June said. “Whose voice was it?”
 
-He looked at a child in a red hat riding on Quickstep's shoulders. She had dropped her toy. Quickstep was bringing her back for it.
+“My daughter. She used to tell me that when I dropped her off at school. I’d get upset and she’d tell me I was going to be all right.”
 
-There was so much time in which she could be hurt.
+He got another sip of tea. This time he could almost sit up straight.
 
-Highguard spread his hands.
+“I’d like to call a lawyer,” he said.
 
-A golden dome closed over the shopping square.
+June went and got the woman from the desk.
 
-Quickstep struck it at speed and rolled across the stones, clutching the child against his chest.
+On the last day of the exchange, the two teams met at the library to retrieve whatever could be retrieved from the ceiling. Bulwark had brought coffee. Halfway through the door, one of the trays started to buckle.
 
-Highguard went to him at once. There was blood on the speedster's lip.
+“June,” he said. “Can you grab this?”
 
-“You have to be more careful,” Highguard said.
+She took the sagging end. The tray held. They stood there for a moment while the boy from the basement walked down the line of cups, looking for his name.
 
-***
+“You got me a coffee?” he said.
 
-Rose had spent the night learning that four people could be missing without anyone knowing where to look.
+“Hot chocolate,” Bulwark told him.
 
-In Bellflower, the darkness left traces: milk souring in shut bottles, clocks repeating a minute, a bruised color beneath someone's shadow. She and Blue could follow those things. In Steelfall there were tire marks, seventeen contradictory eyewitness accounts, and a man who swore that the second crab had been a lobster.
+The boy gave him a look.
 
-The inspector had officers checking freight routes. Rose asked to help.
+“You can ask for a different one,” said Bulwark.
 
-“If anybody contacts you, tell us before you meet them,” the inspector said.
+The boy thought about it. Then he picked up the cup with both hands, the way he’d held the phone on the stairs.
 
-“Of course.”
-
-They spent the morning taking descriptions. Starling drew the stolen machine on a whiteboard, adding a labeled arrow: NOT THIS ONE, THE OTHER ONE.
-
-At half past five, Highguard called.
-
-“Settling in?” he asked.
-
-Behind him someone was saying, “Let us out.”
-
-“We've met one of your local villains,” Rose said. “Bit of a learning curve.”
-
-“Same here.”
-
-“Anything we can help with?”
-
-“No, no. I've got everybody safe.”
-
-The call ended. Blue looked at Rose.
-
-“Who's he got in there?”
-
-Rose called back. There was no answer. Relay's number failed too. So did Quickstep's.
-
-She called Bellflower's emergency dispatcher while Blue rang the shuttle driver. The dispatcher could confirm a gold barrier around the shopping square, no serious injuries reported, and no contact with the heroes.
-
-“Get Relay onto a wired phone,” Rose said. “Keep everyone else away from the square.”
-
-The driver would have their recall car waiting. Rose was still talking to the dispatcher when, five minutes later, a boy in a courier's yellow jacket came to the police command post. He had a split shoe and a phone full of photographs of a freight depot.
-
-“My brother works there,” he told Rose. “I saw the crab go in. They're unloading money. I didn't know who else to tell.”
-
-The stolen crab filled one photograph, the bank's name still visible on the vault between its claws. Rose ended her call and sent the photographs and address to the inspector, who was at the bank overseeing the search of the wrecked first machine. Then she looked at the boy.
-
-No darkness. No foreign will curled about his heart. He was afraid of her, and eager for her to believe him. She knew the shape of that eagerness: people often wanted a rescuer to stop asking questions and come.
-
-“When did you see it?” Blue asked.
-
-“Just now.”
-
-The train was waiting. So were four people in a steel box, at the first address anyone had been able to give her.
-
-“Get them out,” Rose told Blue and Starling. “Then straight to the station.”
-
-At the depot, the boy pointed them toward a long building with roof windows. Then he said he had to warn his brother and ran around the corner.
-
-Starling started after him.
-
-The doors opened. Beyond them stood the second crab, its claws folded around the vault. From a square cabin on its back, Overdraft waved.
-
-Rose's phone rang in her belt. A Bellflower number.
-
-She answered before the next ring.
-
-“Relay?”
-
-“Rose,” said Relay. “I need you to tell me what the darkness sounds like.”
-
-***
-
-Relay had taken apart her own headset, Quickstep's earpieces, and the portable neural shield that had once stopped an entire telepathic orchestra. They lay on the floor of a confectioner's shop in a neat gray semicircle.
-
-None of them had detected an intruder. Highguard could still name the members of his first team, subtract sevens, recognize faces, and explain very reasonably why the child in the red hat must never leave the square again.
-
-He had stopped radio signals crossing his dome. Relay was calling from the confectioner's old wired telephone, with its receiver wedged between her cheek and shoulder.
-
-“It doesn't sound like anything,” Highguard said. “I'm not hearing voices.”
-
-Outside the window, people crowded against the gold wall. Quickstep was carrying an old man to the shade. He stopped, looked at the man, and went very still.
-
-“Put him down,” Relay said sharply.
-
-Quickstep obeyed. His hands shook as he backed away.
-
-Through the receiver came a crash, then Rose saying, “Blue, left! Sorry. Is he thinking something he normally thinks?”
-
-“I am normally concerned for public safety,” Highguard said.
-
-“It makes your best reason the only reason. Anything against it starts to feel wicked. What do you want him to do?”
-
-“Open the shield.”
-
-Highguard looked at Relay with such sudden disgust that she took a step back.
-
-Rose heard his silence.
-
-“Oh,” she said, much more quietly. “You're going to need us.”
-
-***
-
-“Are you taking another booking?” Overdraft asked.
-
-Rose tucked the phone into a loop of ribbon at her shoulder. “Where are the people?”
-
-“Safe, if you cooperate. Now, as you can see, I have fortified my position.”
-
-The crab's claws came up. Something unfolded along its back. Red lights woke along the depot's walls.
-
-Blue's first shield rang like a struck glass. Starling pulled her clear as the floor beneath her gave way.
-
-Rose leaped onto the crab's forward claw. A second claw swept her off it. The three girls regrouped beside a stack of empty freight containers, Blue holding a curved shield against the gunfire while Rose tested the stolen vault with a ribbon.
-
-Empty.
-
-She felt the open door inside, and nothing else.
-
-“Show us the people!”
-
-“Absolutely. Just lower that shield so we can have a proper conversation.”
-
-Starling glanced at Rose. Her mouth made a small, disbelieving O.
-
-“He's still not possessed?”
-
-“No.”
-
-“Horrible man.”
-
-Blue leaned toward the phone. “Relay? Overdraft's got the four bank staff. He's talking from the cabin on his crab. Any suggestions?”
-
-“Don't believe a word he says.”
-
-“That is a remarkably broad instruction.”
-
-“I'm sorry. Our problems aren't usually possessed.”
-
-Overdraft announced that he would begin shooting in five seconds. Blue looked at the marks appearing in her shield.
-
-“What has he been doing up to now?”
-
-Rose knew what to do with a defended center. Blue and Starling knew too. No need to shout it aloud. They shifted their feet, joined hands, and gold feathers spread on one side of her, blue rings on the other. Her wand began to fill with the fierce light they used to break the darkness's shells.
-
-The red lights on the walls shifted with them.
-
-Yesterday he had watched them do this. She had seen the recording on three news feeds.
-
-“Thank you,” Overdraft said.
-
-On his last syllable, the roof windows turned white. Starling jerked upward, dragging the formation with her. A stroke of red light passed through the space where their heads had been.
-
-Rose landed badly. Her ankle folded, and Blue caught her elbow. The gathered dawn blazed between them, ready to be released.
-
-Overdraft's head in the cabin window had not turned to follow their leap.
-
-“That's a picture,” Rose said.
-
-The man in the window waved again. Precisely the same little wave.
-
-She looked below him. Through a narrow strip of glass, almost hidden behind the crab's collar of armor, she saw a hand pressed flat against the window. An ordinary hand, with a plaster around the thumb.
-
-Four frightened people beneath a moving picture of the person she wanted to hit.
-
-The finishing light tugged at her wand. There was enough in it to burn away the whole cabin. Enough to end the machinery and the shooting and the dreadful voice.
-
-“Rose,” Blue said.
-
-“I see them.”
-
-The crab tilted its cabin forward and released its mounting catches. The cabin slid off the machine's back, dragging torn cables behind it. At the same moment, a small craft detached from the crab's far side, below the roofline. Overdraft's escape, already moving.
-
-Rose pointed her wand away from the cabin.
-
-“Let it go,” she said.
-
-Starling and Blue broke the formation. The dawn poured harmlessly upward through the broken roof, and the recoil drove Rose onto one knee. She flung both arms forward. Ribbons streamed from her cuffs and wrapped the falling cabin.
-
-It came down on her like a dropped building.
-
-Blue put a shield beneath it. Starling caught the highest ribbon and flew, her wings beating against air thick with plaster dust.
-
-“We can get them out!” Rose shouted into the phone. “We're going to tear the bottom off!”
-
-“Keep the rest,” said Relay.
-
-“What?” Rose hooked a ribbon beneath the bottom panel and wrenched it clear.
-
-“Controls, recorders, everything. You don't know what matters yet.”
-
-Starling released her end of the sling and dived through the opening. In two trips she carried all four captives to shelter behind the containers.
-
-“All clear!” she called.
-
-A seam opened along Blue's shield. Rose could drop the empty cabin and fly after Overdraft. Perhaps she could still reach him. Perhaps a ribbon around his whole coat this time—
-
-One ribbon slipped through her stinging hands.
-
-“Keep it,” she told Blue. “Keep the whole horrible thing.”
-
-Blue swallowed, nodded, and made another shield.
-
-***
-
-Highguard could not find a reason to open the dome that did not end with a child dead somewhere beyond it.
-
-Relay was asking him for ten seconds.
-
-He knew her. He had carried her out of a fire with the skin burned off her instrument case. She had spent four months building a device to find a missing man everyone else believed was dead. She was not a wicked person.
-
-Yet here she was, asking him to throw away everything he had done.
-
-The child in the red hat stood against the dome with both palms raised. Her mother was on the other side. Quickstep had brought the little girl back for her toy; he had not yet brought the mother back.
-
-He could open a little door. Let the woman in. That would solve this.
-
-Outside, the mother mouthed something to her daughter. The little girl turned toward Highguard.
-
-“I want to go home.”
-
-He could take their house inside as well.
-
-Relay was watching his face. He tried to explain the house to her and heard himself saying it.
-
-“You don't have to believe me,” she said. “You have to let me do it.”
-
-The silver bell in his belt rang and rang.
-
-Highguard closed his fists. The gold wall thinned.
-
-The world beyond it seemed to tilt away into a pit. He held on. Held his hands shut, held the terrible open space where people could choose to walk away from him.
-
-Quickstep moved.
-
-A red hat flashed past. An old man with his crutches clutched to his chest. Two shop assistants, still holding opposite ends of a tray of cakes. A woman who would not leave her dog. The dog, in a separate trip, furious about it.
-
-Highguard began to count, but all the numbers were people he might never see again.
-
-“Last one,” said Quickstep, and disappeared with a baby held tight against his collar.
-
-Highguard stumbled into the center of the square, away from the phone, away from Relay. He couldn't keep his fists closed much longer.
-
-“Go.”
-
-She started toward him.
-
-“Relay. If I say I've changed my mind, don't come back.”
-
-She stopped. Then she ran.
-
-A smaller dome returned with a crack that shattered the confectioner's windows. This time there was no one in it but Highguard.
-
-Outside, his shadow went on growing. It passed through the gold wall, climbed the nearest shop, and covered the clock above its door.
-
-Quickstep touched Relay's shoulder.
-
-“I keep thinking I could carry everyone,” he said. “If I didn't stop.”
-
-“Don't finish that thought.”
-
-She picked up the confectioner's phone, its cord still reaching through the broken window. Rose was breathing hard on the other end.
-
-“They're out,” Relay said.
-
-“Ours too.”
-
-***
-
-By six, the depot was full of police. Blue sat against a container with both hands around a mug she had not drunk from. Starling's yellow feathers were gray with dust.
-
-Rose stood beside the fallen cabin. The man with the plaster on his thumb was crying into a blanket. She couldn't bring herself to leave him until he noticed her looking and reached out.
-
-“Thank you.”
-
-She took his hand. There was grease from Overdraft's machine under both their fingernails.
-
-The inspector approached, carrying a small evidence bag.
-
-“We caught your courier trying to spend his fee,” she said. “His brother works in a restaurant.”
-
-Rose looked at the bag. It held a phone, a key, a few folded notes. Such ordinary things.
-
-“I couldn't feel anything wrong with him.”
-
-The inspector studied her, then put the bag away.
-
-“I can arrange transport back to headquarters. We have people coming to examine the cabin. You can help us identify—”
-
-“We have to go home,” Rose said.
-
-Overdraft was out there. There were ramps and roads and airports, and he could choose any of them. Every minute she stayed might be the minute she found him.
-
-On her phone was a picture from Relay: the familiar square under a gold dome, the clock hidden, a blackness spreading across the roofs beyond it.
-
-“Right now.”
-
-The inspector looked at the picture. “What do you need?”
-
-“Straight to the station.”
-
-The inspector took their account on the walk to her car, handed the cabin over to her officers, and drove the girls straight across Steelfall to the waiting shuttle.
-
-Their chartered shuttle left at half past six. Blue fell asleep before the station disappeared behind them. Starling sat with her head against the window, watching the darkening fields.
-
-Rose opened Highguard's tablet. There were whole pages about witnesses. She read the first paragraph three times and couldn't make it stay in her head.
-
-She put it down and called Relay.
-
-“Half an hour,” she said.
-
-“We'll be here.”
-
-***
-
-Highguard felt the train arrive. Another dangerous thing moving toward his square, full of people who did not know enough to be afraid.
-
-He knew exactly how to stop it. His shields could reach the station from here.
-
-He knelt on his own hands.
-
-He was still there when the girls came down the shopping street. Three bright figures beneath black windows. Rose leaned on Blue for a step, then straightened and crossed the square alone.
-
-Something inside Highguard recoiled from her wand. His dome brightened until he could scarcely see her through it.
-
-Rose touched its outer surface. A small spark of dawn ran up her fingers and scattered.
-
-“That's impressive,” she said.
-
-“It stops everything.”
-
-“Yes. I noticed.”
-
-She backed away and spoke to Blue and Starling. They spread out, keeping to the edge. Highguard had the unpleasant feeling that they were taking positions around him. Professionals doing a familiar, dangerous job.
-
-He had built something they could not get through.
-
-“I can keep you safe too,” he offered.
-
-Rose looked at him for a long moment. The silver bell went silent in his belt. He could no longer hear the city at all.
-
-“I can't promise to keep you safe,” she said. “I'm coming in with a weapon. It's going to hurt. I need you to let me.”
-
-The blackness inside him rose, giving him a hundred excellent reasons to refuse. She was exhausted. Her hands were shaking. Someone had let this child be responsible for a whole city—
-
-She was twenty-two. She had told him that at the reception. He remembered her laughing over a photograph in the pink folder, Blue beside her in a ridiculous paper crown. He remembered thinking that he would enjoy hearing the story.
-
-He moved one hand from beneath his knee.
-
-A narrow slit opened in the gold wall.
-
-Rose didn't waste it. She struck the opening with her wand, pinned it wide, and shouted. Blue's shields braced its edges. Starling came over her shoulder in a storm of golden feathers.
-
-Highguard tried to close the dome. He tried to hold it open. Both things were happening in him at once, and one was winning.
-
-Rose lost her footing on the cracked paving. Blue caught the back of her dress and hauled. The three girls fell inside just as the opening snapped shut.
-
-They rose together, although Rose had to do it on one knee.
-
-Highguard's hands came up.
-
-Blue thrust a shield between him and Rose. It broke under the first golden stroke. She made another. Starling caught Rose beneath the arms, lifted her clear of the next, and swung her in close.
-
-Above the roofs, the darkness gathered itself. Every splinter Highguard had broken open pulled at him. He saw a city without injury, without loss, without a single door he could not lock.
-
-Rose planted her wand against his chest.
-
-“Blue.”
-
-Blue caught her wrist. Starling caught Blue's.
-
-“Ready,” said Starling.
-
-There was no speech. Rose had no breath left for one. She pushed everything she had through the heart-shaped opening in her wand.
-
-The square filled with morning.
-
-Highguard felt it find the dark, drag it out of every place it had persuaded him to make for it, and burn it clear. It hurt exactly as much as she had said. He cried out. His shields went out. For a moment there was something enormous crying out with him.
-
-Across Bellflower, the shadows came loose from the roofs. They raced backward toward the square, streaming into the light. The clock appeared, its hands still moving. People standing far up the shopping street threw their arms across their eyes.
-
-Then the black glass on the paving turned clear.
-
-Highguard found himself on the ground with his hands open. Rose sat a few feet away, her wand across her lap. One of her white boots had lost its heel.
-
-For a while they listened to Quickstep running toward them.
-
-“I did read your folder,” Highguard said at last.
-
-Rose turned her head. “I read your instructions about the hands, too.”
-
-***
-
-Relay left her ruined neural shield in a Bellflower police locker. At half past seven, the superheroes took the shuttle home.
-
-Before boarding, Highguard asked Rose whether there was any darkness left in him. She checked. Then he asked Blue. He stopped himself before he asked Starling.
-
-In Steelfall, Relay spent nearly an hour extracting the damaged recorder from Overdraft's cabin. She spent another hour getting it to admit that it was a recorder.
-
-At ten, Highguard woke at the laboratory table to find a map under his cheek.
-
-“His escape plan,” said Relay. “Private loading hangar. Midnight freight service. An actual booking, with a deposit. He's paid extra for nobody to ask what's in the crates.”
-
-Quickstep leaned over her shoulder.
-
-“Can we get him?”
-
-“Yes. We have to get warrants first.”
-
-Highguard sat up. He knew how to do this part.
-
-At eleven forty, two small steel hands reached out of a stack of cargo crates to operate a hangar door. Quickstep caught one in a clamp and the other in a second clamp before their owner could draw them back.
-
-Highguard's shield closed around the crates.
-
-Overdraft's loudspeaker offered to negotiate. Relay switched off its power at the wall.
-
-They recovered the vault's contents minus the courier's fee, the freight deposit, and a substantial sum already paid to people whose names Overdraft claimed not to know. The inspector would be looking for them for months.
-
-Rose and the girls returned the next morning to give statements. There were six chairs around the interview table. Nobody had thought to remove the welcome banner.
-
-Highguard was pouring coffee when a long-eared black shape sprang up the frosted glass behind him. He dropped the pot.
-
-On the other side of the glass, Starling lowered a fluffy rabbit backpack.
-
-“Sorry,” she said.
-
-“That's all right.” He looked at it again. “That's yours?”
-
-“Yes.”
-
-“Good.”
-
-Rose bent to help him pick up the pieces. Before she could, the inspector brought Overdraft past the open door. He was handcuffed to a sturdy officer and carrying his coat in a sealed bag.
-
-“I don't suppose,” he said, spotting her, “you could do something about my back?”
-
-Rose straightened.
-
-“Where are his other hands?”
-
-The inspector held up a second bag. Two steel hands lay inside it.
-
-Rose counted them. Only then did she go back to helping Highguard.
+“Next time,” he said.

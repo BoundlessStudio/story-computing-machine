@@ -1,521 +1,191 @@
----
-title: "Thirteen Years Borrowed"
-slug: "thirteen-years-borrowed"
-created: 2026-08-16
-created-at: 2026-08-16T14:19:16-04:00
-canon: false
----
+I found my body in a video titled RACCOON GETS INTO LIBRARY, REFUSES TO LEAVE.
 
-# Thirteen Years Borrowed
+The raccoon was under the returns desk. My body was on its hands and knees, trying to coax it out with a piece of banana. I watched the video three times before I noticed the scar on my left thumb. I’d put that scar there opening a can of peaches for my daughter with a screwdriver.
 
-In the last minutes before midnight, Calo went over the terms at the gate while the woman carrying me held his wrist.
+The raccoon took the banana. My body sat back on its heels and laughed.
 
-“From here to her front step,” he said, “I walk up as myself. You can use my voice after I say we’re inside. My hands stay mine unless I lend them.”
+I’d forgotten I had a dimple.
 
-The woman’s thumb trembled against the pulse in his wrist. She had carried me through the whole of the day now ending and had slept perhaps an hour. Her mouth tasted of burned coffee. In the thirteen years of my search, I had learned that gratitude was easier to feel than to inhabit. Bodies complicated it. A blister, a sour stomach, a child waiting at home—every kindness arrived with its own weather.
+My daughter answered on the fourth ring.
 
-“No touching Nivra through me,” Calo said.
+“June,” I said. “I found him.”
 
-“Unless she asks.”
+“You found who?”
 
-“Say the rest.”
+“Me.”
 
-“If you revoke, I stop.”
+She was quiet for a moment. “Who are you right now?”
 
-“How fast?”
+“Marjorie.”
 
-I had lied about that once, seven years earlier, because the truth sounded selfish. “As fast as I can.”
+“Does Marjorie know you’re calling?”
 
-Calo looked at the woman. “You ready?”
+“She says you still have her pie plate.”
 
-She nodded.
+“I do,” June said. Then, much more quietly, “Where are you?”
 
-Midnight came. He turned his palm upward, and I felt his acceptance, a space deliberately unlatched. I crossed.
+Marjorie had been giving me the first Monday of every month for seven years. She’d started after I borrowed her without asking and used her day to follow a man through a hardware store because he had my ears. He turned out to have somebody else’s face.
 
-For one blank instant there was no body at all. Then Calo arrived around me—his cramped left calf, the grind in his right knee, the night damp under his cuffs, hunger turning the back of his tongue metallic. His heart struck once hard enough to jar my count.
+The next morning she put an ad in the paper addressed to THE MAN WHO BOUGHT THREE IDENTICAL HINGES. We had coffee. She told me she’d spent forty years afraid to drive on the highway, and that if I was going to take her car, the least I could do was take it somewhere nice.
 
-The woman let go. She sagged against the gate, herself again.
+She could see and hear everything while I was in her. By now we’d learned to pass control back and forth. She drove the last stretch to the library because I got us onto the same roundabout twice.
 
-I tried Calo’s fingers. They curled half an inch.
+*I’m coming in with you,* she said as we parked.
 
-*No,* he said inside us.
+“I can’t exactly leave you in the car.”
 
-I released them.
+*You know what I mean.*
 
-“Good,” Calo said aloud, using his own mouth. “Case.”
+My body was at the returns desk, stamping books. It had reading glasses now. I’d spent thirteen years wondering whether I’d recognize it and found that what I wanted most, as I walked up, was to take those glasses off and rub the dents they had left on my nose.
 
-The woman passed him the square relay case that had traveled through eighty-six hands in three years. Its corners were bright where the leather had worn away. Inside lay my routes, my dates, drawings of a face thirteen years younger, and the scraps of fact that had kept me moving after facts stopped resembling hope.
+The name tag said **ELLIS**.
 
-Calo tucked it under his arm. The woman asked whether I was settled.
+“Can I help you?” he asked.
 
-“She’s counting my teeth,” he said.
+“Where did you get that scar?”
 
-I had been. One crown at the back, a nick in the left incisor, pressure under the lower gum.
+He pulled his hand off the counter.
 
-“Not teeth,” I said through him, after he opened the voice to me. “Inventory.”
+“I can tell you,” I said. “My daughter wanted peaches. Our can opener broke.”
 
-“That is not better.”
+He looked past me at the doors.
 
-The woman laughed once, too tired to make more of it, and went home.
+“She was eight when she went under at Miller’s Lake. I jumped into a man who could swim. By the time I got her back to shore, you were gone.”
 
-Calo slept on a station bench until the first tram began running. He kept the joints; in sleep, his permission narrowed by habit, and I counted the lamps reflected in the dark glass. When he woke, the shop shutters across the street were beginning to rise. Nivra was forty-three minutes away on the direct tram, if Calo did not stop.
+He took the glasses off. There were the dents.
 
-We stopped after six.
+“Did she live?” he asked.
 
-He turned us into a bakery as its shutters came up. I pushed toward the street. His legs halted so abruptly that the case swung into his hip.
+That was the first thing he asked once he knew who I was. I’d prepared for a lot of first things.
 
-*We agreed,* I said.
+“She’s twenty-one,” I said.
 
-*We agreed I’d get you there. We didn’t agree I’d faint on her rug.*
+He put a bookmark in the book he’d been stamping. His fingers missed the page twice.
 
-*The next tram—*
+“I saw you go into him,” he said. “I’d been getting by on a day at a time for so long I couldn’t remember what my own voice sounded like. And there you were, lying on a towel. I thought I’d take an hour. Get a sandwich. See how it felt to eat one with my own hands.”
 
-“There’s always another tram.” He ordered two egg rolls and something black and hot. “You want sugar?”
+“Those were my hands.”
 
-*I don’t eat.*
+“I know.”
 
-“You’re eating today.”
+“You could have come back.”
 
-He was right. That was one of the humiliations of borrowing: I did not inherit skill or memory, but I inherited blood sugar. He bit into the roll before it had cooled, burned the roof of his mouth, and swore around the food.
+“I made it to the bus stop. Then I sat there until the last bus came. I had time to come back.”
 
-*You always do that?* I asked.
+Down the counter a woman dropped a stack of board books. He jumped. I’d always done that, too.
 
-“Only when somebody is trying to march my legs out the door.”
+“There’s a girl in the children’s room,” he said. “Purple sweater. That’s my daughter. Her name’s Bea.”
 
-The boy behind the counter looked up, found nobody beside Calo, and went back to his trays.
+Through the glass I could see a little girl reading to a stuffed seal. She held up each page so the seal could see the pictures.
 
-*I didn’t march.*
+“She has a school concert tomorrow,” he said.
 
-He chewed.
+“I’m sorry for the timing.”
 
-I counted the minutes on the wall clock. Thirty-seven until the next tram. Sixteen hours and nine minutes until midnight. Thirteen years since I had awakened behind a stranger’s eyes with no idea where my own had gone.
+He gave me a look so familiar I almost smiled. It was the face I made when somebody said something stupid at a funeral.
 
-Calo finished both rolls. He gave me the last swallow of coffee as if lending a tool, loosening his throat and tongue but not his hands. It was too bitter. I tasted it twice anyway.
+“Will I be there?” he asked.
 
-“Nivra hates sweet coffee,” he said.
+I could have stepped into him right then. I’d taken people from across a crowded train. Once, early on, I took a woman halfway through her wedding vows. I managed to say the right name because she was shouting it inside her head.
 
-“So did I.”
+“You’d be there for the day,” I said. “You’d see and hear. After that, I don’t know.”
 
-He wiped his mouth. “That wasn’t a test.”
+He put both hands flat on the desk. “I know. The day I took you, I waited for the pull. It never came. Your body took me for its own. It’ll take you, too.”
 
-On Nivra’s street, Calo slowed. His knee had warmed into a thick, needling ache. The houses were narrow and practical, their front steps scrubbed clean, their windows open to the mild air. Nothing in the street had the decency to look like the end of thirteen years.
+“Where will you go?”
 
-At the third house from the corner, he stopped at the gate.
+“Where you went.”
 
-*I walk up,* he reminded me.
+A day in the wrong body ends with a tug behind the breastbone. There’s time to say goodbye if you’ve been watching the clock. Then you’re out, and until you find someone else, you can watch the living through their windows and wish you could feel the cold.
 
-I folded myself away from the joints. It was a learned posture, not quite stillness: present behind every sensation, absent from intent.
+I’d done it thirteen years. Ellis had done it long enough to get on that bus.
 
-Calo climbed four steps, favoring his right leg. He had just lifted his hand when the door opened.
+“Give me one day,” I said. “I want my daughter to see me.”
 
-My face stood there.
-
-Not the face from the drawings. That one had been thirty-one, narrow from a winter of poor work and worse meals. This face was forty-four. A line had settled between the brows. Silver threaded the hair above the left temple. The mouth was fuller than I remembered because Nivra held it differently.
-
-She leaned her weight onto the left foot. When the loose door tile tipped beneath her heel, her right hand opened to counterbalance, two middle fingers lagging behind the others.
-
-Mine. The tendon damage had happened when I was nine.
-
-I drove Calo’s body forward.
-
-His right knee locked. His shoulders jerked back so hard the case fell and struck the step.
-
-*Stop.*
-
-I fought him for one breath. Calo forced both hands flat against his thighs. He left me the eyes.
-
-Nivra watched his face change around us. Her damaged knuckle whitened on the edge of the door.
-
-“Calo,” she said.
-
-“Still me.” His breath came short, partly from the struggle, partly from the stairs. “She pushed.”
-
-“I saw.”
-
-I could have apologized through his mouth. He had not opened it to me.
-
-Nivra looked at the relay case on the step, then at Calo’s fixed hands. “Come in when you can walk.”
-
-She left the door open and moved away.
-
-Calo waited. Eight breaths. Ten. His heart slowed under me.
-
-*I’m sorry,* I said.
-
-*Not useful yet.*
-
-He bent, picked up the case, and climbed the final step.
-
-Inside, the house smelled of toasted fennel and damp clay. Three bowls sat upside down beside the sink. A green coat hung from a peg lower than I would have chosen. On the table, Nivra had set out bread, soft cheese, a crock of chopped herbs, and two cups. She brought a third from the shelf without asking whether a person without a body counted as a guest.
-
-Calo sat. Nivra took the chair opposite him and reached for the fennel bread.
-
-My old body had despised fennel. The smell used to cling to the back of my throat like medicine.
-
-Nivra tore off a corner and ate it with pleasure.
-
-*Can I speak?* I asked.
-
-Calo opened his voice.
-
-“The scar under your left arm,” I said. “It’s shaped like—”
-
-Nivra put down the bread. “No.”
-
-“I need to know.”
-
-“You know.”
-
-“The lagging fingers are in every letter I sent out. Anyone who read one could learn to let two of them drag. If I see the scar—”
-
-“You sent a drawing of it to half the coast.”
-
-“Then tell me what cut it.”
-
-She looked at Calo, not me. “Is she using your hands?”
-
-“No.”
-
-“Good. Eat something.”
-
-He spread cheese on bread. I waited through one bite, then two.
-
-“When did you first wake?” I asked.
-
-Nivra pinched herbs onto her cheese. “The fourth morning after they found this body breathing.”
-
-“Where?”
-
-“In a room with blue walls.”
-
-“Who found it?”
-
-“That’s in the records.”
-
-“What did you remember?”
-
-“Light. Thirst. Someone lifting my eyelid.”
-
-“Before that.”
-
-“Nothing I can give you.”
-
-“A road? A room with a red floor? A woman wearing copper rings?”
-
-Nivra ate another bite.
-
-I heard my own breath quicken through Calo. “Did you know the song about the fox and the barley?”
-
-“No.”
-
-“Could you write?”
-
-“Not on the fourth morning.”
-
-“When?”
-
-“Later.”
-
-“How much later?”
-
-“I signed the name Nivra after eleven months. I chose the green coat six years ago. I started helping at the kiln in the ninth spring. I stopped sleeping with a lamp on three winters ago. Dates enough?”
-
-They were dates. They had edges I could copy into a ledger. They did not tell me where she began and I ended.
-
-“The scar,” I said again.
-
-Nivra stood and carried her cup to the sink.
-
-Calo closed our mouth.
-
-*You’re doing it again,* he said.
-
-*Doing what?*
-
-*Making her prove she’s your missing parcel.* His fingers tightened around the bread. *She got a third cup down for you. Before you’d said a word.*
-
-At the sink, Nivra washed a perfectly clean spoon. Her left shoulder rose before the right, a habit I had never had. She dried the spoon, returned it to the drawer, then shifted the three bowls until their rims aligned.
-
-I wanted the hands that had invented that useless order. I wanted the lagging fingers and the old scar. I wanted to wake tomorrow without a stranger’s hunger waiting for me.
-
-Calo pushed back from the table.
-
-“Where are you going?” Nivra asked.
-
-“Washroom.”
-
-“Back hall. The latch sticks.”
-
-He collected the relay case.
-
-*Leave that,* I said.
-
-*No.*
-
-In the narrow washroom, he locked the door and sat on the closed lid. Sweat had cooled under his collar. His knee throbbed. I had missed both facts while watching Nivra.
-
-*I can walk out,* he said.
-
-*We haven’t finished.*
-
-*My knee went on her steps. You’ve been sitting in it all morning.*
-
-I searched for an answer that would open him and found only the old ones: the miles, the wrong bodies, the people who had said yes and regretted it before noon. Nothing opened him. I pushed through the shut voice the way I had pushed his legs at the door, and his mouth said, “I need—”
-
-*Not with my mouth.*
-
-He took it back.
-
-For several minutes we listened to Nivra moving about the kitchen. A cart rattled past outside. Calo stretched his bad leg into the tiny space between toilet and wall.
-
-When he unlocked the door, Nivra was waiting in the hall with a folded hand towel.
-
-“You left this yesterday,” she told him.
-
-“Knew where it was.”
-
-“That explains why you searched the kitchen.”
-
-“Checking whether you moved it.”
-
-She handed it over. He tucked it into his coat pocket. No one interpreted the exchange for me.
-
-Back at the table, Nivra opened the relay case. She did not ask permission. The papers showed her younger face from four angles: smiling, squinting, annoyed with the artist. Mine, then. Not hers, though the distinction trembled if I looked too long.
-
-She turned past thirteen years of routes. “You were three streets away in the second year.”
-
-Calo opened the voice to me without looking up from the page.
-
-“For half a day.”
-
-“I was still learning stairs.”
-
-“The records said the body died.”
-
-“It nearly did.” She touched a page where I had written that false ending in black ink. “On the eighth day, I pulled out the feeding tube. On the twelfth, I said water. They wrote those down. It took them nine months to stop calling each thing a reflex.”
-
-“I didn’t know.”
-
-“No.”
-
-Nivra closed the case. “I’ll let you enter once.”
-
-Calo’s heartbeat kicked.
-
-“Today?” I asked.
-
-“At eleven-thirty. Observation first. Movement if I choose. If I revoke, you leave before midnight.”
-
-“And if I can stay?”
-
-She rubbed the damaged knuckle. “I’m due at the kiln at six tomorrow.”
-
-Calo stood too quickly. Black motes washed across our sight. He gripped the table until they cleared.
-
-“Sit down,” Nivra said.
-
-“I’m fine.”
-
-“You’re gray.”
-
-“That’s my face.”
-
-“Your face is brown.”
-
-He sat.
-
-The hours until eleven-thirty did not behave like the final hours of a search. Calo slept for forty minutes on Nivra’s sofa with his sore knee propped on a cushion. I remained awake inside the discomfort, listening to a neighbor hammer something badly. Nivra went out and returned with lentils and lamp oil. She cooked. She hummed no song I knew.
-
-At dusk, she dropped a wooden spoon. Her right hand snapped down, fingers spread, and caught it against her thigh before it hit the floor.
-
-I had learned that catch from my older brother, though not from his teaching. He used to throw nutshells at me while I read. My hand had learned before I did.
-
-Nivra stared at the spoon pressed against her skirt.
-
-“That one wasn’t in the letters,” I said.
-
-“No.”
-
-She rinsed it and went on stirring.
-
-The lentils needed salt. Calo told her so. She told him his mouth had been ruined by pickles. They argued for three ordinary sentences, then he added salt to his own bowl. I tasted the meal through him: earth, fennel, too much pepper. Nivra gave us the heel of the bread because Calo liked it.
-
-At ten, someone knocked twice at the back door.
-
-Nivra admitted a short woman in a rain cape. The volunteer did not give me her name. That was sensible. She had agreed to wait in the kitchen from eleven-fifty until midnight and, if I came to her, to carry me tomorrow. No more.
-
-“Tea?” Nivra asked.
-
-“If it’s already made.”
-
-It was not. Nivra made it anyway.
-
-At eleven-twenty-eight, Calo stood facing her in the cleared sitting room. The volunteer waited behind the closed kitchen door. The relay case lay beside the sofa. One lamp burned. Rain whispered against the front windows.
-
-Nivra held out her hand.
-
-Calo did not lift ours.
-
-*Your choice,* he said.
-
-For thirteen years the choice had been onward. Thirteen heartbeats, one offered hand, no time to consider whose joints would ache the next morning. I had made rules because rules were the nearest thing I had to a body.
-
-I raised Calo’s hand halfway. He allowed that much, then stopped.
-
-“May I take your hand?” I asked aloud.
-
-Nivra looked at our suspended hand. “Observation. No movement.”
+He watched Bea turn another page. “Can I tell her goodnight?”
 
 “Yes.”
 
-Calo completed the reach.
+“And if she says you’re doing the voices wrong, listen to her. She’s right.”
 
-Skin met skin.
+He came around the desk. We went to sit on a bench by the children’s room so neither body would fall. Then I left Marjorie and slipped into my own skin.
 
-The passage opened, and for the first time in thirteen years I did not cross into foreign weather.
+My left knee hurt. My tongue went straight to the little chip in my back tooth. I took a breath and felt it go all the way down.
 
-I came home to an ankle that remembered breaking, a jaw that clicked on the left, lungs with more room than Calo’s. A fiber of bread caught between the same two molars where food always had. The damaged fingers buzzed faintly. My heart—her heart—beat slower than I expected.
+Somewhere inside me, Ellis said, *Oh.*
 
-Nivra surrounded me as resistance with shape. She held the eyes. She held the hands. I could feel which movements she considered before she made them, small currents gathering behind muscle, but not why.
+June got there an hour later. I waited for her on the library steps. She walked right past me.
 
-Calo staggered back into himself. He caught the sofa arm and swore. Nivra turned her head toward him. I only went with her.
+“Junebug,” I said.
 
-“Calo?” she asked.
+She stopped so hard her shoes squeaked.
 
-“Here.” He sat heavily. “Knee’s worse.”
+I’d seen her a hundred times since the lake. I’d sat in the back of her school plays and met her for pancakes on birthdays. I’d held her once when she was fourteen and her dog died, and she’d asked me afterward whose sweater she’d cried into. I hadn’t known. I’d picked a man on the street because he looked like he gave good hugs.
 
-Nivra took one step toward him, then stopped. *Still only watching,* she said inside our head. Her inward voice was lower than the one air made.
+She turned around. I stood up. For a second I thought she might hit me. Then she grabbed me by the back of my shirt and put her face in my neck.
 
-*Yes.*
+“You smell different,” she said.
 
-She lifted our hand. Turned it palm up. Closed it.
+“I work in a library.”
 
-The motion was hers, but the fit of it broke something open in me. No translating the length of a stranger’s fingers. No compensating for a shoulder broader than intention. I knew where the hand would end before it moved.
+“You know how to read now?”
 
-Nivra touched the old scar beneath our arm. *This?*
+I laughed. She started crying when she heard it.
 
-*A roof nail. I was twelve.*
+We went for dinner, the four of us counting Ellis, and Bea ordered spaghetti and put her seal in the high chair the waiter brought. Afterward June and I sat on Ellis’s living room rug while Bea got ready for bed. There were family photos down low where she could reach them. In one, my hands were holding her up to drink from a garden hose. I remembered holding June that way. I’d always tipped her too far forward and got water up her nose.
 
-*It aches before rain now.*
+“Dad,” Bea called down the hall, “you said you’d do the octopus.”
 
-She lowered the arm. The rain kept speaking at the glass.
+I got up. June caught my hand.
 
-At eleven-forty-three, she lent me the right hand.
+“Are you going to stay?” she asked.
 
-I opened and closed it. The middle fingers lagged. I pressed the thumb to each fingertip, once, twice, faster. Nivra withdrew the hand.
+“I want to.”
 
-*Enough.*
+Her grip tightened. “Is he scared?”
 
-*Please. Both hands.*
+I listened. Ellis had been quiet since dinner. Now I could feel him trying to remember where he’d left a folded piece of paper.
 
-Silence.
+“What’s on it?” I asked him.
 
-Calo watched from the sofa, his bad leg pushed straight along the cushion, one hand clamped over the knee. “Time,” he said.
+*Lyrics. She keeps forgetting the second verse. I put a copy in my pocket so she can look at me if she gets lost.*
 
-Eleven-forty-eight.
+I found the paper. He’d drawn a little sun beside the line where she was supposed to come in.
 
-Nivra gave me both hands and the mouth. “Water,” I said.
+“Can you take my hand?” I said.
 
-Calo pointed to the table. “Left of the lamp.”
+June let go.
 
-I picked up the cup. Too much force; water jumped over the rim. Nivra corrected our wrist. Together we drank. She preferred smaller swallows than I did.
+“I meant Ellis.”
 
-At eleven-fifty-two, she gave me our legs.
+For years, whenever Marjorie wanted her body back in the middle of a day, we’d started with a finger. I sat back down on the rug, rested my hand on my knee and waited. My thumb moved. Then my fingers closed over the paper.
 
-I stood. The right ankle rolled inward, as it always had. Nivra tightened a muscle I did not remember learning to use, and we steadied. I walked once across the rug. Fourteen steps to the window. Fourteen back.
+Ellis got to his feet.
 
-The body had gone on without me and become more exact in someone else’s keeping.
+*I thought you were going to push me out,* he said.
 
-At eleven-fifty-six, I felt the anchor.
+*I was thinking about it.*
 
-There was no distance left between me and the body. Every other host held an inner door, and beyond it midnight waited with its thirteen blows. Here, when I pressed deeper, the door became mine.
+He stood in the hallway, looking down at the paper in our hand.
 
-Nivra stumbled.
+*How about I stay,* I said, *and when Bea calls for her dad, you go.*
 
-*What did you do?*
+After a while he said, *What about when June calls?*
 
-*I don’t know.* That was a lie. My hands—our hands—had stopped shaking.
+*You know who she means.*
 
-Calo leaned forward. “Nivra?”
+He went down the hall. I listened to him do the octopus in eight different voices. One sounded exactly like my father. One sounded like a man falling down a well. Bea made him do that one again.
 
-She tried to answer aloud. I kept the mouth.
+At the concert the next afternoon, I watched the clock on the gym wall. Twenty-four hours would be up in the middle of Bea’s song. I’d never once in thirteen years got to hear the end of a song that started that close to the hour.
 
-Not deliberately at first. Then deliberately.
+Ellis had the lyrics unfolded in his lap. June sat beside us, holding our hand.
 
-The kitchen door opened a crack. The volunteer stood beyond it, one bare hand ready.
+The minute hand moved. My knee still hurt. I could feel June’s thumbnail pressed against my palm.
 
-Inside us, Nivra pushed for the right arm. I held it still. She pushed for the jaw, the eyes, a toe. Each refusal made my ownership cleaner. Her inward voice lost its weight in the muscles and moved behind me, toward the place from which I had spoken for thirteen years.
+Onstage, Bea stopped singing. Her eyes swept the first row and then the second. Ellis lifted the paper with his thumb on the little sun. She found her place.
 
-*Stop,* she said.
+June leaned in. “Dad?”
 
-I closed our left hand. Mine. I lifted it to the lamplight. Mine.
+I squeezed her hand.
 
-Nivra’s next word came faintly. *Calo.*
-
-He rose despite his knee. He did not come closer. “Let her answer, Tamaris.”
-
-“I heard.” My voice from my throat. Older, roughened, real.
-
-“Then let her.”
-
-Eleven-fifty-eight.
-
-I could stay. The knowledge sat in the body more surely than any rule I had written. Hold every hinge shut through midnight and I would wake here tomorrow. Nivra would wake elsewhere, if the waiting hand reached her in time. After that: thirteen heartbeats, promises, borrowed hunger, the next name in a relay case.
-
-I walked to the mirror above the cold fireplace. Silver at the temple. A faint burn mark on the chin that I had not put there. Nivra’s green coat reflected from its low peg behind me.
-
-I had imagined this face in sleep I could not own. I had spent four thousand seven hundred and forty-eight mornings opening unfamiliar eyes. Routes. Terms. Counts. All of it narrowing to the woman behind mine, unable now to lift one finger.
-
-*I need—* I began.
-
-The words would not finish.
-
-From far inside, Nivra gave me the only thing she still controlled: no answer.
-
-At eleven-fifty-nine, I opened the right hand.
-
-Nivra seized it. She opened the left herself, dragged air into our lungs, bent our knees. Control returned to her unevenly, like blood to a sleeping limb. She lurched away from the mirror and caught the mantel.
-
-“Kitchen,” Calo said.
-
-Nivra made no promise. She got us there.
-
-The volunteer stepped into the doorway. Nivra lifted our hand toward hers, but the arm shook halfway up. I could have helped. I did not touch the movement.
-
-The last second gathered.
-
-Midnight threw me out.
-
-One heartbeat: no body.
-
-Two: the room without sight.
-
-Three: a hand somewhere before me, offered.
-
-Four, five: I reached without muscle.
-
-Six: skin.
-
-Seven: acceptance.
-
-I crossed.
-
-The volunteer’s knees buckled. Calo caught us under the arms, bad leg skidding, and Nivra caught our wrist. For an instant all three bodies were joined by the effort of keeping one upright.
-
-Then the volunteer straightened. She kept the hands.
-
-“Chair,” she said.
-
-Calo pulled one out with his foot. She sat. Through her I felt wet socks, a tight braid, tea cooling in her stomach. New weather.
-
-Across the kitchen, Nivra leaned against the table in my original body. Her face had gone pale. She flexed the damaged fingers once. Twice.
-
-The relay case remained by the sofa in the other room, still holding thirteen years of routes.
-
-Calo rubbed his knee. “Anybody want the rest of the lentils?”
-
-Nivra shook her head.
-
-The volunteer opened her mouth to answer, then waited for me.
-
-“Water first,” I said.
+Ellis held the paper steady.

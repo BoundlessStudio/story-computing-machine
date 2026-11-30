@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\n    \"clash\": [\n      \"The supervisor time sheets account for “eighty-six people,” and Maribel “had never signed a line supervisor’s time sheet.” Yet the draft lists only Inez and “eighty-four others” (85), and adding Maribel brings it to “eighty-six names.” The original 86 plus Maribel would make 87.\"\n    ]\n  },\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22459-6494-7850-a32d-599296d51d52",
+  "duration_ms": 6773,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "44163fa60b6661721f72a3edfcf349e549a51fc7ccd4176b872448e5d1d1714d",
+  "started_utc": "2026-11-28T22:49:27+00:00",
+  "finished_utc": "2026-11-28T22:49:34+00:00"
+}

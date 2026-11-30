@@ -1,275 +1,141 @@
----
-title: "The Lights Beyond"
-slug: "the-lights-beyond"
-created: 2026-09-07
-created-at: 2026-09-07T18:30:48-04:00
-canon: false
----
+The bird we saw beyond the Great Wall had windows.
 
-# The Lights Beyond
+It came out of the dark below us, which was an unsettling place for a bird to come from. A red light winked on one wing, a green light on the other. Through the windows I saw a woman lean forward to look down at something. Then the bird banked, and we saw what she was looking at.
 
-The northern gate caught on its own threshold. Dunley put his shoulder to it, and Haskett slipped through sideways with the brass edge scraping her pack. Behind them the victory bells began.
+The valley was full of lights. They ran in straight lines and turned corners. They climbed the hills in rows. A whole bridge shone in the river, every arch upside down and trembling. Beyond it, three more metal birds circled a strip of blue lamps.
 
-Five hundred years ago, the horde had been defeated and driven through this pass. Since then, human scouts had watched from the Great Wall and gone no farther. Haskett and her brother were the first to step out into the north. The anniversary commission, which had taken three councils and most of the summer to approve, allowed them six days.
+Dain unfolded the survey the captain had given us. Five hundred years of copying had left the valley with a river, a road, and a drawing of a wolf.
 
-“Noon on the sixth,” she reminded him.
+“Well,” he said. “They’ve paved over the wolf.”
 
-“I heard the captain.”
+He held the map closer to his lantern. His finger found the road and followed it down from the Wall, through the middle of the lights, to the bridge.
 
-“You were looking at his boots.”
+“Nell,” he said. “That’s the flood channel.”
 
-“He had yours on.”
+I knew. I’d spent six years oiling the River Gate and had never seen the far side of it until tonight. In the gatehouse, the old engineers had left a stone model showing where the water went. Turn a little brass wheel and a marble rolled down a groove. The groove had looked awfully small.
 
-Haskett had put in three requests for new boots. She looked down at the twine binding the toe of her left one, then up at the gatehouse window. The captain was still there. Dunley waved at him with terrible friendliness.
+We had come out to check it for obstructions. The lake behind the Wall was rising so fast that, by morning, it would reach a crack that ran halfway across the gatehouse. At the third bell the captain would open the River Gate. We had until then to show our lanterns from the survey post. One light meant the channel was clear. Two meant she should open the western spillway and send the lake through the orchards instead. If she saw us, she’d show her own lamp. Otherwise she’d use the River Gate. She’d told us so herself, twice, and made us repeat it.
 
-The gate shut. They stood on an old military road, between saplings rooted in its paving. Haskett waited until she could hear something besides bells: water under stones, a bird, the small creak of Dunley's shoulder strap.
+We held up both lights. Across the gap, the watch window had gone out of sight in the rain. We waited until my arm ached. No lamp.
 
-He reached across and tightened hers. “There. It'll stop knocking.”
+Dain folded the map very carefully.
 
-They had been scouting together for eleven years, mostly along the southern slopes, where smugglers and lost sheep supplied the work. Haskett could walk all day without turning to see whether he followed. Next winter they meant to leave the service and buy an inn with a leaning stable and a pear tree growing through the back fence. Six hundred crowns lay in their barracks strongbox, three hundred apiece. Forty more would meet the asking price.
+“Let’s go tell them,” he said.
 
-“I thought of a name,” Dunley said as they started climbing.
+The road down was older than the Wall. In the wet we went on our backsides for considerable stretches of it. We fetched up in a vegetable patch behind a long brick building, where a woman in a grey coat was smoking under the eaves.
 
-“For the inn?”
+She said something. I caught the word for *hurt*, although she put it at the beginning of the sentence, where it sounded like a name.
 
-“The Captain's Boots.”
+“We’re from the Wall,” I said.
 
-“You can paint the sign.”
+She dropped her cigarette.
 
-She laughed, and the road bent enough to hide the Wall.
+Dain looked down at the lettuces we’d come through. “Sorry about those.”
 
-It crossed the first ridge by noon. Beyond lay another ridge, higher, with a blue seam of snow in its shade. The road descended into alder scrub, lost a bridge, and resumed on the opposite bank. They camped under a fallen slab and ate cold barley. Human law had kept this road shut for five centuries; scree and winter had done the rest. Along the Wall's flanks the mountains rose into glaciers. Even their oldest maps showed no other pass.
+The woman said, very slowly, “Are there more of you coming?”
 
-They spent the second day finding a way through the saddle above the vanished bridge. Near dusk the wind changed. Salt reached Haskett first, so unexpected that she stopped and licked her upper lip. Then came a sound too steady for thunder.
+“Just us. We scout.”
 
-She caught Dunley's wrist. Together they crouched below the crest.
+“Just you,” she repeated. “They said that last time.”
 
-The coast lay on the other side.
+She had a wide, flat nose and two lower teeth that rose almost to her nostrils. We’d been taught that the horde wore the bones of its dead on its face. Her teeth moved when she spoke. One had a gold filling.
 
-A city filled the basin between the mountain and the sea, and it was covered in lights. They ran along streets, climbed buildings, outlined a bridge in two bright sweeps. Whole faces of tall houses shone. Beyond them a hundred white streaks trembled on the harbor water. Haskett searched for the smoke such burning must make. There was some above the eastern roofs, but nowhere near enough.
+“We have a lake up there,” I said. “It’s going to come down this valley in less than two hours.”
 
-Something crossed the moon.
+She studied me for a moment, then stamped out the cigarette and led us inside.
 
-It had rigid wings, a thin body, a red light beneath one wingtip. As it banked toward the sea, the city flashed silver across its underside. Metal. Another followed, lower, with a row of little windows. The noise came after it: a deep, working drone that pressed against her ribs through the rock.
+The building was a hospital. I could tell by the smell of boiled sheets and by the man in the corridor trying to smoke with his entire head bandaged. The woman put us in a room with a map on the wall and brought two people to hear us out. One was a doctor in slippers. The other, who had ink on her cheek, turned out to be in charge of the night trams.
 
-Dunley had his hand on her sleeve. She had never known his fingers so still.
+The tram woman put a finger on the bridge. “How high?”
 
-The second bird passed over the water. It settled, throwing two long fans of spray, and its windows drifted toward a line of piers.
+I asked how high the bridge was.
 
-“There are people in it,” he said.
+“Eleven metres.”
 
-She had seen a pale shape at a window. A face, perhaps. She wanted it to come back so she could be certain.
+“The water will go over it.”
 
-He took out their map. The northern sheet showed an army's encampments, signal hills, and a river that their descent had proved misplaced. Beyond the last ridge someone had drawn three waves for the sea. The city would not fit between them.
+She drew her hand back.
 
-Haskett watched a light move across the harbor bridge. Many lights. They flowed in opposite directions without colliding, halted together, moved again. Farther inland, a square went dark, then bright with a green brilliance that stained the low cloud. She could make out no fire there at all.
+The doctor said he had forty-three patients who couldn’t walk. The tram woman asked how many could sit. The woman in grey took a pencil from her coat and started writing on the wallpaper when she couldn’t find paper. Their words came faster as they talked among themselves. I lost the thread until the doctor went quiet and the tram woman said there was a second hospital across the river.
 
-“We need to see it from lower down,” she said.
+Dain went to the window. Below us, a tram was crossing the bridge. You could see the passengers through the lit windows. There were only four or five on the whole car. One had their feet up.
 
-Dunley put the map away so quickly he tore it on a buckle.
+“How long to get back to the post?” he asked me.
 
-The path into the basin became a lane between orchards, then a smooth black road still warm from the day. Wires hung above it on poles. A wheeled box came humming toward them without horses, windows lit, somebody standing inside with one hand raised to the ceiling. Haskett dragged Dunley off the verge. It passed smelling of hot metal.
+“Two hours uphill. Maybe more.”
 
-He rose from the ditch with grass on his chin. “I was moving.”
+“Can you stop it?” the woman in grey asked.
 
-“Move sooner.”
+“We can send it west,” I said. “There’s another gate.”
 
-After that they watched from behind a wall until they understood which side the boxes used.
+“Then send it west.”
 
-At the first houses, a woman was shaking a cloth out of an upper window. Her face was broad, the lower jaw thrust forward. Two pale tusks caught the light. Haskett knew the shape from the carved enemy beneath the victory arch, though the carving had no hanging washing and no little child trying to squeeze past it to look out.
+Dain kept looking out the window. He and his sisters had three hundred pear trees below the spillway. When my father died, I’d helped Dain with the picking that autumn because he’d asked me to. It took me until well into winter to realize he’d paid me for twice as many baskets as I’d filled.
 
-The woman saw them. Her hands stopped. She called into the room, and another face appeared beside hers.
+“The houses are up on the ridge,” he said. “It’s the trees.”
 
-Haskett loosened the strap that held her bow against her pack. Then she let it lie. There were people at the next corner, people behind her, people stepping from a lit doorway. If this became a fight, she would have chosen its place very badly.
+The woman in grey waited.
 
-A man carrying two loaves gave them a wide berth. An older woman stared directly at Dunley's mouth. He pressed his lips together, which made her lean closer. Somewhere a child laughed. They continued toward the waterfront with their hands hanging empty.
+“My youngest got her own row this year,” he said. Then he turned from the window. “Have you got anything that can get us uphill?”
 
-Light poured through shop glass onto their muddy knees. In one window, six small suns burned inside transparent globes; Haskett could get close enough to see there was no wick. Beside them stood a chair with one broken leg and a notice in writing she could not read. She found herself looking from the light to the chair, wanting to know what a person who could make one would do about the other.
+She took us out the back. One of the birds stood under a lamp, its wings streaked with rain. Up close it was held together with little round rivets. Somebody had painted a white hand on its side.
 
-At a crossing, a bell rang overhead. The crowd waited. Dunley waited too, watching a little red figure on a pole, and when it turned white everyone moved. On the far side he looked back at her with an expression she knew from difficult fords: pleased to have understood the footing.
+“I saw you over the valley,” I said.
 
-Then something wonderful was wasted on a dog. A shopkeeper set a little caged wheel in his doorway and pressed a white disk on its base. The blades blurred, lifting the dog's ears in a draft. It got up and lay down on the far side of the step instead. Dunley laughed aloud. The shopkeeper glanced at him, followed his gaze, and gave the animal a weary little shove with his shoe.
+“You saw my sister. She does the north hospital.” The woman opened a door under the wing. “I’m Mara. Which bit of the Wall?”
 
-They reached the water by following the sound of another landing.
+I showed her on the map. She wanted to know what the landing ground was like.
 
-The bird came in low over their heads. Haskett flinched at its size, but it was smaller than the one they had seen from the ridge: a shining hull beneath high wings, with an engine and whirling blades above the roof. It struck the harbor, skipped, and drew a crease through the reflected windows. As it approached a floating dock the blades slowed into sight.
+“There’s a shelf about three paces wide,” I said. “Then there’s a drop.”
 
-A man climbed out at the front and caught a rope tossed from shore. Two passengers emerged behind him, a young couple in good coats. The woman had to sit on the dock for a moment. Her companion crouched beside her, laughing, until she pushed his face away and laughed herself.
+“How much of a drop?”
 
-Dunley went all the way to the dock's gate.
+“Most of the Wall.”
 
-There was a board there with a painted view of the harbor. A little winged hull followed an arrow around an island and back to the same pier. Below it, two seats had been set beneath an awning, beside the moored craft. Haskett had seen carriage owners arrange seats like that outside an inn. Waiting customers could occupy them while the carriage was away.
+She gave a short laugh, looked at the two lanterns Dain was carrying, and climbed into the bird. “Get in.”
 
-The pilot approached, saying something and holding up two fingers. He wore an oil-marked jacket. A silver cap covered the end of one tusk.
+The bird took a great deal of road to make up its mind about flying. Then the wheels left the ground, the hospital slipped sideways beneath us, and Dain grabbed my knee so hard I had his fingerprints for a week.
 
-Then he saw their faces properly. His fingers folded. He stepped back through the gate and pulled it halfway shut, looking from Dunley's mouth to Haskett's bow.
+“I thought you’d be better with heights,” I shouted, “living on a wall.”
 
-She took the bow off slowly, gripping its middle, and set it on the paving. Dunley did the same. The pilot pointed at their belts. They unbuckled those too, laying the sheathed knives beside the bows, then moved back three paces.
+“I’m good with walls!”
 
-The pilot said something over his shoulder. The couple stopped on their way up the dock and looked. The young man put a hand across his companion's arm; she moved it away so that she could see better. Neither approached.
+Mara flew low over the river on the way up. Behind us, the bridge lights went out. For a moment I thought the gate had opened early. Then the bridge came on again, and went out, and came on. Other lights began doing it too. All along the river the city was waking people the quickest way it knew how.
 
-Dunley lifted one hand, palm out. “We don't understand you.”
+By the time we reached the survey post, the rain had thickened. I could see the watch window across the gap, a little yellow square in the black stone. I could also see the shelf, and understood from above why Mara had laughed when I told her how wide it was.
 
-The pilot stared a little longer. Then he came out of the gate. He touched his own chest, carefully clear of his jacket pockets.
+“I can get alongside it,” she shouted. “Open the door when I tell you.”
 
-“Pirvek.”
+Dain took off his belt, slipped it through the handle of one lantern, and buckled it again. He put his wrist through the loop and took a lantern in each hand.
 
-They gave their names. He made Haskett repeat hers, trying the middle sound twice before abandoning it. When Dunley pointed at the painted city, Pirvek said, “Roskell,” and turned to indicate the buildings rising behind them. Haskett repeated it. The word brought no answer out of anything she had been taught.
+Mara brought the bird level with the shelf. The engine changed its note. At her shout I opened the door. Wind tore it out of my hand, and six years’ worth of gatehouse arithmetic went out of my head. There was the window. There was the empty survey post below it. There was Dain, leaning into the open night with both our lights, and my arms tight around his waist.
 
-Pirvek pointed south, over the black ridges. Haskett nodded. She drew the Wall in the dust with a finger: towers, gate, two tiny figures coming through. He crouched to look. His fingertip stopped beside the figures; then he looked up at the two of them, and for a while nobody tried to explain anything more.
+We passed too fast. The watch window vanished behind the wing.
 
-Finally Dunley pointed at the bird.
+“Again,” Dain said.
 
-Pirvek stood, glanced at the waiting couple, and said something that made the young woman laugh again. He opened the gate. With a pointed look at their weapons on the ground, he beckoned them only as far as the awning.
+Mara turned out over the valley. Far below, the blue lights of the landing strip were still burning. I remembered the doctor in his slippers and the tram woman asking how many of his patients could sit.
 
-Up close, the bird had scratches. A plate near its tail had been replaced with duller metal, and a dark streak ran from under the engine. Dunley bent toward a joint in the wing. Pirvek caught his wrist before he touched a thin projecting tube, then demonstrated with an outstretched hand where he could put his weight.
+On our second pass, the watch window opened. The captain leaned out, looking down at the empty shelf. Then she looked up. I felt Dain draw breath against my arms. He held the lanterns further apart. The captain uncovered her lamp.
 
-“He thinks I'm going to break it,” Dunley said.
+Her lamp went dark.
 
-“You tore the map on a buckle.”
+We were halfway into the turn when the third bell sounded. I couldn’t hear it over the engine, but I saw the rope moving in the bell tower. A moment later a white line spilled out through the rain on the western side of the Wall.
 
-Pirvek opened a side hatch. There were two seats abreast behind his own, with belts across the cushions. He showed how a buckle closed, pulled hard on the strap, and opened it again. When Dunley reached for the buckle himself, Pirvek let him try. Dunley got it wrong. The pilot waited while he worked it out.
+Mara followed it.
 
-Only then did Pirvek point from them to the seats. He traced the arrow on the board: dock, island, dock. Two fingers again, followed by an extended palm.
+The western spillway had run dry all my life. I knew its bends by the things people did in them. There was a flat reach where we played bowls, and a hollow where Dain’s sisters spread sheets for the fallen pears. The water found every turn. It went through the orchards row by row. The trees stood for a little while with their crowns showing, then began to move.
 
-Haskett produced a crown from the four she carried for traveling expenses. The six hundred for the inn were far away and safe. Pirvek turned the silver coin over, rubbed his thumb across the stamped tower, and set it on the board's narrow ledge. He tapped it and held up two fingers again.
+Dain watched until we could no longer see them. He sat back and threaded his belt through his trousers, missing a loop. I fixed it for him.
 
-“Two,” she said. She put a second crown beside the first.
+By daylight we were back at the hospital. Someone had brought tea out to the blue landing strip. The man with the bandaged head had got a cigarette going at last and offered Dain one. Dain took it, although he’d never smoked. He sat on the hospital step and coughed until he laughed, and then he cried a little, and the man beside him finished the cigarette for him.
 
-He nodded and left both there. Then he pointed at the bows and knives, unlocked a long cupboard beneath the awning, and opened it for her inspection. Empty except for rope. He held up its key.
+Mara flew us home that afternoon. Half the ridge turned out to see the metal bird land in a sheep pasture. Dain’s youngest came running through the wet grass with a pear in each coat pocket. She’d picked them the day before and been saving them for him. She gave him one and offered the other to Mara.
 
-Dunley was already looking back toward the hatch.
+Mara ate hers down to the seeds. She spat them into her palm and asked Dain if they would grow.
 
-“We have enough to report,” Haskett told him.
+“They’ll grow,” he said. “You never know what sort of pear you’ll get from a seed, though. Could be a nasty surprise.”
 
-“We've barely been here an hour.”
+Mara looked over at the Wall. The captain had come down from the gatehouse and was standing by the pasture fence, waiting for somebody to introduce her.
 
-“We saw the whole city from the ridge.”
-
-He gave her a look so openly disbelieving that she wanted to take the words back. She hadn't seen the dog from the ridge. She hadn't seen anything properly.
-
-“We don't know what happens once we're in there,” she said.
-
-“I know.”
-
-“He shuts the door. He takes us wherever he pleases.”
-
-Dunley looked at Pirvek, who had begun checking the rope that held the craft to the dock. “Yes.”
-
-“Then why are you still standing here?”
-
-He glanced at the hatch and back at her. “Are you coming?”
-
-Pirvek might refuse a single passenger; she caught herself hoping he would.
-
-A larger bird rumbled above the harbor mouth. Dunley followed it until it disappeared behind a warehouse. Haskett had seen him watch distant roads like that, but always with a destination in common.
-
-“You're still coming home,” she said.
-
-“Of course I am. We said the sixth day.”
-
-“I mean afterward.”
-
-He looked down at the two crowns on the ledge. “Don't give the innkeeper a deposit.”
-
-She looked at the coins too.
-
-“You chose that place,” she said.
-
-“I know.”
-
-“You measured the kitchen. You said we'd get two tables in if we moved the stove.”
-
-“I wanted it.”
-
-“Yesterday you were naming it.”
-
-Dunley scratched at the dried mud on his knee and said nothing.
-
-Pirvek came back and held up the belts again. Haskett shook her head, not at him, and he shut the hatch. Dunley started forward. The pilot left the coins on the ledge, folded his arms, and waited.
-
-“You don't know whether they'd let you live here,” Haskett said quietly. “You can't ask for a bed.”
-
-“I don't know if I want to live here. I just want to see where the big ones go.” He rubbed his forehead. “I can't spend my three hundred yet.”
-
-She looked past him to the city. The green light they had seen from above was a great glass sign on a roof, going through its colors even though scarcely anyone on the street looked up. It could be doing anything. Advertising fish. Giving orders. Announcing the hour. She had crossed two mountains to stand beneath it and remained unable to tell.
-
-“The inn may be sold.”
-
-“Yes.”
-
-She could have borne another joke more easily.
-
-Pirvek took one coin from the ledge and held it out. He pointed at Haskett, then the shore; at Dunley, then the hull.
-
-Haskett left the coin in his hand. She walked back to fetch her weapons.
-
-Dunley made no attempt to follow. That hurt too, although she could hardly have wanted him to chase her across the paving. She picked up both bows, gathered the knife belts, and returned to the cupboard.
-
-When she had put everything inside, she held out her hand for the key.
-
-Pirvek gave it to her. She tucked it beneath her shirt, tapped the crown he held, and pointed at the second seat. He put both coins in his pocket and opened the hatch.
-
-“I want the side with the city,” she told Dunley.
-
-He looked toward the painted circuit to work it out. She was glad he took the trouble.
-
-Pirvek put them in the rear seats, Haskett on the left, Dunley on the right, and checked the belts himself. He pressed Dunley's pack beneath the seat until it stayed, then did the same with hers. His own seat was in front of them, beyond a low partition full of little round dials. He pointed out a handle above their hatch, making them each touch it before he closed the door. Through the window Haskett watched him cast off, push the hull away from the dock, and climb through his forward hatch.
-
-The engine started with a cough that shook the teeth in Haskett's head.
-
-Pirvek pulled his belt tight. Light appeared inside the dials. He moved a lever, and the dock began to slide backward past her window. Water slapped the hull with a familiar, reassuring sound. For fifty paces they were only in an unusually noisy boat.
-
-Then Pirvek opened the engine.
-
-The noise became too much to hear through. Haskett felt it in the soles of her feet, in her jaw, in the fastening across her belly. Spray burst against the window. They struck the water again and again, each blow harder as they gathered speed. The island ahead had rocks along its edge. She had seen those rocks on the board, and now they were coming much too fast.
-
-Beside her, Dunley gripped the front of his seat. His mouth was open. Had he thought they would float gently away?
-
-The next blow did not come.
-
-Water dropped beneath the window. She saw their pale wake continuing by itself, two trails unraveling into the black harbor, while the roofs along the shore sank down and showed her their chimneys. A gull flung itself sideways below them. The wing held steady over her head, impossibly thin to be doing so much.
-
-She put both palms against the glass.
-
-They climbed past the warehouse that had hidden the larger craft. Beyond it lay another dock, four more winged boats, men moving crates beneath lamps. Farther along the coast, a chain of lights curved north until the land ended in darkness. Behind the city the mountains rose much higher than they flew. She could no longer pick out the saddle they had crossed.
-
-Pirvek turned, saw her at the window, and grinned around his tusks. Then he faced forward and brought them round the island.
-
-Roskell tilted. Streets stood almost upright beyond the wing, their intersections bright as open furnaces; there was the bridge, and the green sign, and a rectangle of grass where figures ran beneath tall white lamps after something too small to see. At the edge of that dazzling field, a row of houses had dark gardens. Somebody there had gone to bed while this was possible above them.
-
-She tried to find the dog. The notion was so absurd that she began to laugh, and had to wipe her face on her sleeve.
-
-Dunley touched her arm. He pointed through his own window at a second flying boat passing farther out to sea. Its lit windows floated level with them. Haskett could see people, certainly people this time, seated inside. One raised an arm. She waved back with her whole hand, although the stranger might have been reaching for a bag.
-
-The turn brought the city straight ahead. Pirvek eased the lever and lowered their nose. Haskett wanted him to wait. They had paid two crowns; she would have given him the other two for another circuit, if only he could have heard her.
-
-The harbor spread wider beneath them. She understood the landing only when the first slap of water came up through her seat. Then there were three more, a rush of spray, and they were a boat again, settling heavily into each small wave.
-
-At the dock she had difficulty standing. Dunley climbed out and sat down exactly where the young woman had sat. He tried to speak, but his throat produced only a rasp. Haskett joined him, their feet hanging above the water, while Pirvek made fast the ropes.
-
-When he came to let them out, she gave him back the cupboard key. He fetched their weapons, careful to offer the knives hilt first. Dunley bowed. Pirvek bowed too, uncertainly, and on straightening knocked the silver tip of his tusk against Dunley's forehead. They both recoiled. Haskett laughed so hard she had to hold the gatepost.
-
-Pirvek laughed too, rubbing the silver cap, and raised a hand as they started back through the city.
-
-They slept above the orchards and left at sunrise. On the return journey, they measured the road more carefully and marked where its broken bridges could be forded. Dunley found a way around the worst scree. Haskett sketched the harbor circuit in the margin of their map, then tried again on the back, giving it more room.
-
-They reached the Wall on the fifth morning. In the barracks, before either had washed, she opened their strongbox and divided the savings into two bags. Dunley watched from his bunk.
-
-“I'm leaving my share in the box for now,” he said.
-
-She set his bag back inside, then worked the strongbox key off the cord around her neck and put it in his hand. “Then you hold it.”
-
-The captain sent for them while she was still undoing the twine around her boot. He had unrolled a fresh map across his table and left a large blank space above the Wall.
-
-Haskett began with the road. She described the ridges, the salt wind, the lights. When she reached the flying boats, the captain put down his pen.
-
-“You saw them leave the water?”
-
-“We were inside one,” she said.
-
-He looked at Dunley, who nodded. Haskett tried to explain the speed and the blows against the hull, but Dunley interrupted because she had left out the moment when they stopped.
-
-“I was getting to that.”
-
-She pulled her chair beside her brother's so that the captain could see how they had sat, and they tried again.
+“We’ve got room for a few nasty surprises,” Mara said, and put the seeds in her pocket.

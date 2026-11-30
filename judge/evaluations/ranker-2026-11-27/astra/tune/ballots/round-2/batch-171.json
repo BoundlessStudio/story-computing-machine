@@ -1,0 +1,108 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s2-000044",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c031",
+        "c010"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-002922",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c006",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-005766",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c012",
+        "c020"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-008700",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c016"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-013490",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-014672",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c009",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-015922",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c010"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-022007",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c004",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-027960",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c018",
+        "c015"
+      ]
+    }
+  ],
+  "request_sha256": "8290063865cc787234b1855ec83abc007b5f27ae8690f4b90bec61213796359d",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:02:07+00:00",
+  "finished_utc": "2026-11-27T18:02:13+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 one sure\nPAIR p002 two sure\nPAIR p003 two sure\nPAIR p004 one fairly\nPAIR p005 two sure\nPAIR p006 one fairly\nPAIR p007 two sure\nPAIR p008 two fairly\nPAIR p009 one sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e2b-f67c-7cb1-845d-85ab60785191",
+  "duration_ms": 6637,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

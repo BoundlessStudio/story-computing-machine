@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-27T18:44:12+00:00",
+  "finished_utc": "2026-11-27T18:44:30+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "9c3fa93a-7c6f-496f-aca6-52fe23e5eccb",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "ac7a92f08ad0ecc36208f81d118c8b4216416c9215bd723f0dd968fcfe744393",
+  "error": "Voided a Codex reading that invoked a tool"
+}

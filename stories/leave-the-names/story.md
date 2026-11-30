@@ -1,389 +1,157 @@
----
-title: "Leave the Names"
-slug: "leave-the-names"
-created: 2026-08-16
-created-at: 2026-08-16T22:40:40-04:00
-canon: false
----
+Yesterday my apprentice sold a name. This morning I found him at the public cistern, washing his socks.
 
-# Leave the Names
+He saw me looking at the bucket and pulled both socks out of it.
 
-By first light, Kedra had the third wagon on the scales and a hole in the leave ledger.
+“I was going to drink it after.”
 
-“Rear axle, four hundred twelve,” called the rigger at the weights.
+“That was the part I was worried about.”
 
-“Four-ten with your thumb off it,” the cook said. He was trying to fit a lidded pot beneath the seat without spilling the soaking water.
+He wrung one out. He was fifteen and had reached the age where he could look me in the eye while lying, though he still had to look away to tell the truth.
 
-“Four-twelve,” Kedra said, and marked it. “Move the water casks forward. Not both. The left one.”
+“There’s a woman down in the pump,” he said.
 
-Harness buckles clicked up and down the line. The draft animals had been walked, watered, and persuaded into their collars; now they stamped in the pale dust as if the road delay were a personal offense. Beyond them, Cerdovan held the last blue shadow of night in its roofless courts.
+“I know. I saw the hole where her name was.”
 
-Kedra turned back one page. Clean copper, twenty-three sheets. Lamp rail, nine lengths. Green glass, six nested crates. At the bottom were the things that had been exposed and supported but not taken: three mortuary indices, the lettering from the east exchange, and the paired city strips. One strip still had no second witness mark.
+We’d spent three weeks stripping copper out of the dead city under Bellwether. There were six older cities under that one, according to the surveyors. According to the surveyors there was also a perfectly sound staircase down to our dig, which was why I carried a rope.
 
-The witness spaces were there for the trade’s oldest rule, the one cutters learned before they were trusted with a blade: take the metal, leave the names. Copper and rail went into the buying book. A surface that named a person or place stayed where it was found, and so did any tally joined to it. Departure waited for proof.
+I’d taken the hinges off a blue door on our first day. Before we moved on I’d propped the door back in its frame so the name on it would still face the street. ADA VENN, in little brass letters on a plate. When the second donkey quit, Sella offered me money for that plate. My apprentice, Kit, heard me turn her down. Yesterday somebody had taken it and left my chisel under the doorstep.
 
-“Who checked the north cistern after Beshan?”
+“What did Sella give you for it?” I asked.
 
-The calls thinned. A buckle tongue dropped against iron.
+“Water for everybody on Mill Row.”
 
-The driver had watched the new leaf go on. He crouched by the lead wagon and said toward the axle bed, “You’d better tell her what you paid with.”
+“How much water?”
 
-“I paid for it,” Beshan said from underneath, too quickly.
+“However much they needed.”
 
-Kedra closed the ledger on one finger. The new brake leaf showed black beneath the axle, its oil not yet furred with road dust. Yesterday the old leaf had clicked under load. Beshan had told her the crack was walking. She had ordered it bound in wire until they cleared the shelf road.
+“Did you get that in writing?”
 
-The new leaf was not in the buying book.
+He looked at me.
 
-“Out,” she said.
+“Right,” I said. “We’ll discuss your prospects as a businessman later.”
 
-Beshan slid from under the wagon with the wrench still in his hand. His hair was full of grit from the axle bed. “The pin sits clean. I put two collars on because the old shoulder is worn, but the second collar can come off if it crowds the hub after heat. I checked the draw—”
+Kit’s little brother lived on Mill Row. When we came through Bellwether in spring, the boy had followed our caravan for half a mile because he wanted to hear the steam engine sneeze. By yesterday, Kit said, he’d stopped asking for anything to drink.
 
-“Where is the cistern strip?”
+We took his bucket with us.
 
-The wagon line stopped. He looked first at the ledger, then at the city.
+The pump house stood at the bottom of a cut through three layers of street. Somebody had uncovered the old city’s pump a generation ago, and Bellwether had grown up around it. For most of that time, two donkeys had walked its treadwheel. One had died in the heat. The other had kicked Sella in the ribs and gone to live with a woman who grew apples.
 
-Kedra held out her hand for the wrench. When he gave it to her, she passed it to the driver. “Where?”
+The wheel was turning when we got there.
 
-“Lurem has it.”
+Sella sat on the steps with an iron cashbox on her lap. Behind her, a grey-haired woman in house slippers walked steadily uphill inside the wheel. Water knocked through the pipe above her head.
 
-The cook set down his pot. Water crept around the lid and darkened the dust.
+A dead person will answer to a name lifted from its place. Whoever holds it can tell them what to do. I’d been taught those two facts on the same day I was taught to spit downhill. I’d only ever had occasion to test the third one.
 
-“For the brake leaf?” Kedra asked.
+“Take the metal,” I said to Kit.
 
-Beshan nodded. Then the words came in a rush. “It was intact when I delivered it. I cut outside the letter bed, I left two fingers of backing, I braced the lip before I lifted. The east mate’s still seated. He’d sell it back to me inside a day, same price. He said he’d start using it at first bell, he told me that too, but the shelf post pays our shares on the weigh-out, and I thought once we were over I could send a rider back with the price before dark, and he’d only have had it—” He stopped. “It was clean when I left it. The cut was clean.”
+“Leave the names,” he mumbled.
 
-“You meant to cross first.”
+“Louder,” said the woman in the wheel. “I’ve got a pump going next to my ear.”
 
-“If we missed the gate, we’d sit six days for the next one.”
+Kit went scarlet.
 
-“When did you cut it?”
+Sella put a hand on the cashbox. “I kept my bargain. They’re drawing water on Mill Row as we speak.”
 
-“Before the last descent.”
+“How long has she been in there?”
 
-Kedra saw that descent again: the lead animal kicking sideways at a sheet of loose tin, the wagon leaning into its trace, the new leaf taking the weight with a hard clean groan. The old one, bound as she had ordered, would have parted. Three wagons had been nose to tail behind it.
+“Since yesterday afternoon.”
 
-“I had six other offers ready,” Beshan said. “Coil wire, half the glass, my winter share, repair labor through—”
+“Could one of you ask her for a chair?” said Ada Venn.
 
-“He refused them.”
+Sella looked back at her. “You told me your legs didn’t hurt.”
 
-“Yes.”
+“They don’t. I’d still like to sit down. I’ve liked it all my life.”
 
-“And you did not wake me.”
+Sella shifted the cashbox off her lap and onto the step beside her. “If the pump stops, we get about an hour out of the cistern. I’ve got six hundred people and a donkey who won’t take my calls.”
 
-Beshan looked at the black leaf under the axle and said nothing.
+I crouched beside the wheel. Someone had painted a red stripe across the hub, and it came round slow enough to count the chips in it. There was a groove for a belt on the far end of the shaft. I’d been looking at it every time I came to fill our barrels, figuring what a pulley that size would fetch.
 
-Kedra turned to the crew. “Unload the scale. Wagons around.”
+“What if I give you an engine?” I said.
 
-The driver stared at her. “The shelf gate closes before noon.”
+Kit turned to look at me. Our engine had pulled four wagons out of the salt flats last winter. It had brought my mother home when she was too ill to ride a horse. I owned two good shirts and one steam engine, and if you’d asked the caravan which of those I’d run into a fire for, they’d have told you I’d come out naked.
 
-“We aren’t taking the shelf yet.”
+“Can it run the pump?” Sella asked.
 
-“The animals have already walked out their stiffness.”
+“I’ll show you.”
 
-The cook lifted the pot with both hands. “This was noon meal.”
+“Then I’ll give you the name when I see water.”
 
-Kedra pointed down the line. “Casks stay forward. Glass wagon takes the outside turn. Tie the clean metal again.”
+Ada’s slipper scuffed the wood. She picked up her foot and aimed it carefully at the next board.
 
-“It’s tied,” the rigger said.
+“Give me the name now,” I said.
 
-“Tie it again. We turn on the narrow side.”
+For a while the only answer was water hitting the elbow in the pipe. Then Sella took a key from the cord around her neck.
 
-She gave Beshan no tool. “Your cutting and buying marks are suspended. You touch no blade, ledger, or trade seal. You work only when I name the task.”
+The plate inside was warm. I lifted it by the edges. I could feel how easy it would be to say *keep walking*. We could have our engine and our copper and be out of Bellwether before anybody else needed to make a decision.
 
-Beshan wiped his hands down his shirt and left two black stripes. “For how long?”
+“Would you like to get out?” I asked Ada.
 
-“Turn the second wagon.”
+She caught the rim of the wheel and came down awkwardly on one heel. Kit brought her the chair from Sella’s desk. She sat with both feet planted and closed her eyes.
 
-She watched him go to the traces before she checked the turning room between the wagons.
+“Lovely,” she said.
 
-* * *
+The pump ran down. In the quiet we could hear somebody up at the cistern calling for more buckets. Sella took off her good shoes and got into the wheel. “Tell me when you need it stopped,” she said.
 
-They heard the dissolution engine before they reached the north court. Its drums worked out of step, one deep and one quick, with chain drag between. The city had built the machine to surrender its own civic metal under authority: tagged beams, public fittings, lintels, rails. Either original city strip fitted the reader and released the tags. A copied inscription did not fit the foundation teeth.
+It took the whole caravan to lower the engine into the cut. I told them what I’d promised before we put a rope on it. My sister asked how I proposed to get nine tons of copper home. I said I hadn’t got that far. She took her hat off, rubbed her forehead with it, and went to fetch the blocks.
 
-Lurem had found plenty still tagged.
+By noon we had the engine in the pump house, bolted to two lengths of rail we’d dug out of a street the week before. Kit called to Sella to stop. Once she was out and the wheel was still, he cut and laced the belt. I opened the steam valve, and for three beautiful turns the belt ran true. On the fourth, the shaft gave a bang and came forward half an inch. I shut the valve. The belt slapped down at our feet.
 
-An iron beam crept across the court on hooked chains. Behind it, two flattened lintel plates knocked against each other as they approached the rollers. Their letters had already folded inward. On the far side of the moving line, Sovet and two keepers knelt beside chalked squares, recording what passed before it lost position. Sovet held up a numbered board. Nobody at the engine looked long enough to read it.
+Sella looked up toward the cistern. The calls had stopped some time ago. People had started bringing their empty pots down the steps.
 
-Kedra stepped onto the loading block. “Feed off. Slack the west chain.”
+“The collar’s gone,” I said. It had cracked clean through. Each time the belt pulled, it would work the shaft farther out of its bearing. Another minute and the wheel would come down.
 
-One of Lurem’s hands reached for the clutch. Another looked toward the counting shed.
+“Could you bring my chair over?” Ada said.
 
-Lurem came out buttoning one cuff. “You ring my floor now?”
+Kit carried it to the pump. She sat down again and leaned forward to look.
 
-“Your west drum is pulling across the guide.”
+“My husband made that collar,” she said. “He made three, in fact. I asked him why anybody would want three of the same thing and he said, ‘So I only have to hear about it once.’ There’s a brick by the door with a thumbprint in it.”
 
-He looked once. “Feed off,” he called. “West chain to half.”
+Kit was at the door before she finished. He got the brick loose with my chisel. Behind it, wrapped in a rag which came away in his hands, were two dark iron rings.
 
-The clutch dropped. The quick drum stopped, but the iron beam continued to crawl on stored tension. A mortuary index tilted from a sled. Sovet caught its lower edge with a padded hook and shoved it back without crossing the painted moving line.
+Ada took one from him and ran her thumb around the inside.
 
-“All chains down,” Kedra said.
+“He was that pleased with himself when he hid those,” she said.
 
-Lurem shook his head. “Half. You drop everything under that beam and the reader twists, and then my strip stays in it for good.”
+She held the ring a little longer, then handed it to me.
 
-“The strip from the north cistern,” Sovet said. He did not look up from the chalk square he was redrawing. “Cerdovan, upper line complete, lower edge cut outside the witness holes. Removed yesterday.”
+We had the shaft back in place by the time the engine came up to pressure again. I opened the valve and watched the red stripe go round. Nobody spoke until the first knock in the elbow. Then a woman on the steps turned and yelled up to the street, and somebody we couldn’t see yelled back.
 
-Lurem spread his hands. “And sold to me yesterday, and I paid fair for it. If this is a caravan dispute, take it past my line.”
+Sella filled Kit’s bucket from the testing tap. He took it with both hands.
 
-Kedra could see the strip in the reader housing, brass behind a narrow glass guard. The letters CERDOVAN ran upright. Its irregular lower teeth sat in the machine as they had once sat in the cistern foundation. The reader did not speak them or remember them. It held their shape, and the old mechanism released what that shape had authority to release.
+“Mill Row?” I said.
 
-“Beshan,” Kedra said. “Can the load be set without bending it?”
+He nodded.
 
-He had remained behind her, hands open and empty. “Yes. If the north pawl is still taking. If it’s not, the west drum has put twist through the reader and we need to back-wind before we lift. If the guide shoe cracked, we need a cradle under the whole—”
+“Go on. I’ll see Ada home.”
 
-“Look.”
+“I can go with you after,” he said. “I know where the door is.”
 
-He crouched at the painted line. For a few breaths he said nothing.
+“I know you do.”
 
-Lurem tapped his cuff flat. “He looked yesterday. That was part of his payment.”
+He looked down into the water. Ada reached out and straightened the wire handle so it wouldn’t pinch his fingers.
 
-Beshan’s face went still.
+“Come by tomorrow,” she told him. “You owe me two screws.”
 
-“North pawl is taking,” he said at last. “The guide shoe is whole. Back the west drum one tooth. No more.”
+We went down together the next morning with a screwdriver and two brass screws Kit had traded his folding knife for. I carried the plate in my pocket. He carried a flask of water for the walk.
 
-“Call it,” Kedra told him. To Lurem she said, “Set the load. Nothing new goes in.”
+At the blue door, I handed Kit the plate. He lined it up with the old holes and set the screws. He turned them slowly. Brass will shear if you lean on it, and he’d leaned on every screw I’d ever given him. When he finished, he rubbed the chisel mark beneath the plate with his thumb.
 
-“And my crew stands there on your say?”
+“You can leave that,” Ada said. “Now I’ll know which one of us did it.”
 
-“Until we settle the strip.”
+He laughed, and then he put his head down for a moment against the door.
 
-Lurem watched the caravan bunching at the court entrance, the casks sweating dark rings onto their racks, the clean-metal wagon bright under its tarp. “It’s settled. There’s a receipt.”
+Ada opened it from the inside. I’d been through that house with a pry bar. I knew what was left of the floor and how much sky there was where the kitchen ceiling had been. From the doorstep I could see a man at a table in his shirt sleeves, peeling a pear in one long strip.
 
-Sovet laid the numbered board beside the folded plates and tapped it once with his chalk.
+“Did you use one of my collars?” he asked her.
 
-Kedra crossed to him. “How much passed?”
+“Yes, love.”
 
-He put up a hand to keep her behind the painted line, then pointed with the chalk. “I have thirteen entries. There may be fifteen objects. That lintel was two when it had a wall and one when his chain lifted it. I have not decided what it is now.”
+He set down the knife, delighted. She stepped back and shut the door.
 
-Behind them, Beshan told a hand, “Left, not right. One tooth. Stop. Stop there.”
+We spent the rest of that summer in Bellwether. Sella paid us to keep the pump in working order, and when there was enough in the till, my sister bought a pair of oxen. They could pull three wagons if one was empty, so we sold the fourth to the woman with the apple trees. The donkey watched us hitch it up from the far end of her field.
 
-The west drum settled. The reader housing gave a sharp tick.
+On our last morning I found Kit down in the pump house, scratching something into a bit of scrap brass. His brother sat on the steps eating a pear clear down to the seeds.
 
-“Now,” Lurem said. “I bought a key yesterday. Your boy sold it with his own mark on the sale. You want it back, you pay for my morning too.”
+Kit handed me the brass to see if he’d spelled it right. It read OIL HERE EVERY MORNING. Under that, in smaller letters, he’d put PLEASE.
 
-He had the receipt out, folded once, where she could read it. Calling him a thief would not move one chain backward.
-
-“Your cost,” she said.
-
-“The leaf, first. Good spring steel, and I let it go for a strip instead of coin. The fitting in my yard. Four hands standing since first bell, and I pay them standing. The engine’s fired. And two buyers down the road expecting civic alloy who won’t wait on me if the feed stays off.”
-
-“The fitting was Beshan’s.”
-
-“On my collars.”
-
-“They’re worn stock.”
-
-“They held.”
-
-Kedra did not answer. The west chain ticked once against its guide.
-
-Over by the wagons, the driver said, “They did.”
-
-Lurem named a figure. Kedra named one lower. He repeated the cost of the brake leaf and added the half-day already spent. She offered the copper sheets. He asked for the nested glass as well. She refused. He began again with the leaf, exactly as if she had failed to hear.
-
-Sovet moved past them carrying his padded hook. “Bargain somewhere that is not on my last unmapped edge.”
-
-Kedra stepped aside. “Clean-metal wagon. All of it as weighed this morning. And the shelf-road bond.”
-
-The complaint from the crew came in pieces.
-
-“That’s the whole season on that wagon—”
-
-“Give him the bond and we’re on the low road.”
-
-“Half my winter share’s in that copper,” the rigger said.
-
-The cook only looked at his water casks.
-
-Lurem looked toward the tarp. “Sheet, rail, bars. And the blocking under them?”
-
-“As weighed.”
-
-“And a bond for a gate you’re about to miss.”
-
-“It’s good at any opening this season, for whoever carries it.”
-
-Lurem took longer over that than he had over the copper.
-
-“For that I get the strip back whole,” Kedra said, “and the engine stays off. Your hands open your mixed lots with Sovet until he has back every piece he can get.”
-
-“My hands are paid to sunset.”
-
-“Until Sovet releases the lots.”
-
-“Sunset.”
-
-“Then the bars come off the wagon.”
-
-Lurem glanced at the stopped engine. A delivery chain swayed against its hook. “The lots that are open now, then. Anything after sunset, my hands bill as keeper labor.”
-
-“And the brake stays on my wagon.”
-
-“Keep it. I wouldn’t get half back on it now.” He pointed to the ledger under Kedra’s arm. “Write it. Two witnesses who are not your apprentice.”
-
-Kedra wrote it on the block. The driver came forward first and made his mark. She held the pen out to Sovet next. He did not take it.
-
-“I witness return after I see return,” he said.
-
-She looked at the cook. He showed her his palms, still wet from the pot.
-
-“Dry one,” Kedra said.
-
-He dried one on his sleeve and took the pen, and the last mark went down while the animals shifted and the shelf-road margin ran out.
-
-* * *
-
-The reader jammed on the third lift.
-
-The glass guard was off, the load cradled, and Beshan had worked the first two retaining pins free under Kedra’s eye. When the rigger took up the chain hoist, the folded lintel still caught in the west line rolled half a handspan. Torque crossed the housing. The brass strip leaned until its cut edge touched iron.
-
-“Down,” Lurem said.
-
-“No.” Beshan’s voice cracked. He put both hands behind his back as though holding them there. “Down will fold the lower tooth.”
-
-Kedra saw it: one bright contact point, already shaving a curl from the strip’s backing.
-
-“Hold the hoist. Block the west line.”
-
-“With what?” the rigger said. “You sold him the blocks.”
-
-“They’re not his till the strip is out. Use the short oak.”
-
-The crew moved. The cook held an animal that objected to the hoist chain’s racket. The driver and one of Lurem’s hands shouldered the short block under the chain guide. Sovet came to the reader with folded pads but stopped beyond reach.
-
-“Pad the face,” Kedra said.
-
-“Not until the witness holes are visible.”
-
-“Sovet.”
-
-“If you rush me, you can have the strip without my return mark.”
-
-Kedra forced her hands still. “Beshan. Sequence.”
-
-He lowered his face beside the housing, looking along the strip rather than at her.
-
-“Take the hoist two links higher. The load will move before the reader does. When it moves, hold the upper pawl. Not the lower.”
-
-“The upper pawl is under tension,” Lurem said.
-
-“Yes.”
-
-“It will bite whoever holds it.”
-
-Beshan pointed. “Use the collar wrench through the eye. No hand there.”
-
-Kedra took the wrench from the driver and set its handle through the pawl eye. “You call the release. That’s all.”
-
-“Two links,” Beshan said.
-
-The rigger lifted. Kedra leaned her weight into the wrench as the pawl tried to climb. The iron shuddered through her shoulders. Beshan slipped Sovet’s first pad behind the exposed backing, waited for the housing to ease, then placed the second without touching the letters.
-
-“West line back to the chalk nick,” he said.
-
-“That takes the block out,” the driver said.
-
-“It takes the pressure off it first.”
-
-“Say when.”
-
-“Now. Half. Stop.”
-
-The strip straightened between the pads. Sovet bent close enough to see the two round witness holes.
-
-“Face recorded,” he said. “Lift.”
-
-Beshan drew the lower pin. The reader let go with a flat iron knock, and its counterweight dropped a finger’s width. Sovet received the strip on both padded palms.
-
-Kedra released the wrench. Her forearms shook. Beshan noticed and reached for the tool, then stopped himself.
-
-“Take the housing apart,” she said to Lurem’s crew. “No one seats another key.”
-
-Lurem checked the written bargain before he gave the order.
-
-They worked through the afternoon. His hands opened the mixed lots. Kedra’s crew separated structural rail from inscribed plates and held each piece where Sovet could compare it to his squares. A mortuary index that still held its joined identifying tallies went back under padding. Copper from beside it could be claimed only after the plate lay exposed and supported; Kedra made the rigger wait while Sovet set wedges beneath a cracked corner.
-
-“It’s free,” the rigger said.
-
-“It is hanging,” Sovet said.
-
-The rigger let the chain go slack and waited, telling nobody in particular that he had carried heavier plates than that one-handed.
-
-Late in the afternoon the cook served the noon meal, soaked and cold. Lurem ate standing beside the clean-metal wagon that would soon be his. Beshan did not ask for a bowl until the cook shoved one against his chest.
-
-“Use the spoon,” the cook said. “I’m not inventorying fingers too.”
-
-The folded lintels could not be put back where they had belonged. One had been crushed through three letters. Two public plates had lost their wall positions when the chain dragged them into a single pile. Sovet marked those pieces into a context-loss lot, each on its own line.
-
-Near dusk they carried the city strip to the north cistern. The empty anchor bed was a long pale wound above the dry basin. Beshan’s cut had been neat. That made the absence worse to Kedra’s eye: supported lip, clean backing, no accidental fracture to blame.
-
-Sovet would not let them seat it yet. He took Kedra and the driver across the court to the east exchange, where the mate remained in its foundation. Both strips bore CERDOVAN, but the letters alone proved nothing. He cleaned the reverse edges, pressed wax into the irregular teeth, and compared the impressions against the cistern bed. Then he checked the old witness holes and the dark seams where each strip had rested against its own stone.
-
-“Same inscription, matching foundation teeth,” he said. “Two public anchors. Record that before you seat it.”
-
-The driver balanced the ledger on his forearm. “Recorded.”
-
-“Read the locations back.”
-
-He did. Sovet corrected “north court” to “north cistern, inner public face” and made him repeat it.
-
-At the empty bed, Beshan sorted shims by thickness. His hands no longer hurried.
-
-“Left end first,” he said. “The third tooth is proud. If we square the right edge before it drops, the witness holes won’t meet.”
-
-Kedra nodded permission for each tool. He used wood, cloth, and the blunt setting bar. No cutter. When the third tooth settled, the strip moved a fraction sideways and the old witness holes appeared behind it, round within round.
-
-“Hold,” Sovet said.
-
-Everyone held. He checked the mate at the exchange once more. Only then did he set his mark through the first hole and hand the second marker to Kedra.
-
-When the last fastener seated, something struck once beneath the cistern floor: the reservation rail taking the paired anchors again. Back in the court, Lurem called out that the surviving civic tags had locked against the idle engine. The mechanism reserved only what was still joined to Cerdovan; the crushed plates and the lost positions stayed in Sovet’s context-loss lot.
-
-Sovet wrote until the light failed.
-
-* * *
-
-Kedra made the disposition by lantern beside the provision wagon. The crew needed to hear it; Beshan did not need an audience larger than the people who would carry its cost.
-
-“Your buying and cutting privileges are removed,” she told him. “Your next share goes to keeper labor, including hours after sunset today. You stay here until Sovet finishes the present inventory.”
-
-Beshan looked toward the court. Lurem’s last mixed bin still stood open under canvas. “That whole bin?”
-
-“Every lot opened by that strip. You will be provisioned for twelve days. Bedding, water, meal, lamp oil. No trade seal. No cutting kit.”
-
-“If it takes longer?”
-
-“Sovet sends the count. We send more food.”
-
-He nodded once. “And after?”
-
-Dismiss him now, and Sovet lost the skilled hand the inventory required. Carry him onward, and the crew absorbed keeper labor he owed.
-
-“Sovet signs the inventory, and I read it,” she said. “Whether you’re still my apprentice depends on what’s in it, and on whether you finish.”
-
-He nodded again. Then, lower: “On the descent. The old leaf, with the wire, it wouldn’t have—”
-
-“I know. I was there. Next time you wake me.” She tipped her head at the provision wagon. “Get your bedding.”
-
-The cook handed him a sack. “Twelve days means twelve. Don’t start being hungry on ten.”
-
-“There are thirteen meal packets.”
-
-“One is mine.”
-
-“It’s in my sack.”
-
-“Then guard it carefully.”
-
-Before dawn, they transferred the clean metal to Lurem and watched him mark receipt. The shelf-road bond went into the same case. Kedra checked the lead brake herself: new leaf, two worn collars, pin clean in its shoulder.
-
-“Low road adds three days,” the driver said.
-
-“Four if the south bend is wet,” said the rigger.
-
-The cook climbed to his seat. “It had better not be. I’ve water for three.”
-
-“Left cask first,” Kedra called. “Glass wagon inside on the bends. Put a lead line on the rear animal.”
-
-The wagon that had carried clean metal rode high enough to rattle every loose board. At the first low turn, the lead wagon leaned, the brake leaf took its weight, and the collars held.
-
-Behind them, from the north court, Beshan called an inventory number. Sovet made him call it again with the location.
+I gave him my chisel to trim the corners. Then I held the plate steady while he screwed it to the engine.

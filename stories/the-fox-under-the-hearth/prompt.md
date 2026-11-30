@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You're a Dragon who stayed with a family for hundreds of generations, now the currently youngest of them is asking you what their ancestors did back in the day

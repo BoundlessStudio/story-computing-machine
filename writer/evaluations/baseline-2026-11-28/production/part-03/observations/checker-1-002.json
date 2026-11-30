@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The narrator says that “the last time I’d been inside” the seed bank, a woman “had brought me a coffee.” But the narrator had been back inside in June to remove the handwheel, “telling the empty room I’d bring it back.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"On the ice, the narrator tries to stop, slips, and says the mitten “flew out of my mouth.” Later the narrator says, “I threw the mitten for him,” and Molly answers, “I saw.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2244a-d7ed-75a2-992a-f822aec0f68e",
+  "duration_ms": 13218,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "457a2ad593394816ec117a7fcd058fbc0f875e80cefe4022d2f08c74a49455d6",
+  "started_utc": "2026-11-28T22:33:33+00:00",
+  "finished_utc": "2026-11-28T22:33:47+00:00"
+}

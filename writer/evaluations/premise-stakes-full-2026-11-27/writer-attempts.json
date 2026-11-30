@@ -1,0 +1,141 @@
+{
+  "current": {
+    "generation/attempts/s4-011964-draft-3-001.json": {
+      "request_sha256": "eae3426e69a06ebeaf165b01a4dafda89f2fddf5cf8d22047b73dfc65e7bd601",
+      "started_utc": "2026-11-27T21:11:36+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-013211-draft-4-001.json": {
+      "request_sha256": "8210e242d5aa6432e149dcd43bc6f4ab32c26855bb1df5e3101f110a51be5593",
+      "started_utc": "2026-11-27T21:11:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-014725-draft-3-001.json": {
+      "request_sha256": "202d5baf36f01539a754d05647a90e1f3cd6119c065662c655c917373dc25df6",
+      "started_utc": "2026-11-27T21:10:49+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-022449-draft-4-001.json": {
+      "request_sha256": "728d3245d4ca067ede2f19af7e6afbb2ee56f9533b3888d2a9d77861103fcdc9",
+      "started_utc": "2026-11-27T21:11:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-023023-draft-2-001.json": {
+      "request_sha256": "7c03458460483f52bb708d77020be78963085eae264c4fe00116e174d45d847d",
+      "started_utc": "2026-11-27T21:27:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-030257-draft-4-001.json": {
+      "request_sha256": "616ed5407a3480239a0c9875c33692d3efb83d5da328db19cc364c0cc067d3fb",
+      "started_utc": "2026-11-27T21:11:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-035247-draft-4-001.json": {
+      "request_sha256": "94c4ddf4a6419ce1dfd4122d23deda0d23c770b28e5a0946f4ca2f347d09f87c",
+      "started_utc": "2026-11-27T21:11:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-048088-draft-4-001.json": {
+      "request_sha256": "470cf2c54ef60e202b440f4accc16412468b99902d6768e7d7d9207d9a140ed3",
+      "started_utc": "2026-11-27T21:11:25+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    }
+  },
+  "premise-stakes": {
+    "generation/attempts/s4-002850-draft-4-001.json": {
+      "request_sha256": "2615b76de851100f98d68d1177462d3c2a36af2883b6b325c0a98f635b850a6f",
+      "started_utc": "2026-11-27T21:11:47+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-005357-draft-4-001.json": {
+      "request_sha256": "14994f55a9520ec82ff738f4568f807cc388403e4bfc67664864a8dff1c74046",
+      "started_utc": "2026-11-27T21:42:56+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-008611-draft-4-001.json": {
+      "request_sha256": "f992104d7a905656de1840718052d2378c3037fb9d1381fe34325e78ab6a5f9c",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-011301-draft-4-001.json": {
+      "request_sha256": "2059524f0b1b1262a2b8a1cb799ca112d529bae91e41d99e810edf928f5cf7a1",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-011964-draft-3-001.json": {
+      "request_sha256": "95a3e391aeae045c67a82d560c4bbec6111f880ed87b00b3cf651d2c9000d61b",
+      "started_utc": "2026-11-27T21:11:37+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-012893-draft-4-001.json": {
+      "request_sha256": "4c46d113d7d7b1263c3ccea25566d7c39c13d1a939334858337d26ee1c547404",
+      "started_utc": "2026-11-27T21:43:08+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-014386-draft-4-001.json": {
+      "request_sha256": "0918e99986e3059ff51765b59adf7f5a103b434a4d69ba33e60bd64fad1c3cac",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-023023-draft-1-001.json": {
+      "request_sha256": "fc9ab46dc50969e5d32003a29f775c8773e7fa9bf475063f92416ef22b6b495e",
+      "started_utc": "2026-11-27T21:27:23+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-024517-draft-4-001.json": {
+      "request_sha256": "840bcfc11cc5d905ed1c48b85f94b856c612e8ac67b19a1701c10cb5eb3c587e",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-024536-draft-4-001.json": {
+      "request_sha256": "52f48f17b5ba6161249cc080e394fc9b360aaf8a1250260be41a94002a3c96a6",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-029568-draft-4-001.json": {
+      "request_sha256": "37c4bc36d93e4c57f89e591c703f9c729ebd539bd42b8edb0358466d322d9b7c",
+      "started_utc": "2026-11-27T21:44:07+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-031139-draft-4-001.json": {
+      "request_sha256": "84e495aae0074d722053ca08208e55cceac7d47c826bcc7b349c4dcd11a581f4",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-037899-draft-4-001.json": {
+      "request_sha256": "4a00a1cb5784275fccf518d984e76d7533a21fe6cf60d795eb921d5a86d3cc89",
+      "started_utc": "2026-11-27T21:10:48+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "generation/attempts/s4-050610-draft-4-001.json": {
+      "request_sha256": "5071888554d3685e09bae8191d75cfa0aef7e9ba3657f620fafb2f9db0ee033d",
+      "started_utc": "2026-11-27T21:42:57+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "revisions/causal-repair/attempts/s4-006649-001.json": {
+      "request_sha256": "5cc9a13d606a65906f3f13ee537c5aa7e28cb751269178d8e9f2a754f885b321",
+      "started_utc": "2026-11-27T21:52:09+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "revisions/causal-repair/attempts/s4-018935-001.json": {
+      "request_sha256": "186ec20d47e112c1423bfa1a8b9a7d666a4aee580e7d209230e6dd977f51493d",
+      "started_utc": "2026-11-27T21:52:21+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "revisions/causal-repair/attempts/s4-027440-001.json": {
+      "request_sha256": "c299314c0538ccbe7ea2b33992d78bc245e79c340695d366a59a97609d9a154d",
+      "started_utc": "2026-11-27T21:52:21+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "revisions/causal-repair/attempts/s4-031858-001.json": {
+      "request_sha256": "12b54f6e68b857978fd6ffe680806af195d7c9b4bcfc09c7a39ca06d73083921",
+      "started_utc": "2026-11-27T21:52:10+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    },
+    "revisions/causal-repair/attempts/s4-034469-001.json": {
+      "request_sha256": "c6dab9a43327f47fbf3d66584b9c7b38806cffa08a3670d0b9c53bc181e8b9f3",
+      "started_utc": "2026-11-27T21:52:09+00:00",
+      "error": "Voided a Codex reading that invoked a tool"
+    }
+  }
+}

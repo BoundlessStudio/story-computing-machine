@@ -1,347 +1,145 @@
----
-title: "No Comment"
-created: 2026-10-03
-canon: false
----
+Our most popular video was six seconds long. It showed Blindside trying to lift a refrigerator while a man filmed her.
 
-# No Comment
+“Turn your phone off,” she said.
 
-"No comment," said Honest Pearl.
+“Do it first,” he said.
 
-Above her head, in luminous blue letters, appeared:
+She looked directly into the lens with the patience of a girl who had already explained this twice. Then the refrigerator door swung open and hit her in the shin.
 
-**MARNIE HAS FORBIDDEN ME TO ANSWER THAT.**
+We sold forty thousand stickers of her face from that video. I’d spent three months trying to get people to remember what she’d actually said.
 
-"Better," I said. "At least you've stopped naming my solicitor."
+On the day the east span of the bridge went down, I was at City Hall getting Oath to record a reminder about changing the batteries in your smoke alarm. She was on take nine because she kept saying she’d come over and do it for you, and I kept having to explain how many smoke alarms there were in the city.
 
-Pearl consulted the notes she'd made on the back of her wrist. She had written them very small, so they wouldn't show in photographs. "Would 'We have nothing to add' be preferable?"
+We heard the bridge go from six blocks away.
 
-"Do you have anything to add?"
+By the time I reached the river, a city bus hung over the missing span with its front wheels in the air. It had stopped at an angle steep enough that I could see the flattened gum on the underside of the front bumper.
 
-"Several things."
+Oath stood beside the rear wheel with her hand on the bus. She’d beaten me there by a minute.
 
-"Then probably not."
+“I promised the driver the bus would stay right here,” she said.
 
-We were rehearsing beside the cake fridge at Bell's Bakery. In twenty minutes, the bakery would reopen, and the Bright Side would make their first paid promotional appearance under my management. There would be one newspaper photograph, a brief video interview, and the cutting of a ribbon. Mr. Bell had paid us six hundred pounds. Three hundred would go toward repairing our office window; the rest would pay me for the previous month.
+“How much longer can you keep it?”
 
-The window had been Fanfare's fault, technically. She'd caught a chair falling from an upstairs balcony. The resulting brass flourish had startled a man carrying a ladder, who put it through our office window.
+She looked down at her hand. Two of her fingernails had gone white. While I watched, a third went white at the root.
 
-Now she was practising a song in the reflection of the fridge door.
+“Could you ask me something else?”
 
-"There isn't a solo," I told her.
+The fire captain had a tow truck coming from the west side. A firefighter had already tried to open the rear emergency door. Oath’s promise held the whole bus so still that the latch wouldn’t turn.
 
-"I know. I'm warming up in case there's an opportunity."
+The driver had managed to crank her little window open before Oath made the promise. She leaned out of it and yelled, “There’s fourteen of us.”
 
-Petal Riot had already found an opportunity. She stood at the counter with a cinnamon twist in each hand.
+I gave her a thumbs-up because I couldn’t think of anything useful to yell back. She gave me one too, with the air of someone agreeing that this was a stupid thing we were doing together.
 
-"Those are for the guests."
+Blindside came under the police tape carrying one boot. She’d been at the dentist when the bridge fell.
 
-"I'm going outside. Then I'm coming back in."
+“I can lift it,” she said. “Can you get everybody to stop looking?”
 
-"You'll still be working."
+I looked at the riverbank. It was a beautiful Saturday. People had come down to see what the noise was, and when they saw the bus they’d done what I’d spent the last two years asking them to do whenever a Magical Girl showed up. They’d taken out their phones. Across the river, a television crew was setting up on the boat ramp.
 
-She put one twist down. The other disappeared in two bites.
+“Passengers too?” I said.
 
-The girls had saved Bell's three weeks earlier, when a delivery van had rolled through its front window. Petal had stopped it against a bank of dahlias, Fanfare had lifted the driver out, and Pearl had carried Mr. Bell to the pavement. The man from the Gazette arrived just in time to photograph the baker being held horizontally by a young woman in white boots, beneath the words **HE IS VERY HEAVY**.
+“If they can see any part of the bus, that counts as watching me.”
 
-It was a perfectly good rescue and a perfectly bad photograph. Mr. Bell had looked as though he was being abducted.
+“How are you going to see where you’re going?”
 
-Today's photograph would be different. I had sketches. I had a shot list. I had brought a comb.
+“I can see the road. Get me somebody to tell me when to stop.”
 
-"You should be in it," Pearl said.
+Oath’s little finger went white. She tucked it into her palm with her other hand.
 
-"No."
+I sent the fire captain’s people along the police line and called the TV station. Then I called the number on the back of a traffic camera maintenance truck. I got a man named Dennis who wanted an intersection. I said the name of the bridge.
 
-"There's room beside me."
+“Nearest intersection,” said Dennis.
 
-"I'm your public relations manager. My face is for recognising at meetings. Yours are for recognising on posters."
+“Dennis, can you look out your window?”
 
-Fanfare turned from the fridge. "But you got us this."
+There was a pause. Then he said, “Oh, Jesus. Both cameras?”
 
-"And if I do my job well, I can buy groceries in yesterday's cardigan without anyone asking me to strike a pose."
+“Both, please.”
 
-Petal swallowed. "You could have a good pose."
+The fire captain handed me his loudhailer. I set my phone to record a voice memo and slipped it into my shirt pocket. I explained that we had somebody who could carry the bus back to the road, and that she needed every camera pointed away and every person to turn around. Most people did it straight away. A man near the tape kept his phone up. The officer beside him said something to him, and he shook his head.
 
-"You haven't seen the cardigan."
+I went down to him. He was about twenty. He had one knee on the pavement and his elbow braced on the other to keep the shot steady.
 
-Mr. Bell emerged from the kitchen carrying a cake the size of a baking tray. He had piped his business name across the top and the girls' emblems down the front. The centrepiece was a sugar model of his new shop window. He seemed to have taken a great deal of satisfaction in making it intact.
+“My sister’s on there,” he said. “She’s in the back. She can see me.”
 
-I put down my clipboard to help him. Fanfare lifted the whole thing from his hands.
+I followed the line of his phone. There was a girl in a green jacket in the back window, holding on to a seat rail.
 
-"Where?"
+“Can she hear you?” I asked.
 
-"That table, please. Gently."
+He shook his head.
 
-She set it down without disturbing a crumb. Then the trumpets began.
+I handed him the loudhailer.
 
-Mr. Bell shut his eyes.
+He held it for a second. Then he lowered his phone and said, “Nina, it’s me. They want us to turn around for a minute. I’m staying right here.”
 
-Fanfare's music accompanied relief after physical effort. The more relieved she was, the louder and longer it played. Once she'd held up a collapsing cinema balcony, and the orchestra had continued through the evacuation, the paramedics' arrival, and most of a subsequent interview about whether the building had been inspected.
+The girl in the green jacket lifted one hand from the rail.
 
-Our radio campaign hadn't lasted long.
+“Put that back,” he said, and she did.
 
-"It'll be over in eight bars," I told Mr. Bell.
+Up at the bridge, the driver had heard the whole thing. She pulled her head inside and started walking her passengers through it in the same voice she probably used when the fare machine ate somebody’s money. Feet flat if you can reach the floor. Hold on to something bolted down. Close your eyes now, love. Yes, you too.
 
-It was twelve. Fanfare hummed the last four, trying out a harmony.
+Blindside had wedged herself beneath the back of the bus. The fire captain stood up the road from her with his back to the river. He’d measured twenty paces to pavement he trusted.
 
-While we waited, Petal slid the remaining cinnamon twist toward the edge of the counter.
+“Only twenty paces,” he called to her.
 
-"I can see that," I said.
+I went to Oath. She had both palms flat against the bus now, her elbows trembling.
 
-"I haven't eaten it."
+“The driver has to let you out of the promise?”
 
-"Yet," said Pearl.
+Oath nodded.
 
-**YET**, agreed the lettering above her.
+I yelled up to the window. “When Blindside tells you she’s ready, close your eyes and tell Oath she can let the bus go.” I put a hand on Oath’s shoulder. “You close yours too.”
 
-The photographer arrived with a reporter, two bags of equipment, and a pollen allergy. I had asked about allergies. I had asked his editor, who had answered, "Only to missing deadlines."
+The driver stuck her head out one last time. “Which one’s Oath?”
 
-We moved Petal's pose away from the pastry display. She could stop the force of an impact by turning it into flowers. It was a wonderful power. I had once spent an entire afternoon persuading a picture editor that the photograph of a man waist-deep in peonies showed a thwarted bank robbery rather than a proposal.
+“Me,” said Oath. Her voice came out very small.
 
-"No flowers today," I reminded her.
+“What’s your name, sweetheart?”
 
-"I don't make them for decoration."
+Oath swallowed. “Lucy.”
 
-"I know. No impacts, either."
+“All right, Lucy. I’ve got you.”
 
-The photographer unfolded a reflector. Mr. Bell turned to greet the reporter, and caught the edge of a stacked tray with his apron. Petal reached past him just as it fell. Six tulips opened beneath the tray. It landed softly on their heads.
+I turned around. Across the river, the TV crew had swung its camera all the way around to face an overflowing trash can. The reporter stood beside it with her microphone down by her knee.
 
-The second tray fell behind the first. Petal couldn't see it until too late. It hit the floor with a crash.
+“Ready,” Blindside called.
 
-"Sorry," she said, bending to gather both trays. "The big one was in the way."
+“Lucy,” the driver said, “you can let my bus go.”
 
-The photographer sneezed into his elbow.
+I heard a sharp crack, then the scrape of Blindside’s boot. Her other foot was in a sock. I knew that because I was holding the spare boot without any memory of her giving it to me.
 
-"Could we do that again?" he asked. "The flowers coming out?"
+“Talk to me,” Blindside said.
 
-"No," I said.
+“Straight back,” said the captain. “You’ve got room.”
 
-"That was lovely."
+Somewhere in the bus a child started to cry. The driver began calling out stops. Riverside Library. Market Street. The names came at exactly the same intervals as they did when the bus was going ten miles an hour through downtown. A couple of people joined in when she got to the hospital, which had a long name and an outpatient entrance.
 
-"Thank you," said Petal, pleased. "Usually people just ask whether I can do lawns."
+I’d lost count of the steps by the time I heard Blindside again.
 
-"We could have her stopping something bigger. A sack of flour."
+“Tell me I’m close.”
 
-"We are going to have three girls standing in front of a cake."
+“Three more,” said the captain. He waited for the third scuff. “There. Set her down.”
 
-He glanced at my shot list. "Right."
+The bus’s suspension creaked as its wheels took the weight. A second later there was the ordinary pneumatic sigh of a city bus opening its doors.
 
-I took the tulips out to the bin. On the way back, I noticed that the sun had reached the little square outside the bakery. Indoors, the cake's sugar window was throwing a shadow across Petal's face, and Pearl's captions were reflecting in the fridge door, which made her look twice as indiscreet.
+Down at the tape, the young man dropped his phone. He left it on the pavement and ran for the bus.
 
-"We could do the photograph outside," I said.
+By the time I got up there, Lucy was sitting on the curb. The driver had come down to sit with her. She was holding Lucy’s hands in hers, rubbing one thumb slowly over the nails as the color came back.
 
-Mr. Bell considered his cake.
+Blindside reached for her boot. She had worn through the sole of her sock.
 
-"Sugarwings," he said.
+“Did anybody get that?” she asked.
 
-I looked beneath the awning. No white tufts. No beating wings. Nothing in the branches of the little ornamental tree.
+“Just the sound,” I said.
 
-Sugarwings were the reason Bell's had a mesh screen door. They were fluffy, cat-sized pastry thieves with wings too small for their bodies and the determination to compensate. They couldn't bite a person; their mouths were more like drinking straws. But they could empty an éclair while you were paying for it.
+She considered this. “Can you hear me ask if I’m close?”
 
-"Ninety seconds," I said. "Petal can keep watch. Then we bring it straight back in."
+“Probably.”
 
-Mr. Bell shook out the cloth he used to shoo them away. "All right. Ninety seconds."
+“Good. I’d like the captain to hear what ‘only twenty paces’ sounds like in one sock.”
 
-Fanfare carried the cake outside to one of the pavement tables. I let the music finish before bringing out the reporter.
+At the press conference that evening, somebody asked if we had footage of the rescue. I gave the sound technician my phone. We played the recording through the speakers.
 
-The guests were beginning to arrive. Petal directed them toward the counter, where Mr. Bell was setting out little plates. Pearl read through her wrist again. Her boots were white, her plait was immaculate, and she looked as anxious as someone waiting to sit an exam she had revised for very thoroughly.
+You could hear the boy telling his sister he’d stay. You could hear the driver calling the stops, and Blindside’s stocking foot scuffing the road between them. At the end came the hiss of the doors, followed by a little voice saying, “Thank you,” the way you do when you get off the bus.
 
-"Don't try to sound official," I told her. "Give her one thing you actually want to say about the bakery."
-
-"I like the cinnamon twists."
-
-"Excellent. Say that."
-
-"Won't it make me sound greedy?"
-
-"It will make you sound like someone outside a bakery."
-
-The reporter switched on her camera and asked how it felt to see Bell's reopening.
-
-"I like the cinnamon twists," said Pearl.
-
-**I LIKE THE CINNAMON TWISTS.**
-
-The reporter smiled. I made a small tick on my clipboard.
-
-"And it's been wonderful working with Mr. Bell," Pearl added.
-
-**HE PAID US BEFORE WE ARRIVED.**
-
-I put my finger over the tick.
-
-"She's new to commercial appearances," I said.
-
-"Is there someone else I could ask about the rescue?"
-
-"Absolutely."
-
-I brought Fanfare over. I had told her to walk from the door. She had walked from the door. We were making progress.
-
-"When you saw the van coming through the window," the reporter asked, "what went through your mind?"
-
-"Petal's in front of me, and Pearl's got the baker, so I can go for the driver. The door was stuck. I bent it back."
-
-"Were you frightened?"
-
-"Of course. He kept trying to get his seat belt off, and I couldn't make him sit still. I thought he might fall when I lifted him."
-
-It was a good answer. Simple, vivid, generous to her teammates. Then she glanced down at the clasp of her red cape. It had gone crooked. She tried to straighten it, pulled too hard, and tore the clasp free.
-
-The cape slipped off her shoulders. She caught it before it touched the ground.
-
-A snare drum rattled. Trumpets celebrated. The reporter's microphone filled with a choir announcing no words at all, just immense satisfaction.
-
-"I didn't want it dirty," Fanfare said under the music.
-
-"I know. We'll do that answer again."
-
-She looked at the clasp in her hand. "Have you got a pin?"
-
-I had three.
-
-The photographer was trying to arrange the girls beside the cake. Petal had her back to the tree so she could watch the square. Pearl was rubbing a line of ink from her wrist. Fanfare waited patiently while I pinned her cape, and then leaned over to look at my shot list.
-
-"You could stand here," she said, pointing. "That bit's blank."
-
-"It's blank because it's meant to be blank. Negative space."
-
-"You'd fit in it."
-
-I smoothed her cape and stepped away.
-
-The first photograph contained the cake, the girls, and a luminous **DO I LOOK ALL RIGHT?**.
-
-"Yes," I told Pearl. "You look lovely. Don't ask during the next one."
-
-The second contained all three girls looking at Pearl, who had asked whether she should smile with her teeth.
-
-For the third, I stood behind the photographer and held up the comb. It gave them something to look at. They all smiled. No captions. No flowers. Fanfare's cape lay correctly over her shoulders. The cake's lettering faced the lens.
-
-The shutter clicked.
-
-"There," the photographer said.
-
-I lowered the comb. We had been outside much longer than ninety seconds, but we had a picture.
-
-Then a small white body dropped from the awning onto the cake.
-
-Nobody screamed. Mr. Bell came out with his cloth, calling, "Shoo!" The sugarwing plunged its straw into the icing and shuddered with happiness.
-
-Petal waved both hands at it. It flapped backward and went straight through the centrepiece.
-
-The new sugar window collapsed.
-
-"We have the photograph," I said quickly. "We can cut around that."
-
-The sugarwing landed on the photographer's shoulder. He flung a hand at it. It bounced off his cheek, leaving a smear of icing across his lens, and he stumbled into the cake table. Petal stopped the table from tipping in a burst of carnations.
-
-He sneezed into the flowers. The guests at the counter backed into one another. Nobody was hurt, but they were crowding the screen door. If I carried the cake through it, the sugarwing would follow me straight into the shop.
-
-I had brought it outside. I tucked the clipboard and comb under my arm and picked up the board beneath what remained. There was nobody at the far end of the square.
-
-"Pearl, clear the doorway. Fanfare, get Mr. Bell's cloth. Petal, stay where you can see me."
-
-I carried the cake toward the empty end of the square. The sugarwing followed, leaving the photographer to wipe his cheek with his own sleeve. Mr. Bell tried to intercept it with his cloth, but it climbed beyond his reach.
-
-"Wait," I called. "Let it come down."
-
-The girls moved with me. Petal stood to my left with an unobstructed view. Pearl eased the nearest guests away from the doorway and back toward the counter, then joined us. Fanfare took the cloth from Mr. Bell and held it spread between her hands.
-
-The sugarwing circled. I crouched to put the cake down. Petal raised her palms.
-
-"No flowers unless it knocks into someone."
-
-She nodded.
-
-The creature folded its little wings and dropped. Fanfare swept the cloth over it. Its wings battered the fabric; she gathered the corners and held the squirming bundle away from the cake.
-
-"Got you," she said, with heartfelt relief.
-
-The full orchestra entered.
-
-I had been crouching beside a broken sugar window. When the cymbals crashed immediately above me, I lurched upright. The comb slipped from under my arm; my heel found it, and I went backward.
-
-Fanfare had a live sugarwing in both hands. Pearl was on the other side of the cake. Petal could see me clearly.
-
-She stopped my fall.
-
-It was gentle. I didn't so much as bruise an elbow. But a grown woman's worth of falling force produces a prodigious quantity of roses. They burst beneath me, swept my shoes upward, and left me suspended for a moment with my backside in a floral cradle, the soles of my sensible shoes facing the newspaper.
-
-Pearl reached me before I could settle into the flowers. She scooped me up, one arm under my knees, the other behind my shoulders.
-
-"You're all right," she said.
-
-**I HAVE YOU.**
-
-The photographer, who had finished cleaning his lens, took seven pictures.
-
-"Put me down," I said.
-
-She did. Petal took the clipboard from my locked fingers. Fanfare stood beside us holding the sugarwing, which had begun to drink icing through the cloth.
-
-"That's your cue," she told me, over the choir. "You could wave."
-
-I did not wave.
-
-We went back inside. Mr. Bell washed the icing from the sugarwing and released it behind the bakery. This time, we kept the cake behind the screen door. Petal swept up the flowers. The reporter bought a cinnamon twist and asked whether we could finish the interview another day.
-
-"Certainly," I said.
-
-We cut the ribbon. This produced two bars of music and no casualties.
-
-The photographer brought his camera over while I was checking that Mr. Bell didn't intend to ask for his money back.
-
-The group picture was good. He had given it enough depth to include the intact sugar window, the bakery sign, and all three girls. Even I couldn't find something to adjust.
-
-He swiped to the next frame.
-
-There I was in Pearl's arms. My hair stood up. My blazer had ridden halfway to my ribs. I still clutched the clipboard. Petal was reaching to retrieve it, her face serious, and Fanfare was grinning above a bag that contained the world's smallest vanquished opponent. Roses filled the bottom of the picture. Over us, clearly legible, hung **I HAVE YOU**.
-
-"This is the one," he said.
-
-"The other one is the one."
-
-"The other one's an advertisement. This one's a story."
-
-"We're here to make an advertisement."
-
-Mr. Bell put on his spectacles. "There's enough room for the shop name at the bottom."
-
-I looked at him.
-
-He looked at his ruined centrepiece. "People might stop saying I was abducted."
-
-The photographer held the camera toward me again. "Your call. I won't run your face without permission."
-
-The girls were watching from beside the counter. Pearl had brought my comb in and cleaned the icing from it. Fanfare was trying to mend her clasp with the remaining two pins. Petal stood between them, holding a cinnamon twist she had broken into four pieces.
-
-She offered me the largest.
-
-I took it and looked once more at the picture. Pearl's eyes were on my face, not the lens. They had left very little negative space.
-
-"You can use it," I told the photographer. "My name is Marnie. My title is public relations manager. Please print both."
-
-"Anything else?"
-
-"Yes. Crop out the soles of my shoes."
-
-He considered the screen. "I can get one of them."
-
-The advertisement appeared on Monday. The Gazette used the same photograph on its front page, with my title printed in full.
-
-On Tuesday, I went shopping in yesterday's cardigan.
-
-The cashier looked at me, then at the clipboard sticking out of my bag.
-
-"You're the fourth one," she said.
-
-"I'm their manager."
-
-"Oh, I know. My daughter loves you. She's made herself a clipboard."
-
-I put a tin of soup on the belt. The cashier took a bakery leaflet from beneath the till and found me a pen.
-
-"Would you write your catchphrase?"
-
-I stood there in my cardigan, holding the pen, trying to think of one.
+Then another voice said it. Then another. The driver had stayed in her seat until every one of them went by.

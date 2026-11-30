@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Two immortals meet and fall in love. Neither of them are aware of the other's immortality and the years are flying by...

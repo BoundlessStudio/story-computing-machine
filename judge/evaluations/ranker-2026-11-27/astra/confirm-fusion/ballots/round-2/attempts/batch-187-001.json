@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-11-27T19:08:47+00:00",
+  "finished_utc": "2026-11-27T19:09:05+00:00",
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s4-014164",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c009",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-015497",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c015",
+        "c014"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-015682",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c011",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-015731",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c010"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-015885",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-016440",
+      "slot": 29,
+      "order": 1,
+      "sides": [
+        "c011",
+        "c059"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-017648",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c028",
+        "c018"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-019104",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-019310",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c011",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-019385",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c007",
+        "c009"
+      ]
+    }
+  ],
+  "request_sha256": "48a358ff91e6d9540ded4030a585c4af3af8bc12e8025d6480fbdd386904a876",
+  "error": "Voided a Codex reading that invoked a tool"
+}

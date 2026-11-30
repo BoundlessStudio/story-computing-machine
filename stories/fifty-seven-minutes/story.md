@@ -1,479 +1,169 @@
----
-title: "The Tide Will Have Her Answer"
-slug: "fifty-seven-minutes"
-created: 2026-08-16
-created-at: 2026-08-16T22:43:34-04:00
-canon: false
----
+The year they crowned Della Pike the god of the harbor, somebody put a little wooden plug in the crown.
 
-# The Tide Will Have Her Answer
+“In case she drilled the holes herself,” said the mayor, and the men from the shipyard laughed.
 
-The crown was old caulking rope, tar-black and stiff enough to scrape Orselle Vuret's brow when they pushed it down over her gray hair.
+Della laughed too. She wanted the god’s breakfast, which was two eggs, a sausage, and a roll. She and her daughter had been eating mostly onions while they finished the ferry that would take them out of town.
 
-Someone had tied seven limp ribbons to it and stuck a bent copper nail through the front. Mallowbreak laughed because launch-day misrule required laughter, and because they had crowned the one shipwright in town barred from the yard.
+Her daughter, Jo, lifted the crown onto Della’s head. It was old green copper and heavier than it looked.
 
-"Mind the sacred tar," called a cooper from the launch apron. "It might improve her judgment."
+“You get fifty-seven minutes,” Jo said, reading from the card the mayor had given her. “At the bell, I call your name. If you answer, I take the crown and you’re a person again.”
 
-That laugh came harder.
+“And if I don’t?”
 
-Orselle stood outside the white boundary scored across the yard gate. Four years ago, the harbor court had struck her master's seal from the register and barred her from every working cradle in town. She had deserved both punishments. Repetition had not improved the joke.
+“You belong to the sea forever.” Jo turned the card over. “Either way, the eggs are yours.”
 
-Rulik Saal watched from beside the new herring boat's bow, wearing the yard foreman's blue sash. When the rope crown went around for each volunteer to touch, he folded his arms.
+The mayor invited the god to bless the harbor. Della looked around at the men who had voted to strike her from the shipwrights’ roll. Beyond them stood Annet Vale, whose son had drowned on the last boat Della had built for the town.
 
-Sileth Nemm, keeper of the rite, rapped a driftwood staff against the stones. "If you're going to do it, do it in order. Mockery doesn't excuse bad observance. Quiet while I read."
+Della had a speech ready. She had composed it while sanding the ferry, adding a sentence every time she hit a knot. Looking at Annet, she found she could remember only the sentences that blamed somebody else.
 
-At Sileth's feet stood the brine clock: seven green-glass vessels on a cedar rack, each sealed until she turned it. Together they measured fifty-seven minutes. Orselle had repaired the rack when she was still welcome here. The third vessel always dripped down its left side in wet weather.
+Out past the headland, the pilot boat fired two red flares.
 
-Sileth set her hand on the first glass. "Those present and willing, attend. Within the harbor stones, we lend the crowned one our notice. We lend the crowned one our obedience in the work of launching. We lend the crowned one the harbor's right to order what bears upon the water."
+The mayor turned. The pilot fired a third, and everyone began to move at once.
 
-It was children's solemnity in old clauses. Yet the laughter thinned. Caps came off. Even the cooper lowered his mug.
+The harbor mouth was a narrow gap between two stone piers. In a storm the town lowered a timber gate into it. The gate had gone to the carpenter’s yard for repairs the previous Tuesday, and at that moment lay in six pieces on trestles.
 
-Sileth looked straight at Orselle. "Do you bear it until the last brine drains?"
+Della climbed onto the breakfast table. From there she could see the pilot boat running hard for the gap and the long gray rise of water behind it. She could also see the steps down to the harbor, where people were reaching for children too small to understand why their parents had started shouting.
 
-Orselle's tongue tasted suddenly of deep water.
+“Come on,” she whispered to the pilot. The boat cleared the piers with its engine screaming.
 
-That taste had lived under everything for eighty-six years: breakfast, fever, blood, the lie beneath her seal. Usually it was salt at the back of her mouth and weight moving beyond walls. Now it filled her lungs.
+“Sea,” said Della, “hold there.”
 
-"It's a rope," she said.
+The water stopped.
 
-Sileth waited.
+The pilot boat went on under its own momentum. Outside the piers a gull flew into the shoulder of a wave that should have fallen by then. It came away shrieking, which seemed to Della a reasonable response.
 
-The crowd did too. They were choosing to attend.
+A sausage rolled off a plate and struck the cobbles behind her.
 
-"I bear it."
+“Jo,” she said. “How long?”
 
-Sileth turned the first glass.
+Jo looked up at the town clock. “Forty-nine minutes.”
 
-Across the apron, a ballast lighter rolled against its fenders. Its port side was low; three men shifted iron pigs on deck while a squall pressed past the sea wall. A fender spat free. The lighter leaned toward the new boat.
+The wave stood higher than the pier lamps. “Back past the headland,” Della said. It went, and she had just time to see the stretch of smooth water it left before the next wave came shouldering round the point. “Hold there,” she said again.
 
-"Hold her," Orselle snapped.
+Della stepped down from the table. All at once she could feel the sea clear out to the headland. A fishing boat was caught on the exposed side, its engine turning uselessly. A man lay on the deck with both arms around a fuel drum. She knew how cold his hands were.
 
-The harbor rose beneath the lighter like a hand.
+“Carry that boat around the point,” she said. “Set it in the lee.”
 
-Not a wave. Waves moved. This water shouldered upward under the listing hull and held it level while the men stumbled.
+Something eased in her chest. The man let go of the drum.
 
-The first glass ticked brine into its cup.
+“Could you keep doing that?” Annet asked from beside her.
 
-"Nobody speak to the water," Ossa Keld said.
+Della looked at her.
 
-The harbormaster did not shout. She had a way of placing a sentence where panic would trip over it. "North-quay lead, clear the apron. Two routes: kiln stairs and net lane. Tell me when each is empty. Rulik, get those men off the lighter. Vuret, say exactly what you're doing."
+“For all the boats,” Annet said.
 
-Through her boots Orselle felt forty-three tons of hull and iron, supported at the wrong angle by attentive water.
+“I think I could.”
 
-"Keeping the lighter's port bilge level with the black quay ring," she said. "Nothing else."
+Annet nodded once, as though Della had confirmed a measurement. “My boy was a good swimmer.”
 
-The water adjusted a finger's width. A woman near the clock swore.
+“Yes,” Della said. She had watched him win the harbor race three summers running. He always came out of the water looking offended that there was any land left to cross.
 
-"Received," Ossa said. "Keep that condition. Rulik?"
+At the end of the quay, the dockmaster was shouting for everyone who could lift a hammer to get to the carpenter’s yard.
 
-"Men coming off. Leave the iron. No, leave it. Your foot first."
+“You can leave that gate where it is,” Della called. “Get my ferry.”
 
-Sileth had gone pale. She crouched beside the cedar rack, thumbing through the stitched leaves of her rite book.
+He stared at her. “We need something across the mouth.”
 
-"Find the ending," Orselle said.
+“Yes,” she said. “It’s forty feet long.”
 
-"There are three endings. One is for rain."
+Her ferry was a broad, flat-bottomed boat with high sides, built to beach on the mudflats across the bay. Della and Jo had spent all summer on it. Jo had painted their names beneath the wheelhouse window in green, with room for another name because she hoped to acquire a dog.
 
-"Not that one."
+Della spread her hands on the damp cobbles and showed the dockmaster where the ferry would sit. Sink it broadside across the gap, with the ends against the seaward faces of the piers and the flat bottom on the stone sill. The piers would take most of the force. Whatever water leaked around the ends, the harbor could take.
 
-Sileth did not answer. She read the headings under her breath, lost her place, and started the page again.
+“And the middle?” he asked.
 
-The first vessel gave a hollow gulp. Sileth turned the second.
+“It has to carry between the piers.”
 
-They tested the command with an empty punt. Orselle told the water under its bow to rise the breadth of Ossa's thumb, then settle. It did both. She said, "Let go," meaning the punt, and the whole north quay dropped an inch. Moorings jerked taut. Two parted.
+He crouched beside her. “Will it?”
 
-"Not that phrase again," Ossa said. "North quay, retie the fish boats. Confirm each one."
+Every face close enough to hear had gone still.
 
-"I didn't say what," Orselle said. Her own voice sounded thin beside the pressure in her chest. "So it dropped the whole quay."
+On the last boat she built for the town, Della had found a split in a length of oak already fastened into the hull. She had gone home that night and done the sums. New oak would eat the money set aside for wages. The owner had already moved the launch twice. In the morning she had planed a shaving off the split, watched it close under her thumb, and let them paint over it.
 
-"Then say what. Every time."
+“The ferry was built to take the ground,” she said. “She’s strongest across her bottom. We’ll need to brace the upper side, where the water will hit first. Bring the two longest timbers from the gate yard. I’ll show you where they go.”
 
-Rain freckled the apron. Beyond the harbor mouth, the storm darkened the sea to hammered lead. The new herring boat waited on its greased ways while the tide pressed against the outer stones.
+The dockmaster stood up and started naming men.
 
-Rulik came off the lighter last. "Port bilge's clear."
+Jo caught Della by the elbow. “Where are we going to live?”
 
-"Release the lighter's port bilge," Orselle said. The hull rolled once, less than it should have, and found its fenders.
+Both their blankets were already aboard. So were a frying pan, three good knives and a green dress Jo had saved from the rag bag because she said a person ought to arrive somewhere with something to wear.
 
-"That was you?" he asked.
+“Get our things off,” Della said. “Put them in the god’s chair. It’s the only seat in town they can’t charge us for yet.”
 
-"Apparently."
+Jo made a sound halfway between a laugh and a sob. Then she went for the blankets.
 
-"Don't do apparently with a harbor."
+They brought the ferry through the gap with ropes from both piers. Della told the sea to give them a hand, and the ferry rose as neatly as a cup lifted from a saucer. The men on the ropes cheered. Then the bow swung toward a pier and they discovered that a god could still need six people pulling the other way.
 
-She almost reminded him whose rule that had been at nineteen.
+They lashed the timbers across the deck. Della went aboard with an auger and bored the first hole herself. Jo had put a square of carpet beside the wheel so Della’s feet would stay warm on the crossing. Della rolled it up and threw it to her on the pier. Then she bored through the plank where the carpet had been. By the time she handed the auger up to Jo, she had to reach. Jo gave her a hand onto the pier, and they went down to the steps to watch the ferry settle.
 
-On the slipway, crews were trying to lash the herring boat's launch cradle before the squall worked it off the ways. Three orders crossed at once.
+With eleven minutes left the ferry was down on the sill. Its stern sat high.
 
-"Haul east!"
+“Something under it,” called the dockmaster.
 
-"Ease the cradle!"
+Della could feel the water beneath the hull, but the sill itself was stone and told her nothing. Annet lay flat on the pier with her cheek against the edge, looking into the gap.
 
-"Which line, damn you?"
+“A ring,” she said. “One of the old mooring rings. It’s standing up.”
 
-Orselle saw the cradle line snarl around a bollard and a boy step inside the bight. "Run it clear past the red stones!" she shouted, pointing beyond him.
+They tried to knock it down with a boat hook. The hook snapped. Della asked the sea to lift the ferry a handspan, and Annet reached into the space with a spare oar and shoved the iron ring flat. As the hull came down again Della could hear the little green window crack.
 
-The boy dropped flat.
+“Six minutes,” Jo said.
 
-The rope did not move.
+Della let the sea push a little.
 
-The whole incoming tide did.
+Water came around each end in white ropes. The ferry took the pressure with a groan, and one of the timbers on deck shifted the width of a thumb. The dockmaster drove a wedge behind it. Della watched for the wedge to jump. It held.
 
-Water fled the slipways, quays, and fishing berths. It poured between the sea walls and climbed beyond the two red boundary stones in one gray slope. Boats struck mud. Moorings cracked taut. Where the storm surge met the banished tide, a ridge began to grow.
+She could feel another fishing boat out beyond the point. And farther away, where the line of the coast bent north, there were houses with water at the windows. A woman stood on a table with a baby tucked down the front of her coat. Della asked the sea to go gently out the door. It went.
 
-The second glass emptied while everyone stared at the harbor floor.
+She had spent three years walking past the yard where she had worked since she was twelve. Some days the men inside had been short a hand, and she had heard a hammer fall badly and known whose wrist would hurt by supper. She had kept walking. Now, with a word, she could help people she would never have to face in the street.
 
-"I meant the rope," Orselle said.
+“Would you still be able to hear me?” Jo asked.
 
-Ossa looked once at her pointing hand. "All crews, treat Vuret's voice as live tackle. Repeat before acting. Vuret, no pronouns. No pointing."
+Della looked down. Water had reached the toes of her boots. She stepped a little farther into it and heard the trapped air ticking out of the ferry’s seams, and the stones rolling on the seabed beyond the piers. Jo said something else. Della saw her lips move.
 
-From the fish quay came a man's call: "My boat's on her side!"
+She stepped back.
 
-"Leave it," Ossa answered. "People before hulls. Kiln stairs?"
+Jo held the crown’s little wooden plug in her palm. She must have worked it loose while Della was looking out to sea.
 
-"Clear to the cooperage," the lead called back. "The goose keeper won't leave his birds."
+“If you stay,” Jo said, “I can call you at breakfast anyway.”
 
-"Take him. Open the pen."
+Annet stood a few feet away, wringing seawater out of her sleeve. She looked at the ferry.
 
-Sileth turned the third glass with wet fingers. "The water hasn't gone."
+“Do you trust it?” she asked.
 
-Orselle did not need to look seaward. Displaced weight leaned against her ribs. The storm kept feeding it beyond the harbor mouth until it found another route.
+Della watched the dockmaster plant his boot on the wedge and lean his weight into it. She knew every plank in the ferry. She knew who had hauled on every rope.
 
-An inhabited cove lay east. A smaller one lay west. Both sat lower than Mallowbreak's upper street.
+“Yes,” she said, and let the sea go.
 
-"How long can you hold it there?" Ossa asked.
+The wave struck broadside. Spray cleared the ferry, the pier and the dockmaster, who went down on both knees and came up still holding his hammer. Behind the ferry the water spread into the harbor in a wide, low rush. It covered the bottom step and broke over the second. On the third stood the god’s chair with Della and Jo’s blankets piled in it.
 
-"Until the order ends or something else takes the load. The head is already walking along the coast."
+The ferry held.
 
-"Toward people?"
+The bell rang.
 
-"Both ways."
+“Della Pike,” Jo said. Her voice shook on the first name and came out quite cross on the second.
 
-Ossa turned to the north-quay lead. "Send runners. East cliff road to the first cove. West track to the other. Don't promise them time. Say storm water displaced from Mallowbreak, moving toward both coves. Say it exactly."
+Della could still feel the sea laboring against the piers. She could feel the pilot boat safe at its mooring and the woman up the coast stepping down off her table. For the length of one breath, she could have gone anywhere the water went.
 
-One of the runners swallowed. "They're going to ask who did it."
+“Here,” she said.
 
-"Tell them Vuret did it and she's holding it. Go."
+Jo took the crown. Della could hear the carpenter coughing, and a spoon clattering into the gutter, and her own breath coming hard. She had to sit down on the steps.
 
-Sileth found a page repaired with sail thread. "There is a shore-return before the seventh vessel finishes. The crowned one gives back the harbor right. The water is admitted through the old tide way."
+Annet sat beside her.
 
-"And me?" Orselle asked.
+“I saw the split,” Della said. “Before we launched. I knew it was there.”
 
-"The line says, what came breathing salt shall leave breathing air."
+Annet put both hands flat on her knees. After a while she said, “Come tell me the whole of it tomorrow. At my house.”
 
-"That isn't an answer."
+“All right,” Della said.
 
-"It's the line. The margin was cut away before my grandmother kept this book."
+Jo came down with the plate from the breakfast table. The sausage was gone and one egg had slid into the gutter. She broke the roll into three pieces and handed one to Annet, who ate it without looking up.
 
-Ossa glanced between them. "What came breathing salt?"
+“Are we still getting a dog?” Jo asked.
 
-The third vessel leaked down its familiar left side. Orselle watched the runnel choose the old groove in the cedar.
+Della looked out at the green letters on the wheelhouse. From where she sat, she could just see the space Jo had left.
 
-"Me," she said. "Long before any of you."
+“We’ll need somebody to walk it while we build the next boat,” she said.
 
-She told them only what the harbor needed. At thirty-nine, before Mallowbreak, she had gone overboard at the northern teeth in winter. Something vast and living had been dying beneath the ice, its hide luminous as drowned moonlight. It pushed a final warm current through her lungs. Since then salt water had not drowned her, age had not advanced, and every tide announced its weight inside her bones. She had changed ports when questions gathered and never commanded so much as a cup.
+Jo considered this. “I expect the dog can wait till we knock off.”
 
-Sileth ran a wet finger down the headings. "Salt-breath. Salt-breath is under gifts of the sea," she said, half to herself. "Not under crowning. There's nothing here for both."
-
-"Can shore-return kill her?" Ossa asked.
-
-"The record says mortal. Not dead."
-
-"Can you guarantee that?"
-
-Sileth wiped rain from the page. "No."
-
-The third glass drained dry.
-
-Mud shone between stranded boats. Piling feet long hidden from air were furred with worm holes. Beyond them, the relief gate was a stone throat meant to take storm tide through the abandoned lower yard and across the western waste. It had not opened in Orselle's memory. Her old shop stood in its path.
-
-Ossa turned the fourth glass. "We need that gate."
-
-"You need it braced before it opens," Orselle said. "Otherwise the first head takes the wall with it."
-
-"Route?"
-
-"Across the mud from berth six. Keep wide of the crane piles. Twelve people, two shores, the long auger, sledges, wedges, and every dry oak beam Rulik can spare."
-
-Ossa pointed to three crew leaders in turn. "People. Tools. Beams. Say back."
-
-They did, not in unison. One had only one sledge. Another asked if his mule could cross the mud. A fishwife demanded help with six baskets of smoked eel.
-
-"Move the baskets yourself if you can carry them uphill," Ossa said. "If you can't, leave them."
-
-"Easy for you. They're not your winter."
-
-"No. Uphill or leave them." Ossa turned to the man with the mule. "Mule stays on the quay."
-
-They went down by ladders. Mud sucked at Orselle's boots; the storm ridge pulled at the salt in her lungs. She ordered a cart-road ribbon of water back beneath the lighter so its keel would not break, and another patch to bear the brace team until their planks found mud.
-
-Then someone behind her yelled, "Lift us!"
-
-Orselle saw the tool sledge mired to its runners. "Lift that crew a handspan."
-
-Water punched upward beneath three men, the sledge, and half the plank road. They rose in black mud. The sledge slewed sideways.
-
-"Down," Orselle said.
-
-Every held patch dropped. The lighter struck its water hard enough to throw an iron pig through the rail.
-
-"Vuret!" Ossa's voice carried from the quay.
-
-"Crews!" Orselle shouted. "Nobody calls movements to the water. Tell me the problem. I'll do the wording."
-
-One of the men spat mud. "Problem is my teeth are full of the harbor."
-
-The fourth glass emptied as they reached the relief gate.
-
-Its oak leaves had swollen into the stone rebates. Rust scaled the hinge straps. Rulik cut rot from the sill and pushed his knife into a seam to the haft.
-
-"Lower hinge is gone," he said. "If we drive the center, the leaf twists."
-
-"It takes the pier above with it," Orselle said.
-
-"I know what a twisted leaf does."
-
-"Then stop cutting there."
-
-"I was finding depth."
-
-Sileth arrived with the clock rack against her chest. The fifth vessel had begun to drain. People carried beams over the planks. Rulik chalked three cuts: one above the failed hinge, two through the cross brace.
-
-Orselle wiped one away. "Not the upper. Load transfers into the left jamb."
-
-"The left jamb's cracked."
-
-"Surface crack."
-
-"You said that about the ferry seam."
-
-The work around them did not stop, but it changed sound. Mallets landed softer. Someone missed a wedge.
-
-Rulik stared at the gate, not at her. "I cut that scarph wrong. I left it proud, and I packed the hollow because I thought the bolts would carry. That's mine."
-
-"Rulik—"
-
-"You opened it after. You saw."
-
-She had. Reopening to the keel would have stopped winter service for six weeks and ended Rulik's apprenticeship. Orselle had calculated plate, bolt, weather, and need, then written sound beneath a repair she had not proved.
-
-"I judged the bolts sufficient," she said.
-
-"You judged the delay worse."
-
-"At the time—"
-
-"No. You had the seam open. I had my knife marks in it. We were there."
-
-A beam carrier shoved between them. "Argue narrow. This end's dropping."
-
-Rulik caught the beam. Orselle got her shoulder beneath the other end.
-
-"Left jamb first," she said. "Double shore, low and high. Then your two brace cuts. Leave the upper strap to hold the twist."
-
-Rulik breathed through his nose. Once. Twice. "High shore wants a wedge behind the cap."
-
-"Two wedges. Opposed."
-
-"Bring two matched wedges!" he called.
-
-They braced the jamb and bored through salt-hardened oak. The auger screamed and stuck; four people reversed it while a chandlery boy complained that nobody had brought grease. Rulik refused offered lamp fat, then took it when the bit smoked.
-
-The fifth glass ran low.
-
-The storm head spread past the red stones, hunting shallow ground. If Orselle kept her first broad order, Mallowbreak would stay dry until low water. The eastern and western coves would take what she had moved.
-
-If she ended the harbor right before the gate was ready, all the displaced water would return through the mouth. Boats, quay, people on the mud: one load, no sequence.
-
-"East runner's back!" someone called from the ladder.
-
-Ossa received the report at the quay edge and sent it down in pieces. "East cove's moving uphill. Two households refuse. Rain's taking their south path. West runner not back."
-
-"The head reaches the east cove first," Orselle said. "Then west."
-
-"How long?"
-
-Orselle closed her eyes. The sea pressed against its imposed boundary, every ton distinct and none patient. "If I bear through, the first roofs go about when the last glass runs dry."
-
-"Confirm," Ossa said.
-
-"The first east-cove roofs go about when the seventh glass runs dry."
-
-Ossa sent every unused hand to the gate.
-
-The auger broke through. They sawed the two brace cuts to depth and left the upper strap. When the last wedge seated, Rulik laid his palm on the braced jamb, feeling for movement.
-
-"Ready to fail on purpose," he said.
-
-"Not yet," Orselle said. "The lower yard isn't clear."
-
-"Vuret's shop was locked," a crew leader reported. "We forced the door. Storehouse loft too."
-
-"No people?" Ossa called.
-
-"Checked both floors. One goat."
-
-"Take the goat uphill. Leave the doors open."
-
-The fifth vessel gave its final drop. Sileth turned the sixth.
-
-The west runner appeared above the quay, one hand bloody from a fall. "They know. Cliff path's broken behind me. They can't get carts out."
-
-No one laughed now, nor did they become one body. The fishwife wanted the gate shut until her eel baskets were clear. A boat owner preferred mud under his hull to flood over it. Two lower-yard families shouted that Mallowbreak should not buy neighboring roofs with their stores and sheds. Another man shouted that children slept under those roofs.
-
-Ossa sorted noise into facts. "Lower yard clear of people. Goat clear. North quay clear. Mud crews withdraw on the center planks after the cuts. Boats at berth six will be lost if the head returns. Vuret, received?"
-
-"Received."
-
-"Rulik, gate readiness?"
-
-He looked at Orselle's bracing, then at his cuts. "Ready if the high shore holds. Whoever's on the cap wedge has to hit it first stroke."
-
-"Received."
-
-Sileth knelt with her book open beside the sixth glass. "There are two continuations. If the crowned bears through last brine, the harbor obeys until low water. It says nothing about water beyond the stones. If the crowned makes shore-return, the harbor right ends and the old tide way opens to receive what was withheld." On the last words she looked up at the relief gate.
-
-"And the salt-breath?" Orselle asked.
-
-Sileth turned the page back, though they all knew there was no more writing there. "It leaves."
-
-"Does eighty-six years arrive at once?"
-
-"No clause says."
-
-Rulik's face folded around a reply and failed to produce it. At last he said, "I don't know what I want you to do."
-
-"Good," Orselle said.
-
-"I know what I don't want. Don't spend this trying to clear our names over the ferry."
-
-The storm shoved at Orselle's chest. Her heart had not worked this hard in decades. Perhaps that was fear. Perhaps the old salt-breath was already loosening.
-
-"It won't," she said.
-
-Rulik rubbed oak dust from his palm. "All right. High shore first when we open. I'll take it."
-
-"Take the low cut. Your shoulder fits between the pairs."
-
-"I'm foreman."
-
-Orselle waited. He opened his mouth, and Ossa cut across him from above.
-
-"Saal, assign the shores. Vuret, choose when. Nobody chooses for you, but we need the work sequence before the last glass."
-
-The sixth vessel emptied. Sileth's hand hovered over the seventh.
-
-Orselle could refuse. No curse would follow. Mallowbreak would remain dry; she would remain deathless, barred and watched, able to outlive everyone who remembered why.
-
-Beyond the stones, the eastern cove took the first edge of the storm head. She felt it climb a road.
-
-"Sileth. Turn the seventh glass."
-
-Sileth turned the final glass.
-
-Work narrowed. Ossa cleared the plank road by names and counted people onto the ladder. Rulik divided the crews, then made them repeat which wedge they would strike. Orselle walked the route: relief gate, lower yard, western waste. Doors stood open. The rescued goat bawled from the quay.
-
-Rain erased the chalk except where Rulik had cut.
-
-"Ossa, on my word: both marked cross-brace cuts inward. Upper strap untouched. When the gate hangs, every crew up the north steps. Nobody back down until water falls below the third course of the storehouse wall."
-
-Ossa repeated it in shorter pieces. Each crew leader answered. Rulik corrected one man who had heard second course instead of third.
-
-Sileth stood on the white boundary at the yard gate, crown-receiving cloth spread over her hands. "Vuret, shore-return requires you to cross from working water onto claimed land before the brine ends. The crown comes off after the crossing. I think."
-
-"You think?"
-
-Sileth tilted the book toward the gray light and read it out. "'On claimed land the crowned one'—there's a hole here—'the harbor right, and the crown is lifted.'"
-
-Orselle stepped onto the wet lower ramp. Rainwater threaded over the mud while the storm ridge pushed at her command. The final glass stood less than half full.
-
-"Now," Orselle said.
-
-"Both marked cuts inward!" Ossa ordered.
-
-Sledges fell out of rhythm. One cut opened first. The gate twisted against the upper strap, exactly as Rulik had predicted. The high shore bowed.
-
-"High wedge!" he shouted.
-
-The man there struck the low pair.
-
-"Not those—the cap! Cap wedge!"
-
-Orselle opened her mouth to call water up under the leaf and take its weight. If she said lift, it might lift every wet thing in the yard, crews included. If she named too little, the shore would snap before the water arrived.
-
-Rulik climbed the brace and drove the cap wedge himself. The high shore straightened. The second cut tore through.
-
-"Gate crew out," Ossa called. "Rulik last. North steps. Confirm."
-
-"Out!" Rulik answered.
-
-The gate hung from its upper strap. Behind it waited an empty yard, open sheds, and Orselle's old shop.
-
-Sileth shook the final glass. A shallow green line remained.
-
-"Orselle. Now."
-
-Orselle reached the white boundary. Behind her, crews scrambled up the north steps. Rulik's blue sash vanished over the top. Ossa counted and called the yard clear.
-
-Orselle put one boot on claimed land.
-
-The sea waited inside her command. She could still step back.
-
-She brought the other boot across.
-
-"I return the harbor right," she said. "Take off the crown."
-
-As the final brine struck its cup, Sileth lifted the tarred rope.
-
-For one suspended beat, nothing moved. Then the salt taste left Orselle's tongue.
-
-The sea struck the relief gate.
-
-The upper strap tore free. Oak leaves vanished into white water. The paired shores buckled but held long enough to turn the first force into the lower yard. Water burst through stores, shouldered open Orselle's shop, and carried her drafting table through the western wall. The lighter dropped onto mud. Along the quay, ropes and people took their assigned loads.
-
-Orselle fell to one knee inside the white boundary.
-
-Air entered her lungs without salt. It was cold, narrow, ordinary air, and for a moment she could not understand why breathing required so much work.
-
-"Stay down," Ossa said. "Can you breathe?"
-
-Orselle nodded.
-
-"That's not confirmation."
-
-"Breathing."
-
-"Pain?"
-
-"Chest. The knee I landed on."
-
-Ossa gave her one irritated look and turned back to the harbor.
-
-By dusk, the storm had spent itself across the waste. Mallowbreak lost four sheds, eleven storerooms, two small boats, the lighter's rail, and most of Orselle's shop. The eastern cove reported water in one lane and no missing people. The western cove lost three carts. No roofs went.
-
-Sileth wrapped the rope crown in oilcloth and wrote three pages of corrections to the rite book. She asked Orselle twice how mortality felt. Orselle told her the first question was reasonable and the second was not improved by repetition.
-
-Rulik made his own correction in the harbor record. He wrote that he had cut and packed the ferry's faulty scarph, that Orselle had reopened it, and that she had certified it without proof. He signed his name below hers rather than through it.
-
-The hearing clerk arrived before dark to remind Orselle that saving two coves did not restore her master's seal or settle the ferry's injuries and ruined cargo.
-
-"I know," she said.
-
-"You are still required on second bell tomorrow."
-
-"I heard you."
-
-Her face had not taken eighty-six years at once. Her hands shook from cold instead. Someone offered a blanket that smelled of goat, and she took it.
-
-At the broken relief pier, Rulik and Ossa were arguing over whether the surviving high shore could be reused. Orselle listened until Rulik said the foot was sound.
-
-"It shifted," she called.
-
-He looked across at her. "How much?"
-
-Once, she would have felt the answer through water and timber together. Now she walked down with a rule, crouched beside the beam, and set its brass edge to the witness mark.
-
-"Three eighths of an inch toward the gate," she said.
-
-Ossa bent to read it herself. Rulik wrote the measurement in the damage book.
-
-The tide rose through the ruined yard by its own weight. Orselle held the rule steady until both of them had seen the line.
+On the other side of the ferry another wave struck. Della heard the timbers take it. She stayed where she was and finished her bread.

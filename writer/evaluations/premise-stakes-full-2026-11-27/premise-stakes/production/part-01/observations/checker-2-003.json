@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The woman puts “a pair of socks into my free hand,” but then says “You’ll lose the other one” and hands over “its mate.” The first handoff already included both socks.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"Tavin has been in the city less than a year when the flood comes. The stair “had been closed for years,” yet Tavin says, “I used to go up there and listen when they read out the new gods.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"After the first attempt, the narrator says it took “another four tries to get to the end of a sentence,” but on “the second time” finishes the question “Would you like to go somewhere a little quieter?”\",\n      \"The narrator says the restaurant key opens “the only door I had to the whole building,” then directs the passengers to a second exit: “Kitchen! There’s a back door!”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-5795-7cb3-9dd4-120841469073",
+  "duration_ms": 10234,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ade582238b1937ac9504ea4c12ccc0d8546b64c46fafd1e96ceca74bf620f574",
+  "started_utc": "2026-11-27T21:20:13+00:00",
+  "finished_utc": "2026-11-27T21:20:24+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "stories": 88075,
+  "comparisons": 156957,
+  "models": {
+    "raw": {
+      "iterations": 67,
+      "training_loss": 5877.487471193624,
+      "exposure_coefficient": 0.0
+    },
+    "adjusted": {
+      "iterations": 64,
+      "training_loss": 2541.0984767673053,
+      "exposure_coefficient": 1.898778702786217
+    }
+  },
+  "weights_sha256": "250b9187a5468ff5a1810769814e2f4decafcbdf190c2aed1ee46d0f5ab63cd9"
+}

@@ -1,491 +1,137 @@
----
-title: "A Pet Human"
-slug: "a-pet-human"
-created: 2026-09-14
-created-at: 2026-09-14T20:15:53-04:00
-canon: false
----
+“A pet human! Thanks, Mother!”
 
-# A Pet Human
+The little demon hugged me around the middle. Her horns caught in my waistcoat, and for a moment we were both too busy trying to get her loose to have much of an opinion about each other.
 
-The priest put on my boots before he picked up the knife.
+“Mind his throat, Nell,” said her mother. “They only have the one.”
 
-They were good boots. I had spent three wet fairs earning them, and he was stretching the left one with his bunion. I watched him wriggle his foot beneath his robe while two assistants bound me to the altar.
+We got her untangled. She sat back on her heels and looked me over. She had a gap where one of her fangs had come out.
 
-“Those won't fit you,” I said.
-
-“Be still.”
-
-“The heel will rub.”
-
-He raised the knife. Beyond his elbow I could see the temple doors, barred from within. Nobody was coming. My mouth kept moving, but I had run out of things to put in it.
-
-Then the stone wall behind the altar split open.
-
-A blue hand came through, caught the front of my green coat, and dragged me backwards off the stone. Rope snapped. My chin struck my chest. I passed through something cold and tight and landed face-first on a carpet that smelled of singed sugar.
-
-Above me, a child's voice squealed. “A pet human! Thanks Mother!”
-
-I stayed facedown for a moment. After what had just happened, I felt entitled to receive my next piece of information slowly.
-
-“He's rather grubby,” said another voice.
-
-“He's *perfect*.”
-
-I lifted my head. The child was seven feet tall, pink, and wearing a yellow party dress with cherries embroidered around the hem. Ivory ribbons hung from her two small black horns. Her mother stood behind her in a blue silk gown; the tips of her own horns almost brushed a chandelier full of smouldering cones. One long hand still gripped the edges of a dark opening in the hearth. Through it, sideways, I saw my altar and the priest peering into the crack.
-
-“Have you accepted my offering?” he whispered.
-
-The mother blew into the opening. Its edges folded together beneath her claws, and the priest vanished.
-
-“You didn't tell me,” the child said, jumping hard enough to make the chandelier shed ash. “You said no more things with teeth!”
-
-“There was nothing to tell. It was offered.”
-
-“I have teeth,” I said. “I also have an engagement tomorrow at the fair.”
-
-The child sank to her knees and bent over me. Her golden eyes filled my view.
-
-“Mother. He talks.”
-
-“So I hear.”
-
-“Do it again.”
-
-“Send me home.”
-
-“Oh, he's cross.” She reached for me. “Are you cross?”
+“Can you talk?”
 
 “Yes.”
 
-She lifted me beneath the arms. My coat rode up; my trousers followed to a lesser and less welcome extent.
+She turned to her mother. “You said I’d have to teach him.”
 
-“Put me down. You're hurting me.”
+“I said you *could* teach him.”
 
-She dropped me.
+“You can teach me how to get home,” I said.
 
-“Less quickly,” I said from the carpet.
+Nell looked down at the red ribbon around my wrist. Its other end lay curled in her lap. “But I just got you.”
 
-“Nimmet,” said her mother, “gently.”
+An hour earlier, in the bakehouse, six people I’d known all my life had held me down while the mayor tied that ribbon. Then they’d lifted the lid on the old well and lowered me into it, feet first, in my good waistcoat. They’d let me wear it because my daughter had put up such a fight over being allowed to button it. By the time she finished, every button was in the wrong hole.
 
-Nimmet lay flat on her stomach beside me, her tail whipping behind her like an angry coachman's lash. “I'm being gentle now.”
+Nell’s mother took a folded paper out of her apron and put on her spectacles.
 
-“Madam,” I said, sitting up and addressing the mother, “I was seized in my lodging, tied to a stone, and very nearly opened. I don't belong here.”
+“Martin Vale,” she read. “Thirty-four. Baker. You came with a receipt, if that makes you feel any better.”
 
-She looked from me to the hearth.
+“It doesn’t.”
 
-“He called you a willing offering.”
+“No,” she said, after a moment. “I suppose it wouldn’t.”
 
-“Did you hear me willing?”
+For thirty years, our town had heated its houses and baked its bread with a single coal that never went out. My father used to tell me about the winter before it came, when he and his brothers took turns sleeping with their feet in the same pair of boots. At the naming of the sacrifice, the mayor had told that story too. My father told it better. He did all the brothers’ voices.
 
-“There was a great deal of noise.”
+“What happens if you send me back?” I asked.
 
-“That was me.”
+Nell leaned against my knee. She’d found the loose button on my waistcoat and was turning it between two claws.
 
-Her lips thinned. She picked a broken strand of rope from my sleeve, examined its knot, and let it fall.
+“Your town has the coal for another thirty years,” her mother said. “If I send you back, they owe me somebody else by dawn.”
 
-“Very well. I shall return you when he calls again.”
+“How do we give back the coal?”
 
-“When?”
+She lowered the receipt.
 
-“Dusk. He expects a boon.” She regarded the closed hearth with renewed interest. “He shall have my attention.”
+“The delivery door is open until dawn. Whoever holds your ribbon can take it out of the hearth and bring it through. Then the debt is ended and you can go up.” She looked at Nell, still working on my button. “Your mayor assured me you had agreed to come.”
 
-Nimmet sat up so fast one ribbon slipped off her horn.
+“The mayor held my left leg.”
 
-“But he's my birthday human.”
+Nell stopped turning the button.
 
-“He says he isn't.”
+“Did it hurt?” she asked.
 
-“He doesn't know it's my birthday.” She turned to me. “It's my birthday.”
+“Yes.”
 
-I was thirty-seven, shoeless, and still shaking. I congratulated her because my mother had brought me up properly, and because Nimmet's mother had just shown me a mouthful of teeth as long as my thumbs.
+She got up and dropped the ribbon. The end flicked off the floor and landed in her palm again. She tried twice more, with the same result. The third time she sat on both hands. A bit of red stuck out from under her skirt.
 
-“I'm Mavrix,” the mother said. “You may wait in here. Keep away from the east balcony. The moths there take bites.”
+“Let’s go look at the coal,” she said.
 
-“Can't you open that again now?”
+Her mother led us to a narrow door in the pantry. When she opened it, I could see straight into the bakehouse through the mouth of the great oven. There was my peel on its hook and the low stool my daughter stood on to wash the flour off her arms. The mayor sat warming his knees. Somebody had given him a cup of tea.
 
-She scraped a claw across the hearth. Blue sparks followed its point, but the stone remained stone.
+I tried to climb through. The ribbon drew tight, and my wrist stopped dead at the threshold.
 
-“He must call from his end. Then I can reach through.”
+“Dad?”
 
-I went over and put my hand against it. Warm, solid, unhelpful. When I turned back, Nimmet had produced a woven basket large enough to sleep a pony.
+Ada came around the far side of the oven. She was still in her nightgown. She had one of my boots on and one of her own.
 
-“You can wait in this.”
+The mayor set his cup on the bricks. “Martin. We said our goodbyes.”
 
-***
+“You did,” I said. “Ada, get the bundle of sticks from under the dough trough.”
 
-I am Caff. You may have heard me inviting you to view a serpent with two heads, or a woman who could swallow a sword, or a serpent with one head on days when we had suffered a disappointment. I possess a carrying voice, a serviceable moustache, and enough judgment to know when a paying customer needs encouragement.
+The mayor stood up. “You bring that coal out and the whole town goes cold.”
 
-Nimmet was not paying. This became my chief difficulty.
+“The chimney draws. There’s a stack of beech out back.”
 
-“Sit,” she said.
+“There’s beech for a week.”
 
-“I am sitting.”
+Ada looked at me. She knew how fast we went through wood. I’d taught her to bake in the little oven before she was tall enough to see into the big one. In summer we banked the coal under ash and fired the little oven with sticks.
 
-“Good human!”
+“A week in here,” I said. “If people bring their blankets, we can heat one room.”
 
-She dropped a sweet into my lap. It was the size of a fist, glazed white, with a sugared violet on top. I had eaten nothing since the previous night. I took a cautious bite.
+The mayor reached for the oven door.
 
-Almonds. Real almonds, and soft pear inside.
+Ada snatched up the poker. I thought she meant to hit him. He must have thought so too, because he took a step back. She drove the tip under the open door and wedged it fast.
 
-Nimmet leaned close. “Do you like it?”
+“Is that your human?” she asked Nell.
 
-I nodded around a second bite.
+Nell had come up beside me. “Yes,” she said, and then, in a much smaller voice, “Is he yours?”
 
-“Mother! He likes his biscuit!”
+“Yes,” said Ada.
 
-Mavrix, seated by the tall window with a dish of black cherries, made an acknowledging motion. I discovered another sugared violet underneath the sweet and ate that too.
+The coal was sunk deep in the bed of ash. Every few seconds a seam in it opened and lit the bakehouse all the way to the rafters. Nell reached toward it and jerked her hand back.
 
-“What's your name?” Nimmet asked.
+“Too hot?” I asked.
 
-“Caff.”
+She shook her head. “I thought if you stayed a little while you might like me.”
 
-She considered this. “That's a funny noise.”
+“You can come round,” Ada said. “If you bring him back.”
 
-“It will do.”
+Nell turned to her mother.
 
-“I was going to call you Buttonkin.”
+“You’ll need an invitation,” her mother said. She had the receipt folded up small between her fingers. She looked through the oven at Ada. “An ordinary fire will do. Knock three times on the hearthstone and wait for someone to answer.”
 
-“Caff.”
+Ada nodded. “I can do that.”
 
-“All right.” She opened a box and drew out a green velvet collar with a brass bell. “I can still put buttons on this.”
+Nell climbed into the oven. The mayor put out a hand, and she hissed at him. It was an impressive sound from somebody with a tooth missing. He stepped aside.
 
-I had worn a false beard made of combings from a horse. I had stood in a barrel while a supposedly trained goose selected a card from my mouth. My professional dignity was flexible. Nevertheless, I set down the sweet.
+She scooped the coal up in both hands, the end of the ribbon tucked under one thumb. Ash settled in the folds of her dress. She carried it through the pantry door and set it down at her mother’s feet, and the ribbon slipped off my wrist.
 
-“Absolutely not.”
+In the bakehouse, the fire went out.
 
-Nimmet put the collar away. “Brush, then.”
+I heard Ada say “Dad” again in the sudden dark. I got one knee on the bricks, banged my head hard enough to see the room for an instant, and tumbled out of the oven. Ada found me. She pushed her face into my waistcoat and pulled on it so hard that the loose button came off in her hand.
 
-The brush had curved iron prongs. Beside it lay a pair of shears. She spread a cloth beneath me and made a small, pleased noise at the sight of my moustache.
+Behind me the oven was just an oven. I could feel cold air coming down the chimney already.
 
-I got up. “I bite.”
+“Where’s the tinderbox?” I asked.
 
-Her face brightened. “How hard?”
+“On the shelf.”
 
-“Extremely hard.”
+“Can you get it?”
 
-“Mother, he bites!”
+“In a minute,” Ada said, and held on.
 
-“Then keep your fingers clear.”
+By noon there were forty people in the bakehouse and somebody’s goat in the flour store. The mayor brought his own woodpile over in a wheelbarrow, one load at a time. On the third trip Ada gave him a cup of tea. We had five days of beech left by my count, and the snow was level with the bottom of the bakehouse window.
 
-Nimmet held out the brush handle. I stared at it. She stared at me. Across the room, Mavrix selected another cherry.
+That evening Ada knelt in front of the little oven and knocked three times on the hearthstone.
 
-“I'm not going to bite a brush,” I said eventually.
+Three knocks came back. She opened the door.
 
-“It won't bite you back.”
+Nell crawled out backwards, dragging a log almost as long as she was. She went back for another. On her third trip she came through carrying a tin of biscuits, with the red ribbon tied around it.
 
-I went to the far end of the room. Nimmet followed on hands and knees, which made the pursuit considerably worse. I climbed onto a cushioned chair. She settled beneath it with her chin on her hands.
+“Mother says I have to ask before I feed you.”
 
-“I shall require wine,” I announced, “and roast fowl. A whole one. Also new stockings.”
+“You can feed me,” I said.
 
-Surely there was some limit to the inconvenience a mother would endure before ordering her child to leave the human alone.
+She handed me a biscuit and watched me bite into it. It was full of pepper. I managed to swallow, though my eyes watered so much I had to wipe them on my sleeve.
 
-Mavrix put down the cherries.
+“Can you shake hands?” she asked.
 
-“Fetch the little cupboard from the dining room, Nimmet.”
-
-Nimmet returned carrying a cupboard taller than I was. She planted it before my chair, opened it, and revealed cold birds, glazed buns, white cheeses, and bottles wrapped in straw. At the bottom stood a pair of boots with curled silver toes.
-
-“Those are decorations,” Mavrix said before I could ask.
-
-The wine tasted of plums. I ate a leg, then the other leg. Nimmet watched every mouthful. When I looked about for something to wipe my fingers on, she handed me the cloth she had spread for the shears.
-
-There is a point at which a gentleman must acknowledge that his strategy is failing.
-
-“Fetch,” Nimmet said, and threw a little red ball across the room.
-
-“No.”
-
-She threw it again after retrieving it herself. “Fetch?”
-
-I took another sip of wine.
-
-“He isn't very clever,” Mavrix observed.
-
-This was unnecessary. I had successfully supported myself by speaking outdoors over bad weather and sometimes over bears. I placed my cup on the cupboard.
-
-“Nimmet. Ball.” I held out my palm.
-
-She brought it over.
-
-“Excellent. Now, stand there.”
-
-I pointed. She went. I raised my hand, palm down, and slowly lowered it. She sat.
-
-“Splendid.” I tossed her a bun.
-
-She caught it in her mouth. The whole bun disappeared with a soft *pock*.
-
-“Again!” she said.
-
-I glanced at Mavrix. The cherry had stopped halfway to her mouth.
-
-“He appears to be teaching you,” she said.
-
-“We're doing tricks together.” Nimmet bounced on the carpet. “Watch.”
-
-She got to her feet before I asked, then sat before I lowered my hand.
-
-“You must wait for the signal,” I told her. “Otherwise it spoils the effect.”
-
-“I knew what you wanted.”
-
-“Yes, but your mother didn't.”
-
-Mavrix ate the cherry very slowly.
-
-***
-
-For a child who could lift furniture, Nimmet was easily distracted. During our first bow she noticed a moth behind the glass and ran to pull faces at it. The moth spread wings like a butcher's apron and pressed its teeth to the pane. I decided I would not attempt a window.
-
-For our second bow, I took away the buns. Our third was excellent.
-
-“What else can we do?” she asked.
-
-“Can you roar?”
-
-“I'm not supposed to in here.”
-
-I looked towards the adjoining room, where Mavrix had gone to change for the evening. The open door showed her blue sleeve and the edge of a mirror.
-
-“A small one.”
-
-Nimmet drew a breath. Her dress puffed out. The sound that followed lifted the hair from my forehead and knocked three cherries from their dish.
-
-“Nimmet,” said the voice beside the mirror.
-
-“That was little!”
-
-“I heard it.”
-
-Nimmet clamped both hands over her mouth. I was on the floor, clutching the foot of the cupboard. We stayed where we were until Mavrix's sleeve withdrew from the doorway.
-
-“Quite sufficient,” I whispered.
-
-“You fell over.”
-
-“Part of the act.”
-
-“Do that again.”
-
-“Later.” I got up, rubbing my hip. We agreed that opening my fist would mean roar, and practised the signal without the noise. Nimmet mimed a splendid catastrophe. I declined to fall over again.
-
-By then the red light beyond the windows had begun to drain upward, leaving the garden below in darkness. I could see rows of pale flowers shutting themselves inside hard, spiked buds. Somewhere out there, something heavy was ringing a chain against a tree.
-
-My hands began to shake again. I put them in my pockets. The priest had searched these too. He had kept my little purse, my lodging key, and the folded bill announcing tomorrow's entertainment. He'd left the landlady's brass-tagged spare in my bedroom door when they carried me out. The knife had had a nick near its point. I remembered that with extraordinary clarity.
-
-Nimmet nudged my elbow with the collar box.
-
-“You could wear it for the tricks.”
-
-“He'll be there,” I said.
-
-She waited.
-
-“The man who gave me to your mother. When she sends me back, he'll still be there.”
-
-“The offering man?”
-
-I nodded.
-
-“Did he brush you too hard?”
-
-“He was going to kill me.”
-
-She lowered the box.
-
-“Why?”
-
-“He wants something from your mother. And he thought nobody would miss me before he'd finished.”
-
-“I would.”
-
-“You hadn't met me.”
-
-“Well, I would now.”
-
-She said it crossly, as though I had been difficult over something obvious. Then she went to the doorway and called for her mother.
-
-Mavrix emerged wearing a black gown. Nimmet immediately clung to its skirt.
-
-“We have to take Caff home properly. The man there kills humans.”
-
-“I heard the human, Nimmet.”
-
-“Then don't put him back in the man's hands.”
-
-“I wasn't proposing to.”
-
-“We can take him. And he can show you our tricks.”
-
-Mavrix looked at me. I thought of asking her to terrify the priest on my behalf. I could have described the knife again. Instead I found myself picturing him in my boots, waiting to be rewarded.
-
-“I would like to recover my property,” I said. “With an escort.”
-
-Nimmet swelled with importance. “Me.”
-
-“You will remain where I can see you,” Mavrix told her. “I must hold the opening. No running.”
-
-“Can we roar?”
-
-“You may ask the human.”
-
-I reached for the collar box.
-
-***
-
-The evening call sounded like someone praying inside a saucepan. Mavrix knelt at the hearth, set her claws against the stone, and breathed out. This time they sank in. She pulled the opening wide, dragging its edges upward until the temple appeared beyond her arms.
-
-The altar stood three paces past the threshold. Behind it waited the priest in a gilt headdress, holding the knife. His two assistants carried empty bowls. A dozen people crowded near the now unbarred doors; I recognized my landlady and the man who sold hot chestnuts by the temple steps.
-
-“Great receiver of our gift,” the priest intoned, “we beseech—”
-
-“Nimmet,” Mavrix said. “Slowly.”
-
-I walked through first. The bell at my neck gave a small, disgraceful jingle. Nimmet followed, holding the far end of its loose green ribbon. The priest's mouth fell open.
-
-I stopped beyond the altar, well to one side of his knife. Nimmet stopped behind me. I could hear Mavrix breathing in the opening.
-
-“Evening,” I said.
-
-The priest looked at the collar, the ribbon, and Nimmet. His shoulders relaxed a little.
-
-“The offering has pleased you?” he asked her.
-
-“Yes. He's called Caff. Watch what he can do.”
-
-This was her cue to hand me the ribbon. She forgot. I held out my hand twice before she noticed, then she put the red ball in it.
-
-I shut my eyes briefly, then gave her back the ball. “The other thing.”
-
-“Oh!”
-
-She passed me the ribbon. I unbuckled the collar and put it in my pocket, then faced my audience. I had addressed bigger crowds, although rarely with such excellent support.
-
-“Ladies and gentlemen, you have been promised a manifestation. Kindly remain for the complete performance.”
-
-The priest stepped towards me. “You will be silent.”
-
-The knife moved. My next words caught somewhere beneath my ribs. I lifted my hand as we had practised, curled the fingers, and opened them sharply.
-
-Nimmet roared.
-
-The priest sat down on the altar steps. One assistant put a bowl over his head. The other held his out in front of him, which seemed optimistic.
-
-I drew a breath. My voice came back cracked, but usable.
-
-“That's the little one.”
-
-Nimmet bent close to my ear. “Was I good?”
-
-“Wonderful. Stay there.”
-
-The priest looked towards the doorway. Mavrix's face filled its upper half.
-
-“You described him as willing,” she said.
-
-“The sacrifice was undertaken with the fullest—”
-
-“Put that down.”
-
-He followed her gaze to the knife and set it carefully on the stone. I stepped forward and slid it out of his reach. My landlady made a small, sharp sound at the back of the crowd.
-
-“He took me out of your upstairs room,” I called to her. “After you gave him the spare key.”
-
-“He said you were ill!”
-
-“I did become unwell.”
-
-The priest tried to stand. Nimmet sat beside him, delighted to be at eye level. He stayed on the step.
-
-“Now,” I said, “my purse, my key, and my boots.”
-
-His hand went inside his robe. “There is no need for threats.”
-
-I hadn't made one. I was prepared to start, but Nimmet had become interested in his headdress. Gold leaves trembled on fine wires around its rim.
-
-“Caff. Look. It wobbles.”
-
-The priest handed over my purse and key. I pointed at his feet. He pulled off the boots; the left resisted. I had warned him.
-
-“Can I have the hat?” Nimmet whispered.
-
-Everyone heard her.
-
-“It is a consecrated vessel of divine—”
-
-“Ask your mother,” I said.
-
-Mavrix glanced at the hat.
-
-“You were expecting a boon,” she told the priest. “You may give my daughter a birthday present and then I shall leave.”
-
-He took it off.
-
-Nimmet carefully lowered it between her horns. The gold leaves quivered. She made them wobble again, giggled, and nearly knocked me over with her tail.
-
-I put my boots on sitting beside the altar. It took longer than I would have liked because my fingers would not quite obey me. My landlady came forward and held one steady. Neither of us said anything until I had fastened the buckle.
-
-“Your room's still yours,” she said.
-
-“It had better be.”
-
-Behind us, the chestnut seller began asking the assistants whose money had paid for the hat.
-
-***
-
-“Come on,” Nimmet said, reaching for my hand.
-
-I pulled it back before she could close her fingers.
-
-“This is where I stay.”
-
-Her mouth turned down. I could have refused a demand. This was harder.
-
-“We didn't do the bow.”
-
-“Nimmet,” Mavrix said from the hearth. “My arms.”
-
-“We practised.”
-
-So we bowed. Nimmet went too low and the headdress tipped over her eyes. I caught it, set it straight, and tightened its band. There was some applause, principally from the chestnut seller, who was enjoying himself.
-
-She caught my sleeve before I stepped away. “I want to see you again.”
-
-“Next birthday,” I said, before I could be sensible.
-
-“That's ages.”
-
-“I'm a busy man.”
-
-“I could come to your fair.”
-
-The priest made a strangled noise. I ignored it.
-
-“If your mother brings you. As a visitor. You mustn't carry me about.”
-
-“What if I ask?”
-
-“You may ask.”
-
-Mavrix shifted her grip. Her claws grated against the edges of the opening.
-
-“Nimmet. Now.”
-
-Nimmet thrust the red ball into my hand and stepped back through. She turned at once, holding her skirt away from her feet.
-
-“Don't lose that. It's my best one.”
-
-“I won't.”
-
-Mavrix drew the opening shut. I caught one last glimpse of the gold leaves nodding between the little black horns. Then there was only an ordinary wall behind an ordinary altar, with a priest sitting rather heavily on its steps.
-
-I walked out past him.
-
-Halfway to my lodging, reaching into my pocket for the key, I discovered that the velvet collar was missing. I stood in the street considering the inconvenience of going back for it. My bed was waiting. My boots fitted. Behind me, from the temple, came an increasingly lively argument about sacred expenses.
-
-I went back.
-
-The priest had picked up the collar and was staring at its brass bell. I took it out of his hands.
-
-“Mine,” I said.
+I held out my hand. She put hers in it. Her claws were warm, and she let me be the one to let go.

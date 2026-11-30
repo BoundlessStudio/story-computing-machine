@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"The prompt says the government “made sure to not let two of these people make contact with each other,” but Mr. Bell says of the man with the toast power, “We’d met once at a government picnic.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-2649-7ce0-9c1a-e19989cccd9b",
+  "duration_ms": 9013,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "7b273a153eec460c4cbde0b7a4d67a8293b9465c306fcfd1208026f8cfd2be5f",
+  "started_utc": "2026-11-27T21:20:01+00:00",
+  "finished_utc": "2026-11-27T21:20:10+00:00"
+}

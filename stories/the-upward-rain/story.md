@@ -1,445 +1,161 @@
----
-title: "The Upward Rain"
-slug: "the-upward-rain"
-created: 2026-08-16
-created-at: 2026-08-16T22:41:51-04:00
-canon: false
----
+My grandmother gave me a pair of socks to take to the bottom of the sea.
 
-# The Upward Rain
+“For your brother, Gran?” I said.
 
-At 06:11 the sea began to leave by falling upward.
+“He won’t have any.”
 
-Anouk Verren watched the first beads lift from the black water beyond the breakwall. They rose separately at first, each catching the work lamps, then in silver ropes. Within minutes the ropes became a sound like grain poured onto canvas. The open sea lowered while a white ceiling thickened above it, flat-bottomed and fixed over the coast. Rain striking the harbor reversed as it fell. Drops slowed, trembled, and went back to join the salt cloud.
+She had been six when the rain last went up. She remembered walking out of a city under the water to fetch help, and she remembered the fisherman who found her on the beach. In seventy-one years nobody had found the city. For most of those years it had been under two hundred feet of water, which ought to have counted in her favor.
 
-The oldest mast logs had been written by crews now dead. No one on the coast expected to work this day twice. Past the fifth marker, if the old charts were right, lay Namarra, the drowned king's court, where the legend still had him on his throne.
+I put the socks in my coat.
 
-Water remained under the loading pier and along the deep berth where the trawlers tied up. Beyond them, isolated pools shone on the emerging shelf. Mud did not dry merely because the weight above it had gone.
+“He hides when he thinks he’s in trouble,” she said. “Tell him I said he can come out.”
 
-Jessa Marn pulled the return line through Anouk's harness buckle and slapped the gate shut. “Say your ceiling.”
+Across the harbor, rain was lifting off the roofs. It went up in silver lines, straight through the gulls. A fishing boat settled onto its side and its crew stepped out ankle-deep in flapping mackerel. Farther out, the sea peeled away from the headland, uncovering a set of white steps broad enough for six people to walk down abreast.
 
-“Seven-point-two kilometres outward. No extension.”
+Tav Senn was already on the third step.
 
-“Turn signal?”
+He looked back. “I thought you’d have left last night, given the amount of cheating you generally do.”
 
-“Three pulses, continuous tone.”
+“I wanted to be sure you saw me win.”
 
-Jessa looked past her to Kasim Orrel. He was retaping a camera latch that did not need retaping. “And what do you do when I send it?”
+We’d spent eleven years getting to things just ahead of each other. He’d found the summer palace by following an old tax ledger. I’d found the winter palace by following him. Each of us had a publisher paying an advance for the first account of the drowned capital. Tav had spent his on a quarry hoist. Four men were assembling it on the headland above us, where he calculated the palace would be close enough to bring up its famous bronze bell.
 
-“Turn.”
+“How much can that thing lift?” I asked.
 
-“Say the rest.”
+“Twelve hundred pounds. Thirteen if nobody from the quarry is looking.”
 
-“Acknowledge, then turn.”
+“You budgeted for a twelve-hundred-pound bell?”
 
-“Good. Noon is my best guess for the sea coming back, and it is only a guess. The mast tells me pressure and cloud shear. It does not tell me when your channel fills.” She tapped the radio on Kasim's chest. “Primary records mirror to shore. Both recording streams running. Marker check every kilometre. Lines stay tied at the two cut channels. All gear is abandonable.”
+“I budgeted for one good day in my professional life.”
 
-Anouk rested a hand on her narrow orange sample case. Empty, foam-lined, almost weightless. “Understood.”
+By the time we reached the foot of the steps, the sea hung overhead in a rolling blue ceiling. A shoal passed across the sun and its shadows flickered over the sand. I could see the bell tower half a mile away. We ran for it until we found ourselves on opposite sides of a stone balustrade, in what had once been a public garden.
 
-Kasim glanced at the case, then at her. “Everything?”
+“There’s the lion,” I said.
 
-“Everything,” Jessa said before Anouk could answer. “Acknowledge.”
+There was a lion lying on its back in a dry fountain. My grandmother had insisted on that detail. She said it frightened her as a child because she thought it was dead.
 
-“Acknowledged,” Anouk said.
+Tav swung a leg over the balustrade. “Did she tell you where the bell was?”
 
-“Acknowledged,” Kasim said.
+“She told me where the kitchens were.”
 
-The exposed bottom widened by the minute. Weed lay in dark braids. Flatfish beat shallow hollows into mud. The air, chilled by kilometres of uncovered shelf, rushed seaward hard enough to shake the marker flags they had planted from boats during the previous week. Far overhead the cloud held the missing sea, its underside the colour of old salt.
+“Of course she did. She was six.”
 
-They crossed the normal low-water line at 06:34.
+The bell rang.
 
-At the first marker Anouk called range, wind and surface temperature. Kasim called the line knot and the marker's lean. Jessa repeated the time and made each of them acknowledge. It was tedious, ordinary, and the only reason Anouk's breathing settled.
+We both looked up at the tower. Its bronze bell was still there, green in places and furred with dead weed. Through the broken shutters I could see that it had no clapper.
 
-Then they came to a stranded pool two hundred metres across, its western end shaded by a broken lip of rock. Small silver fish crowded its rim. Egg ribbons covered the weed, and a dozen broad-backed juveniles worked their fins under the surface, stirring the water cloudy.
+The sound came again, thinner this time. Somewhere below us, someone was hitting a pan.
 
-Anouk's plotted route went straight through the eastern shallows.
+We found the kitchen in a sunken courtyard. Tav lay flat on the flagstones and peered through a grated opening at ground level.
 
-Kasim stopped. “North side.”
+“There’s a woman down there,” he said.
 
-“Adds four hundred and sixty metres.” She checked the range wheel, then the pool. “Possibly five.”
+“Ask her when the city sank.”
 
-“North.”
+I could hear him taking a breath to call down. Then he said, in an ordinary voice, “Hello. Yes. We can hear you.”
 
-There was no safe argument for crushing a nursery to save nine minutes. She disliked that he knew she would calculate one anyway.
+A fallen lintel had wedged the kitchen door shut. We worked at it with our iron bars. At noon we could just fit the tip of a bar between the door and the jamb. By the time we got the door open a handspan, the sun was low and the shadow of the bell tower stretched clear across the courtyard. Warm air came through, carrying the smell of onions.
 
-“Jessa, reachable pool at marker one plus eight. Juveniles, egg beds, likely oxygen stress by late morning. Sending coordinates. Shore crew to the landward edge, no farther.”
+The woman on the other side put her shoulder into it too. Together we got it open.
 
-“Received,” Jessa said. “I have a crew at the ramp. They choose what they can handle. Continue north.”
+There were thirteen people in the kitchen. The woman with the pan had flour on her wrists. A man held a baby in the folds of his shirt. In one corner a pot stood on a cold hearth, half full of soup. The woman told us she’d made it when the seawall broke. They’d been eating it for three days.
 
-Kasim had already started around.
+“Every evening the water comes back,” she said. “Then the lamps go out. Last time, a girl went through the drain to get help.”
 
-At three kilometres the shelf became a rumpled plain of silt. The anomaly had lifted roughly thirty metres of water off the bottom here, more farther out. Unloaded sediment vented gas in blisters that burst with a rotten mineral smell, then slumped into soft-edged bowls. Anouk kept them east of the largest pockmarks and took a section photograph at every change in grain.
+“How long ago?”
 
-Kasim angled toward a pale ridge barely higher than the mud.
+“Yesterday.”
 
-“That bends south,” Anouk said.
+Tav looked at me. His grandfather had been the fisherman who found my grandmother. The entry in his log read, *Child on north beach, talking nonsense. Gave her a blanket.*
 
-“It comes back.”
+“Seventy-one years,” he said softly.
 
-“After six hundred metres. My contour reaches marker four in three-fifty.”
+The woman wiped her hands on her apron. “Is she still coming?”
 
-“Your contour crosses breath ground.”
+“She sent me,” I said.
 
-She waited for more. He crouched and pinched shell gravel from the ridge, his silence deliberate.
+My grandmother had called her brother Pip. I went around the kitchen saying his name until I heard a shuffle underneath the biggest of the tables. A small bare foot withdrew behind a sack of flour.
 
-“Is that a measured condition?” she asked.
+“Your sister says you can come out.”
 
-“It is a route condition.”
+“She said stay here till she comes back.”
 
-“That isn't an answer.”
+“She can’t make it down the steps anymore. She can beat me to the front door if there’s a delivery, though.”
 
-“It was an answer before your institute changed it to ‘unverified coastal recollection.’”
+Silence. Then he asked, “Why can’t she make it down the steps?”
 
-The old wording was not hers, though it had appeared beneath her lead authorship. She had corrected *recollection* to *route tradition* in the second proof. She had not delayed publication when the correction disappeared.
+“She’s seventy-seven.”
 
-Anouk set her pole toward the shorter contour. “I'm taking three-fifty.”
+“What’s that?”
 
-“Not through the dark fans.”
+“An age.”
 
-“They are seep stains.”
+He considered that. “A big one?”
 
-He came off the ridge behind her and let three steps pass. “Left. Now.”
+“Enormous, if you ask her before breakfast.”
 
-The ground inflated beneath her boot.
+He came out far enough to see my face. I showed him the socks. One was longer than the other. My grandmother had had to pull the first heel out twice and had declared the second one good enough for a boy who never stood still.
 
-Kasim caught the back of her harness and pulled. The mud ahead opened without drama, a two-metre slab sliding into a hollow as pale gas hissed through it. Anouk fell to one knee. Her section probe, clipped along her pack, struck the edge and bent at the coupling.
+“She knows I lost mine,” he said.
 
-“Back on my prints,” Kasim said. “Heel to shell. Don't load the grey.”
+He put them on.
 
-“The stable strip is point-six wide.” She had not yet got off her knee. “Your left boot is eleven centimetres from the boundary.”
+We took the kitchen workers, their families, and a palace guard with a broken leg out through the garden. From the lion I could see the white steps on the far side of the channel. Water raced over the strip of sand we’d run across to get here. A plank swept past the foot of the steps and was out of sight before the guard caught up with me.
 
-“Then use the middle.”
+Above us the shoals had vanished into the dark. A drop hit the back of my hand. It stayed there.
 
-She did. Once on the ridge, she checked the probe. Its casing had split; the sensor answered with a salt-noise error.
+“The hoist,” Tav said.
 
-Jessa cut across their report. “Injuries.”
+It stood right where he’d put it on the survey, over the sheer side of the headland. His men lowered the basket when they spotted us. We put the guard in first, with the baby and three others. The guard gave up the better part of his seat so the baby’s father could keep both hands around her. It took the men on top six minutes to crank them up. I counted.
 
-“None,” Kasim said.
+While the basket came down again, Tav took the tally book from his pocket. He’d brought it to record the weight and condition of the bell. He asked those still waiting their names and ages. The woman with the flour on her wrists made him cross hers out and spell it properly. She leaned against his shoulder to watch him do it.
 
-“Anouk?”
+The second load went up. The rain was falling hard enough to make it difficult to see the top of the cliff.
 
-“No injury. Probe compromised. We lost four minutes, thirty seconds, plus route correction.”
+On the third descent, the basket came down crooked. One corner struck a shelf of rock and wedged there, ten feet above our heads. The cable went slack. Tav scrambled up a crease in the cliff, braced a boot against the rock and kicked. The basket dropped. So did Tav. He landed hard enough to sit for a moment with his mouth open.
 
-“I asked for injury.”
+“You all right?” I said.
 
-“None.”
+“I’d like that left out of the book.”
 
-“Acknowledged. You are both on the raised route now?”
+We got the last three kitchen workers into the basket. Tav lifted Pip after them, and Pip grabbed so hard at my sleeve that he pulled the seam open.
 
-Anouk looked at the shell gravel under her boots. It was too evenly graded to be a natural bar. “Yes.”
+“I don’t know which house is hers,” he said.
 
-“Say it, Kasim.”
+I got in. Tav caught the side to climb after me, then stopped. Water had reached the little boy’s ankles through the slats. Out past the garden a low white line was coming in fast. The sea was filling the channel.
 
-“Both on route.”
+Tav shouted up at the men to wind. Then he bent and pulled the basket clear of the cliff, so it could rise without catching the shelf again.
 
-They moved.
+“Get in,” I said.
 
-***
+“Once I’ve got it far enough out.”
 
-As the light strengthened, Kasim saw the ridge's repairs in sequence: fist-sized shell packed over older crushed beds, stone curbs reset with their worn faces turned inward, gaps bridged by slabs whose tool strokes came from different hands and different methods. The route rose no more than a boot above the shelf, but wherever the mud had slumped, it held.
+The basket dragged against his hands as it rose. He walked it out until he was nearly waist-deep, his face raised to judge the clearance. For a second I thought he might let it go and try to swim for the steps. Then he gave it a shove, jumped and caught the bottom with both hands.
 
-His grandmother's tide verse had named no king. It counted safe bearings from a split headland to a reef shaped like a sleeping hand, then to “the six houses at one stone.” At the institute table, spoken measures had become atmosphere while Anouk's contours became evidence. Since then he had learned to spend context carefully.
+The wave hit the headland. It threw us sideways, and one of Tav’s hands slipped free. I lay flat and reached between the slats. All I could get was two of his fingers. The woman who’d corrected her name wrapped an arm around my waist, and the man beside her reached over the rim and got Tav by the back of his coat. Together we held on until the water fell away beneath his boots.
 
-At marker five the pale ridge met what the old charts called the royal avenue. Anouk planted the range pole and stared at the cut face of a collapsed bank.
+We came over the lip of the cliff with Tav still hanging off the side. The quarrymen hauled him in by his trousers. He lay in the grass in the pouring rain and asked if anybody had looked at the bell while we were down there.
 
-“Stop,” she said.
+“It’s green,” I said.
 
-Kasim waited.
+He closed his eyes. “Put that in the book.”
 
-She scraped three narrow windows in the silt with her trowel, one above another. “The avenue surface crosses this lower storm bed. Twenty metres on, it sits above the upper bed. Farther west it cuts both. A single paved approach can't occupy three sediment ages unless it moved or was repeatedly rebuilt.”
+At my grandmother’s house, the back door was on the latch. It always was. I’d been after her for years to get a lock fitted.
 
-“Or unless it isn't an avenue.”
+Pip stopped in the kitchen. She was standing by the stove in her slippers, holding two bowls. I could see her looking at his feet.
 
-“That remains an alternative.”
+“You’re very old,” he said.
 
-He almost laughed. *Alternative* was Anouk's word for the door she left unlocked when she did not want to enter a room yet.
+“I’ve been hearing that all day.”
 
-He pointed down the pale route. “Three curb styles so far. Pecked sockets, split wedges, then the narrow chisel. Repairs come from both directions. This stretch was relaid after the west branch failed.”
+He watched her put the bowls down. Then he said, “I broke the blue cup.”
 
-“Can you reproduce that order from the marks?”
+“I know. I saw you put it behind the flour.”
 
-“Camera.”
+“I thought you went because you were cross.”
 
-She gave it to him instead of asking again. He recorded the joins, running one gloved finger beside the changes without touching them. Anouk laid scale tabs. Her paper notebook received a quick section: lower bed, upper bed, road metal, cut relationships. His route map received arrows for the repair sequence.
+She lowered herself into a chair. It took her a while. He stood exactly where he was until she held out a hand, and then he went to her and put his face in her cardigan.
 
-Between them, the two records made the royal avenue unlikely.
+“I went for help,” she said. “It took me a while to find somebody.”
 
-At 09:17 the ridge delivered them to Namarra.
-
-The legendary crown court stood only waist-high. Its roof and upper walls were gone, leaving ranks of stone cells open to the salt cloud. Square sockets were cut along the tops of the partitions. Pale lime coated some basins in thick, repeated layers; others held oyster scars and small branching reefs, still wet and bright. Rectangular absences lay between them where entire structures had been lifted from their seats.
-
-Kasim walked the perimeter first. Every opening had wear on the waterward edge. The supposed throne at the centre narrowed into two low wings, one face smooth from centuries of flow.
-
-Anouk stopped beside it. “Divider.”
-
-“Yes.”
-
-“Not a seat.”
-
-“No.”
-
-Wind moved through the empty cells with a bottle note. For a while they said nothing.
-
-Kasim knew the old public rendering: a gold-roofed hall, the drowned king holding court while divine rain swallowed his capital. Children along the coast knew it too. But these sockets had taken lids, stone slabs heavy enough to keep off gulls and storm wrack and light enough for two people to lift. The cells might have grown shellfish, nursed reef, or done both in different seasons.
-
-“Marks,” he said.
-
-At the base of the divider, shallow quarry signs repeated in clusters. He counted aloud while Anouk filmed.
-
-“Forked line. Two cups. Bar and notch. Closed eye. Three strokes. Crescent cut.”
-
-“Six groups,” she said.
-
-“Six sets of marks. Put it down like that.” He kept his finger clear of the last one. “Somebody will quote this back to us at a table.”
-
-She said it again for the recorder, in his words.
-
-The shell-lime told its own sequence under her lens: coarse white aggregate, darker repair, white again, then a red-flecked cap. Kasim found sockets narrowed with inserts, cracked lids pieced and reseated, and a threshold stone worn hollow by more feet than a ceremonial room should ever admit.
-
-Behind the cells, paired grooves ran seaward and upslope, toward a low rise farther out on the shelf than any of the markers. Dismantling scars stepped across the empty building seats: wedge cuts, lever bruises, clean gaps where fitted blocks had been removed rather than broken.
-
-“Haul line,” he said. His voice came out too softly for the recorder.
-
-Anouk angled it toward him. “Repeat.”
-
-“Possible uphill haul line. Components removed in an order. Lids first, capstones after. They had time.”
-
-“Or returned over multiple low-water seasons.”
-
-“Look at the socket fill. Same growth boundary.”
-
-She knelt, measured, then changed pencils. “Dismantling within one bounded interval is better supported. Planned retreat remains an interpretation.”
-
-“Better than a king who waited on his chair.”
-
-“It does not identify their politics, Kasim.”
-
-“I didn't say it did.”
-
-He turned away before they could rebuild the institute table here. There was work: six sets of marks, four lining phases, three lid sizes, a cell map to draw.
-
-He could call this much without calling the rest: a floodable reef-and-shellfish commons, kept by several work groups and taken apart along the haul line in what looked to him like a planned retreat. Beyond the mapped cells, his page stayed blank.
-
-***
-
-The red-flecked lining moved under Anouk's pick.
-
-Only half a millimetre, but enough to promise a clean flake. Mineral analysis could separate the repair phases, perhaps source the aggregate. She set the sample case beside the basin and slid a thin blade under the lifted edge.
-
-Kasim put two fingers on the case lid. “No.”
-
-“It's already detached.”
-
-“It keys the lining beside it.”
-
-“I need less than three grams.”
-
-He pointed, not at the flake but at the hairline cracks radiating into the damp wall. The basin had lost the water pressure that normally supported it. Even Anouk's breath seemed to trouble the surface.
-
-“You take that,” he said, “the next course opens.”
-
-“A consolidator can—”
-
-“No one gets here before the return.”
-
-She held the blade still. Three grams would turn *possible phases* into ratios, dates, provenance. Three grams could also take a palm-sized skin with it, and the water coming back would finish the tear.
-
-Anouk withdrew the blade. “Scale and oblique light.”
-
-Kasim released the case. “I'll hold the reflector.”
-
-They recorded the flake in place.
-
-At the seaward edge, however, Kasim kept looking toward the paired grooves. He and Anouk followed them past marker seven to 7.08 kilometres, where the grooves climbed through a tumble of dressed blocks. Beyond, the line ran on toward a dark ledge at the foot of the rise. Squared shapes sat on it in rows, like blocks set down to wait for the next haul.
-
-“That's where they set the first loads down,” he said. “Twenty minutes.”
-
-“Twenty-two outward at our present grade. Twenty-eight back if the mud remains unchanged.”
-
-“You can't know twenty-eight.”
-
-“I can bound it. We have forty-one minutes of return reserve, excluding a channel delay. At the ledge we'd have minus nine to plus four.”
-
-He stared uphill. The route annotations in his hand had become tight black layers. “One image. Not a survey.”
-
-“No.”
-
-“The verse ends at Namarra.” He did not take his eyes off the ledge. “Wherever they carried the stones, that's the next bearing. No one on the coast has ever had it.”
-
-“The ledge is beyond seven-point-two. I read that ceiling back to Jessa this morning, and you acknowledged it.”
-
-For three breaths he said nothing. Then he drew a hard stop across his map at 7.08 and wrote the bearing beside it.
-
-“Turn point,” he said.
-
-Anouk called it to Jessa.
-
-Static burst over the reply. “Turn confirmed. Cloud base has begun shearing east. Nothing in the mast logs has it this early. Start return documentation now, ten minutes maximum.”
-
-“We need eighteen,” Anouk said.
-
-“You have ten. Acknowledge.”
-
-A cold drop struck Anouk's wrist. Unlike the silver beads still streaming upward from exposed channels, this one ran down into her glove.
-
-“Downward rain at seven-point-zero-eight,” she reported.
-
-“Then it has started. Acknowledge ten.”
-
-“Ten acknowledged.”
-
-Kasim keyed his radio. “Acknowledged.”
-
-Anouk numbered section drawings and read only orientations and uncertainties into the recorder. Kasim corrected two lid orientations on his sheet and went on mapping repairs. The camera passed between them until salt condensed along its grip.
-
-At minute six Anouk's recorder gave a long digital chirp. Every level on its screen rose to white.
-
-“Salt bridge,” she said. She pulled the power. “Local file may be corrupt from 09:03.”
-
-Kasim had already spread her paper sections across the closed sample case. “Camera time is good. My route notes start at marker two.”
-
-“Your page order?”
-
-“Blue corners outward. Green return.”
-
-“Jessa, prepare composite ingest. One failed recorder. Sources are paper sections, annotated route sheets, camera audio and image.”
-
-“Ready. Before I take a single file, I want credit and handling terms on record.”
-
-Kasim looked at Anouk. Rain ticked downward among the upward streams.
-
-She said, “Joint discovery credit. Separate responsibility: Verren, sections and stratigraphic alternatives. Orrel, route tradition, repair sequence and masonry practice.”
-
-Kasim's hand stopped flat on the green sheets. She went on numbering the section in front of her.
-
-“Took you long enough,” he said.
-
-“Yes.”
-
-He looked back down at his notes. “The coastal archive gets full files. Same as you get, same as I get.”
-
-“Coordinates embargoed pending site protection review. Neither of us publishes them or authorizes removal alone. Checksums to Marn and the archive at transfer.”
-
-Jessa cut in. “I need each voice on all terms. Kasim first.”
-
-He repeated them, less neatly, looking at the grooves that continued uphill. Anouk repeated them after him. Joint credit; named separate responsibilities; full files to both of them and the coastal archive; two checksum recipients; location embargo; no sole publication of coordinates, no sole authority to remove material.
-
-“Received and mirrored,” Jessa said. “Archive handshake pending. Pack. Turn now.”
-
-Anouk snapped the latches on the empty sample case.
-
-***
-
-The first old channel filled before they reached marker six.
-
-Kasim heard it ahead, a low cluttering rush. Downward drops had become steady rain, collecting in every crease while open water continued to bead skyward from the deeper cuts. The mixed motion confused distance. A shallow runnel could look like a solid grey path until it folded around a stone.
-
-Anouk led them onto a series of sandstone ribs above the forming flow. She moved by numbers now.
-
-“Bearing two-eight-four. Rib width one-point-three. Gap in eleven metres.”
-
-“Your right side is rotten,” Kasim said.
-
-He struck the rib with his heel. The surface answered hollow. “Left seam.”
-
-She shifted without argument. At the gap he found a chain of fitted stones under the weed, remnants of the raised route, and placed each boot before waving her across.
-
-“Marker six line?” Jessa asked.
-
-“Visual,” Kasim said. “Channel between.”
-
-“Depth?”
-
-“Growing.”
-
-“I need a number.”
-
-Anouk crouched at the edge. “Eighteen centimetres at the staff. Plus four per minute, uncertain by one.”
-
-“Cross now. Acknowledge.”
-
-“Acknowledged,” they said, not quite together.
-
-The preplaced line bowed in the current. Kasim clipped in first and crossed sideways, testing for the buried curb with his toes. Halfway through, the damaged probe on Anouk's pack caught the line and swung her downstream.
-
-“Drop it,” he said.
-
-“The memory unit—”
-
-“Is salt noise. Drop.”
-
-She unclipped the probe. It vanished into the brown water. At the far bank the orange sample case wedged between two stones. Empty, it pulled hard enough to tilt her.
-
-“Case too,” Kasim said.
-
-She cut it free.
-
-At marker four the salt cloud darkened from below. What had been a ceiling became a hanging sea, mottled by currents no shore instrument could see. Jessa's continuous tone sounded in their radios, three pulses first.
-
-“We’ve turned,” Anouk said, breath clipping the words. “Why the signal now?”
-
-“Now it means time,” Jessa replied. “You have seventy-three minutes to the high line by present pressure trend. That is a warning, not a promise. Acknowledge.”
-
-“Seventy-three. Not a promise. Acknowledged.”
-
-Kasim pressed his transmit key twice before he had air. “Acknowledged.”
-
-Short of marker three, gas burst through the silt off to their right in a row of pale fountains, along the line Anouk had plotted for the direct contour. The mud sagged, and the contour vanished into a widening bowl.
-
-The nursery pool had overflowed its eastern rim, exactly where Anouk's original route would have taken them. The juveniles still circled in the deep centre. At the landward edge, two shore workers in orange suits had reached the basin with aeration packs and small transport tubs.
-
-The north side would cost eight of the seventy-three minutes, and she would already have that number.
-
-“North,” she said, before he could turn. “Four hundred and twelve metres.” She led them around.
-
-Past marker two their speech had worn down to parts.
-
-“Rib.”
-
-“Soft left.”
-
-“Line.”
-
-“Clipped.”
-
-“Foot.”
-
-“Found.”
-
-At marker one the archive tone sounded: three clean notes from Kasim's radio. He nearly stopped.
-
-Jessa did not let him. “Archive checksum matches both mirrored sets. Coordinates sealed. Keep moving.”
-
-Anouk breathed beside him, each exhale a small raw sound. “Paper?”
-
-“Inside layer. Dry.”
-
-“Camera?”
-
-He slapped the chest pouch. “Here.”
-
-That was all.
-
-They reached the high line as the upward beads thinned. Jessa came down the last stones, clipped a second rope into Anouk's harness, then Kasim's, and hauled without asking what they had found. Together they dragged the surviving packs above the breakwall.
-
-The salt cloud released before they cleared the instruments.
-
-The sea did not fall as drops. It came down as one white moving wall beyond the harbor, swallowing the exposed shelf from its channels outward. Wind flattened the three of them over the mast case. Jessa counted the latches as they crawled it inland.
-
-“One.”
-
-Kasim locked the lower catch.
-
-“Two.”
-
-Anouk locked the upper.
-
-“Cable.”
-
-“Clear,” Kasim said.
-
-“Say it, Anouk.”
-
-Anouk looked once toward the place where Namarra had been.
-
-“Clear,” she said, and they pulled.
+I went to the sink and wrung the sea out of my sleeve. Behind me she asked him which sock was too big, and he told her they both were, and she said good, he could grow into them.

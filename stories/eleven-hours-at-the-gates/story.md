@@ -1,173 +1,227 @@
----
-title: "The Weight of the Gate"
-created: 2026-11-14
-canon: false
----
+At six in the morning, the machines came out of the trees. There were so many that the watch mistook the first movement for wind.
 
-# The Weight of the Gate
+At six oh three, somebody rang the workshop bell.
 
-The invasion began at dawn. One of the farm towers went dark, then another, and in the light between them the first ranks of war machines came walking into the basin. Each machine picked its own way. At the third tower the ranks parted, and the nearest machine went up the hill alone. By the time it came down again that tower was dark too. The watch called down to the armory with their speed and the hour they would reach the gates. Eleven hours exactly. They had the length of the enemy's stride to a finger's width by now.
+“Five this evening,” said Tern from the watch. “That’s when the front rank reaches the outer gate.”
 
-Neris had her cheek against a cold breastplate and a hand full of grease somewhere the old suit used to have a hip. She asked the watch to send her a piece of the scout they'd brought down the evening before. By the time it arrived, she'd freed the hip enough to turn it. The chalk mark she made on the joint was the first evidence in forty years that the armor could be persuaded to stand again.
+Mara was lying beneath an old combat suit with a wrench in each hand. “Give me until six.”
 
-The scout's plating came up in the apron of a man who'd been driving wagons since midnight. He dumped it on the scarred bench, shook out his apron, and stood there yawning while Neris tried the suit's arc gun. The gun had been built to burn through steel. The dull white skin on the scout took the flare and cooled to a dark little flower. The man touched it with the tip of a finger.
+“I’ll ask.”
 
-“Want the rest of it?” he said. “I've still got it in the wagon.”
+She heard him go. A moment later his boots came back.
 
-“Use the wagon for people. If I can't get through this little piece, the rest won't help me.”
+“Do you want me to shut the door?”
 
-She left the gun on the bench. Through the cracked upper panes she could see the farm wagons crossing the stone road into Cairn End. The road rested on a ledge on the far side of the cleft. Here an iron hinge joined it to the city. When she was small her foster father would point out the stone shoulders that stuck out of the wall on either side of the gates. The road used to rise like the lid of a box and come to rest against those shoulders, covering the gates. It had stood that way for nine days. On the tenth day a blow split the drive and the road came down. Neris's mother, Linet Tann, had died defending the gates on that day. The city had paid for a likeness of her in clean white armor, with a red stripe so fresh it looked wet in rain. The actual stripe went under an ugly buckle where the suit had been struck.
+“Yes, please.”
 
-The farm wagons came over with people piled as high as hay. Every other human stronghold had fallen by winter. There was nowhere for the wagons to go after Cairn End.
+She had been allowed to make as much noise as she liked on account of the invasion. It was the one pleasant thing about the day so far.
 
-When the suit went down, the blow had jammed it with one leg folded and the right hand curled into the chest. There were still pencil notes on the armory wall from people who'd tried to get it to stand. Now and then someone had got it enough power to ask for a pilot. The little lamp on its collar had always answered the same way, with a flat red bar. Neris had grown up watching people swat that lamp with the heel of a hand.
+The suit had been standing in the corner of the workshop since the day it came home with her father still inside. Its guns took ammunition the city had stopped making before Mara learned to read. Its armor had a hole under the left arm that she could put her fist through. Over the years people had pinched its bolts, its seat cushion and one of its fingers. The finger propped open a window at the bakery.
 
-By the third hour the legs could move on the rig. The suit hung with its head off under a pair of long yellow lamps. Neris lifted the helmet onto a fold of clean cloth and pulled the diagnostic lead across her bench. Her hair was coming out of its knot and her glasses kept sliding down her nose. She pushed them back with her wrist and plugged the lead in.
+She needed it to lift a gate.
 
-“Neris,” said the helmet. “Daughter.”
+Above the city lay a reservoir. Below it ran a dry cut between two cliffs, wide enough for an army, which was why the army was coming that way. Forty years ago the city had shut the reservoir’s spill gate to keep its drinking water. Over the years people had built houses in the cut, then shops and schools. The outer wall went up across its lower end when there was nowhere farther uphill to build.
 
-Her hand stayed on the plug. The terminal went on tracing a steady cyan pulse.
+Open the spill gate and the lake would take the old route through town. It would carry everything down to the falls, including whatever was marching up. The watch was moving everyone above the old waterline. There wasn’t another city left to take them in. The last three streets were full of people carrying chairs and hens and bags that split on the stairs. They needed every minute until five.
 
-“Who is this?”
+At the bottom of the spill gate shaft, the lifting machinery had rusted into one piece. The suit had started life in a quarry. Under the guns and the armor it still had the arms that used to lift blocks of granite onto railcars.
 
-“Stave.”
+Mara had two other machines in the workshop that might have done it. One couldn't fit down the shaft. The other was holding up the ceiling.
 
-She had seen the name on the suit's old service slips under INTELLIGENCE. The armory never stocked anything for it. All its entries were dates and a dash.
+She pulled herself out from under the suit and connected its helmet to her diagnostic computer. A familiar message appeared.
 
-“I have you on the pilot channel,” she said.
+PILOT OF RECORD ONLY.
 
-“Your mother used to hold you right up to the helmet so you could hear me. You'd put a hand on the visor and go quiet.”
+“Your pilot of record is dead,” she said, as she had on every previous attempt. “We had a service. There were sandwiches.”
 
-She could hear small noises around the words, about the measure of a breath. The armor stood headless in the light. Behind it, the farmhouse bell the gate crew had borrowed for the evacuation rang three times. The drivers would be making another turn across the road.
+The speaker in the helmet crackled.
 
-“I can bring it all up now,” she said. “I'm going to have to get inside.”
+“Mara?”
 
-A flat red bar came on at the collar.
+She smacked the back of her head on the workbench.
 
-“What is it you think is going to happen to me?”
+“Mara,” the suit said again. “Daughter. Are you hurt?”
 
-“Your mother used to say we ought to go home at the same hour every night so you'd learn to go to sleep. You learned to wait for us in the dark. We walked you between the shutters until you fell asleep. She used to nod off, too. I'd take the weight of you both for a while.”
+She sat very still on the floor. There was a burr in the speaker that turned every breath into a little whistle. She remembered that whistle.
 
-Neris sat on the corner of the bench. As a girl she'd counted the birthdays her mother had missed and had never known how many of the days before them the woman had been home for. It had occurred to her to ask for the dates of the old battle and the disposition of the armor. She'd never asked anybody who had put her to bed.
+“You used to be in my bedroom.”
 
-“One Shoe,” Stave said.
+“Only when you were ill.”
 
-Neris looked at the helmet. That had been embroidered in little blue letters on the lining of the wool coat she'd come to her foster father's in. He hadn't known what it meant, either.
+“You counted the spots when I had chickenpox.”
 
-“The right one,” said Stave. “Always. You'd work that foot at me till I took it off.”
+“Two hundred and twelve. Your father told me to stop counting the ones you scratched off.”
 
-She picked up the cloth and wiped one side of the visor. Cleaned, it was the blue of a gas flame. She had spent half her working life getting an expression out of a needle or a motor bearing. The helmet gave her nothing she knew how to read.
+She stood, holding on to the bench. “I thought you were him for a second.”
 
-“There’s work I can do from here,” she said. “Will you move if I ask you?”
+“I know.”
 
-“Within the shop.”
+“Why did you call me that?”
 
-She plugged the helmet into the collar and helped Stave set its feet down. The left boot sank a little in an old crack in the floor. It took them two hours to get the boot to take any weight. When it finally did, Neris heard a tick down in the stone, and the iron shelving on the other side of the shop shivered.
+There was a long pause, and she wondered whether he had spent forty years trying to decide if he was allowed to.
 
-She had read about the weight field in the old books. With both feet on sound stone, the suit could spread a load into the whole ground underneath it. The books showed a pilot holding a shattered ceiling while crews went in and out. Neris had read the measurements and imagined a printer getting a decimal wrong.
+“When your father was angry with you, he said you were mine. When I was angry with you, he said you were his. We had a very efficient arrangement.”
 
-“Put a hand under this edge,” she said.
+Mara laughed. It came out uncomfortably loud. “You could get angry?”
 
-Stave got the fingers of one glove into the crack. For a moment the floor of the shop lay quite still. Then the edge of the slab came up and the grease that had been running into the crack began to run the other way.
+“You put jam in my knee.”
 
-“I felt that at my shoulder,” Stave said. “I'd forgotten the shoulder.”
+“You said you wanted to try it.”
 
-Neris took three steps toward the window. She could see a length of the road from there and at its city end the grate in the wall where the hoist had been. She went on looking at the grate till the edge of the raised slab settled behind her.
+“I said I wondered what it would be like.”
 
-“How far from here to the old hoist cradle?” she said.
+She put her hand flat on the helmet. Its metal was warm from the current she had fed it. Then she pulled a stool over and told him about the army.
 
-“Down a stair. Why?”
+When she was done, he said, “Have you eaten?”
 
-“The road is balanced on that hinge. The rest of it comes up if we can get it started.”
+“It’s been forty years. You get one good question.”
 
-“Show me where you'd have me put my feet.”
+“Have you?”
 
-She pulled up a drawing of the gate on the terminal. The empty cradle ran out under the first few feet of road beyond the hinge. It was cut into bedrock with a stair up to the city. She swung the drawing until she could look up at the underside of the road. Two stone sockets still marked where the old hoist had pressed against it. She could stand in the cradle and reach them.
+She found a sandwich in her coat.
 
-“I can keep the field even across the shoulders,” said Stave. “When the road turns in our hands, I need you to keep hold of it. If you lose either grip under load, the field collapses.”
+By ten they had the right leg working. At eleven the suit took a step and ground a steel drip tray into the floor.
 
-“Let me into the suit here. We can try it on the mill footing.”
+“Foot lifted before I asked it to,” Mara said.
 
-For a time there was only the noise of the fan on the terminal. She thought she heard the watch counting the march on its open line. Then came a click from the breastplate. The seams opened to show a lining the pale brown of an old boot.
+“I lifted it.”
 
-“The test circuit ends at the shop door,” said Stave. “I can take you out of any move you make.”
+“Why?”
 
-Neris took off her glasses and put them in her shirt pocket. She backed into the suit. As it closed she felt a rough place in the lining just beneath her left ear where Linet's hair must have rubbed it. She'd come into the armory barefoot in the summers when the old men were out and stood under the hanging suit to see whether she could touch its knees.
+“You were standing where it was going to land.”
 
-“Whose movement is this?” she said when her right arm lifted.
+“I know where I’m standing.”
 
-“Yours. You moved your little finger.”
+“You used to know that with jam in your hand, too.”
 
-“I've got a twitch there.”
+At noon she showed him the spill gate drawings. The quarrymen had built a place at the bottom of the shaft where a lifting rig could brace its feet. If she put the suit there, it could raise the gate high enough for the ratchet to catch. The old ladder ran up behind it.
 
-“I can feel it.”
+“How much time do we have to climb out?” he asked.
 
-The helmet made her voice immediate, as though she were talking to someone with their head right next to hers. As Neris walked toward a slab they'd once used as the footing for a rolling mill, Stave shifted her over each foot in turn. She could scarcely tell when it moved her. It was like walking with someone who knew how to carry the other end of a table.
+Mara turned the drawing around and showed him where the water would come through.
 
-At the slab, Neris set both hands under the edge. The field came on with a buzzing she felt in the fillings of her teeth. The slab lifted far enough for her to see the pale underside. Then something crumbled under her right toe. She got the other foot forward and began to find her balance. She was still finding it when the suit seized up around her. Her hands came away. Stave took a long backward stride and the slab came down with a noise that emptied the hanging tool rack.
+He studied it long enough that she could hear the people on the stairs outside, a man counting steps for someone behind him.
 
-“Open,” Neris said.
+“You have time to climb out,” he said. “Before I lift.”
 
-It opened. She stood with her hand against the breastplate, trying to get enough air to speak.
+“You can lift it empty?”
 
-“I still had both hands on it when you locked my arms.”
+“I can straighten my legs. In the right place that ought to do.”
 
-“I felt the slab turning.”
+She had known that since she saw him move his foot. It was the reason she’d brought the drawings over. For the past hour she’d been hoping he would see something in them she’d missed.
 
-“Tell me while it's happening. I could feel the floor under my left boot. Give me a second and I can put my weight there.”
+“I tried to get you out of the suit,” she said. “Back when all I could get out of you was words on a screen.”
 
-The light in the visor went and came back. In the quiet she could hear the men at the gates beating something into place, with a hammer large enough that they hit twice and rested.
+“I wondered who put my shoulder back together wrong.”
 
-“We'd left you with the gate crew in the watchroom,” Stave said. “We went back for you. Linet was hurt so badly by then I had to take every step for her. We got you as far as the inner gate. It was down. There was a slit for the chains above us. You lay in my palm and she had her good hand over you. When we reached up her hand slipped away. I pushed you through the slit. There was a watchman on the other side and he took you.”
+“Every part I disconnected took something with it. You forgot how to say my name when I pulled the left arm.”
 
-Neris thought of the bent right fingers, curled against the blow. She had worked them apart one at a time.
+“What did I call you?”
 
-“I kept my hands up after that,” Stave said. “I thought they'd reach in again for her.”
+“You kept asking where the little girl was.”
 
-Outside the shop a man shouted for someone to get the last wagon through. Neris went to the window. The wagon bed was bare all except for a woman holding two empty chicken baskets on her lap. It crossed above a pale greenness that stretched along the floor of the basin. The winter grain was three weeks from cutting. From the window she could still see patches of it rise and flatten in the wind.
+Outside, a hen got loose on the stairs. Four people gave it contradictory instructions. Mara heard somebody laugh and then somebody else start crying.
 
-The watch called two hours.
+“You still have to let me in,” she said.
 
-Neris got the arc gun off the bench and set it on the scrap scale. She stripped the other weapons from the suit. Without them there was room in the seat of the shoulder for the full travel of the arm. She had spent all morning freeing metal so those guns could turn.
+The suit was quiet.
 
-The gate crew had walked out as far as the hinge to furl a flag that had hung from the wall since Linet's battle. Wind from the cleft made the faded red cloth stiff in their hands. The woman from the wagon had been let through already. She stood in the shadow of the gate with the baskets and called up to them that it would tear if they pulled it like that.
+“Why did you keep his name on the lock?”
 
-“We can stand in the cradle,” Neris said. “My fingers in the old hoist sockets. If it's too much, you'll feel it first. Tell me. Give me a chance to get my feet under me, and I'll tell you when to let go.”
+“I kept his name on it while I carried him home. The city wanted me to eject him at the wall so somebody else could get in. I told them his heart was still beating.”
 
-“Once we're under it, there may be nowhere for me to take you.”
+“Was it?”
 
-“You got me through that slit in the gate. I'm here to ask you because you did. Will you give me the second I'm asking for?”
+“No.”
 
-Stave looked where she was looking. The red bar went out at its collar. The suit took a step and set both heels down in front of her. When it opened, the lamp showed green.
+Mara looked at the hole under the left arm. When she was six she used to put both her feet in one of the suit’s boots. Her father would pick the boot up with her in it and take one enormous step. She had forgotten the noise she made when he did it. She could hear it now.
 
-“Take us down the stair,” Stave said.
+“He’d have wanted you to bring him home,” she said.
 
-The gate crew had to clear a way through the cradle. By the time they called up that it was ready, the watch had stopped counting in minutes.
+“He asked me to.”
 
-Eleven hours after dawn they heard the front of the army reach the gates. A succession of blows went from one side of the wall to the other. Dust dropped in thin curtains into the hoist cradle. There was a view of the far lip of the cleft through the gap beside the hinge. Sand came down in little streams as row after row of feet knocked it loose. Stave pointed the helmet up, and Neris saw the road was shaking.
+She leaned her forehead against the helmet.
 
-Neris reached up to the underside of the road and set the heels of the suit's hands in the two stone sockets. They were far enough apart that the lining dragged at her back. Above her something made a sound as sweet and insistent as a spoon skipping on a dinner plate. She heard the watch yell for everyone to get off the gate platform. Another blow came down. Through the stone into her hands she felt the machines run.
+After a while the speaker clicked. “Will you take me down there, Mara?”
 
-“Sound stone,” Stave said.
+“Yes.”
 
-Neris tipped her head back and pushed. The field buzzed in her teeth as the load found the rock beneath her. Pressure drew her shoulder blades toward each other. She bore on it until a strip of light appeared under the far end of the road. The whole basin was there for a moment. She could see it between the road and the brink, down past shelves of stone to the strip of grain furred green above the dark earth. A machine running to reach the road caught the rising lip and hung there till the next one hit it. Both went down into the cleft in the sun.
+“Put the helmet on, then. I’ve got your name right this time.”
 
-There was a blow so close that Neris knew it had broken the gate. The left socket jumped. The heel of her hand came free and she caught its lip with two fingers. She heard the first of Stave's retreat in the whine of the hip she had freed at dawn.
+At four fifty-two, Mara walked the suit out of the workshop. Somebody had left its finger on the doorstep, wrapped in bakery paper. She didn’t have time to put it back. She tucked it into the pocket inside the cockpit with the sandwich crusts.
 
-“Hold,” she said.
+They went down the empty street. Through the helmet she could hear the machines coming. Each rank struck the road in the same rhythm, so the sound grew louder without growing faster. A woman’s washing still hung between two houses. The suit ducked to go under it.
 
-The left socket dragged at her two fingers. For an instant the field pulsed in her teeth. Her right hand was still seated. Stave braced her over her feet and took her weight, the way it had all those nights when there had been only a child to carry. Neris could move the slipped hand just enough. She got a third finger in, then the heel of the glove. She felt Stave feel it, and the two of them rose.
+“You could have walked through that,” Mara said.
 
-The far end of the road went up over the last light. The machines on it slid toward the broken gates. As the angle steepened, their legs folded under them and they spilled off either side into the cleft. For a moment Neris could see the gates above the hinge, open at the middle with one half buckled inward. The road rose across them until it struck the stone shoulders on either side. The hinge tore loose. The road slipped a little and stayed where it was, leaning on the shoulders. Far off, where the road had used to lie, the next machine reached the brink and stopped. The whole length of the cleft lay between it and the city now.
+“It’s clean.”
 
-In the cradle the whole front of the suit was gray with dust. Neris could see the ridge of each of its knuckles sticking out of the sockets. The road held of its own weight.
+At the shaft they found Tern leaning on the rail with two radios.
 
-“Ready?” said Stave.
+“Last family’s up,” he said. “Bakery woman went back for her starter. She says if it gets wet you can all eat porridge.”
 
-She let her fingers uncurl. The suit let its hands down.
+“Did she get it?”
 
-The stair was choked with fallen stone. Far above, a gate worker lay down beside the raised road and peered through the gap. Someone lowered a rope. A voice called down to ask how many were alive.
+“She got somebody else’s starter. There’s going to be a meeting.”
 
-Neris put her hand flat to the inside of the breastplate.
+Mara laughed, and Tern grinned at the armor as though he could see her face through it. He passed her a radio for her belt and took the other one upstairs.
 
-“Two,” she said.
+The shaft had been built for machines of the suit’s size. It was still a tight fit. Twice Mara put her boot where she couldn’t see a rung and felt the suit check her weight until she found it. At the bottom, a little stream leaked under the gate. It ran around her feet. On the other side of that steel was enough water to cover the roof of every house they’d just passed.
+
+She walked into the recess and set the suit’s heels against the stops. The right heel slipped. She tried again. This time it seated with a knock she felt through her teeth.
+
+“Hands up,” she said.
+
+They got the good hand under the lip. The one with the missing finger went in crooked. Mara leaned on it until the palm sat flat. The gate moved a fraction. Cold water struck the breastplate.
+
+“Good,” said the suit. “Get out.”
+
+The cockpit opened. She stepped onto the ladder, then reached back into the pocket.
+
+“What are you doing?”
+
+“Getting your finger.”
+
+“What for?”
+
+She had no answer that she could say aloud. She closed her hand around it.
+
+Tern’s voice came over the radio at her belt. “First rank at the outer gate. Five o’clock.”
+
+She could feel them now through the ladder. A steady tremor in the rung under her hand.
+
+“Will you be able to tell when I’m out?” she asked.
+
+“You used to skip the last rung and jump. I could hear you from the other end of the house.”
+
+“I don’t do that anymore.”
+
+“Good. It always frightened me.”
+
+She climbed six rungs. When she looked down, the suit was standing in the leaking water with its arms over its head. She had spent all day trying to get that stance out of it. Now she wanted it to put its arms down and follow her home.
+
+“Did I ever call you anything?” she asked.
+
+“Tin,” he said. “You were very small.”
+
+“All right, Tin.”
+
+Mara climbed to the top. She put her boot on the last rung and stepped over onto solid ground.
+
+“I’m out,” she called down.
+
+“I heard.”
+
+The gate started to rise. She heard the ratchet catch once, then again. On the third click the shaft filled with a sound so big it seemed to come from above her.
+
+The spillway took the washing first. The line snapped and a white shirt sailed out over the roofs. Then the water broke the front windows of the bakery and went through the houses on both sides of the street. At the bottom of the cut, the outer gate bowed outward. Through the gap, Mara saw the machines still advancing. The ones in front disappeared so quickly it took the ranks behind them several steps to turn.
+
+The old wall went down. For a moment the entire width of the cut was moving, roofs and machines and the green tops of trees. Then it all went over the falls.
+
+Late that night, Tern found Mara sitting on the high steps with the baker. Below them, moonlight lay on the water where the workshop had been. The baker had made a pot of porridge over a little fire. She had enough bowls for three, and one spoon.
+
+Mara washed the grease off the steel finger and tried it. It was exactly the right shape to get the last of the porridge out of a bowl.
+
+Her father would have told her to pass it over when she was done. Tin would have wanted to know what it tasted like.
+
+“Needs jam,” she said, and handed it to Tern.

@@ -1,375 +1,171 @@
----
-title: "The First People"
-slug: "the-first-people"
-created: 2026-08-31
-created-at: 2026-08-31T21:44:43-04:00
-canon: false
----
+The oldest door in the universe had a goose problem. My father had just propped his wrist screen against a bollard to show me the goose when every bell in my station went off.
 
-# The First People
+“Is that you or me?” he asked.
 
-Rain had got into the census of the living.
+“Me. Stay there.”
 
-Heshi lay half out of her courier shell with one hand clamped over the spindle at her breast. Water ticked against its cracked face. Each tick disturbed the lights inside: routes, vessels, shelters, the last confirmed populations of worlds that had stopped answering. She dragged the spindle under her coat and tasted blood behind her teeth.
+“I was going to. It's got my lunch.”
 
-Above her, the road she had fallen from closed to a white scratch in the clouds. It should have gone dark. Instead it pulsed once, faint and regular.
+By the time I reached the control room, the door had begun admitting ambassadors without their luggage. This was how I knew the emergency was real. Ambassador Nemi of the Nine Shoals had once held up a funeral because his ceremonial pool was six centimeters too shallow. Now he came through in a galvanized laundry tub, working a paddle furiously with all four hands.
 
-The pursuer had kept her wake.
+“Mara,” he said. “Get us Earth.”
 
-She pushed herself upright. The shell had furrowed a strip of black shingle and struck a stone wall hard enough to turn one wing inside out. Beyond the wall stood a low house with rain running down its windows. No towers. No guard vessels. No assembly of the legendary elders who had laid paths between stars before Heshi's kind had learned to shape glass.
+I held up my wrist. My father waved.
 
-Only a lamp came bobbing around the wall.
+“Is there another Earth we could speak to?”
 
-The person carrying it wore a yellow rain coat over loose sleeping clothes. Human, if the old descriptions had not become ceremonial nonsense: two arms, blunt face, bare head gone silver at the sides. He stopped when the lamp found her.
+“He keeps the first door running. This is the Earth you want.”
 
-His mouth moved. Heshi's translator, wet and failing, said, “Does your body dispute covering?”
+Nemi stopped paddling.
 
-She drew herself straight despite the pain along her ribs. “To the first hearth, from the darkened houses of the later sky, I bring the count of those still breathing.”
+Behind him, the wall filled with observatory feeds. In one of them a blue star stretched like a drop of water about to fall. Then it fell. The camera kept looking at the empty place, and a moment later the feed went black.
 
-The translator told him, “Old mud property. Dependent animals remain in inventory.”
+I knew that star. I'd spent a summer on its second planet teaching dockworkers how to swear in six human languages. They'd taught me to swim in a liquid that could remember where you had been.
 
-The human stared at her. “Right,” the translator rendered. “We'll try that indoors.”
+“How many?” I asked.
 
-He approached slowly and held out a silver sheet. Heshi recoiled. He stopped at once, opened it around his own shoulders, then pointed from the sheet to her and raised his brows. It was for warmth.
+“Forty-one confirmed,” Nemi said. “In seventeen galaxies.”
 
-She took it. He turned immediately to her wreck, crouched beside the split hull, and reached for the emergency core.
+A voice came from the station's public address system. It was warm and deep and had an odd little catch before each sentence, as though its owner were perpetually about to laugh.
 
-“Do not touch that.”
+“We ask that you remain calm. Your star has been selected for collection.”
 
-This time the translator produced a burst of static followed by, “Hands are forbidden.”
+Nemi hurled his paddle at the speaker.
 
-“Excellent. A clear sentence.” He pulled the core's cable free.
+The people doing this called themselves the Continuance. They'd been born around a small red sun and had calculated, very early in their history, the day it would die. Apparently they'd spent the intervening centuries taking it personally.
 
-Heshi lunged, slipped on the stones, and caught herself against the wall. The pale pulse above the clouds quickened.
+Now they'd found a way to open a door inside a star and draw the whole thing through. They were putting the stars somewhere they could use the energy a little at a time, for as long as their arithmetic said they would need it. They'd sent everyone a brochure. It included a page for children.
 
-The human pointed up. “Your ship was shouting where it landed.” He pointed to the dead cable. “Now it isn't.”
+“How soon?” I said.
 
-She looked from the core to the sky. The pulse slowed again, searching.
+Our station computer sketched the beginnings of a doorway inside our sun. Nine minutes until it opened. Around us, the ambassadors began phoning home.
 
-He dragged a tarpaulin over the shining half of the shell, using stones to hold it down. What had looked like desecration became concealment, performed with the irritated economy of someone covering a leaking woodpile.
+“Mara,” my father said from my wrist, “put me somewhere I can see.”
 
-“Martin,” he said, touching his chest.
+I set him on the console. The goose had gone. Behind him I could see grass, the iron railing my sister broke her front tooth on, and a low brick building that looked like a public toilet. Inside it was the machine from which every door in the universe descended.
 
-The translator offered *harbor*, *male offspring*, and then the sound itself.
+My father looked at the diagram for a while.
 
-“Heshi.”
+“I can close the first door,” he said.
 
-“Ash?”
+“We've been closing doors,” Nemi said. “They open inside suns anyway.”
 
-“Heshi.”
+“All your doors are pieces of this one. We cut the first piece off and took it to another star on a ship. Then we cut more. There's one hole in space and an awful lot of places you can get into it. I can let the hole close.”
 
-“Heshi.” His second try came close enough. He tipped his head at the pulse in the clouds, then pointed toward the house. “Unless you'd rather explain that in the rain.”
+Around us the calls to home got quieter.
 
-She understood the pointing, if nothing else, and followed.
+“How many doors would that leave?” Nemi asked.
 
-The first house of humanity had three rooms, a stove that smelled of scorched leaves, and a bucket under a ceiling drip with a towel folded in its bottom to quiet the splash. Martin moved the bucket two finger-widths before he did anything else. Heshi had crossed the occupied road under fire. She had watched three escort vessels flower soundlessly in vacuum. The oldest living people in the cosmos had given the leak its own towel.
+My father looked straight at me. We did the arithmetic everyone with family on another world was suddenly doing.
 
-Martin sat her near the stove, put a dry cloth beside the census spindle without touching it, and worked at a panel in the wall. He got the first sequence wrong and had to start again. The panel's glass filled with symbols too old and simple to be mistaken: the basal route marks from which every younger script had grown.
+Earth was two million light-years away. I'd been there three Sundays ago. My father had sent me home with a jacket I said I didn't need, and I had left it on the back of his kitchen chair to make a point.
 
-Heshi stood so abruptly that the room tipped. “You know the road.”
+“How long to open another one?” I asked.
 
-“Some of it.” He spoke slowly, watching the translator struggle. “You came down the old road. Nothing has come down it in all our records. We listen anyway. I am a listener. Civilian. Night rotation.”
+“We spent eleven million years figuring out how to open this one,” he said. “I'd hope someone would beat our time.”
 
-“Bring those who decide war.”
+Nemi's claws made small ticking sounds against the bottom of his tub. “You would do that? For us?”
 
-The machine said, “Deliver owners of violence.”
+“The bastards are taking stars,” my father said. “Of course I would. When can I?”
 
-Martin's expression closed. “We don't have owners.”
+I pulled up the traffic display. Between the ships in the doors and the ones waiting to go through, I counted eighty thousand.
 
-“Commanders. Elders. The authority of your people.”
+Some were freighters. Some were people rushing home. Most were coming from systems where stars had already been taken. We still had twenty-three refugee ships due at our station alone. They had been waiting at the other end while the ambassadors came through with their emergency priority.
 
-“I can call people. I can't summon humanity to the kitchen.”
+I looked at Nemi. He was looking at the same list.
 
-She struck the spindle with two fingers. Nineteen lights flared, then seven more, dimmer. “Your children are being extinguished.”
+“Give the ferries our berths,” he said. Then, when his aide made a small sound, “I'm already in a bucket, Sov. How much worse can it get?”
 
-“Not children,” Martin said.
+The station computer worked out how fast we could empty the doors. Groups of arrivals lit up across the board, one system after another squeezing people through. We got most of the way down the list before the computer started marking ships in red. Their scheduled arrivals were after our sun would go.
 
-The refusal shocked her more than the room had. Every plea carried the old kinship. First hearth, later houses. First voice, answering voices. The words were why she had kept moving after there was no one left to order her onward.
+I cleared every commercial lane into the station. Other stations began doing the same. One of the ambassadors took over our phone and started explaining to her homeworld how many people it could take if it used its reservoirs for landing. She had come to our station that morning to argue over the price of water.
 
-Martin looked at the translator's text and rubbed both hands over his face. “No. I mean, they're not ours, we never... Start again. Less ceremony.”
+For six minutes the universe did its best.
 
-“Ceremony preserves precision.”
+Then the Continuance spoke again.
 
-The translator said, “Incense keeps knives sharp.”
+“You are disrupting a collection that will provide for more lives than currently exist.”
 
-Martin looked at that for a moment and let it go. He touched the wall panel. Somewhere below the house, something answered with a note so low Heshi felt it through the chair. Lines of human script moved across the glass. The translator caught fragments.
+Nemi fished his paddle out from under a chair.
 
-ORIGIN SIGNAL UNCERTAIN.
+“How fortunate for you,” he told the speaker, “that every one of them agrees with you.”
 
-FOREIGN CORE ISOLATE.
+The diagram of our sun changed. The doorway inside it had begun to widen. The countdown took forty seconds off itself.
 
-KEEP WITNESS PRESENT.
+My father went into the brick building. I heard the old door scrape the floor. It had made that noise all my life.
 
-“They are listening,” Martin said.
+“I'm ready,” he said.
 
-“Who?”
+Across the universe, the traffic indicators went dark as the last ships came through. Three remained at our station. A freighter came out sideways, shedding cargo. The next ship was a school ferry with rain streaking its windows. Its pilot cleared the mouth so fast he put the nose through a customs office.
 
-“More people than fit in my kitchen.”
+The last ship had no picture on its feed. Just an open microphone. I could hear somebody breathing hard and the familiar chime that meant a passenger had pressed the button for assistance.
 
-He was joking. Heshi could tell because the translator marked the sentence as a probable apology, which was how it handled most human humor. She could not tell what he was apologizing for.
+“Blue Finch,” I said, “give me your position.”
 
-The spindle gave a warning tremor. She put it on the table and unlocked the cracked face. A field of points spread across the ceiling, jittering whenever rain struck the roof. Martin reached for a lamp, then understood and turned every light off. Darkness made the room large enough.
+A woman answered. “I can see your lights. Will you hold them steady? They keep going round.”
 
-Heshi touched the oldest route in the census. A thread ran from the point above the table to six others, then branched until the ceiling shone. She closed her fist. A third of the branches vanished.
+I looked down at the station's arrival beacons. They were sweeping in their ordinary slow circle.
 
-“The road is taken,” she said. “They enter at one living world and leave at the next. They offer peace. They take routing. Then no message leaves except theirs.”
+I stopped the sweep. Below us, people in the glass concourse put down their bags and stood watching. The woman's breathing slowed. The chime went off again.
 
-Until the pursuer, a dispute on the road had meant late cargo, offended envoys, sometimes a duel held well away from the controls. No people had tried to own arrival itself.
+“Please remain seated,” she said, managing to sound genuinely cross. “I will come and see what you want when we land.”
 
-Martin watched the absent lights. “How many?”
+On my screen a bright thread of gas lifted out of our sun.
 
-“Worlds?”
+“Dad.”
 
-“People.”
+“Here.”
 
-There was no ceremonial answer for a count that changed while one spoke it. Heshi showed him the spindle. Most of its records carried margins wider than the numbers.
+“I left my jacket.”
 
-He fetched a shallow box from under the panel and spilled its contents across the table: ceramic counters, coils of wire, little weights. Listening tools, perhaps. Or the remains of several household repairs. Heshi placed one counter beneath each confirmed refuge. Martin marked lost routes with wire. When she could not make the translator understand an occupied junction, she seized his wrist, moved his finger down the branch, and closed it over the route. He nodded and bound that section in black wire.
+“I know. I put it on just now.”
 
-They built the war between them without another successful sentence.
+For a second I couldn't say anything. Through the open microphone I heard the little chime once more. I turned up the lights.
 
-At last Martin pointed to the pale scratch pulsing beyond the window. He set one black-bound counter at its end, then tapped the table.
+The Blue Finch came out of the door with one wing low. It was an ugly old ferry. There were faces in every window. The pilot straightened it up so gently that the people on one side of the concourse began to clap before the people on the other side could even see it.
 
-“Coming here?”
+“Through,” I said.
 
-Heshi nodded. He pointed to the spindle, then to the black-bound counter.
+I heard my father take a breath. I heard the scrape of his sleeve.
 
-“Why bring your count to Earth?”
+The door vanished.
 
-“The road begins here.”
+For eleven seconds our screens showed a thin bright scar across the sun. Then it folded in on itself. The gas that had lifted came down. Somebody in the control room said, “There you are,” with the tenderness you'd use for an animal that had finally come out from under the bed.
 
-He made a small, impatient motion. Obviously. Why else would his wall know the root marks?
+I picked up my wrist screen. It was still showing the last frame. My father had set it on the floor while he worked. I could see his boots and, above them, the hem of my jacket.
 
-“No,” Heshi said. She pushed aside the younger routes and found the deep date layers. The spindle stuttered over intervals too large for its display. She drew the first line alone from Earth into an empty part of the table. No answering worlds. She added another line. Still none. Another. Around them she placed bare counters for seas not yet alive, stone worlds, clouds that had not yet learned the chemistry of breath. Only much later did she set down the counter for her home.
+We had been alone once. Every human child learned that. For millions of years we had pointed our instruments at the stars and asked if anybody was there. The first answer came from a shallow sea under an orange sun. The message took eighty-six years to reach Earth. It said, *Yes. We can hear the clicking. Is that you?*
 
-Martin stopped moving. His eyes went back along the bare counters, from Earth's first line to the counter for her home, and his lips moved as he counted them.
+I'd always liked that they asked about the clicking.
 
-The wall panel had begun checking her dates against records below the house. Human symbols multiplied. She could not read the detail, but she knew the shape of agreement: error narrowing, measures locking, separate clocks finding the same past. The wall reached farther back than the road, into the oldest living strata of Earth. Their date settled beneath every cradle in the census. Earth had begun living first.
+By morning, we had found beds for most of the people who came through. The pilot of the Blue Finch turned up in the control room with a little boy who had rung the assistance bell three times because he'd dropped his biscuit. She'd promised to help him find another.
 
-“We listened,” Martin said. “There was nobody.”
+There were biscuits in the emergency supplies. I gave him two. While he ate the first one, I told him about the goose that had got my father's lunch. He wrapped the other biscuit in a napkin for someone he expected to see later. I let him keep the napkin.
 
-Heshi touched the young counter that stood for her world.
+Nemi found me at the old radio array that evening. He had acquired a proper chair and a bottle of something to pour into it. He offered me a swallow. It tasted like a penny somebody had been saving in a lemon.
 
-“Not yet,” he said.
+“What are you doing?” he asked.
 
-While Heshi's oceans were still warm poison under a young sun, humans had sent machines outward. They had built empty stations around stars where no mind existed to use them. The road had waited through ages for travelers not yet born.
+“Sending a message home.”
 
-Martin stared at the dates with no triumph at all. “Somebody kept the receivers on.”
+He watched me turn the array. It had been built for talking to ships in the system. It took up half a hillside. Getting it to point so far up made the whole building groan.
 
-Heshi swept the later lights back into the sky. “Then take back your road.”
+“When will it get there?”
 
-The translator rendered it perfectly. Martin sat down. For the first time that night, he looked old.
+I told him.
 
-“We can't take it back,” he said. “We can burn it.”
+He set the bottle down. “What do you say to somebody who'll hear you that far from now?”
 
-He opened a red cover beneath the wall panel. There were two empty sockets inside, one shaped for a human hand and one for incoming route data. Heshi understood before his explanation survived the translator. A root failure sent through the oldest layer would run outward faster than any vessel. It would force whatever it could from transit and destroy the rest of the fast lattice behind it. It could not pick which branches to keep, and nothing could be rebuilt from the captured stations. The enemy would have no road. Neither would anyone else.
+I thought about the first people who'd asked that question. Their lives were short, even by my father's standards. They'd sent whole dictionaries. They'd sent the sound of rain and a picture of a hand. They must have wanted so badly to know who would get it.
 
-“Burn it, then,” Heshi said.
+I opened the microphone.
 
-Martin did not reach for the sockets. He pointed to the counters, one by one. A refuge whose atmosphere scrubbers came by road. A vessel between stars. A habitat supplied from a system with no habitable world. The translator lost his qualifiers, so he wrote numbers in the condensation on the window. Transit loads. Food intervals. Days by road becoming months by the fastest human craft, months becoming years. Heshi watched him make the cost too plain to turn into legend.
+“Dad,” I said. “The ferry made it. Our sun came up this morning. We could see it from the kitchen where we were making breakfast.”
 
-“I did not come to ask this.”
+Outside, the landing field was still full of people. Somebody had brought a kettle out to the pilot of the Blue Finch. She was sitting on the grass with her shoes off.
 
-“What did you come to ask?”
+“The boy on the ferry says to thank you,” I said. “He'd like to know what happened to the goose.”
 
-“For the first people to lead.”
+I took my finger off the switch. A moment later I pressed it again.
 
-“Lead what?” He pointed at the scratch beyond the window. “Anything we send goes up that road, and whoever's chasing you is sitting on it.”
-
-She had no answer. She had imagined fleets older than her species, weapons reserved by wise hands, perhaps a command spoken in the first language that would make the road obey. She had brought humanity a child's version of age: age without ruin, without forgotten techniques, without arguments conducted beyond a kitchen wall.
-
-The pale scratch in the clouds became a steady line. Every light in the room came on.
-
-The voice from the wall was smooth, free of static, translated before it finished speaking.
-
-“First cradle, you are being invited to remain outside a containable dispute among younger civilizations. Release the courier and abstain from damage to common transit. Your safety, autonomy, and continued access will be guaranteed.”
-
-Heshi's hand closed over the spindle. “They found the house.”
-
-“I gathered that.” Martin looked at the red cover. “They also speak our language better than you do.”
-
-“They took our translators.”
-
-The voice continued. “The courier carries corrupted traffic data and cannot calculate the consequences of the action she proposes. You may preserve your people, or condemn peaceful worlds to isolation and death. There is no third responsible choice.”
-
-Martin gave a brief, breathless laugh. “Blackmail with a service guarantee.”
-
-The translator said, “A kettle repaired by threat.”
-
-Heshi struck the table. Counters jumped. “My home used kettles while they entered it.”
-
-Martin's smile vanished. “I'm sorry.”
-
-The apology was direct enough that even the translator left it alone.
-
-“Give me to them,” she said. “Keep the census closed. They may pass Earth.”
-
-“They may.”
-
-“Your people live.”
-
-“And the ones up there keep every door.” He touched the wire leading from Earth, not looking at her. “Giving them you doesn't make them forget the addresses.”
-
-Below the house, the low note changed. The wall filled with terse fragments, appearing and vanishing too fast for Heshi's translator.
-
-HOSTILE UNIVERSAL ROUTING: CONFIRMED.
-
-ROOT ACTION: CONDITIONAL.
-
-NO SAFE CLEARANCE WINDOW.
-
-LIVE TRAFFIC CENSUS REQUIRED.
-
-Martin read them twice. “Earth will burn the roots if we can reduce the transit loss.”
-
-Heshi covered the spindle with both hands.
-
-The census was not merely traffic. Hidden inside its uncertain counts were the last receptive stations beyond occupied systems, shelters whose transmitters stayed silent, vessels drifting dark beside the road. Connecting it to the root would let Earth see them. It would also let the pursuer see the connection before the burn reached every branch.
-
-“Your machine asks me to expose the living.”
-
-“Yes.”
-
-“If I refuse, you burn without them.”
-
-Martin looked at the counters rather than at her. “Or we don't burn.”
-
-The perfect voice returned. “Close the foreign device. The courier's surrender remains acceptable. Every death after this offer will result from your refusal.”
-
-Heshi's hand moved toward the spindle latch.
-
-Martin did not stop her. “I need the census,” he said. His humor was gone now, and he sounded less sure of himself without it. “I don't have a clean way to ask for it.”
-
-She waited for persuasion. He only stood beside the red cover while rain worked at the house and the pursuer's line thickened in the clouds.
-
-All the authority Heshi had left came from people who might already be dead. They had trusted her with the count because a count could make loss harder to disguise. They had not authorized her to reveal the shelters. They had not authorized her to let the enemy inherit every route between them, either.
-
-She put the spindle into the empty socket.
-
-Its lights went white. Across the ceiling, hidden points appeared one after another.
-
-The pursuer's line flared.
-
-“They see it,” Heshi said.
-
-“So do we.” Martin pressed his palm into the human socket.
-
-The room asked a question in both their languages. Heshi's version reached her without the word that distinguished consent from command, and she answered it as she would have answered the elders who sent her. “Your machine commands it.”
-
-Martin pulled his hand away. “No. It has to be clear.” He pointed to her, then to the connected spindle. “Do you choose to hold this open?”
-
-The line beyond the window widened until the clouds shone from within.
-
-“I choose it.”
-
-“That translated.”
-
-He set his hand back into the root.
-
-The census poured itself through the house. Heshi saw transit burdens race along the ceiling: cargo, passenger clusters, vessels under concealment, the dim intermittent marks of damaged craft. Earth answered in changing intervals. Hold. Release. Hold.
-
-The root intended to burn outward in one wave. Heshi caught Martin's sleeve and dragged the black wire on the table into a curve. Her damaged census was late along the occupied branches; a single wave would reach three passenger clusters before their emergency ejection marks arrived.
-
-“Wrong order,” she said.
-
-“Show me.”
-
-She could not say it. The translator gave him *funeral before door*. She tore the wires from the table, laid the shortest branch over the longest, and moved his finger from Earth outward in staggered steps. Then she made three quick fists, throwing imaginary vessels clear.
-
-Martin watched once. “A rolling burn.”
-
-He sent the shape into the wall. The answer came back with a delay long enough to feel like refusal.
-
-SEQUENCE POSSIBLE.
-
-LAST BRANCH MARGIN UNKNOWN.
-
-The pursuer opened the road above them.
-
-For one instant Heshi saw a black geometry behind the clouds, too large to be sky. The spindle bucked in its socket. Several hidden points went red.
-
-“Now,” Martin said.
-
-“The outer vessels—”
-
-“Now, Heshi?”
-
-She checked the damaged intervals. There was no honest answer, only a narrowing range with lives on both sides of it. Wait and the pursuer would enter intact. Burn and one passenger cluster might still be inside the last branch.
-
-The polished voice said, “You have mistaken uncertainty for permission.”
-
-Heshi thought of the escorts disappearing behind her, each one buying another uncertain interval. She thought of her home counter, small and late on humanity's table.
-
-“Now,” she said.
-
-Martin closed his hand.
-
-Nothing exploded. The stove continued to tick. Rain whispered against the glass.
-
-On the ceiling, the first route folded.
-
-Its travelers spilled from the census in a scatter of emergency marks. Some resolved into nearby systems. Two vanished. Before Heshi could count them, the next route folded, and the next. The burn ran not like fire but like a door closing through a house too large for sound. Signals broke in the middle of words.
-
-“—outside, three hulls, one—”
-
-“Pressure holding. We require—”
-
-“Do not send through the—”
-
-Then those branches were dark.
-
-The pursuer drove forward. Its black geometry emerged from the cloud line as the road collapsed behind it. For a terrible breath it had crossed whole, a weapon at the first cradle with no fleet standing before it.
-
-Then the route under it died.
-
-The geometry lurched. Light stripped from its edges. It did not fall; something from Earth caught it beyond the rain, slow human craft moving into place on instruments Martin could see and Heshi could not. The wall gave only fragments.
-
-ONE HOSTILE VESSEL PRESENT.
-
-REINFORCEMENT PATH ABSENT.
-
-CONTAINMENT ATTEMPT IN PROGRESS.
-
-No one in the kitchen cheered.
-
-The last outer branch remained lit. Heshi's passenger cluster crawled toward its ejection margin while the pursuer's broadcast fractured around it.
-
-“—avoidable deaths—your primitive action—final opportunity—”
-
-One vessel cleared. Four. Eleven.
-
-The branch folded.
-
-For a moment the census showed nothing at all. Then six emergency marks returned, scattered far from their intended systems. Three more came back damaged. The rest did not.
-
-Heshi tried to ask how many had been lost. Her voice made no sound.
-
-Martin removed his hand from the socket. The skin of his palm was blistered in the root's pattern. Heshi took the silver sheet from her shoulders and gave it to him. He wrapped his hand in it and waited beside her while the spindle searched. The road was silent.
-
-The dead root released what it had caught as it closed. Messages came out of order and without the road's clean translation. A shelter reported that something had ejected above it. A vessel transmitted only breathing and a repeating pressure value. One occupied system said the enemy ships already there had not vanished. Another signal consisted of a hand-drawn star pattern so distorted Heshi had to turn her head before she recognized the request for medical aid.
-
-Her home did not answer.
-
-Martin's wall produced a final cluster of human fragments as the dark outside thinned toward gray.
-
-HOSTILE VESSEL HELD BEYOND ATMOSPHERE.
-
-NO UNIVERSAL ROUTE ACCESS DETECTED.
-
-LOCAL CONFLICTS UNRESOLVED.
-
-SLOW-AID LAUNCHES AUTHORIZED.
-
-Martin read the last line aloud. His voice shook on *authorized*. Somewhere beyond the wet windows, engines began as a vibration in the table. They sounded heavy, mechanical, embarrassingly slow.
-
-The census recovered enough to mark three clusters within reach of the first craft. One contained survivors from Heshi's route, but not her home. Another had breathable reserves for perhaps forty days. The human craft would need thirty-six if nothing failed.
-
-Martin came to stand beside her. “We can send the first one where your count says.” He kept his hand away from the panel and waited.
-
-Heshi touched the mark with forty days of air. “There,” she said.
-
-Martin relayed it.
-
-Beyond the wall, a blunt human craft rose into the washed-out morning. It climbed under its own engines, slowly enough that Heshi could follow it through the window. There was no road beneath it and no promise it would arrive in time.
-
-It kept climbing.
+“So would I, when you get a chance.”

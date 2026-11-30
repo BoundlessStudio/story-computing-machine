@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "body",
+      "order": 1,
+      "slot": 0,
+      "sides": [
+        "B",
+        "A"
+      ]
+    }
+  ],
+  "request_sha256": "bb2bca24ac2dfed5adf649dd23014102896f73e51b3bfe094186c4edeb5ec200",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:02:59+00:00",
+  "finished_utc": "2026-11-27T17:03:05+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 one fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "618cdaea-253e-40c4-8ba8-17ebf8018efe",
+  "duration_ms": 3935,
+  "stop_reason": "end_turn"
+}

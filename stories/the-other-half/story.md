@@ -1,395 +1,155 @@
----
-title: "The Other Half"
-created: 2026-10-07
-canon: false
----
+Eli was holding back half a million gallons of seawater during our first real fight. I remember wishing he could put it down so I could have his full attention.
 
-Kit had saved her the crispiest chips.
+“Did you mean to?” I asked.
 
-They were cold now. He held the paper bag open between his knees while Dara peeled off her gloves, and the smell of vinegar came up into the photo booth. Above the screen, a cartoon couple instructed them to MAKE A MEMORY.
+He looked past me at the Locksmith. The man lay where he’d fallen, one hand still curled around the bit of red sleeve he’d torn off my coat.
 
-"You don't have to eat," Kit said.
+“Yes,” Eli said.
 
-"I know."
+I’d given him a whole good second to lie. I could have kissed him for wasting it. I wanted to put him through a wall.
 
-He put the bag on the little shelf beside the coin slot. Then he took her gloves, folded them together and balanced them on top. Dara watched him tuck in the fingers. He had done that on the bus last week, when she fell asleep against him and dropped one down the back of the seat.
+The big window at the Tern Aquarium was thirty feet across. A crack ran down the middle, and one of Eli’s blue panels covered it from floor to ceiling. Beyond it, a sand tiger shark made the same slow turn I’d watched it make since I was five. The shark’s name was Judy. She’d outlasted three mayors, two roofs, and a campaign to rename her Sharkira.
 
-Outside the curtain, someone called for a stretcher. Not the one by the jeweller's. Another one. Dara looked at the gap Kit had left open, the strip of food court with its overturned yellow chairs.
+“June,” Eli said, “there are people behind the benches.”
 
-"They told us to stay where they could see us."
+“I see them.”
 
-He pulled the curtain back another few inches.
+“You’re looking at me.”
 
-The booth was beside the shuttered pretzel place. They always came here after a date, even when they couldn't afford pictures. You could sit down and be together without someone lifting a phone. Sometimes they made faces at their reflection in the dead screen. Kit could cross one eye independently of the other. Dara had spent an entire Saturday trying to do it and given herself a headache.
+I looked. Four kids in matching green shirts crouched behind a concrete bench with a woman in aquarium waders. One of the kids was trying to put a shoe back on. His hands kept slipping off the wet laces.
 
-Now the screen reflected the orange shoulders of her padded Racket jacket, his pale blue sleeve, the empty space between them. His mask was pushed up into his sandy hair. There was dust in his eyelashes.
+I went over and tied it for him.
 
-Something scratched beneath her jacket collar. She reached for it, and Kit leaned closer.
+“Are you Tantrum?” he asked.
 
-"You've got grit back there. Let me."
+“My name is June.”
 
-"In a minute."
+“My dad says you broke the library.”
 
-"Did you text your mum?" she asked.
+“Your dad can have a library card again on Tuesday.”
 
-"Yes. She'll meet us here."
+He considered that. “He owes them eleven dollars.”
 
-They were meant to go to his house afterward. His mum had bought the horrible frozen pizzas Dara liked. They were meant to finish a film which Kit had definitely watched without her, though he kept denying it.
+“Then I’ve done him a favor.”
 
-He looked toward the curtain. "The officer said she'll come over when she's done with the witnesses. I gave the medics my name. Told them it was me."
+The woman in waders laughed once, hard, with her hand against her mouth. I asked her about the exit. She pointed. The door was halfway down the gallery, past the Locksmith. When he’d taken my wrist, he’d used my power to bring the concrete over the doorway down first. He’d wanted everybody to stay and watch what he could do with me.
 
-"You should've waited."
+I went back to Eli. His yellow rain boots were filling from the top. I’d bought them for him at a church rummage sale because they had little ducks on them and he’d said, very seriously, that he could wear them to a crime.
 
-"For what?"
+“You could have put a panel between his hand and my arm,” I said.
 
-"For your mum. Before a statement. That's what we're supposed to do."
+“I thought of that.”
 
-"It's only my name. I know they could arrest me. I'll tell the officer the rest when Mum gets here."
+“You could have put one under his chin and lifted him clear off me.”
 
-Dara rubbed the grooves the gloves had left around her fingers. She had been allowed to stand by the stretcher for a moment. The medic had said she was sorry. Dara had said, "No, he's Switchjack," as if that corrected anything, and the medic had repeated that she was sorry.
+“I thought of that too.”
 
-"Did the hold go wrong?"
+My mouth was open for whatever stupid thing he’d say next. It took me a second to close it.
 
-Kit turned toward her.
+“He already had your power,” Eli said. “I could see the window cracking. I didn’t know if it would stop when I got him off you.”
 
-"Were you watching me too?" she said. "When I took that girl out. Is that when it happened?"
+“So you killed him.”
 
-"It didn't go wrong."
+“Yes.”
 
-She waited. Somewhere behind the curtain, a radio crackled into words and stopped.
+“Would you have done it if he’d had somebody else by the wrist?”
 
-"Then what happened?"
+The panel gave a little hop. Eli bent his knees and it steadied. He had to keep both palms up when he made one that big. His glasses were sliding down his nose, and I had the stupid impulse to push them up for him.
 
-He was looking straight at her. She wanted him to look away so she could stop looking too.
+“I don’t know,” he said.
 
-"I made him stop. All of him."
+Something ticked above us. A second crack, thin as a pencil line, was working its way across the top of the window, well outside the panel.
 
-Dara's thumb kept moving across her finger. Back and forth, over the same groove.
+The woman in waders had heard it too. “Can you make another one?”
 
-Four years ago, when they were thirteen, they had sat on folding chairs in a training room while a doctor went through what their powers could do to a person. They had been given juice afterward. Kit had swapped his apple for her orange. Nobody had hidden this from her. Stillness could kill. A blow through living flesh could kill. They knew.
+Eli shook his head.
 
-"By accident."
+“Can you make that one bigger?”
 
-It came out as an instruction.
+He gave it another inch. Water spurted out around the bottom and shot across the tiles.
 
-"No," he said.
+“That’s about it,” he said.
 
-She stood too fast and struck her shoulder against the booth wall. Kit half rose. She put out a hand and he sat back down.
+At the back of the gallery there was a steel door marked STAFF ONLY. I’d spent enough Saturday afternoons waiting for Mum to finish a shift to know where it went. Up a short flight of stairs, out onto the catwalk over the harbor. Mum used to let me eat my crisps out there because she said the gulls could learn some hard lessons about disappointment.
 
-"Don't."
+“The back of the tank faces the harbor,” I said to the woman. “How far down is the tide?”
 
-"Okay."
+She blinked at me. Then she understood what I was asking. “Six feet below the gallery, maybe seven. There’s a concrete wall out there. It’s thicker than this window.”
 
-There was nowhere to stand. Her boots took up nearly all the floor. She could walk out past the curtain, but then she would be in the food court where everybody could see her, and she wasn't ready to be there.
+“How much thicker?”
 
-"He wasn't doing anything anymore."
+“June,” Eli said, almost fondly, “she’s worried you can do it.”
 
-"I know."
+The woman looked through the glass at Judy. “There are two divers in the tank.”
 
-"You had him."
+“Where?”
 
-"I know, Dara."
+She pointed up. I saw two masks at the surface, beside the feeding platform. One diver was trying to get the other up the ladder. A gate on the platform led straight onto the catwalk. A bright red flipper bobbed in the water below them.
 
-"Stop saying that."
+“Get the kids to the stairs at the landward end,” I told her. “Give the divers a hand at the gate. Shout when you’ve got everybody to the stairs.”
 
-He pressed his palms together between his knees.
+She took three of the kids by their green sleeves. The boy whose shoe I’d tied took her belt loop. They went along the wall, edging around the body. Eli watched them go. If he dropped the panel before I opened the harbor wall, the water would beat him to the staff door.
 
-She had left them by the jeweller's, Switchjack motionless on the tiles, Kit watching him. Switchjack's fingers had been caught halfway through the little walking gesture he used to move people. Kit had stopped those fingers and her hand together. She remembered the terrible pause with her palm against a support column, the force building in it, strangers underneath the ceiling she was being made to bring down. Then Kit had said her name. Her hand had become hers again.
+“He told me he knew where your mum lived,” he said.
 
-She had shoved the frightened girl through an emergency door. She had gone back for the girl's dad. She had shouted because people wouldn't move. By the time she returned, Kit was kneeling beside Switchjack, saying something Dara couldn't hear.
+“I heard him.”
 
-"The capture van was coming."
+“I was scared. And then for a second I thought, good. Now he can never go there.” He swallowed. “I think I thought that before I did it.”
 
-"I could hear it."
+There it was. Something I couldn’t argue him out of. Something he could have kept from me for the rest of our lives.
 
-"So you could have waited."
+I’d spent two weeks without a phone after I broke the library. The paper had run a picture of me shouting next to a picture of the rubble. Fair enough. I had shouted, and that was the rubble. Eli had come over that night with two library books in a carrier bag. He’d asked if I wanted him to read to me. I said no, so he sat on the other end of the couch and read his own book until I was ready to tell him what I’d done.
 
-"Yes."
+“The next time you’re that scared,” I said, “there still has to be a next thing you try.”
 
-She wanted another word after it. But, or except, or something that would change the shape of what he had admitted. Kit's face was pale beneath the dust, and his mouth was still his mouth, the crooked bit at one corner where he smiled first.
+He nodded. His glasses slipped another fraction.
 
-"Why would you do that?"
+“I mean it, Eli. Even if it’s me.”
 
-He looked down at his hands. "I was going to wait. Then I thought about him getting out."
+Through the open staff door I heard the gate clang. “Give me your other hand,” the woman in waders said. There was a scrape, then the slap of fins on the catwalk. “You can lean on me.” It seemed to take forever before I heard her yell from the landward stairs. “Both divers and all four kids are down here with me. We’re clear!”
 
-"You don't know."
+Eli glanced at the steel door. The crack had reached the far corner of the window.
 
-"He got out of North House. He got out of the other place."
+“Go,” he said.
 
-"They were changing the cells. They told us."
+I pushed his glasses up. Then I ran.
 
-"They told us last time too."
+The harbor side of the aquarium was a blank wall streaked white with salt. From the catwalk I could reach it easily. I could also see the brass plaque with the names of everybody who’d paid to build the tank. Mum’s name was on it between a dentist and a man who’d been dead since 1962. She’d given twenty dollars when she was nineteen. She’d told me that every single time we came out here.
 
-She lowered herself onto the bench, as far from him as she could get. It wasn't far. The seam on his trouser leg almost touched hers.
+Down at the landward stairs, the woman was counting heads aloud. She kept getting to six and starting over.
 
-"You can't just decide they're going to fail."
+Then I put my hands on the concrete and felt for the edges.
 
-"It's not just them failing. It's who he finds when they do."
+A good break travels. Usually that’s the trouble. I found the old seams where they’d poured the wall in sections. I could feel the steel holding them together. I sent the break down one seam, across the bottom, then up the other side. For a second the slab leaned out so slowly that I could have sworn I had time to read Mum’s name again.
 
-His voice stayed quiet. She had liked that about him. She had liked how he waited when she got tangled in a story, how he never stepped into the gap to finish it for her.
+It tore loose. The sea came out with it.
 
-Now she wanted him to shout. Then she could shout back without hearing herself be the only one.
+The catwalk jumped under my feet. The wall across the gallery flashed blue through a whole tank’s worth of white water. I held the rail and waited for the light to go out. It did. I shouted Eli’s name into the roar and got nothing back.
 
-"You killed someone, Kit."
+Then a flat blue square appeared level with the catwalk, where the top few steps up from the gallery had been. A yellow boot came down on it. Then the other.
 
-"I know."
+Eli sat on the catwalk beside me and tipped the water out of his boots. Below us, a broad gray tail slipped between two pilings and was gone.
 
-"A person."
+“Was that Judy?” he asked.
 
-"I know he was a person."
+“I think so.”
 
-"Then why are you talking about him like a door you finally got shut?"
+“She’s going to eat so many things she’s never met.”
 
-His head came up. "That's not what I'm doing."
+I laughed. It came out ugly and much too loud. I leaned my forehead on the wet rail until I could breathe again.
 
-"You're saying it worked."
+The fire crew reached us from the landward end. A firefighter with a rope around her waist asked how many people were still inside. Eli stood up in his socks.
 
-"It did."
+“There’s one man in the gallery,” he said. “I killed him. I can show you where he fell.”
 
-She turned toward the curtain. The bag on the shelf crackled as one of her gloves slid off it. Kit caught the glove before it fell. Without thinking, without looking pleased with himself, he caught it.
+She looked at me first. I watched her do it. Then she turned back to Eli and asked him to tell her exactly where.
 
-"He won't get to you again," he said.
+He did. When she went to get her crew, he started to follow. Halfway to the stairs he stopped and looked back at his boots, still lying on their sides where he’d left them. I picked them up. One of the ducks had lost its head somewhere in the gallery.
 
-Her stomach dropped. For one clean instant she was glad. No fingers moving at the edge of a crowd. No waking up with her hand clenched around something and having to open it, prove she could open it. No more videos of her smiling while he made her hurt.
+“Will you come with me?” he asked.
 
-Then she looked at Kit holding the glove.
+“I’m still angry with you.”
 
-"Don't say that like it's a present."
+“I know.”
 
-"I didn't mean it like that."
-
-"You can't put it on me."
-
-"I'm not."
-
-"You just did."
-
-He put her glove beside its mate. He was careful about it. She hated how careful he was being and hated herself for wanting his hands to shake.
-
-"There were other people," he said. "That girl's dad. Milla from school. The guards he took with him last time. I'm not saying it was only you."
-
-"But you're saying me."
-
-"Yes. I was there. I saw your hand."
-
-"It wasn't my hand."
-
-"I know."
-
-"You don't. You think you know because you saw it."
-
-She had been wearing the same jacket when she broke the school's trophy case. The photograph had been in three papers: RACKET'S LATEST SMASH HIT. It had come back out when she broke a shopfront getting somebody away from a fire, and again when she tore the roof off an occupied car. There was always the school photograph beside the new one, so you knew what kind of girl you were looking at.
-
-That afternoon at school, the deputy head had said she couldn't go on the excursion with three weeks of work missing. Dara had said half those absences were rescues. He had said half was not all. She had come out of his office and put her fist through the glass case in the corridor.
-
-Kit had held her wrist, but the pulse had already gone through. A corner of glass had caught him above the eye. He'd needed glue at the clinic. She had apologized over and over, bought him sweets, done his share of their assignment. Eventually he had laughed at something and she had let that mean they were all right.
-
-The little white mark was visible now. His mask never quite covered it.
-
-"I don't kill people," she said.
-
-"I didn't say you did."
-
-"I won't. Not him either."
-
-Kit rubbed at the edge of his mask. "I thought you'd understand."
-
-"Because I smash things?"
-
-"No."
-
-"Because I'm the mad one?"
-
-"Because you know what he's like."
-
-She had heard the first two answers he hadn't given anyway. She wanted to keep hitting them. It would be easier than the one he had.
-
-"I do know. I wanted you to hold him until they got here. I wanted him locked up."
-
-"For how long?"
-
-"As long as it takes."
-
-"And next time?"
-
-"There doesn't have to be a next time."
-
-He closed his eyes briefly. She could see him choosing what to say, the same way he chose which bit of bad news to give her first when somebody had posted something. Usually she let him.
-
-"I don't want to keep meeting people after he's got to them," he said.
-
-She couldn't answer that. She wanted him to have said something stupid.
-
-"Neither do I."
-
-He looked at her, waiting for an answer she didn't have.
-
-"That doesn't mean you get to kill him."
-
-The words came out too loud. A woman passing the booth paused, saw their masks, then kept going. Dara couldn't tell whether she had heard.
-
-Kit shifted away from the gap in the curtain.
-
-"I'm sorry," Dara said, and then, furious, "Not about that. I'm not sorry about that."
-
-"I didn't ask you to be."
-
-"You look like I kicked you."
-
-He looked at her for a long time. There had never been a silence between them this long when neither was doing something else.
-
-"I didn't think it would be easy to tell you," he said. "I thought after I told you, you'd still want to sit by me."
-
-She was sitting by him. He knew that wasn't what he meant; so did she. She pulled her jacket sleeve over her bare hand, something to do instead of letting him see it curl into a fist.
-
-"Promise me you won't do it again."
-
-He didn't answer.
-
-"Kit."
-
-"I heard you."
-
-"So say it."
-
-He looked toward the food court. She could hear a cleaner trying to move chairs out of the ambulance crew's way, telling somebody she could manage, really, if they'd just let her lift it.
-
-"I won't wreck anything," Dara said. "Like at school. I know that was horrible. I won't do it anymore, and you won't do this, and we can just..."
-
-She stopped. Kit's expression had changed.
-
-"Please don't," he said.
-
-"I'm trying."
-
-"You promised after school. You promised before that too."
-
-"This is different."
-
-"It always is."
-
-She stared at him. He pressed his lips together, too late.
-
-"That's what you think?"
-
-"I didn't mean always."
-
-"Yes, you did."
-
-"Sometimes you say it's different and I still have to get in the way."
-
-She looked at the white mark above his eye. He hadn't pointed at it. She would almost have preferred if he had.
-
-"You should've told me," she said.
-
-"I did. At the clinic."
-
-He had. He had said he couldn't do that every time, and she had been crying, and she had told him she knew. Then she'd been so happy when he'd put his arm around her.
-
-She pulled her sleeve further over her hand.
-
-"I don't get to do it again," she said. "I know. I don't get to keep being horrible because you stay. But you can't use it for this."
-
-"I'm not trying to."
-
-"You are. Maybe you don't mean to, but you are."
-
-He leaned back against the booth wall. His mask slipped forward; he took it off and held it in his lap. Underneath, his forehead looked much younger.
-
-"Are you going to promise?" she asked.
-
-"I can't promise I'll never."
-
-She had imagined him saying it reluctantly. She had imagined believing him because she needed to. She hadn't let herself imagine this.
-
-"If there's someone else," he said, "and it's happening again. I can't say I'll just keep doing what we did before."
-
-"You can stop someone without killing them. You did. Tonight."
-
-"You asked me about never."
-
-"You're making up a worse one so you don't have to promise about this one."
-
-He shook his head, but he didn't answer. Outside, the cleaner succeeded in moving a chair. Its metal legs scraped across the tiles.
-
-Dara took her phone out. Her fingers wouldn't unlock it. She pressed her thumb too hard, then tried again.
-
-"What are you doing?"
-
-"Calling my mum."
-
-"My mum can take us."
-
-"I want mine."
-
-He nodded. She looked down at the screen, at her own name on a message from home asking what time she would be back. There was a little dancing cat after the question. Her mother had recently learned how to send them and was using them for everything.
-
-"Dara."
-
-She waited with her thumb above the call button.
-
-"Aren't you glad?"
-
-She looked at him.
-
-"That he can't anymore," Kit said. "Please. You don't have to say anything else. Just that."
-
-His eyes had gone wet. This was the moment she would usually move closer. He wouldn't ask twice. She would put her shoulder against his, and he would tip his head down until their foreheads met, and there would be somewhere to begin again.
-
-Her own eyes hurt. It was cruel to let him sit there asking. It was cruel of him to ask.
-
-"Yes," she said.
-
-He breathed out.
-
-"Don't do that," Dara said.
-
-His mouth closed.
-
-"I'm glad he can't make me do things. I'm glad I don't have to be scared of him. I hate that I'm glad he's dead. Is that enough?"
-
-"I wasn't trying to make you say that."
-
-"I don't know what you were trying to make me say."
-
-He wiped his face with the heel of his hand. He looked embarrassed, then angry with himself for looking embarrassed. Dara knew all those small changes. She knew him. That was what she couldn't get past.
-
-Her mother answered on the second ring.
-
-"Hi. Were the pizzas good?"
-
-Dara tried to say Mum. Nothing happened. She took a breath which caught halfway, and Kit moved toward her before he remembered.
-
-"Dara?"
-
-"Can you come get me?"
-
-Her mother stopped asking about pizza.
-
-Dara gave the shopping centre's name, the entrance the responders were using. She said she wasn't hurt. She had to say it twice. No, she didn't need the hospital. Yes, Kit was here. No, he couldn't bring her home.
-
-"I'll come inside," her mother said. "Stay with the medics. I'll find you."
-
-When the call ended, Dara held the phone against her jacket. Through the open part of the curtain, she could see an officer talking to a man wrapped in a silver blanket. Soon it would be their turn. She would say what she had seen. Kit would say what he had done. There wasn't a version of this that could be finished inside the booth.
-
-He reached for the bag of chips and stopped with his hand halfway there.
-
-"Do you want me to go out?" he asked.
-
-She didn't know. She wanted him gone and she wanted him to have been here all along doing something else, complaining about the film or saving her chips, anything she could understand how to answer.
-
-"Don't touch me," she said.
-
-His hand came back to his knee. "Okay."
-
-That was all. He didn't say he hadn't been going to. He didn't try to make it a different request.
-
-They sat with the curtain open. Her mother would have to come past the pretzel place, and Dara watched that end of the food court. Kit watched the officer.
-
-After a while, Dara took a glove from the shelf. She started pushing her fingers into it, then stopped. The grit beneath her collar was scratching again.
-
-She reached behind herself. Her fingers caught the collar, the mask strap, her hair. She couldn't find it.
-
-Kit saw what she was trying to do. His hand stayed on his knee.
-
-Dara kept trying until she got the grit out.
+I handed him his boots and walked with him to the stairs.

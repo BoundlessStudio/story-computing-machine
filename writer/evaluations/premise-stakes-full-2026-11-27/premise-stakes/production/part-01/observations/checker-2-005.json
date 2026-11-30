@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"“The ladder lay on its side at the bottom,” but Dad then “reached for a higher rung” and surfaced “with his chin over the rung.” The ladder has not been raised.\"\n    ]\n  },\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-6fc1-7402-93cc-41c64310f23c",
+  "duration_ms": 7498,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "93563364bd4f68c93ef7522463bac82ec796acde321d66aff6ca0454e89a4dd0",
+  "started_utc": "2026-11-27T21:20:20+00:00",
+  "finished_utc": "2026-11-27T21:20:27+00:00"
+}

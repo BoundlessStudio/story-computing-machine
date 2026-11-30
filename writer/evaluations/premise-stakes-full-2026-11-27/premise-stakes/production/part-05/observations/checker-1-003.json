@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"Mum “called at six to say she was at the south floodgate” and was still holding it after “fourteen hours,” yet the narrator recalls the wings “she’d given me at breakfast” that same morning, before the trip to the gate.\"]},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efc-a93d-7b71-b834-6e099663440c",
+  "duration_ms": 7711,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "5fabd7f9aefb9bbd7d9e7027519940f38f5e5617668772efcdc0cda209434c82",
+  "started_utc": "2026-11-27T21:50:04+00:00",
+  "finished_utc": "2026-11-27T21:50:12+00:00"
+}

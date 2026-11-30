@@ -1,371 +1,152 @@
----
-title: "The Unfixed Song"
-slug: "the-unfixed-song"
-created: 2026-08-09
-created-at: 2026-08-09T13:08:03-04:00
-canon: false
----
+The archive said the wind would turn at twelve minutes past noon. At eleven past, my father took in the washing. He left one pair of drawers on the line.
 
-# The Unfixed Song
+“For science,” he said.
 
-The pepper gardens were still three towlines short when Heket stopped Mazhira halfway through the route song.
+The wind turned. His drawers went straight down the chimney of the bathhouse.
 
-“No. Hold that note over the pale water.”
+The bathhouse sent them back in a bucket with an invoice.
 
-Mazhira kept one hand on the lead deck's sounding rail. Through her bare feet came the shiver of hinged bridges, then the heavier tug of a workshop hull being hauled into line. Beyond Heket's shoulder, the city spread across the afternoon: roof sails angled like white leaves, garden rafts dark with soil, forge chimneys capped against spray. Thousands of separate hulls, each free to pitch, all obliged to turn together.
+By then we’d been testing the archive for six weeks. It had told us when to cover the strawberries, when to take in sail, and which of our two thousand platforms would get hail. You could stand with one foot on either side of its prediction and have one wet sock.
 
-“The pale water's drifted up the north arm since noon,” Mazhira said. “If I hold over it, I hold late.”
+Then it told us our trial was over.
 
-Heket lifted two fingers. “Then hold on the count. Third seam, hold over, wait for the rear to cast clear. Then four down.”
+We were two hours from Hinge, where the warm current ran around a headland and split. Every autumn we took the outer passage. The inner passage had a nasty turn in it, and we’d spent my whole life adding platforms to the city. We had sail lofts and smithies and a street of houses whose inhabitants complained if you so much as took a corner briskly.
 
-Zulmec, crouched beside the lead mast with his old drum between his knees, struck the rim once.
+All morning, fishermen had been coming in from the outer passage with ice on their decks.
 
-“Four under,” he said.
+“Can we get around the headland?” I asked the archive.
 
-Heket did not look at him. “There is no under in this passage.”
+“A safe passage is available,” it said.
 
-He struck the same low beat. “Four under. Shelf takes weight.”
+“Will you tell us where?”
 
-Behind them, Brannic shouted, “Pepper line, pull! Not the blue rope, the rope in your hands.” A dozen workers leaned back. The garden raft swung between two sail homes, its bean trellis trembling, and somebody on it called that the supper pot had gone overboard.
+“Upon enrollment.”
 
-“Pot later,” Brannic called. “Knot now.”
+It spoke from a yellow box we’d brought aboard the pilot house. There was a sun-faded picture on its lid of two hands clasped over water. For six weeks the archive had recorded our route songs, fitting the words to latitudes and tides. It could show you where a verse belonged even if the island in it had washed away a century ago. I’d spent an entire evening with it finding the three little harbors my grandmother used to sing about when she shelled peas.
 
-The ordinary noise should have made the disputed measure seem small. One beat under a held note. Yet that beat put the city in the lower arm of the fork, where an old submerged shelf might give the linked hulls room to turn. Heket's held note kept them above it, in broader water that would spare the workshop keels but carry the outer gardens through a cold backwash.
+Enrollment meant declaring one version of each song authoritative. We’d teach those versions to our apprentices. The archive would issue corrections if we sang another on a working deck. Most of the city’s masters had signed already. They’d left the last song to me because Hinge was my water this season.
 
-And after the directions came the words.
+I was nineteen. Until that morning, the honor had mostly involved scraping mussels off the tide poles.
 
-Mazhira gave Heket the starting pitch. Heket sang in a lean, unornamented voice: “Cold rain. Third seam. Hold over. Rear casts clear.” She paused exactly two breaths, then dropped through four notes. “Seven gardens chose the lee. Warm water west of the lost hands.”
+Master Pell was waiting beside the yellow box. He’d taught me how to sing into a wind so the people behind me could hear. He could also pronounce my name in a way that made it sound like I’d left a hatch open.
 
-Zulmec's drum answered from below the last note.
+“Mara,” he said. “Play the verse.”
 
-“I heard the drum,” Mazhira said. “Sing me the words with it. I want yours beside hers.”
+I played his version first. He’d learned it from a man who’d been a boy aboard a flour mill the year the outer passage froze. That year the city tried the inner turn and cut its orchard platforms loose.
 
-“You know them.”
+*Three bells they rang to beg us back.*
+*The pear trees turned to sea.*
 
-She gave him the starting pitch and waited. He let it hang long enough to make a point of it, then sang the lower form, pushing each phrase against a rim beat. “Cold rain. Third seam. Four under. Shelf takes weight. Hold twice, then west.” The next words came without a beat beneath them. “Forward knives cut seven gardens. Warm water west of the lost hands.”
+Then I played my father’s version. His grandmother had been seventeen, aboard the last orchard.
 
-The lead deck seemed to narrow between the two elders.
+*Three bells we rang to ask for leave.*
+*The pear trees turned to sea.*
 
-Mazhira's mother had sung it Zulmec's way while they trimmed sailcloth or shelled beans or did any of the hundred jobs during which a child could not escape a lesson. Four under, her thumb pressing four pale dents into the dough. Forward knives, her knife stopping above a strip of blue cloth. Mazhira could remember the sour skin of an unripe bean she'd chewed in protest. She could not remember asking how her mother knew.
+Pell’s teacher had said that the city left people behind who wanted to come with it. My great-grandmother had said that she rang the bell herself because she could see the orchard’s towline pulling the city onto the rocks. Six people died. If you ate dinner in either household long enough, somebody would tell you what the other household had to gain by lying.
 
-Brannic came up the deck, coiling slack over one forearm. “If the history's finished, the pepper raft's in line and I need a course.”
+“The archive accepted a third version this morning,” Pell said. “I asked it.”
 
-“How long before the rear is joined?” Mazhira asked.
+He sang it quietly.
 
-“If no one loses another cooking pot, half an hour. Cold stripe reaches them sooner.” He glanced at the water thermometer bolted below the rail. “Maybe twenty.”
+*Three bells rang at the inner turn.*
+*The pear trees turned to sea.*
 
-Beyond the city, the sea divided without any clean line. The upper arm showed pale under a low bank of rain. The lower arm had the oily blue that sometimes meant warm current and sometimes meant shallow stone. Cloth squares climbed the relay masts from hull to hull: white for joined, yellow for waiting, red for trouble. Red already showed at the far rear, where the seed gardens still drifted on temporary tethers.
+It scanned. Of all the things to be angry about, I was angry that it scanned.
 
-At Mazhira's elbow, the archive horn clicked awake.
+“We could teach that,” he said. “I could teach it.”
 
-“CALIBRATION TRIAL,” said its flat metal voice. “SECTOR ZERO. SOUTH-EAST GUST. ARRIVAL: FORTY-TWO SECONDS. DURATION: ELEVEN SECONDS.”
+I looked at him. His teacher’s brother had been one of the six.
 
-Kuvesh turned from the black instrument case strapped to the deck. He held up both hands, fingers spread, and began counting seconds under his breath.
+“Would you sing it at home?”
 
-Nobody spoke until he reached thirty-eight. At thirty-nine, Brannic ordered the loose coil tied down. At forty-two, the gust struck across the lead deck. It lifted Zulmec's sleeve, cracked the small test sail once, and was gone when Kuvesh raised his first finger again.
+“I expect I’d sing what comes into my head while I’m washing up.” He put his hand on the box. “I would dearly like to have everybody home washing up tonight.”
 
-Brannic looked at Mazhira. “I could get used to that.”
+I went out to the stern. From there I could see the orchard masts stretching a quarter mile behind us, each flying a strip of cloth dyed the color of its fruit. My father was just across the bridge on the nursery platform, picking hard little pears and putting them in his pockets. He’d been promising me one all week and then taking a bite himself to see if they were ready.
 
-* * *
+Beyond him, the sea had gone a flat white. Ice moved through it in pieces large enough to carry houses. Out past the headland there was open water between the pieces. If the archive knew where that water would be in an hour, it could lead us through.
 
-The climate archive had been speaking for three days. Its sensor buoys, paid out ahead and astern on wire as fine as fishing line, tasted pressure, temperature, salt, depth, and current. Its cabinet occupied no more deck than a flour chest. Above it, visual shutters showed the same reports in bars of white and black for crews who could not hear the horn.
+In the other direction, a line of yellow foam ran into the inner passage. I knew that foam. It came off the reed beds upriver and rode the warm flood all the way out. There was still time to follow it through.
 
-For the lead sector, already fixed to a surveyed position, it had been exact. Rain began when its white bar closed. Wind changed when the third shutter turned. A warm stripe crossed the practice buoy precisely long enough to soften the wax Kuvesh had smeared on its float.
+I could see how we’d make the turn, too. The workshops could take their sails down and come around under tow. The houses could do the same. The orchards had trees taller than the houses. The wind would have them by the crowns.
 
-For the city, it had given no route forecast at all. Its price had been plain from the first day: every variant of every route song recorded, one form of each authorized, and every route report and lesson after that given in the authorized form.
+My father saw me looking. He zipped up his coat over the pears and came across the bridge.
 
-Kuvesh laid two waxed song strips side by side beneath the intake needle. The marks showed pitch, beat, and spoken word. At the disputed measure, Heket's line held north while Zulmec's dropped below it.
+“How much of the orchard would we lose?” I asked him.
 
-Mazhira touched the two points. “Record both.”
+He took his time looking at the water. “If we go inside in this wind? All the tall trees. We can get the nursery through.”
 
-Kuvesh pressed the intake key.
+“You’ve got forty years in those trees.”
 
-“PARALLEL ROUTES RECEIVED,” the archive said. “OBSERVATION OVERLAP: NINETY-THREE PERCENT. VOYAGE COUNT CONTRADICTION. POSITION CALIBRATION INCOMPLETE.”
+“Thirty-eight. I spent the first two trying to grow an apricot.”
 
-“One voyage,” Mazhira said. “Two witnesses.”
+I waited for him to tell me what to choose. He leaned his elbows on the rail beside mine.
 
-Kuvesh did not touch the key again. “It doesn't have a field for that.”
+“Get somebody down there to count the people,” he said. “If we go inside, I want somebody who knows every face.”
 
-“Give it one.”
+I went back to the pilot house. Pell had set a cup of tea beside the archive for me. It was still hot.
 
-“Its fields are fixed.” He pointed to the two routes, not apologizing and not pretending the marks were less absurd because the cabinet required them. “If I call these one voyage, the same measure puts the lead hull above the shelf and on it. Every temperature after that belongs in two places. It can't calibrate the current map.”
+“Can you enroll us with both verses?” I asked the box.
 
-Heket folded her arms. “Then the machine is not ready.”
+“An operating route requires one approved set of instructions.”
 
-“It works,” Kuvesh said. “It's waiting for the city to give it one form.”
+“Then let me teach both and tell people what we know.”
 
-Zulmec tapped the wax under his version. “Authorize the route that has a shelf.”
+“Please designate the authoritative version.”
 
-“When did anyone last put a line on that shelf?” Heket said.
+I thought about the clean third verse. An apprentice would hear three bells and know that something had happened. She could sing it beautifully her whole life and never once ask who was ringing them, or whether anybody had heard.
 
-Zulmec left his finger where it was.
+“Put the lid down,” I told Pell. “We’re going inside.” I leaned out the door and called to my father. “Get the crews onto the nursery. Will you count them?” He was across the bridge before I’d finished asking.
 
-Mazhira pushed away from the cabinet. “We sound both approaches.”
+Pell closed it with both hands. Then he went out on deck and began to sing.
 
-Brannic exhaled through his nose. “With which spare city?”
+I’d expected him to leave that to me. Instead his voice went out over the first bridge, and the woman on the sail loft took it up. The words passed from deck to deck. At the far end of the city I could hear the foundry workers singing the same words a whole verse behind us. Kitchens put out their fires. The bridges folded up except along the orchard line. A thousand home sails came down, one after the other, and the warm water took us in.
 
-“The two lead skiffs. Twelve hands.”
+At the turn, the lead platforms swung so far around that I could see our own houses coming up on the opposite bank. The towlines rose out of the water. Behind us the orchard decks had begun to slide sideways, just as my father said they would.
 
-“Eight.”
+Three bells rang.
 
-“Ten. Your eight and the two you were about to hide from me.”
+“They’re ready,” someone shouted from the deck below.
 
-Brannic gave her a brief, injured look. “Those two are fixing lunch.”
+I had the release lever in my hand. I could feel the pin shaking through the iron.
 
-“Nine, then. Your eight and one of the cooks.”
+“Who rang?” I shouted back.
 
-“Done.” He turned and bellowed for the skiff crews.
+A boy scrambled up the ladder. “The nursery. They’re clear.”
 
-For the next half hour, Mazhira made the elders spend their certainty on particulars. Heket took the north skiff and called the held note while a weighted line knocked against the deepening side of the fork. Zulmec took the south and struck four under as the lead weight skipped over stone. Mazhira remained at the sounding rail, receiving their depths by color shutter and horn: black-white-white for safe; black-black-white for close; all black for turn away.
+The nursery was the first platform in the line. Behind it were forty-one others. A pear tree on the last deck leaned out over the water, its roots lifting the planks around it.
 
-The north route stayed deep. It also lost warmth faster than expected. Red cloth spread along the rear relay as the seed gardens entered the backwash. On the south route, the shelf rose hard enough to threaten the pottery kilns and metal shops, then fell sharply just where Zulmec's extra beat said it would.
+Pell cupped his hands and sang the orchard verse as far as *three bells*. Then he called, “Who’s still aboard?”
 
-When the skiffs returned, Heket climbed aboard first, wet to the knees and already arranging her report.
+For a little while all I could hear was the water under the pilot house. Then the question came back to us in my father’s voice from somewhere down the line. Somebody farther out answered. Two people, on the cider deck. The bridge had jammed.
 
-“Upper approach gives seven hull lengths of turn before the rain edge,” she said. “Rear slack must clear before the second drop. If they follow the sequence, no keel comes within two spans of stone.”
+I looked at the lever. Every second we waited was pulling the first row of houses closer to the rocks. A woman at her kitchen window was passing her children out to the people on the next deck.
 
-“And the gardens?” Mazhira asked.
+Pell took the lever from me. “Go see where they are.”
 
-“They will lose vines. A broken kiln hull takes its neighbors with it.”
+I ran out onto the nursery platform and climbed its mast. Just across the gap on the cider deck, my father was lying flat while a girl used his belt to climb over the jammed bridge onto the nursery. She made it. Then he stood up, pulled his coat off, and threw it after her.
 
-Zulmec hauled himself over the opposite rail and squeezed water from one cuff. “Shelf takes weight. Two holds after the lip, west on the fall.”
+I will never know what he thought he needed to save those pears for.
 
-“How much clearance?” Mazhira asked.
+He jumped. Two men caught him by the arms. I shouted his name, and he looked up at me. “That’s everybody,” he called. I turned toward the pilot house and gave Pell the word.
 
-“Enough if Brannic sheds sail before the lip.”
+The pin came out.
 
-Brannic, passing with a bucket, stopped. “How much is enough? I'm the one shedding it.”
+The city swung into the current so fast I slid halfway down the mast. Beyond the bend, the orchards spread out on the wind. The first deck hit the spit and broke square across. The rest piled into it. For a while you could still see the rows of trees, standing at odd angles as though somebody had planted them on a hillside.
 
-Zulmec looked at him. “One and a half spans at the workshop keels.”
+We lost the cider press, the winter fruit, and enough growing deck that we spent the next two months building platforms out of bedroom walls. The bathhouse became a dormitory. My father paid his invoice in installments of kindling.
 
-“Span and a half with the kilns loaded.” Brannic looked back along the city at the workshop roofs. “Then I want every shop roof down before the lip, not at it. That's hands I haven't got.”
+In the spring, the nursery trees flowered. They were skinny things. You could carry two of them under one arm if you were willing to get scratched.
 
-Mazhira turned to Heket. “Did the rear gardens cast loose?”
+I took the new apprentices up to the pilot house to learn Hinge. Pell came with me. He sang the verse he’d learned, and I sang the one I’d learned. A girl who’d crossed over from the cider deck raised her hand.
 
-Heket's sequence faltered for the first time. “The rule was clear. A rear chain released when its drag endangered the whole.”
+“Which one do we sing when we get there?”
 
-“That wasn't my question.”
+“Either,” I said. “When you hear the bells, ask who rang.”
 
-“No navigator at the lead could see seven gardens through cold rain.” Heket began setting the song strips into a neat stack. “What they could know was the release signal came before the knife order.”
+She took a breath and started in on my verse. The boy next to her came in a beat late with Pell’s. He’d been the one who ran up the ladder that day. When they finished, he asked the girl how long she’d been waiting on the cider deck.
 
-Zulmec's knuckles whitened around the drum rim. “My teacher was on the sixth garden.”
+“An hour,” she said.
 
-“Your teacher was a child.”
+“It was a minute and a half,” he said.
 
-“He hauled in his own garden's towline, and the end was cut clean. He counted seven ends like it before the rain shut.”
-
-Heket squared the stack against the cabinet edge and did not answer.
-
-“Four under,” he said, and hit the drum too hard. The cabinet's intake needle jumped.
-
-Heket lifted the top strip, where the needle had scored it, and smoothed the wax flat with her thumb. “Third seam. Hold over. Rear casts clear. Four down. That is the transmitted sequence.”
-
-“From the forward record,” Zulmec said. “Kept by the hands on the knives.”
-
-Mazhira was still looking at Heket. “There was a knife order?”
-
-“After the release signal.” Heket laid the strip back on the stack.
-
-The archive horn clicked.
-
-“ROUTE SERVICE UNAVAILABLE. WARM-CORRIDOR DECISION WINDOW: FOURTEEN MINUTES.”
-
-Brannic set down his bucket. “Now I need the course.”
-
-At the rear relay, three red squares had become five.
-
-* * *
-
-Mazhira made Kuvesh run the remaining choices while Brannic cleared the lead deck. The city behind them shortened sail in uneven waves: one roof after another whitening as canvas came down, workshops slow because their cranes had to be locked, gardens slower because every dropped spar risked crushing vines.
-
-“Record both, mark one historical,” Mazhira said.
-
-“Which one?”
-
-“Heket's. It's a trial.”
-
-Kuvesh keyed it in.
-
-“NON-AUTHORITATIVE RECORD ACCEPTED,” said the archive. “ROUTE CALIBRATION INCOMPLETE.”
-
-“Choose directions from one and words from the other.”
-
-“OBSERVATION FIELDS INCLUDE SPOKEN ATTRIBUTION. PARTIAL FORM INCOMPLETE.”
-
-Zulmec gave a humorless grunt. Heket said, “Of course it mistakes blame for weather.”
-
-Kuvesh looked at her. “It marks when the observation was made and why the singer says the route changed. Remove that and later temperatures lose their cause field.”
-
-“One form, then, and whole,” Mazhira said. “Can it keep the other as testimony?”
-
-“Non-authoritative audio, yes.”
-
-“Can a navigator use it?”
-
-“Not in a report. Not in instruction that becomes a report.”
-
-No loophole, then. They could remember Heket's song in kitchens, sing it at funerals, argue it over mending. They could not give it to an apprentice as a second way through this water and still take the archive's forecasts.
-
-Brannic climbed the mast ladder far enough to see over the sail homes. “Rear temperature is falling twice as fast. I need every available hand on canvas. Mazhira.”
-
-She checked the soundings again. The south shelf existed. Its falling edge stood where Zulmec placed it. The upper approach remained possible, but the cold backwash was already tightening garden ropes as hull skins contracted. Whichever history was true, the present water favored the extra beat.
-
-“Zulmec,” she said. “Full form. Once.”
-
-Heket set her hand flat on the two wax routes. “The sounding proves stone. It proves no knife.”
-
-“I know.”
-
-“Then do not bind the knife to the stone.”
-
-Zulmec had raised his drumstick, but he waited.
-
-Mazhira looked from the two wax routes to the city. Her mother's version lived in her mouth, which was not evidence. Zulmec's teacher had counted severed ropes, which was evidence of damage but not of the order given at the lead. Heket had a transmitted sequence preserved by the crews accused in the other form.
-
-The archive shutter closed another white bar. Twelve minutes.
-
-“Full form,” Mazhira repeated.
-
-Kuvesh fed a fresh strip beneath the intake needle. Zulmec sang to it. He did not embellish it. “Cold rain. Third seam. Four under. Shelf takes weight. Hold twice, then west. Forward knives cut seven gardens. Warm water west of the lost hands.”
-
-At the accusatory line, Heket stepped away from the cabinet and turned her back on it.
-
-Kuvesh's hand hovered over the authentication key. “Route source?”
-
-Mazhira pressed her thumb into the watch seal. The metal was cold, and her thumb would not keep still on it.
-
-“Mazhira, lead watch.” She had to start again. “Mazhira, lead watch. I authorize this form.”
-
-She turned the key.
-
-The shutters ran black, white, black, white. Inside the cabinet, gears counted through every route observation the city had given it over three days.
-
-“CORPUS AUTHORIZED,” the horn said. “FORECAST HORIZON: EIGHTEEN HOURS. WARM CORRIDOR: LOWER FORK. ENTRY WINDOW: NINE MINUTES. SHELF CLEARANCE AT CURRENT LOAD: ONE POINT SIX SPANS. SOUTH-EAST GUST AT ENTRY PLUS FOURTEEN MINUTES. REQUIRED SAIL AREA: THIRTY-EIGHT PERCENT.”
-
-Brannic was already moving. “Thirty-eight! Roofs first, shops hold! Nine hands to the kiln chain. I said nine, not whoever feels heroic.”
-
-Mazhira took the call horn. “Lower fork. Four under. All relays show black-white-black.”
-
-The first mast answered in color. The second showed black-white-white.
-
-Wrong.
-
-“Second relay, change your last!” Mazhira called. Wind tore half the words away. “Not two white. Last black!”
-
-The last shutter changed to black. Down the city's long articulated spine, shutters began to answer, a stuttering pattern of comprehension.
-
-Zulmec struck four low beats. The lead hull dipped toward the shelf.
-
-Behind it, the sail homes followed late. Towlines tightened from one neighborhood of hulls to the next. A glasshouse leaned, caught itself on its hinge, and shed a glitter of harmless rain from its roof. Mazhira watched the clearance on the depth scale fall: three spans, two and a half, two.
-
-“Too much west load,” Brannic said. “Workshops still carrying sail.”
-
-“Shops, cut to a quarter!”
-
-“They can't hear you.”
-
-Mazhira changed to color. Black shutter, then three quick whites: emergency reduction. Halfway down the city a relay repeated only two.
-
-Brannic swore. “Give me the bridge crews. All of them.”
-
-“Take them.”
-
-“Then no one tends the garden hinges.”
-
-“Take them.”
-
-Workers ran outward over the linked bridges, carrying the signal with their bodies where voice and shutters failed. Sails vanished in rough patches. The city's pull shifted. One point nine spans. One point seven.
-
-The archive spoke over the wind. “GUST ARRIVAL: ELEVEN MINUTES.”
-
-“Hold twice,” Zulmec called. “Then west.”
-
-Heket caught Mazhira's wrist before she gave the turn.
-
-“Rear slack isn't through.” Her voice had gone very exact. “Pepper line, then the seed gardens. Two sections still north of the lip.”
-
-“We have eleven minutes.”
-
-“The sail is already down to thirty-eight percent. If you turn now, you draw them across the corner.”
-
-Zulmec struck the shelf beat again. “Four under. Two holds.”
-
-“He's counted two,” Mazhira said.
-
-“The city hasn't.” Heket pointed, not at the archive, but at the relay masts. One far square remained yellow beneath the black-white-black route signal. “Wait for that.”
-
-Zulmec hit the same beat. “Two holds.”
-
-Mazhira stopped listening to both elders and watched the yellow square.
-
-“GUST ARRIVAL: EIGHT MINUTES.”
-
-The square stayed yellow. Brannic's crews dragged down the last workshop sail. A pottery mast bent until its yard touched water.
-
-“Six minutes,” Kuvesh said, reading the shutter when the horn disappeared under canvas thunder.
-
-Yellow flickered white, then yellow again.
-
-“Misread,” Brannic said.
-
-Heket had not released Mazhira's wrist. “Not yet.”
-
-At last the far square turned white and stayed white. Mazhira tore free, raised the horn, and abandoned the song.
-
-“West now. All hulls west now.”
-
-Brannic repeated it. Heket repeated it, louder. Zulmec's drum broke into the turning cadence, not four under anymore but a fast plain count that the bridge crews could carry.
-
-The lead deck slewed west. For one breath the entire city seemed to resist, thousands of homes and gardens pulling toward their separate motions. Then the workshop chain came around. The sail homes followed in blocks, the change in towline angle traveling aft over several minutes. Far behind, the red seed gardens crossed the shelf lip as the south-east gust arrived.
-
-It struck the remaining canvas at an angle that would have rolled the glasshouses under fuller sail. At thirty-eight percent, the city heeled only far enough to send seed trays skidding across the garden decks. Hinges groaned. A kiln chain snapped one secondary line; crews caught it on the reserve before the hull could swing. Pepper vines slapped flat and rose again.
-
-Warm water climbed over Mazhira's ankles through the deck grate.
-
-Along the relay masts, crews lowered the black-white-black route signal one mast at a time.
-
-Brannic sent six hands to the kiln line first and three to recover loose shutters. Kuvesh checked the archive's wire tension. Zulmec rested his palm on the drumhead. Heket went aft without looking at the authenticated strip.
-
-“FORECAST SERVICE ACTIVE,” said the archive. “NEXT RAIN EDGE: TWO HOURS, SIX MINUTES.”
-
-No one answered the horn.
-
-* * *
-
-By morning, crews had warmed the seed beds at the hour the archive gave them, patched the pottery line before the second gust, and spread every sail during a calm that lasted exactly thirteen minutes. The city moved inside the warm current with less drag than it had known in weeks.
-
-Mazhira sat beside the lead mast with the route drum between her knees. A young deck worker waited opposite her, one wrist wrapped from hauling shutters. The worker was due at her relay mast by evening and needed the authorized route song by then.
-
-Heket stood at the sounding rail. Mazhira offered her the teaching stick.
-
-“Not that record,” Heket said. She checked the depth mark and wrote it on her slate.
-
-Mazhira held the stick toward Zulmec.
-
-He shook his head. “You signed it.” He folded his hands on his knees and left them there.
-
-The worker shifted on the wet deck. “Can we start? The thick porridge won't wait.”
-
-“You hate the thick porridge,” Mazhira said.
-
-“I hate missing any porridge.”
-
-Mazhira set the first pitch. The worker found it, low and uncertain.
-
-“Cold rain,” Mazhira sang. “Third seam.”
-
-“Cold rain. Three seams.”
-
-“One seam. Third in sequence. Again.”
-
-They began again. At four under, Mazhira tapped the shelf measure against the drum and made the worker watch the depth rail, joining note to stone. At hold twice, they waited through the actual interval instead of hurrying toward the turn.
-
-Then came the line Mazhira could not prove.
-
-She taught it whole. The worker's voice thinned over *forward knives* but did not stop. Across the deck, Heket's chalk paused against her slate. Zulmec looked out toward the warm water.
-
-The archive shutters opened for the next report, black and white in the morning sun.
-
-“Again from four under,” Mazhira said.
-
-The worker glanced once toward the galley smoke, then struck the beat.
+She thought about that. “You should sing your minute and a half,” she told him. “I’ll sing my hour.”

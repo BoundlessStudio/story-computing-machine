@@ -1,0 +1,118 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s4-017648",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c007",
+        "c015"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-026465",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c025",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-005898",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c009"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-029147",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c033"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-050522",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-002313",
+      "slot": 5,
+      "order": 2,
+      "sides": [
+        "c016",
+        "c025"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-005634",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c010"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-006444",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c007",
+        "c020"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-015497",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-040441",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c003"
+      ]
+    }
+  ],
+  "request_sha256": "9b577fa168af0d6c9bb53ec0100e0548cd8037e1e966856a9f4f447b41daa21c",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T19:03:19+00:00",
+  "finished_utc": "2026-11-27T19:03:27+00:00",
+  "attempt": 3,
+  "raw": "PAIR p001 one fairly\nPAIR p002 two fairly\nPAIR p003 one toss\nPAIR p004 two sure\nPAIR p005 two fairly\nPAIR p006 two sure\nPAIR p007 two fairly\nPAIR p008 two sure\nPAIR p009 one sure\nPAIR p010 one fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e63-fee8-7be3-9e3f-cce12387fab1",
+  "duration_ms": 7878,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

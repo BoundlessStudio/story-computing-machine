@@ -1,0 +1,4202 @@
+[
+  {
+    "prompt_id": "3acfa223-389f-43cf-8c65-96ef9e3f2dab",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.11829641984407123,
+        "confidence": 0.503628728733062,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.5091865032663745,
+          "c002": 4.003733586662163
+        },
+        "reddit_probabilities": {
+          "c001": 0.40210466480874046,
+          "c002": 0.5978953351912596
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "218cfc1c-1949-425e-9c89-6e7629abccbc",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.7281669728588,
+        "confidence": 0.5461751139154893,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1941495180833135,
+          "c002": 3.4652681296687664
+        },
+        "reddit_probabilities": {
+          "c001": 0.44584351442494113,
+          "c002": 0.5541564855750588
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f0b0c20e-83b2-4be9-aea8-071acb3b372c",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.4442182579842096,
+        "confidence": 0.528219600229889,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.2694304714436413,
+          "c002": 3.483380601380185
+        },
+        "reddit_probabilities": {
+          "c001": 0.457199722070413,
+          "c002": 0.5428002779295871
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f26aa887-0b9f-464c-bb83-7e78575fd8ee",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.8446029669488806,
+        "confidence": 0.5787618773360086,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.609471232204932,
+          "c002": 3.439791947995472
+        },
+        "reddit_probabilities": {
+          "c001": 0.7187488217692475,
+          "c002": 0.2812511782307526
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "52a2fb84-ab9a-47aa-a03e-08e8474a0fe9",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.1983053058806521,
+        "confidence": 0.506082798567093,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.903222565939582,
+          "c002": 4.560336767619736
+        },
+        "reddit_probabilities": {
+          "c001": 0.37119181967419534,
+          "c002": 0.6288081803258047
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "79e92836-9e68-4268-b68b-d559efc9f438",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.9169571671879574,
+        "confidence": 0.5280984116411609,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.156915439507331,
+          "c002": 3.5610140344023526
+        },
+        "reddit_probabilities": {
+          "c001": 0.6172767096918792,
+          "c002": 0.38272329030812074
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "09d54454-b70c-46c7-9926-e5a450d9ef46",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.313119245674228,
+        "confidence": 0.5827386609528594,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.7092011033105927,
+          "c002": 3.4945764833625406
+        },
+        "reddit_probabilities": {
+          "c001": 0.542934545039652,
+          "c002": 0.45706545496034795
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c001"
+        ],
+        "stable": false,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "30188d0e-f401-48bd-9dc4-c8f80e78a96b",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.338237109076099,
+        "confidence": 0.6549114895947411,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.8628824719529185,
+          "c002": 3.7333225021715375
+        },
+        "reddit_probabilities": {
+          "c001": 0.5259584265207518,
+          "c002": 0.4740415734792482
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "b13df5be-948d-4181-ba23-641e6631ec63",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.419645545874164,
+        "confidence": 0.5434384415327065,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1339307715210913,
+          "c002": 3.981513573932026
+        },
+        "reddit_probabilities": {
+          "c001": 0.33628527743468467,
+          "c002": 0.6637147225653153
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "bb76d339-344c-4aaa-8bd1-2ee0afb5fb73",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.29266373051330974,
+        "confidence": 0.5265200459621693,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.597380538983287,
+          "c002": 4.070849524403649
+        },
+        "reddit_probabilities": {
+          "c001": 0.6040476863218273,
+          "c002": 0.39595231367817285
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "5586d2c7-bd8d-4e59-ab59-81b340d4b299",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.4203313927451857,
+        "confidence": 0.6637393472088402,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 2.8323430665899463,
+          "c002": 3.2529715986085
+        },
+        "reddit_probabilities": {
+          "c001": 0.4164389549775668,
+          "c002": 0.5835610450224333
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "c987ce6c-b9d1-46a5-bf15-90882362e44d",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.0724994798847636,
+        "confidence": 0.5677846321528105,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.41970749047194,
+          "c002": 3.813907709884957
+        },
+        "reddit_probabilities": {
+          "c001": 0.24631480626134733,
+          "c002": 0.7536851937386526
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "0dcff044-f1e8-498b-beb8-d580b830e150",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.21636370688773623,
+        "confidence": 0.5258736327408278,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 5.032781813646146,
+          "c002": 4.02555514536378
+        },
+        "reddit_probabilities": {
+          "c001": 0.6916728459817657,
+          "c002": 0.30832715401823424
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "baa86ed7-9d72-4919-9197-adecdf96ef91",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.8199237634480643,
+        "confidence": 0.573824493449983,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.027070866311665,
+          "c002": 4.032297429281148
+        },
+        "reddit_probabilities": {
+          "c001": 0.4989518734390649,
+          "c002": 0.501048126560935
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "reading order or reader preference disagreed",
+        "reader_choices": [
+          "c002",
+          "c001"
+        ],
+        "stable": false,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "6fc96444-8649-43f2-9035-49d5419fff21",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.211381884474472,
+        "confidence": 0.5370913843842822,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.0238456033571035,
+          "c002": 3.214512834796116
+        },
+        "reddit_probabilities": {
+          "c001": 0.6568324465308827,
+          "c002": 0.3431675534691173
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f9045874-b2af-44a7-a6ed-0be8c2549954",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.5778526116837277,
+        "confidence": 0.5248601278686311,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.850174348010554,
+          "c002": 4.2350528489298815
+        },
+        "reddit_probabilities": {
+          "c001": 0.6209123869646742,
+          "c002": 0.3790876130353258
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "b7a9748a-07b4-4065-b087-b99ccde16902",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.2525996946306477,
+        "confidence": 0.578990667427406,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.248626188068915,
+          "c002": 4.8374034048793035
+        },
+        "reddit_probabilities": {
+          "c001": 0.11139206974708382,
+          "c002": 0.8886079302529162
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "d6b5a5a2-cd59-45f2-8382-d38a3a51480c",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.3507671258960968,
+        "confidence": 0.5222919010409637,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.842142710362844,
+          "c002": 4.81546388351841
+        },
+        "reddit_probabilities": {
+          "c001": 0.3141573580474127,
+          "c002": 0.6858426419525873
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "7061a75e-dfd2-47ac-a5c6-a25a03c77396",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.2283531564823988,
+        "confidence": 0.5376090802090805,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1903905634783327,
+          "c002": 3.3360547277229946
+        },
+        "reddit_probabilities": {
+          "c001": 0.4708218885429236,
+          "c002": 0.5291781114570763
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "dcfac59b-28ee-461e-aa9c-d355557829e2",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.1348999086712907,
+        "confidence": 0.5041380169703228,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.916866025751066,
+          "c002": 4.332416159004109
+        },
+        "reddit_probabilities": {
+          "c001": 0.417429262016285,
+          "c002": 0.582570737983715
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "7e561f7a-1da2-4561-afdb-f0fa594d9d9b",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 2.1831158252553853,
+        "confidence": 0.688270277812735,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.1980259590661175,
+          "c002": 1.7748373361874048
+        },
+        "reddit_probabilities": {
+          "c001": 0.874765984984081,
+          "c002": 0.12523401501591916
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "009953fb-d38e-436f-8f07-93641d6173d6",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.023045865348336164,
+        "confidence": 0.500992286276884,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 2.941483005805949,
+          "c002": 2.772686676054987
+        },
+        "reddit_probabilities": {
+          "c001": 0.5337985739635223,
+          "c002": 0.4662014260364778
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f2f37976-e9c0-42a7-80f0-30848628bc81",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.3451181454982704,
+        "confidence": 0.5312618045593741,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.939619316525868,
+          "c002": 3.5329221015835444
+        },
+        "reddit_probabilities": {
+          "c001": 0.5808427962825312,
+          "c002": 0.41915720371746873
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "be12b7ab-0614-4141-95c1-32d1afe44fb5",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -2.5659276916404257,
+        "confidence": 0.5780670976369011,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.041996915008321,
+          "c002": 4.662055323273955
+        },
+        "reddit_probabilities": {
+          "c001": 0.3781559159194944,
+          "c002": 0.6218440840805056
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "a4e1e1d2-507f-4fab-91a4-81ce45d26e70",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.8296638468780745,
+        "confidence": 0.5525666840243896,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.909948726525798,
+          "c002": 3.85475754872919
+        },
+        "reddit_probabilities": {
+          "c001": 0.511066159136732,
+          "c002": 0.488933840863268
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f3512bbe-1f85-4bca-9270-613b0398fa63",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.0070164426938795,
+        "confidence": 0.5903350138083113,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.0668068134863113,
+          "c002": 1.7335763068658538
+        },
+        "reddit_probabilities": {
+          "c001": 0.7444936770014026,
+          "c002": 0.2555063229985974
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "4f60715a-7cc5-40ec-8bfe-534222829969",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.2010592719797173,
+        "confidence": 0.5515304841840999,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.778337875038778,
+          "c002": 3.3511104064210206
+        },
+        "reddit_probabilities": {
+          "c001": 0.5848468547178456,
+          "c002": 0.41515314528215447
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "29755def-014c-47b5-a64b-982dcf740533",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.8531483721274653,
+        "confidence": 0.6007176829222929,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.0342888154138206,
+          "c002": 2.656700495540034
+        },
+        "reddit_probabilities": {
+          "c001": 0.5751474486369054,
+          "c002": 0.4248525513630947
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "bcc43c44-4753-44e7-836c-1d0892adb93b",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.787024976109961,
+        "confidence": 0.7017326870728563,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.3516325347515488,
+          "c002": 4.250973361492129
+        },
+        "reddit_probabilities": {
+          "c001": 0.1789371118320325,
+          "c002": 0.8210628881679675
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "3b779990-9573-4248-b691-597a3d065ad1",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.5426760722307831,
+        "confidence": 0.5645904521316211,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.7538000113054784,
+          "c002": 4.152966991292913
+        },
+        "reddit_probabilities": {
+          "c001": 0.4206285437216599,
+          "c002": 0.5793714562783402
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "df148a71-0947-4c8d-8989-bccd564b2401",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.0592092132684041,
+        "confidence": 0.624128928095407,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1171245970254926,
+          "c002": 4.35122604207511
+        },
+        "reddit_probabilities": {
+          "c001": 0.27092385915643524,
+          "c002": 0.7290761408435648
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "9aef5787-e2df-4a80-8c5b-66cd5a5a32f5",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.21425503630228038,
+        "confidence": 0.5065719848659608,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.7029167804594705,
+          "c002": 4.068084307024043
+        },
+        "reddit_probabilities": {
+          "c001": 0.4272889403254191,
+          "c002": 0.5727110596745809
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "9c3fa93a-7c6f-496f-aca6-52fe23e5eccb",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.4937603802659464,
+        "confidence": 0.5151416761171838,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.692783695999663,
+          "c002": 3.834302915480638
+        },
+        "reddit_probabilities": {
+          "c001": 0.6656630840521587,
+          "c002": 0.3343369159478412
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "77ee1e75-33e2-4d54-84c2-90bfa754979b",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -2.3777313102319892,
+        "confidence": 0.7573804459625739,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 1.8270573860908774,
+          "c002": 3.9210623690379283
+        },
+        "reddit_probabilities": {
+          "c001": 0.15713306920154513,
+          "c002": 0.8428669307984549
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "64ca5c84-81b2-470c-8c0d-bc26bc634d63",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.5349422231311995,
+        "confidence": 0.5230167691665649,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.489757641088099,
+          "c002": 3.832788521319166
+        },
+        "reddit_probabilities": {
+          "c001": 0.431639818098422,
+          "c002": 0.568360181901578
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "ad923c8c-564a-45ec-b0d3-7273812913dc",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.7200059240243872,
+        "confidence": 0.5853348132418376,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.3088685555524835,
+          "c002": 4.4971728254606695
+        },
+        "reddit_probabilities": {
+          "c001": 0.4623093430063338,
+          "c002": 0.5376906569936662
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "085533cd-5f7c-4265-bdd6-8986bcdea6de",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.5467310316617946,
+        "confidence": 0.5347128863935664,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.5272964205682262,
+          "c002": 3.52003220654742
+        },
+        "reddit_probabilities": {
+          "c001": 0.5014567518487834,
+          "c002": 0.4985432481512166
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "49ca5c5f-d52b-42d4-940f-701ac4a4b62d",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -2.970342500290912,
+        "confidence": 0.6251760996988273,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.0599338160693472,
+          "c002": 4.607132351880572
+        },
+        "reddit_probabilities": {
+          "c001": 0.2242458468943615,
+          "c002": 0.7757541531056386
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "d826487d-e26b-4d74-b28a-9ac16c29d4c1",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.0748098493957847,
+        "confidence": 0.6258794684797517,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.167392509417225,
+          "c002": 3.1503863161733365
+        },
+        "reddit_probabilities": {
+          "c001": 0.6933432967563355,
+          "c002": 0.3066567032436644
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "0c693082-53a8-419c-9de8-837915e4278b",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.8624363960774496,
+        "confidence": 0.6017837873020452,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.498980117129708,
+          "c002": 4.25156269452927
+        },
+        "reddit_probabilities": {
+          "c001": 0.5494545413862297,
+          "c002": 0.45054545861377027
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "aab81ec7-3bfb-49db-8afd-b14cfdce482e",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.01717967072297781,
+        "confidence": 0.500739705851162,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.8986732107445796,
+          "c002": 3.2553959492026303
+        },
+        "reddit_probabilities": {
+          "c001": 0.6262138116370292,
+          "c002": 0.3737861883629708
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "5bb66cb6-092b-4b68-8632-2924cf4c0854",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.6416071031873367,
+        "confidence": 0.5761963182618957,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1782847803183976,
+          "c002": 3.7392147524152044
+        },
+        "reddit_probabilities": {
+          "c001": 0.38937202415605887,
+          "c002": 0.610627975843941
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "preferred story was harder to follow",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "59231e71-c105-41dd-a1ec-cc69b4ab0fd3",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.1915106614807947,
+        "confidence": 0.536485126180406,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.5889641849153424,
+          "c002": 3.362905779461551
+        },
+        "reddit_probabilities": {
+          "c001": 0.5452096427582724,
+          "c002": 0.45479035724172756
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "7702f716-8f6a-4f78-9600-3d535066a547",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.4642700226734981,
+        "confidence": 0.5199794656829523,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.2539158649572753,
+          "c002": 3.369161585090409
+        },
+        "reddit_probabilities": {
+          "c001": 0.4769052192507923,
+          "c002": 0.5230947807492077
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c001"
+        ],
+        "stable": false,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "bf0250ef-1b63-4717-872f-9584384d10e3",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.5374327817173323,
+        "confidence": 0.5470220316201639,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.255762626552695,
+          "c002": 4.215485041037024
+        },
+        "reddit_probabilities": {
+          "c001": 0.5080765117233121,
+          "c002": 0.4919234882766878
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f237a334-3908-4be5-9a6d-fee572f127b0",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.468531794027314,
+        "confidence": 0.5628957558976867,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.9725974108212565,
+          "c002": 4.489508485895283
+        },
+        "reddit_probabilities": {
+          "c001": 0.3977994174611784,
+          "c002": 0.6022005825388215
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "2716cd17-6259-4d60-8c89-7b340a75778b",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.6335835763476274,
+        "confidence": 0.6439780118396067,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.0477278063041995,
+          "c002": 4.444992248431656
+        },
+        "reddit_probabilities": {
+          "c001": 0.24585878188626464,
+          "c002": 0.7541412181137352
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "9aadefc9-28e8-44f5-8e5b-6e9424ff0bc7",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.1278560497335952,
+        "confidence": 0.5152984276804817,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.3844600309774355,
+          "c002": 3.8593269474238947
+        },
+        "reddit_probabilities": {
+          "c001": 0.6037794555188419,
+          "c002": 0.3962205444811581
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "8da9c209-88bc-47f6-8be6-a8816d4ed45f",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.19932367388245747,
+        "confidence": 0.5180710256758604,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.222624266202937,
+          "c002": 3.672667803150542
+        },
+        "reddit_probabilities": {
+          "c001": 0.608533065460228,
+          "c002": 0.39146693453977205
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "6a338118-e32e-488b-a7f7-b0961a455aba",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 2.9380918294304124,
+        "confidence": 0.8032372281955408,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.7022457662381347,
+          "c002": 3.279976407176312
+        },
+        "reddit_probabilities": {
+          "c001": 0.5838808688294752,
+          "c002": 0.4161191311705248
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "4ed008e2-c084-4dd1-b8e5-3c543dc483a9",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.4883032254197066,
+        "confidence": 0.545527871756175,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.815672551544239,
+          "c002": 4.155119525107907
+        },
+        "reddit_probabilities": {
+          "c001": 0.2545589207745205,
+          "c002": 0.7454410792254795
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "d032c8aa-aa44-4627-bb3c-227cc16256fd",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.008092287837061118,
+        "confidence": 0.5007339798467293,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.038268816350613,
+          "c002": 3.4438584866204516
+        },
+        "reddit_probabilities": {
+          "c001": 0.6169941023636455,
+          "c002": 0.38300589763635445
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "600c7bc3-e698-4146-be37-94080a576383",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.49442753825050867,
+        "confidence": 0.531401248835159,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.314141319875328,
+          "c002": 4.369018758289631
+        },
+        "reddit_probabilities": {
+          "c001": 0.4889967271039321,
+          "c002": 0.511003272896068
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "7aa98317-fe5f-4657-b5f4-bb74a828e23c",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.1884911721458016,
+        "confidence": 0.6061578876449258,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.5293183677971225,
+          "c002": 3.6291443080617642
+        },
+        "reddit_probabilities": {
+          "c001": 0.6730646429236736,
+          "c002": 0.3269353570763263
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "4ec36041-23a2-4a50-89c9-cc2c7fec9105",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.02811723132962607,
+        "confidence": 0.5033653256100232,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.4186912902771405,
+          "c002": 4.334510887578972
+        },
+        "reddit_probabilities": {
+          "c001": 0.32417973675979617,
+          "c002": 0.6758202632402039
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "d91b0222-b919-446b-bcf5-a4cb5a21a2db",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.7069385135635478,
+        "confidence": 0.5729709873632218,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.798125212261318,
+          "c002": 4.64611197091259
+        },
+        "reddit_probabilities": {
+          "c001": 0.5304468198543074,
+          "c002": 0.46955318014569264
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "69c02576-251a-4bca-8e45-85079c7e4216",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.6769216054106089,
+        "confidence": 0.5512595525168548,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.8035638450479916,
+          "c002": 3.415239869651879
+        },
+        "reddit_probabilities": {
+          "c001": 0.5772503578351466,
+          "c002": 0.4227496421648534
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "88733632-58d3-465f-b261-bbe3c012ad7e",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.5655197097228051,
+        "confidence": 0.5243303941296158,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.0370884453362446,
+          "c002": 2.766551086976743
+        },
+        "reddit_probabilities": {
+          "c001": 0.5540412863982683,
+          "c002": 0.4459587136017317
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "bc8b5477-8582-425b-9217-12e5dbb1b9e4",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.7256347168986321,
+        "confidence": 0.522244456871513,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.746123216936215,
+          "c002": 3.3413976621927866
+        },
+        "reddit_probabilities": {
+          "c001": 0.7552492156630631,
+          "c002": 0.24475078433693684
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "eb270df6-f5ee-44e9-a698-1dac27ddb60b",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.9194712631924145,
+        "confidence": 0.6083089096343942,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.2123384013708747,
+          "c002": 3.7824635241194353
+        },
+        "reddit_probabilities": {
+          "c001": 0.3876197491835361,
+          "c002": 0.6123802508164639
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "2c664f0f-e815-492b-ae26-57ac00531d11",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.7352377191095627,
+        "confidence": 0.6965174185006056,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.3914126753812734,
+          "c002": 3.1966608861547328
+        },
+        "reddit_probabilities": {
+          "c001": 0.7227965033004511,
+          "c002": 0.27720349669954886
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "f76df5cd-4c28-478e-bb2f-af1ff84458fc",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.0256742985496718,
+        "confidence": 0.5648592327408353,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.251525712103436,
+          "c002": 4.593035936940363
+        },
+        "reddit_probabilities": {
+          "c001": 0.43193909298920136,
+          "c002": 0.5680609070107986
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "6f389218-4b4f-4b68-b5ae-cdeaa8821e4f",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.9356206649717375,
+        "confidence": 0.5840563662789999,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.470201638869709,
+          "c002": 4.059061656122049
+        },
+        "reddit_probabilities": {
+          "c001": 0.5817102009615518,
+          "c002": 0.4182897990384482
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "ba1c1da0-84c5-4b4b-8484-f1a571a8644d",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.8179469729293243,
+        "confidence": 0.5250698273572805,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.816985039093634,
+          "c002": 3.335770293129352
+        },
+        "reddit_probabilities": {
+          "c001": 0.5953215071982888,
+          "c002": 0.4046784928017112
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "17988b5b-d48b-4e97-8404-1b33cbf97ede",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.7191501140727317,
+        "confidence": 0.6510632327739614,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 1.6528851134358757,
+          "c002": 3.8925666035688753
+        },
+        "reddit_probabilities": {
+          "c001": 0.1422689660577167,
+          "c002": 0.8577310339422832
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "23492281-fcd9-4cf6-b5f8-939ed37d10b2",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.8278986286588784,
+        "confidence": 0.5524556648807275,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.342848745081078,
+          "c002": 3.426305069422251
+        },
+        "reddit_probabilities": {
+          "c001": 0.6759475011270101,
+          "c002": 0.32405249887299
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "e804ee8e-a729-47bf-8730-29a1eb161194",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.26151464609243597,
+        "confidence": 0.5166246351097297,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.3296411222510156,
+          "c002": 3.7043651068228454
+        },
+        "reddit_probabilities": {
+          "c001": 0.2492265923571994,
+          "c002": 0.7507734076428005
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "d39384b6-d350-45c4-91c9-c6eff0c55644",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.7084410295108097,
+        "confidence": 0.5839902884056268,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.5890013696389063,
+          "c002": 3.8691382814666837
+        },
+        "reddit_probabilities": {
+          "c001": 0.4440569210195893,
+          "c002": 0.5559430789804106
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "93f4af4c-66fc-4096-a68f-c62837d39ab8",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.42452757668614305,
+        "confidence": 0.51301961819442,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.767328325435533,
+          "c002": 2.018307681879722
+        },
+        "reddit_probabilities": {
+          "c001": 0.8026571739824,
+          "c002": 0.19734282601759995
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "305a4d3b-1e1c-4b38-b48e-84d87ed78b46",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.7474708294692004,
+        "confidence": 0.5321395336829882,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.6160844275083885,
+          "c002": 3.6916010339196315
+        },
+        "reddit_probabilities": {
+          "c001": 0.6773409906986773,
+          "c002": 0.3226590093013227
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "e1ae3129-7e95-4dda-81c1-e93b7c25a856",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.3318976977407605,
+        "confidence": 0.5210941777759892,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.185560499115787,
+          "c002": 3.3560328375560875
+        },
+        "reddit_probabilities": {
+          "c001": 0.6604745233298915,
+          "c002": 0.3395254766701085
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "612edc7d-c90e-4096-95f4-8b80281df786",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.3499349415178902,
+        "confidence": 0.5150626163568509,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.8636899964466,
+          "c002": 3.6718222165464884
+        },
+        "reddit_probabilities": {
+          "c001": 0.5384011408678103,
+          "c002": 0.4615988591321897
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "44b8085b-d699-47ae-ad65-c73c8a19c829",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.153666371640849,
+        "confidence": 0.506616038497901,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.228286826048443,
+          "c002": 4.160340269428328
+        },
+        "reddit_probabilities": {
+          "c001": 0.5136225413727684,
+          "c002": 0.4863774586272316
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "84963772-fa06-4f41-bc82-2b8e6ec71de0",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.1709059878486976,
+        "confidence": 0.5739169540793709,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.294121332273032,
+          "c002": 2.5456500562018203
+        },
+        "reddit_probabilities": {
+          "c001": 0.6457454811988335,
+          "c002": 0.35425451880116654
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "4162872b-0258-4105-b437-09fd3222415f",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.10772979396384225,
+        "confidence": 0.5097699799597468,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.147760937745849,
+          "c002": 2.6780999391588702
+        },
+        "reddit_probabilities": {
+          "c001": 0.5930867854385959,
+          "c002": 0.40691321456140417
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "00b95c1a-bbd4-42cd-b526-38bc8491d76d",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.46916364588438986,
+        "confidence": 0.5559196997699966,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.5993313195790724,
+          "c002": 3.4950776388526705
+        },
+        "reddit_probabilities": {
+          "c001": 0.327717390955933,
+          "c002": 0.672282609044067
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "c96ded7a-aec8-4e6d-ada7-08379c070747",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.6366506694500178,
+        "confidence": 0.5273848845774808,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.8444726976638934,
+          "c002": 3.100454939613518
+        },
+        "reddit_probabilities": {
+          "c001": 0.4488452683846571,
+          "c002": 0.5511547316153429
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "e8a24dc9-ccfe-48f3-8b2b-b3b37d58372e",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.1813506070361894,
+        "confidence": 0.5506907540536012,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.2705855590160544,
+          "c002": 2.398530162721382
+        },
+        "reddit_probabilities": {
+          "c001": 0.6680820932412852,
+          "c002": 0.3319179067587149
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "acba9619-0255-46ed-b107-fd043fc0f28c",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.18463491436611176,
+        "confidence": 0.5167403525773211,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.794966444467466,
+          "c002": 5.0268634133383765
+        },
+        "reddit_probabilities": {
+          "c001": 0.45362931985365906,
+          "c002": 0.546370680146341
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "1ce8457e-a349-444d-a9a1-9dc3b9f99027",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.240513274398694,
+        "confidence": 0.6442623617633126,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.053161711279417,
+          "c002": 4.458939578709489
+        },
+        "reddit_probabilities": {
+          "c001": 0.4193367594550199,
+          "c002": 0.5806632405449801
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "1dacbc9a-3f41-4f65-818f-008393973d32",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.2837621786304925,
+        "confidence": 0.6143785735419226,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.234583150053874,
+          "c002": 4.311929889880812
+        },
+        "reddit_probabilities": {
+          "c001": 0.4844939598879651,
+          "c002": 0.5155060401120348
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "af278454-119f-4040-8a8c-b39e48ef429b",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.3443050026270227,
+        "confidence": 0.557624658785248,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.253231223226479,
+          "c002": 3.9429045622627883
+        },
+        "reddit_probabilities": {
+          "c001": 0.5619131222476296,
+          "c002": 0.43808687775237043
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "04561049-4b43-4d96-b4e0-eed5f6e17e24",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.7170763529167004,
+        "confidence": 0.6508922898619363,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 3.6680034276579034,
+          "c002": 2.889763537051757
+        },
+        "reddit_probabilities": {
+          "c001": 0.6511888049495719,
+          "c002": 0.3488111950504281
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "689b26da-08c6-41ba-94ac-ccf19e341775",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.4949748052653292,
+        "confidence": 0.5151788948668532,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.5497502139542183,
+          "c002": 4.629433735440284
+        },
+        "reddit_probabilities": {
+          "c001": 0.15866056957173183,
+          "c002": 0.8413394304282682
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "7c3741c2-e470-47d2-84bb-4742d73fd050",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.12869237740266795,
+        "confidence": 0.5055408906610508,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.269553200079535,
+          "c002": 2.77368805133688
+        },
+        "reddit_probabilities": {
+          "c001": 0.40025705203043016,
+          "c002": 0.5997429479695698
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "56576d08-140d-4130-aef3-c9bced5af442",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.07064681178175608,
+        "confidence": 0.503041807628756,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.048506245787631,
+          "c002": 3.2549323494030094
+        },
+        "reddit_probabilities": {
+          "c001": 0.6539774855484154,
+          "c002": 0.3460225144515846
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "22e87d72-21ab-4e3c-962c-4e7a143ae596",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.5121911485202281,
+        "confidence": 0.5609992523727965,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.1481524651138324,
+          "c002": 2.620781006680396
+        },
+        "reddit_probabilities": {
+          "c001": 0.40633886168808436,
+          "c002": 0.5936611383119157
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "below the calibrated recommendation threshold",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "2d0c4f1f-4178-4a7f-b9a5-a42113ede962",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.41229658204950087,
+        "confidence": 0.5373262303629756,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.4625415560196195,
+          "c002": 2.7594511139683524
+        },
+        "reddit_probabilities": {
+          "c001": 0.7967561384989105,
+          "c002": 0.20324386150108953
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "265223be-3ce3-485a-9c8b-28deed2001fa",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.6281761409917803,
+        "confidence": 0.549779531262693,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.7489582324724355,
+          "c002": 4.294460357181577
+        },
+        "reddit_probabilities": {
+          "c001": 0.22448265726631778,
+          "c002": 0.7755173427336822
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "6cef52ed-80c1-4745-aa78-c1c476c0e2fc",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.3508415288214366,
+        "confidence": 0.5151016158382107,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.9028945582809556,
+          "c002": 4.668698273671821
+        },
+        "reddit_probabilities": {
+          "c001": 0.35108050720419726,
+          "c002": 0.6489194927958027
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "2198499f-2fce-466f-aedd-0090a4a7c031",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 2.2210803586855716,
+        "confidence": 0.637606258843874,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.927557192672862,
+          "c002": 3.2314303611315847
+        },
+        "reddit_probabilities": {
+          "c001": 0.7958500828579625,
+          "c002": 0.2041499171420375
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "5514b0e3-ea42-45d0-bfb5-bb204daeb92e",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.9011061705061162,
+        "confidence": 0.5387213087399343,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.303109743243069,
+          "c002": 1.944327589870679
+        },
+        "reddit_probabilities": {
+          "c001": 0.8689957354471756,
+          "c002": 0.1310042645528244
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "4740a40c-b293-4e07-aa10-cb4970c97a24",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 1.3245222873786544,
+        "confidence": 0.5567840224396811,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.195318641991662,
+          "c002": 3.7530140607130473
+        },
+        "reddit_probabilities": {
+          "c001": 0.3899890997419361,
+          "c002": 0.6100109002580638
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "b97d6b3b-6f67-4577-b7b7-44efb9623077",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.3127229002330822,
+        "confidence": 0.5827141457392526,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 3.1763924335038802,
+          "c002": 4.217083014340077
+        },
+        "reddit_probabilities": {
+          "c001": 0.3026321678632606,
+          "c002": 0.6973678321367395
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "795c5179-c78d-4fb9-9a16-7adb54bb49ab",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.4055728143699906,
+        "confidence": 0.5367197202212325,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.014507054083326,
+          "c002": 3.432551941792155
+        },
+        "reddit_probabilities": {
+          "c001": 0.6146303592462101,
+          "c002": 0.3853696407537899
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c002"
+        ],
+        "stable": false,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c001",
+        "stable": false
+      }
+    }
+  },
+  {
+    "prompt_id": "5394ab45-371f-4c62-bad2-f02baf6e51fa",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -1.010531363830305,
+        "confidence": 0.5906433794663284,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.252150417266323,
+          "c002": 3.2845992121368717
+        },
+        "reddit_probabilities": {
+          "c001": 0.6848445369349504,
+          "c002": 0.3151554630650496
+        },
+        "choice": "c001",
+        "recommended": "c001",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "705910f5-e4af-4df7-ac1e-8c0c52efc0e2",
+    "preferred": "c001",
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.88535038135907,
+        "confidence": 0.604409771571994,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c001",
+          "c002"
+        ],
+        "scores": {
+          "c001": 4.543196069531949,
+          "c002": 3.6390045783971243
+        },
+        "reddit_probabilities": {
+          "c001": 0.6737733761316965,
+          "c002": 0.3262266238683035
+        },
+        "choice": "c001",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c001",
+          "c001"
+        ],
+        "stable": true,
+        "learned_choice": "c001"
+      },
+      "plain": {
+        "choice": "c001",
+        "recommended": "c001",
+        "reverse": "c001",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "3e017a27-ac91-42d6-a1b8-7c1c1fe9d566",
+    "preferred": "c002",
+    "predictions": {
+      "challenger": {
+        "choice": "c002",
+        "margin": -0.6097242155075443,
+        "confidence": 0.5550783113469486,
+        "follows": true,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.326623104936882,
+          "c002": 4.599206432163967
+        },
+        "reddit_probabilities": {
+          "c001": 0.44555324674811386,
+          "c002": 0.5544467532518861
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "bbc251b1-126e-4f60-8f42-99a01f83eca9",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.9993673988243633,
+        "confidence": 0.5429239218056333,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 2.834363441328999,
+          "c002": 3.331425380065601
+        },
+        "reddit_probabilities": {
+          "c001": 0.4016197677532224,
+          "c002": 0.5983802322467776
+        },
+        "choice": "c002",
+        "recommended": null,
+        "reason": "the incumbent and calibrated readings did not confirm the same winner",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": null,
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  },
+  {
+    "prompt_id": "cbc39fc5-8e75-41b7-a1bf-6b538471196c",
+    "preferred": null,
+    "predictions": {
+      "challenger": {
+        "choice": "c001",
+        "margin": 0.2664400492258217,
+        "confidence": 0.524147636772197,
+        "follows": false,
+        "recommended": null
+      },
+      "original": {
+        "order": [
+          "c002",
+          "c001"
+        ],
+        "scores": {
+          "c001": 4.074230954108309,
+          "c002": 4.9872560745712375
+        },
+        "reddit_probabilities": {
+          "c001": 0.3246710367682058,
+          "c002": 0.6753289632317941
+        },
+        "choice": "c002",
+        "recommended": "c002",
+        "reason": "both readings agreed and could follow the preferred story",
+        "reader_choices": [
+          "c002",
+          "c002"
+        ],
+        "stable": true,
+        "learned_choice": "c002"
+      },
+      "plain": {
+        "choice": "c002",
+        "recommended": "c002",
+        "reverse": "c002",
+        "stable": true
+      }
+    }
+  }
+]

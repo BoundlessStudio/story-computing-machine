@@ -1,335 +1,149 @@
----
-title: "No Need to Worry"
-slug: "no-need-to-worry"
-created: 2026-09-10
-created-at: 2026-09-10T08:16:50-04:00
-canon: false
----
+My son had been dead eleven months when he leaned out of a storm drain and asked me if I’d fixed his bike.
 
-# No Need to Worry
+I was halfway down the steps with a screwdriver in my hand before I saw how much of him was still in the pipe.
 
-The wedding ring came off with a strip of skin inside it. Dulsie Flett rubbed it clean on the dead man's sock and put it in her handbag. He had insisted on bringing his own rifle. Handloaded ammunition, he'd told her over dinner, as though she would know the difference. He was lying on it now.
+“Nearly,” I said.
 
-Across the pen, Ogden had the last hunter folded over his knees. His dinner jacket had split down the back. He was eating with his face against the man's open belly, and each time he swallowed something substantial, the bullet holes along his shoulders puckered shut. Dulsie had promised the guests a beast that would heal until one of them earned its head. The two bodies by the gate had stopped moving. Four guests, all accounted for.
+I’d fixed it the week he died. He hadn’t been small enough to ride it in years, but I’d even pumped the tires. It was the sort of lie you tell when you want somebody to ask you again tomorrow.
 
-Dulsie checked her watch. Through the gateway in the dividing wall she could see the outer yard, the floodlights, the firing booth beyond them. A man was moving behind its glass. Norris had finished setting up. She had hired him to operate the lodge's cannon for the after-dinner demonstration, with a private extra fee if the animal proved dangerous. She had told him it could pass for a big man, and that its handler would walk it out; he had never met the handler. Ogden believed the cannon was a dead exhibit. She had let him complain all afternoon about paying a gunner to pose beside it.
+Then he opened his mouth too wide, and the school crossing guard said, from somewhere behind his teeth, “You coming down, Ruth?”
 
-At forty-eight she owned three good dresses and half a business she couldn't put on a tax return. Tonight's cashbox held more money than they had ever taken in one place. With Norris's fee deducted, the rest would still be hers. No more negotiations over expenses with a man who considered a murdered hotel porter an unexpected meal.
+I went back inside and locked the door. Through the kitchen window I watched the thing turn its head toward the nursery across the road.
 
-Ogden lifted his face. A grey curl from the hunter's chest was caught between his front teeth.
+There were nine children in the nursery. I knew because I’d heard them counting themselves on the way in that morning. They always got to eight twice. The twins both wanted it.
 
-“Come and get this fucking button.” He reached over his shoulder and scratched below it. “It's digging in.”
+I rang Della at the scrapyard.
 
-“Take the jacket off.”
+“It’s out in daylight,” I said.
 
-“You said I could keep this one.”
+“How far out?”
 
-They had paid a tailor for expansion pleats. Ogden had agreed to stop growing when he felt them pull, and once again he had got excited. She put her bag over her shoulder and went behind him. A button on the back vent had caught in the new ridge of flesh along his spine. She picked the thread out with her nail. The smell made her breathe through her mouth.
+“Head and shoulders.”
 
-“There,” she said.
+“Whose?”
 
-He rolled his shoulders with a grunt of relief. Beneath the torn lining, his skin smoothed itself around the old burn on his back. He always put that scar back. Dulsie had been with him when he'd acquired it, years before his body began doing these things, in a room where the mattress had caught fire. He'd carried her out wrapped in a curtain and then gone back for her purse. She had married somebody else that year. Ogden still enjoyed reminding her how that had turned out.
+“Ben’s.”
 
-Behind them, the hired attendant struck the locked gate with a rifle butt.
+She took a breath. “I’ll bring the truck.”
 
-He was a thick, bearded man with a white streak at his chin. He had been collecting the guests' spent cartridges when the screaming began. Now he was putting his whole weight into each blow. The latch held. Ogden sat between him and the pen's only other exit, the dividing gateway. The attendant looked back at Dulsie and stopped hitting the gate.
+The council had called it the Mercy. During the winter the furnaces failed, it had taken our dead off our hands. You rang a brass bell on the old loading dock and it came up out of the canal. You left the coffin on the concrete. By morning even the brass handles were gone.
 
-“You've got the key.”
+Every so often someone at the dock heard a familiar voice. That was how the council got people to vote to keep it. Come on a Sunday, they said. Bring flowers. Some people brought chairs.
 
-Ogden let the hunter slide off his lap.
+By the time it started taking the living, we owed it a great deal. The council decided it could have anyone for whom the town held a death certificate. You’d be surprised how many signatures you can get on a proposition like that if you let people assume you only issue certificates for people who are already dead.
 
-“Dulsie. The key.” The attendant dropped the rifle and ran towards her, showing his empty hands. “I'm just here for the evening. I haven't seen anything.”
+I was the registrar. I signed seventeen.
 
-She stepped aside. He tried to turn, slipped in the sand and got one knee under him before Ogden caught his belt.
+The first was a man who’d beaten his wife so badly she had to learn to read again. I told myself about him every time I signed another. By number nine it was a woman who’d been sleeping in the bus station. I never found out what she’d done to deserve it. I knew what I’d done to deserve her. The council paid me enough for Ben’s treatments.
 
-“He's staff,” Dulsie said.
+He died anyway. I took him down to the dock myself.
 
-Ogden held the man against his chest. His jaw began to lengthen. The attendant clawed at the arm under his ribs, then changed his mind and reached for the little penknife in his waistcoat. He got it open. Dulsie saw him stab Ogden twice in the forearm. The second time, the blade stayed there.
+Outside, my son slid another foot into the road. His shoulders divided. The arms that came out were long and white, with the soft look of fingers left in bathwater. One went straight through the low window where the nursery children grew beans in paper cups.
 
-“We agreed about staff.”
+Something inside began screaming. It was a grown-up, which made it worse.
 
-Ogden bit into the side of the man's head. The man's heels battered the sand; one shoe came off. Dulsie stood with her hand over the lodge insignia on her blouse until the kicking ended. She didn't want to have to clean that as well.
+Della came around the corner in a scrapyard truck with a cannon on the back. She’d welded the gun to a steel bed she usually used to haul burnt-out tractors. The truck still had *Della’s Salvage. We Take Anything* painted on the door.
 
-“He was going to tell,” Ogden said. The words were thick. His mouth was still arranging itself.
+She got out and looked at the arm in the window.
 
-“Then we could have dealt with him afterwards.”
+“The priest tried holy water,” I said. I don’t know why I said it. She hadn’t asked.
 
-He pulled the penknife out, dropped it in the sand and spat a piece of ear beside it. “We're dealing with him now.”
+“Did he boil it first?”
 
-Ordinary meat did the same work. They had spent a winter feeding him cheap beef in a rented room, while Dulsie looked for a business more profitable than charging sick people to watch him heal. But beef didn't scramble for a knife. Beef didn't surprise him. She had helped him discover what he liked and taught herself to call it stock.
+“Della.”
 
-“I'll get your change of clothes,” she said.
+“No need to worry,” she said. “I discovered a fatal weakness. Thirty-millimeter shells, launched at about a thousand meters per second. About four thousand per minute should do.”
 
-“The soft trousers. And leave the boot open. I'll bring the money.”
+“Discovered?”
 
-He had carried the cashbox into the lodge himself after dinner. He liked the weight of it. He'd sleep with it against his shins in the car, then ask her in the morning whether she thought they were rich.
+“Very strong suspicion.”
 
-Dulsie went through the dividing gateway and crossed the concrete of the outer yard. The cannon protruded from a wide opening in the booth's front, to the left of an observation window. Below the window, a solid brick wall ran across to the door and its three steps. The dividing wall kept the killing pen out of Norris's sight. He pointed at her bloody skirt, then jabbed his finger towards the door.
+The arm came back through the window with a woman attached. It had her by the calf. She managed to clutch the sill with both hands, and I recognized her by the way she shouted, “Stay in the fucking bathroom, please!”
 
-She climbed the steps. Norris pulled her inside and shut the door behind her. His hands smelled of the orange he'd been eating. There was half of it on the console beside the gun controls.
+Mrs. Vale had taught Ben to tie his shoes. She said *please* when she was furious. He’d thought that meant you could still negotiate.
 
-“What happened?”
+Della climbed onto the truck bed. Through the sight she followed the arm back to the thing in the street. Then she took her hands off the gun.
 
-“It got loose.” She bent over, giving herself time to breathe like a frightened woman. “The guests. I couldn't get them out.”
+“Nursery’s right behind it,” she said.
 
-“Where's the handler?”
+“From the dock you’d have the canal behind it.”
 
-“Dead.”
+“Can you get it to the dock?”
 
-“Shit.” He turned back to the glass. “Stay away from that door.”
+The old bell was still there. After the council stopped holding public visiting hours, somebody had stuffed a rag under the clapper. For months I’d walked ten minutes out of my way to avoid passing it.
 
-Ogden emerged from the gateway carrying the soft trousers. He must have gone into the lodge to look for her. He had put on his own face again, the long nose and heavy cheeks, though the rest of him was still too big for the jacket. There was blood in the folds of the trousers.
+“I used to bring it supper,” I said.
 
-He saw her behind the observation window and raised them in an irritated question.
+Della looked down at me. We’d known each other since we were six. She knew where I took my holidays and how much I hated an egg with a wet white. This was the first she’d heard about supper.
 
-“That's it,” Dulsie said. “Shoot it.”
+“All right,” she said. “Get there before I do.”
 
-The gun's first burst made her teeth strike together. Her view shook, and a whine closed over her ears so that everything after it came from farther off. Ogden's raised arm came off at the shoulder. Flesh struck the dividing wall behind him. He fell on his side and rolled behind a stone trophy plinth. The trousers remained in the yard, tangled with the arm. Neither moved again.
+I cut through the alley. Behind me the truck backed up, its reversing alarm giving three jaunty little beeps before Della remembered herself and laid on the horn.
 
-Norris stopped firing. His chair creaked as he leaned forward. Dulsie caught one glimpse of a wet shoulder drawing skin across itself before Ogden dragged it out of sight. His familiar throat made a sound she had never heard from it.
+The loading dock was slick with canal weed. I pulled the rag out of the bell. It was a tea towel from the council kitchen, printed with the recipe for a Victoria sponge. I still had it in my hand when I rang.
 
-“You can kill him?” she said.
+Down the street, Mrs. Vale stopped screaming.
 
-“Yes.” Norris swallowed. “Yes, I can.”
+For one awful second I thought that was because she was dead. Then I heard her say, “Door. Open the door, sweetheart. I’m coming in.”
 
-“He's still alive.”
+Something large and wet slapped the cobbles.
 
-Norris looked at the red drag mark, then back at her. He tried a smile.
+I rang again.
 
-“No need to worry, I discovered a fatal weakness: 30mm shells, launched at about 1000 m/s. About 4000 per minute should do.”
+Ben came around the corner on his hands, the way he used to come downstairs when he was pretending to be a dog. Behind him the rest of the Mercy filled the street. Faces opened and shut in it like mouths breaking water. Some I knew from the dock. One I knew from the bus station, where she’d once held my shopping while I dug a stone out of my shoe.
 
-She stared at him. The little smile went. He wiped his mouth on his shoulder and returned both hands to the controls.
+The truck crept into the lane to my left. Beyond the bell there was nothing but canal. I was still standing at the bell. I put one foot on the stairs down to the water.
 
-“Keep him in the open,” he said.
+“Mum,” Ben said. “Wait a minute.”
 
-Dulsie barely caught that. The whine was getting worse. She pulled the spare ear defenders from their hook and put them on. Norris was already wearing his. They made his face look small.
+He’d said that in the hospital. The nurse had told him she was taking the needle out, and every time she reached for his hand he’d said, *Wait a minute.* So we waited. We waited so long another nurse came in to see if everything was all right. Ben asked her what she’d had for lunch. She said a cheese sandwich, and he was furious. He was twelve. He’d been promised that afternoon he could eat whatever he wanted, and he’d wanted a cheese sandwich and been too sick to eat it.
 
-Beyond the plinth, Ogden's back rose and fell. He didn't have enough spare flesh to make that arm again, not quickly. He had been shot for audiences, stabbed, once run down by a drunken guest who'd panicked behind the wheel. Dulsie had always stayed beside him while he repaired himself. When he asked afterwards how bad it had looked, she told him he ought to charge more.
+“What did she have for lunch?” I asked.
 
-Now the damaged shoulder was still leaking. Norris had done that with a twitch of his hands.
+His hands stopped on the concrete.
 
-The intercom buzzed. Dulsie felt it more than heard it. She raised one ear cup.
+“A cheese sandwich,” he said.
 
-“Dulsie?”
+I’d never told anybody.
 
-Ogden had dragged himself to the speaker post behind the plinth. Its red call lamp shone above his remaining hand. The post stood off to the side, beyond where the barrels could swing in their opening.
+The rest of him slid forward, dragging the last of its pale bulk onto the dock. Della sat behind the gun. I could see her waiting for me to get down the stairs.
 
-“Turn it off,” he said.
+“There’s a thing I need to tell you,” I said. My voice was shaking so badly I had to start over. “I put people down here. They were alive. I knew they were alive.”
 
-Norris looked at her.
+Ben tilted his head. When he was impatient with me, he used to do it just like that.
 
-She pressed the button beside the window. “Stay where you are.”
+“Is my bike fixed?” he said.
 
-“Yes. Obviously. Where did you find this cunt?”
+“Yes,” I said. “It’s been fixed for ages.”
 
-Norris's mouth opened. Dulsie held a finger up to him.
+I went down the stairs. I got three steps before a hand closed on the back of my coat. I hauled my arms out of the sleeves and went into the canal in my shirt.
 
-“Ogden, I need you to listen.”
+The gun went off while my head was underwater. I felt it in my bad tooth. I came up under the dock, jammed my fingers into a gap between two planks, and hung there while it rained things I couldn’t see. A piece came down beside me that looked like a strip of bacon until it tried to swim.
 
-“My arm's out there. Look at it. That's all gone.” His breath grated through the speaker. “Did you tell him it was me?”
+Then the gun stopped.
 
-“He could see what you were doing.”
+Something above me coughed once. I waited for it to say my name.
 
-“Could he? He could see through the wall?”
+It didn’t.
 
-Norris took one ear cup off. She could feel him looking at her while Ogden breathed. She wanted to slap the button out of the panel.
+All nine children came out of the nursery. Mrs. Vale kept her leg. When I went to see her, she asked me to put her washing on because she’d pissed herself in front of the whole class and couldn’t stand the smell of the skirt. I put it on. When I came back she’d moved her good leg so there was room for me on the bed.
 
-“I know you hired him,” Ogden said. “Just tell him to stop. I'll pay him.”
+The council sent a man round that evening to collect the death register. He said there’d be questions and they wanted to make sure we all had the same information. I told him where it was. I’d written *still alive when I signed* beside each of the seventeen names and put my name under every one. By then Della had run off a hundred copies at the scrapyard, on the machine she used for invoices. She’d left them in the chip shop, the laundrette, and the hospital waiting room.
 
-“She said the handler was dead,” Norris said.
+I still had to go round to the families. The woman from the bus station turned out to have a sister two streets over. She’d been looking for her in another town. She asked why nobody had phoned.
 
-Dulsie's finger was still on the button. Ogden heard him.
+“I had your number,” I said. It was the only answer I could give her.
 
-“I'm her fucking husband, near enough.”
+She shut the door. A minute later she opened it and asked me in. She wanted the date, and what her sister had been wearing, and whether she’d had her glasses on. She wrote it down on the back of an envelope. When her pen ran out she went to get another one.
 
-“We aren't married,” she said, and hated herself for wasting the denial on that.
+By the time I got home it was dark. One of the twins was in my yard with Ben’s bike upside down on the paving stones. He spun the front wheel and watched the little bulb in the headlamp come on. Then he stopped it with his palm, waited for the light to die, and spun it again.
 
-Norris pushed her hand away from the intercom.
+“Does this belong to anybody?” he asked.
 
-“You two brought those people here?”
+“Yes,” I said.
 
-“They paid to shoot him.”
+He took his hand off the wheel.
 
-“And your attendant? The man who showed me in?”
+“You can ride it,” I said. “Bring it back when you’re done.”
 
-“He wasn't supposed to be involved.”
-
-Norris looked towards the rear door of the booth, which led to the car park. Then he looked at the gun again. He stayed in the chair.
-
-“Get my money,” he said.
-
-“You'll have it.”
-
-“Now.”
-
-The speaker hissed. Ogden had pressed his call button again.
-
-“Dulsie, come on. I've shit myself.”
-
-She shut her eyes. Of course he had. The soft trousers were lying beside the plinth's shadow, and his wet breath was in this small room with her. He could turn the eating face back into the face she knew; he couldn't spare her the rest of him.
-
-“Go and get the box,” she told him through the intercom. “We need to pay Norris.”
-
-“You won't shoot?”
-
-“No.”
-
-“Ask him.”
-
-She took her hand off the button and looked at Norris. He leaned over and pressed it himself.
-
-“Bring the money.”
-
-“That's not what I asked.”
-
-Norris hesitated, then said, “I won't fire while you're getting it.”
-
-Ogden crawled along the foot of the dividing wall and disappeared through the gateway. The lamp stayed on, carrying the scrape of his soles until he passed out of range.
-
-“How much is in that box?” Norris asked.
-
-“Enough to pay you.”
-
-He rubbed a thumbnail along a split in the orange peel. “How much?”
-
-She gave him the amount. He stopped touching the peel.
-
-“You've done this before,” he said.
-
-“It was under control before.”
-
-He waited. She had used that tone on guests with too much drink in them, and it usually made them feel guilty for bothering her. Norris just kept waiting.
-
-“Yes,” she said.
-
-Ogden limped back with the box clamped under his good arm. His wounded shoulder had tightened into a hard red knob. He had pulled flesh from his cheeks and left calf to cover the damage. His trouser leg flapped around the shrunken calf, and the loose skin beneath his eyes gave him the look of someone recently starved.
-
-He stopped behind the plinth and set the box on its flat top. His head and shoulders were visible now. Norris kept his hands still while Ogden spoke down towards the speaker.
-
-“We'll give him his fee. Then split the rest. Take me to the car, Dulsie.”
-
-She could do that. Norris wanted to leave and would have his money. Ogden couldn't drive while he was like this, so she'd drive, with the box of notes by her feet. At dawn she'd find a shop selling meat and buy enough for him to fill himself out. By the next evening his cheeks would be back and he would be holding a drink in each hand, one for her.
-
-She held down the talk button. “I don't want another hunt.”
-
-“All right.”
-
-“I mean it.”
-
-“I said all right. We can stop.”
-
-He turned the cashbox towards her. She had put sticking plaster around the handle where the metal pinched. His thumb kept finding the edge of the plaster and pressing it back down.
-
-“You said you wanted somewhere with a balcony,” he said. “We can afford that now.”
-
-He remembered which side of a bed she liked. He couldn't use a telephone without putting it on speaker, but he remembered her headaches and the pillows that set them off. Looking at him, she felt the sick little tug of having hurt someone who had come to her expecting help. She wanted to rest her head on his chest for a minute, before he started asking her to clean something.
-
-“Did you want him to shoot me?” Ogden asked.
-
-She didn't answer. Norris had stopped watching the yard; he was watching her.
-
-“Dulsie. Did you?”
-
-“I wanted it to stop.”
-
-“Which bit?”
-
-She could hear spit catching in his damaged breathing. With half the money, the balcony would be rented, and he'd be out there in his underwear eating from a packet while she dealt with the neighbours. There would always be his half, his things, his weight on the other side of the bed. She had found the lodge, filled the pen and locked the gate. All he had done was eat.
-
-“I'm coming to the door,” she said. “Bring the box.”
-
-He pulled the box off the plinth and started towards her.
-
-Dulsie let go of the talk button and lowered her voice.
-
-“When I've got it inside,” she told Norris. “When I'm clear.”
-
-Norris stared at her for a moment. Then he put his ear cup back on and faced the gun.
-
-She took off her own ear defenders and opened the door. Ogden stood at the bottom of the steps. His left knee had stiffened at the wrong angle and the trouser leg was black with shit. He lifted the box, stretching his good arm to bring it within her reach. The wrist grew thinner as the hand came up.
-
-“Give me a hand with it.”
-
-“Put it on the step.”
-
-“Take the weight. It hurts.”
-
-She bent down from the top step and took the handle with her left hand. Her right stayed against the doorframe. He held on until her fingers were properly through, as he always did when he passed her something heavy. Then he let go.
-
-Dulsie hauled the box over the threshold. It scraped her shin. She pushed it behind her with her heel, into the booth, and turned her head towards Norris.
-
-“Now.”
-
-Ogden's good hand closed around her right forearm before she could pull it off the frame. His fingers met through the flesh. The crack was small, an insultingly cheap noise for what it did to her. She tried to bring her hand towards her and it hung sideways from his fist.
-
-“You were going to leave me out here.”
-
-She screamed at him to let go. He dragged her down a step and she struck the frame with her shoulder. His face was so close she could see the chest hair still in his teeth.
-
-Inside the booth the cannon moved. Ogden's eyes went towards the barrels. He let go of her and dropped back into the yard, planting his good leg to launch himself at the gun. She had been hauling backwards against his grip; released, she fell over the box and landed beneath the observation window, behind the brick wall.
-
-The firing started while her shoes were still in the doorway.
-
-She lay with her smashed arm across her stomach. Her blouse filled with blood. Above her, the window shook in its frame. Through the open door she saw a piece of Ogden's flank strike the bottom step and bounce. He made one more sound, a drawn-out vowel that stopped before she could know whether he'd been saying her name.
-
-Norris kept firing. The ceiling light went out. Dust sifted onto her face and into her open mouth. She had both feet inside now and could not remember moving them. There was no longer any separate report from the gun, only a pressure that got inside her and made her damaged arm jerk against her stomach.
-
-When it stopped, she was still screaming. She could feel it in her throat, though she couldn't hear herself.
-
-Norris came to the door. His trouser cuffs brushed her shoes. He stood there for a long time, looking down into the yard.
-
-“Is he dead?” she said.
-
-He didn't turn. She kicked his ankle with her left foot.
-
-“Is he dead?”
-
-He looked at her mouth, then out again. “Yes.”
-
-She waited for the call lamp to light. It stayed dark. Below the steps lay part of his face, flattened through one eye. The rest of him was spread across the concrete in separate heaps. None of it moved. His lost arm lay where it had fallen, cooling among the ruined trousers.
-
-Norris knelt beside her. She tried to give him instructions, but he was already pulling the booth's first-aid bag open. He packed something against her arm and held it there. The pain changed. She vomited down her blouse, and he turned his face away without moving his hand.
-
-“Hospital,” she said.
-
-He nodded. For several seconds she loved him with a helpless, furious intensity. Then he shifted her left hand onto the dressing and got up to take the cashbox.
-
-“Your fee,” she said. “Take your fee.”
-
-He opened it on the chair. The notes were in the neat bundles she'd counted after dinner. He lifted one, felt beneath it and put it back. Then he closed the lid.
-
-“The rest is mine.”
-
-Norris bent to pick up his coat. She tried to stand, got as far as one knee, and fell against the wall. Her arm had become something she had to carry, and she couldn't carry it and herself.
-
-“Don't fucking leave me.”
-
-He stopped at the rear door. “Car keys.”
-
-She pressed her left elbow against the dressing and worked her handbag open. The rings rattled in the bottom. Norris took the keys out of her fingers.
-
-“And the bag.”
-
-She held it against her chest. He waited. The dressing was getting slippery beneath her elbow. At last she gave him the bag as well.
-
-“You can get more of those people?” he said.
-
-For a moment she couldn't connect the question to anything. He bent closer and repeated it. She understood then: the introductions, the invitation lists, the cash. Ogden was dead, and Norris was looking at the part of the business still alive on the floor.
-
-“I need a doctor.”
-
-“I know. Can you?”
-
-She nodded. He reached under her good arm and pulled her up.
-
-They went out through the rear door. The car was where they'd left it, nose towards the drive. Norris put the box behind the driver's seat and lowered her into the passenger side. Her skirt caught on the seat runner. He tore it free without asking, and the movement sent her arm knocking against the door. She folded over it, making noises she would never have made with a customer present.
-
-He got in beside her. She tried to tell him where the nearest hospital was. He held up a hand while he adjusted the seat. He was shorter than Ogden.
-
-“You get people again,” he said, loud enough for her to hear.
-
-Blood from her arm had run through her lap and between her thighs onto the upholstery. She had spent years filling tonight's pen. But he hadn't started the car, and the dressing was soaked through.
-
-“Yes,” she said.
-
-Norris turned the key. At the first bend the cashbox slid across the floor, and Dulsie reached back to stop it with the hand that no longer worked.
+The saddle was too high. I got my screwdriver and lowered it for him. Then I stood at the gate while he rode down the street, looking back over his shoulder every few yards to make sure I was still watching.

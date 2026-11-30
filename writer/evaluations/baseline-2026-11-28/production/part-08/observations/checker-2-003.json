@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": [\"Jo says “I was seven” when she first noticed a stop and “I was thirty-four” at the river. That leaves 27 years of experience with stops, but at the river she says, “In thirty years I’d never managed to budge a sleeping cat during a stop.”\"]},\n  \"s003\": {\"clash\": [\"The narrator says, “There wasn’t room in it for so much as the smallest part of me,” then says, “I slipped my hand under the rim.” The mosquito bites the hand while the cup is still over it.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2245a-bd2d-7393-97af-39f79299a97c",
+  "duration_ms": 10057,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "b04fceb0aabdfa8af633e9608fa7f4b687324995c4bc437d5e41df756779d0ba",
+  "started_utc": "2026-11-28T22:50:55+00:00",
+  "finished_utc": "2026-11-28T22:51:05+00:00"
+}

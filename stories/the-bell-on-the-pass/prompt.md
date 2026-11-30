@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In a world full of magicians, no one expected you to just walk over during the long cast time and punch your opponent in the face.

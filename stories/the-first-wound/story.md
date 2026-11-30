@@ -1,421 +1,121 @@
----
-title: "The First Wound"
-slug: "the-first-wound"
-created: 2026-08-16
-created-at: 2026-08-16T11:13:50-04:00
-canon: false
----
+“Dad,” Nora said, “I can stand up.”
 
-# The First Wound
+Eli was in the shallow end with one hand locked around her wrist. She’d jumped in beside him, exactly where he’d told her to jump. The lifeguard had taken two steps toward them and stopped. There was nothing for a lifeguard to do about a grown man who wouldn’t let go of a child in three feet of water.
 
-“Don’t follow the bell,” the man said. “Follow my left hand.”
+“You’re hurting me,” Nora said.
 
-His left hand lay palm-up on the low table between them. Nothing unusual marked it except a faint white line below the thumb. The recording slate beside it showed a single green point: room sound only. It could keep their spoken words. It could not enter anybody’s memory, and she had learned not to let its presence flatter people into believing otherwise.
+He opened his hand. Four white marks on her wrist filled slowly with pink.
 
-She rested two fingers against the inside of his wrist. His pulse was quick and meticulously ignored.
+In the car she asked if they could tell Mom they’d left because somebody pooped in the pool.
 
-“Starting point?” she asked.
+“Somebody always does,” she said. “It’s a very believable lie.”
 
-“The river tram. Six days ago.”
+Eli laughed. Nora looked out the window. He realized she’d been offering to do him a favor.
 
-“Your hold on the room?”
+On Monday he asked Mina to put him under.
 
-He rubbed the seam of his cuff between finger and thumb. “Wool. Three raised stitches.”
+She brought up the intake form he made his own patients fill out. “What were you afraid would happen if you let go?”
 
-She shifted her left shoe until the braided edge of the rug pressed through its thin sole. Her own way back. “Either of us releases, I leave. You can leave without waiting for me.”
+“She’d drown.”
 
-“I know.”
+“You knew she could stand?”
 
-He answered too quickly, as he had twice already that evening. The therapy session had run late because he could describe the brass housing of a tram’s emergency lever to the width of its screws, but not what he had meant to do with it.
+“I could see her feet on the bottom.”
 
-“Do you want me to follow from the pressure in your hand?”
+Mina waited. He did the same thing in his office. It was considerably less impressive from this side of the desk.
 
-His thumb moved across the old white line. “Yes.”
+“I thought she’d be angry,” he said finally. “I thought she’d die angry with me.”
 
-Her faculty needed no machine. It needed another person making a memory present, and her attention willing to meet it. She listened below his pulse, where the body sometimes kept its own sequence of doors.
+Mina set the form down.
 
-The room tilted.
+Eli had spent fourteen years taking people into their memories. You started with the thing that had brought them in, found the exact instant their body had decided it was in danger, and followed that feeling back. Sometimes it took you to a kitchen you hadn’t stood in since you were four. Sometimes it took you to last Thursday. He’d done enough of these to know how little say you got in where you ended up.
 
-Cold brass filled her palm.
+“Keep going until you find the first time you felt it,” Mina said as she fitted the contacts behind his ears. “I’ll be here.”
 
-Then she was standing where he had stood six days ago, inside the crowded tram beneath the river.
+He started at the pool, with Nora’s small bones inside his hand. That took him to the day she’d been born, when the nurse had asked him to pass her over and he’d had to look down to work out how to move his arms. Then he was eight, kneeling on a dock while his father swam underneath to retrieve a pair of glasses. Then he was so small someone was carrying him against her chest. He could hear the woman laughing into his hair. He followed the fear past her.
 
-The memory admitted only what he had admitted. A sleeve against his cheek. Wet wool. The sour-metal smell of a brake overheating. Twelve passengers in the half-car he could see, though the far end vanished behind taller bodies. He counted them without deciding to count.
+Cold hit him hard enough to take his breath.
 
-Eleven. Twelve. A shoulder shifted. Eleven again.
+He was halfway down a riverbank with a little boy on his back. The boy had both fists in his hair. Across the river, people were fighting on a strip of shingle. He watched a woman he knew knock a man down with a stone and get dragged down with him. Farther upstream three figures were wading over with spears. One of them called out when he saw the children.
 
-The tram had stopped between stations. Its doors gave three warning notes although there was no platform outside, only black service stone sliding past the windows as the carriage rocked. Someone laughed uncertainly. Someone else pushed toward the driver’s compartment.
+Somebody shoved him from behind. He turned, ready to bite.
 
-The man’s left hand closed around the emergency lever.
+It was his father.
 
-He meant to bring the partition door down across the forward gangway.
+“Go,” his father said. “I’m right here.”
 
-That purpose arrived without explanation and with the force of a command. Pressure crowded his ribs. There were people behind him. There were people coming. If the barrier did not seal before—
+The child whose body Eli was in believed him. It was the last time he would believe those words quite so easily.
 
-“Not the bell,” his present voice said through the memory. Thin, far away. “The grip.”
+A shelf of rock jutted out over the water. The boy edged along it sideways, palms flat, his little brother warm between his shoulder blades. Beyond the shelf there was a slope they could scramble up, and beyond that there were people who knew them. He reached the end and got one knee onto the slope. He looked back because his father had made a sound he’d never heard from him before.
 
-She let the three notes pass. Beneath them, his palm registered the lever’s shape: rounded handle, narrow neck, a shallow split in the brass. His hand knew how much force it would take to move it. It knew the final position before his eye found the painted arrows.
+His father was in the water. A spear had struck him high in the leg. He had one elbow on the shelf and the current kept taking his feet out from under him.
 
-In the carriage, a woman caught his elbow. “Sir. Let go.”
+The boy reached down. His father caught his hand.
 
-“Clear the door,” he told her.
+Eli knew this grip. He had come all this way inside it.
 
-“Nothing’s closing.”
+“Eli.” Mina’s voice was as faint as someone talking in the next room. “Can you hear me?”
 
-“Not yet.”
+He managed a yes.
 
-His voice had gone level. He counted the visible bodies again, then the breaths between the warning notes. A transit attendant forced through the crowd, one hand raised.
+“The date’s settled. You’re about twenty-five thousand years back.”
 
-“Step away from that lever.”
+From across the river came a sound he recognized from school playgrounds, a whole group of people shouting because somebody had gone down. Twenty-five thousand years, and he’d have known that noise with his eyes shut.
 
-“How many in the forward car?” the man asked.
+His brother slid sideways. The boy reached back with his free hand to hitch him higher and caught some of his hair. His father’s weight pulled his shoulder down until his cheek was against the rock.
 
-“Let go.”
+Here it came. He knew what he’d done. He’d opened his hand. He’d saved the child on his back and let his father go into the river. All the way down through the years, at every crib rail and dock and swimming pool, he’d been trying to close his hand fast enough to undo it.
 
-“Its rated capacity.”
+He wanted Mina to bring him out. He could already feel the chair under his legs. Then his father put his other hand over their joined hands, and Eli stayed to see what he did with it.
 
-The attendant put both hands over his. For one instant, pressure enclosed his left palm: brass below, living fingers above.
+His father peeled back the boy’s little finger.
 
-The tram disappeared.
+The boy dug his knee into the mud and squeezed harder.
 
-Rain hammered a sheet-metal roof. The same hand gripped a wheel crusted with red paint, and beyond the fire gate it worked, the far end of a factory floor was burning. The man wore another coat.
+His father freed the next finger. The boy lifted his cheek off the rock to glare at him. His father looked back with such relief that for a moment the boy thought someone must have come to help.
 
-“This is eighty-three years earlier,” he said from somewhere close to her ear.
+“Both hands for your brother,” his father said.
 
-Three workers ran bent-over down the aisle toward him. He could have spun the wheel and shut the fire away from the machines at his back. Instead, he braced it open. Heat reached his face, then smoke thick enough to taste. The last worker slipped. He released the wheel to seize the back of her jacket, and the gate slammed hard enough to bend its lower track.
+The boy could do that. His brother was slipping and he knew exactly where to put his hands. He got one under each of the child’s arms. He heard his father go into the water while he was setting his brother on the bank.
 
-An alarm rang three times.
+For a long time Eli heard only the river. Then the little brother opened his mouth.
 
-The memory lurched before she could ask what happened next.
+“You pulled my hair,” he said.
 
-Now stone scraped his palm. Smoke lay along a ceiling so low that everyone moved bent-backed beneath it. A refuge door stood open while people carried clay water jars inside. There were no wires in the walls, no glass in the lamps, no fabric she recognized in the man’s rough sleeve. Yet the hand was his.
+The older boy stared at him. His scalp was still stinging where the little boy had hung on to it.
 
-“How far?” she asked.
+“You pulled mine.”
 
-“Six hundred and twelve years.”
+The little boy considered this. He leaned forward, put a wet hand on his brother’s head, and tried to smooth the hair down. He’d seen somebody do that for him. He got it all wrong and covered his brother’s eyes.
 
-He caught the door before its counterweight could fall and held it while two more people ran through the smoke. Someone inside shouted at him to shut it. He waited anyway. The last runner crossed. He dropped the bar. A blow landed outside a moment later, hard enough to shake dust from the lintel.
+The older boy laughed once. It hurt in his chest. He took his brother’s hand and together they climbed the slope. Near the top he heard his aunt calling both their names, and he had enough breath left to answer her.
 
-Here, too, he had kept the barrier open.
+Mina was holding a paper cup when he opened his eyes. He took it with both hands.
 
-Each memory was different, and the pressure in each was the same: the weight in his palm, the shrinking interval in which strangers became arithmetic.
+“I always thought he was angry with me,” he said.
 
-She felt the rug’s braid vanish beneath her shoe.
+“Was he?”
 
-Losing it was the limit she had set herself. The session room had become too small to locate. The hand under hers seemed to stretch back through centuries, a continuous line with no safe estimate at its far end.
+Eli shook his head. He drank a little water. Then he put the cup down and cried for the man who had waited until his son looked up.
 
-She released his wrist.
+That night he told Nora he’d held on because he was scared, and that she’d done everything right. He told her he was sorry he’d hurt her. She asked if they still had to tell Mom about the poop.
 
-The refuge broke apart. She came back with her heel grinding against the rug and her other hand clamped around the table edge. The room’s lamplight looked flat and yellow. Her stomach climbed, then settled.
+“I told her what happened,” he said.
 
-Across from her, the man still sat with his eyes closed. His fingers worked the three raised stitches on his cuff, but without rhythm, as though he had forgotten what they meant.
+“Okay.” She thought about that. “It would have been a really good lie.”
 
-“Open your hand,” she said.
+It took two Saturdays before she asked him to go swimming. At the pool she picked the same spot.
 
-His left fist tightened.
+“Can I hold your hand until I jump?” she asked.
 
-“The room is here. I’m out.”
+He stood where she wanted him and held up his hand. She took two of his fingers. Before she jumped, she looked down to check that he was ready. He nodded, and she let go.
 
-He drew one breath, then another. His fingers opened.
+She went all the way under. He had time to feel the old terror from his wrist to his shoulder. He opened his hand in the water.
 
-When he looked at her, he did not ask why she had stopped. His gaze went first to the slate, then to the distance between their hands.
+Nora came up with her hair pasted over her eyes. She pushed it back and found her feet.
 
-She switched off its green point.
+“Did you see?”
 
-“You gave me a risk history of twelve years,” she said.
+“I saw,” he said.
 
-“Those were the incidents that mattered.”
-
-“You just took me through six centuries.”
-
-“Six hundred and twelve years.”
-
-The number sat on the table between them. Her hand had found the table edge again, the way it had when she came out.
-
-His attention dropped to his left palm.
-
-She waited. In the quiet, rain ticked against the high window, softer than the rain in the factory memory and real in a way that temporarily felt unconvincing.
-
-“How old are you?” she asked.
-
-He pressed the thumb scar until the skin blanched. “My count has gaps. Approximately twenty-five thousand years.”
-
-The figure did not enter the room all at once. First came the absurdity of it. Then came the remembered door under his hand, six centuries before this chair and table existed. Then came the practical fact that he had known the depth she might encounter and had let her calculate danger from twelve years.
-
-She moved her chair back half a foot. The rug whispered under its legs.
-
-His face changed at the sound.
-
-“I asked for the first occurrence,” he said.
-
-“Why didn’t you tell me?”
-
-“If I tell people, they stop asking what is happening to me. They ask what happened to everyone else.”
-
-“I couldn’t feel the rug.” She pressed her heel down on the braid. “I was standing on it.”
-
-He looked toward the dark slate again. “You left.”
-
-“Yes.”
-
-“I didn’t stop you.”
-
-She took a breath. “How much of your memory is like that?”
-
-“Some periods remain detailed. Others are almost empty. I don’t control which until I’m near them.”
-
-“That belongs in the risk.”
-
-“Yes.”
-
-He took his cuff seam between thumb and finger once more. One stitch, two, three. “The tram was worse than the others. I nearly sealed the forward partition while people were moving through it. I need the source before the next time.”
-
-“Finding a source may not change the next time.”
-
-His head came up. “I know. I still want to know where it starts.”
-
-She could refuse. If she went on, it would be without pretending that twelve years and twenty-five thousand were the same risk.
-
-She turned the slate facedown.
-
-“Nothing further is recorded,” she said. “One descent. You choose what we follow. I decide whether to follow it, and I leave when I decide to leave. You come out by your own hold on this room, not by waiting for me to drag you.”
-
-He glanced at the slate’s dark underside. “Afterward?”
-
-“Afterward, this session ends. Any other decision waits.”
-
-“My hold is still the cuff,” he said.
-
-“Is it enough?”
-
-He tested the stitches, taking time now. “Yes.”
-
-“What do you want me to follow?”
-
-He placed his left hand palm-up again. “The pressure before the scar.”
-
-She did not touch him until he said, “I want you to follow.”
-
-Then her fingers found his wrist.
-
-The room fell a very long way.
-
-For a time there were only hands.
-
-His hand around a wooden peg while men hauled a gate against winter wind. His hand gripping a rope slick with river water. His hand beneath a stone slab while someone crawled under it. Each contact flared and vanished before she could see a face. The memories were too compressed to inhabit, stepping-stones worn down to pressure and release.
-
-Then the left palm was young and unscarred.
-
-It closed around a black wheel set into a wall of glassy stone.
-
-The battle struck through the mountain.
-
-The shock came first through his feet. Pale lines inside the walls flashed from white to blue. Dust lifted from the passage floor and hung there. Somewhere beyond the bend, something gave a thin rising cry that might have been a weapon or stone forced past endurance.
-
-She saw only his station: a corridor cut through dark rock, the wheel, a barrier suspended above the opening, and the backs of defenders carrying the wounded toward an inner turn. Whatever armies fought outside his sight remained outside the memory.
-
-“First break,” a voice behind him called. The commander. He never saw the speaker’s face. “Hold the wheel.”
-
-The young man’s palm tightened. The wheel’s spokes had been wrapped in hide, but heat leaked through them. Above the opening, seven thick ribs waited inside the barrier. Once lowered, fire in the wall would fuse their teeth into the floor. No one had explained this to her. His hand knew it.
-
-Figures appeared around the outer bend.
-
-“Eleven moving,” he said.
-
-He could see five clearly. The rest arrived as shadows inside dust.
-
-A wounded survivor at the front had one arm hooked through a litter frame. “Keep it high,” she called. “Two on the frame. Don’t crowd the turn.”
-
-Someone behind her shouted, “They’re through the lower cut.”
-
-“Lift,” she answered, breathing hard. “Lift on mine.”
-
-The commander’s voice struck from behind the young man. “Second break.”
-
-Another shock rolled underfoot. A blue fracture ran across the passage wall and stopped an arm’s length from the wheel.
-
-“Eleven outside,” the young man said. “I need two more measures.”
-
-“You can see five.”
-
-“Eleven.”
-
-“Hold for the third break. Then seal.”
-
-The survivors ran unevenly, bound by the litter between them. One stumbled and pushed the frame toward the others. “Take it.”
-
-The front survivor kept her grip on her own side. “Hand back on. Back on.”
-
-“I’m slowing it.”
-
-She caught his harness and dragged him upright without stopping. “Hold the strap. Feet under you.”
-
-There were people behind the young man too. He did not turn to count them. The commander had given numbers earlier—hundreds in the chambers beyond the inner turn, stores, water vessels, children carried down from the upper shelters—but those facts were now only pressure without pictures. The memory could not show what his eyes had not.
-
-The third shock began as a bright pulse in the wall.
-
-“Seal,” said the commander.
-
-The young man did not move.
-
-The first survivor crossed beneath the suspended barrier. She pulled one side of the litter. Two others supported the middle. A man at the back looked over his shoulder into dust boiling around the bend.
-
-“Now,” the rear man yelled. It was not clear whether he meant the gate or their feet.
-
-“Seven at the gate,” the young man said.
-
-“Seal.”
-
-“Four moving.”
-
-The wheel burned deeper into his palm.
-
-At the bend, a figure fell. Two shadows stopped. The front survivor twisted against the weight of the litter and shouted, “Leave the pack. Both hands on him.”
-
-“They won’t make the measure,” the commander said.
-
-“One more.” The young man’s voice cracked on the last word. “One.”
-
-The blue fracture reached the wheel housing.
-
-His hand turned.
-
-The barrier dropped.
-
-Its seven ribs came down through the opening one after another, too fast to count and slow enough that he did. The front survivor threw herself clear on the inner side. The litter struck stone, half across. Someone dragged it by the frame. A shoe scraped beneath the descending edge and vanished inward.
-
-Beyond it, three figures reached the gate.
-
-Or four. Dust cut one body into two shapes. His memory supplied a shoulder where the view had been blank, took it away, supplied it again.
-
-The last opening closed.
-
-Light ran molten along the barrier’s teeth. The wheel kicked in his grip. Heat tore the white line into his palm.
-
-On the other side, something struck the sealed gate.
-
-Once.
-
-Twice.
-
-Then several blows overlapped.
-
-He counted seven. He counted nine. The rhythm broke and began again beneath the rising cry from beyond the bend. The young man kept both hands on the wheel although it could no longer turn.
-
-“Release it,” the commander said.
-
-“How many were outside?”
-
-“Release the wheel.”
-
-“You were behind me. How many?”
-
-“The fracture was in the housing. Let go of the wheel.”
-
-The barrier rang with three descending notes as the fused ribs cooled.
-
-The memory snapped back to the instant before his hand turned.
-
-“Wait,” the present man said.
-
-Again the survivors came through the dust. Again someone fell near the bend.
-
-“The one at the back said ‘now.’ To me, or to them?”
-
-She listened from inside his hearing. Commands behind. Running feet ahead. The thin weapon-cry in the rock. No single voice she could separate.
-
-“I can’t hear him this time,” she said.
-
-“He turned to say it. Watch his face.”
-
-The passage reset.
-
-This time the rear man seemed nearer. His mouth opened. Dust covered his face.
-
-“You moved him,” she said.
-
-“No.”
-
-“He was behind the litter.”
-
-“He was beside it.”
-
-The memory shuddered. The rear man stood in both places for a breath, not as two people but as two attempts to know where one person had been.
-
-The client’s fingers closed around hers in the session room, distant but unmistakable.
-
-“Again,” he said.
-
-She felt what he wanted from the rear man’s one word: to know whether it had been warning or accusation, permission or plea. Anything definite enough to finish the calculation he had carried through every closing door since.
-
-The wall flashed. Third break.
-
-“I’m leaving,” she said.
-
-“One more measure.”
-
-The young man’s hand waited on the wheel. The survivors ran. The commander drew breath to order him.
-
-She turned her attention downward, searching for the rug beneath her shoe. Nothing. The ancient floor bucked. She searched instead for the small ache in her ankle from moving her chair, for the cool table edge under her free hand, for rain tapping a window no one in this passage had ever seen.
-
-“Your cuff,” she said. “Find it or don’t. I’m leaving.”
-
-She opened her fingers.
-
-The gate fell without her.
-
-The session room returned in pieces: rain, lamplight, table, the bitter taste at the back of her tongue. She pulled both hands into her lap.
-
-The man remained bent forward. His left hand gripped empty air. His right thumb scraped frantically across his cuff, missing the raised stitches, finding smooth cloth, missing again.
-
-She did not touch him.
-
-His breath caught. His thumb slowed. Found one stitch.
-
-Then the second.
-
-At the third, his empty hand opened.
-
-He raised his head. For several seconds his eyes moved over the room without collecting it. They stopped on the facedown slate.
-
-“How long?” he asked.
-
-“Here? Less than a minute.”
-
-“There were nine strikes.”
-
-“You counted seven first.”
-
-He closed his eyes, but he did not fall back into the memory. “Three reached the gate.”
-
-“I couldn’t tell.”
-
-“Four, if the shape in the dust was a person.”
-
-“I couldn’t tell.”
-
-His hand curled around the scar. “The commander was right about the fracture.”
-
-She waited until he looked at her.
-
-“That’s where it begins,” he said.
-
-She turned the slate upright but did not switch it on. “Do you want the earlier room audio kept?”
-
-He considered the little black square. “Keep the tram account. Cut both times I gave you the years.”
-
-“Done.”
-
-“And this session ends.”
-
-“Yes.”
-
-He stood carefully. The movement exposed how unsteady he was; one hand went to the table, then withdrew before she could offer hers. He looked once at the dark slate before turning toward the door.
-
-At the door, he paused with his fingers on the latch.
-
-Outside, footsteps passed along the hall. Two people speaking, one silent, then a fourth hurrying to catch them. His lips moved once with the count.
-
-The latch gave three soft warning notes. His knuckles whitened.
-
-He found the three stitches at his cuff with his thumb. Then he opened the door and stood aside until the hall was empty.
+She splashed past him toward the steps. “Stay there. I’m doing it again.”

@@ -1,337 +1,157 @@
----
-title: "Stay Out of My City"
-slug: "stay-out-of-my-city"
-created: 2026-09-07
-created-at: 2026-09-07T19:00:37-04:00
-canon: false
----
+The day Bellwether won Most Peaceful City in the World, the people who made the trophy asked if we’d mind collecting it ourselves. Their delivery driver had seen what I did to the last man who flew over the city limits.
 
-# Stay Out of My City
+“That was a warship,” I said.
 
-Warren was trying to get the knot out of Elvi's goggles when the battleship came over the breakwater.
+“He says it was quite a long way up when you took it away from him.”
 
-It had no business flying. Water poured from its propellers, and its shadow crossed the ferry steps, the swimming platform, the little procession of people carrying their shoes down to the sea. Up on the deck, Mordant stood between two gun turrets in a coat that streamed behind him. Candescent pursued him through the morning air, drawing back one burning arm.
+“It was parked when I gave it back.”
 
-Elvi pressed against Warren's leg. She was ten, all cold elbows and excitement about the deep end of the harbor, which they had finally agreed she could swim in.
+It was still parked, in fact. The city had drilled drainage holes in the flight deck and rented it out in ten-by-ten plots. My dad grew tomatoes where the forward guns used to be.
 
-“Is that really him?”
+I’d given the heroes and the villains the same warning. Bring a fight into Bellwether and I’ll take whatever you brought it in. If you come under your own power, I’ll take you. After the warship, both sides put our city on their maps in a color they usually reserved for the ocean.
 
-“Get up behind the wall.”
+For eight years, we had no murders, no robberies, and one incident involving a stolen bicycle. The bicycle’s owner withdrew the complaint when his wife reminded him that he’d sold it to the man in question.
 
-She went, taking their bag. Warren waited until he could see her crouching beside the lifebelt box, then looked up.
+Then, on the morning we were supposed to put the trophy up in City Hall, the supervillain called Knell took the 7:12 into town.
 
-The battleship stopped.
+Dad was on that train. He’d gone to see my sister and was bringing home a pear tree she’d bought him. He’d sent me three pictures of it occupying the seat beside him. In the last one it was wearing his hat.
 
-Its trailing water stopped too, hanging in long, clear columns above the harbor. Candescent's fire spread from her fist toward the ship and stayed there, an enormous orange fork whose nearest point reached over the roof of a fish shop. She was held motionless at its root, one arm extended. The ship's propellers locked in place; after a few seconds of straining noise, someone aboard cut the engines. In the sudden quiet Warren could hear water dripping off someone's bathing cap.
+The first I heard about Knell was when Dad called and said, “Are there supposed to be people on the roof?”
 
-He had never held anything this large. It did not feel different from catching a dropped mug. He looked at the thing, decided how it should move, and it obeyed. Beyond the ship came six armored launches, three flying men, and a woman on a silver disc. Warren caught them as they rose over the breakwater. He left their breathing alone. One of the flying men continued to swear.
+Then came a sound like somebody dropping a drawer full of cutlery. The line went dead.
 
-“Sir,” Candescent called. “If that's you doing this, I need you to let me finish. His forward cannon is aimed at the hospital.”
+By the time I got to the river, the west end of the railway bridge had come off its supports. The engine and the first two cars were on solid ground on our side. The last car hung over the break, its front wheels still on the rails. The river ran a hundred feet below.
 
-Warren could see the hospital windows uphill. He could also see the cannon's muzzle, wide enough to swallow the front of a bus. He turned the ship until its bow faced the open sea, taking care to clear the lighthouse.
+I planted my feet on the bank and took hold of the bridge.
 
-“There,” he said.
+I can pick up anything I can see. I lifted a mountain once, about an inch, to get a surveyor out from under a rockslide. He asked me for a minute to find his glasses. I gave him three. A bridge was well within my abilities, but this one had started coming apart. I could feel individual beams shifting as I raised the broken end level with the tracks. Every inch I moved it put a fresh load on something that had already failed.
 
-She stared at him. He was standing on the bottom step in yellow swimming trunks, still holding a pair of pink goggles. He wished he had put his shirt on.
+From the bank, the only part of the carriage I could see that would bear its weight was a bit of frame at the back. If I picked it up there, the front would drop and everybody inside would go tumbling.
 
-Mordant began to laugh. “Come up here, whoever you are. Whatever she's paying, I'll double it. I have a very good cook aboard.”
+There were people on the roof. One of them wore a white coat with gold cuffs. I knew her from the news. Saint, the woman who could make anything stick to anything, was on her knees with both hands flat against the roof. She’d stuck the two rear wheels to the rails. Every time the carriage shifted, the rails lifted a little farther out of their beds.
 
-Warren moved the battleship farther out, gathering its launches underneath it. Then he turned Candescent and the other heroes to face him, suspended beside their enemies above an empty stretch of water. He took the rescue loudhailer from its hook by the lifebelt box and lifted himself above the wall, his bare legs dangling in view. From there he could see every craft.
+The other woman wore jeans and one shoe. She was flat on her stomach, with an arm down through a smashed window.
 
-“Nobody's paying me.” The loudhailer made a startling noise. He turned it down a little. “My name is Warren Dovett. I live here. You people have closed the schools three times this month.”
+“Who fired?” I called.
 
-“We are trying to apprehend a mass murderer,” Candescent shouted back.
+“One of mine,” Saint said. “He was aiming for her.”
 
-Mordant cupped his hands around his mouth. “And I am in a hurry.”
+“Good news,” said the woman with one shoe. “He missed.”
 
-“You'll both leave. All of you. No headquarters, no weapons stores, no battles. Stay out of my city.”
+That was Knell. She could open a door between any two rooms she’d been in. The villains had used her to empty bank vaults and, once, to put a live donkey in the heroes’ command center. She’d also built half their escape routes. Both sides had been looking for her since she walked out six days earlier.
 
-Candescent pulled against his hold. The flames around her shoulders whitened. Warren watched them, and they bent away from her body in pale, motionless ribbons.
+On the far bank, white coats were gathering at the end of the tracks. Above them hung three of the villains’ black transports.
 
-“You should be with us,” she called. “You could save thousands of people.”
+“Get the people off,” I said.
 
-“I'm not joining you.”
+Saint glanced towards the leading cars. The passage between them and the dangling carriage had folded shut.
 
-“Excellent,” Mordant began.
+“I can open a way into your station,” Knell said. “I need a room with a door. There’s a toilet at the back of this car.”
 
-“Or him.” Warren raised the battleship until everyone on the steps could see daylight underneath its hanging keel. “If you come back armed, I'll take every weapon apart. If you keep coming, I'll start taking apart the things you ride in. I can put you ashore alive. You'll have a long walk home.”
+“Then go,” I said.
 
-Mordant had ceased laughing. He looked down past his own feet.
+“I tried the station door last night. Your marshals stopped me. They said if I came through a door inside Bellwether, you’d put me back where I came from.”
 
-“Answer me,” Warren said.
+I’d told them to say that. I remembered being pleased I’d thought of doors.
 
-“I understand,” Mordant said.
+“You can come through,” I said. “Everyone on the train can.”
 
-Candescent looked toward the city before she answered. “We'll withdraw.”
+Knell pulled her arm out of the window. A small hand came with it, gripping her sleeve. She lowered herself feet first into the carriage and vanished.
 
-Warren released her fire toward the empty sky, where it unfurled into a long, harmless glow. He lowered the ship and launches onto the sea outside the harbor, then set the heroes down on the breakwater's outer end. The floating columns fell as rain. By the time the engines started, Candescent had ordered her people away from the ship.
+Something cracked under the track. Saint went forward on her elbows. The whole carriage slid a foot, taking the rails with it.
 
-He held everything in view until it had gone well out to sea, then lowered himself onto the steps and put the loudhailer back. His calves were cold. Behind him, people were talking in the excited, offended voices they used after an unusually bad ferry delay.
+“You still there?” Dad said.
 
-Elvi came down the steps with their bag.
+I could hear him through the broken windows now.
 
-“Can we still go in?”
+“Yeah.”
 
-Warren looked at the water. No wreckage, no fuel. The harbor was settling around the swimming platform.
+“Woman says we’re all going out through the toilet.”
 
-“Yes. Stay this side of the rope.”
+“That’s right.”
 
-She took her goggles from him. “You didn't fix them.”
+“Your mother spent thirty years telling me to go before we left.”
 
-He sat down on the wet step, and she waited while he worked at the knot with his thumbnail.
+A little later I heard a child laugh. It was the only way I knew Dad had made the joke for somebody besides me.
 
-* * *
+One of the black transports descended until I could see faces through the windshield. Across the river, the heroes started down the track towards the bridge. The nearest had his hands out and a light building between them.
 
-There were tests during the first year. Two gangs believed Warren meant only people in costumes. He helped the police bring the gangs' armored cars to a halt, and the men who had collected money from the fish shops found that their employers would no longer answer their calls. A hero attempted to establish a training base under the name of a sporting association. Warren lifted its practice tower out of the ground and set it beside the inland road, where the hero had to arrange for it to be dismantled.
+I could have put all three transports on the ground. I could have pulled the rails out from under the men on the track. Either would have meant letting go of the bridge long enough to do it.
 
-After that, the danger of provoking him did most of the work. Brackenport's police kept their jobs. They could investigate a threat without an unlicensed flying man carrying their suspect off, or a villain breaking him out before supper. The money once spent repairing battle damage went into homes, treatment, schools.
+“Saint,” I said. “Tell your people what happens if they take another step.”
 
-Elvi was thirteen when Candescent next asked to see him. They met at the disused quarry beyond the inland boundary. Warren had brought Elvi because they were going to the cinema afterward, and she sat on a rock choosing sweets out of a paper bag while Candescent unfolded a map.
+She looked down at her hands. Then she lifted one to the button at her collar and said, “Paul, I know you can see me. There are forty people under my feet. Back up.”
 
-“Two days a month,” Candescent said. “We'd transport you. You would retain command of every deployment.”
+The light went out.
 
-“Who looks after the city while I'm gone?”
+The black transport kept coming.
 
-“I'd stay myself.”
+Knell stuck her head out of the broken window. “That’s my brother,” she said.
 
-He looked at her properly. There was a fresh dressing along her jaw. She hadn't tried to cover it for the meeting.
+“Can you get him to stop?”
 
-“You're needed elsewhere.”
+“I’ve got a pretty good record of getting him to do the opposite.”
 
-“So are you. That's what I'm trying to tell you.” She held a corner of the map against the wind. “I spent last night getting people out from under a railway station. There are seven still missing. With you, we might have had everyone out before the roof went.”
+She leaned out as far as she could.
 
-He thought about the seven. She let him.
+“Eddie! I called you because I thought you’d come get me. You came with guns.”
 
-“I'm sorry,” he said eventually. “I won't sign up.”
+The transport slowed. The window on the pilot’s side opened.
 
-She folded the map along its worn creases. “The offer will remain open.”
+“They said what they’d do to you,” a man shouted back.
 
-He bought tickets for the film Elvi wanted, although the creature in the poster had too many teeth and they both knew he disliked things jumping at the camera. Halfway through, she put the sweets between them without looking at him. He was grateful for the dark and for something to do with his hands.
+“I heard them.” Knell looked down into the carriage. “I’m going to need you to let me get these people home.”
 
-At sixteen, Elvi went with him to meet Mordant in the same quarry. She had a new blue streak in her hair. Mordant arrived without his coat, in a hired car, and kept trying to address her as though she were Warren's assistant.
+For a few seconds the transport hung level with her window. Then its nose came up. The other two followed it back across the river.
 
-“I am proposing housing,” he told her. “Quiet homes for people who have spent their lives moving. My crews have children too.”
+I could see into the carriage through the torn end now. Dad had set his pear tree sideways across a row of seats and was helping people climb towards the toilet. At the back, through a doorway that ought to have opened onto a washbasin, I could see the blue tiles of the station waiting room. A woman in a bakery apron had both arms out to catch whoever came through.
 
-Elvi looked at Warren.
+The bridge shed a beam. I heard it strike the water.
 
-“Their children can live here,” Warren said. “Anyone's can.”
+“Last one,” Dad called, and ushered a boy through the door. Then he turned back for the tree.
 
-“Naturally they'd need their parents nearby.”
+“Dad.”
 
-“Then their parents will have to stop working for you.”
+He took his hat off one of the branches and went through.
 
-Mordant took a folder from the car and did not open it. “Some of them would be killed if they left.”
+Knell came up through the window again. She lay flat on the roof and reached for Saint, who still had one hand pressed to the metal.
 
-“By you?”
+“How long does it last when you let go?” Knell asked her.
 
-“By people who are looking for me.” He looked at the folder instead of at Warren. “You could help us. I have things to offer in return.”
+“The wheels will stay stuck. It’s the rails that are coming up.”
 
-“I'm not giving you a base.”
+“Right. Well, I can get us as far as the toilet very quickly. How do you feel about hitting your head?”
 
-Mordant sat on the car's sill for a moment. Then he put the folder away. “I suppose you'll be pleased when they come after my people.”
+“I’ve had better offers.”
+
+“You can tell me about them when we get there.”
+
+Saint reached for her. Knell went feet first through the broken window and pulled Saint in after her. I heard a thump and a word I’d never heard Saint use on the news.
+
+The rails came free. I let the bridge go and caught the carriage by the frame at the back. The front dropped. Through the torn end I saw the pear tree go sliding down the aisle and Knell catch the toilet doorframe with one hand. Saint had her by the belt.
+
+For one long second they hung there. Then Dad’s arm came through from the other side and took hold of Saint’s gold cuff.
+
+By noon, there were two hundred people at the station. Half had come to see who’d made it off the train. The other half had brought food. Saint had lost her coat, and someone had given her an apron because she was the only person tall enough to reach the paper cups on top of the vending machine.
+
+Knell sat on a bench with one bare foot tucked under her. She watched me come over.
+
+“I robbed four banks,” she said. “If you’re deciding what to do with me.”
+
+“Any of them here?”
 
 “No.”
 
-Elvi was unusually quiet walking back. At the coach station she stopped to look at an advertisement for a coastal university. Warren waited, wondering if she would ask about Mordant, but she photographed the advertisement instead. There was a small boat on a very blue sea, full of students hauling a net.
+“Then I imagine there’ll be paperwork. You can get a lawyer while you wait.”
 
-“They do a whole term on the water,” she said.
+“Can I get a shoe?”
 
-He came to look over her shoulder.
+Dad, on the other side of her, took one off. It was three sizes too big. She put it on without a word and shuffled across the waiting room to help Saint with the tea.
 
-By the ninth year, Brackenport was the most peaceful city in the world, and the only one that had gone five years without a single crime. Warren had watched visiting researchers try to find the trick. They knocked on doors, invited confidential complaints, checked records, stayed out late. They went home with sunburn and the same results.
+That afternoon I went out to the west road and found a white coat and a black transport waiting on opposite sides of it. The hero wanted custody. Eddie wanted his sister. I told them she had a phone and could call either one of them. Then I told them what I’d do if either crossed the line with the people they’d brought.
 
-For Warren, the change was most apparent at night. People had begun swimming after dinner, when the sea held the day's warmth. From the ferry steps he heard laughter carrying across the dark water. Children left their bicycles in heaps outside the library. Shopkeepers went next door for a chat with their tills open. A woman stood up at a council meeting and called Warren an obstructive fool because he opposed her plan for a car park on the bowling green, then asked him to lift a fallen tree off her shed the following week.
+The man in the white coat asked if that was a threat.
 
-Elvi grew taller than the mark he had put on the kitchen door for himself. She found friends who liked the same films, acquired a succession of waterproof notebooks, and came home from the beach knowing the names of creatures he had spent forty years calling little crabs. When her university acceptance arrived, he carried her round the kitchen once before remembering that she hated that now.
+Behind me, someone rang a bicycle bell. The city clerk was coming up the road with the trophy strapped into her basket. She’d ridden out herself to collect it.
 
-She let him finish the circuit.
-
-* * *
-
-On the morning Elvi left for university, she woke Warren by dropping his swimming trunks onto his face.
-
-“You promised me a race.”
-
-He uncovered one eye. She was dressed for the water, with her goggles hanging from her wrist.
-
-“When's your coach?”
-
-“Ten. We've got hours.”
-
-He had, in fact, been hoping she would forget. They had raced each other since she was small, and Warren had become accustomed to winning. Lately, winning had required some adjustments that she took increasingly badly.
-
-“The platform stays where it is,” she said.
-
-He sat up. “That was once.”
-
-“It was Tuesday. I was nearly there, and you pulled it past me.” She sat on the end of the bed. “I've been getting faster all summer. I want to see if I can beat you.”
-
-On Tuesday he had laughed until he saw her face. She had hauled herself onto the platform and sat with her arms over her head. He'd thought she would soon find it funny. Apparently she had been waiting for him to get the joke out of his system.
-
-“All right,” he said.
-
-“Properly.”
-
-“Yes.”
-
-At the ferry steps the water was clear enough to show the sand around the bottom rung of the ladder. Two early swimmers were coming in, trailing small disturbances through the harbor's reflection. Elvi put their towels on the wall and twisted her hair up under her cap.
-
-“If I win, you watch the shark trilogy with me when I come home.”
-
-“The one where it eats the helicopter?”
-
-“That's the second one.”
-
-He had seen enough of that through the kitchen doorway. “And if I win?”
-
-“Any film you like. I won't complain.”
-
-“I could choose the ferry documentary.”
-
-“You could.” She held out her hand. “Are you coming in?”
-
-He shook on it, then followed her down into the cold water. They lined up by the bottom step, facing the platform. First to touch its ladder. It looked a little farther away this morning.
-
-Elvi counted them off, and Warren lunged forward. For several strokes he could see her cap beside him whenever he turned his head. Then she was ahead. She had a long, unhurried stroke that he remembered teaching her in parts, one arm at a time while she clung to the edge. He tried to go faster. Water came up his nose.
-
-The ladder shone beyond her. He could bring it to himself so easily; Tuesday's absurd little victory returned to him, the platform sliding past her toward him while he paddled in place. He reached forward and pulled himself through another armful of sea.
-
-By the time Elvi slapped the ladder, he was still close enough to touch her feet. He made a last furious effort anyway. She had climbed onto the bottom rung when his hand struck the metal.
-
-“There,” she said.
-
-He coughed. She waited, holding the side of the ladder, until he could speak.
-
-“I swallowed half the harbor.”
-
-“I saw.”
-
-“And you got a better start.”
-
-“Yes.”
-
-He looked up at her. She was smiling now, but she wasn't doing any of the crowing he had been preparing to resent. That made it harder to produce his next complaint.
-
-“I did try,” he said.
-
-“I know you did. You made that noise.”
-
-“What noise?”
-
-She demonstrated: a dreadful grunt, with a little squeak in the middle. He splashed her, and she stepped neatly up the ladder beyond his reach.
-
-They went home to shower. An hour later her friends arrived, and Warren carried the suitcase to the station while Elvi gave them an imitation of his finish. It was getting less accurate with every telling.
-
-* * *
-
-The coach station stood just inside Brackenport's inland boundary. From its forecourt Warren could see the quarry mouth and, this morning, Candescent waiting at one side of it. Behind her sat a broad-winged transport and four people in flight harnesses. On the other side of the mouth stood Mordant, two low black gunships, and a van with plated windows.
-
-Elvi followed his gaze.
-
-“Oh, for goodness' sake.”
-
-“I'll be quick.”
-
-“You've got twelve minutes.” She took the case from him. “And you still owe me three films.”
-
-He walked down the road. The quarry was out of use and empty apart from the two parties. As he reached the boundary sign, Candescent and Mordant left their escorts at the quarry mouth and came up the track toward him, keeping well apart. They stopped close enough to speak without carrying their voices.
-
-“You shouldn't have brought those.”
-
-“My escort,” Candescent said. “They stay on our side.”
-
-Mordant inclined his head toward the transport. “And mine stays between me and hers.”
-
-“I came because I heard Elvi's leaving,” Candescent said. “You may want a change yourself. We could arrange work near her university.”
-
-“How did you hear?”
-
-“She won a scholarship. It was in your local paper. So was the day she goes.” Candescent drew off her gloves. “I'm not trying to frighten you, Warren. I thought this might be a good time to ask.”
-
-He had bought six copies of that paper. He remembered them stacked on the kitchen table, Elvi laughing when she found them.
-
-Mordant stepped closer. “I can do rather better than work. I own a house overlooking that university's bay. There's a terrace where you can watch the college boats go out in the mornings; I had it repainted this spring. No rent, no obligations for your daughter. A few obligations for you.”
-
-Warren thought of the advertisement Elvi had photographed at the coach station, the small boat on the very blue sea, and of Mordant on his terrace watching it go out.
-
-Candescent put herself between them. “Stay where you are.”
-
-Mordant lifted two fingers toward his escorts.
-
-The gunships rose and came forward. Candescent's people went up to meet them, the transport lifting behind them on its great fans. They were watching one another. All of them were coming toward the road.
-
-Warren took hold before any crossed it.
-
-He raised the gunships, the transport, the van, and everyone with them above the quarry floor. Candescent's boots left the ground. Mordant, rising beside her, stared down between his polished shoes. Higher up, the four heroes twisted in their harnesses. Their exposed fans strained against Warren until he stopped those too.
-
-He had a clear view of all of it: tons of metal, faces behind glass, the bright mouths of weapons. He turned the whole company until their vehicles pointed away from Brackenport, keeping the people upright. The shadows moved slowly over the bare stone below.
-
-“Put us down,” Mordant said.
-
-“My daughter's waiting up the road. Get those things away from her.”
-
-“We haven't crossed your boundary,” Candescent said.
-
-“And you won't. Either of you.” Warren looked from her to Mordant. “Stay out of my city. Take your weapons away from this road. If I see them pointed here again, I'll put them on the ground in pieces.”
-
-Mordant had drawn his feet up, as if the quarry floor might reach for them. “All right. We are leaving.”
-
-Candescent was looking past Warren toward the station. He resisted the urge to turn; he needed to see what he was holding.
-
-“We need help,” she said.
-
-“I know.”
-
-“You know what you could do.”
-
-He did. He could feel the ease of it, all that weight awaiting his decision. For nine years she had kept asking him, and for nine years people elsewhere had needed her. Work near the university would mean a flat within walking distance of that bay, and Elvi knocking on Sundays with a bag of washing.
-
-“I'm not joining you,” he said. “I'm not joining him. That's still my answer.”
-
-She shut her eyes briefly. “Then set my people down.”
-
-He lowered the vehicles and stood everyone beside them, facing away from the road. Mordant got into the van at once. Candescent waited until her escort was aboard before following. Warren stayed by the sign until the van had driven out of the quarry and the last aircraft had disappeared over the ridge.
-
-Then he ran back to the station.
-
-* * *
-
-Elvi had her phone out when he returned. Her case was aboard, one of her friends had gone to get her a drink, and the driver stood by the kiosk with a cup of tea.
-
-“Are you filming me?” Warren asked.
-
-“Yes. Say who won.”
-
-“I've just been running.”
-
-“Get your breath, then.”
-
-He stood with his hands on his hips until he could breathe through his nose. She kept the phone pointed at him.
-
-“Elvi won the race,” he said.
-
-“How?”
-
-He opened his mouth to mention the start again. It had been a good start, though. He'd seen the neat push from the step, the way she'd put her head down at once. He ought to learn to do that.
-
-“She swam faster than I did.”
-
-She stopped recording and put the phone away.
-
-“Who's that for?” he asked.
-
-“Me. When you start saying you let me win.”
-
-Warren looked at her for a moment. That was something he had said, often enough that he could no longer remember which races he'd meant it about.
-
-“I won't say that about this one.”
-
-“Good.”
-
-She reached up and flattened his hair where it had dried sticking out. He endured it. Then she gave him a quick kiss on the cheek, took the drink her friend offered her, and got on the coach.
-
-At noon Warren was back at the ferry steps. The platform lay beyond the other swimmers, stubbornly distant. He waited until there was a clear stretch of water, then pushed off as he'd seen Elvi do, head down, arms extended.
-
-His goggles filled. He stopped to empty them and tighten the strap, then tried again. By the third attempt he had a little of the movement, the clean slide before the first stroke. He made it halfway to the platform before he had to stop and cough.
-
-He pictured Elvi watching him from the ladder and began laughing, which did not improve his breathing.
+“Yes,” she said, and rang the bell again until he moved his boots.

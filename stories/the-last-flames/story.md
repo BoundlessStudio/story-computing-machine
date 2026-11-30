@@ -1,361 +1,131 @@
----
-title: "The Last Flames"
-slug: "the-last-flames"
-created: 2026-08-20
-created-at: 2026-08-20T09:11:20-04:00
-canon: false
----
+The first young dragon to reach the temple asked Alexstrasza how old you had to be to die.
 
-# The Last Flames
+“Any age will do,” she said. “Generally, though, there’s something wrong with you.”
 
-Alexstrasza had one foreleg braced inside the eastern flue when Ygdrane landed.
+He considered this. “How wrong?”
 
-She felt him through the temple before she saw him: a heavy scrape across the outer shelf, then a pause long enough for loose rime to stop falling. The flue was half choked with black ice. She hooked out one last slab, let it smash on the stones below, and backed into the receiving chamber with soot between her scales.
+She had just spent three days waiting for an old dragon to die. He had stayed alive through two blizzards because he wanted to finish telling her how he’d cheated his sister out of a mountain. When his final flame passed into her, she got the sister’s side of the story for free. The sister had cheated first.
 
-Ygdrane stood in the doorway. Snow had crusted over the ridges of his face and packed into the folds beneath his wings. He did not shake it off. His chest moved once, shallowly.
+Alexstrasza had been looking forward to a quiet afternoon.
 
-"Is the basin clean?" he asked.
+“Come inside,” she said.
 
-"It will be."
+The young dragon dug his claws into the threshold. “There’s more of us.”
 
-"That's keeper talk for no."
+Below him, the snow was moving. She had mistaken the dragons on the path for drifts because they were so small and because they were all walking. There were scores of them. A few carried younger ones on their backs. The one at the threshold had lashed his brother to himself with a washing line.
 
-Alexstrasza crossed to the low bowl at the center of the chamber. She swept out the chips her flue work had scattered into it and wiped the blue ice with a square of felt. Around the bowl, narrow channels climbed the walls, white and empty.
+“What are you running from?”
 
-"Now it is."
+The young dragon squeezed his eyes shut. Behind him, every dragon close enough to hear went still.
 
-Ygdrane eased himself down beside it. One hind foot slipped. Alexstrasza shifted toward him, and he opened an eye.
+“All right,” Alexstrasza said. “Get them in.”
 
-"Don't start carrying me before I'm dead."
+It had never mattered how many beds there were in the temple. Dragons came one at a time, and each bed was soon free. The young ones made nests out of the funeral linens. Two fought briefly over a brass bowl until Alexstrasza told them what it was for. Then they fought over it again. It was the only bowl big enough to sit in.
 
-She stopped. "Will you take some salt?"
+The first young dragon introduced himself as Bucket.
 
-"Thick."
+“You can take your time thinking of something,” she told him.
 
-She worked ash salt and a crumb of pine resin into warm fat and held the dish while he licked twice. He made a face at the second taste.
+“I did. All the way up the mountain. My first choice was Avalanche, but I kept thinking what would happen if somebody shouted it.”
 
-"Too much resin."
+She followed him back to the doorway, where he set his brother down and undid the washing line. The dragon’s name, as far as Bucket was willing to tell her, was his brother.
 
-"You asked for thick. I can thin it, if you'll wait."
+“He wants you to take his flame,” Bucket said. “He made me promise to ask while he still wanted it.”
 
-He had already turned his head from the dish.
+His brother lay with his eyes closed. One foreclaw rested against Bucket’s wrist. Every so often it tapped twice, and Bucket tapped twice in answer.
 
-The eastern flue drew cleanly now. Air moved across the basin and lifted the smallest ash grains. Alexstrasza checked the four shutters, the ash lines, the felt under Ygdrane's jaw. Procedures first. They had served her longer than any kingdom she could still place on a map.
+Alexstrasza bent close. The boy’s flame was strong. She could feel its heat before she touched him. She was about to say so when he opened his eyes and spoke in the voice of a dragon she had buried six hundred years ago.
 
-She settled opposite him.
+“I told you I’d see the sea again.”
 
-"Did you come to Stillfire Temple by your own choice?"
+Alexstrasza knew the voice. She knew the sea he meant, too. She remembered wading into it on legs that had never belonged to her.
 
-"I did."
+The boy’s claw tapped twice, very fast.
 
-"Do you ask shelter while you live?"
+Bucket answered him. “He’s still in there. Last night he could get a whole sentence out.”
 
-"For however much of that remains."
+Alexstrasza had given these children their names.
 
-"At the end, will you offer your final flame?"
+Their parents had come to her in the spring, after the sickness, when there were empty aeries on every ridge. They had asked for the names of their dead. She had always kept those names inside the temple. But a mother had brought her two eggs in a sling and said she wanted to call for her own mother again, even if she was only calling someone in to supper.
 
-Ygdrane looked into the bowl. His throat showed no light yet. "If I can. If I don't, you leave it with me."
+Alexstrasza had opened her mouth. As she spoke each name over a child, she let a little of that dragon’s flame show between her teeth. She remembered the parents weeping at the sight.
 
-"Yes."
+“Do the names give them a way in?” she asked Bucket.
 
-That was the rite. The rest was waiting.
+“That’s how it starts. Somebody calls you in for supper, and something in you answers before you can.” He looked down at his brother. “We stopped saying them. It bought us a little while. Then we started hearing you in our sleep. I thought if we could wake you up, you’d stop. But you were awake when we got here. I was afraid if I told you what you’d been doing, you’d try one of the names to see.”
 
-For an hour his breathing snagged and resumed. Alexstrasza warmed more paste. He refused it. Near dusk, he lifted his head without her help and placed his chin above the basin.
+She had been calling the dead by name in her sleep for centuries. For centuries, there had been nowhere for them to go.
 
-Flame appeared between his teeth, no larger than a candle at first. It did not leap when he coughed. It gathered. Ygdrane's claws tightened against the floor, then opened. Only then did the flame leave him.
+A girl sitting by the wall raised her head.
 
-It rolled into the basin in a dull red coil. The channels answered one after another, carrying its warmth up the walls until the whole receiving chamber held a low copper glow.
+“Mama,” she said.
 
-Ygdrane exhaled. He did not breathe again.
+Alexstrasza had known which child bore her daughter’s name. She had lingered over that egg after the others were named, one claw against the shell, feeling the small, careless kicks.
 
-Alexstrasza bowed her head. The final flame entered her as heat beneath the breastbone, and with it came what the dying chose to leave: not words, not a second mind, not Ygdrane looking out through her eyes. Sensation, stripped of its explanation.
+The girl got to her feet with a hitch in her left leg. Orra had walked like that for the last twenty years of her life. The girl’s legs were sound.
 
-Snow rising instead of falling. The metal scent of a bitten tongue. Five pressures against the breastbone, evenly spaced. A horizon gone pale and cold in every direction.
+“Let her speak,” Alexstrasza said.
 
-Then nothing but her own body and the quiet weight beside the basin. The three memory gates beneath the bowl had warmed under her claws. Through them a keeper could send carried sensation back out into the wall channels, a provision older than Alexstrasza that she kept clear out of habit. She closed them as the last copper light faded.
+Orra looked down at her feet. “I could get all the way up the stairs on these.”
 
-Alexstrasza had received storms, kitchens, mating flights, the ache of old wings and the smell of hatchlings breaking shell. She had never received upward snow. She marked five short lines in the ash ledger and went to close Ygdrane's eyes.
+“Let her speak.”
 
-The first young dragons arrived before she had wrapped him.
+The girl opened her mouth. For a moment her lower jaw trembled.
 
-There were eleven on the outer shelf, pressed so close that the smallest stood beneath other bodies. Their scales ranged from mud brown to hard blue. None carried the loose, inward posture of a dragon nearing death. They watched the receiving basin as if it were an open pit.
+“I can hear you,” she said in a very small voice. “I can hear both of you.”
 
-The gray dragon at their front kept one wing stretched across the doorway.
+Then Orra took a breath and the girl was gone again.
 
-"Are you here for the basin, all of you?" Alexstrasza asked.
+Alexstrasza went to the far end of the hall and put her claws on the iron shutter. Behind it was the opening in the mountain where the cold came through. She always closed the shutter before a death. A final flame could live forever in her. In the wind on the other side of that iron it would last about as long as a candle.
 
-"No."
+She tried to gather the flame of the dragon who wanted to see the sea. For an instant she tasted salt. Then came a plum stolen from a kitchen garden, and the feel of an egg cracking under her breast, and so many voices asking her to wait that she took her claws off the shutter.
 
-"Then why—"
+She had carried them for so long that there was only one fire now.
 
-"Roof," the gray one said. "Heat. Somewhere the little ones can stop moving."
+Behind her, Bucket said, “He’s stopped tapping.”
 
-Behind her, a narrow green youth tapped the stone with his tail: two quick contacts, a drag, one more. Three throats showed brief bars of blue. The smallest shifted deeper into the group.
+Alexstrasza threw the shutter open.
 
-"What should I call you?" Alexstrasza asked.
+Snow swept low across the floor. The little dragons ducked their heads into the linens. Orra came to stand beside Alexstrasza, close enough that their shoulders would have touched if she’d been her old size.
 
-"Ceryth. There are eleven. Count again when we move."
+On the day Orra died, she’d climbed halfway down the temple steps before turning back to tell Alexstrasza where the spare key was. She had talked for a remarkably long time about that key. Days later, Alexstrasza had looked into Orra’s flame and found out why. Orra had wanted another minute with her mother and had felt silly asking.
 
-"What drove you all the way here, in this weather?"
+“I thought I’d want to fly first,” Orra said. “Turns out I want breakfast. A whole sheep. I’ve been thinking about the legs.”
 
-Ceryth's wing came down hard. "No questions that take a sentence."
+Alexstrasza laughed. It hurt to do it.
 
-A copper youth behind her tried anyway. "It began where the—"
+“Could I have a minute?” Orra said.
 
-His voice lengthened on the last word. The flame behind his teeth thinned into a bright thread and pulled north, though the outer wind blew south. Ceryth struck his jaw shut with the soft edge of her wing. The others broke at once into motion: claws scraping different intervals, tails touching shoulders, throat-lights flaring amber, blue, blue, white. Resin scent puffed from a crushed pouch.
+From across the hall came the scrape of Bucket trying to move his brother by himself.
 
-The thread snapped. The copper youth folded down, coughing smoke.
+“I want one too,” Alexstrasza said, and leaned into the wind.
 
-Alexstrasza stepped aside from the doorway.
+The flame resisted her. Her body knew the work it had done for thousands of years. Even as she breathed out, her throat tried to close around the fire and keep it warm. She held on to the iron with both claws and breathed until the snow shone through her eyelids.
 
-"Take the north alcoves," she said. "They hold the heat best. Keep your little ones out of this room, if you would. The basin isn't for them."
+She saw the sea. She saw the sister watching from behind a rock while her brother congratulated himself on stealing the mountain. She saw herself asleep with her head on the kitchen table, and felt Orra lay a blanket over her shoulders. She had never known about the blanket until Orra died.
 
-Ceryth counted them across the threshold. Eleven.
+For a moment the whole hall was warm.
 
-By midnight there were thirty-four.
+Then she was kneeling in the snow with the taste of smoke in her mouth, trying to remember which of them had cheated first.
 
-Stillfire had twelve funeral alcoves, four work chambers, two salt rooms, and one kitchen built for a keeper who rarely fed more than three guests. Alexstrasza moved Ygdrane to the cold resting room and turned the north alcoves into sleeping bays. She spread ash in firebreak lines, banked the kitchen fire high, and carried every spare felt out of the salt rooms.
+A claw touched hers. The girl was standing beside her, trembling on two straight legs.
 
-The youths did not wait to be tended. Ceryth assigned two to each doorway and refused to put siblings in the same watch. A broad rust-colored dragon called Parrox found the driest fuel and rejected half of it as rotten. Then he put his nose to the kitchen's smoked goat.
+“She really wanted that sheep,” the girl said.
 
-"This died of old age," he told the room. "Smell it. It's older than me."
+Alexstrasza closed the shutter. “So did you, by the look of you.”
 
-"It is four days old," Alexstrasza said. "There's dried fish, if you'd rather have that, though I think the smallest ones will need it more than you do."
+“I could eat the whole thing.”
 
-Parrox looked from the little ones to the goat, then ate the goat. He also found three blocked vents before dawn.
+“You can have the legs.”
 
-They slept in brief, ugly drops. Anyone who heard five knocks woke every dragon still breathing in the chamber. The alarm passed from tail to floor to claw, five contacts steady enough to recognize and too short to hold a tone.
+In the hall, Bucket had his head pressed against his brother’s neck. Alexstrasza heard two taps on the floor. His brother said something into the linens that sounded like “Get off, you’re heavy,” and Bucket climbed on top of him and cried.
 
-The pattern pressed against Alexstrasza's breastbone each time. Ygdrane's residue answered with the same five beats.
+They stayed until the path thawed. By then the funeral linens had been ruined beyond any use except bedding, and the brass bowl had been officially given to the smallest dragon on the condition that she let other people have a turn. The girl who’d carried Orra’s name chose Plum, after eating so many dried ones from Alexstrasza’s pantry that she missed an entire afternoon of flying.
 
-She told herself it was resemblance. Carrying final flames trained the body to find one sensation inside another.
+On the morning they left, Plum asked Alexstrasza to tell her something about Orra. Alexstrasza had a terrible moment when she went looking in the old place and found it cold. Then she remembered standing at the top of the steps with her daughter, listening solemnly to an absurd set of directions for finding a key.
 
-At second daylight, sixty-one dragons filled the temple.
+She told Plum the directions, as far as she could remember them. Plum listened all the way through.
 
-Alexstrasza stood beside the unused basin and watched them spend their strength on living. Two chipped ice from the doorsills. A row of younger ones mashed dried fish into fat because the smallest hatchling could not keep down goat. Ceryth argued over sleeping space with a black youth who wanted a wall between his group and the open flue. Neither yielded elegantly. In the end they shifted an ash line, moved six bodies, and made room.
+“Did you know she was making it up?”
 
-The basin stayed dark. Every flame in the temple stayed behind its owner's teeth.
-
-They had not come to die.
-
-The thought should have arrived sooner. Her work had made death the first question and shelter a pause before it. She scraped too hard at a patch of basin soot and scored the ice.
-
-"That cup is singing," someone said.
-
-A pale, narrow dragon lay with her jaw against the kitchen floor. She had arranged seven meltwater cups in a crooked line. The third trembled, making a faint glassy note.
-
-"Ulune," Ceryth called from the passage. "Move. We need the water."
-
-"Take the other six."
-
-"There are thirty mouths waiting."
-
-Ulune curled a claw around the base of the third cup and went on watching it.
-
-Parrox hooked the other six handles over his foreclaws. "Got them. I've got them," he said, and slopped half of one down his own chest on the way out.
-
-Ulune slid the singing cup a claw's width toward the north wall. The ripples on its surface drew tight. She slid it back toward the hearth, and they loosened.
-
-"The little waves," she said when Alexstrasza crouched beside her. "Closer together that way."
-
-"What do you think the water is listening to?"
-
-Ulune looked at Ceryth.
-
-"No questions that take a sentence," Ceryth said.
-
-Alexstrasza set a strip of cured hide on the floor. With one claw she scratched a line for the temple and another for the northern shelf. "Direction?"
-
-Ulune added three hooked marks farther north. Her throat flashed once, white.
-
-"Distance?"
-
-Two blue flashes. Not known.
-
-The cup's thin note went on. Behind Alexstrasza's teeth, faint as an old bruise, came Ygdrane's bitten tongue and its metal scent.
-
-"Metal?"
-
-Ulune's pupils narrowed. Ceryth's tail touched her ankle: wait.
-
-Alexstrasza went to the tool wall and brought back a moon-iron pin, one of the old fasteners she used when the winter doors warped. She laid it beside the singing cup.
-
-The water flattened.
-
-For one breath, all was still. Then heat crossed the ice beneath the pin and cast a dark band on the far side, a shadow made by warmth.
-
-Inside Alexstrasza, an elder's long-carried residue tightened the muscles along her left wing in an urgent southward turn. Another left the taste of cold metal behind her teeth. Ygdrane's snow rose against gravity.
-
-Fragments. None told her what had happened. Together they made her look again.
-
-"Would you show me?" she asked Ulune.
-
-Ceryth put herself between them. "One attempt. Outside the sleeping rooms. Vent open. Basin shut. If her flame pulls, we stop."
-
-"Yes. All of that."
-
-"And you don't ask her to say it."
-
-"I won't." Alexstrasza looked past Ceryth's wing to Ulune and waited.
-
-After a moment Ulune's throat flashed white.
-
-They used the eastern work chamber. Parrox cleared the flue and wedged its shutter wide. Ceryth sent everyone else behind two closed doors. Alexstrasza packed expendable frost across the floor so Ulune could mark it.
-
-Ulune began with the route: a notch for Stillfire, claw cuts for ridges, a long gouge for flat ice, then a crescent crosshatched until the frost glittered gray. She pressed the moon-iron pin into the crescent.
-
-She showed the aurora with throat-light, a green wash pulsing unevenly beneath her jaw. Her left wing tapped a separate rhythm against the wall. Her tail stayed in contact with Ceryth's foreclaw. At intervals she bit the resin pouch and released a sharp pine smell.
-
-Alexstrasza could read none of it.
-
-Ulune stopped her wing. The throat-light smoothed. The moon-iron pin began to hum.
-
-A line of flame slid between her teeth.
-
-Ceryth struck the frost mark through. Parrox knocked the pin aside. Alexstrasza dropped the flue shutter and raised it again, breaking the air column. Ulune's tail never left Ceryth's claw. She changed her throat-light from smooth green to three blunt colors, out of order.
-
-The flame withdrew.
-
-"Enough," Ceryth said.
-
-Ulune shook her head. "One thing."
-
-Her voice was rough and short. She pointed north, then to the line of sleeping rooms, then drew the smooth crescent again. Finally she dragged it south to the temple mark.
-
-Alexstrasza looked from the crescent toward the sleeping rooms. "It goes where many of us are?"
-
-Ulune flashed white once.
-
-"Where one sound is held? Or matched?"
-
-White again.
-
-"Only young fire?"
-
-The white came slower this time. Ulune's eyes went to Alexstrasza's throat and away. Then she scraped through her own smooth crescent and cut it into a mess of short angles.
-
-"And that breaks it?"
-
-Ulune leaned against Ceryth. "Sometimes."
-
-Parrox had picked up the moon-iron pin in a folded cloth. He held it out from his body. "There's sixty-one of us in there," he said. "Asleep in heaps."
-
-Ceryth looked at the doors. "Not anymore. Small groups. Watchers split any heap that forms."
-
-The aurora reached Stillfire on the third night.
-
-It came as a green band above the northern ridge, wrong only because it moved against the stars. Frost loosened from the ceilings. Every meltwater cup in the temple began to sing.
-
-Five knocks passed through the floor.
-
-The youths woke into crowding. Wings struck walls. Bodies pressed toward the warmer center before Ceryth's watchers could split them. Their fear gave them the same quick breath, and the same quick breath gave the temple a note.
-
-The receiving channels lit.
-
-Alexstrasza reached the basin as pale flame lifted from the nearest mouths. Every youth she could see was straining away from the bowl, claws clenched. The channels climbed blue anyway, as if dozens of final rites had begun at once.
-
-"Not the basin!" Ceryth shouted.
-
-"I know."
-
-Alexstrasza slammed the receiving shutter across it. Flame struck the underside and spread through the wall channels instead. Stillfire had been built to carry a surrendered flame without letting it gutter. Now every provision of the temple served the thing outside.
-
-The hum deepened. A hatchling collapsed beside the salt room, throat shining.
-
-Ceryth climbed onto the kitchen ledge. "Groups of seven. Different chambers. Watchers count out of order. Go."
-
-Some moved. Others stared at her, their breath already pulling smooth.
-
-Ceryth repeated herself, louder and faster. "Seven. Seven to a room. Move."
-
-The repeated word joined the hum.
-
-Her jaw snapped shut. She beat one wing twice, the other once, then pointed.
-
-That they understood.
-
-Parrox shoved through the kitchen door carrying a fuel basket in his teeth. He dropped it at Alexstrasza's feet. "West vent frozen. East is pulling too hard."
-
-"Can you free the west?"
-
-"If no one asks me to count while I do it."
-
-"Take the ash rake."
-
-He ran.
-
-Ulune crouched over the line of cups. She no longer spoke. White light, wing drag, amber, two claw taps. Across the passage, a youth answered with a tail scrape and a burst of bitter scent. Another answered differently. The signal moved without ever repeating whole, and still the basin channels gained light.
-
-Alexstrasza put both foreclaws on the scored ice. Procedures first: close the shutters, clear the flues, keep the dying warm. Every one of them was built to help a flame leave its owner.
-
-She opened the memory gates.
-
-What moved through her was only the material the dead had entrusted: a summer ledge hot beneath the belly; salt spray striking the right eye; the greasy scent of river fish; a wing joint catching on the downstroke. Alexstrasza pressed those residues into separate channels, never long enough for one to settle.
-
-Gold heat ran east. Violet cold answered west. One channel gave a low broken tone, another the smell of crushed fennel. Ygdrane's five breastbone pressures entered last, and Alexstrasza changed the spacing before the temple could make them even. The blue light faltered.
-
-Ceryth saw it. She stopped trying to direct everyone and began touching one shoulder at a time. A white throat-flash here. A tail strike there. Seven became six in one chamber and nine in another because the doors were blocked, and she left them that way.
-
-The youths chose their own breaks. One held a wing still while another rattled both. Two stopped their throat-lights entirely and fed resin into the vent. A hatchling who could manage nothing else clawed a single trench through the ash, ruining the smooth ring around the basin. The hum caught, lost them, caught again.
-
-"West open!" Parrox called.
-
-Air punched through the temple. Ash rose in a black sheet. The receiving channels rang against one another, every tone wrong for its neighbor.
-
-Alexstrasza felt the pull enter her own throat. Immortality had not made her fire young, but it had made her carry more patterns than the temple had ever held at once. She could smooth them. She had spent ages smoothing them, giving each last flame a clean passage and a quiet place.
-
-She did the opposite. She let heat stumble into cold. She set wing ache against the remembered pleasure of rain on an open mouth. She broke Ygdrane's five pressures into two, one, and two.
-
-Around her, claws scraped and vents roared, cups rang off-key, wings beat out of time, and throats flashed whatever colors they had left through the smell of resin and soot.
-
-The auroral band shuddered above the roof. Its green narrowed to a line. For a moment the moon-iron pin in the eastern chamber screamed against the stone. Then the line tore into pale scraps and went out.
-
-Flame dropped back behind the youths' teeth. Several sprawled where they stood. One began to laugh and choked on soot instead. Parrox emerged from the west passage with the ash rake bent around one foreleg.
-
-"Everyone?" he said. "Is it everyone?"
-
-Ceryth was already moving along the passage, touching shoulders. She did not answer until she reached the last alcove. "Sixty-one."
-
-Morning showed every failure the dark had hidden. Two wall channels had split. The kitchen floor was ankle-deep in gray meltwater. Resin stuck to the ceiling, and half the smoked goat had acquired an ash crust no one intended to eat.
-
-No one had lost a final flame.
-
-Alexstrasza moved among the sleeping bays with salt paste and clean water. Ulune was awake, copying the night's broken patterns onto hide in marks that did not form a repeating strip. Ceryth sat beside her with a headcount scratched in the floor.
-
-"Sixty-one," Ceryth said. "Still."
-
-"I made it sixty-one as well," Alexstrasza said.
-
-"Count again after breakfast."
-
-Parrox limped in with the bent rake. "There's no breakfast. The goat's got ash all down one side. I'm not eating ash."
-
-Ulune looked at the goat. "Boil it."
-
-Parrox considered this, then dragged the meat toward the largest pot.
-
-By midmorning, some of the older youths had chosen to fly to nearby rookeries with copies of Ulune's marks. Three wanted to go north when their strength returned and find where it began, without speaking near it. Ceryth did not assign either group. She checked their wing edges, divided the resin, and had each dragon say its choice aloud. One word would do.
-
-Others stayed to repair Stillfire. They packed clear ice into the cracked channels and hauled spoiled ash outside. The smallest slept through the hammering.
-
-Alexstrasza returned at last to the cold room. Ygdrane lay as she had left him, wrapped and waiting. His rite was unfinished.
-
-She carried him to the outer shelf. Ceryth came behind with the ash cloth, limping from a bruise Alexstrasza had not seen her take.
-
-"They'll want you inside," Alexstrasza said. "You needn't do this."
-
-"Sixty-one. They can spare me." Ceryth went around to the far side of the cairn.
-
-Together they settled Ygdrane inside the ring of cairn stones. Alexstrasza spread the cloth over him. Ceryth held one corner against the wind without being asked.
-
-From inside the temple came five floor knocks. A pause. Then three, one, two.
-
-Ceryth looked back toward the doorway.
-
-"Breakfast," she said.
-
-"Go count."
-
-She went.
-
-Alexstrasza placed the last stone, cleared the snow from the eastern vent, and followed the smell of boiled goat inside.
+“Of course,” said Alexstrasza. “I made her tell me twice.”

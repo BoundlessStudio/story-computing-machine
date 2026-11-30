@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\n    \"The narrator says “I'd had both hands to the glass since I got there,” but earlier she first “hit the glass with both palms” after meeting the others, and later says “All nine of us put ours up to meet them.”\",\n    \"A woman on the ridge announces that “her wife had made it,” but the wife arrives afterward: “A minute later the wife came through.”\"\n  ]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee4-9f7f-7e02-b0fd-7c66eb2ec254",
+  "duration_ms": 7386,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "a7a7611016982360ee4b8696434f5c409ac3d0f2ee646d9dc2ab0b9a485de5e6",
+  "started_utc": "2026-11-27T21:23:49+00:00",
+  "finished_utc": "2026-11-27T21:23:56+00:00"
+}

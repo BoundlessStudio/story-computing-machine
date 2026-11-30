@@ -1,367 +1,107 @@
----
-title: "The Lion's Last Constellation"
-slug: "the-lions-last-constellation"
-created: 2026-08-23
-created-at: 2026-08-23T17:28:58-04:00
-canon: false
----
+The first thing I threw at the Nemean Lion was my father’s best spear. The second thing I threw was my father.
 
-# The Lion's Last Constellation
+The spear broke against the lion’s shoulder. My father went through a door I drew in the air and came out on the roof of his own forge.
 
-The lion steps into the lowest orchard terrace while Kletho is still tightening the witness cord around your wrist.
+“My ladder’s down there,” he yelled.
 
-Below it, Nemea's flat roofs step down toward the last thread of water. The spring failed in summer; what remains trickles down a stony bed no wider than a funeral board. The lion has already driven the night carriers from it twice. Tonight it has come early.
+“I know.”
 
-"Too tight," you tell Kletho.
+He looked over the edge. The lion looked up at him. My father took a step back.
 
-"You always say that."
+I shut the doors.
 
-The cord bites when you pull away. Old training habits: she knots, you resist. First place used to pass between you in wall courses and spear forms, but even when you beat her she could explain why your landing was wrong. Now the council has made her your constellation witness; it will not record a seven-light deed unless someone survives to name what each light did. You asked to go alone, so the tablet would carry one name. They gave you the only girl whose name had ever stood beside yours.
+The Moon had appointed me champion of Nemea three weeks earlier. She’d given me silver armor, a skirt that stayed clean under circumstances I found increasingly insulting, and the power to draw a pair of doors anywhere I could see. I could turn the doors any way I liked. My father and I had figured this out the morning I sent a sack of charcoal through one and it came out of the other going straight up. It had rained charcoal on the breakfast table.
 
-The lion comes up one terrace. No hurry. Dust has dulled its pelt to old straw, and burrs snag its mane. Its shoulders nearly reach yours. When it looks past you toward Nemea, you see teeth meant to break helmets.
+This morning the Moon had given me my first assignment. She’d said *slay*, which had seemed a little dramatic until the lion opened its mouth.
 
-You cross the wine-red sash over your heart and breathe into the knot. Light runs from beneath your fingernails. Your work dress folds itself into white pleats edged in red; bronze-colored radiance guards one shoulder and laces your sandals to the knee. Seven points kindle along the sash.
+I’d got it away from the market and into the lane that ran between the forge and the old public cistern. Half the market was hiding down there. I could hear them through the iron grille at the head of the steps. Someone was trying to hush a crying child by promising her a fig.
 
-Kletho touches the cord between you. "I name what I can see. You accept. One light empowers only that action."
+“Two figs,” said the child.
 
-"I know the rule."
+The lion turned toward the sound.
 
-"You know the pretty version."
+I picked up the broken spear and slapped the flat of its blade against my breastplate.
 
-The lion's hindquarters bunch.
+He came at me so fast I only had time to draw a door big enough for one foot.
 
-"Then keep up," you say, and draw your right hand to your shoulder.
+His front paw went through it. It came out six feet away, sideways, and knocked a bucket off the lip of the horse trough. His shoulder hit the cobbles. I jumped over his back, grabbed a fistful of mane with my left hand, and jammed the broken spear into the soft-looking spot behind his ear.
 
-"You pull a bowstring."
+The blade folded. I felt him turn his head beneath me.
 
-"Accepted."
+His jaws closed on the silver armor over my forearm. For a moment the armor held. Then he bit through it. I heard the little sound of the plates falling into his mouth before I felt his teeth.
 
-The first light tears free. It curves between your hands as a white bow and an arrow already straining to fly. You loose before the lion can spring.
+I opened a door beneath my feet and fell out on top of the trough. He got a mouthful of silver and a strip of my sleeve. I got my arm back. I shut that pair behind me.
 
-The arrow hits between its eyes with the clang of a hammer on temple bronze. Light floods the olive trunks. The lion's head snaps aside, its forepaw sliding half a pace in the dust.
+On the forge roof, my father said my name.
 
-The fur between its eyes lies smooth, the same dusty straw as the rest. Its gaze travels from the empty air where the bow was, to your sash, to Kletho's mouth.
+I tucked my left hand against my chest. I could move all the fingers. I did it twice so he could see.
 
-Then it charges.
+The lion spat out a piece of my armor and tested the little door I’d tripped him with, still hanging in the lane. He put a claw against its silver rim. The light came apart with a noise like a dress ripping. Both doors went out, and the last of the water spilling from the overturned bucket splashed onto the cobbles.
 
-The bow is already guttering. What is left of it narrows in your fist to a short blade of dimming light, and you race down the terrace with it. Kletho shouts, "Your left foot drives forward."
+He put his paw down. In the time it took him to do it, I counted four claw marks in the stone.
 
-"Accepted."
+My father saw them too. He’d spent six years teaching me what different kinds of steel could do.
 
-Light two punches through your advancing leg. You shoot beneath the first paw as four claws shear the air above your face. Each is longer than your hand, pale, with an edge no forge could hone finer. They clip the flying end of your sash and leave it hanging by threads.
+“Bit better than my spear,” he called.
 
-The dim blade meets the lion's belly. The edge folds flat. The force runs through your wrist and throws your shoulder back, while the power in your stride keeps carrying the rest of you forward. You skid past the lion, strike the lip of the terrace, and vault it when you meant to stop. The witness cord whips after you, back over the lip and slantwise across the terrace to Kletho's wrist.
+I laughed once, and it hurt all the way up my arm.
 
-The drop is only shoulder-high. You land in a furrow hard enough to jar your teeth. The blade has gone out in your fist. It was made of light, and the pelt turned it anyway.
+The lion went for the cistern.
 
-Above you, the lion pivots. It has yielded no ground. It shakes a few red threads from one claw and turns its head toward Kletho.
+He got two teeth around the iron upright beside the latch and pulled. The bottom of the bar peeled up out of its socket. Someone on the steps hit him on the nose with a broom. He pulled again, and the broom disappeared.
 
-She backs toward the next retaining wall, her free hand groping behind her for stone.
+I drew a door between his muzzle and the grille, intending to send his whole head out into the horse trough. He saw the silver arc before I’d finished it. Without letting go of the bar, he slashed the arc in half.
 
-The lion launches uphill at her.
+The ruined door stung my fingertips. He went back to pulling.
 
-You get your elbows over the lip and start to drag yourself up. Kletho's hand closes around the wax tablet at her belt. The authorized words come out by reflex, too high and too fast. "The stainless maid rises before the beast."
+I could see the top three steps through a gap in the grille. I could have opened a door on those steps and got whoever was standing there out. The people lower down would have to come up single file, with the lion’s mouth a foot from their faces. Already the top hinge was working loose.
 
-You hear a possible action inside the praise and seize it.
+I put my good hand against the forge wall. Across the lane, right beside the cistern entrance, there was a shallow recess where the town kept a jug of water for people queuing in the sun. From where the lion stood, the low stone shelf hid the bottom of the recess.
 
-"Accepted."
+I drew a door in there, below the shelf. I angled it up toward the place just behind his foreleg. Closing my fingers left the circle hanging dark and thin. It would light when I finished its partner.
 
-The third point goes black. Nothing answers. You are hanging off the lip by your elbows, feet scrabbling at the wall, and the light can find no rising in that to hold. It spends itself in a warm gust under the torn sash.
+Then I walked up behind him and grabbed his tail.
 
-Kletho sees the failure on your face. The lion is two bounds from her.
+He let go of the grille.
 
-You drop back into the furrow, brace both feet against the wall, and haul on the cord.
+I had time to think that I could have picked a less embarrassing last act. Then he swung around, his hindquarters striking the cistern wall. I took one step back. He turned to face me, and his left foreleg brushed the stone shelf. I made myself stay where I was.
 
-It jerks straight across the terrace and pulls Kletho off her feet, sideways, out of the line of the charge. She skids on her back through the dust and comes over the lip on top of you. The lion reaches the edge a stride behind her. Its paw passes close enough to comb four cold lines through your hair. You stagger backward under her weight to the outer wall of the lower terrace, and its dry cap breaks. Kletho's tablet knocks your chin. Her elbow catches your ribs. You fall together through brittle weeds and land in the dry watercourse below.
+I raised my good hand and began drawing a broad silver arc.
 
-Your right knee folds inward.
+He watched my fingertip. I made the arc just slowly enough that he could see where its edge would be. He lifted his right paw, ready to cut it.
 
-The channel vanishes in a white flare. Before it returns, the lion appears on the broken edge above, broad enough to blot out two stars.
+I dropped my hand just inside the arc. He was already swinging at the silver line. I drew a circle barely big enough for his paw.
 
-"Three," Kletho gasps beside you. "You accepted a compliment."
+The broad arc tore with a sting in my fingertips. His paw kept going, straight through the little door up to the wrist.
 
-"You said it." Your knee won't straighten. You grip it with both hands, and it still won't.
+The matching door flashed under the shelf. His paw came out claws first and drove up into his chest.
 
-Kletho looks at the raw line the cord has burned around her wrist and doesn't answer.
+For half a heartbeat we stood there, both of us looking down. Then he wrenched his paw free. I shut the doors before he could catch me with it.
 
-The lion disappears from the edge.
+He took one step toward me. I tried to draw another circle and found that my hand had forgotten how. He took a second step, and I saw that he was going past me.
 
-The channel runs downhill to the water and uphill around a blind bend toward the old spring. Its banks reach above your head. Warm stones shift underfoot. You cannot see the orchard, only two pale strips of wall and the slice of night between them.
+He lay down in the gutter where the spilled water was still running.
 
-Kletho pushes herself upright. "Where?"
+I waited for him to lift his head. His tongue came out once, too far from the water to reach it.
 
-An olive branch cracks on the left bank. Dust trickles from the right.
+The bucket had rolled against the forge wall. There was a little water left in the trough. I filled the bucket and tipped a shallow pool into one of the hollows between the cobbles, by his mouth. His whiskers stirred. He drank twice.
 
-"Can't tell. Downhill." You start down the bed. "Stay behind me."
+From the cistern steps a small voice said, “Is he coming down?”
 
-"So I die second?"
+“No,” I said.
 
-"So it hits me first."
+I sat there until the lion stopped breathing. Then I put my hand on the shoulder where the spear had broken. The fur was warm and coarse. It lay in two different directions around a scar so old I could only see it when I parted the hairs.
 
-The lion drops behind her without a sound.
+My father came down through a door I opened from the roof to the lane. He took one look at my arm and sat down hard beside me.
 
-Over your shoulder, you see its mouth open. Kletho sees your expression and starts to turn, but her heel rolls on a channel stone. The cord snaps taut between you.
+“Have you got any of that clean skirt to spare?” he said.
 
-You plant your injured leg. The knee begins to collapse again.
+I tore him a strip. The instant it came away, it got filthy.
 
-"Your right knee is turning in," Kletho cries.
+“Oh, come on,” I said, and my father laughed so hard he had to start the bandage again.
 
-It is an ugly fact. It is also visible.
+When we finally got the grille open, the last person out was a little girl with two figs. She gave me one. She walked around the lion in a wide arc, crouched, and put the other between his paws.
 
-"Accepted."
+By then the first stars had come out. The lion’s mane moved in a wind I couldn’t feel. A few hairs lifted, bright at their tips, and the light caught along his back and down to the curve of his tail. The girl stepped back into my father’s knees. Together we watched seven points of light rise over the roofs. They stopped high above the forge, with one paw stretched forward.
 
-The fourth light enters the failing turn. Your knee locks halfway down. You catch the cord with both hands and use the lion's rush, your fall, and Kletho's weight as one crooked wheel. Kletho swings past you, shoulder first, out of the jaws. You spin after her as the lion bites empty air.
-
-Its teeth strike together. The crack fills the channel.
-
-Your knee finishes the turn without magic. Something pulls deep inside it. You hit the bank and cannot stand for one breath, then two.
-
-The lion has skidded beyond you. Its forelegs spread wide; its sides work under the impenetrable pelt. It lowers its head until its mane brushes the stones.
-
-"Tired," Kletho whispers.
-
-You remember the careful path of its gaze after the arrow. "Watching."
-
-You move downhill, putting weight on the good leg. The lion lets you come level. One ear twitches toward Kletho's breathing. It waits until she steps around you, until her mouth opens to call what you might do.
-
-Then it surges.
-
-Not tired. Not even slow.
-
-You shove Kletho behind you and scramble uphill. The lion brakes instead of following through. When you try the opposite bank, it cuts that angle too, using half-charges that cost it almost nothing and make you retreat twice as far. Downhill lies Nemea's water. Each time you edge toward it, the lion comes alive. Each time you back uphill, it allows the space.
-
-It is herding you.
-
-"Don't name anything," you say.
-
-"You have three lights."
-
-"It comes when you talk. Every time."
-
-Kletho shuts her mouth. The lion glances at your sash.
-
-You retreat around the bend. The banks narrow where the gorge ends against a limestone bluff, the dry head of the old spring. Two openings lead into the same cave: a low crawl at channel level, where the water once ran out, and a high mouth above a slope of rubble. Cool air smells of dust, fur, and old water.
-
-The lion's den.
-
-It stops downhill, squarely between you and Nemea. It has traded open ground for a place where you cannot circle it. Your knee trembles. Kletho keeps one hand on the wall, trying not to show that her ankle has begun to swell.
-
-"We don't go inside," she says.
-
-The lion backs into a dark cleft in the bank and is gone.
-
-Pebbles rattle from the bank above.
-
-The lion is no longer below you. You turn as it comes down off the bluff. This time you do not reach for a weapon. You cross both wrists and brace.
-
-Kletho begins the council verse. "Her radiant bonds command the—"
-
-The lion lands, already swiping.
-
-"Look at me!" you shout.
-
-Kletho flinches toward you. "Your wrists are crossed."
-
-"Accepted."
-
-The fifth point empties. Bands burst from the crossing, wind twice around the lion's forelegs, and yank them together. Its chest slams the stones. Dust boils over its head.
-
-You pull. The bands pull harder. For one clean instant you drag the lion away from the route downhill.
-
-Then it stops fighting the restraint.
-
-It lays its paws one over the other. A claw finds each glowing loop. The lion opens its legs.
-
-The bands part into bright ribbons. Your fists fly apart with them, and you stumble within reach.
-
-The lion rises under you. Its muzzle strikes your chest and flips you onto the channel bed. You roll as the jaws close, but the bank pins your shoulder. There is no room left to evade.
-
-You set the guarded shoulder toward the bite.
-
-Kletho's voice fails once. "You—your left shoulder. You set it."
-
-"Accepted."
-
-The sixth light spreads from that set shoulder into plates, down your ribs and across your back, a shell made from the position you have chosen. You drive into the lion as it bites.
-
-Its jaws close around your armored torso.
-
-The plates burst one after another. Light splinters across the stones. Beneath it comes pressure, steady and impossible, squeezing breath from you through clenched teeth. You wedge your forearm against the lower jaw. The pelt along its muzzle is warm. The black lips peel back, and those teeth keep coming as if armor were only old bread.
-
-The lion shakes you. Wall, stars, mane, ground. Your bad knee strikes stone. Something inside your ribs gives a soft, dreadful shift.
-
-Kletho is shouting, but the lion's first full roar swallows every word.
-
-A rock hits its nose.
-
-The jaws open enough for air. You fall, drag half a breath into your chest, and see Kletho three paces away with another stone raised in both hands.
-
-Witnesses do not enter the deed. They do not touch beast or weapon. They live, and afterward they tell.
-
-Kletho throws.
-
-The lion turns on her. Its paw flashes. She ducks; a claw splits her sleeve and scores the skin beneath, then catches the tablet cord across her body. Wax, wood, and leather scatter through the channel. For a heartbeat she stares at the pieces.
-
-Its weight shifts toward her before the last piece lands.
-
-You seize her ankle and pull. Its jaws close on the air above her braid. She kicks free, crawls toward you, and together you squeeze through the low crawl. Claws strike sparks from the threshold behind your feet.
-
-Darkness takes the lion's size away but keeps its sound.
-
-The crawl opens into the spring cave. A limestone pillar divides the floor. The low entrance is behind you; across the chamber, rubble climbs to the upper mouth, where moonlight makes a gray wedge on the stone. Either entrance will admit the lion. You cannot watch both. The cord between your wrists catches around the pillar and yanks Kletho backward. Something scrapes in the crawl behind you.
-
-"Behind us," she whispers. "It's in the low one."
-
-You turn with her and touch the last light at your waist. It trembles against your fingers.
-
-A scrape comes from the rubble above.
-
-Kletho turns too late. You pull the cord, and both of you flatten as the lion leaps through the upper mouth. It sails over Kletho and lands in the center of the cave, exactly where the moonlight ends. Behind it, the scrape from the low passage repeats, an echo with no animal inside it.
-
-You roll behind the pillar. A paw clips your shoulder guard. Cloth and light open together, and heat spills down your arm. Kletho scrambles up the rubble, out of immediate reach. The cord draws across the floor between you until it reaches its full length.
-
-The lion stands between you, astride the cord.
-
-You jerk the cord once. Kletho looks down. You point at her, then up at the gray wedge of moonlight. Out. She nods, but when she shifts toward it, the lion's eyes follow the sound of rubble beneath her heel. One claw lowers over the line between you instead of striking. If it pins the cord, it can reel her in.
-
-You give it slack.
-
-Kletho understands before you finish untying your end. She lets the line fall soundlessly, freeing both of you. Nothing links you now except sight, and the lion fills most of that.
-
-It stalks around the pillar. You limp the other way. When you hurry, it cuts inward; when you stop, it stops. It can wait longer than your knee can bear you. Saliva threads between the jaws that broke your armor. One shoulder shifts forward, then back, a small false beginning.
-
-You make yourself watch the paws instead.
-
-Above, Kletho points urgently toward the low crawl. Escape. The last light might strengthen a leap through it. You could reach the channel and perhaps Nemea. You could come home alive with one name left to write down, if the lion chooses the easier prey on the rubble.
-
-You shake your head.
-
-Kletho bares her teeth at you, furious. Then she points to the pillar, draws a bad little circle in the air, and taps her own eyes.
-
-Wait until I can see.
-
-The lion feints left. Your body answers before thought, a useless half-step that makes the knee buckle. It rushes the weakness. You dive behind the pillar and hear claws carve four lines through limestone where your spine had been.
-
-You could spend the light now. Kletho's mouth opens.
-
-"No," you say.
-
-The lion whips around the opposite side. You fall back, letting it drive you beneath the upper mouth. Kletho descends two steps until the pillar no longer hides your hands from her. The lion notices. Its head turns toward her.
-
-You slap the stone.
-
-It comes for you.
-
-At the final stride, you plant your good foot against the pillar and run one step sideways along it. A claw catches your skirt and tears half the pleats away. The force spins you onto the lion's flank. Its pelt turns your forearm like polished stone, but you hook a fist into the mane and climb.
-
-The lion twists. Its jaws snap beside your ear. You flatten behind its skull, knee slipping across the ribs, while it bucks hard enough to throw your feet above your head. Your wounded arm folds. For two strides you hang by one hand, dragged over the cave floor.
-
-Kletho screams your name.
-
-"See me," you gasp.
-
-You haul yourself forward. The lion rears, trying to peel you against the pillar. Stone strikes your hip. Your grip opens, catches again. You thrust your right arm beneath its jaw and drag your forearm across the throat.
-
-The lion slams backward.
-
-Your sight flashes white. Still you join your hands. Right elbow under its jaw. Left hand on right wrist. Chest pressed into the mane where the claws cannot reach and the jaws cannot turn.
-
-Kletho has come low enough to see.
-
-"Your right elbow is locked beneath its jaw."
-
-Her voice breaks on the last word.
-
-"Accepted."
-
-The seventh light goes dark.
-
-Power enters the action already happening. It does not sharpen your arm or turn your hands into a weapon. It deepens the lock: elbow fixed, wrists joined, your whole body closing the space around the lion's throat.
-
-The lion throws itself down.
-
-Its mane smothers your face. The floor strikes the breath from you. Your hands slip half a finger's width before the light drives them closed again. The lion rolls. You follow or have your arm torn from its hold; over shoulder, across wounded ribs, hip against stone. The cave becomes fur and impact. You keep your chest behind its head.
-
-It gains its feet and hurls you into the pillar.
-
-Once. Twice.
-
-On the third blow, Kletho's voice vanishes inside the roar.
-
-"Count," you manage.
-
-"One," she says. "Two. Three—"
-
-The lion leaps backward into the wall. Your ribs blaze; your injured knee kicks loose. One sandal-lace catches a reaching claw and parts; your heel scrapes stone. You lock your ankles behind its forelegs.
-
-"Four. Five. Five—I lost—"
-
-"Then five."
-
-"Six."
-
-The lion bucks. You no longer know where Kletho stands. Her voice is the only direction left.
-
-"Seven. Eight. Myrine, your hands—"
-
-You have felt it too. The strength in the lock is leaking away. At the edge of your sight, the last ember trapped in the dark point gives one faint pulse and goes out.
-
-The magic expires.
-
-The lion is still alive.
-
-It surges up with a force that nearly frees its throat. Your elbow is only bone and shaking muscle now. Your fingers begin to separate. You clamp one hand over the other until your nails bite your palm.
-
-The lion cannot bite behind its own jaw. Its claws rake backward but find only the torn edge of your skirt. So it runs at the cave wall, carrying you with it.
-
-"Nine!"
-
-You turn your face into the mane before impact. Stone hits shoulder, then ribs. Your hold loosens. The lion drags one rough breath against your arm.
-
-Below the cave, somewhere beyond rock and terraces, Nemea's last water keeps moving down its narrow bed. What you picture is Kletho under those claws if you let go, and buckets waiting behind shut doors.
-
-You lock your hands again.
-
-"Ten," Kletho says, but the number splinters. "Ten. Ten."
-
-The lion's next rush shortens to three steps. Its forelegs strike wide. You move with its stagger and keep your weight behind the jaw. The great body sinks, gathers, rises halfway.
-
-Kletho stops counting. You hear her breath instead, quick and ragged.
-
-The lion settles onto its knees.
-
-You hold.
-
-Its claws scrape once over the cave floor. Its jaws work against empty air. A final breath presses warm across your wrist, then does not return.
-
-You keep the lock through five of your own counts. Through ten.
-
-"Myrine," Kletho says. "It's dead."
-
-You release your hands.
-
-The lion does not move.
-
-Without the lights, your battle dress loosens into torn work clothes. You slide from the intact pelt and sit where you land. Every breath catches under your ribs. Across the cave, Kletho presses her sleeve to her arm and watches the lion for a long time.
-
-Then she checks its nose and ribs with a shaking hand.
-
-"Dead," she says again.
-
-The account takes less time than the bandaging. Kletho finds a sliver of wax among the pieces caught in her belt and writes with her hairpin while you hold the bandage around her arm. There is room for three cramped lines. She writes the first and the last and leaves a gap between them.
-
-"Put down that you threw the rocks," you say.
-
-"The council will strike it."
-
-"They weren't here."
-
-She bends over the wax again.
-
-*Myrine held the lion until it died. Kletho witnessed the hold and fought beside her. All seven lights were dark.*
-
-You press your thumb into the wax beside hers.
-
-You leave the lion, its pelt unmarked, for daylight and people with stronger backs.
-
-Kletho takes your unwounded side. You take hers. Together you limp through the upper mouth, down toward Nemea and its still-running water.
+The fig was still there in the morning. My father brought it in so the ants wouldn’t get it. That evening we cut it in three and took the girl her share. She’d already dragged a stool into the lane to show us where to stand if we wanted to see the lion drink from the moon.

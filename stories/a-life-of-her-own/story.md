@@ -1,347 +1,135 @@
----
-title: A Life of Her Own
-created: 2026-11-01
-canon: false
----
-
 “Surely you jest, Lady Knight. Someone of your achievements, prowess, and renown would want more in life than just being a housewife.”
 
-Ameline looked at the marshal's baton lying between them.
+“I’d like a second washing line,” said Dame Agnes. “Ours goes slack in the middle and puts the sheets in the cabbages.”
 
-It was a handsome thing, black wood capped with silver. She had imagined carrying it once, when she was twenty and had not yet commanded anything more troublesome than her own horse. She remembered how she had practiced holding a stick under her arm.
+Her husband laughed. He was standing at the back of the hall, in the place the usher had shown him when he’d explained that he was with the lady receiving the honor. Agnes turned and caught his eye. Then she saw that he was wearing the good coat she’d bought him twelve years ago. He’d let out the sleeves with cloth from the inside of the pockets.
 
-The king had signed the peace that morning. Now he was appointing his officers to their new commands.
+The king set down the gold chain he had meant to put around her neck. It was broad enough to serve as a belt.
 
-“I also want hens,” she said.
+“The estate comes with twenty servants,” he said. “You could hang a sheet every morning if it pleased you.”
 
-Chancellor Berolt shut his mouth. Behind him, beyond the open doors, the farewell reception continued. A boy in livery was trying to carry away the great silver dish on which the king had presented Ameline with a new pair of gold spurs. The dish was wider than the boy. She caught his eye and indicated that he should put it down and fetch somebody to help.
+“Who commands the western road if I take it?”
 
-“Hens,” Berolt repeated.
+“You do.”
 
-“Two or three. Piers has made a run behind the house.”
+“And if the road floods, or the toll collectors start hanging people again, or something comes down through the pass?”
 
-“I am offering you command of the king's cavalry.”
+“You go.”
 
-“Yes. Thank you.”
+“Then I know how often I’d get to hang a sheet.”
 
-He drew a chair out from the little writing table. His right knee had been stiff since the retreat from the western fortress, and he lowered himself carefully. Ameline sat opposite him.
+The king looked at her for a little while. He’d been a boy when she’d entered his father’s service. She’d taught him to mount a horse from either side, and then, on a memorable afternoon, to come off one from either side. He had a son of his own now.
 
-At the western fortress, she had found him pinned beneath a fallen horse, ordering her to leave him and open the gate. She had opened it. By the time she came back with a horse and two men, the last of their trapped companies was pouring through, and Berolt had worked himself free by tearing the sole off his boot.
+“You may keep the cottage,” he said. “And your pension, of course. Your sword belongs to the Crown.”
 
-He still had her to dinner on the anniversary. There was always a little shoe made of pastry beside her plate.
+Agnes had known that last part. She had undone the buckle twice that morning and done it up again.
 
-“I have been looking forward to giving you this,” he said.
+She laid the sword across his knees. The king caught it with both hands. It was heavier than it looked, and it looked heavy.
 
-That reached her more readily than the silver. She put a hand on the baton.
+“Alice knows the western road,” Agnes said.
 
-“I know.”
+“Your squire?”
 
-“No border duty. No sitting outside another fortress for six months. The first circuit would be north, after midsummer. Inspect the remounts, choose your officers. Take the long road if you please. You would be the marshal.”
+“I knighted her in March. You sent a very handsome letter.”
 
-She could see it: the line of horses climbing out of the woods into the long shadows of the northern peaks. There was a little inn on the northern road with a bed too short for her and a landlord who insisted on singing duets. Her old company would make her take the other part. She had never managed it sober.
+“Did I sign it?”
 
-She turned the baton beneath her fingers. It would travel easily in a saddle case.
+“You did. She keeps it in a biscuit tin.”
 
-“You have not asked about the salary,” said Berolt.
+The king looked past her to where Alice stood with the returning company. Alice had scraped a patch of mud off her dress boots and deposited it on the back of her other leg. Agnes had watched her do it.
 
-“I know what marshals earn.”
+“I’ll speak with her,” he said.
 
-“You used to know what *everyone* earned.”
+Outside, Tom took Agnes’s sword belt. She’d walked all the way down the palace steps with it in her hand.
 
-“I still do. You owe the farriers an increase.”
+“I thought you were going to ask him for the mill,” he said.
 
-“Then come and give them one.”
+“What would I do with a mill?”
 
-For a moment she was arranging it all: which officers to keep, what the young horses would need, whom she could persuade to come north. She had trusted some of those people with her life for fifteen years. It would be a pleasure to have nothing more urgent to do with them than inspect a stable and get rained on.
+“I don’t know. You’ve always been very fond of flour in theory.”
 
-Outside the room, someone began the ballad about her fight on the fortress stair. They had reached the part where she broke the captain's sword. That part was true. The next verse gave her a speech she would never have had breath to make.
+Three weeks into her retirement, Agnes could make a decent loaf provided nobody spoke to her between the first rise and the oven. Tom had stopped whispering in his own kitchen once she learned to tell by touch when the dough was ready. On Thursday he came home with clay on his cuffs. The potter had let him throw six bowls and had kept one to fire.
 
-Berolt glanced toward the singing, then back at her.
+“Which one?”
 
-“Think about it. Properly.”
+“The one I was making when he told me to stop trying to make a bowl.”
 
-“I have been thinking about keeping house for some time.”
+Agnes put her hands around his and found clay still drying in the creases of his knuckles. She’d bought the second washing line. That evening they put it up, Tom holding the post upright while Agnes drove it in. It was still light when they finished. They stood back and admired it longer than the occasion called for.
 
-“And you have had this offer for three minutes.”
+The western bell rang while they were washing up.
 
-She smiled at him. Before she answered, she would spend an afternoon in her own house.
+Agnes dropped a cup. She was at the door before it hit the floor. Her hand went to the peg where the sword belt had hung for twenty years, and came away with Tom’s gardening hat.
 
-“Until evening, then.”
+After the war, the men who’d died at the ford sometimes came up out of the water. Most went back down when the gatekeeper read their names. Others had to be shown something they remembered. Once Agnes had walked a dead man two miles inland to find his dog, and the dog, who had spent eleven years refusing to come when called, had gone right to him.
 
-He pushed the baton toward her.
+One stroke of the bell meant the dead were at the gate. A second meant they had come through.
 
-“Keep it beside you while you consider.”
+The second stroke sounded while Agnes stood holding the hat.
 
-She left it on the table.
+She found her old boots under the stairs. The right one still had a folded scrap of one of Tom’s letters tucked into the heel where it rubbed.
 
-***
+Tom brought her coat. “Will Alice be there?”
 
-At the palace gate, two guards straightened so abruptly that one knocked his helmet against the stone. Ameline saluted them and went down into the town.
+“She’ll have led the watch down as soon as the first bell rang.”
 
-She had no escort. Her sword bumped against her hip; her new spurs were wrapped in a cloth in her pocket. Halfway down the hill she bought pears from a woman who recognized her and tried to put a fourth in the bag for nothing.
+“Did she ever see them come through?”
 
-“The king has already rewarded me,” Ameline said. “Allow me to buy my fruit.”
+“Once. She was the one who thought of the dog.”
 
-The woman laughed and took her copper.
+He held the coat out. Agnes took it.
 
-Their house was at the narrow end of a cobbled lane, with a book painted above the shop window and a green door beside it. Ameline had chosen the green from three samples Piers sent in a letter. He had written that the carpenter called it forest green, though the carpenter plainly had never been in a forest.
+There was a knock, quick and uneven. She opened the door on a boy from down the lane, with a shawl bundled over his arms. For one terrible instant she thought he’d brought her a baby. Then a brown hen stuck her head out and peered up at Agnes.
 
-She stopped before the door and took out her key.
+“Mam says can we come in. She says your walls are thick.”
 
-On every other visit, Piers had heard her horse, or somebody had run ahead to tell him she was coming. This time she could let herself in.
+Behind him his mother was trying to hurry his grandfather along the lane. The old man was in his stockings. He stopped halfway to the door and bent down to brush the mud off one foot. His daughter began to cry. Agnes had seen soldiers cry like that over things as small as a loose button.
 
-She did so with unnecessary stealth, then stood in the passage smiling at her own boots.
+She could be at the ford in ten minutes. In eight if she went over the wall at the end of the lane. She knew which of the dead would go for the brightest light, and which would stand in the road with their arms out for a horse that had been dead as long as they had. Alice knew those things too. Agnes had spent three winters making sure of it.
 
-The door to the workroom was ajar. Piers stood at his bench in a leather apron, holding a strip of red cloth against the spine of a book. His spectacles had slipped to the end of his nose. Ameline waited while he pressed the cloth down with his thumb.
+“Come inside, Len,” she called to the old man. “You can have a pair of Tom’s socks.”
 
-“There you are,” he said, looking up. “Was it magnificent?”
+“Will they fit?”
 
-“Extremely. The king kissed me.”
+“His feet are enormous. There’s room for both of yours in one.”
 
-“I shall challenge him.”
+She waited while he considered this. Then he straightened up and came to her.
 
-“He had to stand on the dais to reach. It would be cruel.”
+More people arrived. Tom fetched chairs from next door until there were no more chairs next door. The boy put his hen under the kitchen table, where she laid an egg in the gardening hat and became the only creature in the house to carry on as usual.
 
-Piers came into the passage and kissed her with considerably less ceremony. He was shorter than she was, but he had never appeared to find this a hardship. She put her free hand at the back of his neck and felt him smile against her mouth.
+Agnes kept the water hot. She had one clean towel and a line full of sheets. She brought the sheets in. When a watchman staggered up the lane holding his split scalp together with both hands, it took her three tries to tear a strip because she could hear someone running outside and each time she thought it would be Alice.
 
-“I've another hour with this,” he said afterward. “Then we can go out. There's a new cook at the Hare.”
+The watchman told her that one of the dead was a standard-bearer. He’d been killed crossing the ford without his colors, and every time someone read his name he’d struck at the sound.
 
-“I thought I might make supper.”
+“Has Alice sent for the colors?” Agnes asked.
 
-“We can, if you like.”
+The watchman nodded. “She sent me. I forgot. I was halfway up the road and I forgot what I was doing.”
 
-“I can. You finish your book.”
+Agnes put his hand back on the cloth and told him to press. Then she sent the boy with the hen to the weaver’s barn, where the old campaign banners had been put away each winter to keep the damp out of them. Tom went with him. She gave them the lamp from the front window and stood at the open door until she saw its light take the turn at the end of the lane.
 
-His eyes moved to the fruit in her hand.
+Around midnight the bell rang three times. Agnes sat down. She had forgotten how to be on this side of the bell. She remembered now that it took a while after the third stroke before people came home.
 
-“Is that pears?”
+Alice came at dawn, walking stiffly, with the old standard rolled under her arm. Tom and the boy were behind her. The boy kept both hands on the end of the pole so it wouldn’t drag in the mud.
 
-“For a tart.”
+“He saluted,” Alice said. Her voice was hoarse. “I thought he’d want to take it with him. He saluted and then he went back.”
 
-“Ah.”
+Agnes put a hand out. Alice leaned the standard against the wall and took it. There was river water in the seams of her gauntlet.
 
-She waited.
+“We lost Edwin,” Alice said.
 
-“How splendid,” he said.
+Agnes knew Edwin. He’d been sixteen at the start of the war and had lied about it even after he was old enough to join. His sister lived three cottages down.
 
-“Piers.”
+“Does Ruth know?”
 
-“Yes?”
+“I told her on my way here. She asked if I’d had breakfast.”
 
-“Was that the same ‘how splendid’ you used when I proposed riding twenty miles to look at a very old battlefield?”
+Agnes stood with her a moment longer. Then she took her through to the kitchen and sat her near the stove. Tom brought in more wood. The boy retrieved his hen, and Agnes cracked the egg into a pan and put it on a slice of bread. Alice ate the whole thing and asked if there was any more.
 
-He took off his spectacles.
+There was half a loaf, and butter, and the plum jam Agnes had put up too early. It ran down Alice’s wrist. She licked it off with the concentration of someone much younger than she was.
 
-“There is quite a lot of battlefield nearby,” he said. “I hoped we might start with that.”
+By the time the kitchen emptied, the sun was over the wall. Tom was due at the pottery. He lingered in the doorway, rubbing at a smudge on his cuff until Agnes took his hand away.
 
-“You don't like pears.”
+“Go on,” she said. “I’ll be here when you get back.”
 
-“I like plenty of things.”
+She packed a heel of bread and the last of the butter for him. Then she washed the blood out of the sheets, hung them on the new line, and took the rest of the bread down to Ruth’s. Ruth opened the door in her dressing gown. There were two cups on the table behind her, and she said she’d put the kettle on but couldn’t remember what she’d done with it.
 
-“I have been sending you pears for five years.”
-
-“Yes.”
-
-“Pears in honey. Dried pears. Those little ones preserved whole.”
-
-He nodded at each item with the gravity of a man hearing charges.
-
-“What did you do with them?”
-
-“My sister is very fond of pears.”
-
-Ameline set the bag on the passage bench. For a moment she could think of nothing to say.
-
-“You said the first box was wonderful.”
-
-“It was. You sent it from halfway across the kingdom. It had a note in it.”
-
-“You could have eaten the note.”
-
-He laughed, and she laughed too, though there was a small hurt beneath hers. She had pictured him eating those pears at his table. In winter quarters, counting out the money for honey, she had enjoyed the picture very much.
-
-Piers saw her face change.
-
-“I should have told you.”
-
-“Yes.”
-
-“The next parcel came when you were outside the fortress. What was I to write? ‘Delighted you are still alive. Please stop sending fruit’?”
-
-“That would have done nicely.”
-
-“I'll remember it.”
-
-He picked up the bag, but she took it back.
-
-“I like pears,” she said. “I'm still making a tart.”
-
-“Then I hope it is a very large one.”
-
-He kissed her cheek and went back to his bench. From the doorway he said, “There is something else. That blue coat you sent. I had the sleeves shortened.”
-
-“I thought you might. I measured you in the dark.”
-
-“I wondered.”
-
-***
-
-Ameline carried her pears into the kitchen.
-
-Piers had put the bowls on the highest shelf. She reached one down without stretching. The window faced west; there would be sun here in the evenings. Beneath it was a narrow table with two chairs, one of them holding a stack of books. She moved the books onto a shelf and sat in the vacant chair.
-
-Five years married. Twenty-six days together, counting the wedding day.
-
-She had counted them on the journey home. She knew how Berolt liked his wine, which captain could be trusted to wake for the first watch, which farrier sang when he was anxious. She had once recognized a quartermaster in perfect darkness by the sound he made eating an apple.
-
-She had a great deal to discover here.
-
-After a while she got up, unbuckled her sword belt, and hung it on the peg beside the door. Her sleeves would not stay rolled. She found a piece of string in a drawer and tied one back, then began peeling the pears.
-
-She had learned to make pastry from a cook during a long, idle month at a hunting lodge. Her first attempt had been excellent. The next two had been terrible, which had made her stay in the kitchen until she understood what she was doing.
-
-Today the pastry rolled thin beneath her hands. She laid it in the dish and trimmed the edge. There was enough left to make a small lid for the pot of mushrooms she had found in the pantry. Piers could eat those.
-
-Outside, somebody was teaching a child to whistle. The child managed a sharp, startled note, tried again, and could not repeat it. Ameline listened, cutting her pears, until she caught herself holding her breath to help.
-
-She sprinkled a little more sugar over the fruit. There was nobody else to please with it. She liked that, too.
-
-The edge of the tart had started to brown in the oven when Piers came in carrying a candle that had burned almost down to its holder.
-
-“I could smell supper from the bench,” he said. “It was beginning to seem unfair.”
-
-He lifted a fresh candle from the table and held the wicks together. When the new wick caught, he set both candles down.
-
-“I never liked your aunt's song at our wedding,” Ameline said. “Whatever I wrote in my first letter.”
-
-“Neither did I.”
-
-“You asked her to sing it.”
-
-“She was very pleased to be asked.”
-
-“It had eleven verses.”
-
-“Twelve. The dog got into the kitchen before she finished.”
-
-Ameline leaned back against the table. Piers began to laugh, silently at first, then with such helplessness that he had to sit down.
-
-She watched him, delighted.
-
-“What else?” she asked.
-
-“Must we do it all tonight?”
-
-“No,” she said, and liked the answer so much that she said it again. “No. We needn't.”
-
-***
-
-Berolt arrived as the light began to leave the lane. He had a narrow leather case under his arm and no attendants.
-
-Piers admitted him and brought a third chair from the workroom. Ameline warmed a cup of wine by the hearth and set it on Berolt's left.
-
-“Thank you,” he said automatically.
-
-He opened the case. The baton lay in blue velvet.
-
-For a moment she heard horses again, the easy creak of leather, somebody calling from the head of a column to ask which road. She would miss being able to answer and have them follow. There was no use pretending otherwise.
-
-“No,” she said. “Thank you, Berolt.”
-
-He kept his hand on the lid.
-
-“No alteration I could make?”
-
-“None.”
-
-Piers rose to take the dishes from beside the oven. Berolt watched him, then looked around the kitchen, taking in the small hearth and the one window.
-
-“You could afford a housekeeper on a marshal's pay.”
-
-“I can afford one on my pension.”
-
-“Yes, of course.” He turned the cup between his hands. “I admit I am at a loss.”
-
-She looked at the wine she had warmed for him.
-
-“Piers doesn't like pears,” she said.
-
-Berolt glanced at the tart. “Neither do I, particularly.”
-
-“I know. You like apples. You take your wine warm even in summer, and when your knee is bad you pretend to be busy so nobody will ask you to dance.”
-
-He gave her a suspicious look.
-
-“I've been sending my husband pears for five years. I found out an hour ago.”
-
-Piers paused with the mushroom dish in his hands. He looked down at it, smiling a little.
-
-“We have had very good letters,” Ameline said. “I'd like the rest.”
-
-Berolt looked at her for a long moment. Then he shut the case.
-
-“I shall miss you in the north.”
-
-“Yes,” she said. “I shall miss you there.”
-
-She meant it. He seemed to find that easier to understand than anything else she had said.
-
-They persuaded him to stay for supper. He ate the mushrooms and most of the bread, and told Piers a story about Ameline at nineteen which she had omitted from their correspondence. She allowed most of it to pass. He had earned a little revenge.
-
-When he left, she walked with him to the door. He took her hand in both of his.
-
-“Will you come to dinner on the anniversary?”
-
-“Naturally.”
-
-“Bring him.”
-
-“Naturally,” she said again.
-
-***
-
-The tart had been better than she expected. Ameline cut herself another piece and took it, plate and all, to the chair beside the hearth.
-
-Piers sat on the floor to unlace his shoes. He had pulled his collar open. Ameline leaned back in her chair and loosened the string around her sleeve.
-
-“I can close the shop tomorrow,” he said. “If there is somewhere you'd like to go.”
-
-“Have you no work?”
-
-“It can wait a day.”
-
-She considered. She would enjoy walking about the town with him. There was also a chest upstairs that she had not unpacked, and she wanted to decide where to put her books. For once she could do both things, on different days.
-
-“What is the hill like behind the town?”
-
-“Steep. A good view at the top. I sometimes take my lunch up and watch the hawks.”
-
-“Next week, then. On your afternoon off. Take me with you.”
-
-He looked up from his shoe.
-
-“What?” she asked.
-
-“Nothing. Next week. Yes.”
-
-She understood then, and set down her plate.
-
-“There isn't anything you have to show me before Thursday,” she said. “I'm not leaving on Thursday.”
-
-“I know.” He rubbed a hand over his face. “I do know. I keep forgetting.”
-
-She held out her hand. He came to sit beside her in the wide chair, awkwardly at first, with one shoe on and one shoe off. She moved her leg to make room. His shoulder settled against hers.
-
-Beyond the kitchen window, the last light had gone out of the sky. Somebody closed a shutter in the lane. Ameline put her cheek against Piers's hair.
-
-“You promised to challenge the king,” she said.
-
-“Tomorrow.”
-
-“You'll want the morning for practice.”
-
-“Possibly all day.”
-
-She laughed, and felt his arm tighten around her. He lifted his face to hers. She had kissed him goodbye so often that, when the kiss ended, she was surprised to find herself still sitting down.
-
-She drew him closer and kissed him again.
+Agnes set the bread down and found the kettle on the stove. The water was still warm. She lit the fire again, pulled up a chair, and stayed.

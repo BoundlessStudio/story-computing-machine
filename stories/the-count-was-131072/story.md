@@ -1,485 +1,183 @@
----
-title: "The Count Was 131,072"
-slug: "the-count-was-131072"
-created: 2026-08-16
-created-at: 2026-08-16T22:39:15-04:00
-canon: false
----
+The audio guide called me Eye-vo and said I had brought the queen her sword.
 
-# The Count Was 131,072
+I pressed the button again. It got my name wrong with precisely the same confidence.
 
-The guide mispronounced your name before you had passed the first caption.
+“It’s Ee-vo,” I said.
 
-“In this wing, visitors will encounter the last living witness to the Battle of the Bay: Sol-steece Evening Bell, the warrior queen who stood alone against a countless host.”
+The woman beside me took off her headphones. “I know. I wrote that down for him. He said it sounded wrong.”
 
-You stopped beneath the entry arch. The borrowed guide hung from your neck on a gray cord, warm already where it touched your collarbone. A blue access light blinked beside the volume pad. Someone had spent care on the voice: low, patient, unhurried by disaster. It gave *countless* half a breath of reverence.
+“Who did?”
 
-The curator watched you over a tablet. “Too loud?”
+“The man we paid to be right about things.”
 
-“Wrong.”
+She wore a museum badge that said MARA and had a smear of blue paint on her cuff. The whole wing smelled of paint. It was due to open at sunset, when she would ring the Solstice Evening Bell for the first time since they’d taken it down from the quay.
 
-“The volume?”
+I had read every caption. There was one for the queen’s sword, one for the scabbard fitted to it a hundred and eighty years after her death, and one for the ancient Battle of the Bay, in which Her Majesty had stood alone against countless invaders. She never carried a sword in her life.
 
-“My name.”
+“There were a hundred and thirty-one thousand and seventy-two,” I told Mara.
 
-Behind the curator, an attendant carried a crate of guides toward the charging wall. Another knelt at the threshold, testing the clearance strip with a wheeled gauge. The wing was due to open in forty-three minutes. You had read every caption once in proofs and twice on the walls. The walls had changed between readings.
+She looked at me for a moment. “Do you know how many people have come in here this week and told me what their grandfather knew about that sword?”
 
-“I flagged the pronunciation,” the curator said. “The master package is already distributed to two hundred units, including the tactile-control batch, and some units retain a local cache if the network—”
+“How many?”
 
-“Solstice.” You said it without slowing the middle. “Evening Bell.”
+“Six. And one of them was my brother.”
 
-The curator entered something on the tablet. “May I record that?”
+I liked her for that. I had come intending to dislike everybody.
 
-“You just heard it.”
+At the far end of the wing, the bell hung from an oak beam over a little stage. They’d polished its shoulder and left the lip alone. I could see the chips we used to fit our fingernails into when we were waiting for it to ring.
 
-“So the engineers can hear it too.”
+“You have the muster book,” I said. “Is it here?”
 
-The guide at your chest began again because you had remained inside the entry beacon. “Sol-steece Evening Bell—”
-
-You pressed stop.
-
-The first wall showed the bay as a dark curve under a field of descending marks. No frame of the host had ever been recovered; the label below the display said so in small type. The marks were an artist’s reconstruction, simplified until the eight wedges looked like rain. At the center, a silver silhouette floated upright, skirts streaming, one arm raised. From a distance the light along that arm made a blade.
-
-Centuries after the bay, your body had outlasted everyone else the museum might have put before a recorder. It had not outlasted illustration.
-
-The large caption read: **ONE QUEEN. ONE BAY. COUNTLESS ENEMIES.**
-
-The count had been 131,072.
-
-You had not arrived at it by adding bodies after the sky went quiet. At first emergence the frames had arranged themselves in eight equal wedges, 16,384 to a wedge, mass and position entering royal hearing with the clean pressure of fingers laid against glass. The coordination pulses made the power-of-two structure plainer still. Before the mesh learned to lie to your crown, the number had been exact.
-
-The curator followed your gaze. “The opening panel uses the received civic wording.”
-
-“It uses a false quantity.”
-
-“The figure exists in your testimony and in two much later numerical traditions. The surviving contemporary civil records give evacuation totals, force withdrawal, atmospheric effects. They don’t independently preserve the host count.”
-
-The attendant with the crate returned. “West charging rail is dropping every sixth unit.”
-
-“Take the sixths out of circulation,” the curator said. “Use the east rail for returns.”
-
-“Then we’re short thirty-one.”
-
-“Put the three staff units into circulation. That makes twenty-eight.”
-
-The attendant looked at the guide on your chest, then at the silhouette on the wall. “Is hers one of the three?”
-
-“Hers stays with her.”
-
-The attendant went away counting under their breath.
-
-You touched the number field on the curator’s tablet before remembering it was not yours. They did not pull it back.
-
-“Put 131,072 on the wall.”
-
-“As whose claim?”
-
-“Mine.”
-
-“That is possible.” The curator’s relief irritated you more than refusal would have. “But not as an unqualified institutional fact. You are the best-positioned witness and also the combatant, sovereign, and subject of the wing. We need provenance visible at the point of claim, in language a child can follow, with an alternate format ready before—”
-
-“Twelve donors.”
-
-The curator stopped.
-
-“The twelve who gave the crown their final works. They are not on this wall. The evacuation is six rooms away. The sword is in the next gallery.”
-
-“The donors have a dedicated station.”
-
-“After the triumph floor.”
-
-“Because that room can hold the quieter audio without cross-bleed.”
-
-“Put them before it.”
-
-The curator lowered the tablet. “It isn’t only the audio. In every test group, visitors decided the donors’ persons were trapped in the crown. The station has to state what we know without reproducing that harm.”
-
-“Move the sword.”
-
-“It is commemorative. The label says you never carried it.”
-
-“Move it.”
-
-The curator looked past you. On the other side of the arch, two installers were leveling a temporary stanchion. One lifted a hand: five minutes. The curator answered with three fingers.
-
-“Let’s walk the read,” they said.
-
-The tactical floor responded to your steps. Light opened under the glass: two breakwaters, the sea shelf, four points along the eastern ridge. Eight pale streams descended toward them. A visitor standing on the central marker would see the streams turn aside from the inhabited land and gather over the evacuated bay.
-
-At your feet, a circle of unlit glass bore the words **THE QUEEN STOOD HERE**.
-
-“I did not.”
-
-“It’s interpretive.”
-
-“Take the words up.”
-
-The curator scrolled to the ceremony run sheet on the tablet. “That is the witness position for the opening ceremony.”
-
-“I did not stand here during the battle, and I will not stand here today.”
-
-An access technician rolled a narrow chair onto the floor. “Can I borrow the center for a turn-radius check?”
-
-“Yes,” the curator said.
-
-“Please,” you said, and stepped aside.
-
-The chair crossed the queen’s marker. The descending lights flared. Eight wedges became hundreds of neat white figures, all roughly human in proportion, vanes opening from their backs. Clean models. None had ever been recovered. The mesh divided them into schools of sixty-four and sent them along the routes that the floor now traced as if the routes had always belonged to you.
-
-They had not. You had constrained them.
-
-The technician turned the chair at the northern breakwater, clipped a projection sensor with one wheel, and wrote something on a strip of tape. “Need another four centimeters here.”
-
-“Take them from the model base,” the curator said.
-
-“That puts the rail off the printed shoreline.”
-
-“Then the shoreline moves.”
-
-Ordinary authority, exercised without thunder. You remembered that you had once been good at it.
-
-The curator waited until the technician had rolled away. “The floor makes the withdrawal visible. Every route ends inside the evacuation boundary. No civilians under the battle.”
-
-“Good.”
-
-“That was not easy to secure. The first proposal put figures on the ridge for scale.”
-
-“Keep it. Add the count.”
-
-“And if your count is wrong?”
-
-The absent crown answered by not answering. No ring of chimes turned above your head. Nothing sounded mass against your nerves; nothing put the wing, its staff, its crates and wiring and hollow model frames into a second geometry made of tone. Thirteen permanent silences had no direction. You carried them anyway.
-
-“The initial count was 131,072,” you said. “After the mesh produced false pulses, royal hearing could be deceived. Say that too.”
-
-The curator’s thumb hovered over the tablet. “You would qualify your own figure?”
-
-“Write it as I said it.”
-
-“And the later reductions?”
-
-“Some I can certify. Some I can bound.”
-
-The guide woke again as you crossed another beacon. “With her enchanted sword, Sol-steece—”
-
-You pulled the cord over your head and held the unit out.
-
-The curator did not take it. “That track refers to the sword as a later civic gift.”
-
-“Not before the next sentence.”
-
-“The transcript has a semicolon.”
-
-“It has a sword in my hand.”
-
-The access technician, now measuring the turn at the southern breakwater, said, “It does sound like she used it.”
-
-“Thank you,” the curator said, with no gratitude in it. “Do you still need the center?”
-
-“Two minutes.”
-
-The technician rolled on.
-
-The sword lay ahead in a long case, polished to a brightness no battlefield object would have kept. It had been made generations afterward, donated by a civic society whose seal appeared three times in the label. The first line said **THE SWORD OF THE BAY**. The fourth said you had never borne it.
-
-“Visitors look at the sword before they read the fourth line,” you said.
-
-“I know objects hold attention. That is why the loan committee wanted it at the center.”
-
-“And you?”
-
-The curator looked at the case, not at you. “I wanted something people could gather around that nobody would mistake for a piece of the crown. We have reproductions, contested diagrams, damaged archives, and a sword that admits it came later.”
-
-“After four lines.”
-
-The curator wrote something on the tablet.
-
-Before either of you could continue, the doors at the far end opened and a staff member backed into the wing, arms spread.
-
-“No, not yet. Group entrance is the lower hall. Lower hall.”
-
-Children flowed around both elbows. Their adult followed with the expression of someone who had obeyed a sign and been betrayed by architecture.
-
-“We were told the quiet entry opened early,” the adult said.
-
-“It does,” the curator said. “In thirty-four minutes.”
-
-“The message said nine.”
+“On loan. Turned to the casualty roll.”
 
 “May I see it?”
 
-Guides were already coming out of a canvas bag. Some showed blue access lights; some amber. The children put them on, tapped whatever lit up, and scattered no farther than the staff could safely catch them.
+She led me to a case below the great painted queen. The queen held her sword high and her hair streamed out behind her. She’d actually cut it herself that winter, using the good kitchen scissors, after a child brought lice into the palace. For weeks there had been a shelf of hair above her left ear where she couldn’t see to finish the job.
 
-“Please stay on this side of the silver rail,” the staff member called. “No flash. You can take photographs after the access check. Please don’t sit on the floor projection.”
+The book lay open to a page full of names. Every name had a short diagonal stroke beside it.
 
-Three guides began speaking at different points in the track.
+“Casualties,” I said.
 
-“Sol-steece Evening Bell—”
+“That’s how the marks were interpreted.”
 
-“Solstice Eve-ning Bell—”
+“My sister made those. She was left-handed. See how they lean?”
 
-“—stood alone against a countless—”
+Mara bent over the glass.
 
-“Does countless mean it kept making more?” one child asked.
+“She was checking which people had been given a blanket,” I said. “She’d have liked to know somebody thought her handwriting was worth putting under lights.”
 
-“It means they didn’t know,” said another.
+Out in the entrance hall someone dropped a stack of folding chairs. Mara kept looking at the page.
 
-“It means too many to count.”
+“Tell me what happened,” she said.
 
-“She had a sword.”
+The first time I saw the queen, I was looking down from the carrier. There were soldiers hanging from the reels between us, and then there weren’t. The lines came in so fast I couldn’t follow one man with my eyes. The last I saw of her from the carrier was one hand on the rim of the gate. That was the battle. The page under the glass was from the evening we came ashore.
 
-“That sword?”
+I was still the fleet’s muster clerk then. I had put the youngest recruits down as sixteen because the officers drew a full ration for anybody sixteen or over. The recruits got half. My sister was thirteen. I had written her age myself.
 
-“Don’t touch the glass.”
+From the lead ship I watched the queen send the last two men on the quay home. One was a watchman whose wife was due to give birth. The other had a bow and three arrows. She asked him whom he meant to shoot first, and by the time he’d thought it through she had taken the bow away from him. When she came down the steps, she carried a pot. She set it on a piling while she worked the boat hook under our mooring line. Our captain ordered me down to find out what she wanted. He stayed on deck where his archers could see him.
 
-The curator closed their eyes for one second.
+“How many have you got?” she asked me.
 
-“Let them continue,” they told the staff member. “Keep the east threshold closed. Log every device number.”
+I gave her the number of fighting men. I could produce that figure in my sleep. I sometimes did.
 
-The adult held out the message. “It really does say nine.”
+“How many people?”
 
-“Yes. That is ours. You may stay.”
+I looked up at the captain. He was watching the town, where shutters were going up one by one.
 
-One child had reached the central marker. The floor placed the silver queen around her body, then cast a bright line along her raised arm. She planted her feet and swung an invisible weapon at the descending streams. Two others copied her.
+“Give me a minute,” I said.
 
-“Can we take the picture now?” the adult asked.
+I fetched the book. It was the first time I’d added everyone together. There were the recruits and the oarsmen. There were carpenters, laundresses, cooks, and the women who went below after a fight to bring up the wounded. I had a column for babies born on the voyage because the captain wanted to know how much milk he was losing.
 
-“No flash,” the staff member said. “And please wait until the chair test is clear.”
+The queen took the lid off her pot. Steam rose between us. When I got to the last column, she put a spoon in my hand. I had to ask her to take it back so I could carry the figures.
 
-“Did she fight all of them by herself?” a child asked.
+“A hundred and thirty-one thousand and seventy-two,” I said.
 
-The guide answered first. “Alone, the warrior queen held the bay—”
+She put the lid back on the pot.
 
-“Nobody else fought,” the curator said. “Everyone had already been moved out of the bay, and the soldiers had been pulled back.”
+“How many were you expecting?” I asked.
 
-The child pointed at the silver arm. “So the sword was magic?”
+“For supper? Twenty thousand. I’ve made a very silly amount of soup.”
 
-The staff member said, “The sword was made later.”
+I laughed. Then I looked up to see whether the captain had heard me.
 
-“But it’s in the picture.”
+“Can you get them ashore?” she asked.
 
-“It is light,” you said.
+“Under orders.”
 
-The children turned. The adult looked from you to the wall silhouette, then back, searching your clothes for a crown that was not there.
+“Could you do it if they were free to come?”
 
-“Are you acting her?” one child asked.
+It took me a moment to see what she meant. Above us hung the quay bell. The law of the bell was old enough that even our captain observed it. A soldier released under it could leave his service. Somebody on shore had to volunteer a day of watch in his place. After a little border fight, you might hear the bell and find six mothers lined up to stand one day apiece for six soldiers.
 
-“No.”
+“He’ll say the rowers don’t qualify,” I said. “And the children.”
 
-The curator said, “This is Solstice Evening Bell.”
+“The bell will take the count you give it.”
 
-The child with the raised arm lowered it. Someone’s guide continued serenely: “Sol-steece—”
+“You’d owe a day for each of them.”
 
-“It says it wrong,” said a child near the sword.
+“Yes,” she said. She had hold of the pot with both hands. I used to tell people it was the cold that made the lid rattle.
 
-“Yes,” you said.
+The captain called down to ask what we were discussing. The queen asked him to come and have some soup. He told me to get back aboard.
 
-“Can I get a photo?” the adult asked, then winced. “Sorry. With you, I mean. Only if that’s allowed.”
+I looked up and saw my sister at the rail. She had a strip of sailcloth wrapped around her hand. The day before, one of the officers had caught her warming her fingers over his lamp. I’d written her name in the disciplinary book because he’d stood there and watched me do it.
 
-“Not on the mark.”
+“Will you stay here?” I asked the queen.
 
-The curator’s tablet chimed twice. “Photographs are your decision. We need the center clear in ninety seconds.”
+“I have to go back up to ring it.”
 
-You stood beside the northern breakwater instead. The adult took one picture. A child crossed in front at the wrong moment; the adult asked for another. Behind you, an amber-lit guide called the enemies limitless. A blue one called them innumerable.
+“I mean afterward. When they get hungry. When your people come down here and see how many there are.”
 
-“How did you count them?” the child beside you asked.
+She looked up the hill. The palace windows were still lit. She’d sent everybody there who had nowhere else to go.
 
-“Royal hearing.”
+“I expect they’ll come up to the house to tell me what they think,” she said. “They can bring the poor sleepers with them. We’ve got floors.”
 
-“Like ears?”
+I took the book and climbed the steps with her.
 
-“No.”
+On the quay, she shoved her sleeves above her wrists. I’d seen people put their hands on the bell before, for a day or a week. Somebody had once sworn a year and come to take leave of his children before he did it. You couldn’t die with a watch outstanding. The bell gave you exactly as much life as you needed to pay.
 
-The child waited. You could have stopped there. The curator did not rescue you.
+I set my hand against the bronze before she could set hers there.
 
-“My crown sensed mass, position, and their coordination pulses,” you said. “At emergence, eight equal wedges. The total was 131,072.”
+“Ivo,” I said, and gave the count.
 
-“Exactly?”
+She turned on me so fast she knocked the book from my other hand.
 
-“Then, yes.”
+“What did you do that for?”
 
-“The whole time?”
+Below us my sister had both feet on the outside of the rail. She was trying to get a look at the steps.
 
-“No. They learned to send false pulses.”
+“I think I’d like to see her get old,” I said.
 
-“So maybe you missed some.”
+The first sound out of the bell was scarcely louder than the pot lid. On the lead ship a man dropped his spear. I remember that because he reached for it again, quickly, out of habit. Then he left it where it lay.
 
-“Later, perhaps.”
+The captain shouted for the archers. A few raised their bows. One sat down and took off his boots. He’d been issued a pair two sizes too small and waited until he was free to take them off in front of an officer. By the time my sister reached the steps there were bare feet all over the deck.
 
-Another child called from the floor, “But she got them all.”
+The queen put down her pot and went to meet her.
 
-The first child was looking at your bare forehead. “Where’s the crown?”
+My sister ate the soup. Then she asked for the book. She knew how to get people into lines, she told the queen. The trick was to give the ones in the back something to do.
 
-“Gone.”
+The queen slept in a chair for most of that winter. There were complaints about the grain she bought and the granaries she opened and all the people who had come down with fever in the palace. People told her to send the ships away. She sold three of them to pay for flour, which gave the men who wanted everybody sent away something new to shout about.
 
-“In the battle?”
+On my first evening of watch, she came down with a second chair and sat next to me. She came again the following evening. Later my sister took to walking down after supper, and years after that she came with a little girl who could reach exactly high enough to put her finger into the lowest chip in the bell.
 
-“All thirteen tones.”
+My sister lived to ninety-one. The girl lived to eighty-four. I had known for a good while by then how long my watch would take. I still had to do the sum occasionally, to make myself believe it.
 
-“Can we hear them in the audio?”
+Mara and I stood in front of the case. A little crowd had gathered in the entrance hall. Someone was handing out glasses.
 
-“No.”
+“When did it end?” she asked.
 
-The curator looked down at the tablet. You could guess the note forming there before they typed it: visitors would expect reconstructed crown sounds. You said, “Do not invent them.”
+“Seven weeks ago, more or less.”
 
-“I wasn’t going to.” They looked at the screen a moment longer. “Design asked for a placeholder. For access to the concept of absence.”
+“What did you do?”
 
-“No.”
+“I went home early. Got there and realized I didn’t know what people did at that hour.”
 
-The curator deleted the note.
+“What did you do the day after that?”
 
-The group moved toward the donors’ station in fragments. Some followed the wall text. Some followed the sword. One child kept the guide pressed to both ears and walked past you without looking up. At the twelve dark circles, the staff member began correcting the same inference in different words.
+“Went home early again. I’m getting quite good at it.”
 
-“No, there weren’t twelve queens inside it.”
+She smiled. Then she looked up at the queen and the sword.
 
-“No, those are not pieces of the crown.”
+“We’ve got two hundred people coming through those doors,” she said. “I’m supposed to explain how we made the exhibition.”
 
-“The displays represent donated works.”
+She went over to the stage and stopped beneath the bell. I thought she was checking the rope. She was dragging out a second chair.
 
-“Please don’t step over the low rail.”
+The doors opened. People came in carrying little glasses of wine and stood in a loose half-circle under the painting. Mara found me at the back and held out a microphone.
 
-The curator listened through three repetitions, then turned their back to the rail and lowered their voice below the children’s.
+“Would you say your name first?” she asked.
 
-“That’s three times in one minute someone’s had to tell them there weren’t twelve queens. I’m not opening on that. I can change the opening.”
+I had spent seven weeks free to leave the bay. I’d bought a ticket on the morning boat twice and given it away twice. Both times I’d told myself there was some business I’d forgotten to finish. Standing there with the microphone in my hand, I realized I’d been waiting to hear somebody say my name the way she used to call it from the steps when supper was ready.
 
-“Change the wing.”
+“Ee-vo,” I said into the microphone.
 
-“Not in thirty minutes. The sword case alone needs the loan officer, two handlers and a new mount. Today I can put your account beside the legend. Recorded, in your voice, with the count and how you knew it. The label will say whose account it is and how far it reaches. The sword track goes off now, and the case gets a cover.”
+It came back to me very clearly from the speaker beside the bell. A little boy in the front row tried it out for himself.
 
-You had asked for 131,072 on the wall in the museum’s own letters. What they offered was your voice, with a card beneath it telling strangers how far to trust you. You had supplied the limit yourself on the tactical floor. It was another thing to hear the museum propose it, and to be filed beside the legend as one more source.
+I told them about the soup. I told them what I had written about my sister in the book and what she had written herself. When I came to the number, it took a while to say it. Nobody helped me along.
 
-You let it stand. “Fix the name.”
+By the time I finished, the last light was off the bay. Mara put her hand on the rope, then glanced at me. I went up and took it with her.
 
-“We’re reloading every unit that comes back. I can’t catch every local cache before opening without taking the accessible fleet below capacity.”
+The bell rang. People near the front put their hands over their ears. On the quay the sound had room to go.
 
-The child at the donor station asked whether the twelve people had volunteered. The staff member answered yes, then began to add something about their souls. The curator crossed the floor before the sentence could turn into theology.
+The boy waited for the sound to go down. Then he pointed through the glass at the row of slanting marks.
 
-“They each gave the crown one last spell,” they told the child. “The people were never inside it. We’ll show you how we know.”
+“What was your sister called?”
 
-You did not tell the curator what the new plaque should say. Plaques had a way of borrowing certainty from stone, even when the stone was composite and mounted with removable clips. You knew the twelve donors had knowingly given their final works. You remembered each living person. You did not possess their last thoughts, their private reasons, or their view of the sky when they transformed.
-
-“Record first,” you said.
-
-The service room smelled of warm plastic and dust caught in filters. Guides covered two worktables in rows, cords looped beside them. Each returned unit received a red sticker, a cable, and an instruction from an engineer who spoke without once looking up.
-
-“Blue batch here. Amber waits. If it shows green, don’t wake it. Green comes up before the load’s done.”
-
-The curator set a recorder on a crate. “We need short segments. They may be inserted at separate stops.”
-
-“No stitching sentences.”
-
-“We will cut only between complete responses. State your name for calibration.”
-
-You did.
-
-From a guide on the table: “Sol-steece Evening Bell.”
-
-The engineer slapped a red sticker over its speaker. “That one’s amber pretending to be blue.”
-
-“Again,” the curator said.
-
-You stated your name again.
-
-“Slower, please.”
-
-“No.”
-
-The curator moved the recorder closer. “Then once more at your pace.”
-
-You did.
-
-“Now the sword,” the curator said.
-
-“I never carried a sword. The object in the gallery was made generations after the battle.”
-
-A cable slipped loose at the next table. Three guides announced three different percentages at once.
-
-“Retake?” the curator asked.
-
-“No. Separate segment.”
-
-You began the donors next. “The crown held twelve nonliving final works—”
-
-A crate arrived before you could finish. The attendant carrying it said, “Nineteen returns, four won’t release guest mode, one smells hot.”
-
-“Hot one on stone,” the engineer said. “Not the table.”
-
-The curator paused the recorder.
-
-“Do not pause for me,” you said.
-
-“We need visitors to hear you over their own devices.”
-
-That was true. You disliked it without argument.
-
-On the next take you said, “The crown held twelve nonliving final works, one freely given by each of twelve adult donors. It did not hold the donors. I alone entered the battlespace as a combatant. All thirteen crown tones were permanently expended.”
-
-For the count, you said, “At emergence, royal hearing registered 131,072 nonliving adaptive-mesh frames. They were organized in eight wedges of 16,384. I can certify that initial count.”
-
-The curator did not ask you to make it grander.
-
-You recorded the reductions in pieces. The first full chord broke 32,768 and exposed its pattern. Repeating it yielded fewer than one hundred. Edict planes held between tones could destroy only what crossed them. Three burnt tones, and the routes you forced through them, brought the count to 49,152 near the tropopause. Six more tones, an autumn storm, constrained routes, and landing geometry left 8,192 in eight columns. The last three orbiting tones destroyed four columns and forced four together: 4,096 frames, synchronized around the rupture.
-
-At “autumn storm,” a staff member opened the door and asked, “Is weather caption copy cleared?”
-
-“No,” the curator said.
-
-“Do I leave the cloud loop running?”
-
-You said, “Yes.”
-
-The curator said, “Yes, but remove the claim that she summoned it.”
-
-“That means export.”
-
-“Then export.”
-
-The door shut.
-
-You began the final segment. “I closed a circuit through my living body, the twelve residue trails, and the forced lattice. I crushed the central resonator. The inverse release disabled the remaining 4,096 frames and sealed the rupture.”
-
-The recorder caught your breathing after. Royal hearing had ended before that release. You had acted without the sense that once made 131,072 exact. In memory, the last number was less a field of separate masses than a pressure arranged to hold open a wound in the sky. Reports, later models, the absence of a bridgehead, the sealed rupture: those supported the zero. You would not pretend you had listened to every frame go dark.
-
-“Add the limit,” you said.
-
-The curator restarted.
-
-“By then royal hearing was gone. I certify what I chose and what the release did through the lattice. I cannot certify each frame’s action. I cannot tell you who built them, why they came, or whether every later pulse was true.”
-
-“Could you say what the donors wanted?” the curator asked.
-
-“No.”
-
-“Even collectively?”
-
-“No.”
-
-The curator nodded once. “Keep both.”
-
-They recorded the evacuation separately, because it came from civil records stronger than your view. You confirmed only that the bay below you had been empty of civilians as the host descended, and that conventional forces had withdrawn. You did not endorse the ceremony. You did not pose on the glass circle. When asked for a final sentence inviting visitors to decide what the battle meant, you said, “The record ends there.”
-
-The curator stopped the machine.
-
-Opening was delayed eleven minutes. The sword case disappeared under a gray fitted cover that made it less interesting and therefore more conspicuous. An attendant taped a temporary line at the tactical floor: **SILVER FIGURE IS SYMBOLIC. NO SWORD WAS USED IN THE BATTLE.** Another attached a source card to the “countless” panel without hiding the old words. It named the phrase as a later civic tradition and directed visitors to your attributed account. Nobody called the card final.
-
-The updated guides went out first and ran out first. Old units still circulated. One voice said your name correctly; another met it in the room with the wrong long vowel. Visitors looked up, or did not. A child dragged an adult back toward the donor station. Two people took photographs of the covered sword. The school group left with one guide missing, and an attendant found it under the northern breakwater projection after the next group entered.
-
-You stood outside the queen’s marker while the curator checked device numbers at the service door.
-
-“Twenty-three old packages still out,” they said. “Four may not return today.”
-
-“They will return eventually.”
-
-“Usually.” The curator handed an attendant another red sticker. “The sword move is scheduled after close. Evacuation files tomorrow, if you’re willing to go through them.”
-
-“Donor sources first.”
-
-“They are harder.”
-
-“Yes.”
-
-From the wing, a returned guide began, “Sol-steece Evening Bell—”
-
-The curator held out a hand. The attendant dropped the speaking unit into it, and the curator pressed the red sticker across its speaker.
-
-“Donor sources first,” they said.
+I told him. He asked how to spell it. Mara turned over her opening remarks and wrote it down.

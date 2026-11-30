@@ -1,381 +1,127 @@
----
-title: "Only Eighteen"
-slug: "only-eighteen"
-created: 2026-08-31
-created-at: 2026-08-31T12:31:46-04:00
-canon: false
----
+The ferry was taking Wren away at ten. At half past seven I caught myself cutting her toast into soldiers.
 
-# Only Eighteen
+She ate them in two bites each, which I thought was kind of her.
 
-The first thing Romy did in Ceveth's care was spit milk down the inside of her collar. Denzil, who had been asleep throughout the journey, woke at his sister's satisfied belch and began to scream.
+“Have you got your good boots?” I asked.
 
-“Yes,” Ceveth told him. “You shall have some too. There is sufficient for everyone, including my underclothes.”
+“On my feet.”
 
-The woman who had brought them laughed, then looked relieved that she had been allowed to. She put the second basket on the floor of the nursery. Beside it she left a bag of clothes which smelled of dried lavender and a little notebook recording what the twins ate. They were six weeks old.
+“Your other good boots?”
 
-Ceveth had worked in children's households for almost two centuries. The home had hired its first elf caretaker for her experience, her patience, and her willingness to sleep in a room that shared a wall with the nursery. These were her first human babies. She had read about their development before accepting the post; she knew when to expect teeth, speech, the astonishing business of walking. There were tables. She liked a table.
+“Those are your boots. I put them back.”
 
-Eighteen years of care, perhaps longer if they needed it. She had owned her indoor shoes for forty-three.
+I looked under the table. She had put them back with the toes pointing toward the door. I’d been telling her for twelve years that this was how boots ought to be left, and she’d picked a hell of a morning to start.
 
-By midnight she had learned that Romy liked a firm hand beneath her bottom and Denzil required his head at precisely the wrong angle for Ceveth's wrist. By morning she had forgotten which basket she had put the notebook in. There were no tables concerning the sour patch between her shoulder blades, or how to scratch it with a baby occupying each arm.
+When I took the caretaker’s job, the woman at the hiring desk had warned me that my first ward was human. I’d asked how long humans generally needed looking after.
 
-She rested her cheek against Romy's head. The scalp was hot, with an unexpectedly peppery smell. Denzil stopped crying to listen to something she could not hear.
+“Eighteen years,” she said. “You can try it and see if it suits you.”
 
-“Oh, good,” she whispered.
+I’d left a book open on my kitchen table at home. I remembered thinking I might as well leave it open.
 
-He began again.
+Wren finished her tea and took both our plates to the sink. She was going downriver to learn to build bridges. She’d got the apprenticeship by sending the master a drawing of his own bridge with several improvements pencilled in. He’d written back that she was wrong about the piers and right about the stairs. He’d offered her a place mostly, I suspected, so they could have the rest of the argument in person.
 
-For several months she wanted, above all else, to put them down.
+“Before you wash those,” I said, “come and sit down. I’ve got something for you.”
 
-***
+I put a little blue cup on the table. She picked it up and looked inside.
 
-At five they wanted the story of the hedgehog who stole a bell. Ceveth knew it from a country where she had lived long before coming to the home, and the children liked her to tell it because she could make the bell sound inside her closed mouth.
+“It’s empty.”
 
-“Now, the tower in which the bell hung,” she began, “had been built by three brothers, although the eldest—”
+“I know. I have to put the day in first.”
 
-“Hedgehog,” said Romy.
+“What day?”
 
-“We are coming to him.”
+“Whichever one you ask for.” I’d rehearsed this part. I’d rehearsed it with the cup in my hands, which had turned out to be easier than doing it with her looking at me. “When an elf leaves home, we give them a day they were too young to remember. You drink it down, and afterward you can remember it as clearly as I did.”
 
-“He's already at the tower.”
+“As you did?”
 
-“There are things you must know about the tower.”
+“It moves, Wren. I’ll know whatever I’ve been told about that day. You’ll be the one who can close your eyes and go back to it.”
 
-Denzil, who had his toes tucked into the gap between Ceveth and the arm of the chair, raised a hand. He had recently learned this at lessons and sometimes stood in the privy doorway with his hand up until someone noticed him.
+She put the cup down carefully.
 
-“Yes?”
+I’d made a list. There was the day she first walked, when she’d let go of my fingers and made straight for the dustpan. There was the day she fell asleep on the goose. I’d been especially hoping she would take that one. I could have used some help convincing the younger children that the goose had ever been decent.
 
-“I need to know why he wants a bell.”
+“The day you met my mother,” she said.
 
-“To wake the moon.”
+I folded the list in half.
 
-“You said for his mum.”
+I’d told her the story of the flood many times. We had marks for it on the stairs. The highest was above her head until she was eleven, and for a while, every time she grew, she’d go and check.
 
-“Did I?”
+Her mother had come up those stairs in the dark with Wren inside her coat. She’d walked from the lower village on a broken ankle. She told me about the ankle only because I kept asking her to put the baby down and let me help her inside.
 
-“His mum was deaf.”
+I’d told Wren those things. I’d even told her what her mother said when I brought them a basin of warm water.
 
-That version did sound familiar. Ceveth had learned the story a hundred and sixty years ago from a woman who changed it according to how much mending she had left. She attempted an explanation of this, but Romy began ringing an imaginary bell and Denzil pushed her foot off his knee. By the time the fight was settled, both twins insisted that the hedgehog had already stolen it. They only wanted the sound.
+“If you’re going to wash her feet, count the toes afterward. She’s at an age where she puts everything in her mouth.”
 
-Ceveth obliged. Romy pressed her ear against Ceveth's chest and laughed at the vibration.
+Wren always laughed. She had no way of knowing her mother had waited for me to look up before she smiled. Or that the moment I smiled back, the woman shut her eyes. She’d been keeping them open until she knew whose house she’d brought her baby to.
 
-“Again. But enormous.”
+I could fill the blue cup with that day. And when I closed my eyes afterward, I’d have a story I’d told so often I could say it while cutting bread.
 
-Their feet were filthy. Someone had wiped a nose on her skirt. She rang the enormous bell until she was short of breath, and Denzil asked whether they might skip the hedgehog tomorrow.
+“Is that the whole day?” Wren asked.
 
-At nine, Romy made a play of the story in the yard. She cast Denzil as the tower and tied a bucket to his belt. He resigned before the first performance. Ceveth, who had been promised a seat in the audience, spent the afternoon standing with the bucket at her waist while Romy crawled between her feet.
+“It would be.”
 
-She had sewn little silver leaves along the cuffs of their festival coats that spring. The work took evenings, and she enjoyed the quiet precision of it after the children's noise. In autumn Denzil put his coat on and could no longer straighten his arms. Romy's still fitted, but she wanted her leaves removed. She had decided she disliked silver.
-
-Ceveth unpicked them. It was tedious, and Romy kept asking whether she was cross.
-
-“I am concentrating.”
-
-“Your ears go back when you're cross.”
-
-“They do not.”
-
-Romy crept behind the chair to check. Ceveth turned and snapped her teeth at her, and the child fled shrieking with delight. At supper she asked if the leaves might be sewn onto her stockings instead.
-
-At fourteen Denzil was taller than Ceveth. She made him hold out an arm so she could let down a sleeve and found a burn on the soft inside of his wrist. He had been helping in the home's kitchen after lessons.
-
-“Why didn't you tell me?”
-
-“It's nothing.”
-
-“It was not nothing when it happened.”
-
-“Well, you weren't there when it happened.”
-
-She fetched ointment; he said the cook had already seen to it. Ceveth found she was annoyed with the cook, a sensible woman whom she had liked perfectly well at breakfast.
-
-That night Denzil came to her room with a ridiculous question about the tower. Hadn't the three brothers been giants? Romy was sleeping in the room next door, and he glanced that way before asking.
-
-“Two were,” Ceveth said. “The third had married into the family.”
-
-“Then he wasn't a brother.”
-
-“Sit down. I will explain it.”
-
-He sat on the rug. She took a long time over the explanation, but he did not interrupt her.
-
-***
-
-Four summers later, Ceveth stood holding three pairs of socks outside a closed bedroom door.
-
-“Denzil?”
+“So you’d lose the first time you saw me, too.”
 
 “Yes.”
 
-“I have your socks.”
+She slid the cup back toward me. “The goose, then.”
 
-“Put them down somewhere.”
+I picked it up. She went back to the sink and plunged her hands into the dishwater, though there were only two plates in it and they’d been clean enough when she came to sit down.
 
-“They ought to go in the bag before you fasten it.”
+The ferry bell rang once down at the landing. The younger children thundered out of their room. I’d promised they could come and wave, and from the sound of it at least one of them was putting on a coat while still in bed.
 
-The door opened. He had cut himself shaving under the chin. Her own face had hardly changed while his had acquired, in quick succession, freckles, spots, whiskers. Ceveth reached toward the bead of blood; he rubbed it away before she could speak.
+“Wren,” I said. “Do you know why I kept telling you about the toes?”
 
-“Thank you,” he said, taking the socks. Then he shut the door, carefully, against her next sentence.
+“Because I used to ask you to.”
 
-They were catching the noon coach. They had chosen the same day so they could travel together as far as the river crossing. Romy would continue south to join a troupe she had spent the spring pestering. There would be a bunk in a wagon, canvas to scrub, costumes to mend, and, if she proved useful, small parts to play. Denzil's apprenticeship was at a bakery in the town on the other road. Ceveth had gone with him to see the attic room above the ovens, and had eaten a bun so good it had made her briefly resentful.
+“Because you looked like her when you laughed.”
 
-Both had turned eighteen in the wet week at the beginning of the month. Ceveth had made a cake. Romy had made another because she did not trust Ceveth to use enough sugar. They had eaten both, and Denzil had been sick behind the shed.
+She stood with her hands in the water a while longer. Then she pulled out the plug. “I’d like to see her smile,” she said.
 
-They did not have to leave. Their beds were theirs until they chose otherwise. Ceveth had told them so in winter, when leaving had been a thing which might happen after a number of other things. She had written Denzil's first letter to the bakery herself because he had spent three days on a salutation. She had helped Romy work out what the troupe's offered wages would actually buy.
+I held the cup between my palms and thought about the stairs.
 
-Now Romy's bag was in the passage, standing on a pair of boots. It had been there since dawn.
+I thought about how cold the baby had been when I unbuttoned the coat, and how angry she’d got when I warmed her up. I thought about the bread I’d put in the oven just before the knocking started. I found it there that evening, burned clear through. By then her mother was dead and the river had dropped a step. I had a baby asleep in the crook of one arm. I couldn’t put her down without waking her, so I sat on the kitchen floor and ate the part of the bread I could pry off with my thumb.
 
-“What if the coach is early?” Romy called from downstairs.
+I’d left that bit out whenever I told the story. For years I thought it was because it had nothing to do with the flood.
 
-“It has never been early.”
+The cup grew heavy.
 
-“It could start.”
+“Here,” I said.
 
-Ceveth went down and found her peering through the front window, wearing her new green coat despite the heat. The lining was striped yellow and blue. It was a great deal of coat, and Romy had been showing people the lining for a fortnight.
+Wren dried her hands on her trousers and took it. She drank standing up. I watched her face as she held the cup, and I tried to remember her mother smiling. I could remember folding the list. I could remember what I’d said about the toes. I knew I’d carried a woman in through the front door eighteen years ago. “What colour was her coat?” I asked.
 
-“You will roast,” Ceveth said.
+“Green,” said Wren. Her eyes were still closed. “It was green.”
 
-“I'm taking it off on the coach. I want to turn up at the wagons in it.”
+I sat down. She reached over and set the cup on the table, then put her hand on my shoulder, a little awkwardly, as if she wasn’t sure how much weight to give it.
 
-“Then you would be better to carry it now.”
+“You were so young,” she said.
 
-Romy made a small, strangled noise. She turned, snapped her coat open, and stood displaying herself among the muddy boots and walking sticks.
+“I was a hundred and twelve.”
 
-“Look at it.”
+“I know. You sounded about twelve.”
 
-Ceveth looked. The green set off Romy's brown face, and the turned-back cuffs showed how prettily the sleeves fitted. She had put her hair up, badly. All the pins were on one side.
+From the hallway one of the little ones yelled that he couldn’t find his boots. Wren yelled back that he was wearing them. There was a pause, followed by the sound of him checking.
 
-“You look splendid.”
+We got to the landing as the ferryman was untying the rope. I gave Wren her bag. Then I gave her the lunch I’d packed, then the lunch I’d packed in case the first one got wet. She took both.
 
-“Thank you.” Romy closed the coat. “That's what I was doing.”
-
-Ceveth wanted to fetch another hairpin. She clasped her own hands instead.
-
-In the kitchen the younger children were being coaxed out to the garden by another caretaker. The twins had endured their farewell at breakfast: sticky kisses, an argument about who could now have Denzil's seat, a small boy crying because he believed the coach would take their beds as well. Ceveth had asked for the rest of the day free. There was no work she could honestly claim to be needed for.
-
-She took the travelling food from the cupboard. Denzil came down with his bag half shut and Romy immediately said, “You've forgotten your brush.”
-
-“I haven't.”
-
-“It's on the washstand.”
-
-“That's yours.”
-
-“Mine has red thread round it.”
-
-“So does mine. You tied it on both.”
-
-“Why would I do that?”
-
-He looked at her. Romy made a face and went upstairs.
-
-Ceveth wrapped the bread more tightly. The cloth had already been folded; she was putting different creases in it. Denzil sat at the table and reached for a plum from the fruit bowl, rolling it beneath his hand.
-
-“Is something troubling you?”
-
-“No.”
-
-“The baker will meet you at the stop.”
-
-“I know.”
-
-“You must not worry about finding the house.”
-
-“I'm not.”
-
-The kitchen clock ticked. Overhead, Romy was opening drawers, though she had been so certain the brush was on the washstand.
-
-“There is another coach on Thursday,” Ceveth said.
-
-Denzil stopped rolling the plum.
-
-“If you felt you wanted a few more days. I could write. You are only eighteen.”
-
-Romy had come back to the kitchen doorway. She was holding two brushes.
-
-“We're eighteen,” she said. “You were there.”
-
-“I was speaking to your brother.”
-
-“He wants to go.”
-
-“Leave it,” Denzil said.
-
-“You do. You've been talking about that bakery since—”
-
-“I said leave it.”
-
-His voice was loud enough to startle them all. Romy set his brush beside him and took hers into the passage. Denzil slid it into his bag without looking at her. Ceveth heard her pull the straps of her bag tight.
-
-Denzil rubbed the plum against his trousers. “Now she'll be like that.”
-
-“She is excited.”
-
-“I am too.” He bit into the plum, which was not ripe enough, and grimaced. “I just feel a bit sick.”
-
-Ceveth had a hundred things for that. She could offer cool water, bread, a damp cloth. They rose readily to her tongue.
-
-“Do you want Thursday?” she asked.
-
-He chewed for a long time. “No. I'll be worse on Thursday.”
-
-She set the parcel of food beside his bag and went into the passage.
-
-Romy was undoing one strap and redoing it, gaining nothing.
-
-“I said only eighteen because it seems very quick to me,” Ceveth said.
-
-“It wasn't quick. I had to go to lessons every day.”
+“Can I write to you about her?” she asked.
 
 “Yes.”
 
-“And I had to be seventeen for ages. They wouldn't take me last year. I told you.”
+“And about the bridge?”
 
-“I remember.”
+“I expect to hear about the bridge.”
 
-Romy pulled too hard and trapped the edge of her finger under the buckle. She sucked it furiously.
+“The piers are wrong, too,” she said, and I laughed so hard I had to let go of her sleeve.
 
-Ceveth remembered much less than she wanted to. There were winters she could not separate, birthday meals at which she could not place the guests. Yet she could remember a particular afternoon when Romy had laughed milk out of her nose, down to the wet crescents on her upper lip. Somewhere around that afternoon Ceveth had felt she was beginning to get the hang of them.
+She stepped onto the ferry. She found a place at the rail and stayed there as it pulled out. The little ones waved with both arms until she rounded the bend. I stood with them a while after that.
 
-“I would like you to stay,” she said. “That is making me tiresome.”
+On the way up, the youngest stopped at the flood mark. He put his hand flat against it and asked how old Wren had been when the water reached there.
 
-Romy let go of her finger. “Well.”
+“Small enough to fit inside a coat,” I said.
 
-“I am sorry.”
+“Did she have boots?”
 
-“You can come and watch. When they let me do something.”
+“I’ll ask her.”
 
-“I would like that.”
-
-“Not in ten years.”
-
-“Before ten years.”
-
-“Ceveth.”
-
-She had, in fact, put off visiting an old friend for eleven years because the journey involved an inconvenient ferry. “Send me the date. I will come for that date.”
-
-Romy nodded. Then she turned around. “Can you fix my hair at the back? It's coming out.”
-
-Ceveth removed two pins, held them between her lips, and caught the slipping weight of hair. Romy had cut a section of it herself the previous autumn, denying it even while loose clippings clung to her collar. The shorter strands escaped Ceveth's fingers now. She smoothed them in with the rest as well as she could.
-
-“Don't pull it tight.”
-
-Ceveth loosened her hold.
-
-***
-
-The road lay in white sunlight beyond the shade of the home, and a fly followed Denzil's food parcel with infuriating persistence. Romy walked ahead of them, swinging her free arm. Once she turned to make sure they were watching, and opened her coat again.
-
-“Yes,” Denzil called. “It's got an inside.”
-
-She stuck her tongue out. Ceveth laughed; it came so easily that the morning loosened for a moment. She wanted to go on walking. They could follow this road through the fields, eat their bread under a tree, come back by the narrow path behind the laundry. Denzil would complain about his shoes. Romy would get bored and take a shortcut which wasn't one.
-
-At the stop they still had twenty minutes. Romy put her bag beside the milestone and stood in the road to look for the coach.
-
-“Off the road, little one,” Ceveth said.
-
-Romy glanced back. Ceveth raised her hands in surrender. Romy moved as far as the verge.
-
-Denzil sat on the low wall. His boots were broad and new, his trouser cuffs a little too short. She had made them the right length. She knew she had. He brushed grit off a space beside him, and she sat down.
-
-“Does she know about the window?” he asked.
-
-“Who?”
-
-“The baker. That I like it open.”
-
-“I do not believe I mentioned it.”
-
-“Good.” He picked at a loose thread on his bag. “I can tell her.”
-
-Beside the milestone, Romy had found a white stone and was trying to balance it on the toe of her boot. She dropped it, picked it up, dropped it again.
-
-“If I don't like it,” Denzil said, “the bakery. I don't mean the window.”
-
-Ceveth waited.
-
-“Could I come back for a bit? If it turns out I can't—if it isn't what I thought?”
-
-“Of course.”
-
-“Even if it's quite soon?”
-
-She pictured him back at the kitchen table before the month was out. He must not see how much she liked that.
-
-“Whenever it is.”
-
-He nodded and scraped at the thread again. Then he leaned sideways, his shoulder bumping hers. She put an arm around him. It did not reach as far as it used to. His hair smelled of the harsh soap he had insisted on buying, and beneath it, faintly, of his warm scalp.
-
-“Your ears are going back,” he said.
-
-“They are not.”
-
-“I can see one.”
-
-“It is a very bright day.”
-
-He put his head against hers and stayed there. Romy stopped trying to balance the stone.
-
-Then the coach came, early after all, and there was too much to do.
-
-The driver wanted their bags. Romy had the tickets but could not find the pocket she had put them in. A woman leaning out of the coach window asked whether this was the stop for the mill. Denzil dropped the food; Ceveth caught it against her knee and said something she hoped the woman had not heard.
-
-“Not till the next village,” Romy told the woman. “Ceveth, which pocket did I show you?”
-
-“The one inside.”
-
-“They're all inside.”
-
-She found them while Denzil was saying goodbye. He put both arms around Ceveth and lifted her an inch off the ground, whether by accident or intention she could not tell.
-
-“Mind your back,” she said into his shirt.
-
-“It's a very old elf. Heavy with years.”
-
-“That is a dreadful joke.”
-
-“I know.” He set her down. “I know.”
-
-She kissed his cheek, and he made no attempt to wipe it away. The driver was strapping Romy's bag to the luggage rack. Denzil went to watch and offer advice which was not wanted.
-
-Romy stood in front of Ceveth, tickets crumpled in her hand.
-
-“Well, then,” she said brightly.
-
-Ceveth opened her arms. Romy stepped into them with the haste of someone hoping to get a thing over with; then her whole weight changed. Her face pressed into Ceveth's neck.
-
-“Oh,” she said, muffled and angry.
-
-Ceveth held her. One of the pins dug into her cheek. She would have stood there until nightfall with that pin digging into her cheek, but Romy pulled away, blinking.
-
-“I'm getting on.”
-
-“Yes.”
-
-“Don't look like that.”
-
-“I don't know what I'm looking like.”
-
-Romy wiped her nose with the back of her wrist. “Neither do I.”
-
-They laughed badly. Ceveth touched the green sleeve, then let it go.
-
-The twins climbed aboard and found a window, quarrelling briefly over which of them should sit beside it. Romy won, but she shifted forward to let Denzil lean past her. The driver called to the horses. The coach shuddered.
-
-“Do the bell,” Denzil said suddenly.
-
-Romy turned on him. “What?”
-
-“Just do it.”
-
-Ceveth closed her mouth and made the deep, ridiculous sound. It shook her lips. Denzil tried to answer it and produced a thin nasal hum. Romy covered her face, laughing. The woman going to the mill leaned away from them.
-
-The wheels began to roll. Romy uncovered her face and waved with both hands.
-
-Ceveth waved back. She walked three steps with the coach, then stopped before she had to run. Denzil called something she did not catch. She cupped a hand to her ear, but he was already too far away, and Romy was laughing at whatever it had been.
-
-They were still leaning out when the coach reached the bend. The green sleeve disappeared last.
-
-Ceveth went back to the wall and sat in the space Denzil had cleared for her. Dust settled on her shoes. She was still wearing the smile she had wanted Romy to see when the first sob bent her over.
+He considered this, then took the next stair on his hands and knees. At the door he got both boots off by standing on the heels. I bent to turn them around for him. His toes would reach the ends by spring. I called him back and showed him how to leave them ready.

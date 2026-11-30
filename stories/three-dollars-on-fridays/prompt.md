@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] As an angsty teen, you used to try out various spells, with none of them working. Now, you're much older, and realize some of the spells you casted are beginning to work...

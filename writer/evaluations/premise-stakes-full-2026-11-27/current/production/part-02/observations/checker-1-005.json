@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The radio operator is included in “There are sixty-three of us,” and the narrator confirms “With you it is” while she is still on the wartime side. When she crosses with him and Sevi, “In front of us were sixty-three people in borrowed blankets.” Only sixty-two should be in front of them.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"The soldier has “a peach in my ammunition pouch” and takes the suit from the garage to the gate. The peach is never taken out or left behind, yet Pavel says “He’d fetched it from the garage.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-38ad-7d01-899d-ec0910786cc4",
+  "duration_ms": 8565,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "966056a0104bb1aa666972e3ed0594737324c39fe8cb2e4dfb9040f66a5b0210",
+  "started_utc": "2026-11-27T21:20:06+00:00",
+  "finished_utc": "2026-11-27T21:20:14+00:00"
+}

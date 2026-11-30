@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"Nell uses her speech for the map: “I took the opening remarks out of my folder and turned them over.” She then says, “I took the map out again and gave it to Ina,” who folds it. At the microphone, Nell says, “I had written four pages. I left them in the folder,” although Ina has at least one of those pages.\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2244c-467f-7771-ab3f-be2cdfaec9ee",
+  "duration_ms": 7897,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8f82b52b51c3480e7354bc6d3fcb82dca26be2ddb316d8e9d42bb218a7a2ea76",
+  "started_utc": "2026-11-28T22:35:08+00:00",
+  "finished_utc": "2026-11-28T22:35:15+00:00"
+}

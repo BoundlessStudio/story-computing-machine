@@ -1,327 +1,145 @@
----
-title: "Right of Way"
-created: 2026-09-30
-canon: false
----
+Gran was sweeping the ceiling when I came to tell her about the law.
 
-Grandma's invitation to tea had said, *Bring your stamp.*
+She was six inches above the kitchen table, riding her good broom and flicking cobwebs down with a tea towel. Aunt Bess moved the butter dish out of her way.
 
-I hoped this meant she needed a letter posting. When I arrived, Aunt Hesta had her broom across the kitchen table and Aunt Minta was trying to decide which hat would look best in a government photograph.
+“Does that count?” Bess asked me.
 
-“You can't wear a hat in the photograph,” I said.
+“If she goes outdoors.”
 
-Aunt Minta put both hats away.
+Gran opened the window and swept the last cobweb through it with the toe of her slipper.
 
-“Well, then,” she said. “That's settled.”
+“Did my foot need a license?”
 
-Grandma pushed a plate of seed cake toward me. She had cut it into four pieces, but mine was still attached to hers by a strip of crust.
+“Your foot can apply separately.”
 
-“I haven't brought the stamp,” I said. “It stays at work.”
+Aunt Dot laughed and tried to turn it into a cough when Gran looked at her.
 
-“You can bring the forms back to work.”
+I put three application forms on the table. The vote had passed on Thursday. Starting Monday, every broom rider in the borough needed a license. There was a picture of a smiling woman on the form, holding a broom upright beside her. Somebody at the Department of Moving Vehicles had added a second hand to the picture after Dot wrote in to say that the way the woman was holding it, she’d get a bristle up her nose.
 
-“What forms?”
+Gran landed and read the first page.
 
-She took three applications from under the plate.
+“Previous flying experience,” she said. “I delivered the woman who runs your department.”
 
-In the space headed *Evidence of competence*, she had written her own name, *Maud Flax*, and underlined it twice. The others were blank.
+“In a professional capacity?”
 
-“Grandma.”
+“In a blizzard. Her mother was in a professional capacity. I was thirteen.”
 
-“You were very pleased when they hired you.”
+Dot took a form. She wanted to know whether there was a box for people who couldn’t back up. Bess wanted to know whether her late husband’s license to drive a milk float could be transferred to a widow. Gran wanted to know where I’d been on Thursday.
 
-“I'm still pleased.”
+“In the polling booth. I voted yes.”
 
-“And we were pleased for you. Weren't we, girls?”
+Bess set the butter dish down very quietly.
 
-Aunt Hesta made a noncommittal sound. Aunt Minta, who was a hundred and one and still answered to *girls*, said she had told everyone at the bakery.
+Gran pulled out a chair. “Well. You can tell me why.”
 
-I had been at the Department of Moving Vehicles for six weeks. I processed registrations, took photographs, and explained to motorists that an appointment at ten did not mean they could arrive at eleven and argue backward. My relatives had been proud of me until the town voted to require a license from every broom rider in the district.
+“Do you remember the boy I hit over the mill?”
 
-The grace period ended Friday. Grandma's hundred and fourth birthday was Sunday.
+“He dropped his nose right in front of you.”
 
-“There must be an allowance for experienced witches,” she said.
+“He thought that meant he was going under me. That’s what it means where he grew up. You taught me it meant I was to go under him.”
 
-“Experienced riders can book a test straightaway. They don't have to take lessons.”
+“Then somebody should have told him what it means here.”
 
-“I don't mean an allowance that involves allowing someone to examine me.”
+“Yes,” I said.
 
-I separated my cake from hers. It took two careful pulls.
+Gran looked at me for a long moment. Outside, a broom went past with a grocer’s crate swinging underneath it. There were six grocers in town now who delivered by air. When Gran taught me to fly, the only other person you had to look out for on a Tuesday was Aunt Bess, who went up to shake the crumbs out of the tablecloth.
 
-“I can't get you an exemption. There isn't one for relatives.”
+“Elsie still asks me to take the long way round the mill,” I said.
 
-“There ought to be one for people who can fly.”
+My daughter had been on the back of my broom when I hit the boy. We were lucky enough to land in flour sacks. For weeks afterward I’d found flour in the pockets of her coat.
 
-Aunt Hesta picked a splinter from the broom's handle with her thumbnail. She had repaired that broom so often I wasn't sure how much of the original remained. The bright copper binding round the bristles was new. The hollow worn by her right thumb was older than my mother.
+Gran folded the application along a line that wasn’t meant to be folded.
 
-“What do they test?” she asked.
+“She asked me to teach her last summer,” she said.
 
-“Takeoff. A controlled stop. Keeping a safe distance. Signals. Who gives way.”
+“I know.”
 
-“Who do they think gives way?” asked Grandma.
+“I made her a little broom.”
 
-“It's in the booklet.”
+That I hadn’t known.
 
-“Yes. You left three booklets.” She pointed at the windowsill, where all three lay beneath a pot of thyme. “The pot needed raising.”
+Dot poured the tea. Gran watched her fill all four cups.
 
-“Did you read any of them first?”
+“What does the test cost?” she asked.
 
-“I know how to fly.”
+“Two shillings. First try is free for anyone who was flying before the vote. You can practice with me on a learner’s permit.”
 
-“Other people don't.”
+“On my own broom?”
 
-“Then examine them.”
+“If it passes inspection.”
 
-I looked toward Aunt Minta for help. She was smoothing one of the forms.
+Gran bent over and spoke to her broom. “You hear that? Try to look employed.”
 
-“It says *full legal name*,” she said. “Will the whole thing go on the card?”
+By late afternoon she had a learner’s permit in her apron pocket and a little brass flight bell clipped to her handle. The bell was enchanted to carry her voice to every other bell in the vicinity. With her thumb on the rim, she was supposed to give her position and her intention before crossing a marked route.
 
-“If it fits.”
+From six feet above the back garden she announced, “I’m over my own rhubarb, and I intend to stay there until somebody brings me my gloves.”
 
-“Minta Rose Flax. I want the Rose. On the birthday invitations last year, I was ‘and sisters.’”
+By the time we reached the river, she was making the calls properly. She could still turn in half the space I could, and she could hold a broom so steady that when she stopped above a moored boat, her reflection hardly moved.
 
-“There was limited space,” said Grandma.
+Then the grocer’s crate went by again, heading home empty. One of its straps was trailing. As the rider came out from under the mill bridge, the strap caught on the ironwork.
 
-“You had room for ‘No presents, please.’ Nobody listened to that.”
+I heard the crack from thirty yards away.
 
-Aunt Hesta reached for the cake knife. “Did you vote for this?”
+The crate dropped into the river. The rider came out the other side still astride his broom, with his handle split from the tip to his front hand. Every time he tried to lift it, the two halves opened like a pair of shears. He was sinking toward the millrace.
 
-“Yes.”
+Gran nosed down.
 
-Grandma withdrew her piece of cake before Hesta could cut it.
+My bell rang. “South arch, outbound. Two riders.”
 
-“You voted to make us ask permission.”
+The mill hid the arch from where we were. The two riders couldn’t see Gran any more than she could see them.
 
-“I voted to make everyone show that they've learned the same rules. They sell flying brooms in the ironmonger's now. You get an afternoon's instruction and a voucher for a saddle cushion. People use them to go to work. They bring children home on them. The sky over the market is crowded.”
+“Hold!” I called.
 
-“The sky has always been crowded over the market.”
+She hauled up so sharply her slippers came off. One hit the river. The other landed in the moored boat.
 
-“With people you knew.”
+The first outbound rider shot under her in a blue coat. The second was close enough behind to catch the hem of Gran’s skirt on his bristles. He looked up, startled, and then he saw the grocer.
 
-“I didn't know everyone.”
+“I’ll get him,” he said into his bell.
 
-“You knew who taught them.”
+“Back away,” Gran said. “Your broom’s driving his down.”
 
-That got a pause. Grandma had learned from her mother, who had taught half the witches on the west hill. Aunt Hesta had taught the other half after an argument about how far forward to sit in a crosswind. When I was seven, the argument had been revived over my head for an entire summer.
+It was. The froth below the two brooms had flattened into a white dish, and the grocer’s boots were dragging in it.
 
-“The young man delivering groceries yesterday didn't know what my raised fist meant,” I said. “He thought I was angry with him.”
+Gran put her thumb back on the bell. “South arch, hold both ways. I’m coming in low from the bank. I need the space on his left.”
 
-“Were you?”
+The rider in blue answered from somewhere behind me. “Holding east.”
 
-“After he landed, yes.”
+“West clear,” said the other rider. I saw him back away.
 
-Grandma tipped the teapot. I held out my cup, and she filled it.
+Gran dropped to within a foot of the water. She came alongside the grocer so slowly I could see each of her stockinged toes curl around the shaft of her broom. She’d flown that way with me when I was small and scared to take my hands off the garden wall.
 
-“If they're going to sell people brooms,” she said, “they should teach them properly.”
+“Look at me, love,” she told the grocer. “Put one hand on my shoulder. There you are. Now bring your knee over.”
 
-“That's what the license is for. Read the rules, show an examiner you understand them, show you can ride safely. A leaflet can't tell us whether anyone's learned it.”
+“I’ll tip you.”
 
-“Quite right,” she said. “Put that on the ironmonger's counter.”
+“You might. Bring it over anyway.”
 
-She slid her application closer to me.
+He brought his knee over. His broom fell away and went through the millrace sideways. Gran’s dipped until the brush touched the water. For a second she and the grocer sat thigh-deep in the river. Then the broom came up, shedding water, and Gran carried him to the bank.
 
-I pushed it back.
+He lay in the grass clutching a fistful of her apron. She sat with him until he let go.
 
-Aunt Hesta got up and took a booklet from under the thyme.
+When I landed, she looked down at her feet.
 
-“Go on, then.”
+“Your slippers?” I said.
 
-“What?”
+“My good stockings. I knew where my slippers were.”
 
-“See whether we can do it. You haven't ridden with us in a while.”
+The rider in blue fetched the one from the boat. The grocer gave Gran a ride home in his brother’s handcart. He offered her a standing discount on pears, which turned into a spirited negotiation over whether pears included the tinned ones.
 
-I had missed the last two birthday flights. The first year I'd been working late; the second I'd let working late excuse me from finding a way to come. They flew to the ridge above town with a cake tin and a bottle of something Aunt Minta kept in the wardrobe. For nineteen birthdays I had ridden behind Grandma, close enough to see her plait lift in the wind. Then, somehow, the ride had become something I would do next year.
+Gran passed her test the following Saturday. Bess passed on Tuesday. Dot took three attempts and came home furious because after sixty-one years of flying she’d learned to back up and it turned out to be quite convenient.
 
-“We could practice,” I said. “I can't examine you. You'll have someone else for the test.”
+I was at Gran’s when she took her new license out of its envelope. Elsie took her learner’s permit out of her pocket and laid it beside Gran’s license on the kitchen table. Gran went to the pantry and came back with a little broom. The handle had a dip just where a child’s hand would close around it.
 
-“Good,” said Hesta. “You'd be trying to make it easy.”
+Elsie laid it across her knees.
 
-Grandma looked at me for a moment, then went to fetch her riding coat.
+“Do we have to go over the mill?” she asked.
 
-Outside, Aunt Hesta sat astride her broom with one foot on the garden bench. Her black cloak had wide sleeves lined with rusty red wool. I stood behind her with the booklet open.
+Gran sat down beside her. “I thought we’d start over the rhubarb.”
 
-“Show me a right turn.”
+Elsie ran a finger over the little brass bell. “Who do I have to tell?”
 
-“I am showing you.”
+“Everybody who might be coming the other way,” Gran said.
 
-“I can see your fist. Where's your elbow?”
+Aunt Bess got up, took her tea out into the garden, and stood at the far end of the rhubarb patch.
 
-“Come round here.”
-
-From the front I could see her left arm stretched sideways from the shoulder and bent upward at the elbow, fist closed, exactly like the illustration. From behind, her fist stuck out above a fold of black wool. The shape of her bent arm was lost in the rest of the cloak.
-
-The illustration showed a man in a close-fitting jacket. He had no broom beneath him; they had removed the handlebars from an old motoring picture.
-
-“Hesta, use your other coat,” said Grandma.
-
-“Why? This one keeps my knees warm.”
-
-I went behind her again. She repeated the signal, and the sleeve repeated its silent refusal to tell me which way she meant to turn.
-
-“You're right,” I said. “They need a picture from the back. And someone in riding clothes.”
-
-Hesta held out her hand for the booklet. She wrote in the margin, pressing so hard the pencil nearly went through the page.
-
-“Give that to whoever makes these.”
-
-“I will.”
-
-She unfastened the small brass pin at her throat and used it to gather the loose sleeve above her elbow. This time I could see the signal from behind.
-
-“Now you,” she said.
-
-My new work coat had narrow sleeves. I made the signal with more confidence than I should have.
-
-“Can't see your hand,” said Hesta.
-
-I'd tucked my elbow in, putting my fist behind my head. I moved it out.
-
-“There.”
-
-We tried the remaining signals. Grandma objected to three of them and demonstrated each correctly. At *yielding*, she raised an open palm.
-
-“People already do that,” she said.
-
-Grandma had mounted her crooked hornbeam broom. Her gray plait was tucked into her collar, and a flat canvas bag hung beneath the handle.
-
-“You brought cake?” I asked.
-
-“We might get hungry.”
-
-She took off before I could ask whether she had packed my piece.
-
-We went up through the apple branches. Aunt Minta kept her hat under her arm until we were clear of the tree, then put it on with both hands. Her broom stayed level beneath her; she steered with her knees and fed it power as casually as breathing. I gripped my handle while I ducked a branch that she had missed by an inch.
-
-At the ridge, Grandma landed between two stones no farther apart than her boots. Hesta stopped beside her and pressed her thumb into the copper binding, settling the last quiver of the bristles. Minta went a little farther to find somewhere with a view.
-
-I landed, stepped off, and had to take two quick strides after my broom before I'd drawn back all the lift I'd put into it.
-
-“Controlled stop,” said Hesta.
-
-“I'm still practicing too.”
-
-She nodded, apparently satisfied with this answer.
-
-The town lay below us in the late afternoon light. At least a dozen riders crossed above the square. Two carried long boxes; another had a child strapped in front, its red boots sticking out on either side. A broom with a violet handle rose from the ironmonger's yard, wobbled once, and steadied.
-
-Grandma watched it until it passed the clock tower.
-
-“That one's sitting too far back.”
-
-“You could say that to them.”
-
-“I'm eating.”
-
-She opened the tin. All four pieces were there.
-
-On the way home, I took my old place behind her.
-
-We descended toward the market, where the broad route down from the ridge crossed the climbing route up between the clock tower and the east roofs. A rider in a brown jacket was rising from our right. His shopping bags hung close beneath his knees, one on each side.
-
-Grandma kept descending. He kept coming.
-
-Then both of them slowed. Grandma leveled her broom. The man stopped several broom lengths away, his toes pointed toward the crossing. Hesta and Minta spread out behind us, giving everyone room.
-
-Grandma pointed down her route. He pointed along his, which ran across it.
-
-Neither went.
-
-“Climbing gives way to descending,” Grandma called. “You can see me against the sky. I can't pick you out against the roofs.”
-
-“I'm on your right,” he said.
-
-“I can see that.”
-
-“The booklet says I go first.”
-
-His shopping bags swung gently. He steadied them with his heels. He wasn't frightened or rude; he looked as though he had arrived at the correct answer and then found somebody else's answer occupying it.
-
-“He's trying to get home too,” Minta murmured behind me.
-
-Grandma glanced back. I had the booklet tucked inside my coat, and for a moment I thought she would ask me to produce it.
-
-Instead, she raised her left hand, palm toward the man, clear of her shoulder. I recognized the booklet's yielding signal from the page we had practiced. She held it until he saw it, keeping her broom level and short of the crossing.
-
-He nodded, pointed along his course, and went through.
-
-“Thank you,” he called.
-
-Grandma waited until his bags had cleared us, then continued down.
-
-Nobody said anything until we had landed in the garden. Grandma dismounted, leaned her broom against the wall, and began unbuckling the cake bag.
-
-“He ought to know the climbing rule,” she said.
-
-“It was the only rule I knew until I read the booklet.”
-
-“Then the booklet ought to say why we gave way going up.”
-
-Hesta took out her pencil again.
-
-Grandma watched the point move across the margin.
-
-“He'd read his,” she said. “And he couldn't tell whether I'd read mine.”
-
-“No.”
-
-“I could have read it and ignored it.”
-
-“You could. A license can't make you considerate.”
-
-Hesta touched the pin gathering her sleeve and looked at Grandma.
-
-“I did it just like the picture. Somebody still had to stand behind me.”
-
-Grandma worked a stiff buckle with both thumbs. I reached for it and she let me finish.
-
-“I don't like that right-hand rule for a steep climb.”
-
-“You can put that in the complaint.”
-
-“I will.”
-
-Hesta offered her the pencil. Grandma took it, then looked up at me.
-
-“Are there appointments before Friday?”
-
-“Thursday afternoon.”
-
-“All three?”
-
-“I'll check.”
-
-“All four,” said Minta.
-
-“I've already got mine.”
-
-“I mean you'll come with us. There'll be nobody to look after the bags.”
-
-On Thursday I took an hour of leave, wore my ordinary coat, and sat in the waiting room with three handbags on my knees. Grandma's had the seed-cake tin in it. Hesta's contained enough small tools to reassemble the furniture. Minta had brought both hats.
-
-An examiner took them out to the test yard. I heard Hesta ask where he would stand to observe her signals, and then heard him move.
-
-They all passed. Grandma lost a mark for distance at a crossing. She did not tell us this; Hesta did.
-
-The annotated booklet went to my supervisor. She read the first page, looked through the window at Hesta's cloak, and asked whether she could keep it. Hesta said she could keep the booklet.
-
-For the photographs, Grandma wore the expression she used when someone charged her too much for firewood. Hesta had to be persuaded to put down her broom. Minta waited until I had typed *Minta Rose Flax* before she came anywhere near the camera.
-
-On Sunday they arrived at my door while I was still fastening my coat.
-
-“We said six,” Grandma told me.
-
-It was five to six. I didn't argue. I had bought the cake this time, and I was trying to work out how to secure it without tipping the icing.
-
-Hesta took the bag, adjusted the straps, and handed it back. Minta showed me her license through the little clear window in her purse. She had put it where her photograph of us used to be, and moved us to the pocket beside it.
-
-We rose together. The low sunlight caught Grandma's silver plait as she drew it out of her collar. I moved into place behind her, with Hesta on my left and Minta on my right.
-
-At the first turn, Grandma raised her elbow with exaggerated care. Her wrist was visible, her sleeve clear. She held the signal long enough for us all to see it.
-
-“Is that satisfactory?” she called back.
-
-“Very.”
-
-“Good. Keep up.”
-
-She took the turn faster than I was expecting. I tightened my knees, steadied the cake, and followed.
+“All right,” she called through the open window. “Here I come.”

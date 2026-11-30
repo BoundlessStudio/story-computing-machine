@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "pid": "s3-028204",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s3-030270",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s3-030606",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s3-031249",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s3-036359",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "8b1c914a268168d329a1a77f7cdd2546948d6199aa53c22f2daf0b250ad38b9a",
+  "system_sha256": "477e519ec3d93906f07db6a19a99ed1dd89a0e1318299af93cba9fbb408cf5f2",
+  "started_utc": "2026-11-27T20:36:08+00:00",
+  "finished_utc": "2026-11-27T20:36:20+00:00",
+  "raw": "STORY g001 s01 rank=1 appeal=9 follow=5 heart=5 laugh=5 talk=5 size=4 payoff=5 prompt=5\nSTORY g001 s02 rank=2 appeal=8 follow=5 heart=4 laugh=4 talk=5 size=5 payoff=5 prompt=5\nSTORY g002 s01 rank=1 appeal=9 follow=5 heart=5 laugh=5 talk=5 size=3 payoff=5 prompt=5\nSTORY g002 s02 rank=2 appeal=8 follow=4 heart=5 laugh=3 talk=4 size=5 payoff=5 prompt=3\nSTORY g003 s01 rank=2 appeal=8 follow=5 heart=4 laugh=4 talk=5 size=5 payoff=5 prompt=5\nSTORY g003 s02 rank=1 appeal=9 follow=5 heart=5 laugh=4 talk=5 size=5 payoff=5 prompt=5\nSTORY g004 s01 rank=2 appeal=8 follow=5 heart=5 laugh=4 talk=5 size=5 payoff=5 prompt=3\nSTORY g004 s02 rank=1 appeal=9 follow=5 heart=5 laugh=5 talk=5 size=3 payoff=5 prompt=5\nSTORY g005 s01 rank=2 appeal=8 follow=5 heart=4 laugh=4 talk=5 size=5 payoff=4 prompt=5\nSTORY g005 s02 rank=1 appeal=9 follow=4 heart=5 laugh=3 talk=5 size=5 payoff=5 prompt=5",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eb8-f951-7381-aee7-13223836a405",
+  "duration_ms": 12238,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

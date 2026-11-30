@@ -1,0 +1,11 @@
+# Does the released Writer beat one draft?
+
+Use the released GPT-6.2 Sol Writer with the premise-specific brief and causal repair. Compare its finished story with one independent draft on the same prompt. Give the plain draft only the shared opening request and writing prompt. Use the same writer model and reasoning effort in both arms. Give the full Writer its ordinary brief, selection, reading and revision stages.
+
+Draw 96 newly sampled prompts from WritingPrompts shard 4 of the pinned corpus. This shard has been used before. Require a score of at least 100 and a `[WP]` title. Exclude the historical sealed partition, all earlier Writer samples, normalized titles from the first four shards and the sealed rows of shard 4, and owner and earlier public fiction-test prompts. Select by the fixed seed in the manifest. Freeze prompts, models, code, instructions and endpoints before acquiring new drafts or readings.
+
+Record two other comparisons on the same prompts. An independent single draft with the active brief measures the added value of the selection and revision stages. The minimal repair sees the exact selected draft and the same observations as causal repair. The two stories are allowed to be identical when the readers found no problem or the editors made the same edits.
+
+Ask the plain reader and the seven-question reader for anonymous choices in both presentation orders. A reader win requires both orders to choose the same story. Identical pairs and reversals contribute unresolved results. Use all 96 prompts in the denominator for net preference. For the main comparison, confirm an advantage if the plain-reader one-sided exact sign-test p is below 0.05 and the seven-question reader also favors the full Writer. Report the two diagnostic comparisons with paired intervals and exact tests. Treat the diagnostic comparisons as additional evidence about the current recipe. Record bigger stakes as its own trait.
+
+Save all accepted Writer responses and final prose, raw reader ballots, prompt and story digests, and a per-prompt tally. Replay requests, selection and repair offline. The three personal pairs are the first three prompts by an independent fixed hash order. Their two model predictions and anonymous assignments are saved before inviting the owner to read and vote. Personal votes remain distinct from the model-reader results.

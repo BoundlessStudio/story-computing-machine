@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s2-052658",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-052978",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c006",
+        "c005"
+      ]
+    }
+  ],
+  "request_sha256": "980df6671d9e17274a1d4644081a0c8bb05e4d433a7a81b7aa3cf7e56896e28c",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:00:32+00:00",
+  "finished_utc": "2026-11-27T17:00:37+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two sure\nPAIR p002 two fairly",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "7ac2b38a-8c68-4d54-961e-f516a4bb4dcc",
+  "duration_ms": 2357,
+  "stop_reason": "end_turn"
+}

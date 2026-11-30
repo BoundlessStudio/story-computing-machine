@@ -1,0 +1,408 @@
+{
+  "source_revision": "44c826904b0852a6e3bc6b06c294122d230e92ff",
+  "source_shard": 4,
+  "source_sha256": "8a80e44e02bfb9e63ec847331e30ebc5183077d94dffd45fbc4fc18b15affb3c",
+  "seed": "scm-writer-tuning-v1",
+  "prompts": [
+    {
+      "id": "s4-002823",
+      "prompt": "Last names are assigned at birth by an oracle, and 90% of people find themselves in a related profession. For instance \"Miller\" or \"Baker.\" Your last name, \"World-Ender,\" has made life rather difficult.",
+      "sha256": "3ca50196cc4a98adb0528dc95bfa8fc6837c00a3be7068de2b66d10b41364fe9"
+    },
+    {
+      "id": "s4-014307",
+      "prompt": "You’re exploring a remote area, when you find a guy chained to a rock getting his liver eaten by birds. You, not having the slightest knowledge of Greek mythological, decide to help.",
+      "sha256": "0203e2959cd1e0debd098aec95a45d31140b52a4f8397b3d79b734f594b0e955"
+    },
+    {
+      "id": "s4-023559",
+      "prompt": "“Be forewarned, people who lived in this house have experienced significant hauntings!” “Oh what, like a poltergeist who moves some furniture around?” “Worse, it’s a live studio audience!”",
+      "sha256": "88c5998aadb13eed746463288387519c0c2e9f074981009a5a90c91be7ab1310"
+    },
+    {
+      "id": "s4-051081",
+      "prompt": "The shapeshifting swans that live on the park learn that the kind, sad-eyed woman who always feeds them is a selkie trapped on land and in marriage by her stolen skin. This, they decide, is not acceptable.",
+      "sha256": "f9d81d602eb4c0bfc7838425714234591becb64bd054c0c9af911db1175dff61"
+    },
+    {
+      "id": "s4-040965",
+      "prompt": "You are a retired archer who is still regaled as one of the best. Retirement suits you, right up until your child who was leading an adventuring party disappears. As you stare at the message in shock, your wife enters the room carrying your old kit that you had buried at the back of the woodshed",
+      "sha256": "2c68abe9631a55e7311c6c9c8b8158e0b56758b6e1640de2085554a683986f0c"
+    },
+    {
+      "id": "s4-003956",
+      "prompt": "The most hateful, spiteful, bitter confession of undying love.\n\nAny type of prose, any way you want. Take the prompt any way you want, as well. Love can be platonic or romantic. Thought this prompt could be provoking- it allows us to explore the duality of emotions and feelings.",
+      "sha256": "b73df6e12240962ed45fd3180694741197f2eaee77bf657980fb72ef308d4a8b"
+    },
+    {
+      "id": "s4-042174",
+      "prompt": "The woman looked at her at her blind date and said, \"I told Tammy that I wanted old and rich...not eldritch.\"",
+      "sha256": "50beb4f60443be1856c98079066172cb67a0cc56455fbf009cea85362a369f44"
+    },
+    {
+      "id": "s4-011163",
+      "prompt": "You come home from work and see a baby dragon in a basket with a sign saying keep him. The dragon is small and blue. You decide you should be his caretaker.",
+      "sha256": "0ec79fb1639c2e0201f2b6f712424b927e0d80c25958522d753437fb999d0cea"
+    },
+    {
+      "id": "s4-040693",
+      "prompt": "You saw her in the distance while on a nightly walk, 8 feet tall, 3 eyes like glowing coals, and a crown of horns growing from her head. In other words, gorgeous.",
+      "sha256": "c01617d92dbb38b6a6b788dbe3e79d7c3a16ed97e53bcac1cd007e1beb799710"
+    },
+    {
+      "id": "s4-000215",
+      "prompt": "You are always early. Early for meetings and parties. Early to sleep and wake. Recently though, you have been early in new ways. You celebrate goals 10 seconds early, answer questions before they're asked and even react to news before it's broken.",
+      "sha256": "d0da8f37e6789b74d1d9c04716a43ea1b20ddc3bbf971d2d79ca61d582630464"
+    },
+    {
+      "id": "s4-033117",
+      "prompt": "3 guys in a submarine traverse a deep ocean and find ruins. There are 3 statues bearing an uncanny likeness to them. Spooked, they look away for a moment only to find the statues have disappeared without a trace.",
+      "sha256": "a30c29306b1b8cecbf738e70ed613b02303f0aebba7d36eac4fa65498e686b33"
+    },
+    {
+      "id": "s4-030891",
+      "prompt": "Your landlord is a vampire, so he offers you a deal. You can pay your rent in money... or in blood.",
+      "sha256": "a8ab0b3cd1681865362385e713d52d7faffb2066d16df12b7808b74c8cc115b4"
+    },
+    {
+      "id": "s4-041271",
+      "prompt": "You are immortal and your best friend reicanrantes, even if it takes time for them to remember the past lives. In away or the other, you two are always together",
+      "sha256": "c12414f0c242947da4d7d1825e5c4f5d33f62d57e3d8e5a06bc917fbf7fda75a"
+    },
+    {
+      "id": "s4-006859",
+      "prompt": "All of the rocks in the world come out of hibernation, they have been asleep since the beginning of humanity.",
+      "sha256": "77bf348e332c7094824d87b22d78b3c9bab7428ec4590c728ca6ee4ad123dbbb"
+    },
+    {
+      "id": "s4-025740",
+      "prompt": "Zac sitting in his room one day and all of the sudden he sees a spider. Zac freaks out and tries to kill it. The spider gets away. Now, Larry the spider is terrified becuase his longtime roommate just had a psychotic break.\n\nCredit goes to /u/bossOnothin for the idea.",
+      "sha256": "1835ce037ce83fcbd0a5a28cb65083a5b4836e5166b9471d8d6dbb57aca7dbb1"
+    },
+    {
+      "id": "s4-038404",
+      "prompt": "You are in the Amazon. While walking around, you step on something that feels odd. You look under your foot and notice a USB cable coming from the ground. Confused and intrigued, you take out your laptop and plug the cable in. A new icon pops up. Earth (C:)",
+      "sha256": "82a7b38b99e19718a43b56b6d85788f5b4e41217143225016da1649746282cc8"
+    },
+    {
+      "id": "s4-007691",
+      "prompt": "You have the ability to put ideas into people's heads and get them to do things without them knowing, as long as they don't realize how absurd it is. Lately, you've been pushing the boundaries of absurdity to see how far you can go.",
+      "sha256": "50f2638549e7d765b30053596a5d17dc1b1bb63bf9ef272206e8568818b12548"
+    },
+    {
+      "id": "s4-038892",
+      "prompt": "Humanity makes first contact with a non-space faring alien civilization, but the plot thickens when both species realize the other also has domesticated house cats..",
+      "sha256": "1d876fc3b63eee3a8f3b0d51f156a4b0d0caa1d0be3539d72fc9556e4e6b36bd"
+    },
+    {
+      "id": "s4-013378",
+      "prompt": "When your university announces they are going to bury a time capsule for 100 years you decide to include a USB drive with a super-high resolution copy of your brain just for fun. The last thing you remember is going into an MRI to be scanned before waking up and being told it's a century later.",
+      "sha256": "0b7b52a5855affe7ec4bd363e23e6beb49918863b2c3a38b87c350b14e77322d"
+    },
+    {
+      "id": "s4-022710",
+      "prompt": "Humans have reached space, created a galactic empire, and has technology beyond imagination. Well, sorta. Humans ARE a galactic power, but not Earth humans. As it turned out, Earth civilization started the same way Australia's did - dumping unwanted criminals and letting them \"have at it\".",
+      "sha256": "a6401a683ed02b4b20021e64ce94e7d9e0e75ebcaea35ce99a8f50b87c2c9f36"
+    },
+    {
+      "id": "s4-026827",
+      "prompt": "After people die, they must answer a riddle, and its difficulty depends on their sins. You've committed genocide.",
+      "sha256": "86dfc89c09c92f73be1f8af674472e65bea97042a21835a63b3c2944c4d395ad"
+    },
+    {
+      "id": "s4-031362",
+      "prompt": "After watching too much anime, you've been training for the day you're summoned to a medieval fantasy world. Instead you're summoned to a sci-fi/horror FPS world where an AI instructs you to exterminate the alien horde who wiped out humanity. It gives you a 9mm with two clips & wishes you luck.\n\nFirst off Thanks for the silvers. Secondly, The clips instead of magazines was intentional. A couple of people actually caught it and used it in different ways.",
+      "sha256": "3fd9710dc6ac32f1aec806feaa7e5d753d0921c8fcc0dd46be63f16af69ec19c"
+    },
+    {
+      "id": "s4-023451",
+      "prompt": "You're a captain of a newly built Iowa class battleship. One day, on the sea, you were tasked with a mission, but a fog suddenly clouded your ship. Once the fog clears, your battleship is surrounded by ships from the middle ages",
+      "sha256": "a6021e3bd8259d4ce928e9c67c6ef432ea47e8bf43e303513be66724f37fac24"
+    },
+    {
+      "id": "s4-024639",
+      "prompt": "Four years ago, robots have risen up and have successfully destroyed all human life on Earth. The world is now populated with robots and other AI. However, they were not programmed to know about space. Describe the human reclamation of earth by returning astronauts through the eyes of a robot.\n\nSome additional info:\n\n- The astronauts do not know about the AI, and they only came back because they were required to every five years.\n- The AI is on the losing side of the fight.\n- Robots have reproductive capabilities which explain why they currently populate the earth",
+      "sha256": "1e337c2afc55275e78e8da62e2cc74a1ead34878275ee3987f26e2dc22b398af"
+    },
+    {
+      "id": "s4-017806",
+      "prompt": "Scientists have finally decrypted Whale songs, and are able to listen in on long distance conversations. After a few weeks of listening in, all research is quickly classified, and NASA starts silent, hurried plans to reach Sirius, even reaching out to other space agencies for help.",
+      "sha256": "d2ed9fb31ab582a79a3259c62f75d31bc66f0fdadae7f5d7c4aa12d1f613792f"
+    },
+    {
+      "id": "s4-050211",
+      "prompt": "You're an ordinary NPC living in a world that resets everytime the hero dies and fails to kill the demon king. You're the only one who remembers every loop and you're getting sick of it, so you take matters into your own hands.",
+      "sha256": "3a2acb72fa33a6df510415131170aa7506ae5e3d3473ed216a4441ac497902f1"
+    },
+    {
+      "id": "s4-003145",
+      "prompt": "You are an ethical Necromancer, you use your experise in the field to counter the actual villains, bring rest to tormented souls, and only animate consenting individuals to aid you, today again you must try to diffuse prejudice against yourself and your work with words and logic.",
+      "sha256": "4120ae5e66fc10cb1c31f619a627c9b99e69e3dcc999c66348a5ceeca5b95d94"
+    },
+    {
+      "id": "s4-003511",
+      "prompt": "No one likes the local drunk. He's vulgar, cynical, and a nuisance. Yesterday he was arrested, and sent to slay a dragon as a thinly veiled execution. Today he just came back completely unscathed with the dragons heads in tow.",
+      "sha256": "838ee8b84ed0da49a94d356d138eb28bec617d143f6b22a7606e16c880ad6ed8"
+    },
+    {
+      "id": "s4-052022",
+      "prompt": "The protagonist and the antagonist fight for the love of the narrator.",
+      "sha256": "803c569c019e494e15b63e152ac42d136c3f23217937e18b8e13c203f14a7923"
+    },
+    {
+      "id": "s4-031747",
+      "prompt": "Godzilla ravages cities across the globe. Mankind turns to the only kaiju capable of stopping the merciless onslaught. From the forests of Northern Minnesota, a sweaty lumberjack the size of a building rises. Godzilla VS Bunyan",
+      "sha256": "74d08af1fd38df6909aec7f11157131465445380b64692466115a97cbcd028ae"
+    },
+    {
+      "id": "s4-029010",
+      "prompt": "You are an immortal. Eventually the universe dies and collapses on itself, leaving no trace it ever existed... except you. You should not exist in the empty void, so you're unstable and blow up, creating a universe. You can never die so now you're a universe, or in other words... God.",
+      "sha256": "4572d6962d41db7baed104e668c71b32b8d6554ffd04e478811f3f0d8d320dcf"
+    },
+    {
+      "id": "s4-022797",
+      "prompt": "When you were a kid, you and your friends made a ‘secret society’, with passcodes, names, and even a silly logo you drew yourself. That was years ago, eventually you lost contact with those friends, but one day you receive a letter in the mail, and it has that symbol embossed on it.",
+      "sha256": "d48ea563883d79097eebf53931eb749a5bd183382db4916f889303dbc80bd1f1"
+    },
+    {
+      "id": "s4-003338",
+      "prompt": "The battle rages around you, so you drink the potion, and try to cast a spell, but fail, time seems to slow down, there is a strange, burning feeling in your chest, you look down, and see the potion labeled \"Potion of Focus\" still full, and a identical, but empty bottle, labeled simply \"Rage\"",
+      "sha256": "6c5027e7b1f305077fc31ffa826ec948e460de8b6a3dc0fd3f8376dac09d951f"
+    },
+    {
+      "id": "s4-010295",
+      "prompt": "The first human space mission to Mars returns to Earth after 6 years. It is quickly discovered that all 5 crew have not aged since leaving Earth's orbit. This leads to the discovery that aging, and perhaps death, is not an inevitable fate, but rather a phenomenon caused by the Earth itself",
+      "sha256": "0a4fedc5fbd081df40d421d93868577a237d0bbad558591fe328e002ccf22509"
+    },
+    {
+      "id": "s4-017119",
+      "prompt": "North Korea hasn't been test-launching their missiles into the sea, they've been at war with an evil underwater menace and secretly protecting the world for the past 60 years.",
+      "sha256": "cf584c5943e61e6086071d543219de991cb6b5e14cb8424e0f4180876f7c6544"
+    },
+    {
+      "id": "s4-014396",
+      "prompt": "You are dead. As you hover on the intermediate plane of existence between life and death, waiting for something to happen, a loud voice echoes from above, to inform you of your options. \"You may reincarnate as: a rock, a sheet of paper, or a pair of scissors. Choose wisely.\"",
+      "sha256": "4b5a42cb1a08bcbe8f7fcd6837b67e825bfa956f538391553f2c6c09592d9ad6"
+    },
+    {
+      "id": "s4-009240",
+      "prompt": "Within the darkest regions of hell, you are just an ordinary demonic car salesman. However, vehicles can only appear in hell when they have taken a human life. Needless to say, you have an abundance of tanks.",
+      "sha256": "65c15a221949576eecc1eb69c328383acf34f6d6303e1bda6933b4fa6365d2f9"
+    },
+    {
+      "id": "s4-015160",
+      "prompt": "After the Dark Lord conquered the realm everything turns out really damn good.\n\nSure, the black metal fortresses covered with skull and spikes look scary but they tend to keep Orc Raiders away.",
+      "sha256": "f2ab51e286d10363075c944698a5bed9b566ec58f8a9a7ff1305968ee4b7f710"
+    },
+    {
+      "id": "s4-008317",
+      "prompt": "You are the greatest archeologist in the world and you have been looking for the City of Gold for decades, after all these years you have found the City. When you open the ancient gates you see glitters running towards you, the \"gold\" of the city has always been thousands of Golden Retrievers.",
+      "sha256": "4a0d72e3c8d2394f0c6a4a1d7026fc4c99431756f45ac7650221ef1d73e5f904"
+    },
+    {
+      "id": "s4-039681",
+      "prompt": "During the end of times, legendary heroes from all throughout time are resurrected to stop the end of the world. There are figures of myth and history but you can’t help but wonder why the hell YOU were brought back",
+      "sha256": "ae7f41dc38a02e79ba2a32cc67692e254352c37965807fc49ec478a6408383c8"
+    },
+    {
+      "id": "s4-052620",
+      "prompt": "Contrary to popular belief, Heaven and Hell are not enemies. They never have been. For millenia, angels and demons have been preparing for war. A war that begins on Judgement Day. Their enemy? The most feared beings in existence... Humans",
+      "sha256": "76368fd56f30cc32fc3d06de472c3058846dd1ef0d39cc49dddf55580f39e86a"
+    },
+    {
+      "id": "s4-032547",
+      "prompt": "You've begun to befriend the local crows by feeding them. They've begun to bring you little gifts. Today one has brought you a crown and is looking at you expectantly.",
+      "sha256": "ffb6c83f9821195543413a5e2371e1d4b1127aa4ada17addb17dd5edebf1bed4"
+    },
+    {
+      "id": "s4-022238",
+      "prompt": "Another bruised man walks into your humble clinic. \"Let me guess. Hunter for hire?\" \"Yes.\" \"Insect hunting?\" \"Yes.\" \"Eastern caves?\" \"Yes.\" \"They forgot to tell you the Eastern cave bugs are massive?\" \"...Yes.\"",
+      "sha256": "843e8b429345a16eb57a60620177dc41dc4a06f32b3cb55f2c8811a7706a1e1e"
+    },
+    {
+      "id": "s4-035400",
+      "prompt": "your car changes slightly to accommodate your day, the day it snows, it magically has snow tires, the day it floods, it becomes a four by four. Today you walked out the door, and it's a tank.",
+      "sha256": "3393e72fad3b92b0499aba203bce9e89a34781a8596829094f67f1c7d5c0375f"
+    },
+    {
+      "id": "s4-025920",
+      "prompt": ": You have special backpack that supplies you with everything you may need for the day. One morning, while preparing for your day, you take a peek in the backpack and think, \"Huh, well this should be an interesting day.\"",
+      "sha256": "1484a74276fc85ff6431337b8d851e510571150026d5dad074fe82305f09d184"
+    },
+    {
+      "id": "s4-041450",
+      "prompt": "As a soldier fighting in the trenches of what will later be called WWI, your company suffered a devastating gas attack leaving you the lone survivor. The trauma of watching your brothers die in front of you has awakened latent magical ability. You are a necromancer.",
+      "sha256": "e516a748fefc76e1afce4ab950a4632a917aeda5260d66df6d48205eb32d28ee"
+    },
+    {
+      "id": "s4-002112",
+      "prompt": "You’ve been able to see ghosts all your life, they’re not as scary as people think. They just float around minding their business, and even strike up conversations. While in a rush, you try to run through one that’s floating. You get the shock of your life when you realise they’re not a ghost",
+      "sha256": "cca2446570f9c2ac296fee0f439711115545661618bce311bde115f31171debf"
+    },
+    {
+      "id": "s4-049666",
+      "prompt": "You can read the mind of anybody you make eye contact with. One morning you look in the mirror and hear a thought that isn't your own.",
+      "sha256": "ead5c012cd5baffed10d054a54ce61c3e7b1d541eb4c4ffb34f6ecc3ce00dddf"
+    },
+    {
+      "id": "s4-022767",
+      "prompt": "It turns out demons don't appear when you speak Latin because you summoned them. They only show up because they are compelled to correct your poor grammar and pronunciation.",
+      "sha256": "4db62189ae671e7c1079aa4d402438141831045d168bbe2fec6652e06560045e"
+    },
+    {
+      "id": "s4-002509",
+      "prompt": "You're a cynical expert therapist whose main tactic is telling your clients hard truths about themselves. However, one day a client starts telling you oddly specific truths about yourself, and you have no idea what they know or how they know it.",
+      "sha256": "a6015a708d4f75ccc996655e919f84a061e829864191e8d619964d9af01c69d5"
+    },
+    {
+      "id": "s4-037875",
+      "prompt": "With all of history's worst dictators and warlords being sent to hell, Satan was overthrown. You, the most brilliant military tactician of the modern era are caught by Satan on your way to heaven after dying and contracted to help him retake the throne.",
+      "sha256": "f972df32eeeee9520e7f6cb1a71f7dfb9f28455e029f5a92f683775643d34866"
+    },
+    {
+      "id": "s4-035789",
+      "prompt": "Your young daughter is a magic prodigy with summoning powers. Despite you being normal, when she's in danger she keeps summoning you first.",
+      "sha256": "a96118f6394815b7be545f9682fb290c8bc4bfff3ca96a6196dbdfd11de47eef"
+    },
+    {
+      "id": "s4-030272",
+      "prompt": "Three years after the apocalypse, you finally find a functioning computer. To your surprise, you successfully connect it to the Internet. A single website is still working and hundreds of users are posting on it daily.",
+      "sha256": "defacaa8f60d62a6616623200fd99befb5013c844af1fa2e210e59e461e55b73"
+    },
+    {
+      "id": "s4-041242",
+      "prompt": "Turns out God is actually pretty low down on the celestial hierarchy. God's boss just called him in over the disastrous hack job he did called the human lower spine.",
+      "sha256": "2b9ab4305335130f95877e1444e7de328401304e757eba9243d2abbe1be98e4a"
+    },
+    {
+      "id": "s4-031816",
+      "prompt": "You and your brothers, the elder gods, have seeded life across the galaxy, each one taking a species as their champion, uplifting them, but not granting the knowledge of FTL travel. You, however, have granted you champions, the humans, this knowledge.",
+      "sha256": "17957effde2b180a4405992fcb177c05f160114af506f142a7b2952b3671ccb3"
+    },
+    {
+      "id": "s4-002726",
+      "prompt": "You woke up in a hospital recovery room handcuffed to the bed. The nervous nurse didn't make eye contact when she came in to check on you. She was accompanied by two very large solders in full combat gear. The last thing you remember was teaching your 3rd grade class about photosynthesis.",
+      "sha256": "7e25ce8a2f01afdc95e872c7b7be9b8f413853ed96c30fe228210354025eaa08"
+    },
+    {
+      "id": "s4-043953",
+      "prompt": "A freshly elected president realizes he doesn't want the job and tries to get impeached. But, everything he does turns out to be the right thing and he becomes the most popular POTUS ever. Link to original post (which has some good ideas)\n\nRead [this](https://s-media-cache-ak0.pinimg.com/236x/89/b0/6c/89b06c37bfd18871097abb61e2a8d83c.jpg) first please",
+      "sha256": "27f8d0d9f6bf004978b0e50b8b41b94fd84ef75ae27d176a0a07b5a147e88db7"
+    },
+    {
+      "id": "s4-008067",
+      "prompt": "You have been summoned from our world to the world of your new \"master\" as a familiar, and as an average human you have leagues more strength than the species that summoned you. However, your master quickly learns that although he summoned you, he in no way controls you.",
+      "sha256": "fd3dd0d1971226ac5ef144c4d2ea0af177e223f3a7cc2a9a9506eac42b5436f0"
+    },
+    {
+      "id": "s4-009364",
+      "prompt": "It's been one day since your parents' accidental deaths. Now the world's leaders are offering their condolences and the White House calls to begin arrangements for their state funeral. You have no idea why they're famous.",
+      "sha256": "df77b8f1b6adfc641382e49cd173d25efaae6b89ccda9143c167c2c459387448"
+    },
+    {
+      "id": "s4-046195",
+      "prompt": "When you die, all the memories of the past iterations of your life come back to you. Then you pick one single detail to alter before reliving your life slightly differently.",
+      "sha256": "85504a76f3b0a9f54a355e8f77e10f2c373f169638a86896fc4fd24cf035f47c"
+    },
+    {
+      "id": "s4-040379",
+      "prompt": "A time traveler races through all the annuals of history to find five individual characters from different era's -a samurai, a viking, a female pharaoh, a 17th century magician and a 40s American detective -to save the world. Each is essential to the mission. None of them know what's going on.",
+      "sha256": "cd8f51212db6c844b76e05b6e358679afcf901116c7b2accc1ee7bbe1ec126b8"
+    },
+    {
+      "id": "s4-039061",
+      "prompt": "You’re an archeologist on a promising new site. As you dig you find remnants of a world predating all known humans. The things you find are that of modern civilization. You realize our world has existed before and ended abruptly around the point we are now. A note says: stop digging.",
+      "sha256": "7d78139deb89c484fc606ac972812cefbdf72aadbe7cba03b649c345eff0ba3a"
+    },
+    {
+      "id": "s4-024270",
+      "prompt": "A young superhero needs a part-time job for their secret identity. Their first serious offer comes from their arch-nemesis.",
+      "sha256": "fb3108ebc9cf416cc4518a08fd163aa5cd90fd5bcc8e9219748bd53d82280809"
+    },
+    {
+      "id": "s4-028282",
+      "prompt": "Two people fall in love with one another. One of them doesn’t know they can see dead people, the other doesn’t know they’re dead.",
+      "sha256": "cfc663557a19b271d357b6929646e8f277c6e904d556dfc5a23233853560d344"
+    },
+    {
+      "id": "s4-032023",
+      "prompt": "You’ve been cursed by your sister so that nobody takes you seriously. It was frustrating, but you found a way to get her back. By personally and publicly advertising her job and accomplishments, they seem to be erased from the consciousness of people’s memories.",
+      "sha256": "3210ef51bdf5362bddffd0de1d82fd8838e66e12ba983f701b8ea3cc4a5ca97f"
+    },
+    {
+      "id": "s4-016693",
+      "prompt": "In this world, if humans get bitten 100 times by a given animal, they gain some of the animal's superhuman traits. Mosquito, cat, and spider powers are common, but the animal you got your traits from is definitely unusual.\n\nThis is a world were many people are technically The Tick or Spiderman.  Up to you if powers stack, or if the most recent animal bites supersede previous powers.  Feel free to add in physical mutations too, if ya want to get freaky.",
+      "sha256": "a0fbb385b6f9d06d173c2f89d605d87acbaec22da3225bf30c881477dd1502bd"
+    },
+    {
+      "id": "s4-044205",
+      "prompt": "The entirety of humanity becomes caught in a shared \"Groundhog Day\" style time loop. Millions of cycles later the effect wears off but what has become of humanity in the interim?",
+      "sha256": "c83caacdec7fe85a5de4d2cb1a2d006aa7b436de0a173f5e1e6e4619231d8baa"
+    },
+    {
+      "id": "s4-036847",
+      "prompt": "Vampires cannot enter a house uninvited. Turns out, they invented Welcome mats to bypass this rule decades ago.",
+      "sha256": "f1a09ef58fddaacfc4aa73ab31b5e381d84ee9bb91675064332f96aa19842503"
+    },
+    {
+      "id": "s4-011367",
+      "prompt": "You've been wanting to join a band for a while now and you've been given the opportunity to do so. You came from a family of bards and anything you sing or play turns into a magic spell.",
+      "sha256": "607626d210ff3cb402d80bfafcec4d80fddeb613141b10bfb409b0015cb5334f"
+    },
+    {
+      "id": "s4-013459",
+      "prompt": "You’re using an app called Bump in the Night. It’s where supernaturals can meet humans or supernaturals can meet other supernaturals. You’re surprised to learn on your first “date” that most supernaturals don’t use it for romantic encounters but to fulfill other needs.",
+      "sha256": "82c06342f1cb82e6c9e0602a3af5de425a3a84c42e67ac727a550bd19eb03cd6"
+    },
+    {
+      "id": "s4-026489",
+      "prompt": "Teleportation is invented, and becomes the main mode of transportation. You're skeptical, and prefer other methods. But you're beginning to notice that the people coming out of the teleporter aren't exactly the same as those who go in. And they REALLY want you to try teleportation.",
+      "sha256": "bde034ec6b4de3d3e061b1082bcbdafdf145ddf79743054cfc50b572e0ebabf9"
+    },
+    {
+      "id": "s4-051645",
+      "prompt": "A wizard's library has two kinds of spellbooks: One labeled something like \"Spells that Work and are Safe to Cast\" and dozens or hundreds of others labeled something along the lines of \"Test Data for Spell (X.1.3.89) through Spell (Z.7.56.43)\"",
+      "sha256": "120b2e643be18c11ef8e4d2a528612c591aafc14726dea5d1a5166398ea996d9"
+    },
+    {
+      "id": "s4-032469",
+      "prompt": "Just because we are mad scientists doesn't make us all evil. Some of us just want to pursue our dreams, make spider beer, turn the sky pink, you know, science and stuff.",
+      "sha256": "5acf375be670f9593d26d88cbe7e8d227cda4f0832fd98af48131f48e2c2da0a"
+    },
+    {
+      "id": "s4-026393",
+      "prompt": "Genies exist. However, they are all evil wish genies who try and interpret wishes disastrously. You're a lawyer at a Wise Wishing Firm, who helps their clients word their wishes as safely as possible.",
+      "sha256": "42e1543f49ac1b78092913eeb7a8815438f8d2bd8caeadd3d86cb8cd8064c947"
+    },
+    {
+      "id": "s4-028475",
+      "prompt": "Its been 18 years, in one corner are your two remaining water bottles. In the other is one can of beans. You hear noises from outside the bunker. You wonder if Y2K actually happened.",
+      "sha256": "ef6c10e3e5b0816593a3e3209dbba192a4a0f1f08533b2205d3a9dcc51255818"
+    },
+    {
+      "id": "s4-021321",
+      "prompt": "We are the last of our kind, and we keep the old ways. When one dies we bury them by the memory tree. Soon the tree will bear fruit and we will consume the sweet taste of the memories of our loved ones. The outsiders do not understand our ways.",
+      "sha256": "df708d9b15d02bb984eb3887c34a68e1ae9a151a1227018eb53d18d1c273dac2"
+    },
+    {
+      "id": "s4-032758",
+      "prompt": "You're the mother to your spiky haired son in an anime. You expect tragedy to strike you, but it comes a surprise when you're the only one left alive, your son not spared. You cut your braided hair and ready for an adventure that shouldn't be yours.",
+      "sha256": "dfbfab4e9619edfe81d08858dd9d7e4f91c1cdddfb602feae1d3c3b45a672f44"
+    },
+    {
+      "id": "s4-026834",
+      "prompt": "Your dad is wanted in twenty centuries\n\nI misread the title of https://www.reddit.com/r/WritingPrompts/comments/6f6g01/wp_your_dad_is_wanted_in_twenty_countries_your/ and thought that this might be an interesting starting point.\n\nIf that's too unspecific, here's more:  \"He was murdered years ago, but more time-travellers arrive all the time.\"",
+      "sha256": "c9583e670a868e9c736b067fa27f41d3c4498482313e9dbd0280f1c8b6852aa0"
+    },
+    {
+      "id": "s4-042294",
+      "prompt": "After conquering the barbarian tribes, the King organized several political marriages to keep the peace. You're introducing your noble family to your tall, unkempt, and fur-clad new husband/wife.",
+      "sha256": "bdea0eb37ea486b39ef428022b1cc86a34657622c145a095e512064b01fc6385"
+    },
+    {
+      "id": "s4-052437",
+      "prompt": "They're onto their fifth method of torture. You're starting to get annoyed.",
+      "sha256": "fe4e70fc406db12ac27b1fcd9d428eb78f979d5c105691542461c81a1cae7f10"
+    }
+  ]
+}

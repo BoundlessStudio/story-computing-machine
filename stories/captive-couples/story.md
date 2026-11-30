@@ -1,405 +1,203 @@
----
-title: "Held Together"
-slug: "captive-couples"
-created: 2026-08-13
-created-at: 2026-08-13T08:45:05-04:00
-canon: false
----
+The Rooks had made us sandwiches. Mine had mustard, Cal’s had mayonnaise, and both had been cut into triangles.
 
-# Held Together
+“Did you ask them about mustard?” Mrs. Rook said.
 
-At 2:13 in the morning, the transfer station's ventilation stopped, and Renata heard Jonas's patrol app reroute them.
+“I looked up the interview they did after the aquarium rescue.”
 
-"West stairs," its flat voice said. "Nearside remains with Fixedpoint."
+“That was six years ago, Len. People change.”
 
-Beyond the service doors, reserve batteries held enough charge to keep three neighborhood clinics and an assisted-living tower cool through the hottest night of the year. On Renata's phone, the station diagram showed a breaker fault in red and an access alarm in amber. The west stairs curled around two locked landings. The cable trench ahead was open, straight, and four metres across.
+“I still like mustard,” I said.
 
-"The trench is faster," she said.
+“Thank you,” said Mr. Rook.
 
-Jonas stood behind her on the concrete steps, broad shoulders blocking the emergency light. "The app says west."
+“I don’t know that I’d take that as a victory,” said his wife. “She’s tied to a chair.”
 
-"You wrote the app."
+So was Cal, four feet away. At home we’d managed to get a whole floor between us. He’d been sleeping in the basement since the grain elevator fell on him.
 
-"I changed one permission."
+Mrs. Rook unwrapped my sandwich for me. The window behind her stuck out past the edge of the bridge deck. Looking up along the edge, I could see the roofs of two cars. Beyond them, where I expected to see the riverbank, there was open sky.
 
-"Mine."
+“What did you do to the bridge?” I asked.
 
-Somewhere below, metal struck metal. The temperature display beside the door read forty-one degrees. A second access sensor turned amber.
+“Stole it,” she said. “Do you want the pickle?”
 
-"We can have this fight upstairs," Jonas said. "Two sensors, nobody on camera, and the trench puts you in the open with nothing behind you. West stairs. Now."
+The Rooks had lifted the middle span straight off its piers. We were in the maintenance cabin underneath it. Three lift motors, which Len had apparently built in his garage, were keeping the span two hundred feet above the river while Mrs. Rook negotiated with the mayor.
 
-Renata looked through the open gate at the landing beyond the trench. Four metres, clear line, no one visible. She went Nearside.
+She put him on speaker.
 
-Space caught her behind the eyes. The landing replaced the step beneath her boots, and the world tipped left before righting itself. She kept one hand on the rail until the depth returned. First transit.
+“I want to talk to the people on the bridge,” the mayor said.
 
-"Renata."
+Len looked at us. “Which ones?”
 
-Ahead, through another open grille, the main-floor catwalk ran beside the reserve bus. Less than five metres. The shortest route had always been a chain of small, certain things.
+There was a silence.
 
-She made the second transit before Jonas reached the trench.
+“There are thirty-one people on the bus,” the mayor said. “My office has been on the phone with the driver.”
 
-This landing arrived doubled. Two yellow rails slid together, then apart. She blinked until they agreed on one position, but by then a woman in insulated work clothes had stepped within arm's reach of the lighting conduit.
+“Yes, and we have both of your superheroes,” Len said. “I feel like you might want to leave a little room in your schedule for that.”
 
-The lights died from her outward.
+Mrs. Rook muted the call. “You’re doing the thing where you get funny because you’re nervous.”
 
-The dark was three metres across, and it moved with the woman as active circuits emptied into the two silver cells mounted on a low sled behind her. Brownout. Livia Kade turned her bare hand over, measuring the last blue thread of current across her palm.
+“Am I allowed one more?”
 
-"She's early," Livia said.
+“Is it good?”
 
-"Still on sequence," Xavier Kade answered from above.
+Len considered. “No.”
 
-Two amber tags flashed on the catwalk. The west shutter behind Renata started down. A weighted baffle swung across the catwalk, its offset steel slats showing only other steel. Xavier Kade, Downforce in the case files and Brownout's husband of nine years, stepped out on the overhead gantry with a battery harness tight against his ribs.
+She put a hand on the back of his neck. He leaned into it for a second. Then she unmuted the call and gave the mayor another five minutes.
 
-Renata turned toward the last place she had seen Jonas. No clear line remained.
+I looked over at Cal. He was trying to work his right foot out of its restraint. His left leg still didn’t bend all the way.
 
-A pale plane grew under the falling shutter, rigid and translucent, and caught it a metre above the floor. A second formed at the far edge of his six-metre sight, reaching toward the baffle. Jonas had committed both at once. For perhaps a second, Renata saw him between them: jaw set, hands spread, trying to make two paths exist where she had left him none.
+“Does that hurt?” I asked.
 
-Livia crossed close to the wall conduit. His comm light went black.
+“No,” he said automatically.
 
-Xavier touched two fingers to his harness. The tagged shutter multiplied its downward load. Jonas's first plane sank into cracked concrete as the floor failed beneath it, and the shutter came the rest of the way down hard enough to star the slab. The second vanished when he pulled one numbed hand toward the manual latch. Too late. Another shutter sealed him into the relay bay.
+I watched him stop pulling.
 
-The baffle struck Renata across the shoulder and drove her into a floor cage. A U-shaped anchor yoke closed over her ankles. Xavier planted a tag on it, and the steel became too heavy even to rock.
+“Yes,” he said.
 
-"That's three," Livia said.
+At the grain elevator, I’d taken the weight out of three stories of concrete so Cal could fly it clear of the men trapped underneath. I can make anything weightless as long as I keep both hands on it and hold my breath. Cal can fly, and he can put his shoulder into anything a man his size could move if it weighed nothing. There are better powers for fighting crime, but there may be no better powers for getting a sofa up a spiral staircase.
 
-"West shutter. Relay shutter. Anchor," Xavier said, touching the harness once for each.
+That day, the concrete had caught his leg against a loading platform. He’d told me he was clear. I’d let go.
 
-The last slat locked into place. Every opening in Renata's cage faced a backing plate. She could see strips of floor, pieces of equipment, one of Jonas's boots six metres away. Nowhere she could go.
+In the hospital he’d said he thought I was about to pass out. I’d told him I knew how much air I had. He’d said, “You sounded scared.”
 
-Above the bus, the red reserve clock, counting down what the batteries had left at this draw, changed from 45:00 to 44:59.
+I hadn’t known what to say to that. I’d been terrified.
 
-Livia pulled the first cell's leads toward the live cabinet. "Starting draw."
+The bridge gave a little sideways jerk. Len caught his wife’s coffee before it walked off the edge of the console.
 
-***
+“Wind?” she asked.
 
-The Kades did not celebrate.
+He was already looking at the gauges. “I lost the east motor.”
 
-Livia positioned herself beside the active reserve circuit and let current vanish into the cell within her living field. Xavier checked the cage, the relay shutter, then the west shutter and the loading ramp behind it. He marked each task on a grease board clipped to the sled.
+“How long on the other two?”
 
-"Return before auxiliary," he said.
+“Enough to get down to the piers.” He looked out the window. “Ah.”
 
-"No, after. Auxiliary, then return." Livia watched a meter tremble and didn't look up. "Close return first and the clinic feed sees the sag, and somebody at the utility wakes up and looks at a screen."
+From two hundred feet up, the piers looked close enough to spit on. We were drifting downriver. The gap between them and us widened visibly while we watched.
 
-Xavier studied the switch labels for a long moment, erased one arrow with his thumb, and drew it again beneath AUX. Livia glanced at the board and went back to her meter.
+Mrs. Rook took the mayor off speaker. “Get the boats out from under the bridge,” she said. “Yes, now.” She hung up.
 
-Renata hated them more for how ordinary it looked.
+Len opened a locker. Inside were two flight harnesses.
 
-She pulled against the anchor yoke. Its added load drove the cuff edges through her suit and into bone. Xavier glanced over.
+“What about the bus?” I said.
 
-"Don't," he said. "It won't get lighter because you're angry."
+Neither of them answered. Beside the door, Mrs. Rook was looking at an orange lever marked EMERGENCY DESCENT. It had a neat little padlock, the kind you put on a diary.
 
-"The cooling wards lost twelve minutes last month," Renata said. "People in that tower can't sweat properly."
+“Can you land it in the river?” she asked.
 
-Livia's meter climbed. "They've got room batteries."
+“At the current weight, those motors will cut out before we get there.”
 
-"Forty minutes' worth."
+“What does emergency descent get us?”
 
-"So your utility has forty minutes to clear a breaker fault. It's a breaker."
+“A few more seconds.”
 
-"If your staged fault didn't cook the switchgear."
+“What if we give them the harness batteries?”
 
-Livia looked at the scorched cabinet, then at the charging cell. "Xavier. Housing."
+Len looked at the harnesses, then at her. “Might keep the motors running all the way to the water. That’s our way home, Jo.”
 
-Xavier crouched and put his light on the thermal strip along the cell housing. "Fifty-three."
+“I know.”
 
-She turned back to her meter.
+“I need a second to be upset about that.”
 
-From the relay bay, Jonas said, "How many transits do you have left?"
+She nodded. He sat down on the edge of the workbench. She took his coffee out of his hand, drank from it, and gave it back. The floor tilted a little farther. Above us, somebody leaned on a car horn.
 
-Renata found his face through two misaligned slots. "Work your latch."
+“Okay,” Len said. “Get me the batteries.”
 
-"I am working the latch. I need the count. If it's two, I hold the baffle, you go the second that anchor gets light, and you go again to my release. If it's one, it's the baffle or the release, not both, and I have to know which before I spend my hands on the wrong one. If it's none, I stop counting you in and think of something else. Which is it?"
+“You can put it back on the piers,” I said.
 
-"Ask the app. It knows what I'm allowed."
+They both turned.
 
-He wrapped both hands around the manual lever. They did not close properly. Concurrent planes always numbed his fingers, beginning at the tips and moving inward. Renata had watched him fumble keys after patrol and teased him for refusing mittens in winter. Tonight the lever slipped from his palms.
+“If I take the weight, Cal can move it. Could you lower us while I’m holding on?”
 
-"No more transits," he said. "Not until I can get you a line and support the landing."
+Len looked at the gauges again. “With the extra batteries, yes. I can lower it as slow as you like.”
 
-Renata leaned back from the slots.
+“How far do I have to move it?” Cal said.
 
-The first minute ended. Amber light faded from the anchor tag, and some of its crushing weight released. Xavier's harness fans spun up to cool the spent cycle. He tested the yoke with his boot before Renata could lift it, then renewed the downward load as soon as the tag answered.
+“Thirty feet,” Len said. He looked out. “Thirty-five.”
 
-Jonas had been counting too. "Sixty seconds," he said. "And he was on it before you could lift. So a second of window. Two if his fans run slow, and they won't every time. Renata?"
+I waited for Cal to tell me he could do it. For years he’d said it before I even finished asking. Sometimes I’d started the count on the strength of him taking a breath.
 
-She gave him nothing.
+“Can I see?” Cal asked.
 
-At 31:18 on the reserve clock, Livia moved the intake leads from the first cell to the second. The first was the size of a carry-on case, finite and nearly full, its charge bars wavering orange. Xavier peeled the cooling west-shutter tag from its mount and braced it against the cell housing to reseat a clamp.
+Jo unlocked his restraints. He got up slowly, holding on to her arm until his leg would take him, and went to the window.
 
-"Hold it there, hold it on the housing," Livia said. "I'll pull the spike."
+“I can do the distance,” he said. “I don’t know if I can get both ends lined up in time. The wind might turn it.”
 
-"No."
+“Then put it in the river,” I said.
 
-She looked up.
+He looked back at me.
 
-Xavier opened his hand. The center of his glove had blistered glossy over a burn. "Housing's over limit. Ceramic handle or it waits."
+“Try for the piers. If we miss, we’ll get it down as low as we can. People can get out of a bus in water if it’s still a bus when it gets there.”
 
-Livia's eyes went to the thermal strip, then to the glove. She fetched the handled clamp without a word and set it within his reach. He seated it. She pulled the spike down into her field, and the cell steadied.
+He nodded. “Tell me when you need to breathe.”
 
-Xavier returned the tag to the west-shutter mount without engaging it.
+I almost said *you’ll have thirty seconds*. Thirty was what I could do on a good day with my feet planted and nobody screaming. I was already breathing hard, and the horn upstairs had stopped, which somehow made it worse.
 
-"Strip hits seventy-eight, we leave it," he said.
+“I’ll tell you,” I said.
 
-"You said that in the van. Twice."
+Jo untied me, pulled the batteries from the harnesses, and handed them to Len. While he hooked them up, she unlocked the descent lever. Outside the cabin was a catwalk with a handrail and a view straight down to the river. She followed me out with a length of webbing, clipped one end to the catwalk, and buckled the other around my waist.
 
-The reserve clock continued to fall. Behind the far maintenance door, somebody struck twice, paused, then struck twice again. Utility workers. Alive, at least. The station display showed clinic demand rising with the outside temperature.
+I asked how long they’d been married.
 
-Renata waited for the anchor to cool, jammed her fingers beneath it, and heaved. One edge rose a centimetre. She twisted her right ankle. By the time she shut her left eye and the doubled cuff became one, pain ran up her shin, and the yoke slammed down when Xavier renewed the tag.
+“Seventeen years in April,” she said. “We were going to buy a place with the money. A bathtub you could get your knees under.”
 
-"Your eye," Jonas said. "You keep shutting it."
+“Was it a nice place?”
 
-"My ankle's fine."
+“I’d already measured for curtains.” She pulled the strap snug. “Len hated the curtains.”
 
-"I didn't ask about your ankle. You shut it to look at the cuff. You did it at the slots before." He stopped, then started again, lower. "Is that the concussion? How many transits do you have?"
+From inside the cabin Len yelled, “I hated the little birds. The color was fine.”
 
-"Enough."
+She laughed. It frightened me a bit, how much I wanted to be in my kitchen with Cal, having a fight about curtains.
 
-"Enough for what?"
+Then he flew past the catwalk, close enough to touch. He had taken his shoes off. He always did that when he had to push with his feet. There were two holes in the heel of his good sock.
 
-Renata fitted her fingers back under the yoke's edge and counted the tag down.
+I took a breath and wrapped my hands around the rail.
 
-Livia crouched by the second cell. Its charge indicator jumped, fell, then blinked amber.
+The whole bridge rose an inch. I heard the clack of the descent lever behind me. The motors changed pitch and pulled us down. Cal braced his heels against a crossbeam and pushed. The pier came toward us, gray and square and much too slow.
 
-"You seated it wrong." She was on her feet. "Xavier. It's crooked, it's arcing, look at it."
+For a while all I heard was the motors. Then the bus driver came out onto the deck above me.
 
-Xavier did not turn from the sled. "I seated it. I checked it." He set down the grease pencil. "I seated it and I checked it, Livia."
+“Everybody sit on the floor,” she called into the bus. “Leave your bags where they are. Dennis, I can see you.”
 
-"So why's it moving?"
+The west end went right over its pier. The east end swung out. I craned my neck for Cal and couldn’t see him.
 
-"Then something changed."
+“Got to go around,” he called from underneath.
 
-Livia put her hand beside the intake without touching it. Current made a fine blue web across her knuckles, and the station lights nearest her dimmed. She checked the reserve meter, then the cell, then the meter again.
+My chest spasmed. At the grain elevator I’d gotten angry at my own lungs, as though I could shame them into giving me another ten seconds. I’d done rescue demonstrations in school gyms where kids held their breath along with me. They always cheated. They wanted to see how it ended.
 
-"It's the bus. The bus is sagging, it's not your clamp." For a moment she didn't look at him. "I read it as the clamp. I yelled at you about the clamp."
+I got one hand off long enough to slap the rail, then grabbed it again. The span dipped and steadied.
 
-Xavier came back. "Like the dryer."
+“Down,” Cal called. “Len, down now.”
 
-"Not now." She rubbed her knuckles hard against her thigh.
+Through the grating I saw one of the seats on the pier come up under the steel. There were old yellow paint marks on both pieces. The marks slid toward each other, then past each other. Cal had pushed too far. He came into view with one hand hooked through the railing and the other down by his leg.
 
-"Can you hold half?"
+“I can bring it back,” he said. He looked at my face. “I need five seconds. Have you got them?”
 
-"Forty-six."
+I shook my head.
 
-He went for the clamp. She caught his burned wrist before he got there. "Open."
+“Let go,” he said.
 
-He opened his hand. Two fingers curled; the others shook.
+I let go.
 
-"You don't renew the west shutter until that cools," she said.
+The bridge dropped. My knees went out, and the strap caught me. From below came a bang I felt in my teeth. Then a smaller one, at the far end. I waited for the sound of steel going into water.
 
-"Then it stays light. Anybody coming down the ramp can lift it."
+Up on the deck a man said, very clearly, “Dennis, pick up your bag.”
 
-"I know what it leaves."
+The span had landed crooked, with a foot of steel resting on each pier. City crews would have to jack it up and slide it into place. The bus driver opened the doors. Somebody started clapping and somebody else asked how they expected him to get to the airport now.
 
-"All right."
+Cal climbed onto the catwalk and sat beside me with his legs through the railing. He was shaking. I put my hand out between us and he took it.
 
-She released him. He switched hands, and they returned to the cell without filling the silence.
+“Can I come upstairs tonight?” he asked.
 
-Renata pressed her forehead to the cage steel. She had expected vanity, cruelty, one of them performing dominance for the other. What she got was Livia holding a burned wrist until the fingers opened. They could do that and still watch the clinic demand climb.
+I wanted to say yes so badly that for a second I didn’t say anything.
 
-At 12:06 remaining, Jonas said, "I can make one reliable plane. Two, and I won't have hands for the release."
+“Come up for dinner,” I said. “I want to try saying some of this when we’re sitting down.”
 
-Renata looked through the lowest slot. Xavier's anchor tag would gray at the end of its minute. Each time it did, his harness fan ran while he checked the sled wheels. To move the charged cells up the ramp, he would need the sled loaded downward for traction against the vibrating floor. Three tags, no fourth. He had rehearsed the transfer twice with his eyes.
+“Okay,” he said. “I can do dinner.”
 
-"One," she said.
+Inside the cabin, Len had pulled a little velvet pouch out of the locker. Jo uncapped a marker and wrote their names on it.
 
-Jonas went still.
+“Wedding rings,” she told us. “Last time they put them in separate property bags and he got back a class ring from a high school in Ohio.”
 
-"Two tonight. One left." She swallowed. The cage seemed to lean toward her. "After the concussion, the second makes edges split. The third takes depth. Last time, seventeen minutes. I couldn't tell the floor from a step."
+“It fit,” Len said. He held the pouch open for her. His fingers were trembling too. She tipped her ring in, then helped him work his over the knuckle.
 
-"Last time?"
-
-"Three weeks ago."
-
-His breath left him through his nose. She waited for the contingency tree: dates, reporting failures, the predictable list of all the ways she had made them unsafe.
-
-"What can you see now?" he asked.
-
-"The near slat. Your boot when you move it. Not their faces unless they cross the middle gap."
-
-"All right."
-
-The words sounded unfinished in his mouth.
-
-Renata gripped the yoke. "Tell me what you've seen."
-
-"Baffle pivots toward me when the anchor tag cools. Hinge opening is five point six metres from my left slot. His transfer takes four seconds. The sled crosses your middle gap after the tag seats."
-
-"Can your plane hold the baffle?"
-
-"About thirty seconds. Less if he loads it."
-
-He waited.
-
-Renata measured the strip of concrete beyond the middle gap. Four metres, perhaps four and a half. It doubled if she stared too hard, but both versions were inside her limit.
-
-"On the next transfer," she said. "Wedge the baffle. I lift the yoke when the load drops. I go to the clear patch by the sled."
-
-"You'll land blind."
-
-"Nearly. You'll route me to your release."
-
-His boot shifted into view, then stopped. "Yes."
-
-***
-
-At 8:41 remaining, the anchor tag went gray.
-
-Renata lifted. The yoke came off the floor, ordinary steel again, heavy but possible. Jonas's pale plane grew through the left slot, a single rigid sheet expanding into the baffle hinge. Metal screamed. The offset slats opened three centimetres, then ten.
-
-Xavier looked over. His burned hand hovered near the tag.
-
-"Sled first," Livia said. "We're below exit traction."
-
-He tore the amber marker from Renata's yoke and slapped it onto the sled frame. The cells sank against their suspension. Their weight bit the wheels into the floor.
-
-The middle gap cleared.
-
-Renata chose the patch of floor she could see and went.
-
-The cage vanished. Concrete struck both boots at once. Then the room lost its distances.
-
-Rails floated near and far. Livia became two dark figures beside a blue flare. Renata dropped to one knee before the false floor could move under her. Her stomach surged. Third transit. There would be no fourth for hours.
-
-"Forward two paces," Jonas called. His command voice caught on the first word, then changed. "Your pace. Handrail at your right knee."
-
-Renata found the rail by sweeping her hand. Behind her, Xavier threw the unweighted west shutter up onto its catch and hauled at the loaded sled. Livia left the bus to intercept, and the charge stream broke as soon as the active circuit passed beyond her three-metre field.
-
-"One pace," Jonas said. "Relay release is shoulder height. Orange handle. Twenty centimetres left."
-
-There were three orange blurs. Renata closed one eye. Two remained.
-
-"Which one?"
-
-He didn't answer at once. "Farther left. Your hand is below it. Up."
-
-Her fingers struck the handle. She pulled.
-
-The relay shutter lifted. Jonas ducked under it as Xavier renewed the tag, and the metal crashed onto the plane Jonas formed beneath it. One plane. His right hand hung half closed.
-
-"Main isolation?" Renata asked.
-
-"Six paces behind you. Yellow wheel."
-
-Livia moved back toward the bus, choosing the cells over Renata. Current flared again. Xavier abandoned the sled and came toward Jonas, one tag control in his good hand.
-
-They countered on different instincts and blocked each other's route.
-
-"Xavier," Livia said. "Housing's at seventy-two."
-
-"Sled or him?"
-
-"Sled. Give me the route."
-
-He stepped back at once and dragged the sled sideways, clearing her path to the live cabinet. "Two metres. Clamp high. Then ramp." He was already moving. "Clamp high."
-
-Jonas could have put a second plane across them. Renata heard his breath catch the way it did before he built something, and at the edge of her sight a second pale sheet began to thicken across the Kades' path.
-
-"One wall," she said.
-
-The second sheet thinned and was gone. His one plane stayed where it was, under the relay shutter.
-
-"Wheel is five paces now," he said. "Drift right."
-
-Renata moved through the swimming geometry. At the yellow blur, she used both hands until she found the rim. It resisted, then turned. The reserve bus separated with a blow she felt in her teeth. Behind the mechanical switch, the clinic feed was out of Livia's reach.
-
-The cells remained charged. Their rig whined against the cut circuit, hunting for a path.
-
-"Ground bar," Jonas said. "Low left."
-
-"I can't find low."
-
-"Stop."
-
-She stopped.
-
-"Your left boot is touching the housing. Bar is on the housing. Slide your heel back."
-
-Metal knocked her boot. Renata crouched without trusting the floor and closed both hands around the insulated grip.
-
-Livia saw what she held. "Don't."
-
-Renata pulled the station's emergency ground into place.
-
-The siphon load went down the copper braid. Both cells flashed white. Livia broke her field and stumbled away from the cabinet. Xavier caught the back of her harness, keeping her clear of the arcing leads without touching them.
-
-"Seventy-six," she said.
-
-"Ramp is open."
-
-"Seventy-seven."
-
-Xavier reached for the sled, burned hand failing around its handle. The cell casing ticked as it expanded.
-
-"Seventy-eight," Livia said.
-
-He let go.
-
-Together they backed toward the open west shutter and the loading ramp beyond it, Xavier counting the steps twice when smoke hid the edge. They ducked under. On the far side he knocked the shutter off its catch and tapped the still-mounted tag with his good hand as it fell, loading it on the way down.
-
-The west shutter hit concrete between Renata and the ramp. Up the ramp, a lock died with a click, and a door banged wide.
-
-Jonas's hand came up toward the shutter, the fingers half closed.
-
-He did not make another plane.
-
-"Pursuit?" he asked.
-
-Renata listened to the pounding behind the maintenance door. One worker's strikes had become uneven.
-
-"No. Staff first."
-
-"Yes."
-
-They grounded the cells, released the damaged switchgear from the reserve, and opened the maintenance room by hand. One technician had a bleeding scalp. The other lay beside a fallen tool cabinet with an ankle swelling inside her boot. Jonas formed a single plane as a rigid litter while Renata, moving by touch and his plain directions, kept the technician level. They carried her to the cooler stairwell and waited for responders instead of the Kades.
-
-At 3:28, exactly seventy-five minutes after the ventilation had stopped, a hospital physician shone a narrow light across Renata's eyes.
-
-"Tell me every transit in the last six hours," she said.
-
-Renata sat on an intake bed with a basin between her shoes. Jonas stood by the curtain, his hands wrapped in warming pads. A patrol supervisor waited on speakerphone beside the blood-pressure cuff.
-
-"Three," Renata said. "Two before capture, one to get out."
-
-The light stopped on her left eye. "Your file says concussion last month, cleared for duty. Any change since?"
-
-"Yes."
-
-"Does medical know?"
-
-"No."
-
-The physician tipped her head toward the curtain. "Does he?"
-
-"Since tonight."
-
-The physician recorded it without looking at Jonas. "Observation until the depth loss clears. You agree?"
-
-"Yes."
-
-On the phone, the supervisor asked, "Why did your route split?"
-
-Jonas shifted a warming pad from one palm to the other. "I added a field veto to our patrol app. Command didn't know."
-
-Renata looked toward him and found two Jonases at the curtain.
-
-"Remove the veto," she said.
-
-"Now?"
-
-"Now. Leave the route log intact for review."
-
-"Okay." His fingers would not work the phone. "Will you unlock it for me?"
-
-She did. He talked her through the settings but did not touch her hand. The permission changed from PARTNER OVERRIDE to SHARED CONFIRMATION.
-
-The physician rolled a visual-field target to the end of the bed. "Do you want him in the room for the assessment?"
-
-Renata considered the two blurred figures at the curtain.
-
-"For the assessment, yes."
-
-Jonas looked at the empty spaces on either side of her. "Which side do you want me on?"
-
-"Left."
-
-He moved there and waited while the physician raised the first light.
+Cal got up to talk to the officers coming down the maintenance stairs. I went back for my sandwich and found the pickle still sitting in its paper cup. Len had missed a button. I ate the pickle while Jo undid his coat and buttoned it for him, starting at the bottom.

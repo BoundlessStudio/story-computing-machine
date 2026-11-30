@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The woman who speaks for the onion town is introduced as the “woman with a green scarf” who wants water for “the onion crop.” Sal identifies her at the low-town gatehouse as “Iona. Green scarf.” Yet when “the woman from the onion town came on” the tube, Iona asks her, “How much can you take?”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Danny says the city closed the trail “after somebody stole the sign,” but the stolen sign already “said the trail was closed.” That puts the closure both before and after the theft.\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-2eff-7843-ab12-0c0e3e127f95",
+  "duration_ms": 8244,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3e0957788452947438d4ce2df842d27cdf4d3828299819a493f41d029a371e14",
+  "started_utc": "2026-11-27T21:18:58+00:00",
+  "finished_utc": "2026-11-27T21:19:06+00:00"
+}

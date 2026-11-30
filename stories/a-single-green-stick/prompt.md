@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Medieval times, a woman is accused by villagers of being a witch and she is put in a cage to drown, after 3 minutes she is not dead so they burn her at the stake but she survives that too, villagers now realize they finally found a real witch and don’t know what to do next...

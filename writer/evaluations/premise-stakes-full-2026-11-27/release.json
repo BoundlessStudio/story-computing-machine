@@ -1,0 +1,12 @@
+{
+  "schema": 2,
+  "adopted": true,
+  "mode": "causal-repair",
+  "brief": "premise-stakes",
+  "baseline": "evaluations/writer-2026-11-27/release.json",
+  "baseline_sha256": "be3add6f45a43b1da164e2d0b04e625b60dbc6078f45dea3155546cb9727a2fe",
+  "recipe_sha256": "d7ed3dc78e6bd1ede24cd1a396432330f36bc072288ef4779a5c2935d175b07f",
+  "freeze_sha256": "eabac3f403f00d4975e450b8a6e1c555ad5ca025ba2838af2a3eaf1e4813c927",
+  "tuning_sha256": "92570ee4cf06490d1afea9ea64f87a289c03b030d0e7c225a8087f0bcebdcc0a",
+  "verification_sha256": "c7deaf79e1183f1f55631e342588bb07426f51bffc38cdb975f3769efd35e160"
+}

@@ -1,361 +1,155 @@
----
-title: "The Place We Keep"
-slug: "the-place-we-keep"
-created: 2026-09-12
-created-at: 2026-09-12T09:52:22-04:00
-canon: false
----
+My father had put a potholder on his knee so the cat could sit there without getting cold. The cat was my mother. She sat beside the potholder until he moved it under her, which was how she liked things done.
 
-# The Place We Keep
+“Any sign of your sister?” Dad asked.
 
-Father had put Mother where I usually sat.
+I pointed at the bottom of the garden, where the river had just started coming up the steps.
 
-She lay along the broad stone windowsill, one hind foot extended into the ruin, her black belly turned to the sun. Father stood beside her humming through his iron chest. A loose plate gave the tune an accompaniment it had never needed.
+We met at the ruins of our house every year for the eclipse. Dad brought the folding chairs. I brought lunch. Mum generally brought something she’d killed and expected us to admire. When the sun went dark, the old back door appeared in its frame, and for three minutes anybody who’d left a body in the house could go in and put it on.
 
-"There's room," Father said.
+I was the only one who still looked like my baby photographs. There had been a balding baby in our family, which ought to have prepared me.
 
-"She'll put her feet on the photographs," I said.
+My sister came up the steps carrying a boy. I guessed he was five or six. Then he turned his head all the way around to see where an interesting noise had come from, so I revised that to *I have no idea*.
 
-Mother opened an eye and stretched her hind foot a little further into the ruin.
+“This is Kit,” said my sister.
 
-I set my basket in the grass. She moved before I could ask again, stepping onto Father's forearm and climbing to his shoulder. The iron had been warming in the sun all morning. She settled with her chin between two rivets, and he lifted his other arm to embrace me.
+“Hello, Kit.”
 
-I knew where to put my cheek now, against the smooth plate below his neck. The first year I had caught my hair in a joint. Inside that casing, the little living body his illness had left him worked the iron with a magic he had taken months to learn. I could feel the faint irregular beat through the plate. He smelled of metal and the peppermint he liked in his drinking mixture.
+“I heard a frog,” he said.
 
-"You look well," he said.
+“That was your grandfather’s chair.”
 
-I had acquired two lines beside my mouth since the last eclipse. Father had acquired a new elbow.
+Dad shifted in his seat. It made the noise again. Kit laughed so hard that his toes came apart and ran down my sister’s skirt. She scooped them back into place with her free hand.
 
-Our valley lay beneath the same crossing of the moon each year. We had watched it from this window when there was a kitchen behind us, and from the sill after the roof fell. The house had survived all our departures before it began to come apart. Now grass grew where we had eaten, and the far wall ended in a staircase of exposed stones. Through the opening where the back door had been, the bank sloped to the river.
+“Can we use the door?” she asked.
 
-I opened the basket: bread, pears, Mother's fish and Father's little pot of custard. Under them lay the packet of photographs and, under that, the baby blanket I had been knitting since Selvi told me she and her partner were expecting.
+Mum got off his knee. Dad folded the potholder in half.
 
-Mother smelled the fish. "You remembered."
+My sister lowered Kit onto the remains of the garden wall. He had a red shoe on one foot. The other foot kept losing interest in being a foot.
 
-"Every year," I said.
+“Tell them what you told me,” she said.
 
-I gave her a strip. She took it from my fingers without catching them with her teeth.
+“I want to go to the shop.”
 
-Father wanted to see the photographs before his hands got sticky. I handed him the one of me at six months, sitting on a bed with a pear in my lap. My hair stood up in a pale tuft. It still did that if I went to sleep with it damp. I was the only one of us whose baby picture remained much use for identification.
+“There’s a bit after that.”
 
-"Look at that face," Father said. "Still you."
+“By myself.”
 
-I leaned against his arm to look with him, although I knew every scratch in the print.
+The shop was two streets uphill. My sister could get as far as the storm drain on Mill Road in a good rain. Kit had apparently made it to the postbox once, before his legs gave out. She’d had to fetch him home a teaspoonful at a time.
 
-"Are you coming down?" Selvi called.
+“He’s been practising with the shoe for a month,” she said. “I found the pair in a grate.”
 
-She had risen in the shallows below the house. Sunlight passed through her shoulders onto the stones behind her. I could see a small fish dart past the place where, on a woman standing on land, her hip would have been. She could raise herself from the river, but not leave it; there were no legs folded out of sight, waiting to walk home.
+“Where’s the other one?” asked Dad.
 
-Across one clear arm lay a clear child.
+“He was wearing it when his foot went.”
 
-I had been imagining how Selvi would keep the blanket dry. I had imagined a wet-haired baby with our family's narrow chin, and worried that the river would be too cold. Here was the chin, absurdly, but I could see the pebbles through it.
+“Oh,” said Dad. “That’ll do it.”
 
-"Oh," I said.
+I watched Kit push a thumb into his ankle to make the heel fit. “If he goes through the door, he comes out human?”
 
-"Come and see her," Selvi said. "I can't hold her up here for long."
+“If it gives him a body,” my sister said.
 
-I took the basket down the bank, the blanket under my arm. Father followed, his steps heavy enough to dislodge little showers of earth. Mother rode him halfway, then sprang onto a flat rock at the edge. We had eaten here every year since Selvi's change; she couldn't hear a word from the windowsill when the river was running high.
+I looked at my parents. “What does being human mean, then? For him. What are we saying yes to?”
 
-"This is Ibby," Selvi said. "Your aunt has brought you something you can't use. Say thank you anyway."
+My father took a while. He used to run his tongue along his teeth when he was thinking. I could still see him doing it, though he’d had the same closed iron mouth for nineteen years.
 
-The baby's face contracted. Her cry was small and sharp, without the watery bubbling I had expected. Selvi shifted her upright, and a tiny hand struck her mother's chin. Where their bodies touched they remained separate: I could follow the curve of Ibby's cheek against Selvi's breast.
+“He’ll be able to walk to the shop,” he said. “He’ll be able to walk past it. His mother won’t know which he did unless he comes home and tells her.”
 
-"Can I?" I put out my hands.
+My sister bent to pick up the shoe. Kit had let it fall. She set it on the wall beside him.
 
-"In the water," Selvi said. "Let her lie across them."
+Mum opened her mouth. Nothing came out except a small, irritated squeak. We were still a few minutes from totality. Dad put his watch down on the wall where she could see it. She turned her back on him.
 
-I left my shoes on the gravel, knelt in the shallows and slid my hands under Ibby. She was warm, with a weight that yielded and gathered itself again. Her head rolled sideways, following Mother's tail. I couldn't tell where her fingers ended. She curled them into a small fist, then let it loosen into trailing shapes.
+“What does the house get?” I asked.
 
-"Four months?" I asked.
+My sister looked up at the empty doorframe. “We each have to give up the body we left here. Everything the house remembers about how to make us goes into making him. Mum’s hands. Dad’s face. There won’t be anything for us to put on next year.”
 
-"On the ninth," Selvi said.
+I’d peeled an apple for Dad that morning and cut it into quarters. Every year he ate one quarter, slowly, with his eyes shut. He’d once spent most of an eclipse with me picking a bit of peel out from between his teeth. After that I’d started peeling the apples.
 
-"Was she like this when she was born?"
+“You could have told us before you came,” I said.
 
-Selvi watched my hands. "Yes."
+“I could have. I kept hoping he’d forget about the shop.”
 
-"I thought perhaps you had changed her," I said.
+“I did,” said Kit. “For two days.”
 
-"No," Selvi said.
+She smiled at him. “You did try.”
 
-I wished I could scratch my nose. Both hands were occupied and Selvi's attention had become uncomfortable.
+A shadow passed over the pale stones of the garden wall. The white paint of the back door showed through the dark, and then the little pane of glass, and then the brass handle I used to have to reach up for.
 
-"I didn't know," I said.
+Dad got to it first. He went through sideways, because his iron shoulders were wider than the frame. When he came out, he was a man in shirtsleeves with one cuff undone. He stood there rubbing his fingertips together.
 
-"Well. You do now," Selvi said.
+Mum went in after him. A woman emerged with grass on the knees of her trousers. She scooped up Kit’s shoe and tipped a beetle out of it.
 
-Ibby opened her mouth. I could see, far inside her, something pale working in its own time. She bent towards the touch of my thumb on her cheek, then complained when it offered nothing to eat.
+“You asked what it means,” she said to me. “I remember getting up to you in the night. Some nights I wished you’d go to sleep so badly I cried. Then you’d fall asleep and I’d keep holding you because I liked the weight.”
 
-"She's hungry again." Selvi took her back. A cloudy brightness gathered at her breast as the child settled against it. "I thought we'd make it through the introductions."
+She tucked the shoe under her arm. “I expect I could have managed that as a cat, if you’d been smaller.”
 
-Mother crouched close to watch. "How are you sleeping?"
+My sister was last. She left a broad wet trail across the sill. When she came back she was wearing the green dress she’d worn the day she went into the river. There was the scar on her shin from where I’d let go of a seesaw. I’d spent years looking at the river and missing a shin. It seemed ridiculous until I saw it again.
 
-"Badly," Selvi said. "He takes her when it's light, but then I lie there listening for them. Last night I woke him up to tell him she was asleep."
+She sat down beside Kit and put two fingers on the back of his neck.
 
-"I used to do that," Father said.
+“Will you still be able to feel me there?” he asked.
 
-Mother looked up at him.
+She shook her head. “You’ll have to come down to the steps and shout.”
 
-"With our first," he added.
+“What if I shout from the shop?”
 
-Selvi laughed, then winced as Ibby's hand tightened. "Ow. Don't pull. There's plenty."
+“You’ll frighten Mr Patel,” I said.
 
-I laid the blanket on the dry rock behind Mother. It was yellow, with a border of white leaves. I had unravelled that border twice to make it right.
+Kit considered this. “Will you come the first time?”
 
-Selvi leaned to see. "Oh, you did the leaves after all. It's lovely."
+“I’ll take you as far as the postbox.”
 
-"What was it like?" I asked. "Carrying her."
+My sister looked at me. We hadn’t talked about where he would sleep. I had a spare room full of boxes I’d been meaning to unpack since I moved in. I could picture exactly how much of the floor I’d have to clear for a mattress.
 
-"Heavy," Selvi said. "I couldn't hold myself up this high for the last month. I had to speak to people with just my face out. And I wanted eggs all the time. Cooked eggs. Getting them was a nuisance."
+“He can stay with me,” I said. “You’ll see a lot of us. I’ll need somebody who knows what he eats.”
 
-"I could have brought eggs."
+“Mostly minnows,” she said.
 
-"You could have visited," Selvi said, without looking at me.
+Kit pulled a face. “I like toast.”
 
-Every week I had meant to visit once the border was finished. Selvi had been eight miles away.
+“You like watching people make toast.”
 
-Father bent to look at Ibby, who abandoned feeding to examine the dark opening of his mouth.
+“I think I’m going to like the last bit too.”
 
-"Our chin," Father said, and began to hum.
+Dad looked at his watch on the wall, then down at his fingers. He crouched by the door and put his palm flat on the sill.
 
-I looked from his fixed iron face to Mother's whiskers, then down at my own knees, whitening under the water.
+“For Kit,” he said.
 
-"What does being human mean, then?" I asked them. "Is it the chin? She's got it, and neither of you has it now."
+Mum knelt beside him. She had enough time to smooth the hair off Dad’s forehead, the way she used to when he fell asleep in front of the television. Then she laid her hand next to his.
 
-Father straightened. "She's your sister's child. Of course she's human."
+My sister went to join them. Kit caught hold of her dress.
 
-"Her father was born in the river," Selvi said.
+“If it’s horrible,” he said, “can I come back?”
 
-"And a very decent fellow," Father said.
+She had to swallow before she could answer. “You can always come to me. You’ll have the body you get today.”
 
-"I know he's decent," Selvi said. "I live with him."
+He gripped her dress for another second. Then he let go.
 
-Father adjusted the photograph, which he still held between two iron fingers. He had carried my baby face all the way to the bank.
+I looked away when my sister put her hand down. I wish I’d watched her face. What I saw instead was the green dress fall empty across the sill and the first rush of water going down the steps. Dad caught his weight on one iron hand. Mum shook herself free of the heap of her clothes. The back door stood wide open for Kit.
 
-He tapped his chest, gently because Mother disliked the sound. "I'm human," he said. "This doesn't alter that."
+He got across on his knees. For a moment I could see the kitchen through the doorway. There was a damp tea towel on the oven handle and a pencil mark on the wall at the height my sister had been when she was seven. Then sunlight struck the sill. The door went, and the kitchen went with it, and there was a little boy lying among the dandelions with his mouth open.
 
-"You had a face like mine for most of your life," I said. "Ibby never will."
+He made a thin, astonished sound.
 
-Father looked at Ibby for a long moment. Then he eased himself down beside the blanket. Small movements still took preparation, but he had learned to sit without asking anyone to steady him.
+“Again,” my father said, so urgently that I put a hand on his arm.
 
-"When I was ill, I wanted to get out of bed," Father said. "That was mostly what I thought about. I wanted to come here. I wanted another pear, though they couldn't promise me pears. I wasn't deciding to become some new thing. I was scared I'd die before the work was finished."
+Kit took another breath. Then he yelled. Mum climbed onto his stomach and purred until he stopped to find out what was making the noise.
 
-Father looked down at the photograph. "You wouldn't let me have that one. Kept both fists round it, even when you fell asleep."
+I went down to the river. My sister had drawn back from the bottom step. There was a strip of dry stone between us by the time I sat down.
 
-"That was another day," Mother said. "I took that picture. You were away with your brother all that week."
+“Ten toes,” I told her.
 
-"I remember the pear," Father said.
+“I know how many toes people have.”
 
-"We had a tree full of them," Mother said. "You remember one of the others."
+“I counted twice.”
 
-Father brought the print close to the dark apertures of his eyes. "Is that the old blue cover?"
+After a moment the water came back over the stone and covered the soles of my shoes.
 
-"Yes," Mother said.
+We went to the shop four days later. We’d gone down to the river every day in between, once at six in the morning because Kit had lost a tooth and wanted his mother to see the hole. On the way to the shop he held my hand until the postbox. There he gave me the red shoe to carry. He had a pair that fit him now, but he’d brought the old one along for luck.
 
-"Then perhaps," Father said.
+He came out with a loaf of bread and no change. I’d given him enough for two loaves. He told me Mr Patel had asked if he wanted anything else, so he’d bought the man behind him an onion.
 
-I knew the picture was brown and cream, yet I had always been able to see that blue. Mother must have told me about the cover before. I couldn't remember her telling me, only the colour itself.
+We took the bread and the shoe down to the river. Kit unlaced his new shoes and sat on the bottom step with his feet in the shallows.
 
-Selvi had lowered herself until the river touched Ibby's back. The baby resumed eating. Mother jumped onto the blanket and began pressing it flat with her paws.
+“Mum,” he called. “I did something with money.”
 
-"And you?" I asked Mother.
-
-"What?"
-
-"Are you human?"
-
-"I'm a cat," Mother said.
-
-"But under that."
-
-Mother stopped kneading. "There isn't a woman tucked under my fur."
-
-"I mean the part that thinks."
-
-"That part's enjoying the blanket too."
-
-I pulled my cold feet from the water and sat on a patch of gravel. "You could be a woman this minute."
-
-"Yes. I was one on Tuesday. We played cards. I lost rather a lot."
-
-"Then why aren't you one now?"
-
-Mother looked at me for a moment, ears forward. "Did you want me to be?"
-
-I wanted to say no. I wanted the question to remain a reasonable question about what things were, without having to admit how carefully I had laid out the old photographs that morning, or how often I dreamt that I came in through the back door and found everyone where they belonged.
-
-"Sometimes," I said. "It's easier to hug you."
-
-Mother stepped onto my leg. Her claws went through my skirt and she withdrew them when I flinched. I stroked her between the ears, in the place she liked.
-
-"I don't want to change today," Mother said.
-
-Father reached for his custard. I got it for him, unscrewed the lid and handed it over. His drinking tube slipped out below his chin. We could all hear him finishing the pot.
-
-Up the bank, the jagged wall had begun to throw oddly narrow shadows. I took our eclipse lenses from the basket and set out the rest of the food. The photographs came out too. I wasn't ready to put them away.
-
-On top was my ninth birthday, with the kitchen full of paper birds. Mother stood behind a cake. Father had caught her laughing, her eyes closed, one floury hand against her waist. Selvi and I wore strings of birds over our dresses. I had made them from the thin paper used between prints.
-
-"That was a good day," I said.
-
-Mother leaned to see. "You two ate the sugar beaks off every bird on that cake."
-
-"They were falling off," Selvi said.
-
-"Into your mouths," Mother said.
-
-Selvi grinned at Ibby. "We were very helpful children."
-
-I remembered the sweetness, hard at first, softening between my teeth, and the damp string that kept brushing my lips. We had danced round the table until we tore our paper garlands on the chair backs.
-
-"I thought you'd make those sugar birds forever," I told Mother.
-
-"They took an age," Mother said. "I was still putting the wings on when you got up. I couldn't get the icing off my fingers for days."
-
-"You loved doing it."
-
-"I loved you having them," Mother said.
-
-"Look how happy you are."
-
-Mother withdrew her head from beneath my hand. "Your father had just sat on the spare cake. That's what I'm laughing at. I had a toothache. I'd been awake since before dawn and I wanted everyone to go home."
-
-"They hadn't even had the cake yet," Father said.
-
-"I know," Mother said. "I had to wait."
-
-I looked back at the face in the photograph. It was so entirely the face I remembered that the other morning, the one with the toothache, felt like something being done to it.
-
-"Was any of it how I remember?" I asked.
-
-Mother's tail moved across my knee. "Which bit?"
-
-"Being here. Us. You make it sound as if you couldn't wait to get away."
-
-Selvi lifted Ibby higher. "Could someone move the fish? She keeps trying to reach it."
-
-I moved the parcel. My face was hot. The little interruption had left me sitting with what I'd said, while everyone else had something useful to look at.
-
-"I stayed here eight years after you left," Mother said. "You used to tell me to get a smaller place."
-
-"I don't mean the house," I said.
-
-"Then I don't know what you mean," Mother said.
-
-There was hurt in her voice now. I had heard it when I was a child and broken things, and later when I said I was too busy to come home. I put the birthday picture face down on the blanket.
-
-"I've kept all these," I said. "Sometimes I think I'm the only one who wants them."
-
-Father turned his photograph towards me. "You haven't let me have this one."
-
-"You never asked," I said.
-
-"I did," Father said. "Last year. You said they should stay together."
-
-I remembered. I had even looked into the cost of copies, then forgotten. Father held the print against his thigh, taking care not to bend it.
-
-"Ibby won't remember any of that," Selvi said. "She'll know him like this."
-
-"I know," I said. "That's what I'm trying to ask about. Whether she's still—"
-
-I stopped. Selvi was watching me now.
-
-"Still what?" Selvi asked. "She's only just got here."
-
-Ibby thrust a hand towards the fish. Selvi caught it and kissed the place where her wrist briefly narrowed.
-
-"I don't mind questions," Selvi said. "Ask how I had her. Ask about her father. But I'm not going to spend her first visit guessing what she'll call herself when she's grown. I haven't even told you she can laugh."
-
-Mother leaned forward. "Can she?"
-
-"For her dad," Selvi said. "Apparently I'm not funny."
-
-Selvi made a noise against Ibby's cheek. The baby turned her head with an expression of absorbed suspicion. My sister tried again, less confidently. Father chuckled, and Ibby stared at the opening in his face.
-
-"That," Selvi said. "That's what she's been doing to me for weeks."
-
-I laughed before I could help it. Selvi glanced up. She was smiling, and I was glad she had looked at me in time to see.
-
-I put the other photographs back in their paper sleeve. Father kept the one of me. The birthday remained face down.
-
-"What did you like?" I asked Mother.
-
-Mother looked towards the sun. "When?"
-
-"When we were little."
-
-She settled against my stomach, making me lean back to give her room.
-
-"Taking you out before anyone else was up," Mother said. "You were both quieter outside. Selvi collected things. You made me name them."
-
-"You knew all the names."
-
-"I made some up. You wouldn't accept that I didn't know."
-
-"I still have a stone you called a sleeping tooth," I said.
-
-"Well, there you are."
-
-I put my hand around her warm, narrow ribs. She breathed under it, watching something small move in the grass. I had never known she invented names; I had been proud of how much she knew.
-
-"Was it being a mother you got tired of?" I asked.
-
-"I got tired of being needed from the moment I opened my eyes. I liked you very much when you could find your own socks. I like you now."
-
-She paused, then rubbed her cheek on my wrist. "And I like going under hedges. I thought I'd do it for a week when I first learned. Then there kept being things I wanted to do the next day."
-
-"You didn't tell us what you liked about being a cat," I said.
-
-"I tried. You asked when I was coming back."
-
-I had. Even after she'd moved to the little house beside Father's rooms, where I could visit either of them whenever I liked, I had asked.
-
-"I want to know about the hedges," I said.
-
-Mother's ears swivelled. She seemed about to answer, but Father said, "Nearly time," and we reached for our lenses. Mother let me hook hers over her ears.
-
-The remaining sun was a thin crooked thread. Colour drained from the grass; the river kept its brightness longer than the stones. I had seen this every year of my life and still felt a brief, childish resistance, as if this time it might go too far.
-
-The last light went. We lowered the lenses. All along the opposite bank the trees stood black beneath a sky that had become much larger. Above our broken house the sun was a dark circle with a white, unruly edge.
-
-Ibby cried.
-
-"Yes," Selvi told her. "It does that."
-
-She held the child close. Father kept watching the sky. Mother climbed onto my shoulder to see past his head, and her whiskers touched my ear. For the few minutes we had come for, nobody spoke.
-
-Then a brightness broke from one side. We raised the lenses again. Birdsong began in the trees, uncertain at first, and Mother grew heavy against my neck.
-
-I lifted her back onto my lap. My skirt was wet, my legs cold. There was bread left, and a whole pear, and we had no reason to go yet.
-
-"After the birthday," I said to Mother. "Did you get to lie down?"
-
-Mother blinked at me.
-
-"When everyone had gone home," I said. "What did you do?"
-
-"Your father took you upstairs," Mother said. "I went out."
-
-"With the toothache?" I asked.
-
-"It had eased by then," Mother said. "There was dancing in the field behind the orchard. I could hear it through the window."
-
-Father shook his head. "You came back with a blister the size of an egg."
-
-"I wore the wrong shoes," Mother said. "I'd forgotten how to be out for a whole evening."
-
-"Were you good at it?" I asked. "Dancing?"
-
-"Better than your father," Mother said.
-
-"I was good enough to marry," Father said.
-
-"I didn't marry your feet," Mother said. "Anyway, there was a drummer. When they stopped to rest, he asked me. Lovely face, no idea what he was doing. He wanted to lead."
-
-Selvi brought Ibby near the rock. The baby was trying to get hold of the reflected light beneath Father's hand. I turned the birthday photograph over again.
-
-"What happened?" I asked Mother.
-
-"I had to teach him," Mother said. "There was this little sideways step, and he kept trying to cross his feet. I'll show you."
-
-She stood up on my knees to show us.
+The river came up over his ankles. He told her the whole story, starting at our front door. Once he’d finished, he asked what she’d done that morning. She’d carried a tree half a mile in the rain and got it wedged sideways under the bridge. He made her start from the moment she saw it fall.

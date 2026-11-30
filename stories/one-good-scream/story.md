@@ -1,283 +1,95 @@
----
-title: One Good Scream
-created: 2026-10-08
-canon: false
----
+Every Halloween I glued a zipper to the back of my head. People wanted to know how I got into my costume, and it was nice to have an answer.
 
-By six o'clock, someone had already told Oswin to watch where he was going.
+“Where do you see out?” a little astronaut asked me.
 
-The evening was turning out splendidly.
+I pointed to my eyes.
 
-He moved his foot off the witch's trailing skirt. She gathered the black satin around her ankles and continued down the street, still talking to the person beside her. Neither of them looked back. Oswin stood for a moment with his foot raised, then set it carefully between two paving stones.
+“Oh,” he said. “I thought those were supposed to be nostrils.”
 
-There were people in front of him, people behind him, people close enough to brush his fur. A small knight struck his leg with a wooden sword and was told to leave the gentleman alone. Somewhere a bell rang inside a pumpkin. The wind carried frying dough, candle smoke, and the rubbery smell of new masks.
+There were six of them, so I could see his point.
 
-Oswin walked in the middle of the pavement.
+His name was Milo. His mother was running the cakewalk in the street, which meant he had access to a folding chair, a microphone, and the better part of a lemon loaf. By eight o’clock he had shared all three with me. I’d never done a cakewalk before. I won on my second try and got so excited I ate the paper plate.
 
-In daylight he had to go along the edge of the wood, with his shoulders hunched and his head down. It did not help much. That spring, a man gathering fallen branches had seen him through the trees and run away screaming, leaving a very good hat behind. Oswin had put it on a stump where it would be easy to find. The man had not returned.
+“Do it again,” Milo said.
 
-Tonight a woman passed with an axe apparently lodged in her head.
+“I only get one plate.”
 
-“Lovely work,” she said.
+He went off to find me another one.
 
-“Thank you,” said Oswin.
+I’d been coming to this street for eleven Halloweens. I lived in a little brick house at the far end, where the road curved around the creek. Usually I shopped after midnight and cut my grass by reaching out the windows with scissors. The last time I’d gone out in daylight, a man walking his dog had taken one look at me and screamed. I’d grown a foot right there on the sidewalk. The dog had sat down and waited for the man to get ahold of himself.
 
-He had combed himself.
+By then I was nearly seven feet tall. I’d taken the legs off my kitchen table so I could sit on the floor and still eat off a table. I liked that house. Every year I put it back together a little better. This summer I’d finally got the bathroom window to open.
 
-It had taken most of the afternoon. His fur grew thick and brindled over his shoulders, and there was an awkward place between his backward-curving horns that he could reach only by wedging the comb in a tree and rubbing against it. He had shaken out the leaves afterward. Most of them.
+“Hey,” Milo’s mother said. She handed me a paper cup of cider. “Are you the guy who does this every year?”
 
-At the entrance to the fairground, a man in an apron lifted rings of dough from a pan. They rose glossy and pale, then darkened at the edges. Oswin stopped so abruptly that somebody bumped his back.
+I said I was.
 
-“Sorry,” said the somebody.
+“My son talks about you all winter. He thinks you live in a cave.”
 
-“Quite all right.”
+“I have a mortgage.”
 
-He lingered over saying it. He had never before had occasion to say it to the back of a nun with a painted skull for a face.
+She laughed so hard she spilled her cider on my foot. I’d been working on that joke since February.
 
-“One?” the doughnut seller asked him.
+The noise from across the street was small. Two little pops, then a long scrape. I turned in time to see the iron landing outside the upstairs apartment drop on one side. Milo was on it. He’d climbed up to see his friend, who was still inside the window holding the sleeve of his spacesuit. The landing swung down against the brick. Milo caught the railing with both hands. His helmet hit the pavement at my feet.
 
-“One first.”
+His mother ran for the stairs. I went under him and reached. I could just about touch the sole of one sneaker.
 
-The man rolled a ring in cinnamon sugar, slid it into a paper bag, and held it out. Oswin offered a coin. His claw went through the bag.
+“Can you come down a little?” I asked.
 
-“Ah,” said the man. “Wait.”
+“No,” he said. He sounded offended that I’d asked.
 
-He fetched a little wooden plate.
+The top of the railing pulled another inch away from the wall. I could see the screws coming out. Milo’s friend was shouting for his dad. Milo’s mother was halfway up the stairs when they shifted sideways. She braced one hand against the wall and backed down.
 
-Oswin ate the doughnut in three bites, because that was the most bites he could manage and he wanted several. The outside crackled. The middle was soft and so hot that he breathed through his open mouth, which reached almost to his ears. A passing vampire gave him an approving nod.
+I pulled the zipper off my head. It took a little patch of hair with it, which was a shame. I’d meant to use a gentler glue this year.
 
-Sugar settled into the fur under his chin. He brushed it with one hand and caught it in the other. Then he licked his palm.
+“Hey, Milo,” I said. “Look at me a second.”
 
-He had eight coins left.
+He looked. I opened my mouth as far as it went, which was down past my collarbones. The teeth at the back unfolded. There were people behind me by then, but Milo was the first one to scream.
 
-Four were for the House of Horrors. Four were for whatever he wanted afterward. He had worked this out many times, usually while hungry, and the afterward had acquired considerable detail.
+My shoes split. I reached again. This time I got a hand around his ankle, but the landing swung toward the wall and I had to let go before it caught his leg.
 
-But first there was the house.
+“I know,” I told him. “I know. Hang on.”
 
-It stood on the fairground beyond the last shops, taller at the front than it was anywhere else. A painted tower leaned over the entrance. A painted moon showed behind it, and somebody had painted a bat across the moon, then another bat where the first had dripped. A real lamp glowed behind the painted windows.
+His mother was looking at the zipper on the ground. Then she looked at my feet. I watched her understand, and watched her try very hard to keep her mouth shut.
 
-Across the top, in red letters, was an invitation.
+“You can scream,” I said.
 
-HEAR YOURSELF SCREAM.
+She put both hands over her mouth. It came out anyway.
 
-Oswin had heard plenty of other people do it.
+I grew again. My back pressed up under the landing and took its weight. There was a third scream behind me, from somebody I never saw, and the irons lifted off the brick altogether. I held the landing up with one shoulder while Milo’s friend pulled him through the window by his sleeve. Then I lowered it into the street. It fit neatly across two chalk squares from the cakewalk.
 
-On October evenings he sometimes sat among the trees beyond the fairground. From there he could hear the rattling rides, the calls of the stallholders, and the screams coming out of this house. He had learned to distinguish the ones that ended in laughter. Occasionally someone would laugh so hard that they screamed again. Those were his favourites.
+For a little while nobody came near me. I could see straight into the upstairs kitchen. A man in a bathrobe was holding both boys against his chest. There was a plate on the counter beside him with two slices of lemon loaf. I sat down on the curb.
 
-He wanted to make that noise.
+Eventually Milo came out the front door in his socks. His mother had one hand on his shoulder. When he got close enough to see all of me, he stopped. I closed my mouth and held very still.
 
-The queue wound between ropes. Oswin joined it behind a pirate in a long red coat and an enormous hat. Her grey braid came out over the collar. Beside her stood a scarecrow wearing gold spectacles, with loose straw sticking out of his cuffs.
+“Did I make you bigger?” he asked.
 
-“They always have something behind the door,” the pirate said.
+“About a foot.”
 
-“Then you'll be ready.”
+“Does it wear off?”
 
-“I am ready. I enjoy it.”
+I shook my head.
 
-“You enjoyed pulling my sleeve nearly off last year.”
+He thought about that. “You could get a lot more cake that way.”
 
-“You were walking too slowly.”
+“Same size stomach,” I said. “Terrible design.”
 
-She turned to see how far the queue had grown, and looked up at Oswin.
+He laughed once, pretty shakily. Then he sat down beside me and put one socked foot on top of mine. His toes didn’t reach my first knuckle.
 
-“Oh, that's good. Can you see out?”
+His mother walked me home. I tried the front door while she waited at the bottom of the steps. I got my head in sideways, but my shoulders stuck. Through the gap I could see the lamp I’d left on and one of my slippers lying on its side.
 
-“Yes.”
+“I have a reciprocating saw,” she said.
 
-“Both eyes?”
+“I just painted this door.”
 
-“Both eyes.”
+“I can see that.”
 
-“That's where he went wrong,” she said, indicating the scarecrow. “He was a turnip once. Couldn't see a thing. Fell over the dog.”
+We stood there looking at the door. It was yellow. I’d done two coats.
 
-The scarecrow looked at Oswin. “It was a very low dog.”
+“Tomorrow,” I said finally. “I think the neighbors have had enough noise.”
 
-Oswin nodded. There were circumstances in which a low dog could be difficult.
+She came at ten the next morning. I was in the yard, wrapped in a quilt I’d managed to pull out through the bedroom window. When I stood up, she jerked back a step and grabbed the handle of her toolbox with both hands.
 
-The queue moved. He moved with it. Then it stopped, and he stopped too. The pirate argued that the dog had been of an entirely usual height. The scarecrow found a strand of straw inside his spectacles. Oswin stood close enough to hear every word.
+“Give me a minute,” she said.
 
-A young man with a pale face and a dark ring around each eye came down the line, counting heads.
-
-“You're late,” he told Oswin. “Round the back. Ask for Len.”
-
-“I'm in the queue.”
-
-“Yes, but if you're working—”
-
-“I want to go in.”
-
-The young man glanced from his horns to his claws, then back to his face.
-
-“Right. Sorry. Four at a time.”
-
-He continued counting. Oswin stayed where he was. A faint, delicious shriek came through the wall of the house, followed by a thump and a woman's uncontrollable laugh.
-
-At the booth Oswin laid out four coins. The woman behind the little window gave him a yellow ticket. He took it between the sides of two claws, very gently.
-
-The pirate peered at it.
-
-“You've got a skull. Mine's only a number.”
-
-Oswin examined his ticket. It did have a skull. He liked his ticket even more.
-
-At the entrance, the young man counted the pirate, the scarecrow, a woman in a moth mask, and Oswin into a group. He told them to keep moving, keep their hands to themselves, and follow the white arrows.
-
-“Are you going to scream?” the pirate asked Oswin.
-
-“I hope so.”
-
-She laughed. “That's the spirit.”
-
-The young man tore Oswin's ticket in half before he could think to ask for it back.
-
-Inside, the air smelled of old cloth and warm lamp oil. Oswin lowered his head beneath the entrance beam. His horns passed under it with an inch to spare.
-
-A pale hand shot through a hole in the wall.
-
-The pirate jumped against the scarecrow. The scarecrow said, “Well, honestly,” in a high, surprised voice.
-
-Oswin had seen the fingers waiting in the hole. Nevertheless, it was a very good hand. It had long grey nails and a ring with a red stone, and its owner shook it with admirable fury.
-
-Oswin leaned down to inspect the ring.
-
-“Keep moving,” said the hand.
-
-“Sorry.”
-
-The first room had no floor.
-
-He could see the narrow path along the wall, and below it a black gulf full of dim, receding lights. His stomach gave a small, hopeful lift. Then the moth woman stepped onto the path and her foot appeared again deep below her. He saw what the mirrors were doing.
-
-He went carefully along the boards, watching his enormous feet repeat themselves into the dark. At the far end he lifted one foot and waggled his claws. All the other feet waggled theirs.
-
-“Come on,” the pirate called.
-
-“Yes.”
-
-He would have liked another minute with the floor.
-
-The next passage was narrow and lined with portraits. One old gentleman moved his eyes after the moth woman passed. Oswin waited for them to move back. The eyes waited too.
-
-He shifted to the left. They followed.
-
-He shifted to the right.
-
-“We haven't got all night,” the gentleman said.
-
-Oswin hurried after his group, delighted. The moth woman had begun to laugh, a long, rumbling laugh that seemed unlikely to come out from behind such a delicate mask. He caught up with them as the scarecrow was putting his spectacles straight.
-
-He wanted to see what came next so badly that he kept seeing it a moment too soon.
-
-A long, low room brought his horns almost against the rafters. A coffin stood upright against the far wall, with red light glowing behind it. A white arrow pointed to a door on its right. To its left hung a heavy black curtain, trailing in folds on the floor beside the path.
-
-Oswin bent forward to clear a beam. The others filed past him toward the coffin.
-
-“Now,” the pirate said, softly but not very softly. “Watch this.”
-
-She inched toward it. The scarecrow stayed close behind her, holding a pinch of her coat. The moth woman followed them.
-
-Oswin followed too, keeping his head low. The curtain hung just to his left as he approached the coffin.
-
-He could see the toe of a shoe below the coffin. Just a small dark toe. There was also a cord along the hinge, almost lost against the black paint.
-
-He slowed. How did they open it? Did the person inside pull the cord, or did it work a catch? The lid was thick, with a fine crack down one side. He leaned a little nearer, happily waiting to find out.
-
-The black folds beside his head moved.
-
-A white face turned out of them, close to his cheek, and a wooden clacker cracked once beside it.
-
-Oswin screamed.
-
-It started somewhere under his ribs, rose through his chest, and came out so loudly that he felt it in his teeth. His hands flew up. His knees bent. For an instant he had no thoughts whatever.
-
-The pirate screamed too.
-
-The coffin lid burst open and something in a shroud sprang forward, but by then the pirate was screaming at Oswin, the scarecrow was shouting at the coffin, and the moth woman had doubled over, laughing into her hands.
-
-Oswin found himself crouched with both claws pressed against his own cheeks.
-
-The white face belonged to a narrow man whose long black cloak had pooled around his feet. He held two hinged pieces of wood in one hand. He looked at Oswin. Then his face, under its paint, broke into a grin.
-
-“Oh,” he said. “That was a good one.”
-
-Oswin tried to answer. Nothing came out but a breath.
-
-He tried again and laughed.
-
-The man laughed with him. The shrouded thing in the coffin said, “Move them on, Len,” and the pirate began to laugh too, still clutching the scarecrow's arm.
-
-“I saw your shoe,” Oswin told the coffin.
-
-“You're meant to. Keeps you looking at me.”
-
-Len raised the clacker in a small salute.
-
-Oswin began laughing again.
-
-The pirate got hold of his elbow and tugged him toward the exit.
-
-“Come on. They'll want the next lot.”
-
-He followed her, still bent beneath the beams. As they passed through the last door, she looked behind her. So did he. There was only the door, but they went through it rather quickly.
-
-Outside, the night air cooled the inside of Oswin's mouth. He could hear music from the roundabout and somebody calling the price of roasted nuts. His knees felt peculiar. He liked that very much.
-
-“Well,” the pirate said. “Well.”
-
-She took off her hat and fanned her face with it.
-
-The scarecrow pulled his coat straight. There was straw on the pirate's sleeve.
-
-“Delia,” he said, “you made a noise I've never heard before.”
-
-“That was him.” She pointed at Oswin. “I was perfectly composed until he did that.”
-
-“You were practically inside my waistcoat.”
-
-“He was very loud.”
-
-Oswin could feel a grin pulling at the corners of his mouth. He let it go as wide as it wanted.
-
-The moth woman wiped her eyes beneath her mask. “I thought it was part of the show.”
-
-“So did I,” said Delia. “I thought we'd brought an actor along.”
-
-“No,” Oswin said. “That was me.”
-
-His voice had gone a little rough. He swallowed, experimentally, and it was still rough. Even that was pleasing.
-
-Delia settled her hat on her head. “I'm having something hot. My insides have moved.”
-
-The scarecrow picked a piece of straw from her sleeve. “So have mine.”
-
-They went off toward the stalls. Delia lifted her hat to Oswin as they passed, and he raised a hand in return. The moth woman was still laughing when she left them.
-
-The next group burst out behind him, a young man in a paper crown hanging on to his friend. They saw each other's faces and began to laugh. Oswin laughed too. His knees had steadied, but he could remember exactly how they had felt.
-
-He put a hand into his pouch. Four coins pressed against his palm.
-
-Across the fairground, the doughnut seller tipped a fresh batch into the sugar. For a moment Oswin could almost feel the hot crust breaking between his teeth. Four coins would buy four more. He had meant to take the last one away with him, eating it very slowly along the edge of the wood.
-
-A scream came through the wall.
-
-It was followed at once by a second, much higher scream.
-
-Oswin closed his hand around the coins.
-
-At the booth, the woman slid him another ticket. This one had only a number. He took it just as carefully as the first.
-
-The queue had shortened. A small group of ghosts stood near the front, arguing about whether they should all go in together. Oswin took his place behind them.
-
-He knew about the shoe now. He knew about the curtain. He could hardly wait to see the floor again.
-
-One of the ghosts turned around.
-
-“Have you been through already?”
-
-“Yes,” Oswin said.
-
-“Is it good?”
-
-Somewhere inside, Len's clacker cracked again.
-
-“Oh, yes.”
+I did. Across the street, a man set his coffee on the hood of his car and went inside. He came back out with a tape measure. Milo came through the gate carrying a paper plate with a slice of lemon loaf on it. He tipped the cake into one of my hands, put the plate in the other, and went to help his mother measure the door.

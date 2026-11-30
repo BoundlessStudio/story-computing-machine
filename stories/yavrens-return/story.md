@@ -1,231 +1,155 @@
----
-title: "Where the Eagle Lands"
-slug: "yavrens-return"
-created: 2026-09-11
-created-at: 2026-09-11T15:45:21-04:00
-canon: false
----
+The first thing Yavren raised when she came back to the valley was one end of a bridge. There was a goat on it.
 
-# Where the Eagle Lands
+“Leave him,” called the woman on the far bank. “He knows what he did.”
 
-The family had brought their door. It lay on a handcart between two bundles of bedding, its lower panels scratched white by a dog that had been dead for seven years.
+The planks hung a handspan above the torrent. Yavren reached down through her own shadow until she felt the flex of an enormous talon beneath the bridge. She lifted slowly. The goat, having learned nothing, walked uphill to meet her.
 
-“Second arch on the left,” the woman told Yavren. “We lived behind it. My father made that door. I kept thinking we'd come back.”
+Pelka caught him by a horn. “Is this the delegation?”
 
-Beyond her, Esvay lay open to the spring sky. Grass grew along the fallen streets. The western arcade had come down in the wars after Yavren left the valley, and through its scattered columns she could see the hills where three armies had once hunted her. Nothing moved there now except sheep.
+“It might be,” Yavren said. “Last time they brought a crown.”
 
-Yavren asked the family to join the others on the slope. Then she walked out among the stones.
+Eleven years ago she had taken the crown. She could still feel the spear boy shaking in her arms and the bronze lifting her foot when the ferry bell rang. Later, when she could trust her feet again, she had walked out of the valley while the eyries rang their bells for the return of the Eagle Queen. The boy might have gone another fifty years before his first gray hair. She wanted to learn how to open her hand around a living thing and be sure the Shadow would let go. Pelka had gone east with her, where nobody knew she had once been buried in a gold mask. They’d rented half a room from a carpenter who counted the kitchen as his half. On cold mornings Pelka got out of bed first and fetched two bowls of porridge from the stove before the carpenter woke up. Eventually they had built a house with two good doors and one crooked window. The window was her work. Pelka liked to say he could tell how hard it was raining by which corner leaked.
 
-Her shadow opened.
+The woman from the bridge had walked three days to reach that house with a message from the eyries. The lake had come up another nine feet. The ridge was beginning to go.
 
-It passed beneath the broken arcade, climbed the hillside, and rose behind her in the shape of an eagle so immense that its head stood above the clouds. Along each outspread wing, separate feathers narrowed to points finer than needles. Yavren felt them as clearly as her own fingertips. She slid them beneath the fallen masonry, taking the weight of columns, lintels, the long curved fragments of the market dome. Earth sifted from a thousand rising surfaces. In the sudden shade the sheep began to bleat.
+Yavren set the bridge back on its abutment. The Eagle Shadow folded itself under her boots, small enough for the goat to stand on.
 
-She lifted an entire street into the air.
+“Take us up,” she told the woman.
 
-For a little while Esvay hung in pieces, sunlight passing through the spaces where houses would be. Yavren turned the stones slowly, bringing their sound faces together along the foundations the masons had marked. Replacements for the missing blocks stood newly cut beside the old. These, too, she lifted. The Eagle's pinions spread through the suspended street until every arch had its curve, every column its capital. Then she lowered them.
+From the ridge Yavren could see the roofs of the three ruined cities just below the surface of the lake. Their streets had once straddled the spillways, three deep cuts through the mountains that carried water into the kingdoms of Tarn, Esca, and Leth. In the last battle the kingdoms’ armies had brought the cities down over the heads of those cuts. The river had been filling the basin ever since.
 
-The sound went through her soles: one long, deep settling.
+Now a wet seam ran down the valley face of the ridge. Below it lay six villages, the road to the east, and the cliffs where the eyries climbed one above another, their lowest nests already empty.
 
-She withdrew her power. The great wings thinned into daylight, leaving stone to bear stone. Where there had been a field of wreckage stood a roofless street.
+A little way behind Yavren stood three royal commissioners and their guards. All three guards wore the same short bow the kingdoms had issued to their hunters. Yavren knew the length of its arrow by the scar under her left arm.
 
-For nine years she had carried the memory of another Esvay: banners, painted balconies, a reception where the Eagle Queen had been offered poisoned wine. With it came the remembered desire to break the city down to bedrock. That desire had once felt as intimate as thirst. It was still hers to remember. So were the eyries she had saved, the valley she had spared, and the eastern road she and Pelka had taken while a throne waited empty behind them.
+She knelt at the water, marked its level on the rock with a bit of chalk, and put in her hand.
 
-Someone on the slope was crying. The woman with the door was already coming down.
+The dead Queen remembered all three cities. She remembered where a mason had set a crooked stair and sworn the plans were wrong. She remembered paying for a public well twice because the first payment had disappeared. She remembered how to lay out a street so the winter sun would reach it.
 
-Irdas met Yavren by the rebuilt arcade. He had a loaf under one arm and was trying to shake grit from his dark curls without dropping it. The sight pleased her more than the applause beginning behind him. Six years together, and he still behaved as though hair could be persuaded.
+And she remembered what the streets looked like burning.
 
-“You've got it all down your neck,” she said.
+*Lift them*, came the old thought, so readily that it might have been Yavren’s own. *Open all three gates. Let them hear the river coming.*
 
-“Then help me. You're standing there enjoying it.”
+Yavren took her hand out of the lake.
 
-She put her fingers inside his collar and brushed out the dust. He leaned into her hand. At thirty-six he had acquired a little silver above his ears; at thirty-three she had begun privately counting it, as though noticing each strand would slow the others.
+“I can put the cities back,” she told the commissioners. “Their gates will let me lower the lake a foot at a time. I need the old channels clear by the time the gates are up.”
 
-He kissed her palm before she took it away. Then they ate under the first standing arch while the family fitted their old door into its new opening.
+The woman from Tarn rubbed her thumb along the edge of her seal. “Our channel is the north road.”
 
-By midsummer there were roofs over four hundred households. The Eagle raised streets in a morning; the carpenters, glaziers, and people deciding where to put their beds took longer. Yavren slept deeply after the great lifts and woke hungry enough to annoy anyone sharing a dish with her. The bakers learned her days. Children learned that when she spread the Eagle over the city, their shadows vanished beneath it, and invented a game in which the smallest child could catch everybody.
+“Then cut the north road.”
 
-Esvay acquired competing dye shops, a school in a former countinghouse, and a bride who refused to shorten her procession when it met a cartload of cabbage. For twenty minutes neither could turn. Yavren, watching from an upper window, laughed until the bride looked up and recognized her; then she hid, delighted and ashamed.
+“It took my father twenty years to build.”
 
-Pelka arrived the following week and found her in the same room, listening to a man explain why his warehouse should be raised before his neighbor's.
+“How many people live below it?”
 
-“I can wait,” her foster sister said, from the door. “I waited an hour downstairs.”
+The woman stopped rubbing the seal. She called over her guard and gave him her horse.
 
-Yavren ended the audience too abruptly. The man left affronted; Pelka remained in the doorway with her dusty pack.
+Esca sent orders to breach a railway embankment. The commissioner from Leth, a thin man named Merrit, stood looking at the water.
 
-“They said tomorrow,” Pelka said. “As though I'd come to sell you something.”
+“My grandmother lived in the third city,” he said. “When your riders came to take the children, she hid my father in a flour bin.”
 
-“They don't know you.”
+Yavren remembered the riders coming home. She remembered counting the horses from a balcony and asking how many hostages they’d brought.
 
-“I'm not doing that again. Come and see me for once.”
+“How old was he?” she asked.
 
-It stung because Pelka had been back in the valley two years while Yavren and Irdas traveled. Her sister had asked her home three times. Each visit had become possible after some other journey.
+“Four. He never ate bread with flour on the crust.”
 
-“Stay with us,” Yavren said. “There isn't a proper bed yet. We'll find one.”
+There was a kind of answer she had given herself for years. She could have said she had been born long after those riders died. It was true. She could still see the little slate they’d handed up to her, the thumb of her riding glove smudging the last stroke of the tally.
 
-Pelka looked at her a moment, then let the pack slide off her shoulder.
+“I sent them,” she said. “I remember giving the order.”
 
-Over supper she told them the high eyries had fledged eleven young. She had brought the news in person because Yavren never asked enough in letters. She also brought a petition from the valley families: at the western border, returning settlers were having their carts searched and their sons detained for old military debts.
+Merrit studied her face.
 
-Irdas stopped cutting the cheese. “That's where they're holding the brothers,” he said. “Two of my players. They should have been here a month ago.”
+“There are twenty thousand people on the flats now,” he said. “I can clear our channel. If you open it all the way, they’ll drown with a clear channel.”
 
-“You have players?” Yavren asked.
+“Stay here and watch my hands,” Yavren said. “Send your guard.”
 
-“Three so far. You met the woman with the red boots.”
+He took a long time to unfasten the clasp on his dispatch case. Then he wrote the order against his knee and gave it away.
 
-Yavren remembered a singer at supper, and Irdas showing her the ruined hall below their rooms. He had been talking about that hall since their arrival. Yavren had liked listening: a man in love with a place spoke about it much as he spoke about a person.
+By dusk the ridge had begun to shed stones. Pelka came down from the watch post to say that three signal fires were burning. The channels were clear.
 
-The next morning a royal messenger arrived. The western queen claimed the newly valuable properties of Esvay and expected rent. Before he left, a southern envoy presented the king's older claim. Both carried plans to establish a garrison. Beyond the hill passes, Tolrath's scattered people were asking when Yavren would come to them.
+“Have you eaten?” he asked.
 
-She wrote to all three rulers, including the hill regent. She described the families arriving in Esvay from every kingdom, the empty workshops they would fill, and the trouble already waiting at the borders. She invited the rulers to come after harvest with their councils, prepared to settle the claims together. Pelka added the valley petition. Irdas enclosed the names of the players detained.
+Yavren looked at him.
 
-That evening Yavren found him marking the theatre floor in charcoal.
+“It was a long walk up with this cheese.”
 
-She stood in the doorway while he paced away from a semicircle of benches. The hall had once been a nobleman's winter garden; its glass was gone, but its stone vault carried a voice beautifully. Irdas spoke two lines from a play she knew, turned, and spoke them again toward the far wall. The second time she could hear the tiredness in the old father's voice. She had watched him be that father in village squares, on tavern tables, in a field where the audience kept chasing flies. Here, his quietness reached her.
+She ate the cheese. Then she took off her boots and went into the lake.
 
-“That's good,” she said.
+For years in the east she had practiced with the Shadow at the bottom of a disused quarry. At first she could only loose it. She had split a rock from end to end trying to pick up an egg, and had gone home with yolk down the front of her shirt. The first time she managed to hold the egg, she had shouted for Pelka. By the time he came running she was crying too hard to tell him what had happened, so he’d stood beside her and admired the egg until she could speak.
 
-He grinned. “Come stand here.”
+Now the Shadow spread across the lake. Its wings went on spreading after they reached the shores. Pine trees bent in the dark they cast. Yavren felt for a sunken wall with one talon and for the bedrock beneath it with another.
 
-She did. He walked to the doorway and said her name, softly, and she heard him as though his mouth were against her ear.
+Tarn’s city rose first. Water poured from the windows. A thousand fallen stones rolled on the lake bed and climbed back into the walls, each to the place a mason had once put it. The crooked stair came up whole. Yavren heard someone on the ridge laugh as the fish came down it, flashing silver from step to step.
 
-“I want to open in spring,” he said.
+She found the gate and lifted it a handspan. Far below, water began running down the cut where the north road had been.
 
-“We'll be in Tolrath.”
+Esca’s city took longer. The river had carried half its bridge away. Yavren left the missing spans open and fitted what remained of the city around the piers. When she raised its gate, a second low thunder joined the first.
 
-“You'll be in Tolrath. I thought I'd stay through winter.”
+Then she reached for Leth’s gate and found an empty slot.
 
-She looked down at the charcoal near her boot. “You said you wanted to try the hall.”
+The memory came as soon as her talon touched the bare groove. She’d had the gate cut out before the siege. Leth’s soldiers had been billeted in the low country with their families, and she’d wanted the spillway to run full when she took the city. The gate was green stone, carved from a single block. It had taken sixteen oxen to haul it up to the eyries, where she’d laid it flat as the floor of her burial chamber.
 
-“You heard what it did with your name, and I was barely whispering. Now put a real company in here. The brothers, once the western border lets them go. Benches right to the back wall. A chorus. Some of the hill families sing on the stairs at night; I'd have them.” He was pacing out where the chorus would stand when she said, “For how long?”
+On the ridge a crack opened and ran between Pelka’s boots.
 
-“Years, if it works.”
+“Back!” he shouted. The other two commissioners scrambled uphill. Merrit stumbled and went down on one knee. Pelka caught him by the back of his coat and dragged him clear as a whole section of the ridge broke away into the valley. Water boiled up through the hole it left.
 
-The word made the room feel suddenly crowded. All those future winters, already occupied.
+Yavren set one wing against the breach. The pressure drove her to her knees.
 
-“I asked you to come back with me,” she said.
+She could raise the third city now and let the lake spend itself on Leth. The valley would live. She knew exactly how long it would take. The Queen had paid someone to calculate it.
 
-“I came.” He glanced at the benches. “I like it here.”
+“Pelka,” she called. “I’m going to lift the green floor out of the tomb.”
 
-She had imagined his delight as something they would take away together. They had done that everywhere: a room, a season, a favorite cook, another departure. There had always been somewhere neither of them had seen.
+He looked up at the highest eyrie, where the chamber hung out over the cliff on a shelf of masonry. He’d seen it once, when she’d shown him where she had been buried.
 
-“You hired people and never said.”
-
-“I told you about the singer. I told you about the brothers.” He rubbed his blackened fingers on his trousers, which only spread the charcoal. “I've talked about this hall so much the bakers ask after it. I thought if I kept talking, you'd hear the rest without my having to say it.” He stopped smiling and came back across the hall. “Live here with me.”
-
-She could have lifted the entire vault more easily than she could answer. Above them waited the two rooms where they slept with their clothes still in traveling chests. She pictured those chests closed while petitions accumulated outside a door everybody knew.
-
-“Tolrath hasn't got a street standing. The regent wants me there before the snow.”
-
-“I'm asking where you'll come back to.”
-
-“And when they need another city? And another?”
-
-“You might go.” He sounded tired now, in his own voice. “I might have a rehearsal.”
-
-They went upstairs without settling it. In bed she reached for him, then stopped, uncertain whether touch would seem an answer. He found her hand beneath the blanket and held it against his chest.
-
-“I still want this,” he said.
-
-“So do I.”
-
-In the morning he began writing invitations to actors. She rode north to look at Tolrath, and returned eleven days later with drawings of its shattered terraces. They argued twice more that summer, less carefully the second time. She hated his assumption that she would eventually stay; he hated waiting to discover whether they would live together again. She promised to return for the spring opening. He asked her to mean a particular day. They chose one.
-
-The rulers' replies followed her between the cities. Each offered her guards; each warned against accepting the others' protection. She declined all three. Instead she sent back the names of their own displaced subjects who had volunteered to speak in Esvay. By harvest, each ruler had agreed to hear them.
-
-When the rulers came to Esvay, autumn washing hung across the street where their escorts wanted to assemble. The woman whose father had made her door told a soldier to go around. Yavren watched him obey. Nine years earlier she had hidden from men wearing his colors in a hollow under tree roots.
-
-The city had elected twelve residents to speak beside the crowns. They met in Irdas's unfinished theatre, where there was no raised seat yet and everyone had to step over the same roll of canvas. Councilors occupied the back benches, arguing quietly among themselves whenever a ruler offered something they disliked.
-
-By the third afternoon the southern king had agreed to free the detained travelers if the western queen did likewise. The queen would surrender her rents in Esvay only for a share of the city's future customs. The hill regent wanted that share divided three ways. He also wanted troops from both larger kingdoms withdrawn from the passes.
-
-“So either one can march through after the other leaves?” the western queen asked. “No.”
-
-“Then neither comes back without our agreement,” said the regent.
-
-The southern king pushed aside a dish of apple cores. “Whose agreement?”
-
-The argument widened. A common assembly, the regent proposed, with the crowns and the towns both represented. It would decide the borders and authorize defense. No king would be free to begin a border war on his own. The western queen called that surrender. One of Esvay's elected speakers, a cooper who had lost two sons to different armies, said yes, it was, and asked whether she had come prepared to make any.
-
-Yavren watched the queen's face. Her seal had stood at the bottom of the warrant for Yavren's capture. She was older now, the jaw thinner, but the memory of the folded paper remained terribly sharp.
-
-“My villages are emptying,” the queen said at last. “They're coming here. I am being asked to give up the means of bringing them back.”
-
-“Mine too,” said the southern king. “But my wool merchants can't sell north while your soldiers take half their loads.”
-
-The cooper started speaking at the same time as Pelka. They both stopped; Pelka motioned him on. He wanted a house in either city to belong to the family living in it, with old claims heard individually instead of whole streets confiscated. Pelka wanted a valley woman to be allowed across a border without supplying a son in return.
-
-“And what do you want?” the western queen asked Yavren.
-
-It was tempting to answer for everyone. She had been doing it in letters for months. She looked toward Irdas, who was sitting on the floor, making notes about something other than this meeting.
-
-“A seat here when you perform,” she had told him that morning. He had said she would have to buy one; then, seeing she was serious, had kissed her until they heard the delegates arriving.
-
-“I want to keep raising the cities,” she told the queen. “I won't govern them.”
-
-“Will you enforce what we agree?”
-
-“No. You must be able to keep it when I'm elsewhere.”
-
-The queen stared at her. Yavren let her. Across the room the cooper had begun counting on his fingers, explaining to the regent how many town representatives would be needed to prevent the three crowns from outvoting everyone at once.
-
-They stayed six more days. The western ministers argued for the returning trade and against paying for two ruinous frontier fortresses. Their council accepted the shared customs; the southern king secured the northern markets; the regent obtained common defense and the abandonment of the rival garrisons. The residents won free settlement across all three kingdoms and a voice equal to the crowns' combined delegation. Border judgments would bind all three. Yavren listened as the terms were read aloud and the councilors gave their votes, one after another. In the street outside, where she had stood among the broken stones, the three rulers swore before their own people to obey the common assembly.
-
-The union acquired its first quarrel that same evening, over which disputed hill estate should be heard first. Yavren left them arguing in the theatre and went upstairs with Irdas. Through the floor she could hear Pelka demanding that someone bring a lamp.
-
-The first snows found Yavren in Tolrath.
-
-This city had been built in seven terraces against the mountain. Its collapse lay in great white bands down the slope: houses, stairs, colonnades, the long front of a palace that had lost its supporting streets. A few hundred people lived among the lowest ruins. Beyond the passes, thousands waited for places to return to.
-
-Here she remembered the Eagle Queen dancing. A green dress, pearls heavy against the collarbone, a young man with a beautiful mouth whose name had gone. The remembrance came while she studied the broken palace front, and for a moment the cold stone held the sweetness of an evening before any vengeance had become necessary to that former self.
-
-She kept the curve of the great stair. She raised the palace's surviving columns around an open square, where the returning families could build their own celebrations.
-
-All winter the Eagle spread above Tolrath. Yavren stood on one terrace with darkness rising from her living body and extended its wings along the mountainside. In her grasp the fallen city moved upward, a hundred tons of pale stone along each feather, broken stairways ascending past windows where people leaned out to watch. She set whole rows of houses on their old foundations. She fitted the long colonnade to the square. Where stone was missing, masons cut replacements; where timber had burned, crews brought new beams over the passes.
-
-The first timber train traveled under three sets of colors. Its guards came from the towns, serving the common assembly. In the opposite direction went the western garrison, their baggage piled high, and behind them the southern troops. They passed each other badly, with insults and horses backing into snow. They passed.
-
-Letters arrived from Irdas. A leading actor had departed because he would not be allowed to play both lovers in the same scene. Another had married the costumer. The red-booted singer had a sister whose voice made Irdas want to abandon spoken drama altogether. Yavren read some pages impatiently, looking for herself, then went back and read them properly.
-
-She wrote that the hill regent's cousin had lost his claim to six inhabited streets before the new assembly and was still threatening to appeal. She wrote about a little boy who had asked why she wore dark feathers when the stone dust turned them white. She described the green dress she remembered and asked Irdas whether his costumer could make her something green for the opening. In a separate letter she told Pelka she would come for the eyries' hatching, after the first performances. Pelka sent back the dates she could expect a bed.
-
-His next letter contained a length of green thread and a demand for measurements. Below it he had written, without any attempt at elegance, that he missed her body in bed and was tired of sleeping diagonally to prove there was an advantage.
-
-She laughed alone in her room, then wanted him so suddenly that she had to put the letter down.
-
-By the thaw, Tolrath had six occupied terraces and a seventh rising. Smoke stood above hundreds of chimneys. Market awnings filled the palace square; from the rebuilt colonnade she heard a quarrel about the price of onions and, farther away, someone practicing a horn very badly. She had seen that square packed with soldiers in a memory older than her present body. Now two women were spreading a carpet there to see whether its colors suited the daylight.
-
-On her last morning she lifted the remaining stones of the seventh terrace. The Eagle's head turned with hers; its vast wings held the city above the city. She could feel each separate weight high above her and the mountain solid under her boots. She lowered the stones into the places waiting for them. As the shadow withdrew, sunlight climbed the new walls.
-
-The masons would finish without her. She left before the lime had dried.
-
-Five days later, on the appointed spring evening, she reached Esvay with her dark hair full of road dust. The theatre doors were open. Outside them stood a cart bearing the southern king's colors; beside it, valley ponies and the hill people's shaggy packhorses. Nobody had been turned away at the borders. Somebody was complaining about the price of a seat.
-
-Pelka met her in the passage and took the saddlebag.
-
-“He's upstairs. Hurry. You can tell me about the city afterward.”
-
-Irdas was struggling with the fastening at the back of his stage robe. He turned when she entered, one shoulder bare, and for a moment neither of them seemed to know how to cross the little room. Then he came so quickly that she was still laughing when he kissed her. His curls were damp from washing. She put her face against his neck and breathed him in.
-
-“You came,” he said.
-
-“I said I would.”
-
-“I know.” He held her another moment. “I kept listening for a horse.”
-
-She helped with the fastening. Her traveling chest stood where she had left it, but he had cleared half the clothes cupboard, and in her half hung a green dress. There were flowers in a chipped bowl on the sill, and the window gave onto the arcade she had first raised. She could see the family's door through the branches of a young tree.
-
-“I'll have to go again,” she said.
+“The whole chamber’s sitting on it.”
 
 “Yes.”
 
-“Sometimes for months.”
+“All right,” he said. He came down to the water and waded out to her. “Are you ready?”
 
-He touched the cupboard door. “I left you half the cupboard.”
+She had wanted to go back there someday with paper and charcoal. Her first family’s names were cut into that floor. She could remember their faces now. There was a boy who would only let her cut his hair if he could sit on her feet. Her husband had lost the tip of one finger and used to make the boy laugh by pretending to find it in his porridge. The kingdoms had killed them. She had had eleven years to find out that remembering them could still make her happy.
 
-“I saw.” She caught his hand before he could move away. “I want to live here.”
+“Yes,” she said.
 
-He looked at her with an openness that made her shy. From below, someone called him by the old father's name. He closed his eyes, kissed her forehead, and went.
+The Eagle Shadow reached for the tomb. Yavren took the weight of its roof on the back of a talon and slid the green slab free. She lowered the roof as gently as she could. It came apart against the cliff. A little dust blew out over the valley.
 
-Yavren changed into green. Downstairs Pelka had kept her a seat. Around them the audience was still settling: three kingdoms' accents, a cough, a late arrival edging past somebody's knees. When Irdas stepped onto the stage the room quieted. He began so softly that she had to stop listening for anything else.
+Yavren turned the slab upright and eased it into the slot. Halfway down it caught. For one awful moment she thought she had the wrong stone. Then she felt the grit packed in one groove. She took the weight off that edge and worked the slab gently from side to side.
 
-The Eagle Queen had heard music beneath gilded ceilings. Yavren remembered the beauty of those rooms, and the people who had died in them, and the years of wanting everyone else to lose as much. Her sister's shoulder rested against hers. She let the dark wings sleep inside her and listened to the man she loved.
+It slid home. Only then did she lift the third city through the lake.
+
+She opened the last gate the width of her palm. The sound reached her through her bare knees. All three spillways were running.
+
+“Look,” Pelka said.
+
+At first she thought he meant the cities. Their roofs were shining in the last light. Then she followed his finger to the chalk mark. Beneath it was a thin strip of wet stone.
+
+Yavren kept her wing against the breach. By the time the water fell below the ragged lip of it, she could barely see the white mark in the dusk. She pulled the Shadow free. The broken face of the ridge stood wet and quiet above the valley.
+
+Merrit took off his good coat and put it around her shoulders. By then she was shaking badly enough to need help with the sleeves.
+
+“Which one was your grandmother’s house?” she asked him.
+
+“I don’t know,” he said. He looked across the water at Leth’s city. “I suppose I can go and find out.”
+
+They spent the winter rebuilding. The kingdoms each sent masons and grain, and for a while most of what their commissioners did was argue about the price of both. In spring, when the snowmelt came, they opened the gates together. That summer the three crowns ratified a union in the old market at Leth. Its first law gave the towns along the river, including the villages under the eyries, seats on the council that governed the water. The guards at all three borders took down the boards with Yavren’s face on them. Pelka got hold of one and used it to shim a cupboard.
+
+By autumn there were children on the crooked stair again. On the morning Yavren and Pelka set out for home, a girl called down from the top to ask if the eagle could carry her across to Esca. Her brother had gone over with the masons and had her drum.
+
+“How old is your brother?” Yavren called back.
+
+“Seven.”
+
+“Give him an hour. He’ll bring it back himself.”
+
+The girl considered this and ran off, drumming on the rail with both hands.
+
+At the eastern bridge, Pelka shifted his pack. “We could fix that window when we get home.”
+
+“You’ve been saying that for nine years.”
+
+“I thought you were getting attached to it.”
+
+“I am,” she said, and took his hand.
+
+They stopped halfway across to let a wagon pass, piled high with doors for the houses still going up. Through the gaps between its wheels Yavren could see all three cities in the morning sun. The shadow of an eagle moved out over the water. It touched the green stone where her first family’s names lay under the running river, swept across the roofs, and folded itself at her feet. Then she and Pelka crossed the bridge and took the road east.

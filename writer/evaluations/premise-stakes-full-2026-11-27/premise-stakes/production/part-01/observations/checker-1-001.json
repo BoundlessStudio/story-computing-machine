@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The woman gives the agent “a pair of socks” and then “handed me its mate.” The pair already includes the mate.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator says the restaurant key opened “the only door I had to the whole building,” then directs the passengers to a second exit: “Kitchen! There’s a back door!”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"The narrator says “I’d taken the teleporter eight times” in a speech he “used to” give at trade shows, so the subsequent launch crossing is at least his ninth. Yet only seven earlier selves are waiting for him: the one handling the cups and “six other men sitting around the table.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-25d5-7922-a9dd-24125aeafe55",
+  "duration_ms": 9302,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "60bc67bbd3f0c116c847ddfb7cc17ecc5aba304e1cd6dc0705a4b416e7ec557e",
+  "started_utc": "2026-11-27T21:20:01+00:00",
+  "finished_utc": "2026-11-27T21:20:10+00:00"
+}

@@ -1,395 +1,179 @@
----
-title: "A Crown in the Bargain"
-slug: "a-crown-in-the-bargain"
-created: 2026-08-20
-created-at: 2026-08-20T08:44:48-04:00
-canon: false
----
+“So,” said the Baroness, “mind telling me what your plan is now that you married me, husband? Clearly, you did not put a ring on me because you were smitten with me.”
 
-# A Crown in the Bargain
+The Crown Prince put down the sugar swan he’d been eating from the tail forward.
 
-The new ring threw a red fox across Baroness Tareya Solvane's knuckles.
+“I was going to wait until you’d had some cake.”
 
-It was only light. Hushglass in the marriage chamber gathered the lamps, sorted their colors through the cut stone in her signet, and laid the registered Solvane herald over her skin: fox, rain-furrow, three hill stars. Yet the little beast seemed to run when she turned her hand. Each circuit brought it closer to a white crown projected by Osvan's ring onto the coverlet between them.
+“I’ve had some. It’s very good. What are we doing about the river?”
 
-Four pale bars stood beneath the crown. One went dark as the west tower struck the quarter.
+He looked at her properly then. Until that moment he’d been spending most of his attention on looking happy for the benefit of the wedding guests. He had a pleasant smile, though it had begun to twitch around the edges.
 
-If the last bar vanished without both signets placed in the succession array, the ceremony would expire without fault. The law gave them until dawn to turn vows into a registered household. It did not make either of them finish.
+“How much do you know?” he asked.
 
-Osvan, prince of Avarnth, had dismissed the musicians, the blessing clerk, the page carrying warmed wine, and everyone else entitled to witness two strangers become private. He had not removed his court coat. Rain had dried in black beads along its high collar. He sat at the edge of a cedar chair as if the chair belonged to a petitioner.
+“Your father’s watermen came through my villages on Tuesday and painted a red line on the church doors. They told the sexton to get everything he valued above it. He asked where he was meant to put his wife. They suggested the bell tower. His wife has been dead nine years. He meant her grave.”
 
-Tareya drew the marriage articles from beneath her traveling cloak and set them on the bed.
+The prince folded his napkin.
 
-"So...mind telling me what your plan is now that you married me, husband? Clearly, you did not put a ring on me because you were smitten with me."
+“How high was the line?”
 
-His thumb stopped against the royal signet. The crown on the coverlet went still.
+“Level with my chin.”
 
-"There are three counts before the first-night interval closes," he said. "At the second, the succession clerk opens the north relay. At the third, the rooftop room closes, and the register keeps whatever we've placed by then."
+On the far side of the ballroom, the king was showing some ambassadors a model of the palace. It was his favorite thing to do with ambassadors. He got to point out the wing he’d added, and they got to admire it without having to walk all the way there.
 
-"You're reading me the bell schedule," Tareya said. "On our wedding night. I asked what you meant to do. The clerk can wake up whenever he likes."
+“The reservoir will overtop before midnight,” the prince said. “If that happens, we lose the dam and everything below it. At nine Father means to send up the rocket for the east crew to open their sluice. The west sluice would put the water down the old riverbed and out to sea.”
 
-He looked toward the shuttered windows, though the rain there offered no counsel. "To enter our marriage into the succession register before dawn. With your herald counted beside mine, the general's proposed match for me stops being necessary."
+“Through the palace.”
 
-Tareya lifted her hand. The fox stretched over the tendons. "And what happens to this?"
+“Through the palace,” he agreed.
 
-"The filing registers it beneath the royal crown."
+The baroness looked down at the floor. The boards were laid in the shape of a sun, each ray a different wood. She’d admired it during their first dance, when she’d needed somewhere to look besides his face.
 
-She turned her hand, and the fox ran toward the white shape and stopped short of it. "Lovely. So when my road wardens need a judge, who picks him? Me, or somebody standing under that crown?"
+“At supper,” he said, “Father has to offer you a wedding gift. You can name any one thing of his, and he has to give it to you in front of the guests. The first king’s bride asked for a mill. Most brides ask for jewels.”
 
-"It's only the order the heralds are read in. The older filings call the relation supportive."
+“You want me to ask for the west sluice.”
 
-Osvan's mouth tightened. He had been fluent at the wedding table. He had numbered the council houses, the salt levies, and the years since a Solvane had entered Lumespire without having to check a single note. Now he glanced down at the articles as though an answer might have crawled under them.
+“I had a man grease the winding gear this morning. I was fairly confident I could get that done without anyone asking why. I was considerably less confident I could get married without anyone asking why.”
 
-"The crown household would gain authority to countersign appointments in the March," he said.
+“You managed. Everyone assumed I was pregnant.”
 
-"Which ones? Judges? My wardens?"
+“My aunt assumed *I* was in debt.”
 
-"Judges. Road wardens. Customs masters, though customs comes after accession, on a separate schedule. The storm reserve would be released by the crown treasury after review, and anything urgent goes to the emergency comptroller, whose office also rules on bridge claims, so whether a washed bridge in the March counts as urgent would be decided by..."
+“Are you?”
 
-Tareya waited.
+“After this wedding? A little.”
 
-"By the comptroller," he finished. "In Lumespire."
+She laughed. She hadn’t meant to give him that much.
 
-Tareya slid the papers apart with one finger. The seventh sheet bore an embossed crown so faint it vanished unless she angled it toward the lantern. Her copy from the betrothal negotiations had contained six sheets.
+Then she asked, “What happens to my villages when your father sends me the bill for his ballroom?”
 
-"You promised protection without absorption. I made your envoy write it down twice."
+The prince opened his mouth. She watched him work it out.
 
-"I had a parallel form drawn as well."
+Two years ago a farmer in her barony had cut through a dyke to save his barn and flooded his neighbor’s orchard. She’d awarded the neighbor damages herself. The farmer had paid every harvest since. He was down to two cows and had started bringing them both to market so they wouldn’t get lonely.
 
-"You gave me one."
+“The sluice would be mine,” she said. “The water would come through it on my orders. Your father could take every farm he was about to drown.”
 
-His eyes closed for less than a breath. "I expected to explain the seventh after the ceremony."
+“I thought once the water was through, there’d be a way to settle it.”
 
-"When removal of the ring would be called a public humiliation instead of a private refusal."
+“I have a farmer who flooded his neighbor’s orchard. He’s been settling it for two years.”
 
-A soft knock came before he could answer.
+He looked back at the king. One of the ambassadors had taken hold of the little west wing, evidently under the impression that it lifted off. The king gently pried his fingers loose.
 
-"Enter," Tareya said.
+“I should have told you before you took the vows,” the prince said.
 
-Her attendant edged through the door sideways with a tray held above a stack of oilskin. Her gray hair had escaped its pins, and the sleeves of her blue gown were wet to the elbows.
+“Yes.”
 
-"West window leaked all over the lower wardrobe," she said. "Your other boots are on the hearth. These are still dry."
+“I thought you might say no.”
 
-She set down the boots, a folded rain mantle, and two thick slices of bread covered by a bowl to keep them warm. Only then did she glance at the lights on the coverlet.
+“I might have. You’d have had to come up with a better offer.”
 
-"Bridge keeper says the upper walk is open," she added. "For now."
+“Is it too late?”
 
-"Thank you." Tareya touched the bread. Still warm. "Have you heard from Solvane?"
+She considered him. His left cuff was stained with ink. The letters he’d sent her had been full of questions she’d assumed his secretary had thought up. How many carts could she muster? How far away could you hear the church bells? Could the old stone bridge take cattle two abreast? When she’d written back that the bridge would take them if somebody went first with a bucket of mash, he’d sent her twenty sacks of oats.
 
-The attendant produced a weather slip from inside her sleeve. The relay ink had bled at one corner. "Northern farm bridge down. East post road passable to single carts. No deaths reported by the ninth bell."
+“Does your father own the palace?” she asked.
 
-Osvan rose. "The crown engineers can leave by noon."
+“Yes. My grandfather bought the land. Why?”
 
-The attendant looked to Tareya, not him.
+She turned to look at the model. “Show me where they wind the gate.”
 
-"Set out my rain things for the upper walk," Tareya said. "And eat something yourself."
+He was still looking at the model when he began to smile again. This time there was no twitch.
 
-"Already stole the prince's sugared pear."
+“Come and meet the ambassadors,” he said.
 
-For the first time that night, Osvan appeared unsure whether he had been insulted. The attendant shut the door on his uncertainty.
+By eight, the prince had arranged for the palace cooks to serve supper on the upper terrace. The guests carried their own chairs up and took it for a charming country custom of the bride’s. The baroness sent the footmen through the lower rooms to call the staff upstairs and wake their children. She put the head laundress in charge of counting the children, on the theory that anyone who could find two missing napkins in a palace could be trusted to notice an absent child.
 
-Tareya broke the bread in half and held out one piece. "Engineers by noon. On whose order?"
+At ten minutes to nine, the king rose with a velvet box beside his plate.
 
-"Mine."
+He spoke warmly about the baroness’s late father, whom he had called a stubborn goat in three surviving letters. Then he set his hand on the box and asked what gift she would have of him.
 
-"And tonight you actually have the authority to send them? Or is that another thing you meant to explain after the ceremony?"
+“Your palace,” said the baroness.
 
-He did not take the bread. "I can issue a provisional dispatch. It lasts two days unless the regency countersigns."
+Down the table, somebody kept pouring wine well after the glass was full.
 
-"And after we file this one?" She tapped the seventh sheet.
+The king took his hand off the box.
 
-"Once the strong form is filed, the dispatch can be charged against the March reserve without the regency."
+“The palace,” she repeated, “from the terrace we’re sitting on to the west sluice under the old laundry. Your surveyor can tell us where the property ends, if he’s here.”
 
-"Against my reserve. So your protection is permission to spend my own storm money, once your comptroller agrees that my bridge is wet enough."
+The surveyor lowered his head over his soup.
 
-"It also opens crown crews, stone allotments, draft teams, and military roads."
+The king looked past her to his son. “Did you put her up to this?”
 
-"Which I need." She pushed the bread into his hand. "Say all of it."
+“No,” said the prince. “I came up with something worse.”
 
-Osvan stood with the heel of the loaf against his palm and rain shadowing his collar. "I need eight heralds to hold my claim through the king's incapacity. I have seven. The council has offered me an eighth through the general's daughter, with command of the palace guard attached to her house. If I refuse without another registered marriage, they can call a fitness hearing. If I accept, they gain the guard, the household appointments, and two of the three regency seals."
+For a moment she thought the king would refuse in front of everyone. All he had to do was sit down. An ambassador might write a letter, a few dukes might get brave about it after he was dead, and the water would still go east at nine.
 
-"And you picked the March because our herald doesn't belong to anybody."
+Instead, he reached into his coat and laid a ring of keys on the table. There were so many that he had to work the ring past the embroidery on his pocket.
 
-"Because your vote has never sat in a council bloc. Because you asked for roads, not ministries. Because your barony needs aid that the treasury can lawfully provide." He paused. "And because you were unlikely to ask me to love you."
+“I give you my palace,” he said.
 
-That last sentence came out without the polish of the first three. Tareya had been ready for the first three. For the fourth she had nothing, and she folded the weather slip along its old crease, then again, smaller than it needed to go, before she found her voice.
+She took the keys.
 
-"You found a woman in need of stone and assumed she would be grateful for neglect."
+The king caught her wrist. “His mother is buried in the west chapel.”
 
-"I thought you would want rooms of your own. That leaving you alone would be a courtesy."
+The prince went very still. Then he put his hand over his father’s and lifted it from her wrist.
 
-"Did you ask where I wanted to live?"
+“She’s buried up here,” he said. “I moved her last spring. You said you didn’t care where I put her.”
 
-"No."
+The king looked across the terrace to the dark little orchard beyond it. His hand stayed open on the table.
 
-"Whether I wanted children?"
+“Under the pear tree?” he asked.
 
-He tried to answer, stopped, and pressed the bread between both hands.
+“Yes.”
 
-"Whether I wanted you at breakfast?"
+“She hated pears.”
 
-"No."
+“She liked the blossom.”
 
-The tower bell sounded again. This time three notes followed the quarter strike: bridge warning, bridge warning, north relay advanced. The fox and crown broke apart on the coverlet, then re-formed with only two pale bars between them.
+The terrace clock began to strike nine.
 
-Another knock came, firmer than the attendant's. The royal chamberlain opened the door precisely far enough to show his narrow face.
+The baroness ran.
 
-"Highness. Baroness. The north clerk has advanced the succession count due to lightning over the lower relay. The rooftop room must close in forty-two minutes. Gloves are required on the upper walk."
+The prince took the stairs ahead of her and opened the door at the bottom. The old laundry smelled of wet ash. A lamp stood beside the winding wheel, where two watermen waited in their shirtsleeves. One was watching the sky through a high window.
 
-"Send the clerk the strong articles," Osvan said. "Tell him we are coming."
+“No rocket yet,” he said.
 
-Tareya lifted the seventh sheet. "Send nothing."
+The baroness could hear the reservoir through the stones, a steady deep noise she felt in the hinge of her jaw. From the laundry doorway she could see the ballroom all the way down the passage, lamps still burning over the inlaid sun. One footman was standing in it with a stack of plates.
 
-The chamberlain's gaze moved once between them. Protocol seemed to resist in every bone of him, but he bowed. "Nothing will be sent. I will have the roof lenses uncovered."
+“Leave those, please,” she called.
 
-"And the parallel form," Tareya said. "Bring it."
+He put the plates carefully on the floor and came toward her at a walk. Then he heard the water and ran.
 
-Osvan looked at her.
+The head laundress appeared at the top of the stairs. “Forty-three children out,” she shouted. “One of them’s got a dog he swears is his brother.”
 
-The chamberlain did not. "It is in the prince's black dispatch case."
+“Count the dog,” said the baroness, and gave the watermen the order.
 
-"Then bring the case."
+The wheel turned easily at first. The grease had done its work. Then the chain drew taut and the two men stopped talking. The prince took hold of a spoke. She tucked her skirts into her belt and took the next.
 
-When the door closed, Tareya put on the dry boots. She did not ask why the parallel form had been kept outside the chamber.
+For several turns there was just the sound of their shoes slipping on the tiles and the chain settling, link by link, into its groove. Then something knocked beneath the floor. Water came up between the laundry flagstones in thin, quick needles.
 
-"What does parallel cost you?" she asked.
+“That’ll do,” said the older waterman. “Upstairs. Now.”
 
-"Two separate votes instead of one unified household vote at the accession hearing, when the council rules on my claim itself. The opposition may challenge the separation. There are eleven plausible procedural outcomes, four of which end with the council suspending recognition until the king wakes or dies."
+The prince came through last and pulled the laundry door shut behind him. They were halfway up when she heard the wheel spin free. A moment later the bottom half of the door came through the frame.
 
-"What does it cost the March?"
+From the terrace they watched the ballroom windows go out one after another. A whole piece of the floor came through the last window and turned over in the moonlight. She caught one glimpse of the wooden sun before it went downstream.
 
-"Crown relief cannot be released through spousal authority. It requires a separate compact."
+At the edge of the orchard, the king stood with his bare head bowed. The head laundress came and put a chair behind him. He sat without looking around.
 
-"Can we sign one tonight?"
+The baroness took a lamp to the terrace wall and swung it three times above her head. Far off in the east, a church bell rang. A second answered, farther down the valley. She counted all seven, with a long gap before the last. That sexton was eighty-two and had to climb the bell tower on his hands and knees.
 
-"There's a blank compact in the case. It would need terms, a relief ledger to price them against, two witnesses—"
+Only when she heard him did she realize she was still holding the palace keys.
 
-"Can we?"
+Her husband came to stand beside her. His cuffs were black now, and his wedding coat had torn under one arm.
 
-He stared at the fox circling her hand. "Yes."
+“I suppose we’ll be staying at my house,” she said.
 
-"Then carry the ink."
+“If you’ll have me.”
 
-She took the articles and left the marriage chamber.
+She had an answer ready for that. Something about the kennels, or the spare room with the damp patch. Then she saw that he was waiting to hear what she’d say.
 
-The lantern bridge ran from the royal apartments to the central spire, a glass-roofed walk suspended above three interior courts. Tonight its roof had been cranked open so the storm would not tear the panes from their lead. Rain came sideways through the ribs. Lines of herald light traveled under the floor, civil records relayed from tower to tower: green oxen for freight permits, silver moths for birth notices, blue dogs for watch rotations. Each pattern crossed beneath Tareya's boots along the route its lenses provided.
+“I’d like you to come home with me,” she said. “We can clear a room for your father, too.”
 
-Her attendant waited at the threshold with waxed gloves and the rain mantle. She fastened the throat clasp, then tugged it once.
+They stood there until the last bell stopped. Then the prince reached into his coat and brought out the sugar swan, wrapped in his napkin. Its neck had broken and its wings were gray with lint.
 
-"Too tight?"
+“I saved you some cake,” he said.
 
-"No."
+“That’s a piece of sugar you found in your pocket.”
 
-"You'll say if it is."
+“I saved you that as well.”
 
-"I will."
-
-The attendant handed the second pair of gloves to Osvan. "Those buckle at the wrist. Not the elbow, Highness."
-
-He adjusted them without protest. The chamberlain arrived carrying the black dispatch case against his chest. A young lamp tender followed with a hooked pole and a sack of dry crystal wicks.
-
-"Mind the third grate," the tender said. "It jumps."
-
-Then they were moving.
-
-On the bridge, their bodies took over from the articles. Wind shoved at Tareya's right shoulder. Water ran from the lip of her hood and down the front of her mantle. Osvan took the outside rail. He was taller and could brace the dispatch case when the chamberlain passed it forward. At the third grate, the floor kicked beneath their feet. Tareya caught the articles against her ribs. Osvan caught the chamberlain by the sleeve.
-
-"How long?" she called.
-
-"Thirty-four," the chamberlain called back.
-
-"Put those under your mantle, Baroness," the attendant said from behind her, "or you'll be signing porridge."
-
-Tareya tucked the articles inside against her chest.
-
-They reached the middle landing, where the storm had blown out two relay lamps. The tender knelt immediately, opened the brass housing, and began changing a wet wick. Red Solvane light came along the floor from the west tower, struck the dead section, and vanished.
-
-Tareya stopped.
-
-Osvan had gone three paces before he noticed. "What is it?"
-
-She pointed at the blank glass. "That was mine."
-
-"The registry repeats a signal through two alternate towers."
-
-"And if both fail?"
-
-"The clerk reads the signed vellum."
-
-She kept her eyes on the dead pane. "And if I took the ring off before we got to the roof? Would I still be your wife?"
-
-The chamberlain found something to adjust on the strap of the case.
-
-"Until the last bar goes dark," Osvan said. "Taking it off is a refusal. The clerk doesn't record it as one until the bar is gone." He seemed to hear how that sounded. "I'm only telling you how the clerk reads it."
-
-The tender seated the new wick. The red fox leaped across the repaired pane.
-
-Tareya started walking again. "How many rooms did you set aside for me? Since we're counting."
-
-Osvan nearly missed the next grate. "Six."
-
-"Where?"
-
-"The east apartments."
-
-"How many doors from your council room?"
-
-"I don't know."
-
-"Find out tomorrow."
-
-"If there is a tomorrow in this arrangement."
-
-"Then find out anyway. I want to know whose doors those would be."
-
-He gave a short, unhappy breath.
-
-At the spire entrance, the chamberlain and the tender hauled the black case through first. Osvan held the rain mantle clear of the latch while Tareya ducked inside.
-
-The rooftop succession room was not grand. Its copper shutters stood folded against the round walls, leaving the lens array open to the weather. Six brass arms surrounded a slate table. Each ended in a shallow signet cup. Overhead, mirrors caught signals from the palace towers and cast them onto the floor in shifting columns. Animal heralds moved through one another without touching: a boar crossing a heron, a stag passing through a school of gold fish. At the center waited an unlit crown.
-
-The chamberlain put the black case on the table. "Twenty-three minutes."
-
-The lamp tender wedged canvas over the western lens. Tareya's attendant used a clean cloth to blot rain from the articles, muttering at every warped edge.
-
-Osvan unlocked the case. Inside lay the two forms, a blank relief compact, the royal emergency seal, and a velvet tray of cut-glass blanks.
-
-"Show me," Tareya said.
-
-He placed the strong form under the reading lens. Then he held his signet over the northern cup and nodded toward her hand.
-
-"Not with mine," she said. "Use the blanks."
-
-He set his signet down on the slate, took two pieces of cut glass from the tray, and fitted them into the northern cup and the cup beside it. The array read their positions. White light gathered into a crowned hawk, Osvan's house herald, and red shaped itself into Tareya's fox. Under the strong form's arrangement, the fox passed beneath the hawk's wings. Its three hill stars rose into the crown and disappeared.
-
-"And my assent?" she asked. "Where does that go?"
-
-"Recorded with mine as a unified filing."
-
-"So could anyone ever read my part by itself?"
-
-He did not answer.
-
-Tareya took off her ring.
-
-The projected fox vanished from her hand. Across the palace, red relay light ceased in window after window as the portable signet stopped offering a current registration position. The ring went cold in her palm, ordinary gold around an engraved stone.
-
-The chamberlain's fingers twitched toward the bell cord. He did not pull it. Beneath the unlit crown, the pale bars still stood.
-
-Osvan stood on the far side of the slate table. He could have invoked the delay clause. He could have asked the chamberlain to witness confusion, illness, storm duress—eleven contingencies, perhaps more. Instead he picked up the strong form.
-
-He tore it once through the embossed crown. The rain took one half from his hand and slapped it against the copper shutter.
-
-"That copy was registered," the chamberlain said, his voice clipped thinner than before. "It will require a destruction minute."
-
-"Write one," Osvan said.
-
-"On what authority?"
-
-Osvan looked at the dead gold in Tareya's palm. "Mine. While I have it."
-
-He lifted the two blanks out of their cups and placed his own ring in the northern one.
-
-The crowned hawk filled the floor alone. Without her supporting herald, its outer line flickered where the contested count remained incomplete. The device registered that Osvan Rhel had placed a signet at a particular cup at a particular time.
-
-The chamberlain pulled the bell cord once. "Sole royal placement witnessed."
-
-Osvan's fingers stayed spread on the slate. "There are four likely challenges if I file without a supporting marriage. Two can be answered by old household precedent. One delays the accession hearing. One—"
-
-"Osvan."
-
-He stopped.
-
-"Do you want me to stay married to you?"
-
-Rain ticked against the brass arms. The lamp tender went very still behind the canvas. Tareya's attendant kept blotting vellum.
-
-"Yes," Osvan said.
-
-"Why?"
-
-He looked toward the torn form, ready perhaps to retrieve policy from it. Nothing remained there but wet fibers.
-
-"I need the March," he said. "I need someone the council did not choose. I need—" His breath caught on the next count. "I would like the chance to learn which door you use. I don't know what that is worth to you."
-
-Tareya set the ring beside the parallel form. "Open the relief compact."
-
-The chamberlain unfolded it on the slate and uncapped the ink. Osvan fitted one blank into the southern cup, opposite his ring. The fox returned on its own arc. Hawk and fox crossed at the center of the array, red passing through white, neither swallowed. Tareya's three stars remained visible above the Solvane line.
-
-Osvan drew the compact toward him and began listing before anyone asked. "Crown engineering corps for thirty days. Up to twelve heavy draft teams. Slate from the eastern quarry allotment. Two thousand measures of grain at winter reserve price. Military road access without billet rights in Solvane villages. Review after thirty days."
-
-"Who directs the crews once they're inside the March? Not your engineer, I hope."
-
-"Your road wardens. With an engineer empowered to refuse an unsafe order."
-
-"Fine. Who pays?"
-
-"The crown pays transport and wages. Solvane pays materials at cost over three years." He hesitated over the next line. "If I fail the accession hearing, the debt is owed to the royal treasury, and it may not attach to your title, whoever follows me."
-
-"Write that last part."
-
-He wrote it himself, his letters losing their courtly slope as the pen hurried. Tareya added road stone, bridge chain, and seed grain to the list. She struck military carts from village greens and gave them the abandoned wool yard instead.
-
-"And five years without tolls for March carts on the crown roads," she said.
-
-"Five." He did not look up from the page. "The toll board will have me in front of them before the king's physicians do. One year."
-
-"Your wagons come back from the March empty. Two years, and they carry our salt home with them."
-
-"Salt isn't relief."
-
-"It is if I can't get it to market."
-
-He looked at the grain line, then at her. "Two years. Salt on the return journey only. The wagons don't wait for it."
-
-"Two years," she said. Neither of them called it generous.
-
-The chamberlain supplied dates. Tareya's attendant sanded wet ink. The lamp tender announced, "South mirror slipping," and climbed a short ladder to tighten its clamp while the hawk and fox bent across the floor.
-
-"Seven minutes," the chamberlain said.
-
-Tareya read the compact from the first word to the last. Osvan began to speak twice and stopped both times. At the debt clause, she changed *may not attach* to *does not attach*. At the household clause, she added that residence at Lumespire created no transfer of jurisdiction.
-
-"One question," she said.
-
-Osvan's face had gone pale beneath the rain. "Yes."
-
-"If I keep rooms in the east apartments, who chooses my keys?"
-
-His answer took longer than any law should have required. "You do."
-
-"Put it in the household minutes. Not the marriage compact."
-
-The chamberlain made the note.
-
-Osvan signed the relief terms and pressed the emergency seal beside his name. Then he put the pen down, lifted the blank from the southern cup, and stepped away from the array, leaving that cup empty.
-
-No one urged her.
-
-Tareya thought of the northern farm bridge, gone into black water. She thought of single carts feeling for the east road, of six rooms chosen without her, of the fox erased beneath white wings. She thought, too, of the strong form tearing in Osvan's hands before he knew whether she would offer him anything in its place.
-
-She slid her ring onto her finger. Red light returned, first against her skin and then along the distant towers. Then she drew it off again.
-
-She did not place it beside his. She set it into the southern cup assigned by the parallel form.
-
-The fox ran out across Lumespire. The hawk held its separate height. Their paths crossed above the central slate, and the relay carried both patterns into the rain.
-
-The chamberlain pulled the bell cord twice. "Separate placements witnessed. Parallel household registered."
-
-The last pale bars under the crown went dark.
-
-Tareya took her ring from the cup and put it back on. The gold was cold from the rain.
-
-"Two ledgers," she told the chamberlain. "The palace copy of Solvane storm roads for the last five years, and the crown corps dispatch ledger. Send them to the east apartments."
-
-"Before breakfast?"
-
-"Before breakfast."
-
-Her attendant gathered the signed compact into oilskin. "Which room in the east apartments?"
-
-Osvan looked at Tareya.
-
-Below them, relay shutters opened one by one, passing a red fox and a white hawk toward opposite edges of the city.
-
-"The one with the largest table," Tareya said. "We have roads to mark."
+He brought out a second napkin. The cake inside had been flattened to the thickness of a letter, but there was jam between the layers. She broke it in two and gave him the bigger half.

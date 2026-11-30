@@ -1,315 +1,121 @@
----
-title: "The Other Twin"
-slug: "the-other-twin"
-created: 2026-08-13
-created-at: 2026-08-13T13:15:52-04:00
-canon: false
----
+My voice cracked. June stopped singing so fast I heard the refrigerator come on.
 
-# The Other Twin
+“Do it again,” she said.
 
-When we were little, brushing our teeth took ninety seconds. My sister worked the caps, I ran the tap, and both hands knew the route from cup to mouth without either of us looking down. She spat first. I leaned us in. She caught the towel while I shut off the water. We were so good at it that our mother sometimes stood in the bathroom door and watched with the soft, useless pride other parents saved for piano recitals.
+“I didn’t do it on purpose.”
 
-By fourteen, the same sink could hold us hostage.
+“You sounded like Dad starting the lawn mower.”
 
-That morning, my sister had the left hand pressed flat below our collarbone. The ache had started as a bruise with no bruise, then spread until the seam of our pajama shirt hurt. Our chest looked fuller beneath the cotton. Under my own chin, three dark hairs had become eleven. I had counted them while she slept and then felt ashamed, though not ashamed enough to stop being pleased.
+I tried to make the noise again. I couldn’t. The next morning I said *pass the butter* and there it was, right on *butter*.
 
-“Razor first,” I said.
+For thirteen years, singing had been the thing we did best. I had the left hand and foot and June had the right. We’d learned to walk by saying *me, you, me, you* until Mom begged us to do it in our heads. We still needed a countdown to jump. Singing was easy. We each had a head and a throat, and we could match a note so closely that when one of us stopped the other could keep going and nobody would hear the join. We used to do that in church to see if we could get through a whole hymn while each singing only half of it.
 
-“Soft bra first.”
+Then I grew six black hairs on my chin, we got breasts, and one morning in April I woke June up by saying, “There’s blood in our shorts.”
 
-Both were waiting beside the soap. She moved the left hand toward the folded bra. I moved the right toward the razor. Our shoulders turned in opposite directions, and the pull through our spine made both arms stop.
+She picked her head up off the pillow. “How much?”
 
-“It takes thirty seconds.”
+“How much is normal?”
 
-“It hurts now.”
+“I don’t know. I skipped that video because you were making the duck noise.”
 
-I looked at her in the mirror. Her hair was pinned away from her face with two yellow clips. Mine stuck up where I had slept on it. Between our necks, the pajama collar had twisted sideways.
+We yelled for Mom. Later, in the bathroom, June read the instructions on the pad while I held our shorts up out of the way. The instructions assumed you had both hands to yourself. We got it on crooked and had to start over.
 
-“Fine,” I said, but too late to make the word kind.
+By May I was wearing our green zip-up everywhere. At lunch one day June unzipped it.
 
-We put on the bra. It did not belong to her half of us, because there was no half to put it on. The band went around our ribs. I felt the pressure when she fastened it. She felt me stiffen.
+“I’m hot,” she said.
 
-Afterward, she held the razor under the hot tap while I shaved eleven hairs from my chin. She did not complain. That was how I decided we had been fair.
+“So am I.”
 
-I was still using that arithmetic in October.
+She waited for me to hear myself. I zipped it back up anyway.
 
-The next time the sink held us was the morning we caught the early bus. At the mirror, she chose a green shirt that curved instead of hanging from us. I kept the shadow on my jaw. This was supposed to count as one choice each. She tugged the hem smooth; I opened our jacket halfway. We looked like an argument assembled from the lost-and-found.
+That afternoon she used her hand to write *I LIKE THEM* on the condensation on the bus window. I knew what she meant. I looked out past the words until the bus turned and the sun dried them.
 
-“The jacket’s crooked,” she said.
+At our next appointment Dr. Shah gave each of us a sheet of paper. “Write down one thing you’d like me to help with,” she said.
 
-“The shirt’s doing that.”
+June covered hers with her elbow. I wrote *make my chest flat*.
 
-“No, your hand is.”
+Dr. Shah asked if she could read the answers aloud. We both said yes. June had written *I want Cal to let me take the jacket off*.
 
-I fixed it, and we went downstairs. Our mother knelt by the front door and pulled the laces tight on our left shoe while we stood in it.
+I’d expected her to write something about the cramps. I had a whole argument ready about the cramps.
 
-“Bus in six minutes.”
+“Can you do what he wants?” June asked.
 
-“Five,” I said.
+“A compression top can make your chest look flatter in clothes,” Dr. Shah said. “We can talk about how it feels, and how long you’d both be comfortable wearing one.”
 
-“Then you’d better not spend one correcting me.” She double-knotted the lace and stood. “Lunch is in the front pocket. Pads are in the inside one.”
+“Every day,” I said.
 
-My sister said, “I put them there.”
+“Every day sounds like a lot,” June said. “You know I can feel our ribs.”
 
-“Good. Move.”
+Of course I knew. When we were nine, she’d had a loose tooth and I’d spent a whole afternoon eating crackers, because I could. The following week I fell off a scooter and she was the one who woke up crying when we rolled onto our bruised hip. There were days I thought I knew where the line ran.
 
-Outside, wet leaves pasted themselves to the pavement. Walking had once been our best trick. We did not each own a leg; a step began as a shift we both had to feel coming. When we agreed on the destination, the agreement traveled down our back and gathered itself into knees, ankles, toes. Since our hips had begun changing, the old signals arrived at the wrong angle. We had to think about curbs.
+Dr. Shah put my piece of paper down where both of us could see it. We left with another appointment and a sample of pads that stuck considerably better than the ones Mom bought. In the parking lot June asked if I wanted to stop for fries.
 
-At the bus shelter, a man in a reflective vest slid along the bench to make room for us. His eyes went to our chest, then to my sister’s face.
+“I want you to quit being nice to me for about ten minutes.”
 
-“Morning, girls.”
+“I wanted fries,” she said.
 
-“Morning,” I said.
+Our school concert was the following Thursday. We’d signed up in February to sing the same song we’d done at the library Christmas party. In February we could still hit the high note if we took a breath in the same place. Now every time we got to it I either squeaked or disappeared.
 
-My sister’s head turned toward me. “He wasn’t talking to you.”
+June kept stopping us to go back.
 
-The bus hissed at the curb. I shifted forward before she did. She had turned back to give the man her own “Morning.” Our left foot met the step, and the right struck the metal edge. Pain went up both legs. We caught the rail with both hands and hung there for one ugly second, our weight behind us and the line of students behind that.
+On Wednesday, the fourth time she did it, I sang the last line low. I’d found that voice a couple weeks earlier, humming under my breath. There was a place down there where my voice came out clear and steady. I’d started saying things twice at home just to hear them.
 
-“You okay?” the driver asked.
+“You can do that?” she said.
 
-“We’re fine,” I said.
+“Sometimes.”
 
-“I’m not,” my sister said at the same time.
+“How long have you been able to do that?”
 
-The driver got out of her seat. She planted one hand under our elbow, waited while my sister looked down at the step, and said, “Ready?”
+“A couple weeks.”
 
-My sister nodded. I waited for the breath we used before stairs. We climbed.
+She looked down at our shoes. “I thought you hated it.”
 
-At the back of the bus, she examined the darkening patch on our shin.
+I had hated it when it happened in math and Mr. Keene said *excuse me, sir* in a voice deep enough to make the whole back row laugh. In the shower I’d been singing the jingle from a carpet commercial because it was the only song I could think of that belonged entirely to me.
 
-“I wasn’t trying to trip us,” she said.
+“I like it when it works,” I said.
 
-“I know.”
+June nodded. Then she asked, “Do you still want to sing tomorrow?”
 
-“You moved.”
+I’d assumed I’d have to be the one to say it. If one of us said *stop*, both feet had to stop. We’d made that rule after she got us onto a diving board I’d spent all morning saying I didn’t want to go on. We’d stood there for eleven minutes while the line behind us got longer, until we figured out the only way off without jumping was for both of us to turn around.
 
-“The bus was here.”
+“Do you?” I said.
 
-She pulled the jacket closed over the green shirt. “You told her we were fine. I wasn’t.”
+“Yeah.” She rubbed her thumb over the zipper pull. “I’m going to miss hearing you up there with me.”
 
-I watched rain stitch the window. By lunch, I had converted the fall into a problem with preventable inputs: wet pavement, changed balance, distraction. I did not include myself.
+“I’ll still be right here.”
 
-The third time the sink stopped us, there was blood in our underwear.
+“I know where you’ll be, Cal.”
 
-Our mother had explained what might happen. There was a box beneath the sink, pain medicine in the cabinet, a heating pad folded in the linen closet. Preparedness turned out to be small beside the fact itself. The cramps had woken both of us before dawn, squeezing low in our shared belly and releasing just long enough for hope to become stupid.
+We sat for a while. Then I asked her to sing the first line. I came in underneath on the second. I picked a bad note and June stuck a finger in her ear.
 
-We braced both hands on the porcelain. “Get Mom,” my sister said.
+“Do you mind?” I said.
 
-“We know what to do.”
+“I’m trying to hear mine.”
 
-“Get her anyway.”
+We did it again. At the end she took her finger out.
 
-I called. Our mother came in wearing one slipper and carrying her glasses. She took in the underwear, my sister’s face, my face.
+The next evening in the music room, June had a yellow ribbon in her hair and I had a tie. I’d held the skinny end of the tie while she did the knot. For the ribbon she’d held one loop and I’d done the rest by feel. In the mirror it looked like a bow you’d find on a chicken at the county fair, but she said she liked it.
 
-“Toilet first, and get cleaned up,” she said. “Then heat. School can wait.”
+I still had the green jacket on. It hung open over our shirt. I’d pressed the shirt myself that afternoon, which meant June had stood in front of an ironing board for twenty-five minutes while I learned what steam did.
 
-She showed my sister where to place the pad and gave me the job of holding the waistband out of the way. Later, with the heating pad across our abdomen, my sister asked for toast. I wanted the curtains shut. She watched a cooking video with the sound low while I tried to sleep through cramps that felt insultingly ordinary.
+When the stage manager pointed at us, June said, “Can I take the jacket?”
 
-Over the next three months, ordinary things multiplied. Shirts that fit at breakfast chafed by last period. Sweat gathered beneath new folds of skin. My voice dropped more than my sister’s, though hers broke sometimes in the middle of a word and made her go silent. Hair thickened on our legs and under our arms; more appeared along my jaw and a faint strip above her lip. She plucked that strip. I asked her not to use my good tweezers. She said we had one face each but apparently communal tweezers.
+I looked at the strip of gym floor between the curtain and the microphone. Every kid in eighth grade knew exactly what we looked like. I’d somehow managed to believe that if I kept the jacket zipped, I could choose how much of us they saw.
 
-We still made jokes. We fought over music while folding laundry. She made me watch six episodes of a baking competition and then fell asleep before the final. I finished it and lied about who won. She knew before breakfast.
+“Give me a second,” I said.
 
-But one choice each had only worked because a choice ended when the day did. The green shirt came off. My stubble could be shaved. Our chest did not flatten overnight, and bleeding did not become hers because the calendar had her handwriting on it.
+She did. The stage manager moved his finger closer to our faces, in case we’d missed it.
 
-Our mother called a specialist after each of us asked her separately. She showed us the appointment time on her phone.
+I pulled my arm out first and held the jacket while June slipped her arm out. She took it from me and handed it to him. He was still holding it out in front of himself when we walked on.
 
-“Thursday, three forty,” she said. “I can collect you from school.”
+The accompanist played the introduction. June missed her entrance.
 
-“What kind of specialist?” my sister asked.
+In all our years of singing together June had never missed an entrance. Her mouth was open. I could hear her breathing.
 
-“I don’t know what they call it. She’s read the scans your regular doctor sent, and she wants more.”
+So I sang the first line, down where I’d been practicing. I could feel the note humming in our chest. On the second line June came in above me, so loud I almost laughed into the microphone. Her hand found mine at our waist. From the seats it probably looked like we were standing there with our hands folded. She had two of my fingers in a grip I was going to have to speak to her about later.
 
-At the clinic, the receptionist handed us a clipboard with one form. Our mother handed it back.
+We got to the high note. June went up for it, and I held the low one. All those years I’d thought the best thing we could do was sound like one person. Now I could hear every little bit of her voice, including the breath she always took too late, because mine was somewhere else.
 
-“Two patients,” she said.
+The piano stopped. One of us was supposed to let go first. We hadn’t worked out which.
 
-The receptionist looked at the single insurance number, then at us. “There’s one chart.”
-
-“Put two questionnaires in it.”
-
-The woman considered the waiting room behind us, where no one had volunteered to become less impatient. Then she found another form.
-
-We completed them one at a time because handwriting required both hands to agree. My sister answered first. I steadied the page and let her choose the words. Under WHAT CHANGES ARE TROUBLING YOU? she wrote, People look at him and decide I’m not here. Then she added, Hair. Voice. Speed.
-
-I wrote, Chest development. Menstruation. Unpredictability of final traits.
-
-She turned her head to read it sideways. “Final traits.”
-
-“It asks what troubles me.”
-
-The clinician brought the two forms into the examination room and placed them side by side on her desk. She spoke slowly, but not in the sugary way adults sometimes used when they thought our body had made our minds younger.
-
-“I’ll ask some questions twice,” she said. “Not because I expect the answers to match.”
-
-“We’ve already compared—” I began.
-
-She lifted one hand, not high. “I’ll ask you on your own in a minute.” She turned to my sister. “What change would you most want to slow right now?”
-
-“The hair. On our body, and this.” My sister touched above her lip. “And my voice. It goes wrong and people laugh before I finish.”
-
-The clinician made a note. “What change would you be sorry to slow?”
-
-My sister’s hand moved to our sternum, then dropped. “Our chest. Maybe. I don’t know yet.”
-
-“All right.”
-
-Then the clinician turned to me.
-
-I had prepared. “If development continues at the current rate, I want to know the likely range of outcomes, the probability of further breast growth, whether menstruation will regularize, and which interventions preserve later options.”
-
-My sister shifted in the chair. Our knee knocked the underside of the desk.
-
-The clinician waited. “Which change would you most want to slow right now?”
-
-“Breast growth.”
-
-“And which would you be sorry to slow?”
-
-I rubbed the place beneath my jaw that was rough by afternoon. “My voice. The hair.”
-
-That answer looked very small beside all the ones I had brought.
-
-The clinician showed us a diagram made from our own scans. Most of it was lines and pale shapes that meant little to me. She kept her pen on the parts that mattered. One circulation. Several kinds of tissue responding at different rates. In our particular body, she said, a monitored course of temporary suppression might slow the signals driving further changes. It would not assign one set of effects to my sister and another to me. It would not reverse what had happened. If we stopped, development might resume, but she could not promise its timing or direction.
-
-“How much time would it give us?” I asked.
-
-“I can give you monitoring intervals. I can’t give you a guaranteed future.”
-
-“But on average—”
-
-“Your scans aren’t an average.” She checked the clock. “There are also reasons to continue without medication. There are costs either way. I don’t need a decision today.”
-
-My sister had gone still. The clinician laid her pen sideways across the diagram and waited.
-
-Finally my sister said, “If we pause it, I don’t stop being a girl?”
-
-The clinician’s gaze stayed on her. “No. It might slow the hair and your voice. You would still be a girl.”
-
-My sister nodded once. I had a better, more complete version of the question in my head. For once I left it there.
-
-The worst fight happened six days later, over a charcoal shirt.
-
-It was large enough not to pull across our chest. That was why I had put it on the bed for the school winter concert. My sister had chosen a red top with a square collar and sleeves that made lifting our arms difficult.
-
-“Charcoal,” I said. “We’ll be onstage for nine minutes. It reduces the number of things people can decide from a distance.”
-
-“About you.”
-
-“About both of us. Fewer wrong guesses overall.”
-
-She picked up the red top with our left hand. “I want this one.”
-
-“You’ll hate it when they stare.”
-
-“They stare now.”
-
-I began unbuttoning the shirt we wore. She did not help. The right hand fumbled the third button while the left stayed closed around red fabric.
-
-“Can we solve the immediate problem?” I asked. “Nine minutes, lower visibility, no restricted shoulders. Then in January we reassess after the next appointment.”
-
-“My shirt,” she said. “My chest.” Her voice broke on the next word, and she started it over. “My nine minutes.”
-
-“There is no version where either of us gets everything.”
-
-She looked down at the red sleeve gathered in our fist. “I know.”
-
-“Then help me.”
-
-“No.”
-
-I pulled the open side of our shirt. She held the other. The cloth tightened behind our necks. We had undressed through arguments before, but not with both of us insisting our body go somewhere different. Our elbow caught under a sleeve. Balance tipped toward the dresser, and one knee locked while the other tried to bend. The corner rushed at us in the mirror.
-
-“Stop,” my sister said.
-
-I was still talking—something about falling if she would not coordinate—when our palm slapped the dresser top hard enough to rattle the hairbrushes.
-
-“Stop.”
-
-This time I did. We stood half inside the shirt, breathing too fast. Our shoulder burned where the seam had twisted. The concert was in forty minutes. The red top lay on the floor.
-
-Our mother appeared at the door. She saw the trapped elbow and came close, then waited.
-
-“Help?” she asked.
-
-My sister said yes. I could not get enough breath for the word, so I nodded.
-
-Our mother freed the cloth from behind our necks. She did not ask who had started it. She laid the charcoal shirt on the chair, put the red top beside it, and set one of her soft black cardigans between them.
-
-“I’ll call the school,” she said.
-
-“We can still make it,” I said.
-
-“You can. You don’t have to. Tell me in ten minutes.”
-
-After she left, my sister sat us on the bed. The sudden drop made the mattress springs complain.
-
-I tried again. “If we list the costs—”
-
-“I need it to stop getting faster.”
-
-“That doesn’t decide the shirt.”
-
-“I’m not deciding the shirt.” She rubbed our caught shoulder. “I need this to stop getting faster.”
-
-The clinic packet was on the desk. Until then, I had treated a pause as her proposal and therefore as something I had to measure against my losses. I pictured my voice fixed where it was, a beard that might never become more than a little roughness along my jaw. I pictured our chest continuing to change while I collected better numbers. I did not want either one.
-
-“I don’t want to lose what’s happening to my voice,” I said.
-
-“I know.”
-
-“And you don’t want to lose—”
-
-“Don’t finish it.”
-
-Our hands rested open on our knees. I let them.
-
-We missed the concert. Our mother brought dinner upstairs on a tray because neither of us wanted the kitchen table. She put down two forks with one plate of pasta.
-
-“Ten-thirty bedtime,” she said. “Appointment packet’s on the desk. Cardigan can go back in my closet tomorrow.”
-
-At the door, she stopped.
-
-“Mom?” I said.
-
-“What?”
-
-I had wanted her to tell us what was fair. My sister was watching the steam rise from the pasta.
-
-“Can we use your phone after dinner?” I asked. “For two recordings.”
-
-“Yes.” She left the door open a hand’s width.
-
-We made the recordings separately. My sister spoke first while I kept my mouth shut and looked at the dark window.
-
-“I like our chest changing,” she said into the phone. “I don’t like bleeding, but that isn’t the same thing. I hate the hair on my face. I hate people hearing my voice crack and looking at him. I don’t want every week to take something before I know if I wanted it. I want a pause.”
-
-She stopped the recording herself.
-
-On mine, I began with likely outcomes, crossed them out aloud, and began again.
-
-“I like my voice. I like shaving, which is stupid because I’ve cut my chin twice. I don’t want more chest growth. I don’t want another period. I want a pause too. Not forever. Now.”
-
-At the second consultation, the clinician listened to both recordings. She asked my sister whether “pause” still meant the monitored temporary course they had discussed. Then she asked me. Two yeses entered the same chart. Our mother scheduled the first follow-up before we left.
-
-Weeks after the course began, our chest still pressed against the soft bra. My chin still needed shaving. Blood might come again before the clinician could tell whether anything had slowed. At school, strangers continued to pick one of us from a distance and misplace the other.
-
-At the sink in February, my sister set down the tweezers beside my razor.
-
-“Hold still,” she said.
-
-“One above your lip.”
-
-I leaned our weight toward the mirror while she plucked the dark hair above her lip. Her eyes watered.
-
-“Done,” I said.
-
-“I know.” She rinsed the tweezers. “Your turn.”
-
-She held my chin steady while I shaved. Halfway through, our mother called that the bus was in four minutes.
-
-“Five,” I called back.
-
-My sister reached for the yellow hair clips. “Don’t start.”
-
-I wiped the remaining soap from my jaw and left one side rough. She clipped back only half her hair. We grabbed our bag, missed the towel, and went.
+June squeezed my fingers again, so we kept singing.

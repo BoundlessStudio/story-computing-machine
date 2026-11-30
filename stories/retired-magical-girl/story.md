@@ -1,99 +1,145 @@
----
-title: "The Last Loop"
-created: 2026-11-07
-canon: false
----
+The first thing Mom said when the school bus started floating was, “Oh, hell. I hemmed that.”
 
-# The Last Loop
+She meant the sky. There was a line in it above the intersection, straight as a mark on a cutting table. At one end it had split open. Through the opening I could see stars, even though it was four in the afternoon and I was standing outside our alterations shop holding two iced coffees.
 
-I got my permit at eleven in the morning. By four, Mom had made me drive past the same red mailbox so many times that its owner came out to see what we wanted. I waved. Mom said, “Two hands, Nola,” and gave him the little apologetic wave she usually reserved for people who'd caught us in the wrong seats at the movies.
+A lunch box shot past me. Then the bus rose high enough that I could see all four tires turn.
 
-The next time round she told me to take a left at the box and keep going up. I'd never been up that road. We passed a sign for a lookout with the face of it peeled white by the sun. I wanted to take the curves at a speed that felt like I was getting somewhere, but every time the car nosed downhill even a little, Mom slid her right heel out and took hold of the door handle. For all the good it did her she could have stayed home and pulled on a cupboard.
+Mom took both coffees out of my hands and set them on the sidewalk. She dug a pink plastic compact out of her apron.
 
-“Does that help?” I said on the last bend.
+“Is that why you never let me borrow your blush?”
 
-She looked down at her hand. “No,” she said, and kept it there until we pulled into the lookout.
+“Pretty Guardian Hemlock,” she said into the compact, with the expression she wore when a website made her read a password aloud. “Let’s make it pretty.”
 
-There was a low wall on the town side of the lot, with a gap where the footpath went down the hill. I parked well back from it. Mom got out and took her old red glasses case with her. It had one hinge and a pattern of little dents where I'd chewed it as a baby. I was relieved when she went to the wall. I thought she needed a minute without me.
+Pink light went up her body. Her work shoes turned into white boots. Her apron became a short, stiff skirt with six yards of ribbon hanging off the back. A little crown appeared over her bifocals.
 
-“Come see,” she said.
+For a second we just looked at each other.
 
-The lot was hot enough to smell of tar. Down in town, roofs caught the light in uneven rows, and there was a tram coming across the high span. I tried to guess which of the red roofs belonged to our house. Mom opened the case. Inside, where I'd expected to see her reading glasses, there was a length of pink ribbon rolled around itself so neatly I could see its white edge going all the way into the middle.
+“I was fifteen when I picked it,” she said.
 
-She thumbed the end loose and drew it through her hand. It went on coming long after there should have been any left. She flicked her wrist. The ribbon cleared the wall, rose on its edge, and made a bend high over the tram. It kept going, through a drop and up into a huge last loop, before it came around and pointed its nose back toward us. The very far bits looked thin enough to have been drawn on a window.
+“The name or the skirt?”
 
-Mom put her hand through a little loop at the end she was still holding and stepped into the gap in the wall. Light ran up her arm. The wind snapped the loose edge of her grey jacket. I saw pink satin on the next snap, and when she pushed her cuffs back there were stars all along the lining, so bright they showed through the cloth. On her feet were pointed white boots with pink wings at the ankles, the kind a kid would draw if you'd asked her to design boots for running on the sky.
+“Both. I had a very bad year.”
 
-I knew those boots. Everybody in our sixth-grade class had seen the film of the tram that came off the high span. It was old enough to be blurry, but you could see Comet Lace draw a great U of pink under the falling tram. When the tram hit it, the ribbon bowed nearly to the street before she pulled it level. For a second just before the catch you could make out the girl herself, one hand drawn close to her hip and one heel out in front of her. I'd just watched Mom do that on every bend up the hill.
+Then she jumped.
 
-“Comet Lace?” I said.
+She caught a handrail on the back of the bus as it tipped nose-up. Inside, somebody screamed. Mom yanked one of the ribbons off her skirt and fed it around the rear axle. The ribbon went on coming, spilling pink over the street until the free end slapped me in the mouth.
 
-“I was, yes.” She looked down at herself. “I forgot about the wings.” She pulled at one with her free hand and it sprang back against her boot.
+“Tie it to the hydrant!”
 
-“You were a magical girl.” I had to say the whole thing out loud to see if it sounded as strange as it felt. “You. How long?”
+The ribbon felt like satin. The bus weighed whatever a bus weighed, plus the driver and the kids whose faces I could see pressed to the windows. I wrapped it twice around the hydrant and tied the knot Mom used to bundle winter coats for pickup.
 
-“Seven years. I retired two summers before you were born.”
+The line snapped taut. The hydrant gave a little shiver.
 
-Behind her, the ribbon gave a little shiver all the way out over town. I put a hand on the wall. It was as solid and unremarkable as it had been when we got there.
+“Again,” Mom yelled.
 
-“Does Gran know?”
+I tied it again.
 
-“Gran cut out the wings.” Mom crooked her ankle to get a better look at them. “She said I should have made them bigger. I told her I had to get through doors.”
+Mom got the rear emergency door open. A boy hung in the opening by both hands, his sneakers pointing at the stars. She took him by the back of his trousers and slid him down the ribbon. I caught him under the arms. He hit me hard enough to knock us both onto the curb.
 
-There was so much I could have asked that for a minute all I could think was that I had a picture of Comet Lace in a shoebox somewhere. I'd drawn it for school. Mom had helped me make the wings the same size.
+“Do you have my lunch box?” he asked.
 
-“This was my first route.” Mom held up the little hand loop. “I used to come up here with a pocketful of ribbons and fly until my legs shook. The way I've laid it, you can hold on and coast all the way around to here. It carries you like a slide.” She indicated the start at the gap and the place where the far end dipped into the lot. “Once you ride a ribbon, it wears away behind you. I've been keeping this one coiled up.”
+“I saw it go up.”
 
-“You want me to go on it?”
+“My mom’s gonna kill me.”
 
-“At the permit office you said you couldn't wait to be able to go somewhere. I thought you'd like to see the first place I could.” She was looking at the far end now. “We can just look at it from here, if you like. Then I can wind it back up.”
+“Mine’s the one in the skirt. We can ask her to talk to yours.”
 
-The enormous loop was the only bit of the ribbon that didn't look made for getting anywhere. It went up out of the course and doubled back on itself like the swirl on a soft ice cream. “What's that bit for?”
+He turned to look. Mom was coming down the ribbon with two kids tucked under one arm. One of them wore a hearing aid with little purple dinosaurs on it. She had her eyes squeezed shut, and Mom was saying, “You can keep them closed. I’ll tell you when there’s pavement.”
 
-“That's where you see the roofs upside down. At the very top you get a second where it looks like the whole town might fall off the hill.” She drew her chin back, the way she did when she wanted to keep a smile in. “I added that when I got better.”
+The driver came down last, holding his clipboard against his chest. He counted the kids twice before he sat down.
 
-“Why'd you stop?”
+By then the opening had spread the width of the intersection. The bus was on its side above us, tethered by its rear axle. Across the street, the bolts holding down a newspaper box began to come out one at a time.
 
-Mom ran her thumb back and forth over the edge of the loop in her hand. “Every call started with three notes from my dispatch box. By the end I heard them when the microwave went off.” She picked a speck off the satin at her wrist. “I handed in my box. On the way home I came up here thinking I'd take one last ride. I wound it up again without stepping on. Then I went out for a pizza.”
+Mom checked the knot.
 
-“By yourself?”
+“The ribbon will lower the bus when the pull stops,” she told the driver. “Can you get everyone around the corner?” He got back up, and the kids followed his clipboard.
 
-“Just me. Mushrooms on the whole thing.”
+“What are you going to do?”
 
-She had her face turned into the wind. Her free hand made a little turning motion. I could practically see her going through it.
+She held up the compact. In the mirror was a needle, long and bright as a sliver of ice.
 
-“Come with me,” I said.
+“Same thing I did last time.”
 
-She looked at the single hand loop. “This is built for one.”
+“How many times has the sky opened?”
 
-“I want to see you do it. I mean from up there.” In the tram film I could never make out her face.
+“Twice. I was hoping to keep it at one.”
 
-Mom looked out at the big loop. She slipped her hand out of the little one and went to the other end, where the ribbon dipped into the lot. She worked her thumb under the knot there. She stood that way a long time with her thumb still and the whole pink course shining. When she tugged, the far loop came open. A curve I could have fit half the town inside slipped out of the sky and came running through her hands. She caught the spare length against her hip. It was only cloth again. The course ended out over the roofs now, pointing away from the hill. Mom carried the cloth back to the gap and tied a second hand loop beside the first.
+She pulled a loose thread at her waist. The top layer of the skirt came away into her hand. Underneath it I could see the hem of her work apron.
 
-“Now we can both hold on,” she said. “I'll have to make the turn home while we're coming down. I can show you how I did the tram.”
+“Once I use this up, the boots go,” she said. “There’s a maintenance ladder on the other side. I’ll use that.”
 
-I looked over the wall. “How far did that drop?”
+She was looking at the needle when she said it. I’d spent enough Saturdays watching Mom tell brides that a dress could be let out to know when she was looking at the thing she could fix instead of the person she was lying to.
 
-“Far enough. Ready?”
+“Show me the ladder.”
 
-I slid my hand in. For a second the ribbon felt like any piece of ribbon pulled tight across my palm. Then Mom leaned forward and there was weight in it. We stepped off together.
+She looked up. Beyond the torn edge there was black sky, stars, and the yellow lunch box getting smaller.
 
-The ribbon took us hard around the first bend. I felt it pull at my shoulder, then felt my feet go light. The car and the wall swung out of sight. Below us, a man in a white shirt had stopped halfway across the road to look up. He had a square bag of groceries in each hand. In the time it took me to see what he was looking at, we'd gone over him and I was looking into back gardens I'd never seen, a green bicycle on its side, red sheets on a line. Mom laughed into the wind. I could hear it in little pieces.
+“Last time there were two of us,” she said. “Rita pulled me out before she set the last stitch.”
 
-Behind us the ribbon had begun to break into threads. They hung in the air for a second and went dark. Ahead, at the bottom of the big drop, the strip narrowed to a pink crease. We were going down so fast I couldn't get a breath to call to her. Mom stuck a white boot out. She brought her fist into her hip and I thought, *She's going to catch us there.* I got my feet out in front of me too.
+A spring afternoon ten years earlier came back to me. Mom standing in our kitchen in her socks, crying into a dish towel because Aunt Rita had decided to move to Halifax. At the time I’d thought it was because she’d miss having someone to go to Costco with.
 
-She hauled up on the ribbon. The crease spread into a broad, deep U. I felt the pull in my knees as we went through the bottom of it. Two streets that had been coming right at us swept underneath instead. Mom turned her wrist, drawing the rise around toward the hill. Our speed carried us up until I could see the car again, over the wall and a little to the left.
+“Call her,” I said.
 
-“Straight in from here,” she called. She had to catch her breath. “Or do you want to turn over once? Give me your loop for that.”
+“She’s a dental hygienist in Halifax.”
 
-It was warm where the loop went around my hand. I could have kept it. The wall was right there. Mom put her free arm around my waist and brought the hand with her loop next to mine. I leaned my weight against her arm and let go on her count. For an instant I was holding on to nothing. Then she had both loops in one fist. She rolled her wrist and the ribbon turned with it like the flap of a page.
+“You’re a woman who just flew past a traffic light.”
 
-All the roofs hung above my head with the late sun in the spaces between them. A tram came out onto the span, its windows lit even at that hour. It looked like it could let go of the hill and sail away. I held my breath and waited for it to go. Mom gave me just that long. Then she leaned and put the hill back under us.
+The newspaper box tore free. We watched it go.
 
-My shoes came down on the tar and took three big running steps. Mom landed beside me. Her boots had gone back to the sneakers she wore for driving, and a short strip of pink came away in her open hand. It lost its color from one end to the other and was gone. Mom kept her hand out a moment after. Then she looked at me, panting, and grinned so hard I could see the silver in the back of her mouth.
+Mom looked at the needle. “I can get the whole seam from inside. It’s the only angle where I can catch both edges.”
 
-I took out the keys. I was going to offer them to her, but she'd gone around to the passenger door already. I got us out of the lot and onto the first bend. Mom put both hands in her lap.
+On the bus ribbon, the knot had tightened so hard I could barely see where I’d tucked the end. I thought about all the drawstrings Mom had made me put back into sweatpants. She made me pin one end to the waistband before I started feeding the other through, because the first time I’d let go and pulled the whole thing inside.
 
-“Did you laugh when you caught the tram, too?” I asked.
+“Leave me the ends,” I said. “You sew it loose, get out, and I’ll pull it shut.”
 
-“Oh, no,” she said. “I was the one screaming.”
+“It’ll pull you up with it.”
+
+“So tie me down.”
+
+She looked at me for half a second. Then she bent and picked up the tail of ribbon hanging from my knot on the hydrant. She showed me how to loop it around my waist so it would hold without crushing my ribs. My hands were shaking too hard to copy hers, so she did it herself.
+
+“Last stitch has to cross the first,” she said. “You’ll feel it catch. Pull until it does.”
+
+Then she pressed the loose end of the thread into my hand and flew up into the dark.
+
+From the street I could only see the tips of her boots. The needle flashed in and out. The sky puckered at each stitch. The thread in my hand went hot enough to make me want to drop it. I wrapped it around the sleeve of my sweatshirt.
+
+Mom’s crown fell first. It hit the crosswalk and bounced like a quarter.
+
+Then one white boot dropped out of the opening. There was a foot in it, which was an improvement. Mom wriggled through the gap on her stomach, caught hold of the bus ribbon, and threw me the needle with the other end still in its eye.
+
+“Now, honey.”
+
+I caught the needle and pulled on both ends. The thread dragged my arms over my head. The ribbon at my waist took my weight, then more than my weight. My shoes lifted off the curb. For a second I was as useless as a flag on a pole.
+
+Then the bus driver grabbed me around the middle. He’d left his clipboard with the kids. He planted one foot against the hydrant and leaned back with me. The thread came through in a rush. Above Mom’s head the two edges gathered until there was a single star left, bright enough to hurt my eyes.
+
+I felt the stitch catch.
+
+The star went out. My feet hit the curb. The ribbon unrolled itself from the axle in a long, slow spiral, lowering the bus until the tires touched. Mom slid down the last few feet to the pavement in one white boot and one beige compression sock.
+
+The boy who’d lost his lunch box came over and gave her the crown.
+
+“Thank you,” she said, and put it in her apron pocket.
+
+By the time the fire trucks arrived, the compact was an ordinary compact. Mom opened it once, rubbed a thumb over the empty mirror, and put it away. I brought her the iced coffee. She took a long drink with both hands.
+
+“Did you like it?” I asked.
+
+“The coffee?”
+
+“Being Hemlock.”
+
+She looked up. You could still see the faint pink stitches if you knew where to look.
+
+“I loved the flying,” she said. “Rita and I used to race the last train home.”
+
+I’d never heard her talk about any part of being fifteen like that.
+
+“Did you win?”
+
+“Sometimes we missed our stop on purpose.”
+
+She fished her phone out of her apron and handed it to me. Her hands had started shaking.
+
+“Call your aunt,” she said. “Tell her how you did the last stitch. She’ll want to hear the bit about the sweatpants.”

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] As a gargoyle, life was simple, just ward the manor from evil. But without an heir, the Master of the house cast a spell to bring you to life and named you their sole inheritor. Apart from some hauntings, life's been peaceful for 200yrs, that is until you began receiving letters from the HOA...

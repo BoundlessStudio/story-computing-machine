@@ -1,0 +1,98 @@
+{
+  "started_utc": "2026-11-27T17:33:06+00:00",
+  "finished_utc": "2026-11-27T17:33:15+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s2-048020",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-048338",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c004"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-050652",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-050873",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-051740",
+      "slot": 3,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c005"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-051762",
+      "slot": 3,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c003"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-052125",
+      "slot": 6,
+      "order": 2,
+      "sides": [
+        "c029",
+        "c011"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-052261",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-052906",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "9a740c27eaae104b71bcec760e86c7efd0ebacc09801ffa4d16cac0db90cc055",
+  "error": "Invalid or duplicate trait; malformed response sha256=5bbb6bd56aa3689093f3f1207278a005d9201bc260af88088731e2e14f6b2523"
+}

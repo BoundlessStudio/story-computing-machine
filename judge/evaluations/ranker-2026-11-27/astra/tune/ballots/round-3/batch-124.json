@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s2-050652",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c010",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-051740",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-051762",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c004"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s2-052125",
+      "slot": 7,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c009"
+      ]
+    }
+  ],
+  "request_sha256": "bbb6f0f125ccbd84ca2439a3378eb847cec5da9e9d2e924b88798954f16d78cc",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:10:41+00:00",
+  "finished_utc": "2026-11-27T18:10:48+00:00",
+  "attempt": 2,
+  "raw": "PAIR p001 two fairly\nPAIR p002 two fairly\nPAIR p003 two fairly\nPAIR p004 two sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e33-ceab-7bd3-bf76-c07866b18404",
+  "duration_ms": 7224,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

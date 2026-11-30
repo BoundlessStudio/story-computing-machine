@@ -1,615 +1,115 @@
----
-title: The Unread
-created: 2026-10-23
-canon: false
----
+The first time a card spoke to Mara, it asked her to make a young man leave.
 
-On the afternoon her cards went blank, Meret found a girl inside a wall.
+She had been shuffling. One moment there were kings and horses and bright little swords passing between her hands. The next there were sixty white rectangles, and a voice like someone trying to whisper through a locked door.
 
-She did it sitting on her terrace, with a cold pear on a plate beside her. The girl's father had brought a hammer. After three days of searching, he wanted something he could hit.
+*Please make him go.*
 
-“The old bakehouse,” Meret said. “Behind the drying oven. There are flowers painted on the plaster. Break the blue one.”
+The young man had laid two pennies on her table. He took one back.
 
-“We've been in there.”
+“Is that the price of a reading,” he asked, “or should I keep enough for the ferry?”
 
-“You will hurt your thumb. Your daughter will tell you off for swearing.”
+Mara spread the cards. Even the backs were blank. She turned one, then another, with the mounting embarrassment of a woman trying keys at the wrong house.
 
-He stared at the cards. The little painted mason on the third one was lowering his hammer.
+“What did you want to ask me?”
 
-“She's alive?”
+“Which ferry my mother catches.”
 
-“Go.”
+“The ferries are free today.”
 
-He went. His wife stayed, turning a copper coin over and over between her fingers. Meret left the pear alone. She had seen the woman put both hands over her mouth when the child came up the terrace steps, and she found she wanted to watch it happen.
+“They’re full. The man with the rowing boat wants a penny each.”
 
-While they waited, a royal servant arrived with the evening summons. Meret put it beneath the pear plate. The king wanted the full audience before he sealed the war orders. He had been very particular about that, although she had already given him his victory, his day of return, and the number of his dead.
+By nightfall, the river would take the Lower Ward and seventy-three people with it. Mara had turned that card before the king at breakfast. By noon, crews were carrying people uphill on their backs. At the palace, a clerk had asked her whether the seventy-three included the ferrymen. She had told him the card did not say. He had seemed annoyed with her, as though there were a second page she had neglected to turn over.
 
-Forty minutes later, the girl's father climbed the steps carrying her against his chest. His thumb was wrapped in his neckcloth. The child had lost a shoe.
+“What’s your name?” she asked.
 
-“He said a wicked word,” she announced.
+“Kit Vale.”
 
-Her mother made the sound Meret had heard in the cards, and covered her mouth with both hands.
+The whole spread rustled. The windows were shut.
 
-Meret had been doing this for twenty years. She had foretold three wars, a hundred marriages, the knife beneath a bishop's pillow, and the exact evening on which the king's father would die. The present king had threatened to hang her for that last reading. Later he had ordered his mourning clothes in good time.
+*He was dead,* said a card.
 
-She never accepted payment for a lost child. The mother set the copper down anyway, beside the untouched pear.
+A second voice, smaller than the first, said, *We saw him.*
 
-The terrace wind had loosened Meret's headscarf. She tucked a length of brown hair beneath the purple silk and reached for the deck.
+Kit looked up from the cards. “Was it you Mum saw before I was born?”
 
-Meret was putting away the cards when the stranger came up the steps.
+Mara remembered his mother then. A laundress with wet cuffs who had come to her twenty years ago, when Mara read cards in a room above a pie shop. She had wanted to know whether to take in somebody else’s washing the week the baby was due. Mara had been twenty-two and proud enough of the accuracy of her cards to tell a woman, without even taking her hand, that her son would be born dead.
 
-They were young, perhaps twenty, with brown skin, black hair roughly cut at the jaw, and a green coat shiny at the elbows. There was white road dust in the stitching of their boots. They had waited at the bottom until the family left.
+“You told her exactly what would happen,” Kit said. “No breath. No heartbeat. The midwife went downstairs to wash up. Mum kept rubbing me with a towel till I coughed.”
 
-“Are you closing?”
+Mara looked down. “Why can’t you see him now?”
 
-“For the afternoon.”
+For a moment all sixty cards were still. Then one said, *We don’t know what he’ll do.*
 
-“I've come a long way.”
+Kit put his second penny back on the table. “Mostly I was hoping you’d tell me.”
 
-Meret looked at the coat. It had been mended with three different colors of thread. She took the royal summons from beneath the plate and folded it.
+Through the window, on the hill across the river, Mara could see the royal mint. It had been built over the old spillway, back when the king’s father decided that a dry channel through solid rock was a fine place for a vault. The diversion gate was still there. She had asked about it that morning, and the king’s engineer had told her that opening it would send the whole river through the mint and out into the quarry. He had explained this very patiently, under the impression that she would immediately see why that was impossible.
 
-“One question.”
+“How good are you at turning a wheel?” she asked Kit.
 
-The stranger sat. Meret smoothed the purple shawl over her knees and laid the deck between them. The gold sun on its back shone briefly as she turned it in her hands.
+“How big is the wheel?”
 
-“Your name?”
+“I don’t know.”
 
-“Oreth.”
+“How stuck is it?”
 
-“And your question?”
+“I don’t know.”
 
-“When the king's army is finished, will I have a home to go back to?”
+He considered that. “I’m beginning to see why you charge two pennies.”
 
-Meret dealt the first card.
+She gathered up the cards. They trembled so badly that she had to use both hands.
 
-There was nothing on it.
+Kit had come over the old footbridge. By the time they went back, the water was striking its underside. Halfway across, Mara could see the Lower Ward. The ferries were gone. People waited on the laundry roof, passing children up through a skylight. A woman in a yellow apron stood astride the ridge with one arm hooked round a chimney, reaching into the skylight with the other.
 
-She had seen the moon on that card a moment before. She turned it over. The gold sun was gone too.
+“There she is,” Kit said, and for a moment he sounded proud. Then he ran.
 
-Oreth leaned forward. Meret put a hand over the card, an old habit from readings she did not want a client to see too soon. Under her palm, something gave a tiny, dreadful gasp.
+At the diversion gate, the wheel was as tall as he was. Someone had oiled it recently. The chain securing it was new.
 
-She lifted her hand.
+Kit pulled at the chain. Mara tried the little iron door beside the wheel and found it unlocked. Inside, a ladder went down to a maintenance gallery barely above the water. The gate’s lifting chain ran past it, and there was a long iron lever with a red handle.
 
-The next card was white. So was the next. She spread the rest across the table. The violet backs emptied as they slid over one another, the last gold stars vanishing at their edges. There was no face or border left anywhere.
+“The engineer said it was a counterweight gate,” she called up. “Leave the wheel. Come see if you can move this.”
 
-“Close us,” said a thin voice.
+She drew a card while she waited. As long as Kit was up on the steps, the deck could still see her.
 
-Meret stopped breathing.
+The picture came in slowly. There she was on the gallery with the red handle in her hand. Beneath her, a black square opened in the wall. The next card showed her skirts caught in the bars of the spillway.
 
-The cards had spoken to her before, once a year, in the royal audience. The painted king had a bass voice; the lovers spoke a word each; the child on the Hearth card could make a room of courtiers weep. All were mouths of the same living being. But she had never heard them without asking, and never heard them afraid.
+*Go back upstairs,* the deck whispered.
 
-“Close us. Turn us down.”
+Mara had lived twenty years with that voice, though until today it had never needed words. She had known which roads to take in winter. She had known which men would break her heart and had declined them politely. When her own mother was dying, she had known there was time to finish a cup of tea before going up to sit with her. She had spent years wishing she’d left the tea.
 
-“They are down,” she said.
+Kit came down the ladder. The pictures vanished.
 
-One of the white cards curled at a corner.
+“Can you do it?” she asked him.
 
-“Not that way.”
+He put his weight on the lever. It moved half an inch and stopped. He bent close, then put a finger into the gap where it came out of the wall.
 
-Oreth had gone very still. “What does it mean?”
+“There’s a catch in here. Someone has to hold it back.”
 
-Meret gathered up the deck. It was warm and damp as a small animal held too tightly.
+Mara slipped her fingers into the gap. The catch was a small thing, no bigger than the latch on a cupboard. She could feel it grinding against Kit’s weight.
 
-“I don't know.”
+The cards in her pocket began whispering over one another. They wanted her upstairs. They wanted her to send for the engineer. One said her name in her mother’s voice, and she nearly took her hand out of the wall.
 
-She had told kings that they would lose their sons. She had told a condemned woman the hour of her pardon, and the woman had struck her for making a joke. She had never said those three words at this table.
+“Kit,” she said, “when this opens, the gallery goes under.”
 
-From inside the closed deck, in the voice of the painted child, something whispered, “It has nowhere to look.”
+He looked at the ladder. Then he took off his belt and buckled it around the lowest rung.
 
-“What hasn't?” Oreth asked.
+“Mum says you told her to have somebody with her when the baby came,” he said. He tugged the belt to make sure it would hold. “She always says that part too.”
 
-“Fate,” said Meret.
+Mara pushed the catch in.
 
-The little voice became almost too faint to hear.
+The lever went down. Somewhere above them a weight fell, striking stone once on the way. For a breath the river seemed to lower itself gently into the opening. Then it took the gallery.
 
-“Everywhere but that chair. Everywhere but that chair.”
+Mara caught the belt with one hand. Kit hooked a knee over a rung and caught her with both of his. The deck came out of her pocket in a white fan. By reflex she reached for it with her free hand and felt the wet leather slipping through the fingers of the other. She brought her free hand back to the belt. The cards went white through the bars. Far down the spillway the last one turned, and for an instant she saw the little painted room above the pie shop where she had first laid them out.
 
-Oreth looked down at themself, then back at Meret.
+Then Kit had her by the elbow, and there was a ladder under her boot.
 
-“I'm sitting in it.”
+They watched the river come out the mint’s front doors. A long wooden office desk shot across the courtyard with a man in shirtsleeves sitting on it, holding an umbrella. He made it to the quarry steps, where two other men waded in to get him. In the Lower Ward the water stopped rising. A little while later Mara could see the top of the laundry door.
 
-“Yes.”
+Kit’s mother stayed up by the chimney until the last child was down. On the way to meet her, Kit asked Mara if she thought the king would have them arrested.
 
-“I know how that sounded. I mean, I'm here.”
+“He might,” she said.
 
-Meret looked into their face. A pulse beat at the base of their throat. There was a healing split in their lower lip. They smelled of dust and orange peel.
+“What do we do if he does?”
 
-She could not find the least sense of what they would do next.
+At the laundry, the woman in the yellow apron had taken the lid off a rain barrel and was using it as a table. She had found a loaf somewhere. She was cutting it into slices with a butter knife, and when she saw the two of them she looked down at what was left and made the slices thinner.
 
-Usually the future was quiet around her, unless she went looking for it. It waited like the next room of a familiar house. Now she felt the edge of something that had no other side.
-
-“Has anyone read for you before?”
-
-“Three people. One said I'd spilled something on his cards. One wanted money to lift a curse.”
-
-“And the third?”
-
-“Gave my money back and locked her door.”
-
-Meret laid one card on the table. White.
-
-“For me,” she said.
-
-The violet border returned. The face filled with a painted stair, and beneath it a little silver cup. Meret let her sight settle on an ordinary future: herself entering the palace, a servant offering her wine. She caught the shape of the cup's chipped foot.
-
-Oreth was still sitting opposite her.
-
-“For the man on the scaffold,” she said.
-
-Across the square, a mason in a yellow cap stood on a narrow plank beneath the eaves of a house. A new card showed him falling. Meret felt the sick weight of the fall, the broken wrist, the weeks of work lost. She looked for who would help him afterward.
-
-“What's happening?” Oreth asked.
-
-“That plank will go. The man will catch himself badly.”
-
-Oreth was out of the chair.
-
-“Wait.”
-
-They did not wait. They went down the terrace steps three at a time and ran across the square. Meret rose, the card in her hand.
-
-The mason turned at their shout. One end of the plank slipped.
-
-The picture whitened.
-
-Oreth caught the ladder and drove its top hard against the man's hip. He fell against the rungs instead of into the street. Two tiles smashed beside Oreth's feet. For a moment all three of them, man, ladder, and stranger, leaned at an impossible angle. Then the mason got his hands around the ladder, and Oreth dragged its feet outward until it stood firm.
-
-Meret was halfway down her own steps. She had no memory of starting.
-
-The mason was swearing. Oreth was laughing, a breathless, angry laugh.
-
-“You might have shouted sooner,” they called to Meret.
-
-She looked at the white card in her hand.
-
-In twenty years she had learned to recognize a broken wrist in any deck, at any distance, through grief or drink or a king shouting in her ear.
-
-The mason climbed down with both hands.
-
-Back on the terrace, Oreth took off their coat and drank two cups of water. Their hands shook when they set the second one down.
-
-“It was going to happen,” Meret said.
-
-“The plank did fall.”
-
-“He didn't.”
-
-“Nearly.”
-
-Meret watched them rub a scrape on their palm. The danger had not been an illusion. The tiles lay broken in the square. But the fall she had seen had acquired a cause she could not see, and become something else.
-
-She read the mason again. She saw him that evening, eating with the yellow cap on the table beside him. He lifted a bowl. Both wrists were sound.
-
-The cards had not hidden Oreth's destiny from her. There was none to show.
-
-Oreth touched the edge of the royal summons.
-
-“You're going to the palace?”
-
-“Tonight.”
-
-“Take me.”
-
-“You haven't heard what happens there.”
-
-“Tell me.”
-
-Meret looked toward the royal hill. Above the roofs, the king's red standard moved in the late sun.
-
-At the full audience, she told them, Fate stood above the deck, entire and breathing, its life in the room with her own. She held every card in mind while its pulse pressed against hers; even now the memory made her jaw ache.
-
-“Could you hold it while I spoke?” Oreth asked.
-
-“If it agrees to come. I decide when to let go.”
-
-“Then make it look at me in front of the king,” Oreth said.
-
-“Why?”
-
-“Because you told him he would win.”
-
-“I saw it.”
-
-“And now?”
-
-Meret had no answer ready.
-
-“My town is on the road his army will take,” Oreth said. “We're getting out the good plates for them. Burying the grain. Both. Nobody knows which will help.” They rubbed their palm again. “If he hasn't counted me, what else hasn't he counted?”
-
-“He has counted what I gave him.”
-
-“Then take me to him.”
-
-The deck began to murmur.
-
-“Meret.”
-
-She knew that voice. It was the gentle contralto in which Fate had answered her at her first royal audience. She had asked whether her father would recognize her when she went home. It had said yes. For one afternoon, before his fever took him, he had.
-
-“Meret. In autumn there will be a boy in the north wood. His name is Iven. He will have a green glass marble in his mouth because he is afraid of losing it.”
-
-Meret sat down.
-
-“There will be snow before his family finds him. Unless I show the next reader where to look.”
-
-Oreth's hand withdrew from the summons.
-
-“I found the child today,” said Fate. “You have never asked me for a child I did not find.”
-
-That was true. Some had already been dead. But every one had come home.
-
-The next reader, Meret thought. It knew she understood.
-
-She had read her own death eleven years ago, by accident, while teaching herself how to hold the full audience. Tonight, at the fifth stroke of the sunset bell, she would lie beside the royal table with the standard's spear-point at her throat. Her shawl would be caught beneath its gold head. Her eyes would be open. She had seen it as plainly as she had seen the girl coming up the steps without a shoe.
-
-She had checked the standard's fastenings each year. She had considered burning the Hall. People who tried to avoid a reading generally supplied it with a more elaborate road. Eventually she had stopped spending every evening trying to imagine tonight.
-
-It had comforted her to know that the gift would outlive her.
-
-“I could still leave,” she said.
-
-“Yes,” said Fate at once.
-
-Meret took up the card with the stair and cup and let Oreth's request become her own intention.
-
-The stair vanished. The silver cup went after it. Nothing took their place.
-
-Her heart struck once, painfully.
-
-She did not know whether she would die tonight.
-
-Oreth watched her face. “What did you see?”
-
-Meret put the white card in her pocket.
-
-“Get your coat.”
-
-They climbed toward the palace through streets already dressed for victory. Red ribbons hung between the houses. Outside an armorer's shop, two boys were trying on helmets, shouting through the visors at each other.
-
-Oreth stopped to watch them.
-
-“How many?”
-
-“Three thousand and eighty-six,” Meret said.
-
-“Is that us, or the people we're fighting?”
-
-“Our soldiers.”
-
-Oreth walked on.
-
-Meret had been asked how many of the king's soldiers would die. She had answered the question. The other dead had not appeared in that reading. She had known there would be others.
-
-At the first palace gate, she slid out a card for the guard. She saw his cap come off as he stepped back from the wicket. Then Oreth reached for the iron before he opened it.
-
-The picture vanished. The guard kept his cap on and put his hand on his sword.
-
-“Hands away.”
-
-Oreth let go.
-
-Meret showed the summons. It took five minutes of argument to secure what, a moment before, had seemed assured.
-
-“Tell me before you do things,” she said as they crossed the court.
-
-“I was opening a gate.”
-
-“The guard reached for his sword. Give me a chance to speak first.”
-
-At the inner stair, she saw a page coming down with the silver cup. She guided Oreth aside and caught the page before he turned toward the kitchen. The foot was chipped exactly where she remembered.
-
-“Tell the king I'm here.”
-
-“He knows, madam.” The boy looked at Oreth. “Who shall I say?”
-
-“Oreth.”
-
-“Oreth what?”
-
-“He can ask me himself.”
-
-The page went up the stairs instead of down. Meret lost the next piece of the way.
-
-They waited beneath a painted king who had been dead for two centuries. Oreth examined a tear in their coat.
-
-“You could send me away,” they said.
-
-“I could.”
-
-“You don't look well.”
-
-“I expected to die tonight.”
-
-They looked up sharply.
-
-Meret took the white card from her pocket and told them what she had seen. Oreth listened without interrupting. When she finished, they took the card from her hand, looked at it on both sides, and gave it back. She slid it into the deck.
-
-“And now you don't know.”
-
-“No.”
-
-“Good.”
-
-She laughed. She could not help it. It was an ugly, startled laugh, and it left her trembling.
-
-Oreth stayed beside her until the doors opened.
-
-The Hall of Lots was narrow and very high. The king sat at its far end, with the war orders laid before him and the great seal beside his hand. A guard held the sword of state flat across his palms at the foot of the chair. Captains and ministers stood along the walls. Several had come in their armor.
-
-The audience table occupied the raised floor below the king. It was low enough that Meret could kneel beside it, long enough for her four rows of nine cards. Above it hung the royal standard. The butt of its ash pole rested in a bronze cup on the left pillar; a heavy cord from the right pillar held its gilded iron spear-head up over the place where the reader stood. The red cloth fell behind the table like a second wall.
-
-Meret looked at the cord. She had had it replaced last spring. New white silk, thicker than her thumb.
-
-“You brought someone,” the king said.
-
-“Someone I cannot read.”
-
-“Then you should have brought another reader.”
-
-“No reader could do it.”
-
-A minister smiled. Meret had told him once that his secret marriage would become public. He still behaved as if she had betrayed him.
-
-“We are rather occupied,” the king said.
-
-Oreth stepped forward. “I'm from the border. The east road, below the watch hill.”
-
-The king glanced at a captain, who nodded as if confirming the existence of a place were an answer.
-
-“I want you to hear my reading,” Oreth said.
-
-“You cannot demand the royal audience.”
-
-“I can,” Meret said.
-
-She knelt and laid out the cards.
-
-The first row was white. So was the second. By the time she reached the fourth, nobody was smiling.
-
-“For this person,” Meret said. “Their home, their life, their ending.”
-
-The cards lay empty beneath the windows.
-
-“You have damaged them,” said the minister.
-
-“Remove it,” said the deck.
-
-The king straightened. The minister's mouth closed.
-
-The familiar contralto came from every card at once.
-
-“Remove it from the Hall.”
-
-“My name is Oreth.”
-
-“Captain,” said the king.
-
-Meret looked toward the man at the right-hand door and put a thumb on the Sword card. At the change of subject, a little hand rose on its face; she saw the captain's left arm lift, his right foot turn inward. Beyond that the sight failed. Whatever would happen when he reached Oreth was as blank as the card had become again. She opened her mouth to warn them.
-
-Oreth stepped toward the table instead.
-
-The captain's hand closed on air. Trying to catch them, he struck his shin against the low table and fell. His shoulder hit the edge of the spread.
-
-“Mind the cards,” Meret said, and almost laughed again.
-
-Two guards lowered their spears. Oreth backed against the right pillar, beneath the standard's supporting cord. They had turned pale.
-
-“Enough,” the king said. “All of you.”
-
-The guards stopped. The captain got up with blood on his lip.
-
-“It cannot see what they will do,” Meret said. “Your Majesty, it can't promise you anything about them.”
-
-The king looked from her to the fallen captain, then to the white deck.
-
-“Can you still promise my victory?”
-
-“Ask the source.”
-
-He put both hands on the arms of his chair.
-
-“I ordered the full audience.”
-
-Meret laid her palms beside the spread. She found the small, separate attentions she had trained for twenty years: each card held in mind, each way open, all the ways meeting in one place. Even empty, they made a shape she knew. She offered it.
-
-Nothing entered.
-
-“Come before us,” she said.
-
-The blank Hearth card whispered in its child's voice. “You know what will happen to you.”
-
-“I know what you showed me.”
-
-“Let it go.”
-
-“Will the king win?” Oreth asked.
-
-No answer.
-
-“If he sends his army past my house. Will he win?”
-
-The king rose.
-
-“Answer.”
-
-Meret felt the presence hesitate beyond the spread. She could feel its attention going outward, down all the ways that still opened for it: the captains, the army, the granaries, a boy not yet lost in a northern wood. Here in the Hall, a young person in a mended coat had become a place none of those ways could cross.
-
-Then its attention returned to the sword of state. The captain had failed it. In a body, it would have a hand of its own.
-
-“I will answer in my own person,” said Fate.
-
-It accepted the offered shape.
-
-Meret bore down on the deal as a weight entered the world.
-
-A tall figure stood a hand's breadth above the cards. Its skin was silver, its hair black and fine as smoke, its robe the pale color of the sky before sunrise. Three narrow gold eyes lay along each temple. It turned its head toward the king. All six eyes were strained to the left.
-
-Oreth stood on its right.
-
-The king bent his head. Around the Hall people bowed, slowly or at once. Meret remained on her knees. Holding the whole living presence was already making her jaw ache.
-
-“The sword,” said Fate.
-
-A guard carried forward the sword of state and laid its hilt in the silver hand. This happened at every full audience. Fate touched the blade to the king's shoulder; the king undertook to govern according to what had been shown. Tonight the silver hand closed around the hilt, but did not lift the blade toward the king.
-
-“Look at me,” Oreth said.
-
-Fate's head turned a little farther away.
-
-“Please. I want to know what's wrong.”
-
-For an instant, its eyes opened wide. Meret saw terror without any human effort to hide it. Then the lids narrowed almost shut.
-
-“There is no place for you,” it said.
-
-Oreth pressed a scraped palm to the pillar.
-
-“There wasn't room at the inn either. I slept outside.”
-
-Nobody laughed. Meret thought the words had cost Oreth more courage than the run across the square.
-
-“Meret,” said Fate. “Dismiss me.”
-
-“Tell him what you cannot see.”
-
-The sword moved.
-
-Oreth hit her hard in the shoulder. Meret fell sideways, one hand skidding through the spread. The blade passed where her neck had been and cut the loose end of her shawl.
-
-Two of the cards lifted. The silver body thinned.
-
-Meret caught the shape in her mind. The two cards fell flat. Fate became solid again above the table, its arm still extended toward her.
-
-The king shouted something. A guard started forward and stopped when the silver face turned toward him. He had spent his life in the service of a being that saw every weapon before it was drawn.
-
-“You tried to kill her,” Oreth said.
-
-Fate held the sword level. Its eyes did not move toward the voice.
-
-Meret could let go. A little less attention to the Hearth, a failure to hold the Sword beside it, and the body would withdraw. She knew exactly how little effort it would take. The being would live. It would speak through the cards again. It would ask this king, another king, a frightened reader with a locked door, to remove the person it could not bear to look at.
-
-It would also find the boy in the wood.
-
-Meret rose to her feet.
-
-“You missed,” she said.
-
-Her teeth were chattering. She moved around the table to her appointed place, under the gold spear-head. The red banner touched her shoulder.
-
-The silver eyes followed her. One by one, they opened.
-
-Above the Hall, the sunset bell began to toll.
-
-Meret saw recognition settle over the face she had known for twenty years. Here was something already seen. Here was an ending that had once been sure: the woman beside the table, the gold head at her throat, the deal broken by her death. It could still be done.
-
-She was offering it that road.
-
-She could not know that it would take it.
-
-The second stroke sounded.
-
-Oreth was against the right pillar, behind the source's turned face. Meret did not look at them. She held every blank card in her attention and waited beneath the point that had been waiting for her for eleven years.
-
-“This much,” said Fate, “I know.”
-
-It lifted the sword toward the white silk cord.
-
-“Oreth,” Meret said. “The pole.”
-
-The cord parted under the blade.
-
-The standard fell. The gold head came down toward Meret's face; the long ash shaft swept the space above the cards.
-
-Oreth jumped onto the low table. They caught the shaft in both hands below the spear-head, knees folding with its weight. The red cloth came over their head. For one dreadful moment Meret could see neither their face nor their hands.
-
-Fate's head turned toward the falling weapon and stopped as if its neck had met a wall. Its sword came across blind and struck the table behind Oreth.
-
-Under the cloth, Oreth heaved sideways. The pole's butt tore free of its bronze cup. The whole weight came down onto their shoulder.
-
-Meret stood close enough to the source to touch its robe. She could still dismiss it. She held the shape.
-
-Oreth shoved the bunched banner away from their face and turned the spear-point toward Fate's right side. The pale robe brushed their cheek. Bracing a foot against the table's edge, they drove the point upward with both hands.
-
-Fate made the small gasp Meret had heard beneath her hand on the terrace.
-
-The spear shuddered in Oreth's grip. Six gold eyes opened, searching the empty air beside their face. The source had moved out of the way of poisoned cups, falling stones, and hidden blades for centuries before Meret was born. This time there had been no next moment in which to see the weapon coming.
-
-“Hold it,” Oreth said.
-
-Meret held it.
-
-The fifth stroke of the bell sounded.
-
-The silver body grew heavy. It dropped onto the table, scattering the white cards. One table leg broke. Oreth went down with it, still holding the pole.
-
-Meret felt every path through her cards close at once.
-
-There was no voice behind the deck. No attention going outward through it. The tall body lay across the broken table with its six eyes shut. Its foot rested on the Hearth card.
-
-Nobody moved until Oreth began trying to pull their coat free of the wreckage.
-
-Meret helped them. Their left hand would not close properly. They tried once, then stopped. Their other hand was still clamped around the pole.
-
-For a while they looked at the silver face. Then, very carefully, they let go.
-
-“Stay there,” she said.
-
-“I am.”
-
-She put her fingers against the silver throat. No breath stirred the robe. Nothing answered her touch.
-
-The king came down from his chair.
-
-“Is it gone?”
-
-“It's dead.”
-
-He looked at the body for a long time. Behind him the captains waited, and beyond them the army waited in its new boots, with sharpened swords and wagons already loaded.
-
-“Read the war again,” he said.
-
-Meret picked up a card. She did not know which one. Its front and back were equally white.
-
-“I can't.”
-
-“Use another deck.”
-
-“Every reader in your kingdom drew their sight from this.”
-
-“You told me I would win.”
-
-“I did.”
-
-“Will I?”
-
-“I don't know.”
-
-The words seemed to anger him more than the sight of the body. His hand rose, then fell against his side.
-
-“How many, then?”
-
-“I don't know.”
-
-Oreth sat on the edge of the broken table, holding their injured hand against their coat. The king looked at them. Meret could not tell what he was thinking, or what he would do with that thought.
-
-She had changed what would come. She and Oreth, together. She had also left the next mother who climbed her terrace steps with nobody who could tell her where to look. Somewhere in a future she could no longer find, a boy might put a glass marble in his mouth and walk between the trees.
-
-She kept the white card in her hand. She did not try to make it mean anything else.
-
-“The orders, Your Majesty,” said a captain.
-
-On the king's desk, a candle burned beside the seal. The wax had been warmed for him.
-
-He went back to his chair. Meret watched him take up the seal, then set it down beside the waiting orders.
-
-“No messengers leave tonight,” he said.
-
-One of the captains began to object. The king turned toward him, and the man stopped.
-
-Oreth put their sound hand against Meret's sleeve. She looked down. There was a piece of white silk caught in their hair.
-
-“You're here,” they said.
-
-Meret touched her throat. The bell had finished.
-
-“Yes.”
+“I’ll think of something,” Mara said, and went to help her.

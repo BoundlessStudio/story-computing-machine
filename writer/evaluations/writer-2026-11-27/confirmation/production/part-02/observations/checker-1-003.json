@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\":[]},\n  \"s002\": {\"clash\":[\"When the cart returns, Mara’s son is “sitting on the tailboard,” but on the mountain the dragon had snapped its jaws “on the cart’s tailboard and tore it off.”\"]},\n  \"s003\": {\"clash\":[]},\n  \"s004\": {\"clash\":[]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea9-7a39-7501-b2df-a1c12c91e34f",
+  "duration_ms": 7946,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "fd6d979eaf825bbf555b028b3c2f5802ff0915cfd3a257d42e7adfd11dfb2854",
+  "started_utc": "2026-11-27T20:19:12+00:00",
+  "finished_utc": "2026-11-27T20:19:20+00:00"
+}

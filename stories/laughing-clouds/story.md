@@ -1,343 +1,149 @@
----
-title: "A Little Weather Between Us"
-slug: "laughing-clouds"
-created: 2026-08-09
-created-at: 2026-08-09T13:35:36-04:00
-canon: false
----
+The first cloud waited until the judge had taken off his hat.
 
-# A Little Weather Between Us
+“It’s a water condenser,” Anja said. “The collection rate is disappointing, but I’ve found it can chill a lunchbox for six hours.”
 
-The first drop struck the number seven on Ianthe's calibration sheet.
+The judge looked into the lunchbox. “What’s for lunch?”
 
-She looked up. The shade canopy above her was dry, its patched green cloth glowing in the afternoon sun. The nearest other water was a cook's pot two tables over, lidded. The condenser itself occupied half the tabletop, a seed-chest-sized shell of copper-green composite. A second drop widened the ink around *litres per hour*. Then a hundred small drops came down at once.
+“Two calibrated weights.”
 
-They fell from a cloud the size of a market basket.
+He laughed. The cloud, which until then Anja had taken for a puff of exhaust, rained into his hat.
 
-It hung just above a child who had freed a stubborn wheel from a repair jig. The child was still laughing, one hand on the wheel and the other over her mouth. Along the cloud's lower edge, blue light shivered. Rain darkened her hair, stippled the cork floor, and sent the adults at the repair bench reaching for loose tools.
+He put the hat back on before either of them understood what had happened.
 
-Ianthe lunged for the condenser's cutoff.
+“I’ll come back at four,” he said, taking it off again. “You can pick which thing you want judged.”
 
-The machine gave a flat cutoff tone. The cloud thinned to threads and vanished. Its last water landed squarely on Ianthe's sheet.
+He moved on to a woman who’d built a solar bread oven that stamped its own temperature onto the bottom of every loaf. She’d had a good year selling it to the tileworks.
 
-For two breaths, the child stared at the empty air. Then she said, “Did it follow me?”
+Ivo came over from his stall across the aisle for a look. He was still laughing when he bent over the outlet. A second puff rose and rained down the back of his collar.
 
-“No.” Ianthe pulled the wet sheet free before it could drip into the control slot. “It acquired your position within a four-metre radius and discharged point-three-one litres.”
+“Oh,” he said, straightening. “That’s lovely.”
 
-The child glanced at the wheel, apparently unsure which part of that answered her.
+Anja unplugged the condenser.
 
-From the next worktable, Rasim said, “She means it knew where you were.”
+Ivo took a few steps back toward his stall. The cloud stayed with him.
 
-“It inferred where she was. Incorrectly.”
+“Come here,” she said.
 
-Rasim had abandoned his own entry, a folding shade frame whose westward hinge refused to fold. He stood with both palms on Ianthe's table and watched beads gather on the condenser's copper-green shell. “It rained on the person laughing.”
+“I’ve been waiting three years to hear you say that.”
 
-“That is the incorrect part.”
+“You’re carrying off part of my entry.”
 
-Rasim laughed. Ianthe's hand went to the cutoff before she remembered it was already down.
+Ivo came over. The cloud followed at the height of his raised hand. He waved at it and it bobbed but held together. When Anja told him to hold still, he held so elaborately still, with his eyes crossed upward, that she made a noise through her nose. Three drops fell onto his hair.
 
-“Last year you asked the judge how many times my hinge had been tested,” he said. “In front of the whole row. I'm going to enjoy this.”
+Anja plugged the condenser back in. They spent the next forty minutes establishing that clapping, shouting, and striking a wrench against the table did nothing. Laughter worked every time. It could come from anyone close to the cloud. And when a fresh cloud came out, it attached itself to whoever was standing nearest the outlet. This last result cost them a cloud, which went away with a dog.
 
-“Four,” Ianthe said. “It had been tested four times.”
+“Now help me stop it,” Anja said.
 
-The child's father handed her a rag. She squeezed water from one braid and looked delighted. Behind her, the spray had drifted over a planter bed. Dust settled. Three wilted leaves lifted under the splash.
+“Why?”
 
-Rasim noticed those things in the opposite order from Ianthe. He looked at the leaves, then the child's cooler skin, then the crescent of wet footprints. “Leave it. It's perfect.”
+“Because I have six hours of measurements for the lunchbox cooler. What am I going to show the man at four? A damp dog?”
 
-Ianthe set the ruined sheet on the canopy brace. “Judging begins in two hours and twelve minutes.”
+“What’s the prize this year?”
 
-“Then you've got two hours to find out what it does.” He was still watching the child. “Did you see her face? And that planter's been cooking since noon. Half the benches in this city bake by two o'clock. You've built something people would queue for.”
+“Forty hours in the municipal machine shop.”
 
-“I know what it does. It corrupts ultrasonic ranging, wastes potable water, and rains on electrical work.” She pointed to the repair bench, where the child's father was drying a motor housing. “The yield was already sixty-three percent of specification. This reduces it further.”
+Ivo whistled. Their applications for shop time had been coming back with the same yellow stamp since spring. The city was cutting replacement fittings for the old hill mains. Anja’s mother lived at the top of the hill, where there was enough pressure for a shower at five in the morning if nobody downstairs flushed.
 
-Rasim looked at the festival around them. Repaired solar cloth stretched from old tram poles. A row of cracked heat batteries served as evening seats because they held the day's warmth after their cells had failed. Along the central walk, miscast ceramic pipes had become planters, their warped mouths overflowing with herbs. Every object present had once disappointed someone in a measurable way.
+“You could finish the big condenser in forty hours,” Ivo said.
 
-“The planter got water,” he said. “So did she, and she loved it. Test it as a cooler for the play courts and enter it as that.”
+“I could cut the housing. I’d still have to make it work.”
 
-Ianthe turned the condenser so its service panel faced away from him.
+He reached for her screwdriver. She let him take it. He’d beaten her in the bridge-building contest at school by spotting that the grain ran sideways in half the supplied wood. She’d spent a year telling people he’d gotten the good wood before he finally got tired of it and showed her the scraps.
 
-She had entered it as a recoverable failure. Once a year the festival made room for designs that missed their first purpose but contained a useful piece: a pump repurposed for aerating roots, a tracking mirror that shaded market stalls when its gears slipped, a bicycle dynamo too weak for lamps that now wound the music boxes at the children's tables. Ianthe's chilled mesh could still reclaim water from humid air. With one firmware correction and a clean calibration run, she could prove it.
+They took the condenser apart on a tea towel. Its cold plate was sweating. The little fan blew across it and through a ring Anja had machined herself. There was barely a spoonful in the catch tray.
 
-That mattered. People called young engineers promising when they meant *not yet dependable*. A specification did not soften its voice because her hair was still cropped in apprentice fashion. Twelve litres remained twelve litres, even when an older builder repeated the number more slowly after her.
+“New gasket here?” Ivo asked.
 
-She opened the diagnostic display. The event log showed an impossible column of moisture-density readings: eighty-one percent, eighty-eight, ninety-four, all rising in step with broadband spikes from the acoustic ranger.
+“Since Thursday.”
 
-At the next table, someone dropped a tray of fasteners. There was a snort of laughter, brief and surprised, and Rasim grinned at the scatter.
+He loosened the ring a quarter turn. The condenser began to spit onto the table. Anja tightened it again and out came a cloud, compact and white as the inside of a bread roll.
 
-The condenser's nozzles ticked toward the sound.
+“Well,” she said. “I can make it spit.”
 
-Ianthe caught the motion and killed target acquisition before the pumps started. The blue rim light blinked once over empty air.
+“I’d keep that in reserve for the judges.”
 
-Rasim had seen it too. The grin went. “You can't watch that and the screen at once. You need somebody out there telling you where it's pointing.”
+She wrote down the position of the ring. Then she tried a finer screen, which soaked through, and an enclosed outlet, which collected water at the rate of one drop in eleven minutes. She was looking around for something to make a better seal when Ivo unknotted the damp cloth at his throat.
 
-“I need quiet.”
+“Put it back,” she said. “I’ll find something.”
 
-“The pot two tables over has whistled nine times.”
+He wrung the cloth out over her drinking cup. A few drops fell in. Then he tied it on again.
 
-Its handles became too hot before every whistle, and each one startled its maker anew. Beyond them, a pedal loom kept dropping its shuttle into a basket. The festival's talk, tools, and small failures pressed together beneath the canopies.
+Anja stared at him.
 
-Ianthe enlarged the acoustic trace. She could isolate the false return if she watched the display. She could not watch the display, the nozzle array, the people crossing the range, and the water landing zone at the same time.
+“I’ll get you another cup,” he said.
 
-The nearest free hands were Rasim's.
+“How long was that wet?”
 
-“Record bearing and distance,” she said. “No commentary.”
+“Since you made the noise.”
 
-“You'll get your numbers.” Rasim took the chalk reel from beneath her table and hooked it to his belt. “But your log gets *three metres, moving west*. It won't get them jumping back into somebody's soldering, and that's what people do when it rains on them.”
+“That was nearly an hour ago.”
 
-She nearly withdrew the offer. Then the battery icon lost one of its six bars.
+“I know. I’ve been having a very nice afternoon.”
 
-“Bearing, distance, and where they put their feet,” Ianthe said. “I will change one setting per cycle.”
+From their stall they could see down into the communal kitchen. Its solar ovens opened onto the square in two long rows. Anja’s mother was on the bread crew, sliding trays out with a peel long enough to require both hands. Even under the awning the oven doors threw heat. The crew wore damp neck cloths in summer. There was a basin at the far end, and Anja had watched her mother walk past it five or six times with her cloth already dry.
 
-Rasim nodded and began clearing paper, loose wiring, and a basket of seed packets out of the four-metre circle.
+Ivo followed her gaze. “She could wear one.”
 
-* * *
+“She burns through a wet cloth in ten minutes down there.”
 
-They did not ask anyone to laugh.
+“Then we’d better see how much is left in mine.”
 
-Instead, Ianthe lowered the condenser's pump pressure, bled the accumulator after every cycle, and let the festival provide the input. Rasim marked where people already stood. A cook laughed when her pot shrieked before she touched it. Blue light edged a cloud above her left shoulder; Rasim called, “Three metres, moving west,” and Ianthe stopped the cycle after fifty millilitres. Two friends bent over the shuttle basket and laughed together. The ranger split them into two targets, then lost both when they leaned apart. A cloud formed between them, rained on neither, and dampened a tray of thread.
+They got it to rain twice more. On the third try Ivo stood beneath his cloud and told it the story of how he’d broken his front tooth on a pear. Anja had heard this story. He’d been eleven and had told everybody the pear was frozen. This time he admitted it had been a wooden pear.
 
-“Target ambiguity at thirty-two degrees,” Ianthe said, reading the log.
+The cloud gave up its last few drops.
 
-Rasim was wiping the thread tray. “Did you see them, though? Both of them put a hand out to it, like it was something dropped. Two people near one cloud and they'll both reach for it. Everybody does.”
+Anja looked at the parts laid out on the tea towel. It took twelve minutes to make a cloud. The condenser could run on a bread-oven socket. The kitchen had six people on the hot side and six people on the preparation side, close enough to talk through the serving hatch.
 
-She added it to the margin of her replacement sheet, without the word *everybody*.
+She took the enclosed outlet off.
 
-The laughter pulses spread across the same frequencies the ranger used to distinguish humid air from hard surfaces. Firmware that should have rejected irregular noise was counting each rapid rise as a dense moving pocket. The nozzles aimed chilled microjets at that pocket. Aerosol caught the day's heavy air, coalesced, and made just enough weather to fall.
+“You’ll miss your slot,” Ivo said, as she gathered up the screws.
 
-Nothing about it was mysterious. That did not stop each new cloud from looking impossible.
+“Can you tell him where I am?”
 
-They hung briefly under the canopy, pale against its green panels, their edges stained blue by the targeting lights. Rain smelled of warm cork, clean copper, and basil from the planters. Each cloud collapsed as soon as its acoustic target faded or Ianthe closed the valve. The reservoir level fell in exact increments. The battery warmed beneath her palm.
+“I can carry the lunchbox.”
 
-During the fourth cycle, a woman in a repair-court apron stopped at the chalk line, watched a cloud fall, and talked with Rasim for some time, pointing down the ramp. Ianthe was reading the log and did not look up.
+Her mother saw her coming and pointed the peel at the shaded end of the counter. “Eat something before you start explaining.”
 
-At the fifth cycle, the cloud edge flashed amber.
+Anja plugged the condenser in and took the heel of a loaf. It was too hot to eat at first. By the time she’d picked the last bit of crust from her teeth, eleven minutes had gone by. She asked her mother to stand by the outlet a minute.
 
-“Reserve below thirty percent,” Ianthe said.
+“I’ve got bread in.”
 
-Rasim had crouched to trace the wet boundary. “The drops reach half a metre past your light.”
+“I can watch bread,” Ivo said.
 
-“In still air.”
+Her mother looked him over. “Can you count to eight?”
 
-“There's a chair right—”
+“I beat your daughter in a bridge-building contest.”
 
-“Move it.”
+“She can count to eight. That wasn’t what went wrong.”
 
-A woman had already moved it, pulling her cane and woven bag out of the wet. The cloud had caught only the edge of her sleeve, but her expression stopped Rasim before he could point out the cooling.
+Anja laughed before she could help it. The new cloud, hovering over her mother, let down a quick, soft shower. Her mother’s shoulders went up. Then they came down. She touched the back of her neck.
 
-“Warn me next time,” she said.
+“Do that again,” she said.
 
-Ianthe closed the valve. “There won't be a next time without a marked field.”
+“I don’t know if I can on purpose.”
 
-The woman pressed her sleeve between finger and thumb. “Good.”
+“Tell her about the pear,” Ivo said.
 
-Rasim watched her go. “It was a sleeve. She'll be dry before she's past the loom.”
+By four the kitchen had three clouds, including one over a woman shaping rolls who’d wandered too close to the condenser and refused to give hers up. The two crews had worked out that they could make each other laugh through the hatch. Most of what they said was incomprehensible to Anja. Some of it appeared to be about a ladle they’d lost five years ago.
 
-“Nobody warned her,” Ianthe said. “We were both watching the chalk.”
+The judge arrived with his hat in his hand. Anja had meant to save him a cloud to try. Instead she gave him her place by the serving hatch and showed him how her mother could lean back a little to get the rain onto her cloth.
 
-“The girl didn't need warning. You saw her, she'd have stood under it all afternoon.” His gaze followed the cane tip as it avoided the darkened cork. “I thought this one smiled too, at first.”
+“How much water does it make?” he said.
 
-Ianthe wrote *sleeve, unwarned* beside the fifth cycle and said nothing.
+“About a tablespoon per cloud,” Anja said. All summer she’d been tipping spoonfuls out of the catch tray before anyone could see. “It can wet the same cloth three times. We’ve timed it on two people. I’d like to try it through a whole oven shift.”
 
-“I was wrong about the chair.” He looked at the place where it had stood rather than at her.
+The judge put his hat on the counter and opened his book. “What do you need for that?”
 
-The battery sounded its first descending note. Ianthe checked the remaining charge against the judging time. Restoring potable-water mode meant rewriting the noise filter, purging the lines, and holding the mesh at calibration temperature for eighteen uninterrupted minutes. She had enough charge if no one laughed nearby and nothing else went wrong.
+“A second condenser. With one, the last person on the hot side waits over an hour for their first cloud. I can make another ring if I can get onto a lathe.”
 
-There would be no proof run afterward.
+“Put down a whole week,” Anja’s mother said. “You’ll want to see how it does on a day when we’ve all heard each other’s jokes.”
 
-Rasim read the answer on the display. “If you patch it now, what can you show?”
+The judge wrote that down. He had one more stall to visit, and when he came back with the shop voucher, he found Anja eating a proper lunch on the kitchen step. Her mother was beside her, drinking from a cup with both hands. Above them a cloud waited, thin at the edges.
 
-“A corrected filter.”
+“I told everyone you were making me a shower,” her mother said.
 
-“Working?”
+“I was trying.”
 
-“The correction is straightforward.”
+“I know. I told them it was going right over my bed. Save time in the mornings.”
 
-He waited.
-
-Ianthe disliked waiting when the numbers were already present. “Not at validated yield.”
-
-Rasim swept his chalk marks with his shoe until only a broken wet circle remained. “The woman in the apron was from the repair court. Their fern bed's running six degrees hot, and the wick's baked dry in this sun. They'd like it tested down there. I said we'd come.”
-
-“You said.” Ianthe kept her eyes on the filter. “Wind over point-eight metres per second scatters the aerosol. The useful radius intersects their polished tile. The second battery tone will occur in approximately twenty-six minutes under load.”
-
-He tipped his head toward the court. “So tell them that.”
-
-Ianthe looked at the firmware editor a moment longer, then closed it. They carried the condenser down between them, past Rasim's table, where the shade frame still leaned with its hinge half open. He didn't look at it.
-
-* * *
-
-The repair court occupied a sunken square between planter terraces. Its cork work floor sloped gently toward a bed of mint and low shade ferns. One side, however, had been resurfaced with salvaged glass tile. The tiles were beautiful, cool, and almost frictionless when wet.
-
-Ianthe placed the condenser at the border and spent six minutes measuring wind, slope, and nozzle reach. When she stopped to frown at the tile, Rasim waved it off. “Anything the mats miss runs down into the ferns. The whole floor tips that way, look.” He moved benches according to her marks, then moved them again after watching where people actually set their bags. The child with the repaired wheel returned and waited at the top of the ramp.
-
-“Can I make it rain again?” she asked.
-
-“Not yet,” Ianthe said.
-
-“When?”
-
-“When the catch surface is down.”
-
-Rasim unrolled two thick mats woven from root fibre and old cooling felt. “Help me hold this corner.”
-
-The child did at once, which was more than Ianthe's answer had managed.
-
-They were still setting the second mat when her father fitted the freed wheel onto a little parts cart. He spun it. The wheel turned cleanly, wobbling once before it settled. The child laughed.
-
-The condenser was in diagnostic-ready mode. Ianthe had disabled the pump but, she saw with a shock, had not bled the accumulator.
-
-Blue sharpened along the air above the child. A cloud swelled faster than the earlier ones, fed by the accumulator's trapped charge.
-
-“It's past the mat,” Rasim called. “Ianthe, the tile—”
-
-Rain struck the root-fibre mat, the child's shoulders, and the ferns below. Their curled leaves trembled open under the cool water. The temperature strip on the shade bed dropped through two coloured bands.
-
-Then the child's father stepped backward from the sudden rain. His heel crossed onto the glass tile.
-
-Rasim reached for his elbow and planted his own foot on the same wet seam. His shoe slid. The man caught the planter rail; Rasim hit one knee on the cork and shoved the parts cart away from the slope before it could roll into either of them.
-
-Ianthe struck the mechanical cutoff.
-
-The spray stopped. The cloud shed one hard curtain of rain and came apart. Amber light ran around its edge as it fell, then went dark.
-
-“Don't move,” Ianthe said. She was beside Rasim before the digital log finished writing. “Is your knee bearing weight?”
-
-He sat back on his heel. For once, no answer came ready.
-
-The child's father tested his grip on the rail. “I'm all right.”
-
-Ianthe looked at him, not at the display. “Are you sure?”
-
-“Yes. Wet, but yes.” He drew the child close and guided her onto the dry ramp.
-
-Rasim pressed two fingers against his trouser leg. “I can stand.”
-
-“Wait.”
-
-“Ianthe.”
-
-“Ten seconds. A kneecap can carry load before pain rises.”
-
-He waited. At ten seconds he stood carefully, keeping one hand on the planter wall.
-
-The child looked stricken. “I didn't mean to.”
-
-“You didn't switch it on,” Ianthe said. “I left pressure in the line.”
-
-Rasim stared at the tile. Water lay in a fan across the glass beyond the mat, going nowhere near the ferns. “I said half a metre past the light,” he said. His voice had lost its easy reach. “It's more at the south edge. The woman's chair was outside the light. He was outside it.”
-
-“The light marks target centre, not fall radius.”
-
-“I know that now.” He touched the place where cork met tile. “Nothing near the glass. And the cart—” He didn't finish.
-
-He looked around the court and counted under his breath: the ramp, the benches he had moved twice, the worktables with live circuits, the father's heel on the seam, the woman's sleeve up at the tables. His gaze stopped at the child.
-
-“Not perfect,” he said. “Not beyond the cork.”
-
-Ianthe shut the service panel before the impulse to agree could become cruelty. “Then help me bring the fall radius inside it.”
-
-She made the field smaller.
-
-They turned the condenser away from the tile and fixed the nozzle range to one target above the centre of the root-fibre mats. Rasim ran green cord between four waist-high posts, leaving a wide dry route to the ramp. He stood at each approach and checked whether the marked rain field could be seen from a seated height. Ianthe added a wind cutoff, a hard reservoir limit, and a requirement that the blue targeting edge hold for two seconds before the valve opened. The laughter trigger remained, but only a source inside the marked field could arm it.
-
-At the child's insistence, they added a small blue paddle at the entrance. Anyone who wanted to try stood inside and raised it; Rasim, acting as steward, enabled the acoustic gate. The machine could not register permission. He would have to check the paddle before every cycle.
-
-The second battery tone sounded while Ianthe tested the cutoff. Lower than the first, it vibrated through the copper shell.
-
-“One demonstration,” she said. “Then we lift the mats before anyone walks on them. Untrodden, they return sixty to seventy percent to the bed.”
-
-Rasim nodded, leaning less on the planter now, and went to tie a second cord across the mat edge.
-
-* * *
-
-The judge arrived with damp cuffs from another entry and no patience for introductions. She examined the condenser, the marked field, and the changed description on Ianthe's entry slate.
-
-“You crossed out potable recovery,” she said.
-
-“It does recover potable water when the ranger rejects acoustic interference. Today it did not.” Ianthe indicated the reservoir gauge. “The fault produces a maximum of four localized aerosol clusters within four metres, although this trial is capped at one. The trigger is broadband laughter misclassified as moisture density. Wind cutoff is point-eight metres per second. The blue edge marks target acquisition, amber marks reserve, and three descending tones mark charge thresholds and shutdown.”
-
-The judge looked at the child waiting beyond the cord. “What are you entering?”
-
-Ianthe followed her gaze to the child.
-
-“A supervised cooling and planter-watering device for small play or repair courts,” she said. “It does not make drinking water, and it cannot keep a bed watered on its own.”
-
-“Who gets left out?”
-
-“Anyone who does not laugh, anyone who cannot or does not wish to enter the rain field, and anyone beyond the range. It is unsafe near smooth paving or exposed equipment.”
-
-“I'll be on the dry route,” Rasim said, crouching to flatten a lifted corner of mat.
-
-The judge pressed the root fibre with her shoe. “Show me the cutoff first.”
-
-Ianthe armed the machine and kept one hand above the mechanical cutoff. The child entered carrying the blue paddle. Rasim checked the ramp, the cord, and the two adults standing well back. He raised one finger to Ianthe.
-
-“Ready?” he asked the child.
-
-“Ready.”
-
-She tried to laugh. The sound came out as a breathy cough. Nothing happened.
-
-Ianthe watched the acoustic trace flicker below threshold. She did not tell the child to try harder.
-
-The repaired parts cart stood beside the planter wall. The child's father gave it a gentle push. The freed wheel turned; the cart veered, bumped softly into Rasim's boot, and stopped. The child laughed for real.
-
-The log bars rose. Blue gathered in a bright ring above the mat. After two seconds, the valve opened.
-
-A cloud appeared over the child, no wider than her outstretched arms. Rain tapped the paddle and ran from its corners. She closed her eyes. Water passed through the root-fibre mats into the planting wick, where the ferns' dry strip darkened from brown to green.
-
-Rasim watched the approaches. Ianthe watched pressure, wind, and charge. When the child stepped toward the cord, Rasim lowered his hand.
-
-Ianthe cut the valve. The cloud dissolved before the child reached the boundary.
-
-The child's father wrapped a towel around her shoulders. The woman in the repair-court apron checked the wick and said, “That'll hold until morning.” The judge put two fingers under the mat's edge to inspect the runoff.
-
-“How much water?” she asked.
-
-“Point-two-six litres discharged. Approximately point-one-eight retained in the planting bed.”
-
-“And if everyone is too hot to laugh?”
-
-Rasim opened his mouth, then looked at Ianthe.
-
-“Use the shade,” Ianthe said. “This does not replace it.”
-
-The judge made a mark on her slate. “Unexpected-use class. Conditional demonstration only. Keep the limitations on the entry.”
-
-She tied a narrow acceptance tag to the condenser's handle and moved on to the whistling pot.
-
-Ianthe touched the tag once to make sure the knot would not slip. Then she checked the reservoir.
-
-Rasim began lifting the wet mats from the tile side. “Your sheet says eighty minutes for cleaning.”
-
-“Seventy-four if you stop standing on the mat you're lifting.”
-
-He moved his foot.
-
-* * *
-
-By late afternoon, the heat had withdrawn from the cork but not from the stone beneath it. Festival workers folded canopies one repaired panel at a time. Ianthe and Rasim wrung the catch mats over the fern bed, measured what they recovered, and dried every fitting before packing it.
-
-The condenser gave its third descending tone. Ianthe took out the optical sensor she had used to align the nozzles and set it on the case.
-
-Rasim looked at the last red bar. “Enough for two samples?”
-
-“One active, or three passive.”
-
-“Wind's coming up.”
-
-Ianthe checked the ribbon on the nearest cord post. It flicked once toward the glass tile. “Three passive.”
-
-They carried the unit to a dry alcove behind the planter wall, away from feet and exposed circuits. Rasim went off and came back with a square of blue scrap cloth. Ianthe connected the sensor and opened a fresh column in the log: visible opt-in signals, no pump output.
-
-“Should I hold it still?” he asked.
-
-“Raise it naturally. I need the motion profile.”
-
-He lifted the cloth from his side, slower than the child had lifted the paddle. The sensor drew a modest curve across the screen. No cloud formed. Nothing got wet.
-
-Ianthe saved the sample, then turned the cloth over in his hand so the faded side faced outward.
-
-“Again,” she said.
-
-Rasim stepped back into the last strip of sun and raised it.
+Anja pictured her mother lying flat under a showerhead, pulling up the covers as the mattress filled. She tried to finish chewing and couldn’t. Her mother laughed with her, and the last of the rain fell between them onto the warm step.

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Ada says “Prince Edwin” killed her, so he was still alive when she died. The dead need “an hour inside their vessel” to return. Ada still has “Forty minutes” left when Bess starts helping, yet after they break the bell, “We found the prince among them.” Edwin has returned from the same bell before Ada, even though he died later.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e98-b49d-79d2-98ac-7c603ac07698",
+  "duration_ms": 8361,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "7826af39cf48eb65176c83ede63fc084e6450b1059021af363279266ff3e41a1",
+  "started_utc": "2026-11-27T20:00:53+00:00",
+  "finished_utc": "2026-11-27T20:01:02+00:00"
+}

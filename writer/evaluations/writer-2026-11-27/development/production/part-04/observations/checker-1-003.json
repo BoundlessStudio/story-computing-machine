@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The narrator says someone “found my hand and held it,” then says of that hand, “It belonged to a woman called Nessa.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-2ffe-71a0-b205-54069873855d",
+  "duration_ms": 8763,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "5ce450fd5aba54b147a5099ef3dc5b74c660970cd6566f54f7f5217c547f5f77",
+  "started_utc": "2026-11-27T20:13:26+00:00",
+  "finished_utc": "2026-11-27T20:13:34+00:00"
+}

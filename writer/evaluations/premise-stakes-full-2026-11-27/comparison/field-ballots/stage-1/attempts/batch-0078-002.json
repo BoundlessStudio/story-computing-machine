@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "pid": "s4-052752",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "pid": "s4-053021",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "f29bcc053de87665d9d0b027d38b3637277c0344ef941993fb4e7b24be3d1644",
+  "reason": "Voided a Codex reading that invoked a tool",
+  "started_utc": "2026-11-27T21:57:42+00:00",
+  "finished_utc": "2026-11-27T21:57:58+00:00"
+}

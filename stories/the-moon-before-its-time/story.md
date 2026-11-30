@@ -1,297 +1,89 @@
----
-title: Room for Thirty Years
-created: 2026-10-09
-canon: false
----
+The night before the moon was due, I lit its lamp at the end of the quay. I was trying to save my father’s ferry. For about six seconds, I did.
 
-The inheritance robe had thirty years in it. Odel had folded them into the side seams and caught them down with yellow basting thread.
+Both harbor lights had gone out in the storm. I could hear the ferry’s bell through the rain, closer to the rocks each time it rang. So I fetched the silver lamp from the temple and took it down to the water. The moon had waited a thousand years. I thought I had one more night. I cracked its shutter just wide enough to show my father the mouth of the harbor.
 
-“Breathe out.”
+I saw the ferry turn. Then its bell rang once, the way it always did when my father saw me waiting with a lantern.
 
-Nimare breathed out. Her mother put another pin between her lips.
+Something silver moved in the water. I thought it was the lamp’s reflection until it slid across the waves toward me, leaving the lamplight where it was.
 
-“You can't know I'll need all that cloth.”
+I shut the shutter. The moon kept coming.
 
-Odel removed the pin. “You can't know you won't.”
+Tomorrow, when the harbor was empty and everyone in the lower town had gone uphill, I was supposed to light the lamp on the temple terrace. I would stand in an iron belt chained to the bedrock, and the moon would come down where it saw its light. The instant I touched it, its power would pass into me and it would start to rise. The chain would hold me while the moon pulled free. Then I would use what it had given me to put the sea back.
 
-At thirty-four, Nimare stood barefoot on a stool, silver hair bundled over one shoulder, while her mother fitted her for the woman she would be at sixty-four. The robe was dark blue, its borders embroidered with gold flowers. Beneath the open sleeves, teal silk lay against her sun-browned wrists. There was enough spare cloth inside it to alter the fit a dozen times before the thousandth year came round.
+I’d spent twenty years practicing this with a pulley, a sack of flour, and increasingly personal feelings about the sack of flour.
 
-Her mother intended to be alive for all the alterations. Nimare had stopped arguing about this.
+Now the chain was halfway up the hill. The moon was coming down over the fish market.
 
-On the windowsill, beside a bowl of salt, lay three green plums. Odel split one with her thumbnail, dipped the cut face in salt, and gave her half.
+The rain stopped hitting my face. It hung for an instant in bright beads and streamed upward. A cod rose past the end of the quay, beating its tail furiously. Beneath it the harbor began to swell, a hill of water with the ferry sliding sideways up its slope.
 
-“You said we could go when the rains ended.”
+I jumped for the ferry when the deck came level with the quay. I landed on a basket of somebody’s onions. Half of them sailed out and joined the cod.
 
-“I said I would ask.”
+My father was at the tiller. There were people packed shoulder to shoulder under the canvas canopy, all leaning the way he told them to lean.
 
-“You've asked. They've said yes. Now you're finding another thing to wait for.”
+“You found the entrance,” I said.
 
-Nimare rolled the salted fruit beneath her tongue. Beyond the jungle were mountains where white cold lay on the ground even in daylight. They had been discussing that journey for eleven years. Her mother had made wool stockings; Nimare had laid out her lessons to finish before the dry season.
+“I generally do. What have you done to it?”
 
-“I'm not waiting for anything,” she said.
+He followed my eyes up. The underside of the moon had come through the clouds. I could see ridges on it, and black hollows between them. It was so close that when a boulder broke loose, I watched it fall a little way toward us and then land back on the moon.
 
-Odel looked up at her.
+“Can you put it back?” he asked.
 
-“The eastward turn is still wrong.”
+“It goes back when I touch it.”
 
-“Then be wrong about it on a mountain.”
+“Then what’s the face for?”
 
-Beside the sewing stool stood the ceremonial spindle, bone-pale wood tapering to a gold tip. Nimare could perform the holding pattern while walking, blindfolded, or answering questions about the nine visible ridges of the moon. She could return the light or take it into herself. Her fingers knew the movements better than they knew how to unfasten the little hooks down her own back.
+I pointed toward the temple. Through the rain going the wrong way, we could see the terrace and the white steps climbing to it. Below, a woman was carrying a child up those steps. Three more people were coming out of the baker’s house in their nightclothes. From the crest of the water in the harbor I could look down into their chimney.
 
-Every thousand years the moon descended. Mortals touched its living light, and a prepared priestess went up to keep it burning. Nimare had wanted to go before she understood that she would have to stay. For years, the charcoal moon on her bedroom wall had been covered in fingerprints: a child reaching for the places she meant to feel from within.
+My father looked from the steps to the water beneath us. “When the moon goes up, all this comes down.”
 
-There was time for mountains first. Thirty years for mountains, and for becoming tired of things she loved, and for wishing to come home from somewhere.
+“I can lower it. I have to get my hand on the moon first.”
 
-The salt bowl cast a second shadow.
+“And the chain?”
 
-Nimare turned toward the window. The white flowers along the sill were opening so fast that their petals struck the glass.
+I took off my shoes. They were good shoes, bought for tomorrow, and I put them under the bench where they might stay dry. My father bent down and pushed them a little farther in.
 
-Above the treetops, the moon was growing.
+“At the temple there’s a chain,” I said. “Here I’ll go up with it.”
 
-She watched a ridge emerge from what had been a patch of grey. A whole slope moved into view. It bore a fresh black wound, ragged at the edges, across country she had drawn a hundred times.
+He took a breath to say something. I waited. I wanted, quite badly, for him to forbid it. He had forbidden me to go out in less weather than this when I was twenty-three.
 
-Her mother took the pins from her mouth.
+Instead he looked up at the moon, then along the length of his ferry.
 
-“Nimare.”
+“On the roof,” he said. “I can give you another foot if I empty the stern. Everybody forward. Leave the onions. They’ve made their decision.”
 
-“I see it.”
+The passengers crowded into the bow. The stern lifted, and I climbed onto the wheelhouse roof. The moon was still just beyond my reach. I stood on the tips of my toes and felt its cold in the joints of my fingers.
 
-“It can't be.”
+“Dad,” I said. I had one hand on the wheelhouse gutter. “I was going to give you an extra hour of high water on Sundays.”
 
-The stool rocked beneath her. She caught the spindle and stepped down, the unfinished robe falling across her feet.
+He looked up at me.
 
-Odel put the remaining plums and the little salt bowl into her sewing box and followed.
+“So you could sleep,” I said.
 
-***
+“I’d wondered what you were going to do with it.”
 
-They climbed through a temple turned white. Leaves showed their veins. Between the stair towers, the jungle's waterfalls shone like hanging cloth. Night flowers burst from cracks in the stone and shed petals before they were fully open.
+“I had other plans as well.”
 
-On the upper terrace, Nimare stopped.
+“I should hope so.”
 
-The moon stood beyond the parapet, close enough that its curve cut off the sky. She could see hollows inside its pale rock. The ridge with three teeth was higher than any earthly mountain she had seen; it had been a smudge beneath her childhood thumb.
+The ferry rose another inch. My fingertips met stone.
 
-A woman stood in a narrow opening at the moon's edge.
+The cold went out of it and into me. I felt the whole harbor at once. Water pressed into the gaps between the quay stones. It filled the baker’s cellar and nosed under the tavern door. The great hump of it held the ferry, and I could feel every person aboard in the small shifting weight of their feet.
 
-She wore a robe whose blue had faded almost white. One sleeve was burned away. Light passed through her left hand in loose, shivering strands, and the skin beneath them was darkened. She had to lift each foot with care to make it follow her.
+Then the moon began to rise. My toes left the roof.
 
-Nimare knew the face from a thousand paintings. The paintings had not given Veya that frightened look.
+The sea tried to follow me. I pulled it down, and all at once I felt how much weight I’d put on the roofs below. I stopped. The water hung there, trembling. On the temple steps the woman with the child had gone still.
 
-“You're early,” Nimare said.
+I knew the shape of the harbor from twenty years of practice. My teachers had carved it into the bottom of a copper basin, right down to the narrow channel my father used at low tide. Every time I’d tipped my little practice sea too quickly, it had struck the far side and come back over the town.
 
-“I know.”
+So I started out past the harbor wall, where there was room for the water to spread. I let the sea down there first. Then I eased it through the mouth of the harbor, around the rocks, and down the channel a little at a time. The ferry rocked. My father had the tiller hard over, keeping the bow pointed into the current. I held the water under his keel until he’d cleared the shallows.
 
-“Thirty years.”
+By then I could cover the town with my hand. I could still feel the water in the baker’s cellar. I drew it out through the drain because I could, and because the baker had slipped me the burnt buns for free since I was six.
 
-Veya lowered her eyes. “Something struck the far side. I held it together as long as I could.”
+At dawn my father brought the ferry in. It had lost its canopy and most of its onions. All the passengers walked off. He stood on the quay for a long time, looking up at the faint white moon in the morning sky.
 
-The light jerked in her hand. Nimare saw the outer strand slipping beneath her smallest finger. She stepped forward, laid her free palm against the moon's cold rock, slid the spindle under the slipping strand, and turned her wrist.
+I wanted to ring a bell for him. I had a great deal of stone and all the light I could ever need. Sound was one of the things I’d left behind.
 
-“Don't pull,” Veya said.
+The following Sunday he came down to the ferry an hour later than usual. He stood at the foot of the quay steps, looking at the mud where the water should have been.
 
-“I'm not.”
+I’d been waiting for him. I sent the tide up the channel, slowly enough that he had time to step aboard before it lifted the ferry. A little water curled around the mooring post and tugged at his rope.
 
-She made the eastward turn. It had always dragged when she practiced with silk. Now the strand rolled smoothly over the spindle's taper, caught in the notch, and opened against her palm.
-
-The ground beneath her remained stone. Another ground lay inside her hand: a long, steep slope where small rocks were moving through dust. She checked them with the slight backward pressure she had practiced for twenty-seven years. A whole fall of stones settled. The pressure came back to her, exact and alive.
-
-Nimare laughed once, in surprise.
-
-Then Odel's fingers were against her ribs, pulling the basted seam away from a pin that had turned inward.
-
-“You'll have a hole in you before you begin.”
-
-The pin slid free. Nimare could still feel where its point had been.
-
-She completed the holding pattern. The two loops circled the spindle, one traveling upward, one returning through her fingers. As long as she made the little correcting movements, neither would tighten. She could hold this position for hours. Eventually her hand would shake; eventually she would have to sleep. The practice hold could give her time to choose, but it could not give her thirty years.
-
-Closing the inner loop would carry her into the moon. Opening it would let the living light go, and the outer loop would return an ordinary stone moon to its path.
-
-She had rehearsed both endings. She had expected to be old when she used either.
-
-“May I sit?” Veya asked.
-
-There was a stone bench a few steps from the parapet. Veya looked at it for a long time.
-
-“You can come down first,” Nimare said.
-
-Veya shook her head.
-
-“The hold is steady.”
-
-“I can feel that.”
-
-“Then why?”
-
-The older woman glanced back into the opening. Beyond her lay a small chamber, a worn hollow in the rock where she had rested her body while her senses traveled the moon.
-
-“I thought I would finish there.”
-
-“You haven't finished.”
-
-“No.”
-
-Nimare waited.
-
-“Everyone is gone,” Veya said. “I knew that would happen. I knew it when I went up. It didn't seem possible that everyone could be gone and the steps would still be here.”
-
-Odel set her box on the bench. The little clasp snapped sharply in the moonlight.
-
-“Are those plums?” Veya asked.
-
-Odel stared at her. “Yes.”
-
-“I can smell them.”
-
-The woman swallowed. Nimare felt the spindle tilt and corrected it.
-
-“You haven't eaten?”
-
-“I haven't needed to.” Veya's gaze stayed on the box. “It isn't the same.”
-
-Nimare remembered all the solemn accounts of the bearer sustained by light, free from mortal hunger.
-
-“If you step down,” Nimare said, “I can still open the loop.”
-
-“Yes.”
-
-“I haven't decided.”
-
-Veya's unburned hand closed against the pale blue of her robe.
-
-Once she came off the moon, she could not return to the place where she had spent nearly a thousand years. Nimare knew that from the lessons too. The old binding ended at the step down; there could be no taking it up again. Veya would be on earth, and Nimare might let her living light die.
-
-“Will the trees manage?” Nimare asked.
-
-“The flowers that open for us will close. Some will learn the ordinary night. Some won't. The trees were here before the first bearer.”
-
-“And people?”
-
-“People will have a darker moon.”
-
-Veya lifted her face.
-
-“I would have liked to bring it back whole.”
-
-For a moment Nimare thought she would withdraw into the chamber. Instead the woman loosened her hand. The last strands slipped from her fingers into the spindle, and she lifted one bare foot toward the parapet.
-
-“Wait. My box is in the way,” Odel said.
-
-She moved her sewing box, came to the wall, and offered her arm. Veya took it. Her first step struck the stone hard enough to make her gasp. Odel's other hand went under her elbow.
-
-“Don't lean there. Here.”
-
-Veya obeyed. She sat on the bench with her feet planted wide, looking at them. The opening in the moon closed behind her, leaving Nimare's palm laid over a rough patch of white rock.
-
-Odel wiped the bench dust from her fingers and split a plum. She held both halves out to Veya without meeting her eyes.
-
-“Thank you,” Veya said.
-
-Odel did not answer.
-
-***
-
-For a while there were only small sounds: Veya chewing, the waterfalls beyond the stair towers, the creak of Nimare's robe as she moved her wrist. The moon's great shadow lay across the jungle.
-
-Odel spread the sewing box open on her lap.
-
-“I want you to put it down.”
-
-Nimare looked at her mother's bent head.
-
-“I know.”
-
-“I want you to stay.”
-
-“You always said you were proud.”
-
-“I am proud. Come here.”
-
-Nimare could move as far as the spindle's light would reach. She took the three steps to the bench. Odel pulled the gold border straight and began to unpick a crooked length of basting.
-
-“Would you be ashamed of me if I stayed?” Nimare asked.
-
-Her mother held the small scissors still.
-
-“I don't know,” she said. “I might be. For a little while.”
-
-Nimare pressed her lips together.
-
-“I had been counting on being dead,” Odel said.
-
-“You said you'd live to finish it.”
-
-“I said a lot of things.”
-
-Veya looked down at the plum stone in her hand.
-
-Odel's needle went through the silk. Nimare felt the small pull, the pressure of her mother's knuckles against her side. In her other hand, sunlight was finding a ridge on the far side of the moon. That country had never faced the earth. She could feel the difference between the brittle upper crust and the deep rock under it. Halfway down, a cleft forked beneath an overhang. With a slight turn of her ring finger she followed one branch to its end, a shallow bowl of loose stones. She wanted to know where the other one went.
-
-Her mother licked the end of a new thread. It would not pass through the needle. She tried again.
-
-Nimare bent and held the needle for her with her free hand.
-
-“There.”
-
-Odel took it back.
-
-They had been going to sleep in the same room on their journey, because neither of them had ever slept alone in a strange place. Nimare had expected her mother to complain about the beds. She had expected to complain about her mother's complaining. She wanted those nights so sharply that her throat hurt.
-
-The spindle rolled. She made the correction.
-
-“Do you miss them less?” she asked Veya. “After so long?”
-
-“I forget things. That's different.”
-
-Odel pulled the thread through.
-
-Nimare stood while her mother sewed. She changed her grip as she had been taught, easing the strain from one finger to another. Clouds moved across the narrow sky that remained visible above the moon. Once, Veya tried to stand and Odel put a hand on her shoulder without looking up.
-
-The seam was straight now. There was still spare cloth folded inside it, enough for changes Nimare's body would never make.
-
-“I want to go,” Nimare said.
-
-Her mother drew the needle through to its full length.
-
-“I want the mountains too,” Nimare said. “I haven't stopped.”
-
-“I heard you.”
-
-Nimare waited. Odel tied off the thread and put the needle in its little felt square.
-
-“Turn around. There's one at the back.”
-
-She took out the last pin. Then she stood and put both arms around her daughter, clumsily, avoiding the spindle.
-
-Nimare held her with one arm. She could feel the familiar shoulder blade beneath her palm. Her mother's hair smelled of the oil she used every morning, a sharp green smell Nimare had sometimes disliked.
-
-She took another breath of it.
-
-“You were supposed to have thirty years,” Odel said into the embroidered collar.
-
-“Yes.”
-
-Neither of them moved for a long time.
-
-When Odel stepped back, she left a damp place on the silk.
-
-Nimare went to the parapet. There was a narrow shelf where Veya's foot had been. She put her own foot on it, holding the spindle steady.
-
-Veya held out the other half of the plum. She had saved it in her unburned hand.
-
-Nimare took it. The flesh was warm, marked by the older woman's thumb. Odel brought the little salt bowl and set it on the parapet. Nimare dipped the plum and bit down.
-
-Then she passed the spindle through the inner loop and drew it closed.
-
-The light passed under her skin. Her hand ceased to carry the long slope; the slope was hers. A thousand small falls of dust settled into places she could feel. Across three ridges, the wound pulled with a dull ache. She could feel both edges of it now. Far beyond her sight, cold lay against the moon's dark side, rough and various, waiting for her attention.
-
-The chamber opened. She stepped inside and sat in the hollow Veya had worn smooth.
-
-Through the opening, her mother was still close enough to touch. Nimare reached. Odel took her fingers, squeezed once, and released them before the rock began to close.
-
-The moon lifted.
-
-She felt the jungle passing beneath her, felt the whole unfamiliar weight of herself rise. Below, Odel picked up the sewing box. Veya tried to follow Odel and had to sit again. Her mother stood with the box under one arm, looking upward. Nimare could see her face and could not tell what she would do next.
-
-Nimare turned toward the enormous country she had wanted all her life. Somewhere in it, in a small warm hollow, her human mouth was still full of plum.
-
-She kept the last piece under her tongue until there was nothing left to taste.
+He looked up. Then he leaned over and rang the bell once.

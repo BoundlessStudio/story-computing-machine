@@ -1,481 +1,169 @@
----
-title: The Last Thing Heaven Saw
-created: 2026-10-21
-canon: false
----
+The river went uphill the morning I came to the capital. By the time I reached the bridge, its god had got himself and most of his water over the western hills. Fish lay flapping in the mud.
 
-The emperor took off his crown before he crossed her threshold. He had kept it on while his brothers died.
+“Put them in buckets,” I told the soldiers at the bridge.
 
-Ilessa heard the hinges of its case, the small disturbance among the men behind him, and then his bare footsteps on her tiles. He had removed his boots as well. That was excessive, but she let him decide how frightened he wished to be.
+They looked at their emperor. He was on his knees.
 
-“Your men can wait outside the garden.”
+“Fetch buckets,” he said.
 
-Darovan dismissed them. When the last harness stopped ringing, he knelt.
+I knew his family by their voices. His grandfather had knelt with a rattle in his chest. His mother had knelt while eight months pregnant and told me, quite accurately, that I would have to get her up again. This one had the clear, carrying voice of a man accustomed to being heard across a battlefield.
 
-She sat beside an open window. The afternoon had warmed the stone beneath her hands. In the garden, fruit was splitting in the heat; she could smell the sweetness through the bitter leaves. This was an hour she liked. For most of her life there had been someone who believed his need more urgent than her pleasure in it.
+“I was told you were the most beautiful woman in the kingdom,” he said.
 
-He laid something at her feet. Gold struck gold, four times.
+“Who sounded surprised?”
 
-“My crown,” he said. “And those of the west.”
+“My mother. She said a thousand years ought to have done *something*.”
 
-“I asked you to leave your men. Have you brought their kings instead?”
+I held out a hand. He took it and got up.
 
-“Their kings are dead.”
+The crimson silk across my eyes was six days old. I had gone through enough of it in a thousand years to keep three villages in work. The woman who wove this length had asked whether she ought to make the next one wider. People tended to imagine there was some extraordinary difficulty in keeping my eyes shut.
 
-She waited.
+Something struck the bridge hard enough to bring both of us to our knees. I heard the clatter of a soldier dropping his bucket, then the small, earnest sound of him picking it up again.
 
-“I need your help.”
+“How low?” I asked.
 
-“Then you should have begun with what you need.”
+“It’s taken the top off the observatory.”
 
-He drew a breath through his nose. He had a soldier's care for his breathing, using it to hold still what wished to shake. She had heard men breathe like that before a charge. Beyond the window, a wasp worried at the open flesh of a peach.
+The capital had been in Heaven’s shadow for three days. At first people had gone out into the streets to find their dead among the faces looking down. By the second day they could hear what the dead were shouting. By the third, everybody who could walk had gone. The emperor had stayed to take the people who couldn’t across the bridge.
 
-“Namar has taken the high throne.”
+“What happens when it reaches the ground?” he asked.
 
-“I heard the bells.”
+“Anything under Heaven’s roof belongs to Heaven. You’ve seen what they can make the dead do.”
 
-“He defeated the Nine at their own gates. He broke the Spear-Bearer. The others have sworn to him.”
+“Have they ever tried to make your daughter speak for them?”
 
-“And you?”
+“Once,” I said. “She bit through her tongue.”
 
-“My armies closed their temples in the west. My people fill his.”
+He was quiet for a while. Then he said, “The last of the wagons are across.”
 
-There was pride under the fear. She was glad he had not tried to hide it.
+I asked him to take me up to the observatory.
 
-“What does your god want?”
+A thousand years before, I had opened my eyes at the grave of my daughter. The hill where I buried her ended. The oaks on it grew in a breath, split under their own weight, and went down into black earth. The earth wore away. The stone beneath it broke into sand and the sand blew out to sea. There was a bowl in the ground where the hill had been, and the line of my sight had carried through it to a village on the far slope. The people in that village reached the ends of their lives before I understood that I could close my eyes.
 
-Darovan's next breath was less orderly.
+Heaven had come down very carefully that morning. Its lord had stood behind me to make his offer. He had my daughter with him, and I heard her say that he had found her shoes. She’d lost one the week before she died. She had been more upset about the shoe than about dying, which she understood less well.
 
-“Your eyes, to be set into his coronation crown. Two places have been cut in the gold.”
+The lord gave the dead a house that could hold them forever. I gave him a thousand years with my eyes covered, provided he kept his house above the earth.
 
-Ilessa lifted her hands from the warm stone.
+The thousand years had run out that morning.
 
-“He put it in those words?”
+“You’d think,” the emperor said as we climbed the observatory stairs, “he’d have spent some of that time learning to get along with you.”
 
-“He said the last power that would not kneel would be made an ornament.”
+“He spent it finding out what I loved.”
 
-“What were yours?”
+The top flight ended in rubble. The emperor went first, setting my hands on the stones that would hold. When we reached what was left of the roof, I could hear a great many feet shuffling overhead. A little dust fell into my upturned palm.
 
-“I said I could carry a demand. I could not give him what was yours.”
+“Describe it,” I said.
 
-“Yet you carried the crowns of the west.”
+“White stone. The whole sky is white stone. There are people on the steps.”
 
-The wasp left the peach. She listened to it go.
+He stopped moving.
 
-“I have thirty thousand men within a day's march,” Darovan said. “The northern passes can be held. If you will come behind my walls—”
+“My mother’s there,” he said.
 
-“When is he coming?”
+I waited.
 
-“He will send his war hand at noon tomorrow. He stays on the throne when he uses it.”
+“She’s got a stick. She always swore she’d hit me with it if I went into battle without a helmet.”
 
-“Then you have until noon to clear the imperial avenue. Clear the pilgrimage stair as well, from its first step to Heaven's gates. No soldiers. No priests.”
+“Have you got a helmet?”
 
-“You mean to go to him?”
+He let out a breath that was almost a laugh. “I left it in the wagon.”
 
-“He has announced that he means to come to me.”
+Above us, his mother told him to go and fetch it. I had last heard her voice beside a grave. He made a sound any mother would have recognized. His boots stayed where they were.
 
-The emperor shifted on his knees. One of the crowns scraped across the tile. She reached toward the sound, and he put it into her hand.
+The lord of Heaven spoke from among the dead. “Six more feet, and she can put her arms around you.”
 
-The fourth point had been bent inward. She knew it under her thumb.
+I raised my face toward his voice. The feet overhead scuffed backward.
 
-“This one should be in a grave.”
+“Still?” I said. “After all this trouble you went to?”
 
-“It was my ancestor's.”
+A line of heat passed over my hands. Heaven’s lowest step had caught the iron railing and was bending it in its sockets. I could hear the iron giving a little at a time.
 
-“He had a loud laugh. He thought that made his jokes good.”
+“You had your thousand years,” I told him. “Lift your house.”
 
-Darovan was silent for a while.
+“Where would you have us go? The gods are starving. Your people put roofs over their own heads now. They cross rivers on bridges and offer thanks to the men who build them. By tomorrow you’ll have the river in a ditch and the fish back in it. What will they need him for then?”
 
-“There is a portrait,” he said at last. “In the old palace. He stands beside you. When I was a boy I thought the painter must have loved you.”
+“He could have stayed and helped with the buckets.”
 
-“He disliked me. I would not let him use white for my hair. It was silver even then.”
+Somebody overhead laughed. The sound was cut short.
 
-“Your face has not changed.”
+The lord spoke again. “I can send your daughter down alive. She can grow old this time. I can give you that while the house stands.”
 
-She heard him look. They always grew quiet when they did, even those who had rehearsed what they would say. She was still the most beautiful woman in his kingdom. A thousand years of portraits had failed to prepare a single emperor for the woman at the window, with the crimson cloth over her eyes and the old crown loose in her hand.
+In all those years I had imagined her growing old. I had given her thick ankles like mine. I had imagined her complaining about them as she took the stairs two at a time, right up until she couldn’t. The lord had found the one thing he could offer that was worth more to me than hearing her voice.
 
-She returned it.
+“Let me speak to her,” I said.
 
-“Your ancestor asked me to look at his enemies.”
+There was a long silence. The railing tore free on one side and swung against the wall.
 
-“What did you tell him?”
+“Mama,” said a woman overhead.
 
-“He was standing in front of them.”
+I had listened for a little girl for a thousand years. I almost missed her.
 
-Darovan took the crown very carefully.
+“I’m here,” I said.
 
-“Will Namar listen?”
+“I heard him offer me a life.” Her voice caught. “I wanted you to say yes.”
 
-“I don't know him.”
+I pressed my palm flat on the stone to steady my hand. “So did I.”
 
-“He has beaten gods.”
+“I teach the children up here. The ones who come without anybody. If he sends me down, he’ll have them stand where I was standing.”
 
-“Yes,” she said. “You told me.”
+Someone took a few quick steps above us. My daughter drew a sharp breath, then finished what she had to say.
 
-She rose. Dark cloth slipped over the edge of her chair. Darovan drew back to give her room, still kneeling, and she went past him to the door.
+“He’s behind me, Mama. They all are.”
 
-“Ilessa.” He had to force her name out. “If there is a war—”
+Of course they were. A thousand years of slipping down side roads, going quiet in their shrines, moving whole rivers to keep out of my way. They had built a house big enough to hide behind everyone I had ever buried.
 
-“There is already a war. You brought four crowns into my house.”
+The emperor touched the back of my hand. “Can you see just the stone?”
 
-He said nothing more.
+I understood what he was asking. Heaven had been cut from one piece. I could look at a single step and bring the whole place to its end. There would still be people on it when it went.
 
-“Take them with you,” she said.
+“Will she die?” he asked.
 
-She heard him gather them by their bands. He had difficulty carrying so many without letting them strike one another.
+“She already did,” I said. “This is where she’s been since.”
 
-Outside, the sun lay warm upon her covered eyes.
+Above us his mother said his name. He tipped his forehead against my shoulder for a moment. Then he straightened and told me exactly where to look.
 
-She had tied the first crimson strip a thousand years before Darovan's visit. Everyone who had watched her tie it was dead. The woman who had held her hair away from the knot; the man who had been unable to stop thanking her; all the people who had promised she would never be asked for anything again.
+I pulled the knot loose. The silk lay across my closed eyes.
 
-The peach trees still ripened. Men still mistook the gift for a debt.
+“Kneel,” I said.
 
-She went into the garden and sat beneath the leaves until the stone lost its heat.
+The emperor’s knees hit the stone beside me.
 
-***
+There was a scramble overhead. The gods had heard the silk slip through my fingers. One called for a gate to be opened. Another promised to raise the house himself, and I heard him strain until his voice broke. The lord of Heaven called my daughter by her childhood name and ordered her to hold her place.
 
-At noon the imperial avenue was empty.
+“Kneel,” I said again. “I want to see my daughter.”
 
-No carpet had been laid for her. She had sent it back. Her shoes sounded plainly on the pale paving, beneath the balconies and the shut doors of the goldsmiths. People waited in upper rooms. She heard a shutter open, a hurried whisper, the shutter held before it could slam.
+The weight shifted above us. The house groaned as its gods went to their knees. All across the steps the dead began to kneel as well, and as they did, some begged me to wait. A man called out that his wife had died that morning and he hadn’t found her yet. I heard him clearly. I held the silk in my hand until the broken end of the railing scraped the roof beneath my feet.
 
-The city had grown toward her house over the centuries. There had been a field here once. Later, a wall, and a gate at which a man had asked her business. She remembered being pleased with him. He had been very young and had taken his duty seriously.
+Then I opened my eyes.
 
-Now there were victories carved along the avenue, high enough for a conqueror on horseback to admire. Darovan had ordered the newest figures gilded. When the wind came from them it smelled of worked metal and the last bitter drying of size.
+The emperor’s mother had one arm hooked around a pillar. Her stick was raised. She’d been trying to get close enough to hit the lord of Heaven with it.
 
-At the Temple of Spears, something heavy moved backward.
+My daughter stood a step above her. She had gray hair. It came down to her waist, and it had caught under one arm the way it used to when I let her wear it loose. I had one breath to see her push it back.
 
-Ilessa stopped.
+Then Heaven began to end.
 
-The bronze feet moved again. A long shaft rattled against a lintel.
+Its white stairs wore hollow under the feet of people who had yet to move. Moss darkened the pillars. The gold behind the gods went dull, and their faces grew old in the light of a sun they had kept from us for three days. The lord got one foot under him. The step broke. He reached for my daughter, and the hand he had put out withered all the way to the shoulder.
 
-“I thought he broke you,” she said.
+She was looking straight at me. I had forgotten she had a gap between her front teeth until she smiled.
 
-“He broke my spear.”
+I kept my eyes open. I saw the rooms she had taught in as the walls came down. I saw low benches and a row of little coats on pegs. Beyond them were roofs upon roofs and people standing on them, holding one another. The wind went through the house from end to end. It took the sound with it, each voice dwindling at its own pace, until I could hear a bucket knocking against the bridge rail far below.
 
-The voice came from well inside the temple. Once it had spoken over battles. Men had heard it with blood running from their ears. Now it was having trouble getting past the doorway.
+There was blue above me. I closed my eyes before I could see what else might be there and tied the silk with both hands.
 
-“And you swore to him.”
+The emperor was still on his knees. After a while he asked if I’d seen his mother.
 
-“He had the high throne. What would you have had me do?”
+“Yes,” I said. “She nearly got him.”
 
-“I have not asked you to do anything.”
+He laughed once and covered his face. I put a hand on his head until he was ready to stand.
 
-A quick breath, too large for a human chest.
+On the way down we met the river god coming up the stairs. Water ran out of his sleeves. He tried to press himself against the wall to let me pass, but the stair was narrow and he was very large.
 
-“I did not advise this.”
+“Your fish are in buckets,” I told him.
 
-“Keep out of the avenue.”
+He stopped trying to make himself smaller.
 
-The god retreated until its feet no longer sounded on the temple floor.
+“Are they alive?”
 
-She resumed walking.
+“Some of them. You’d better hurry.”
 
-Farther on, incense ceased to burn. A small god who lived in the heat above a jeweler's altar fled through the roof with a noise like tearing silk. Three priests called after it by three different names. None brought it back.
-
-The silver bells at the palace began the noon measure. Before they reached the seventh note, a voice rolled down from the mountain.
-
-“At last.”
-
-Its force pressed the air against Ilessa's face. Every shutter in the avenue shook.
-
-She stopped where the street widened before the palace. The paving here was bare for a hundred paces. Behind her, an iron bolt was drawn very softly.
-
-“Are you still on the high throne?” she asked.
-
-“Where this kingdom kneels.”
-
-The heat arrived before the hand. She felt the hairs at her temples stir in it. Above her a vast palm turned, and the avenue darkened. Rings rang against one another, each larger than a wheel. Something brushed the top of the victory arch; stone burst into dust and fell well behind her.
-
-“Give me the cloth,” Namar said.
-
-She tilted her face up. A broad, hot finger lowered toward the back of her head, seeking the knot.
-
-Ilessa raised the lower edge of the blindfold over one eye.
-
-She saw gold.
-
-After so long, its brightness startled her. For a heartbeat she wanted only to look: the intricate creases of a hand too large to be born, the white fire in its joints, a narrow piece of blue between its fingers.
-
-The nearest finger vanished. The absence widened through the palm. Its rings disappeared with it, and the heat broke away from her face.
-
-She closed her eye and lowered the cloth before moving her head.
-
-Sunlight returned to the avenue. Nothing fell from the place where the hand had been.
-
-Namar did not speak.
-
-There was a murmur behind the upper shutters. Someone began to pray and was silenced by someone else.
-
-“That was your hand,” Ilessa said. “Will you come yourself?”
-
-From the mountain came the hard crash of gates closing. Its echoes moved down the slopes, striking the lesser temples one by one.
-
-She waited until they were finished.
-
-“Come down without your crown. Tell the kingdom you had no right to demand my eyes. Renounce your claim upon me. Then I will leave you alive.”
-
-Her voice was not loud. In the emptied avenue it carried.
-
-The mountain gave no answer.
-
-She turned toward the pilgrimage stair.
-
-***
-
-Namar had chosen his seat well. From the low city, the mountain's rim hid his living body. An emperor could see the banners of Heaven and the light it cast into the clouds, but never the god who received his petitions.
-
-Ilessa could have looked at the mountain. The houses climbing its slopes would have gone first.
-
-She took the stair.
-
-At the first turn she put a hand to the wall. There was a deep groove in the stone where pilgrims had touched it for luck. Higher up, the groove became intermittent. Most people who began the climb never reached Heaven. There were lower altars at which to surrender their gifts.
-
-She went past the altars. The sun moved to her left. Her breath shortened on the steep sections, and the muscles above her knees began to ache.
-
-She had not promised to preserve Namar's peace. He had reached into a city to take her eyes, then shut a door when he failed. If she let the closed door settle the matter, he would come back with a better hand. Or the next emperor would.
-
-She stopped to tighten the knot behind her head. It was hard to do with her hair lifting in the wind. Once secure, she smoothed the silver strands out from beneath the cloth and continued.
-
-The first god fled above her at the eightieth turn. Six wingbeats struck the air in rapid succession. Ilessa leaned against the wall until the gust had passed.
-
-From far above came Namar's summons.
-
-It was an immense note, shaped by a living throat. She had heard it before, from the city, on the day he took the high throne. Then the Nine had answered, one after another, until the windows rattled in her house.
-
-This time something scraped along an upper ledge. A heavy body launched itself into the air and departed southward, keeping far to the west of the stair.
-
-Namar called again.
-
-A voice answered him from a considerable distance.
-
-“You knew what she was.”
-
-“Come here.”
-
-The wind carried a thin, undignified cry. The speaker was going farther away.
-
-Namar's summons followed her up the mountain. He called upon oaths, upon debts, upon the seats he had allowed the Nine to keep. She heard him promise victory to anyone who would stand beside him.
-
-Ilessa climbed into cold air.
-
-Above the last inhabited terrace, the stair crossed a stretch of bare rock. She stopped there to rest. The wind had the clean mineral smell of the summit. No cook smoke, no grain, none of the warm scents of people pressed together. A loose offering bowl rolled somewhere nearby, struck a step, and went ringing down the mountain.
-
-She remembered this slope before the stair was cut, when there had been only a narrow track. There had been flowers in the cracks. She had seen them: small yellow things with five petals, before anyone called her dangerous.
-
-The memory still had its yellow. She was grateful for that.
-
-She could have gone back. The thought came without shame. Darovan would call the broken hand a victory; priests would find a way to leave Namar's retreat out of their songs. There would be fruit in the garden for another week.
-
-She rose.
-
-Above her, the great gates were being barred.
-
-At the final turn her hand ran out of wall. Wind came from ahead now, cold and unobstructed. She had reached the little shelf beneath the gatehouse. Six broad steps led up from it into the court. Before there were gates here, she had stood on this shelf and watched clouds pass beneath the summit's far lip. Behind her were the warm smells of the terraces.
-
-The first king who built a hall on this summit had asked whether he could put a throne in it for her. She had refused it.
-
-Now she set her palm upon the old threshold stone. The notch he had cut for the first gate remained beneath the later metalwork.
-
-“I am here,” she said.
-
-An enormous breath moved on the other side.
-
-She waited.
-
-Footsteps hurried across the court to her right, into the white-pillared gallery. A chain began to run through a winch there.
-
-He was lowering the high drawbridge. It led from Namar's court to the old gods' refuge on a separate pinnacle. She had crossed it once with a god who spent most of the journey describing the terrible distance below. He had thought he was amusing her.
-
-“Will they receive you?” she asked.
-
-The chain stopped.
-
-For a moment there was only the wind.
-
-“Go back,” Namar said. “You have had your answer.”
-
-Ilessa faced the high gold doors and lifted a corner of the blindfold.
-
-Gold filled the narrow slit, with a strip of pale sky above it.
-
-The gold parted without bending. A lane of absence opened straight across the court to the sky beyond. She shut her eye.
-
-Wind rushed through the opening. The winch rattled violently.
-
-She turned her covered face toward the bridge.
-
-She lifted the cloth again.
-
-The white bridge swung down from the gallery's outer end, bright against the sky.
-
-She looked at the middle of the span.
-
-A gap opened in the bridge and widened to either end. Ilessa closed her eye before turning back toward the gallery.
-
-The chain rattled to a stop against its wheel.
-
-“You knew that road,” Namar said.
-
-“I crossed it before you had an altar.”
-
-Namar called the Nine by their oldest names.
-
-He called the Spear-Bearer, whose western temples Darovan had closed. He called the god of the western air and the twins who carried evening between them. His voice grew rough. He offered the high seats back. He offered the conquered kingdoms.
-
-At last, from the direction of the refuge, a god answered.
-
-“We will not cross in front of her.”
-
-“Come behind her, then.”
-
-“You come behind her.”
-
-No one laughed. Ilessa felt the cold wind moving over her hands.
-
-“The stair is open,” she said. “You can walk down it.”
-
-Namar came back along the gallery, his steps heavy now.
-
-“You would have me crawl past you.”
-
-“Walk. There are steps. Take them carefully.”
-
-She heard the sound he made at that. Anger suited him better than fear. He found his great voice again.
-
-“I have waited three hundred years for this crown. They used to ring for me when their banquet lamps went out. Little Flame, they called me. They will ring again if I go down past you.”
-
-“Let them ring. You may have three hundred more years without that crown.”
-
-He was quiet.
-
-“What would you leave me?”
-
-“Your life. Your own altar. Those who choose to kneel before it. Give back the high throne and renounce your claim upon me. No one will take my eyes for you. Say it where the kingdom can hear, and I will go down the stair.”
-
-She meant it. She had no desire for his temples, and three hundred years was long enough to acquire something worth keeping. Let him remember it. Let him live beside it.
-
-“And the other gods?”
-
-“You can ask them what they will forgive.”
-
-His breath came out slowly. Far below them, an eagle cried.
-
-She could feel how badly he wished her to be someone else: an old god to whom he could offer a kingdom, a woman to whom he could offer a god's bed, a rival whose followers could be starved into submission. There was nothing in her hands for him to take. Even the cloth was tied with an ordinary knot.
-
-“You will swear to leave?” he asked.
-
-“I have given you my word.”
-
-The pause lasted long enough for her to hope.
-
-Then metal struck stone in the gallery. He had set his crown down, but she heard the scrape of its rim being driven into a groove. A ringing note rose from the gold. She had heard that note from the mountain when he took the high throne, followed by a blaze she had felt in the city below.
-
-She took her hand from the threshold.
-
-“Namar.”
-
-He drew a vast breath.
-
-“I will not go back.”
-
-The court filled with heat.
-
-It struck her face hard enough to hurt. Her sleeves snapped against her arms. In the pillared gallery, the living god gathered his force into the crown beneath his hands. He had broken the Nine with one sudden stroke, catching them still in their seats. He sent the whole of that strength at her now, without another word. Stone cracked, and the wind bent away from him.
-
-Ilessa turned her covered face toward the sound. She raised her chin a little. The gallery stood above her; beyond it there was only sky. The stair ran down behind her heels.
-
-Fire rushed toward the threshold.
-
-She lifted the crimson cloth and opened both eyes.
-
-***
-
-Namar stood among the gallery's white pillars, taller than any of them, with the crown blazing between his hands. He had made himself beautiful. His skin shone like the inside of a shell. Six arms spread from his shoulders, each scarred by an old victory. There was fury in his face, and the effort of holding something enormous. Above the crown's rim, two empty settings waited for her eyes.
-
-The fire came to an end in front of her.
-
-For an instant he could see her plainly: the silver hair blown back, the dark dress drawn tight in the wind, the cloth held against her brow. She was looking up at him. Her mouth was closed.
-
-He drove the crown forward.
-
-The gold disappeared between his hands.
-
-His lower arms went with it. Blue opened in his body. He tried to bring the remaining hands together, holding his fire in the narrowing places where he still existed.
-
-Ilessa kept looking.
-
-She saw the lines cut into his throne, the crowded figures of kneeling gods along its base. The throne ceased to be. Pillars opened from their bright capitals downward. The roof went, and with it the banners she had heard so often from the city, beating above a place she could not see.
-
-Namar made one last attempt to strike her. His surviving hand reached out through the vanishing gallery, immense and empty.
-
-She watched until it was gone.
-
-Beyond him the sky was the same blue she remembered. She had expected, after a thousand years, to find it altered.
-
-She closed her eyes before her gaze could lower, and brought the cloth down over them.
-
-The heat left her. Wind came across the ruined summit from the far side. Nothing crashed into the valleys. There was no great weight left to fall.
-
-She stood a while on the lower shelf, with her feet on the stone where the first king had cut his gate notch.
-
-Then she retied the blindfold.
-
-“Come here,” she said.
-
-No one answered.
-
-She waited with the patience that had outlasted their temples.
-
-At last wings moved beyond the court. A large body settled at the far end of the shelf, careful to keep away from the space directly before her face.
-
-“We did not help him.”
-
-It was the god who had answered from the refuge. Its voice was quite small now.
-
-“Bring the others.”
-
-“What do you want?”
-
-“You will carry me down through the city.”
-
-A pause.
-
-“The stair remains.”
-
-“Yes.”
-
-The god said nothing more.
-
-Soon she heard the weight of the Spear-Bearer upon the shelf, and the arrival of things whose passage changed the pressure in her ears. They spoke quietly to one another. Six gods lowered themselves until their joined hands lay level with the shelf. She stepped onto their palms. They lifted her standing.
-
-They carried her over the intact stair, past the abandoned altars, out above the inhabited slopes. Below, doors opened. People came into streets from which they had been forbidden, looking up at the gods who bore the blindfolded woman down from Heaven.
-
-She felt the warmth of the city rise to meet her.
-
-***
-
-Darovan waited in the imperial avenue with his crown in his hands.
-
-Behind him stood the court, the commanders, the priests whose gods were descending without their high king. The emperor knelt before the bearers had set Ilessa on the paving. This time the sound traveled backward through the people behind him: cloth, buckles, knees upon stone.
-
-The gods stepped out of her path.
-
-“Namar?” Darovan asked.
-
-“He chose to keep his crown.”
-
-Darovan drew a breath. The same soldier's breath, taken carefully, to make something bearable.
-
-“What would you have of me?”
-
-“Stand aside.”
-
-He moved on his knees. She passed him, and the gathered court opened before her without a word.
-
-In an upper window, someone began to weep. Elsewhere a voice called a god's name. No one answered it. The Spear-Bearer's great feet withdrew toward its temple, then stopped until she had gone by.
-
-Ilessa walked toward the quieter streets. The paving was warm. Beyond the walls there would be grass, and then the path to her unbarred house. She could smell smoke from the little kitchens the city had lit again.
-
-She paused where the wind from the mountain reached the avenue. For a moment, in the warmth behind the cloth, she could still see the blue.
-
-Above her road, the gods began their long way round.
+He went down ahead of us. By the time we reached the bridge, I could hear the river coming home.

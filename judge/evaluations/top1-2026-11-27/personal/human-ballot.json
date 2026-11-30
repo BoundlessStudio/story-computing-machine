@@ -1,0 +1,16 @@
+{
+  "prompt_id": "s2-023490",
+  "pair": "fresh",
+  "ballot_question": "Which story about the language of machines would you rather read again?",
+  "response_verbatim": "I like both these stories but A better.",
+  "choice": "A",
+  "likes_both": true,
+  "recorded_utc": "2026-11-27T17:07:01+00:00",
+  "packet_sha256": "2df34fd0a721c7c3b794c109d2d45a19f9dad18fc564a09abb4350750029d157",
+  "prediction_sha256": {
+    "fresh-judge-1.json": "6f7ca847526c5cdf3203ec77c41da9644276febcc0a9b4fa520b5378eae4bfe0",
+    "fresh-judge-2.json": "d7e1953ecb0c3aeb498ba6d2ef1d800d2a999b6651ecd234fdaee55338d9878d",
+    "fresh-plain-1.json": "d48266b8979314ecf76b5ad78a912fa004151b6ddf6726c2835a8eba1bf2fabd",
+    "fresh-plain-2.json": "c8635c142dc4f7838dca817f5acc45792627e6f9814c5970f0a4c6a526f2fedd"
+  }
+}

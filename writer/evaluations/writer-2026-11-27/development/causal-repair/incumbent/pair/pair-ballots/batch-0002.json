@@ -1,0 +1,58 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s3-002138",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-002552",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-002800",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s3-004169",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "c572f6e7ead65fb90ab515360dfe34e1ae513ec993c639d264db2b0a87e07651",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T20:17:38+00:00",
+  "finished_utc": "2026-11-27T20:17:50+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=one heart=same laugh=same talk=same size=same payoff=same prompt=two\nCMP p002 follow=two heart=two laugh=same talk=two size=same payoff=two prompt=same\nCMP p003 follow=two heart=same laugh=same talk=same size=same payoff=two prompt=two\nCMP p004 follow=two heart=same laugh=same talk=two size=same payoff=same prompt=same\n\nPAIR p001 two toss\nPAIR p002 two sure\nPAIR p003 two fairly\nPAIR p004 two fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea8-0cce-7803-becb-82d9a7920cff",
+  "duration_ms": 11369,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

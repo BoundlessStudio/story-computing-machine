@@ -1,135 +1,123 @@
----
-title: From the Middle
-created: 2026-09-28
-canon: false
----
+The first thing my sister said when she saw my heart on the weather report was, “They’ve drawn a little arrow to it. In case you miss it.”
 
-# From the Middle
+It filled the sky from the river to the far side of town. Green and gold ran through the clouds. The weather presenter stood in front of it in a raincoat and said there was a chance of pink later in the afternoon.
 
-At the afternoon camera test, the studio had covered its skylights for the broadcast. Vera could still see her heart in the monitors whenever a camera faced the street: an enormous, imperfect shape of colour behind the crowd, cut in half by the buildings. A silver thread ran from the thing in the sky to her physical heart. It showed through her dress as a fine, bright line just left of the buttons.
+The second thing my sister said was, “Come inside, Ada. Your nose is bleeding.”
 
-The first time she had come to this studio, her spirit heart had floated an arm's length above her, about the size of a melon. Her mother had put one hand over the pale green she had left in it and told Vera to stand still for the photograph. Now a camera needed its own dark hood to keep Vera's heart from tinting the lens. People watched it from bridges and apartment roofs. On clear nights, someone always posted a picture with a circle around a fleck of colour: *That one's mine.*
+By then I’d been famous for eleven months. I’d had a heart the size of a plum for twenty-six years, then one the size of a washing machine for about a week. I knew because there was a photograph of me outside a laundromat, holding my hands up as though I’d just pulled it out of a dryer. After that I stopped having anything sensible to compare it to.
 
-It was her first song's fifteenth anniversary. The television people had made the entrance look like a kitchen, though the studio kitchen was four floors down and windowless. There was a chipped yellow cup on the set, a basket of oranges, and a little radio of the kind Vera had never owned. On the worktable behind it sat the cassette player she *had* owned. Her assistant had found the machine in a box at Vera's mother's house and spent a week making it work. The tape itself was in Vera's bag.
+I’d been staying at Jo’s since the tour ended. That morning, when I bent over her garden tap, my spirit heart rose and took the slack out of its silver thread. I felt a small, deep tug in my chest. I straightened up. The tug went away.
 
-She was going to play the whole recording tonight and put it on an anniversary edition of the song next week. She had said so in the advertisements.
+By the time I made the lunchtime weather, I could feel it even on tiptoe.
 
-At the stage door that evening, a woman stopped her with one hand raised, palm out. She kept her distance. She and the boy beside her wore blue audience passes; he gripped the strap of a schoolbag the same colour.
+Inside, Jo tipped my head forward and handed me a dish towel.
 
-"You can go," the guard said to Vera.
+“The good one?” I said.
 
-"It's all right." Vera stopped. Above the woman's head floated a small spirit heart striped orange and brown. Its silver thread vanished into the collar of her coat. The boy's heart was almost entirely a thin, bright blue.
+“You’re bleeding through it. I’ve made my peace.”
 
-"We don't need a picture," the woman said. "I just wanted to thank you. When my father came back from the hospital, he couldn't get up the stairs to his room. My son played your song from his little speaker. We took one step each time the bass came in. It took an hour the first night." She looked at the boy, who pressed his lips together, embarrassed. "By the end of the month he could do it without the music. But we still hear those stairs when the song comes on."
+My phone kept lighting up on the counter. Someone in another time zone had posted a clip from a television interview I’d given the previous night. In it, the host asked how I’d written “Stay Until Morning.” I told him I’d held Dad’s hand while he died. I told him the last thing Dad said to me was, *You can go now, love.*
 
-Vera had heard extravagant versions of this sort of story. This one had a steepness and duration she could picture. She said, "I'm glad he got home."
+The host took my hand. The clip ended there, before he asked about the tour dates.
 
-"He's well now." The woman smiled. "My son wanted me to ask whether the girl at the beginning will be on tonight. The one who says, 'Again, from the middle.' He likes that part best."
+There were six million views when we called the ambulance.
 
-The boy looked as if he would rather his mother had not told anyone what he liked best. Vera said, "I think you'll hear her."
+The paramedic pressed two fingers to my wrist and looked up through Jo’s kitchen ceiling as if she could see where the thread went. Her own heart sat just above her breast pocket, streaked the same orange as her glasses.
 
-The woman thanked her again. The boy gave a quick wave without letting go of his bag. The guard opened the door, and Vera went inside.
+“How fast has it been growing?” she asked.
 
-The phrase at the beginning of the song belonged to Iona. Vera's younger sister had said it into a kitchen tape recorder when they were seventeen and fifteen, after Vera missed a note for the fourth time. Vera had kept the count-in on the demo because the next take was the one where her voice stopped sounding as though it had borrowed another singer's throat. A producer kept it on the single. By the time Iona asked her to take it off, the single was everywhere, and Vera had answered as if its success were a technical difficulty nobody could solve.
+I showed her the laundromat picture.
 
-For years, listeners had pictured a patient little girl directing a future star through her first song. They sent drawings of her. Some thanked Vera for letting them hear a childhood so gentle that they could live inside it for four minutes. Vera had said in interviews that Iona was the reason she began singing. It was an easy sentence to say aloud, and a hard one to retrieve.
+“Oh,” she said.
 
-In the dressing room, Vera set her bag on a chair. She could still see the woman and boy through the window, making their way toward the audience entrance under the heart. The woman stopped once and tilted her face up. Vera tried to imagine the stairwell: the boy waiting on one step with his speaker, his grandfather reaching for the next. The bit of Iona's voice that Vera had used without asking had helped them. Both things were true, and she wanted very badly for one truth to settle the other.
+In the ambulance she put a needle in my arm and explained what happened when the thread pulled too hard. She used the word *tear* once. Then she asked Jo to keep me talking.
 
-Her phone lit up. Iona had answered the message Vera sent three days earlier with the broadcast time. *I'm downstairs.*
+Jo said, “You want to tell me what Dad said again?”
 
-Vera read it twice, then gave the door staff Iona's name.
+The paramedic became very interested in the tape on my arm.
 
-The tape lay in her bag, inside a cracked plastic case. On its paper label Iona had written **VERA TRYING IT** in red block letters. The full recording began with the scrape of a chair and Vera asking if they could start at the chorus because the verse made her sound miserable. Iona said no, they needed to find the place where it went wrong. They went over three lines again and again. A kettle whistled. At one point Iona joined her, not to harmonize, only to show her where a vowel could open. Vera laughed so hard at the sound of their two voices that she could barely find the next note.
+I’d told the story so often that for a second I thought Jo actually wanted to hear it. Then I looked at her face.
 
-After the single came out, Vera learned to laugh away from microphones. She learned how to finish a verse even when she could no longer feel its words. On the tape, before either of them knew there was a right way to be heard, she could hear herself fail and try again. She had promised that voice to the audience. She had not mentioned to Iona that most of what she loved about it happened because Iona was there.
+“I was downstairs,” I said.
 
-Iona arrived wearing a raincoat damp at the shoulders. She had cut her hair much shorter than in the last photograph Vera had seen. Her spirit heart floated beneath the low ceiling lamp, the silver thread crossing one wet shoulder. There was no camera in the room, but Vera felt the old instinct to arrange her face.
+“You were in the car.”
 
-"Hello," she said.
+I remembered the little scratches around the ignition. I’d spent forty minutes fitting the edge of my thumbnail into them, hearing Jo’s texts arrive in the cup holder. Dad had asked for both of us. I’d made it all the way to the hospital and parked.
 
-"Hi." Iona left the door ajar. "I saw the trailer."
+“What did he say?” I asked.
 
-Vera touched the case. "They used the bit I sent them. Not the rest."
+“He wanted his feet out from under the blanket. I took his socks off for him.”
 
-"They're playing the whole tape tonight."
+The ambulance went over a pothole. Something pulled hard enough to make me grunt.
 
-Iona spoke quietly, without the great, injured voice Vera had prepared herself to resist. That made it harder to answer.
+Jo took my hand. Her heart was just below her chin, and I could still see the little plum-coloured spot I’d given it when I was small. The bit she’d given mine was the yellow of the plastic ducks we used to race down the gutter. I hadn’t been able to pick it out in months. Even on clear days there was too much yellow up there.
 
-"I thought you'd like to hear it again," Vera said. "It's us, before all this."
+At the hospital they got me as high as they could, onto the top floor, to give me a few more feet of slack. A doctor asked for a surgeon and then, very quietly, for another surgeon. Someone left the blinds open. We could see a new band of blue coming in over the car park.
 
-"I listened to it when you mailed me the copy."
+My manager called again. This time I answered.
 
-"And?"
+“People want to help,” she said. “They’re organizing a sing-along.”
 
-"It's us in the kitchen. I can hear you breathing through your nose because you had a cold." Iona took the empty chair, but did not remove her coat. "I don't want them to have the kitchen too. No more of my voice on the anniversary release. And please stop telling them I made you. I was there while you learned a song."
+“How many people?”
 
-Vera looked down at the tape. "You did more than that."
+“We’ve got forty thousand in the waiting room already.”
 
-"I know what I did. I just don't want to hear it in another trailer."
+I looked at the ceiling.
 
-The words landed too neatly. Vera felt herself push against them. "People have asked for the full recording for years. I wanted them to hear what I sounded like when I wasn't trying to sound like Vera."
+“Online, Ada.”
 
-Iona glanced at the yellow cup on the set, visible through the open dressing-room door. "I heard you."
+I handed the phone to Jo before I dropped it. She listened a moment and said, “Could you give her the camera instead?”
 
-"That's not what I meant."
+I looked at her. Jo had asked me to correct the story after the first interview where I told it. I’d said I would. By the third interview she’d stopped asking.
 
-"I know."
+“They’ll want to know why I stayed in the car,” I said.
 
-Vera had not meant to look up. A narrow strip of sky showed above the window frame, and somewhere beyond it was the yellow Iona had left in her heart when they were children. The sea of later colours had spread over it, but Vera knew its place. She had found it from a dozen hotel roofs. It was still there. Each time she found it, she could believe for a minute that something between them remained as it had been.
+“Do you know?”
 
-Iona followed her eyes to the window. "The tape, Vera."
+“I thought if I waited until I could do it, I’d go up.”
 
-Vera turned back. Iona's hands were folded on the wet raincoat; one fingernail had a dark mark at its edge. Vera did not know where she worked now, or whether she still hated getting caught in the rain. Iona had come in person to ask for a thing Vera could do.
+Jo nodded once. “You could say that.”
 
-"I'll tell them to cut your parts," Vera said.
+“Can I tell them about his socks?”
 
-Iona waited.
+She looked out at the car park for a while. “I’d like to keep the socks.”
 
-Vera opened the case and saw the handwritten label again. Without Iona's directions, the pauses between Vera's attempts were only silence. Without Iona singing the line beside her, Vera's laughter had no source. The recording could be shortened, but the girl Vera wanted to show the world had not been alone in that room.
+My manager put me on the stream. There was a countdown on the screen behind her face. I could see people in little boxes, some with guitars. One woman had propped up a framed photograph beside her chair. A boy was trying to persuade his dog to wear headphones.
 
-"I won't play it," she said. "I won't put out the anniversary edition."
+Then my own face came up, sideways on a hospital pillow. Comments went by fast enough that I could only catch the ones people typed in capitals.
 
-Iona took a breath. "Thank you."
+“I need to tell you something about the song,” I said. I stopped to breathe. It took long enough that somebody in the chat started counting for me.
 
-Nothing in the room changed colour.
+“I wrote it the winter my dad died. At the end I sat in the hospital car park. My sister was upstairs with him. She kept texting me to come up and I kept thinking I would in a minute.”
 
-The floor director knocked and put his head around the door. "Five minutes. Playback's standing by."
+The chat slowed, then went so fast I couldn’t read it at all.
 
-"Strike the tape," Vera told him.
+“He never said those words. I wrote them because I wanted him to have said them to me. The first time someone asked, I told them he had. My sister asked me to fix it months ago. I kept telling it.”
 
-"The kitchen tape?"
+My manager was still in a little box in the corner. She had both hands over her mouth. The countdown ran out. From somewhere there was the sound of a man playing the first chord, then a scrape as he stopped.
 
-"Yes. And cancel the anniversary edition. I'll speak to the label after the show."
+A comment stayed on screen long enough for me to read it. *I played your interview for my brother. He missed Mum by ten minutes. I wanted him to hear what your dad said.*
 
-He looked from Vera to Iona, then back at his clipboard. "We announced the uncut tape in the first segment. What do you want in that slot?"
+I’d heard from people like her for months. I’d learned to answer with a little white heart.
 
-The answer she wanted was on the cassette. She could feel its small weight in her hand. "Leave it empty for now."
+“I’m sorry I gave you a story you had to take back to him,” I said.
 
-"It can't stay empty," he said.
+Across the car park, the evening sun caught one of the top windows. I’d been looking at those windows all afternoon. They’d been green, then blue, then dark enough to see the lights coming on inside. Now one of them was plain bright glass. I watched the edge of the blue slip down the building, leaving each square bright behind it.
 
-"I know."
+The ache in my chest eased. I took a breath and got all the way to the end of it.
 
-He went away to find a minute of something else. Vera heard him speaking rapidly into his headset as he crossed the set. The yellow cup came off the table. Someone carried the player away by its handle, its loose cord dragging behind it. Through the window, the woman and boy were gone, and other people had taken their place on the square.
+A thin stripe of violet appeared at the edge of what was left. For a moment I was afraid it would all start again. Then Jo put the phone down. I let her.
 
-"You can keep the tape," Iona said. "I don't need it."
+Three weeks later she drove me home. My heart still covered most of her street. A woman at the corner shop saw me coming and turned her back. A man at the bus stop said his daughter sang my song in the bath and was getting quite good at the high part. He asked if I had any advice for her.
 
-Vera snapped the case shut. She had expected Iona to ask for it, and had been ready to give it up. Keeping it was less simple. "I thought you might want a copy without me singing on it."
+“Close the window,” Jo said.
 
-"Then it would be mostly kettle."
+In the evening it rained. We sat on her front step with our tea while water filled the gutter. Jo went inside and came back with one of the old yellow ducks. It had a dent in its head from the time I’d tried to improve its speed by throwing it.
 
-Vera laughed once. Iona's mouth moved, almost in answer, but the floor director called Vera's name before either of them said more.
+She set it down in the water. It went six inches and got stuck in a wad of leaves.
 
-Iona went out by the side door. Vera did not follow her. From the stage, she watched an assistant wheel the little radio away, leaving a bare patch on the table where the tape player had stood. The host turned the missing recording into a sentence about the surprises of live television. Three minutes of old interview clips filled its place. Vera sat and watched herself tell familiar stories with a face that knew when to smile. In the last clip she said, "My sister Iona made me. Everything good started with her."
+“Go on, then,” she said. “You always were the one who could reach.”
 
-The screen went dark. The boy from the stage door sat in the second row, his schoolbag tucked under his feet. He looked past Vera at the empty worktable. She had told him he would hear the girl on the tape.
+I lay flat on the step and put my arm down into the cold water. Above us, the underside of my heart had come low enough to see the colours one by one. There was a small patch of yellow right near the thread. It looked exactly like the duck when I lifted it out of the gutter.
 
-"You've always said such lovely things about your sister," the host said. He turned his chair toward Vera and waited for the next one.
-
-"I kept saying she made me," Vera said. The camera was close enough for her to see its red light. "That wasn't mine to say. I promised the rest of that tape. I shouldn't have."
-
-The host looked down at his cards. In her ear, someone counted the seconds until the song. Vera could have filled them with the old story or with the recording she had wanted to share. Instead the camera held on her while she had nothing more to give it. The music began without a recorded count-in. Several mouths in the front row made the shape of Iona's four words. Vera entered on her own first note.
-
-Afterward, people waited outside under her heart. There were fans with their phones held high, and strangers who had simply stopped to watch the colours travel across the clouds. Vera stood a moment inside the doorway before the guard cleared a path. She could pick out where Iona's yellow lay, far up in the crowded light. She did not know whether Iona had stayed to hear the song, or had ridden home through it. Her phone was in her hand. She typed, *Did you get home dry?* and sent it. No answer came while she waited.
-
-She put the phone away and went out. Light from the heart lay across the wet pavement in a dozen colours. Vera stepped into it; the silver thread came with her.
+I set it down where the water was running clear. Jo put down her tea and came with me to see how far it would go.

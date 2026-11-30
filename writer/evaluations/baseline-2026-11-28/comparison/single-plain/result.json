@@ -1,0 +1,2234 @@
+{
+  "control": "single-plain",
+  "prompts": 96,
+  "identical": 0,
+  "plain_positive_p": 2.687547922283356e-14,
+  "readers": {
+    "plain": {
+      "incumbent": 8,
+      "challenger": 72,
+      "unresolved": 16,
+      "net_challenger_preference": 0.6666666666666666,
+      "net_exact95": [
+        0.46815461080416276,
+        0.8105371075729318
+      ],
+      "exact_sign_p": 5.375095844566712e-14
+    },
+    "judge": {
+      "incumbent": 6,
+      "challenger": 81,
+      "unresolved": 9,
+      "net_challenger_preference": 0.78125,
+      "net_exact95": [
+        0.6006147164776297,
+        0.897285024168554
+      ],
+      "exact_sign_p": 7.034485519207362e-18
+    },
+    "both_readers": {
+      "incumbent": 5,
+      "challenger": 72,
+      "unresolved": 19,
+      "net_challenger_preference": 0.6979166666666666,
+      "net_exact95": [
+        0.5094815702051091,
+        0.8284466826285196
+      ],
+      "exact_sign_p": 2.8041083952368736e-16
+    }
+  },
+  "traits": {
+    "follow": {
+      "incumbent": 36,
+      "challenger": 38,
+      "unresolved": 22,
+      "net_challenger_preference": 0.020833333333333332,
+      "net_exact95": [
+        -0.2092938845577239,
+        0.24929145801130131
+      ],
+      "exact_sign_p": 0.9075606176124984
+    },
+    "heart": {
+      "incumbent": 20,
+      "challenger": 63,
+      "unresolved": 13,
+      "net_challenger_preference": 0.4479166666666667,
+      "net_exact95": [
+        0.22096783578867013,
+        0.6388280690855414
+      ],
+      "exact_sign_p": 2.4306979592052185e-06
+    },
+    "laugh": {
+      "incumbent": 2,
+      "challenger": 90,
+      "unresolved": 4,
+      "net_challenger_preference": 0.9166666666666666,
+      "net_exact95": [
+        0.7762585024933432,
+        0.978380809012784
+      ],
+      "exact_sign_p": 1.7282743364816433e-24
+    },
+    "talk": {
+      "incumbent": 3,
+      "challenger": 71,
+      "unresolved": 22,
+      "net_challenger_preference": 0.7083333333333334,
+      "net_exact95": [
+        0.5279242011234269,
+        0.8290695771516488
+      ],
+      "exact_sign_p": 7.157428404298838e-18
+    },
+    "size": {
+      "incumbent": 15,
+      "challenger": 75,
+      "unresolved": 6,
+      "net_challenger_preference": 0.625,
+      "net_exact95": [
+        0.4138521002393773,
+        0.7855320212320516
+      ],
+      "exact_sign_p": 9.176485495714726e-11
+    },
+    "payoff": {
+      "incumbent": 12,
+      "challenger": 71,
+      "unresolved": 13,
+      "net_challenger_preference": 0.6145833333333334,
+      "net_exact95": [
+        0.4052671978249506,
+        0.7739759307705599
+      ],
+      "exact_sign_p": 2.394644905698785e-11
+    },
+    "prompt": {
+      "incumbent": 12,
+      "challenger": 65,
+      "unresolved": 19,
+      "net_challenger_preference": 0.5520833333333334,
+      "net_exact95": [
+        0.33894841905065165,
+        0.7203663788891138
+      ],
+      "exact_sign_p": 5.917714592428801e-10
+    }
+  },
+  "per_prompt": {
+    "s4-049626": {
+      "plain": "single-plain",
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "single-plain",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      }
+    },
+    "s4-029070": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "single-plain",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-012610": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-017377": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-044901": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-048015": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-006848": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-039771": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "single-plain",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-035912": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-003610": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-005444": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-020784": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-020175": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-039742": {
+      "plain": "single-plain",
+      "judge": "single-plain",
+      "both_readers": "single-plain",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "single-plain",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-022672": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-010766": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022856": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-004698": {
+      "plain": "single-plain",
+      "judge": "single-plain",
+      "both_readers": "single-plain",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-015375": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-013382": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-043797": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-041470": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-034617": {
+      "plain": "single-plain",
+      "judge": "single-plain",
+      "both_readers": "single-plain",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "single-plain",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-027852": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-043261": {
+      "plain": "single-plain",
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-013479": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050509": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-037167": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-024738": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-048963": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-026983": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-003087": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-032556": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-049491": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-038689": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022081": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-052836": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-036343": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-019226": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-038406": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      }
+    },
+    "s4-008416": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-024216": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-036437": {
+      "plain": null,
+      "judge": "single-plain",
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-049245": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      }
+    },
+    "s4-044521": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-030429": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-040238": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "single-plain",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-007194": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-019045": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022645": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-005212": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-036505": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050301": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-017550": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "single-plain",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-027264": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "single-plain",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-047087": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-010873": {
+      "plain": "single-plain",
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "single-plain",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      }
+    },
+    "s4-017125": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      }
+    },
+    "s4-033028": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-035277": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-023376": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-045766": {
+      "plain": "single-plain",
+      "judge": "single-plain",
+      "both_readers": "single-plain",
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-033744": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-017057": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-038295": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-003792": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-019780": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-026358": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-004914": {
+      "plain": "single-plain",
+      "judge": "single-plain",
+      "both_readers": "single-plain",
+      "traits": {
+        "follow": null,
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "single-plain",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      }
+    },
+    "s4-042715": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-002806": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": null,
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022634": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-018636": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-008071": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-001743": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-041859": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-002698": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": null,
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-031977": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-051552": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-031823": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-009390": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-034333": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-033854": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-022424": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-044839": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-049582": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "single-plain",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-048577": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "single-plain",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-016452": {
+      "plain": null,
+      "judge": "full-writer",
+      "both_readers": null,
+      "traits": {
+        "follow": "full-writer",
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-036658": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-038184": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050491": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-014106": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": null,
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-041800": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "single-plain",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-000208": {
+      "plain": null,
+      "judge": null,
+      "both_readers": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": null,
+        "prompt": null
+      },
+      "order_1": {
+        "plain": "single-plain",
+        "judge": "single-plain"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-050530": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "single-plain",
+        "heart": "full-writer",
+        "laugh": "single-plain",
+        "talk": null,
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "single-plain"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    },
+    "s4-048034": {
+      "plain": "full-writer",
+      "judge": "full-writer",
+      "both_readers": "full-writer",
+      "traits": {
+        "follow": "full-writer",
+        "heart": "full-writer",
+        "laugh": "full-writer",
+        "talk": "full-writer",
+        "size": "full-writer",
+        "payoff": "full-writer",
+        "prompt": "full-writer"
+      },
+      "order_1": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      },
+      "order_2": {
+        "plain": "full-writer",
+        "judge": "full-writer"
+      }
+    }
+  }
+}

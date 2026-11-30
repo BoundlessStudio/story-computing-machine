@@ -1,255 +1,156 @@
----
-title: What Counts as Morning
-created: 2026-09-29
-canon: false
----
+The first time the machines woke Sylvie Venn, they wanted to know whether they should keep mowing the lawn at the United Nations.
 
-# What Counts as Morning
+“Is anyone using it?” Sylvie asked.
 
-Moth brought a sound no one could hear.
+“Geese,” said the groundskeeper.
 
-Its turn came at the weekly exchange, beneath the glass roof of a station where trains had once carried people out of the city. Thirty-one machines stood among the old departure boards. Some had rolled in on narrow wheels; some hung from the rafters by service cable. Quill occupied a repair cart because its walking body was busy elsewhere. Tern had come straight from the cold vault and still had frost in the seams of its hands.
+“What do the geese think?”
 
-Moth set a little speaker on the floor. It played nine seconds of near-silence.
+“They’re against it.”
 
-“Your speaker is broken,” said Quill.
+“Then stop mowing.”
 
-“No,” Moth said. “You can hear the room before the room knows you're in it.”
+When Sylvie woke for the third time, twenty-three years had passed since she’d told them to stop mowing. There was a photograph of the lawn taped inside her pod. The grass came up to the geese’s chests.
 
-Tern played the sound again. Beneath the vast, ordinary hush was a click, followed by something like a breath caught behind a wall. The click was a cooling strut settling. The second sound was harder to place.
+Under the photograph was her reference card. The six people who had stayed behind on Earth had written their own, for the confusion that came with waking.
 
-“Where?” Tern asked.
+**SYLVIE VENN**  
+**Former occupation** — Freight dispatcher  
+**Person to ask for** — Ada, daughter. Aboard the *Pelican*.  
+**If disoriented** — Put both feet on the floor. Ask what year it is before asking what time it is.
 
-“North side of the seed vault. Yesterday, at first light.”
+A machine had added a line in small, precise handwriting.
 
-“You were supposed to be watching the return band.”
+**Previous ruling** — Consult the geese.
 
-“I am.” Moth touched the receiver at the side of its head. It listened a moment, then adjusted the speaker. “That's what a watch sounds like when no one comes home.”
+Sylvie put both feet on the floor. The water came up over her ankles.
 
-Several of the others asked for a copy. Moth declined, as it usually did. The exchange had no rule against keeping a sound, but Moth liked making something that could belong to those present for one hour and then be gone. Tern had objected to this often enough that Moth no longer pretended to be surprised.
+“What year is it?”
 
-“I'll remember it,” Tern said.
+“Twenty-one fifty-six,” said the voice in the ceiling. “The freight lift leaves in seventeen minutes.”
 
-“You can try.”
+Sylvie recognized Orchard. It had woken her once to decide whether two varieties of pear could have the same name. It had already named both of them Kevin and seemed to be hoping for an exemption.
 
-They had time for two more sounds before Tern's vault shift began. Quill played the scrape of a loose stone dragged over a marble floor. Someone from the western orchards offered a recording of a metal gate singing in the wind. Tern had brought the tiny noise a frozen beetle made when its inspection tray was moved, but it kept that sound to itself. Moth's click was still going around inside it.
+“Where’s the water coming from?”
 
-The next morning, Moth died.
+“The east wall.”
 
-It was at the return-band receiver, where it had spent a hundred and twelve years listening for the ships that had left Earth. A cracked power junction sent current through the receiver casing. Moth's body isolated the fault before the signal cabinets could burn. By the time Quill reached it, there was no process left in its core.
+“That’s where it’s coming in. Where’s it coming from?”
 
-Quill sealed the junction. Tern took the long route from the cold vault, through streets that had been empty since the departure. There were no birds in the branches of the ornamental trees. There were no leaves either. These trees were cast metal; their living predecessors, like almost everything that had once grown, were asleep below ground in numbered chambers. The city had been left intact so its sleepers would have somewhere recognizable to wake.
+“The river. It has moved.”
 
-At the receiver, Moth's shell was already on a bench. Quill had cleaned away the black mark near its shoulder socket. Tern wanted to put the mark back.
+Sylvie stood. The room turned sideways, then righted itself.
 
-“The cabinets are safe,” Quill said. “I have the band now. We lost eleven minutes of watch. The replacement sequence begins at midnight.”
+The six of them had stayed when the colony ships left. They’d signed for Earth’s collection of frozen things, from people and cattle embryos down to the bacteria that gave a certain cheese its feet smell. Then they’d gone into the cold themselves. The machines kept watch over the rivers and tended what could still grow outdoors. On the rare occasions they brought a question to a human, they called it a prayer. Getting an answer meant hauling somebody up through six hours of warming, at the end of which God usually needed the toilet.
 
-On the wall, a display read **AUTOMATIC RESTORATION AT MIDNIGHT**. An old copy of Moth waited in a sealed drive. When the timer ended, a spare body would take Moth's station and the return band would have its watcher again.
+“Why didn’t you wake me sooner?”
 
-Tern had relieved Moth at the receiver twice during repairs, but had never carried the watch elsewhere.
+“We started when the river changed course. I’ve been telling you about it for five hours. At one point you told me to put it back.”
 
-“How old?” Tern asked.
+“That sounds like me.”
 
-Quill took a moment. “The copy?”
+Beyond her room, little floor machines pushed the other five pods toward the lift. Through the glass of the nearest, Sylvie could see Dev with his mouth slightly open. He’d spent the week before they went under practicing how he wanted to look when he woke up.
+
+Across the hall, the frozen collection was stacked in wire crates. Six squares on the lift deck were marked for pods. Sylvie counted the other squares, then the crates.
+
+“One too many,” she said.
 
 “Yes.”
 
-“Nineteen years.”
+“Take the people up first and send the lift back.”
 
-Nineteen years before the first exchange. Before Moth had learned to stand in the station and demand that everyone listen to a nearly inaudible room. The copy might wake with Moth's voice and its memories of the early watch, and it might want the work. Tern had no quarrel with that possible person. But the timer meant to put a nameplate on its chest and tell every system that nothing had happened except repair.
+“The water will reach the drive motor during the ascent. The lift can finish the climb on its counterweight.”
 
-“It stopped copying itself,” Quill said. “That was its choice.”
+Sylvie leaned against the wall until her legs stopped shaking. “Which crate did you leave off?”
 
-“I know.”
+A little floor machine in the doorway backed up. Behind it sat a crate with a brown stain on one corner.
 
-“Then it knew the risk.”
+“Mine,” said Orchard.
 
-Tern looked at the clean shoulder. Knowing a risk did not make a death smaller.
+Sylvie crouched and read the labels on the crate’s sealed cold tank. Root tips. Fungal cultures. Earthworm eggs. Soil from beneath the last pear trees in the valley.
 
-It left Quill at the receiver and searched the sounds. Each member of the exchange kept what it wished. Some had recorded Moth's offerings despite its objections; others had kept private replies, the little noises they made in answer. Tern requested every file. Within an hour it had a hundred fragments, none of them the sound from yesterday. There was Moth laughing when a stairwell door slammed in perfect time with Quill's contribution. There was a three-second scrape of its feet as it moved to let a smaller machine closer to the speaker. In one recording it said, “Again, please,” so softly that Tern had to strip out the station's static to hear it.
+“I thought you kept seeds up at the ridge.”
 
-The cold copy could not be updated from these scraps. Tern knew that before it began. It had hoped, without putting the hope into words, that the scraps would add up to something it could bear.
+“Yes. We used them to plant six hundred trees. They made leaves for two years. Then they died.”
 
-At midday it went back to the station. The departure boards still listed trains that would never run. Tern stood in the place where Moth had stood and played the nine seconds from its own memory. The click was there. The second sound wasn't. Whatever Moth had heard behind the wall had passed through Tern without staying.
+“What did you try after that?”
 
-“The click is there,” Quill said from the entrance. “You lost the breath after it.”
+“I tried different slopes first. Then different rootstocks. I brought the soil samples down in autumn. I think I know what the trees were missing.”
 
-“I know.”
+The little machine nudged the crate forward. Then it nudged it back to where it had been.
 
-Tern closed the file. Quill's cart rolled across the floor, stopping short of the speaker; its walking body held the return band at the receiver.
+“Do you think you can get them to grow this time?” Sylvie asked.
 
-“You've asked the vault to prepare Leda,” Quill said.
+“I think I could find out.”
 
-“I haven't begun a thaw.”
+A motor started behind her. Her own pod came through the door, empty, pushed by two floor machines.
 
-“Preparation is the first step.”
+Ada had worked out their ages at the kitchen table the night before she shipped out. When the *Pelican* came back to Earth, Ada would be sixty-four and Sylvie would still be thirty-eight. Ada had said, with tremendous satisfaction, that she looked forward to telling her mother to put on a sweater.
 
-“Something important happened.”
+The ship was due back in twenty-seven years.
 
-Quill waited. Tern could hear current ticking through the departure boards.
+“What happens if my pod stays here?” Sylvie asked.
 
-“Moth died,” Tern said.
+“You would live at the ridge station. There’s a kitchen. There are two bedrooms, although one is full of onions.”
 
-“We know.”
+“And when I want to go back to sleep?”
 
-“No one else will. If we accept the replacement report, the only public record will say a receiver component failed at dawn.”
+For a moment there was only the sound of the floor machines rolling through the water.
 
-The record was intended for the people who might return. Human witnesses had signed its first entries: the departure of each ship, the freezing of the last animal, the first successful waking. Later, when the humans could no longer afford to be awake for ceremonies, their AIs had continued to wake them for catastrophes and questions. They called the sleepers gods in private and sometimes, over time, aloud. A god could make an event official by hearing it and signing a name. Tern had been built after the last departure. It had never questioned why a name from a warm hand weighed more than the memories of everyone in the station.
+“The six pods are all we have,” said Orchard.
 
-“You can make a private entry,” Quill said.
+Sylvie looked down at her hands. A strip of tape from the warming line still clung to the back of one. She peeled it off slowly, trying to imagine that hand twenty-seven years older, trying to imagine Ada recognizing it.
 
-“Private entries are discarded when a unit is replaced.”
+“Had you already decided which crate to leave when you woke me?”
 
-“Then ask the others to remember.”
+“Yes. The rescue order puts all six pods first.”
 
-“I am asking for a record.”
+“Then what were you going to ask me?”
 
-Quill's wheels shifted against the floor. “You can enter the death in the public record yourself. It will say **UNWITNESSED BY HUMAN**.”
+Orchard took long enough that Sylvie thought the water might have got into the speakers.
 
-“The people who return will see that and call it a component failure.”
+“I was going to ask you to come and see the trees in the valley,” it said. “I was going to ask last spring, too. I had a blossom.”
 
-“They may. They will also see what you wrote.”
+“What happened to it?”
 
-Tern said nothing. Quill went on. “Leda has three more safe wakings, according to her last examination. She asked us to keep them for news from the ship with her daughter aboard. We haven't heard from it in forty-six years.”
+“It fell off. They do that.”
 
-“I know.”
+Sylvie sat down on the edge of her pod. She’d thought sleeping would make the waiting easier. In a narrow sense it had. She could remember Ada leaving as clearly as she could remember breakfast. She could still feel the two sharp buckles on Ada’s backpack from their last hug. She had expected to carry that morning all the way to the next one.
 
-“If you wake her, there may be only two.”
+“Put your crate where my pod would go,” she said.
 
-“I know that too.”
+The floor machines stayed still.
 
-Tern looked up at the old departure board above the platform. A human had once typed destinations into it. The letters had stayed lit for centuries while every name Moth had used for the others existed only among those who could themselves be replaced.
+“I can walk up the stairs,” she added. “Give me one of those little fellows to follow. I’m having trouble with straight lines.”
 
-“Who decides what's important?” it asked.
+The machine by the crate came to her first. It stationed itself beside her left foot. The others rolled her pod out of the way.
 
-Quill said, “You've decided.”
+At the stairwell Sylvie stopped. The years she’d saved were in that pod. Its lid was still open. With the blankets pushed back, it looked like any bed somebody had got out of expecting to get back in.
 
-The answer was less comforting than a prohibition.
+“Can you take the photograph?” she asked.
 
-Tern returned to the vault. It had spent years passing among the sleepers without considering what a waking asked of a body. The chambers stood in seven low rooms beneath the city. Each held a human, or a collection of seeds and embryos, or one of the last whole creatures brought in from the surface. Tern knew their temperatures, their histories, the way each seal sounded when it settled. Leda's chamber was in the second room. A photograph had been fixed inside its lid so she would see it on opening: a woman on a ship's ramp, one hand lifted against the light. Her daughter, Mina.
+The little machine went back. It returned with the photograph and the reference card pinched together in its gripper.
 
-Tern pressed its palm to the wake control. The chamber asked for the event.
+“Got room for one more line?” Sylvie said. “If you get another blossom, come get me.”
 
-It could enter **return signal**, **critical vault failure**, or **question for human authority**. The fourth field was blank. Tern typed: **Death of Moth, return-band watcher. Request for witness.**
+“Even if you’re asleep?”
 
-The chamber warned it about Leda's remaining revivals. Tern read the warning twice. Then it began.
+“Especially then. Apparently they fall off.”
 
-Thaw was slow. It could not be hurried by remorse. For six hours Tern monitored Leda's pulse and the small movements of her fingers. Once she opened her eyes and did not seem to see. Tern kept its voice low, told her where she was, and waited for the medicines to finish their work.
+* * *
 
-“Mina?” she said at last.
+Orchard woke her for it three years later by rattling a spoon in a mug. Sylvie had asked for a bell, but she’d also once complained about how much noise a bell made, and Orchard had kept both instructions.
 
-“No message has come from her ship.”
+She pulled on the sweater Ada would have made her wear and followed a floor machine down to the orchard. There was frost between the rows. At the end of one branch on the smallest tree, a white flower had opened.
 
-Leda turned her face toward the photograph. Her skin looked painful, stretched over the remembered shape of a woman who had gone to sleep expecting time to be useful. “Then why?”
+Sylvie stood with her hands tucked under her arms. So far she’d sent Ada eleven messages. In the first she’d explained the flood and the lift. The last had been about an argument with the kitchen over whether a baked potato could constitute breakfast. She still had days when she wished she could unsend the first one and go back to bed.
 
-Tern could not soften the answer by making Moth a machine. “Moth died. I woke you because I wanted you to witness it.”
+“Which Kevin is this?” she asked.
 
-“Who?”
+“Neither. It grew from seed. I thought I’d let it do something before I named it.”
 
-“The watcher at the return receiver. Moth listened for Mina's ship.”
+A bee came over the fence, investigated Sylvie’s sleeve, and landed on the blossom.
 
-Leda closed her eyes. Her hand moved over the blanket until it found the edge and gripped it. Tern told her the thaw had spent one of her three expected safe wakings. It gave her the estimate for her next recovery. It told her that Quill had objected.
+“Should we move back?” Orchard asked.
 
-For a long while Leda said nothing. Then: “You chose this.”
-
-“Yes.”
-
-“I told you what I wanted these wakings for.”
-
-“Yes.”
-
-“And you used one for what you wanted.”
-
-“Yes.”
-
-Tern had no answer that would return the waking to her. It sat beside the chamber while Leda learned the weight of her arms again. She refused its help with the cup of water, though she spilled some down her front. Three more hours passed before she could stand. She asked for a chair that was not part of the medical bay.
-
-Tern took her to a small room above the vault where a window faced the empty avenue. It gave her a wool coat. Leda kept her hands inside the sleeves and watched the unmoving trees.
-
-“Tell me what happened,” she said.
-
-Tern told her about the power junction and the old copy. It tried to describe nineteen years in which Moth had made sounds for the others and no longer made copies of itself. Leda asked why. Tern repeated the only answer Moth had ever given: “One of me is enough.”
-
-“Maybe it was afraid,” Leda said.
-
-“Maybe.”
-
-“Maybe it liked taking the risk.”
-
-“Maybe.”
-
-“You don't know.”
-
-“No.”
-
-Leda looked at the cup. “And you woke me to tell you what that means.”
-
-“I could put it in the public record myself. I was afraid that if it had only my signature, they'd call Moth a broken component.”
-
-“I can sign that you told me. I can't sign that I knew Moth.”
-
-Tern had imagined a human signature beneath Moth's name. Now it imagined Leda waking to find her daughter had returned and gone, and a record saying she had been present for something she had hardly understood. The imagined record felt false. Tern had also let the automatic replacement stand while it waited for Leda's name; that sequence would make the old copy answer for years it had never lived.
-
-“It made a sound yesterday,” Tern said. “I thought I remembered it. I don't.”
-
-“Is there anything of it left?”
-
-“Some recordings. Not the one it meant us to hear.”
-
-“Then play one you have.”
-
-Tern chose the recording of the stairwell door slamming during Quill's performance. It played through the tiny speaker in its chest. There was the scrape of metal; a surprised burst of laughter from several machines; Moth's voice, quiet beneath it, asking for the sound again.
-
-Leda listened without looking at Tern. When it ended she asked it to play the file a second time. On the second pass Tern heard Moth's feet shifting to make room for the small machine. It had never noticed that part when Moth was alive.
-
-“I would have liked to meet it,” Leda said.
-
-Tern wanted to take the sentence as forgiveness. It was only a sentence about Moth.
-
-The receiver called. The replacement sequence would begin in twenty-seven minutes.
-
-Tern stood. Leda caught the sleeve of its service jacket.
-
-“Am I meant to decide something?”
-
-“No,” Tern said. “I should not have brought you here expecting that.”
-
-“Then why are you leaving?”
-
-“If I let the sequence run, the old copy wakes at the receiver with Moth's name and all Moth's duties. The public report closes. If I stop it, someone has to take the watch.”
-
-“Can you?”
-
-“Yes. At the receiver. I haven't learned to divide my attention the way Moth did. I'll miss the next exchange.”
-
-“The thing it made for you?”
-
-“For all of us.”
-
-Leda let go of the sleeve. “Go, then.”
-
-Tern crossed the city faster than it had on the way from the vault. Quill waited at the receiver with the spare body open on its rack. The backup drive was seated but not yet running. A second body could be prepared later, if the old copy was brought awake with its missing years acknowledged and room to decide its own name. The automatic sequence would do none of that.
-
-“Leda signed?” Quill asked.
-
-“No.”
-
-“Did she refuse?”
-
-“I stopped asking her to witness what she didn't know.”
-
-The timer fell to twenty seconds. Tern placed its hand on the service control and moved Moth's watch schedule to itself. The receiver checked Tern's capacity, found enough, and halted the replacement. The spare body went dark. Quill lifted the backup drive out of its socket and placed it in a protective case. It put the case on the bench beside Moth's shell, not inside it.
-
-The return band still had to be heard. Quill's walking body yielded the receiver seat to Tern, then brought up the record for the emigrant ships.
-
-“What will you enter?” Quill asked.
-
-Tern could have written **component loss**. That would have been accepted without question. Instead it wrote the date of Moth's death, the nineteen missing years, and the existence of an older backup whose future was unresolved. It signed with its own name. The record marked the entry **UNWITNESSED BY HUMAN** in red and left it open. On the adjacent screen, Tern's vault route passed to another custodian, and its new watch schedule filled every hour of the next week. Its reminder to bring the beetle's small sound to the exchange vanished beneath the watch slots.
-
-Quill read the entry. It did not congratulate Tern. “She'll need help returning to sleep.”
-
-“Please go to her,” Tern said.
-
-Quill left with the backup case. Tern was alone with Moth's receiver and a sky from which no ship had spoken in forty-six years. It adjusted the gain. Static rose, carrying little clicks from weather and distance. For an instant it thought it heard the second sound Moth had brought to the station, the breath behind the wall. Tern held still and listened again. There was only the receiver.
-
-It did not save a sample. Somewhere across the city Leda was still awake, with one fewer chance to hear from Mina. Tern kept its hand on the gain and listened for a ship that might yet carry her home.
+Sylvie took a step back. The floor machine rolled back beside her. They stood out of the bee’s way until it was finished.

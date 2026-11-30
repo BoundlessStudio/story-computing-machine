@@ -1,0 +1,27 @@
+{
+  "tasks": [
+    {
+      "pid": "s4-052022",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "8d12b2b2915143399a3f22eafb98284b42dca0e845cb28ffcff58b46815621c9",
+  "system_sha256": "477e519ec3d93906f07db6a19a99ed1dd89a0e1318299af93cba9fbb408cf5f2",
+  "started_utc": "2026-11-27T20:36:00+00:00",
+  "finished_utc": "2026-11-27T20:36:08+00:00",
+  "raw": "STORY g001 s01 rank=1 appeal=9 follow=5 heart=5 laugh=3 talk=5 size=4 payoff=5 prompt=5\nSTORY g001 s02 rank=2 appeal=8 follow=4 heart=5 laugh=4 talk=5 size=5 payoff=5 prompt=5",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eb8-dd33-7cb1-9120-d95dce5b7dff",
+  "duration_ms": 7519,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

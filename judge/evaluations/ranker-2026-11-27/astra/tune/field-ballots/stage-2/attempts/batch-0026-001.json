@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "pid": "s2-022882",
+      "stage": 2,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c024",
+        "c009",
+        "c026",
+        "c014",
+        "c030"
+      ]
+    },
+    {
+      "pid": "s2-052125",
+      "stage": 2,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c020",
+        "c006",
+        "c033",
+        "c032",
+        "c016"
+      ]
+    },
+    {
+      "pid": "s0-007265",
+      "stage": 2,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c015",
+        "c014",
+        "c012",
+        "c020",
+        "c013",
+        "c008"
+      ]
+    },
+    {
+      "pid": "s0-019811",
+      "stage": 2,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c009",
+        "c001",
+        "c004",
+        "c003"
+      ]
+    }
+  ],
+  "request_sha256": "c0a97ecbcaf60dcf51d13a6a26caa8572b26dd8bccc71053dc9fa3f2d1fbd7a5",
+  "reason": "Voided a Codex reading that invoked a tool",
+  "started_utc": "2026-11-27T18:05:29+00:00",
+  "finished_utc": "2026-11-27T18:05:57+00:00"
+}

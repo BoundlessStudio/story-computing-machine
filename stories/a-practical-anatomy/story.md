@@ -1,251 +1,121 @@
----
-title: A Practical Anatomy
-created: 2026-10-11
-canon: false
----
+The chimera came in carrying a lamb.
 
-By ten that morning I had reunited a divided slime, splinted a young dragon's wing, and eaten most of a biscuit. The slime was already trying to absorb its dressing. The dragon had gone home asleep in a fireproof shopping basket. I was entitled, I thought, to feel competent.
+I reached for the lamb. It kicked me in the stomach, jumped to the floor, and began eating the corner of the waiting-room rug.
 
-Then Mrs. Birk knocked on the surgery door with the handle of her walking stick.
+“Him first,” whispered the lion.
 
-"I've brought Crumpet," she called. "She won't come out of the barrow."
+“Look at him,” said the goat. “He’s eating a rug. He’s fine.”
 
-I knew Mrs. Birk. I knew her walking stick, her plum-colored coat with its enormous pockets, and her habit of saying an animal was "a bit off" when it needed immediate attention. I did not know Crumpet.
+Then I saw the blood dripping off the snake.
 
-She lay in a wheelbarrow outside my green door, on a folded quilt. She was young, about the size of a large sheepdog. Her front half was lion: tawny paws, broad muzzle, round ears pressed flat. A cream-colored goat's head rose from between her shoulders, its short horns caught in the quilt. Her hindquarters were woolly, with black cloven hooves. Where a tail should have been, an olive-green snake had tied itself into a tight knot.
+I’d been the only veterinarian in the valley for fourteen years. I’d delivered a litter of slimes with a soup ladle. I’d once had a small dragon sneeze down my sleeve and cauterize a cut I hadn’t known I had. So when I say that I took one look at the chimera and got out all three of my anatomy books, I want it understood that I had a reputation to lose.
 
-The lion coughed. The goat gave a small, miserable bleat. Inside the knot, the snake opened its mouth.
+The lion book showed the windpipe entering the chest between the first pair of ribs. The goat book showed much the same thing. Feeling along the chimera’s breastbone, I could make a case for two different pairs being first. The snake book showed a handsome, self-contained animal that ended at both ends.
 
-"How long?" I asked.
+“One at a time,” I said, taking out an intake form. “What’s your name?”
 
-"She left her supper. Then she wouldn't sleep. I thought I'd better not wait for your afternoon hours."
+“Arthur,” said the lion.
 
-I put the biscuit away.
+“Clover,” said the goat.
 
-We brought the barrow through the double doors and lifted Crumpet onto the padded examination table. Mrs. Birk took the heavy end without being asked. I was still trying to decide which end that ought to be.
+The snake raised her head from a coil wound tight around their chest.
 
-"She doesn't bite," Mrs. Birk said.
+“Dot,” said Clover. “She can write it herself when she’s got her mouth free.”
 
-The goat took the corner of my green apron in its teeth.
+Dot had her teeth sunk into a fold of her own tail. She was holding the coil in place.
 
-"Usually," she added.
+I set down the form.
 
-I let Crumpet keep the apron while I examined her. Her lion's mouth was hot, her tongue pale. Each breath dragged in with a little rasp. Behind the left foreleg her body was stretched tight, and tapping it with a fingertip gave the hollow note of an overfilled drum.
+“What happened?”
 
-Goat bloat. Familiar, urgent, treatable.
+“Fire in the lambing shed,” said Arthur. “They were all bunched up at the back. I roared and they went out through the door.”
 
-Except that a goat's swollen stomach ought not to be tucked under a lion's ribs.
+“This one went back,” said Clover.
 
-I slid my listening trumpet against her chest. A heart beat fast beneath it. Air came and went poorly. Mrs. Birk stroked the lion's chin, and the next cough shook the whole table.
+The lamb lifted its head at the sound of her voice. It had a length of green yarn hanging from its mouth.
 
-In the middle of it, something chimed.
+“A beam came down while we were getting him,” Arthur said.
 
-I held still. I moved the trumpet lower.
+Each phrase cost him a breath. I slipped two fingers under Dot’s coil to find where the blood was coming from. She loosened her grip enough to let me in, and air hissed against my knuckles. Arthur’s mouth opened. Clover’s knees buckled.
 
-"Would you lift her chin again? Gently."
+Dot hauled the coil tight again. Both heads drew a breath.
 
-Another cough. A tiny, clear ting.
+“All right,” I said. “Keep doing that.”
 
-Mrs. Birk's hand stopped.
+I put away the sleeping draught I’d taken from the cupboard. I’d meant to give it to Dot so I could get a look at the wound. I’d seen her holding on with her teeth and my first thought had been how to get her to let go.
 
-"Her bell," she said.
+I got them onto the low table and fetched a sheet of listening glass. It fogs where air moves beneath it. With a dragon you can lay it on the chest and see exactly where a swallowed boot has lodged, often while the owner is still insisting the dragon has never been allowed to eat boots.
 
-Crumpet wore a red leather collar around the lion's neck. Its little brass loop was empty.
+Under Clover’s throat, a thread of mist ran downward. Arthur’s joined it at the breastbone. I followed them into the broad lungs between the ribs, then watched a third thread rise from Dot’s tail. It met the other two just under her coil.
 
-"When did it come off?"
+I moved the glass back and watched that thread again. Dot drew a little breath through her nose. A moment later she sent it forward into their chest. Arthur had stopped trying to breathe through his mouth altogether. Dot was doing it for him.
 
-"Yesterday. I looked under the dresser. She likes to get underneath and roll. I thought she'd caught it there."
+“Can you do that for both of them?” I asked.
 
-The snake's head emerged from its knot. Its tongue flicked toward the empty loop.
+Dot blinked once.
 
-"Which mouth would have eaten it?"
+“She can,” said Clover. “We used to swim like that. Arthur hates getting his nose wet.”
 
-Mrs. Birk looked down at the snake. "That one follows it about. When it rings."
+“I have nostrils like soup bowls,” Arthur whispered. “You try it.”
 
-I laid my fingers along the base of the tail. The scales were cool and smooth, the muscle underneath rigid. Something hard shifted well forward of my hand. Crumpet coughed again.
+I slid a pad of spell gauze under the coil and let it stiffen across the wound. Dot looked at me. I pressed my palm flat over the pad and nodded. She unwrapped herself one slow turn at a time.
 
-I had removed plenty of objects from animals. Buttons from slimes, knitting needles from basilisks, one engagement ring from a dragon whose owner had wisely reconsidered the proposal. Usually I knew which end of the patient was connected to its stomach.
+The beam had split the airway at the place where all three throats joined. Each time Dot sent a breath through, the split opened like a purse. I could close it with a stitch, but the edges would meet across the opening to Dot’s lung.
 
-I opened the cupboard beside the table. In the light from its glass doors, bottles of sleeping draught stood in their tidy species rows. A lion's dose was easy. A goat's dose was different. The amount that would quiet a snake was different again.
+I told them what I’d found.
 
-Crumpet's pulse beat under my fingers at the lion's jaw and at the goat's throat, exactly together. Whatever I gave one head would circulate through the others. I shut the cupboard.
+“Would she still be able to breathe?” Arthur asked.
 
-"Can you put her to sleep?" Mrs. Birk asked.
+“On her own, yes.”
 
-"I don't know a safe dose for her."
+Dot laid her chin on the table. Clover turned as far as she could to look at her.
 
-She watched me for a moment, then put her handbag under the table.
+“And the next time one of us needs her?”
 
-"Tell me where to stand."
+I picked up the glass again. There was a pocket off Arthur’s windpipe I’d taken for another lung at first. It had stayed clear through every breath, even the deepest ones.
 
-I brought a soft stomach tube from its drawer and laid out the mouth guard, lubricant, and a bowl. Crumpet followed the bowl with the goat's eyes. It was the first hopeful thing she had done.
+“Arthur, where does your roar come from?”
 
-"Behind her shoulders, please. Keep her upright."
+He made a little sound, barely louder than clearing his throat. The pocket opened all the way across his chest. I felt the note in the hand that held the gauze. In the waiting room, the brass bell above the door rang once.
 
-An ordinary goat could be relieved through a tube, provided you reached the right stomach. I eased the guard between the goat's back teeth. She tried to chew it. I waited for a swallow and fed the tube gently down her throat.
+There was enough living tissue in that pocket to mend the split and leave all three airways open.
 
-No gas escaped.
+I explained what taking it would cost him.
 
-I let more of the tube follow each swallow. It continued to pass freely.
+Arthur looked past me to the waiting room. There was a bare patch in the rug big enough to set a dinner plate in.
 
-Mrs. Birk made a strangled sound.
+“When they get into the far field,” he said, “I can call them home from the house. Even the deaf old ewe feels it through her feet.”
 
-The snake had lifted its head. Three inches of pink rubber protruded from its mouth.
+Clover rested her muzzle on the back of his neck. After a moment Arthur put his head down beside Dot’s.
 
-For a moment we all looked at it, including the goat.
+“Will I still be able to say their names?”
 
-"Is that meant to happen?" Mrs. Birk asked.
+“Yes,” I said.
 
-"No."
+He shut his eyes. “Use it, then.”
 
-The lion rasped in another breath. I stopped looking surprised and withdrew the tube.
+I asked Dot if she’d stay awake and breathe for them while I worked. She nodded. We tried it once with all three watching. Dot held the air still until I lifted my finger, then sent a breath through. Clover and Arthur took the draught. It was slow going. Once, when Clover’s lips began to grey, Dot breathed before I gave the signal and blew my first stitch clean out. I put the stitch back after Clover had her colour again. For the rest of the operation I watched Clover’s lips, and Dot watched my hand.
 
-I had expected the goat's throat to lead down into a goat's stomach. Instead it had led across into a snake. The tube had gone freely, without force. There had to be a fork, and I had taken the wrong branch.
+When I lifted the glass for the last time, the three fine threads met beneath the new patch. Clover breathed in. Arthur breathed out. Dot rested her chin on my wrist and took a breath just for herself.
 
-I felt along the neck while Mrs. Birk supported the goat's head. Below its woolly throat, where the two necks met the body, I found the hard little bell. Lower and behind it was the drum-tight swelling. Along the other side ran the muscular cord I had traced forward from the tail.
+They stayed until morning. Arthur woke sore and thirsty and tried his voice on my name. It came out low and ordinary. He said it again, and I brought him some water.
 
-The bell seemed to be covering the way into the stomach. If so, the tube had glanced off it and gone down the open tail passage.
+A little later he spotted the lamb asleep beneath a chair.
 
-I drew a working sketch on the back of an appointment card: goat above, snake to the side, stomach below. The lion swallowed, nudging the same hard lump against my fingers. I penciled her route into the sketch above the bell, with a question mark beside it. Mrs. Birk bent over the card.
+“Pip,” he said.
 
-"So her supper's stuck?"
+One ear flicked. Arthur waited.
 
-"The gas from her supper. I think the bell is keeping it in. Her stomach is swelling against the lion's lungs."
+“Pip.”
 
-Crumpet was breathing with her mouth open now. The goat had let go of my apron.
+The lamb got up, stretched each of its four ridiculous legs, and walked over to him. It tucked its head under his chin. Arthur closed his eyes and let the weight of his head settle on its wool.
 
-I angled the tube and tried again.
+While Clover finished the breakfast I’d put down for all three of them, I got out fresh intake forms. I crossed out *One sheet per animal* on the top of the stack and wrote *One sheet per name. Clip the sheets together if you share a body.*
 
-This time I could feel its tip through the skin, beside the bell instead of above it. I held the hard object steady with two fingers and waited through a swallow. The tube slipped past.
+Clover dictated hers around a mouthful of oats. Arthur took the pencil carefully between his teeth. Dot waited until he set it down, then picked it up and wrote her name in three small, neat letters.
 
-Warm, sour air rushed out into the bowl. It smelled of clover and something that had been behind a dresser for a long time.
+I asked if she wanted me to fill in the rest.
 
-Crumpet's flank softened under my palm. The lion took a deep breath, then another. Her ears came forward a little.
+She pulled the sheet closer. Under *Reason for visit*, she wrote *Pip*.
 
-Mrs. Birk let out the breath she had been holding.
-
-I kept my hand on the tube. "That's helped."
-
-"Can we leave it in?"
-
-"For a little while. We still need the bell."
-
-There was room to move it now. I felt it shift beneath my fingers, freed from the pressure of the swollen stomach. It rolled, stopped, and settled at an angle.
-
-The snake pulled its tail into a tight loop.
-
-I fetched my longest retrieval wire, with its small rounded loop, and crouched by the table. The snake drew its head into the coils as soon as I approached. I reached to steady it behind the jaw. Its whole length tightened, hauling Crumpet's hindquarters sideways.
-
-The lion scrambled with her front paws. I took my hand away.
-
-"All right," I said. "All right."
-
-Mrs. Birk caught the quilt before it slid off the table. Crumpet stared at me with the lion's eyes. The goat trembled. The tube was still venting, but an instrument would never pass safely through those tight bends.
-
-"Does she always curl up like that?"
-
-"When she's got nothing to hold. At home she wraps round the bedpost."
-
-I had been trying to hold the snake still. It was trying to hold on to something itself.
-
-I rested my bare forearm beside the coils, palm upward, and waited. The snake inspected it with its tongue. Slowly, a loop loosened. Another unwound. Its body crossed my wrist, wound once around my arm, and gripped.
-
-The head lay on my palm. Behind it, the tail made a broad curve back to Crumpet's body.
-
-"Like that," Mrs. Birk said.
-
-We exchanged arms carefully. I wrapped a warm towel around hers where the scales would rest. She pulled the tall stool close to the table's edge and sat with the lion's chin in her lap and the snake supported on her left forearm. The goat leaned against her shoulder. She looked as though she had been fitted with an exceptionally awkward shawl.
-
-"Comfortable?" I asked.
-
-"No. Have I got her right?"
-
-"Yes."
-
-I put the guard in the snake's mouth and passed the wire down the now-gentle curve. My fingers at the fork told me when its tip arrived. A little maneuvering, a faint metallic scrape, and the loop caught the bell's top ring.
-
-I drew back a fraction.
-
-The skin beneath the goat's throat dimpled inward.
-
-I stopped at once. The bell's rim had caught the wall of the passage. Pulling harder would pull that wall with it.
-
-The snake tried to retreat. Mrs. Birk lowered her arm with the movement instead of gripping tighter. The coils held. Crumpet's lion head remained in her lap, breathing almost normally.
-
-"Did you get it?"
-
-"I've caught it. It isn't free."
-
-"Oh."
-
-I loosened the wire. The little dimple disappeared.
-
-For years I had liked instruments that did one thing well. This wire caught things. That tube let air out. Neither had been made to turn a brass bell sideways inside a junction that belonged to three animals.
-
-But the tube was already on the other side of it.
-
-I looked at my fork on the appointment card. I could bring the tube's rounded end back up from the stomach and use it to lift the caught rim. The wire could draw from the snake's side. Two approaches to one small, badly placed object.
-
-To do that, I had to stop venting. I listened to the lion's chest again before I moved anything. Air was entering both sides. Her tongue was pinker. We had earned a little room to work.
-
-"I need her exactly as she is," I said. "Let the tail grip you. If she moves, go with her and tell me."
-
-Mrs. Birk nodded. Her free hand rested against the red collar, clear of the goat's mouth.
-
-I drew the tube back until its tip sat at the fork. I held it in my left hand, with two fingers resting against the throat to feel its position; my right hand held the wire without tension. With the tube I lifted beneath the edge of the bell.
-
-It tilted the wrong way.
-
-The goat gagged. I let everything slacken while she swallowed, keeping the loop on the ring. Crumpet dug one black hoof into the quilt. Mrs. Birk's stool creaked.
-
-"Still here," she told her. "I've got you."
-
-The lion's breath warmed her skirt.
-
-I changed the angle of the tube. Not much. Enough to get its tip against the opposite side of the rim.
-
-"She's pulling," Mrs. Birk said.
-
-I lowered the wire with the snake's head. Waited. The tail's grip eased.
-
-Then I lifted with the tube and drew gently from the side.
-
-The bell turned under my fingertips. The rim came clear. This time, when I moved the wire, only the bell moved with it.
-
-I did not hurry. I could feel every bend it passed along. Mrs. Birk kept the snake's broad curve supported, and Crumpet held her arm. At the mouth, I shielded the little backward-pointing teeth with the guard and eased the brass rim past them.
-
-The bell landed in the bowl with a bright, ordinary ring.
-
-Crumpet belched through the goat's mouth.
-
-It went on long enough for Mrs. Birk to say, "Good girl," twice.
-
-I slid the tube back into the stomach and let it vent until her belly was soft. Then I removed it and checked every mouth, listened to her chest, and felt carefully along the fork. Nothing caught. Nothing swelled. The snake flicked its tongue at my wire, which I put away before we had a second case.
-
-Mrs. Birk's arm was shaking when I helped her lower it. I sat her in the chair by the stove and made tea. Crumpet stayed on the quilt beneath the table, where we could watch her. I checked her breathing between cups.
-
-"Will she do it again?" Mrs. Birk asked.
-
-I looked at the bell, drying on a cloth.
-
-"Given the opportunity."
-
-"I mean, is there something wrong with how she's made?"
-
-I took a little time over that. Beneath the table, the lion was washing a paw. The goat had found a thread on the quilt. The snake was following the movement of my teaspoons.
-
-"I haven't found anything that needs changing," I said. "But she should have another examination when she's grown a bit more. And we should keep small loose objects away from all her mouths."
-
-Mrs. Birk nodded and put the bell in her coat pocket. Then she thought better of it and put it in her handbag, fastening the clasp.
-
-For her last check before going home, I sat on the floor. Crumpet put her lion's head on my knee. I offered my forearm to the snake before reaching for the listening trumpet, and it wound around me in a firm, comfortable coil.
-
-The goat tugged the apron. Just once, experimentally.
-
-I listened beneath the red collar. A steady heart. Air coming freely. From the stomach, the unremarkable gurgle of digestion getting on with its business.
-
-I could have got up then. Mrs. Birk had the barrow ready.
-
-But Crumpet's round ears had relaxed against my knee. The tail loosened its grip without unwinding, and the goat rested its chin on my shoulder.
-
-"Give us a minute," I called.
+The corner of the sheet caught Pip’s eye. He tried to eat that, too. Dot hooked it out of reach with her tail.

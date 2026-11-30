@@ -1,0 +1,15 @@
+{
+  "public_prompt_id": "s1-006261",
+  "request_sha256": "0ba0c0babf76cdc662aafc36ae8467a686ae8339bc9335dc56c60c8eae7e2923",
+  "started_utc": "2026-11-27T17:57:13+00:00",
+  "finished_utc": "2026-11-27T17:57:42+00:00",
+  "raw": "The man sat close enough that our knees touched, though the rest of the bench was empty. He glanced at my newspaper. Something about his stillness unnerved me. I handed it over with a nod. He nodded back, set a brown briefcase at my feet, and walked away.\n\nI would have called after him, except that my mouth was full of pear. By the time I swallowed, he had boarded the number six.\n\nThe briefcase fell flat when I nudged it. Both catches sprang open. Inside lay a wooden strawberry, six inches tall, with little brass hinges and a green felt collar. A card tied to its stem read MABEL, YOUR LINE IS “I OBJECT.”\n\nAcross the path, a girl in a paper crown was scanning the benches. When she spotted the strawberry she ran over.\n\n“You're late,” she said.\n\n“I'm afraid Mabel hasn't come.”\n\n“Mabel's the strawberry. You're the grandpa.”\n\nBehind a privet hedge, twelve folding chairs faced a bedsheet strung between two trees. Eleven of the chairs held children. In the twelfth sat the man from the bench, my newspaper on his lap. He looked as surprised as I felt.\n\n“Dad,” the girl said, “you got the wrong one.”\n\n“I used the bench you marked.”\n\nShe turned her crown around to consult a map drawn inside it. “Oh,” she said. “I had the pond upside down.”\n\nFrom behind the sheet came a wavering voice. “Does the court find the jam maker guilty?”\n\nThe girl gave me a push. I put my hand inside Mabel. Her wooden jaw fit my thumb so neatly that when I shouted “I object!” she seemed as startled as everyone else.\n\nA white-haired man arrived halfway through the trial. The girl whispered to him, and he slipped behind the sheet beside me.\n\n“I usually do the strawberry,” he whispered.\n\n“Do you want her back?”\n\n“God, no. I've wanted to be the judge for years.”\n\nHe sentenced the jam maker to grow us all back. By then my thumb ached from laughing Mabel's laugh, a great clacking sound that sent the smallest children out of their chairs and onto the grass.",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e27-7b49-7cc0-b3e6-3cf36708c3ac",
+  "duration_ms": 29176,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

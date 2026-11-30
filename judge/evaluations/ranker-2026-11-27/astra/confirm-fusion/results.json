@@ -1,0 +1,3640 @@
+{
+  "readers": {
+    "judge": {
+      "correct": 86,
+      "prompts": 240,
+      "wilson95": [
+        0.3003371536086894,
+        0.42079328516795894
+      ],
+      "confirmed_correct": 35,
+      "confirmed_wrong": 43,
+      "inconclusive": 162,
+      "agree_both_orders": 1800,
+      "matches": 1949
+    },
+    "plain": {
+      "correct": 76,
+      "prompts": 240,
+      "wilson95": [
+        0.2610961243156806,
+        0.3780138552776291
+      ],
+      "confirmed_correct": 64,
+      "confirmed_wrong": 123,
+      "inconclusive": 53,
+      "agree_both_orders": 1768,
+      "matches": 1949
+    }
+  },
+  "paired": {
+    "both": 71,
+    "judge_only": 15,
+    "plain_only": 5,
+    "neither": 149
+  },
+  "exact_mcnemar_p": 0.04138946533203125,
+  "chance_rate": 0.17673197999941245,
+  "per_prompt": [
+    {
+      "prompt_id": "s4-040757",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-047990",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-002462",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-028569",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-050972",
+      "candidates": 6,
+      "top": "c004",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-038447",
+      "candidates": 9,
+      "top": "c001",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-032166",
+      "candidates": 14,
+      "top": "c009",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-022462",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-049924",
+      "candidates": 23,
+      "top": "c012",
+      "judge": {
+        "champion": "c012",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c012",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-039147",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-039790",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-006983",
+      "candidates": 6,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-036892",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-008563",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-028753",
+      "candidates": 10,
+      "top": "c009",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040678",
+      "candidates": 13,
+      "top": "c005",
+      "judge": {
+        "champion": "c012",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c013",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-015885",
+      "candidates": 9,
+      "top": "c004",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-045416",
+      "candidates": 18,
+      "top": "c003",
+      "judge": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-023716",
+      "candidates": 7,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-046756",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-004910",
+      "candidates": 8,
+      "top": "c008",
+      "judge": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-052039",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-034266",
+      "candidates": 8,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003164",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-037915",
+      "candidates": 17,
+      "top": "c016",
+      "judge": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c012",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003460",
+      "candidates": 7,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-039869",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-036169",
+      "candidates": 15,
+      "top": "c008",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-009004",
+      "candidates": 6,
+      "top": "c006",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-020910",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013663",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-005063",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-006444",
+      "candidates": 23,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-040726",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-011371",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-032258",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-024215",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-008460",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-053022",
+      "candidates": 11,
+      "top": "c002",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017524",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-025182",
+      "candidates": 10,
+      "top": "c008",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-012459",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-022065",
+      "candidates": 7,
+      "top": "c005",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031836",
+      "candidates": 8,
+      "top": "c006",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-043935",
+      "candidates": 12,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-044569",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-037572",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-019385",
+      "candidates": 11,
+      "top": "c009",
+      "judge": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-005500",
+      "candidates": 9,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-015374",
+      "candidates": 21,
+      "top": "c019",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-033034",
+      "candidates": 7,
+      "top": "c002",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031227",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-047856",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-021547",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-011565",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-029371",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-023290",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-006121",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-037499",
+      "candidates": 5,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-015754",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-048846",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-007024",
+      "candidates": 6,
+      "top": "c004",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-020506",
+      "candidates": 34,
+      "top": "c032",
+      "judge": {
+        "champion": "c026",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c026",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-014164",
+      "candidates": 10,
+      "top": "c007",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041241",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013256",
+      "candidates": 11,
+      "top": "c008",
+      "judge": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-032892",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-025042",
+      "candidates": 5,
+      "top": "c002",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-015682",
+      "candidates": 14,
+      "top": "c001",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c011",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041692",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-019866",
+      "candidates": 6,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003319",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-044448",
+      "candidates": 11,
+      "top": "c004",
+      "judge": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-035922",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-026465",
+      "candidates": 48,
+      "top": "c015",
+      "judge": {
+        "champion": "c034",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c034",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000133",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-011016",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-010803",
+      "candidates": 19,
+      "top": "c008",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003753",
+      "candidates": 7,
+      "top": "c007",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-050768",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-043676",
+      "candidates": 19,
+      "top": "c016",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-027848",
+      "candidates": 6,
+      "top": "c006",
+      "judge": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040998",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-002502",
+      "candidates": 5,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-032581",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-030343",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-034452",
+      "candidates": 10,
+      "top": "c009",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-047644",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-027834",
+      "candidates": 10,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040441",
+      "candidates": 8,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-001841",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-009647",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-033494",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-021837",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-013996",
+      "candidates": 9,
+      "top": "c004",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-037285",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000341",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-024478",
+      "candidates": 8,
+      "top": "c006",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-029147",
+      "candidates": 46,
+      "top": "c020",
+      "judge": {
+        "champion": "c020",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c020",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-022964",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031737",
+      "candidates": 18,
+      "top": "c018",
+      "judge": {
+        "champion": "c017",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c013",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-011396",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-030421",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-007414",
+      "candidates": 16,
+      "top": "c005",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-020429",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013362",
+      "candidates": 37,
+      "top": "c030",
+      "judge": {
+        "champion": "c019",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c019",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-035431",
+      "candidates": 16,
+      "top": "c005",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-026069",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041253",
+      "candidates": 20,
+      "top": "c018",
+      "judge": {
+        "champion": "c017",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c017",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-030663",
+      "candidates": 28,
+      "top": "c007",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-016440",
+      "candidates": 73,
+      "top": "c047",
+      "judge": {
+        "champion": "c031",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c031",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-033115",
+      "candidates": 6,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-000661",
+      "candidates": 8,
+      "top": "c008",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031410",
+      "candidates": 7,
+      "top": "c005",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-034569",
+      "candidates": 22,
+      "top": "c005",
+      "judge": {
+        "champion": "c020",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c020",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-019310",
+      "candidates": 12,
+      "top": "c002",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-026972",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000464",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-022626",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-047500",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-022849",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-013602",
+      "candidates": 7,
+      "top": "c002",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-026513",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-024709",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-027568",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-030354",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-022119",
+      "candidates": 6,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-007517",
+      "candidates": 11,
+      "top": "c010",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-015731",
+      "candidates": 10,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-051937",
+      "candidates": 14,
+      "top": "c001",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013024",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-047828",
+      "candidates": 9,
+      "top": "c008",
+      "judge": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-023568",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-039960",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017406",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-001133",
+      "candidates": 12,
+      "top": "c008",
+      "judge": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-050798",
+      "candidates": 9,
+      "top": "c007",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-010752",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-037312",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003678",
+      "candidates": 13,
+      "top": "c007",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031951",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-021010",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-052854",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-019104",
+      "candidates": 12,
+      "top": "c003",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-043302",
+      "candidates": 14,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-035309",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017678",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-047723",
+      "candidates": 6,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-042322",
+      "candidates": 12,
+      "top": "c011",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-050414",
+      "candidates": 6,
+      "top": "c003",
+      "judge": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-032679",
+      "candidates": 34,
+      "top": "c004",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-035111",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-021772",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-005738",
+      "candidates": 6,
+      "top": "c004",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000050",
+      "candidates": 13,
+      "top": "c008",
+      "judge": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-049674",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040490",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-025020",
+      "candidates": 9,
+      "top": "c002",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003751",
+      "candidates": 11,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-019697",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-049533",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-049940",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-009010",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-022435",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-015497",
+      "candidates": 15,
+      "top": "c009",
+      "judge": {
+        "champion": "c014",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c011",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-026215",
+      "candidates": 14,
+      "top": "c009",
+      "judge": {
+        "champion": "c014",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c014",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-039049",
+      "candidates": 8,
+      "top": "c003",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-049054",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-038898",
+      "candidates": 29,
+      "top": "c018",
+      "judge": {
+        "champion": "c024",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031472",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-034295",
+      "candidates": 8,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-022977",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017787",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-046178",
+      "candidates": 29,
+      "top": "c024",
+      "judge": {
+        "champion": "c024",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c024",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-005898",
+      "candidates": 30,
+      "top": "c015",
+      "judge": {
+        "champion": "c015",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c015",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-032589",
+      "candidates": 6,
+      "top": "c006",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013706",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-025400",
+      "candidates": 14,
+      "top": "c007",
+      "judge": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c010",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-007850",
+      "candidates": 12,
+      "top": "c005",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-011298",
+      "candidates": 5,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-022932",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000988",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040596",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-048290",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-027794",
+      "candidates": 7,
+      "top": "c003",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-048235",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-008518",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-025551",
+      "candidates": 6,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-052631",
+      "candidates": 12,
+      "top": "c006",
+      "judge": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041731",
+      "candidates": 4,
+      "top": "c003",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003225",
+      "candidates": 7,
+      "top": "c002",
+      "judge": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-040380",
+      "candidates": 3,
+      "top": "c003",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-022981",
+      "candidates": 4,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017648",
+      "candidates": 32,
+      "top": "c031",
+      "judge": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c007",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-020724",
+      "candidates": 23,
+      "top": "c018",
+      "judge": {
+        "champion": "c011",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c011",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-015060",
+      "candidates": 29,
+      "top": "c013",
+      "judge": {
+        "champion": "c025",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c025",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-030055",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-044416",
+      "candidates": 13,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-029058",
+      "candidates": 6,
+      "top": "c006",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-025119",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-031694",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-043736",
+      "candidates": 10,
+      "top": "c004",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-024208",
+      "candidates": 11,
+      "top": "c003",
+      "judge": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c010",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-003941",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-046516",
+      "candidates": 9,
+      "top": "c008",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-045505",
+      "candidates": 19,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c009",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041818",
+      "candidates": 4,
+      "top": "c002",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-026654",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-008884",
+      "candidates": 9,
+      "top": "c009",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-029789",
+      "candidates": 15,
+      "top": "c003",
+      "judge": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-042978",
+      "candidates": 27,
+      "top": "c002",
+      "judge": {
+        "champion": "c013",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c013",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-042379",
+      "candidates": 6,
+      "top": "c002",
+      "judge": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-012816",
+      "candidates": 17,
+      "top": "c009",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-045165",
+      "candidates": 7,
+      "top": "c006",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-008489",
+      "candidates": 11,
+      "top": "c009",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-014399",
+      "candidates": 4,
+      "top": "c004",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-008873",
+      "candidates": 5,
+      "top": "c004",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-047713",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-008023",
+      "candidates": 7,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-002313",
+      "candidates": 28,
+      "top": "c007",
+      "judge": {
+        "champion": "c025",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c025",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-028718",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-032915",
+      "candidates": 10,
+      "top": "c002",
+      "judge": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-051202",
+      "candidates": 6,
+      "top": "c005",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-030647",
+      "candidates": 21,
+      "top": "c015",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-018815",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c004",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c004",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-005634",
+      "candidates": 15,
+      "top": "c002",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-000366",
+      "candidates": 5,
+      "top": "c003",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-032802",
+      "candidates": 3,
+      "top": "c001",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-041427",
+      "candidates": 3,
+      "top": "c002",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-051447",
+      "candidates": 9,
+      "top": "c009",
+      "judge": {
+        "champion": "c009",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-007906",
+      "candidates": 33,
+      "top": "c024",
+      "judge": {
+        "champion": "c024",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c024",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-025161",
+      "candidates": 6,
+      "top": "c005",
+      "judge": {
+        "champion": "c003",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c003",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-044689",
+      "candidates": 5,
+      "top": "c001",
+      "judge": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-017391",
+      "candidates": 7,
+      "top": "c001",
+      "judge": {
+        "champion": "c001",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c001",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-010584",
+      "candidates": 9,
+      "top": "c009",
+      "judge": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c008",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-006821",
+      "candidates": 12,
+      "top": "c011",
+      "judge": {
+        "champion": "c006",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c006",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-048015",
+      "candidates": 5,
+      "top": "c005",
+      "judge": {
+        "champion": "c005",
+        "confirmed": false,
+        "correct": true
+      },
+      "plain": {
+        "champion": "c005",
+        "confirmed": true,
+        "correct": true
+      }
+    },
+    {
+      "prompt_id": "s4-050522",
+      "candidates": 16,
+      "top": "c001",
+      "judge": {
+        "champion": "c014",
+        "confirmed": true,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c014",
+        "confirmed": true,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-013486",
+      "candidates": 7,
+      "top": "c005",
+      "judge": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c002",
+        "confirmed": false,
+        "correct": false
+      }
+    },
+    {
+      "prompt_id": "s4-050328",
+      "candidates": 14,
+      "top": "c003",
+      "judge": {
+        "champion": "c011",
+        "confirmed": false,
+        "correct": false
+      },
+      "plain": {
+        "champion": "c011",
+        "confirmed": true,
+        "correct": false
+      }
+    }
+  ]
+}

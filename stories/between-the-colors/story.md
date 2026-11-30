@@ -1,375 +1,139 @@
----
-title: "Between the Colors"
-slug: "between-the-colors"
-created: 2026-09-17
-created-at: 2026-09-17T23:06:17-04:00
-canon: false
----
-
-# Between the Colors
-
-Twenty minutes before the roof fell, I walked into the theatre's closed door.
-
-My blue eye had shown it open. Through the green, the door was gone, and the lintel above it was feeding a small yellow flame. I had been watching the flame when my nose struck the wood.
-
-Inside, my brother swore. The latch rattled.
-
-“Iseth? Why didn't you knock?”
-
-“Your roof's coming down.”
-
-He took my wrist. I recognized the rough patch below his thumb, where he held the carving knife, and let him draw me inside. My cane struck the doorpost. Neither eye showed his hand on me.
-
-“How much of it?” he asked.
-
-I closed the blue eye. The little auditorium lay under a mesh of fallen beams. Smoke drifted through the opening above the stage. Our painted moon, which had survived three changes of emperor in the plays, lay face down among the seats.
-
-“The part over the audience. Berian, get out.”
-
-“I've already sent for the watch. A lamp went over behind the screen. I thought I'd put it out, but it's in the wall.”
-
-Now that the door was open, I could smell it. Under the theatre's familiar glue and dust was something sharp enough to reach the back of my throat.
-
-“Who's here?”
-
-“Only me. I was getting your things together.”
-
-He had asked me to come at four. One last afternoon dividing what could be sold, what could be kept, what neither of us could bear to discuss. I had brought wrapping cloth. It hung from my shoulder in a bag, absurdly clean.
-
-Berian tapped the wall twice, our old signal, and I followed the sound toward the stage.
-
-There are people who find my eyes useful. A green eye looking twenty minutes ahead, a blue eye twenty minutes behind: merchants hear that and start proposing arrangements. Then a chair moves between the two views and I fall over it. They seldom propose a second meeting.
-
-Nothing I do brings the images closer. If I stand in a street, I see that street as it was and as it will be. Its old walls hide its old rooms; its future walls hide its future rooms. I cannot look around a corner without taking my body around it. The sounds belong to now. So do splinters, boiling kettles, and a hand held out for me to take.
-
-Berian learned the distinction before he could read. He used to sit beneath the kitchen table and tap a spoon against a leg while I crawled toward him. When I found him, he would announce some enormous prize: a kingdom, six elephants, the moon. Usually I received half a biscuit.
-
-At thirty-four, I still followed his taps before I thought about following them.
-
-“The upstairs rooms?” I asked.
-
-“Empty.”
-
-“Tesset?”
-
-“Finished on Monday.”
-
-“Did you pay her?”
-
-His next tap came from farther away.
-
-“I'm trying to save your puppets.”
-
-I stopped. In my blue eye, the boards ahead were clear. In my green, one of the roof beams lay across them. The cane found a heap of fabric that belonged to neither picture.
-
-“Leave them. We need to warn the shops.”
-
-“I told you, I've sent someone.”
-
-“Who?”
-
-A cough came from above us. Then a woman's voice, muffled by the ceiling.
-
-“Berian? There's smoke up here.”
-
-His shoe scraped the floor.
-
-“I thought she'd gone.”
-
-“You said she finished on Monday.”
-
-“She did. I didn't know she'd come back.”
-
-He was moving while he spoke. I heard the backstage door bang and his feet on the narrow stairs beyond it.
-
-I went back to the street, sweeping my cane low, and shouted fire until another voice took up the word. A man wanted to know where. I pointed behind me and struck the doorframe hard enough to hurt my knuckles.
-
-“Here. Here.”
-
-There were footsteps, a dropped object, someone yelling for the watch bell. I stayed long enough to hear the bell begin. Then I went inside again.
-
-I had moved away from the theatre three years earlier, after our mother died. Berian had stayed. He wrote new plays for fewer children and charged less whenever a parent hesitated over the price. He had always been extravagant with things that were nearly gone: money, candles, his own patience. On good afternoons I could sit behind the screen and supply all the voices while he moved the figures. On bad ones he would ask me to look at tomorrow, though I could no more look a day ahead than he could.
-
-Now my green eye showed the painted screen burning. I shut it. The old auditorium in the blue was so peaceful that I shut that too.
-
-“Tesset,” I called. “Can you hear me?”
-
-Something heavy struck the floor upstairs. She cried out. I heard Berian say her name, and then the tinny jangle of coins.
-
-“Are you at the window?” I asked.
-
-No answer reached me. The backstage door was hot against my wrist. I found its handle with my sleeve over my hand and pushed it open.
-
-The stairs were where they had always been. So was the third tread that tipped forward when stepped on. I knew these things with my feet, which was different from knowing whether there was something on the fourth step now.
-
-There was. My cane caught under it, and I nearly followed the cane down.
-
-“Stay there!” Berian shouted.
-
-His steps came toward me. He was coughing, and I heard his shoulder drag along the wall as he felt his way down.
-
-“Where is she?”
-
-“Out. She's out through the window.”
-
-The dressing-room window opened above the upholsterer's low awning. I had climbed down that way at fourteen to avoid a visiting aunt who wanted to pray over my eyes. Berian had lowered me by the wrists until my feet found the awning frame.
-
-“Can you get down the stairs?” I asked him.
-
-“Yes. Move back. I have the box.”
-
-I put a hand on the wall and felt my way down. Above me he made a short, startled noise. Something struck the treads in several hard blows, then his weight hit my shoulder and drove me against the door.
-
-For a moment all I could hear was his breathing. He had my arm in both hands.
-
-“My ankle,” he said. “Don't pull. Don't.”
-
-“I haven't pulled anything.”
-
-He gave an odd little laugh that turned into coughing.
-
-I could not see him sprawled on the steps. Through the blue eye, the staircase was empty. Through the green, the upper part had fallen away. His head might have been bleeding. His foot might have been pointing in the wrong direction. I had the pressure of his fingers and his breath against my neck, and I had to choose what to do with those.
-
-“Let go of my arm. Put yours over my shoulders.”
-
-He was heavier than I remembered. We got him down one step, rested, then another. He tried to help and made a sound I had never heard from him, thin and furious. By the time we reached the street I could no longer feel the shoulder under his arm.
-
-People took his weight. Someone asked if there was anybody left inside.
+I answered my daughter twenty seconds before she asked if she could live with her mother.
 
 “No,” I said.
 
-From above came a frantic banging, followed by Tesset shouting my brother's name.
+Nell put down her toast. “I was going to ask if you wanted the jam.”
 
-I turned toward her voice. The green eye showed a broken window with smoke pouring out. The blue showed glass reflecting afternoon light. Neither showed her.
+“The answer to that is also no.”
 
-“She's still there.”
+“You love jam.”
 
-Berian was coughing too hard to answer.
+I did. I ate my toast dry while she worked out what I’d seen. Twenty seconds later, right on time, she pushed back her chair and said, “Can I go live with Mum?”
 
-“You told me she was out.”
+In my green eye I’d seen her mouth form the words. She had my mother’s mouth. You could read it from the far end of a bowling alley.
 
-“I thought she could get out.”
+“You could at least let me ask,” she said.
 
-“You said—”
+That was fair. I’d known that was fair twenty seconds before she said it, too.
 
-“There was smoke. I couldn't reach her. I called to her to use the window.”
+My green eye sees twenty seconds ahead. My blue eye sees twenty seconds behind. I’ve been blind to the present since I was born. On a quiet day, in a room where nobody’s moved the furniture, I can pass for a man with one very bad eye. On a busy day I use my cane. Once, at a wedding, I watched the best man drop the rings in one eye while he was still looking for them in the other. I caught both. Everybody assumed we’d rehearsed it.
 
-Her fist struck wood again. Each blow sounded weaker than the one before it.
+There are people who hear about the green eye and ask why I don’t bet on horses. Twenty seconds before the end of a horse race, the bookies have generally formed an opinion of their own.
 
-A stranger told me to wait for the watch. Another said there was a ladder in the next yard. I caught that voice and made him repeat it.
+“I have to go down to the shop,” I told Nell. “We’ll talk when I get back.”
 
-“Bring it to the upstairs window,” I said.
+“I’ll come. We can talk on the way.”
 
-“Where are you going?” Berian asked.
+She got that from her mother. Once I’d taught her to say *later*, her mother taught her to ask *when*.
 
-I had already found the doorpost with my cane.
+We lived above the bakery, two streets uphill from my boat repair shop. It had rained all night, and the river had already come up through the floorboards when I called my neighbor that morning. I wanted to get the electric motors off the floor. Nell wanted to tell me she could walk to school from her mum’s flat, and that three of her friends lived within a block, and that she’d still come over on Fridays.
 
-He called me by the name he used when we were children, a small foolish shortening that nobody else knew. I kept going.
+“You don’t have to sell it to me,” I said.
 
-Inside, I had to crouch to breathe. The carpet had bunched across the aisle; I found its ridge on my knees. From this height, the future view was mostly a blackened beam that would eventually lie inches from my face. I closed both eyes and went by touch.
+“I’m trying to tell you what I like about it.”
 
-At the stairs I called up to Tesset.
+I shut my green eye then. I wish I could say I’d done it for her. I’d seen the water through the shop window, up to the handles on the bottom drawers, and I didn’t want to see what it would reach next.
 
-“Talk to me.”
+We were still on the towpath when someone screamed.
 
-“My foot. There's a rail on it.”
+Nell said, “Dad,” and the next thing I heard was her shoes on the boards of the landing.
 
-“The costume rail?”
+I opened my green eye. The landing was gone.
 
-“Yes. He knocked it. I can't—”
+There was a length of railing turning slowly downstream. A wheelbarrow went by upright, which struck me as an offensively competent thing for a wheelbarrow to do. Twenty seconds ago, in my blue eye, the landing was still there, and a little boy in a yellow coat was standing at the end of it.
 
-She coughed for so long that I thought she had stopped being able to breathe.
+“Nell! Get back!”
 
-“Keep making a noise,” I said. “Anything.”
+A board cracked. I heard her shout, “I’ve got you,” and then a splash big enough to be both of them.
 
-She began to bang again. I went up toward it, pushing the fallen object on the fourth step aside with my shoulder. It rolled with a wooden rattle; my fingers found a splintered stool leg. My cane had stayed behind somewhere. I did not remember letting go of it.
+I called emergency services as I ran downstream. I knew that stretch by foot. Forty paces from the shop to the old stone steps. The steps ran alongside the river, deep enough for loading boats, with a low wall at the bottom that stuck out into the current. I’d hauled a great many things onto that wall, usually while swearing at whoever had told me they’d tied them securely.
 
-At the top, cooler air brushed my forehead. I crawled into it. Tesset caught my sleeve before I found her.
+“Two children in the river,” I told the dispatcher. “Old ferry steps, below the boat shop.”
 
-“Can you see?” she asked.
+Then, from the water, “Dad!”
 
-“No.”
+I stopped. In the green eye, a piece of the landing struck the low wall and swung around it. On the back edge was Nell. Her mouth was open. Both her hands were on the boards.
 
-Her fingers tightened. I could have given her the longer answer, but she was trying to put my hand where it was needed.
+I couldn’t see the boy.
 
-Tesset guided my hands along the fallen costume rail, explaining between coughs. One iron foot pinned her ankle; the other was caught under a bench. She was sitting beneath the open window, bent around the trapped leg. When I touched her cheek by mistake, it was wet.
+It was a great temptation to keep looking. The longer I stood there, the more I’d know. In another five seconds I could see whether she went under. In ten I might see somebody come out of the shop across the road with a ladder. I’d spent my whole life letting twenty seconds arrive before I decided how I felt about them.
 
-We tried lifting together. The rail scarcely moved. Tesset let out an angry sob and struck it with her free hand.
+I put the phone down on the top step, where the dispatcher could still hear me, and went down on my backside. The water hit my boots two steps earlier than I expected.
 
-“He said come back today. He said I'd get all of it.”
+I looked upriver with my blue eye.
 
-“What?”
+Nell was still on the landing. The far end had dropped, and she was flat on the boards, reaching down between two posts. I saw a yellow sleeve and the small white hand at the end of it. She caught the boy by the wrist just as the whole section tore free.
 
-“My wages.”
+Then they came past me close enough for me to hear the boy breathing. He was making a little *eh, eh, eh* sound, as if at any moment somebody might let him get a word in.
 
-There was a hot rush behind me. I leaned over her and felt the heat pass across my back.
+“Nell,” I said. “There’s a wall ahead of you. On your right. The boards are going to hit it.”
 
-“Tell me where the bench is.”
+“I can’t get him up.”
 
-She put my wrist against its edge. We changed our positions in a series of awkward, frightened movements. I pressed my shoulder under the rail while she worked her heel sideways. Something at my left palm hurt; I ignored it until the hurt became too large to ignore, and by then she was free.
+“Can you get him around to your right?”
 
-She said, “My foot's free,” twice before I understood.
-
-Below the window, someone shouted that the ladder was ready. A wooden end struck the sill. I began to stand and hit my head on the rail.
-
-“Wait,” Tesset said. “Wait. Give me your hand.”
-
-She placed my good hand on the window frame. Then she climbed past me, gasping each time she put weight on the injured foot. I held the back of her dress until somebody below said he had her.
-
-It was Berian's voice.
-
-When my turn came, I could not find the first rung. I put my foot out into air, withdrew it, tried again. The two images beyond my eyelids would have given me an empty wall and a smoking ruin. I kept them shut.
-
-Tap. Tap.
-
-“Below your right foot,” Berian said. “A little to the left. That's it.”
-
-He stayed there, counting me down, while strangers held the ladder. At the bottom he put his hand over mine. I felt the familiar rough patch and started crying so abruptly I could not stop.
-
-He said my name. Only that, several times.
-
-Behind us the building made a long noise, almost leisurely, and the crowd drew back. Someone carried me far enough that fragments struck the street without striking me.
-
-Twenty minutes had passed since I walked into the door. I knew because, when I opened my blue eye, I could see myself arriving across the street: the bag of wrapping cloth, my cane, the white lock escaping from my red braid. The earlier Iseth hesitated outside the theatre, then disappeared behind the open door as Berian pulled her in.
-
-I wanted to call to her. I had wanted that often enough to know better.
-
-The green eye showed watchmen moving through a black shell. It showed daylight where there should have been a roof. It gave me no reason the fire had begun, no measure of what either rescue had cost.
-
-A woman washed my hand and wrapped it. I felt each turn of the cloth. She told me not to touch the burn, and I told her I wasn't touching it, and she apologized because apparently I had only been reaching for my other sleeve.
-
-Across the street, Tesset was arguing with someone who wanted to cut away her shoe.
-
-“I can't buy another pair.”
-
-Then, after a pause, more quietly: “All right. Cut it.”
-
-Berian sat down beside me with a grunt. There was a metallic click at his knees.
-
-“The moneybox?” I asked.
+“He won’t let go of my coat.” She took a breath. “Can you take him if I push him up?”
 
 “Yes.”
 
-“Give Tesset what you owe her.”
+It was the kind of question a person could only ask about the present. I had no idea how we were going to do it until she asked.
 
-“I will.”
+I lay flat on the low wall. The surface was gritty under my cheek. I reached out my right hand and kept my left elbow hooked over the back edge. With the green eye open I could see my own hand on the stone twenty seconds from now, empty, the knuckles scraped bloody. It told me exactly as much as an empty hand tells anybody.
 
-“Now.”
+I closed my green eye.
 
-He did not answer. I could hear the watchmen shouting to one another, the scrape of debris being dragged from the doorway. The fire still crackled, but its hungry roaring had subsided.
+“Tell me when,” I said.
 
-“It's all gone,” Berian said.
+The landing hit the wall hard enough that I felt it in my teeth.
 
-I turned my head toward the dressing-room window. In the blue eye, it was shut. Soon I would see it open. Soon I would see her calling for us while I was helping him down the stairs.
+“Now,” Nell said.
 
-“The moon, too?” he asked.
+I reached down and found wet hair. The boy shrieked. His coat slid under my palm, slick as a fish, and then my fingers went into a pocket. I grabbed the coat from the inside. Nell shoved him up from beneath, and I hauled until a small knee came down on my forearm.
 
-“Yes.”
+“Good,” I told him. “Do that again.”
 
-“Mother would have hated that.”
+He got his other knee over and crawled across my neck with one hand still full of Nell’s coat. I felt the wet fabric drag across my cheek. I have never been so pleased to be treated as a piece of furniture.
 
-I said nothing. His knuckles brushed mine, then wool rasped beside me. Once, when I was small, he had spent a whole evening cutting a second moon because I had cried at the part of the play where the first one was swallowed. Our mother had told him that children must learn how a story ended. He had made the spare anyway.
+The boards scraped against the wall. I reached down again.
 
-“I went back for her,” he said. “You know I went back.”
+“Wait,” Nell said. “My zip.”
 
-“I heard you.”
+I could hear her tugging at the zip. The wet cloth pulled tight against my cheek, and Nell made a small choking sound. I ran my hand along the cloth until I felt his fist and closed my scraped fingers over his.
 
-“You know that room. Two rails of costumes, the dressing table, that bench nobody's shifted since Mother. The big rail had come down across the lot, and the smoke was so thick I was feeling for things with my shins. I shouted myself hoarse. I couldn't get near her, Iseth. Not without climbing over the whole wardrobe.”
+“Can you hold mine instead?” I said.
 
-I could imagine it. Smoke made people stupid; fear made them say things they wished were true. He had hurt his ankle, and afterward he had stayed beneath a burning wall to bring us down. I wanted those facts to make one person, somebody I could take home and be angry with for a long time.
+He did, immediately and with his whole strength. I heard Nell suck in a breath.
 
-“Why was she there?” I asked.
+“Okay,” she said. “I can reach you now.”
 
-“I told you. I didn't know she'd come back.”
+There was a slap on the stone where her first hand came down. The boy let go of my hand and I caught her wrist when the second one came up. As the boards swung away, she kicked off them and got her chest onto the wall. I held on while she found a place for her foot. She’d lost a shoe. I know because she got the other one squarely in my ribs.
 
-“She said you told her to come today.”
+We stayed there until two firefighters came down the steps. The boy told them he was six, his name was Toby, and he was allowed to go as far as the red bench. He told them twice about the bench. I thought he might be worried there’d be trouble, so I said, “We can talk to your mum about the bench.”
 
-He drew in a breath.
+“The bench is gone,” he said. He sounded quite cross with me. I’d missed his point entirely.
 
-“There were things to settle. Her last week, her key, a cloak she's wanted cheap since spring. She went up to fold the good costumes, and when it went quiet I thought she'd done and gone, let herself out the back the way she always does. You remember how she—”
+They wrapped us in blankets up on the towpath. Nell sat beside me with her bare foot tucked under my leg. Someone had brought my cane back. Someone else had brought three cups of tea, including one for Toby, who took a sip and said it was terrible. He was right. I drank all of mine.
 
-“Her wages,” I said.
+After a while Nell said, “I still want to go.”
 
-“That too. Of course that too. I was downstairs, Iseth. I was down there with your puppets.”
+I knew what she meant, though for a second I wanted to ask where.
 
-An iron buckle knocked against something near my knee. A watchman introduced himself by his office and asked if I owned the theatre.
+“Okay,” I said.
 
-“We both do,” Berian said.
+“Really?”
 
-“I was asking your sister.”
+“You’ll have to tell me what day to bring your things.”
 
-“Half,” I said. “My brother has the other half.”
+Her foot moved under my leg. “I haven’t packed yet.”
 
-The watchman asked about the lamp. Berian began describing where it had stood and what had knocked it over, and his voice found a steadier rhythm. “Brass, about so high, on the shelf behind the screen. That shelf has always leaned. I've been meaning to take it down for years.” He began giving dimensions; his sleeve brushed the watchman's coat, and I imagined his hands making their familiar shapes. I remembered the way he could make a whole stage out of a kitchen table if a listener would let him.
+That surprised me. I’d spent the whole morning feeling as though she’d already left.
 
-The window opened in my blue eye.
+“Friday dinners?” I said.
 
-Tesset pushed it out and bent forward. Her mouth was moving. I could not hear what she had said twenty minutes earlier; I could hear Berian now, describing the overturned lamp.
+“Can we do Sundays? I like sleeping in on Saturdays, and you start fixing stuff at six.”
 
-Smoke passed behind the woman at the window. Then my brother appeared beside her.
+“Seven.”
 
-He was close enough to help her.
+“Dad, I can hear you.”
 
-I watched his hands take hold of the little moneybox she carried. For a moment they both held it. Tesset pulled it toward herself, and he pulled harder. Her mouth opened. He got the box away from her.
-
-She reached after him. He backed into the room, striking the costume rail with his hip. It tipped. She went down out of sight.
-
-The earlier Berian looked toward the floor. He took a step forward. He stopped.
-
-All this time the present Berian was talking beside me. Something about the oil. Something about how quickly the fire had spread.
-
-At the window, his earlier face turned toward the stairs. He left with the box.
-
-“You reached her,” I said.
-
-Both men fell silent.
-
-“Iseth?”
-
-“You said you couldn't get near her.”
-
-His hand came onto my sleeve. I felt him begin to turn my shoulders away from the theatre, then stop himself.
-
-“What are you looking at?”
-
-“The window.”
-
-“Which eye?”
-
-His grip loosened before I answered.
-
-“Twenty minutes ago.”
-
-The buckle knocked again as the watchman moved closer.
-
-Berian said, “I was going to come back.”
-
-I remembered his arm across my shoulders. His assurance that she was out. My own voice telling the strangers there was nobody left inside. He had let me say it.
-
-“You took the box,” I said. “The rail fell. You saw her fall.”
-
-“I panicked.”
-
-That might have been true. It did not change any of the things I had seen.
-
-“She had hold of it,” he said. “I told her to let go. I didn't mean—”
-
-The watchman asked him to put the box on the ground.
-
-“My sister knows me.”
-
-I shut the blue eye. I did not want to go on watching the window. But closing it did nothing to the voice beside me, or the wrapped hand in my lap, or Tesset coughing across the street.
-
-“Iseth. Tell him I helped you down.”
-
-“He did,” I told the watchman. “He guided me down. After we got her free.”
-
-My brother's hand tightened once on my sleeve.
-
-“Before that,” I said, “he left her upstairs. I saw him leave.”
-
-The watchman made him let go of me. Cloth slipped across the bandage, and the pain was so immediate that I bent over it. I could still hear Berian. He was asking to speak to me alone.
-
-If I stayed here, in twenty minutes I could see the face he was making.
-
-“Take him somewhere else,” I said.
+I laughed, and she put her head on my shoulder. I kept both eyes closed. A little later I opened the blue one and saw her cross the gap between us. She’d lifted the corner of her blanket first so it would cover my wet arm too. I’d been warm for a while by then.

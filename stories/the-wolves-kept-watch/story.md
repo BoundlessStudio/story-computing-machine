@@ -1,461 +1,195 @@
----
-title: The Wolves Kept Watch
-created: 2026-10-09
-canon: false
----
+The last wolf died with his teeth in the hem of Red’s cloak.
 
-The last wolf had Red by the hem when Hollis brought the axe down.
+He’d had hold of it when the hunter shot him. Even afterward it took Red a little while to work the wool loose.
 
-Only the hem. Never her ankle, though it was bare above her shoe, and close enough for his teeth. The old oath allowed him a mouthful of wool. He held on to it while the blade went into his head.
-
-Red fell when he fell. That was necessary. She let her basket roll, scattering little cakes among the roots, and put her hands over her face. Through her fingers she watched Hollis wrench the axe free.
-
-The wolf was not dead yet. One yellow eye followed her. There was white all round his muzzle now, and a bare place behind his ear where, when she was small, she had slept with her cheek against him. His jaws worked. The red wool came out in wet strands.
-
-He tried to get up.
-
-Hollis struck again.
-
-Afterward the forest was so quiet that she could hear the hunter breathing through his nose. He stood over the body with both hands on the axe. Blood ran down the shaft into the place where his wedding ring had worn a groove.
-
-Red lowered her hands.
-
-“Is it over?”
-
-He looked at her, then at the wolf. “Yes.”
-
-“You're sure?”
-
-She knew what this cost him. She had asked six other men the same question. He set his boot against the grey chest, took a handful of fur, and lifted the head. When it dropped, he wiped his mouth with his sleeve.
-
-“Sure.”
-
-She went to him then. Not quickly; people liked to see you overcome the last little distance. He put the axe down to receive her.
-
-His coat smelled of woodsmoke and the sour apples he had brought for the journey. He did not hold her by the waist. One hand went between her shoulder blades and the other cupped the back of her hood.
-
-“There now,” he said. “You did well.”
-
-For a moment she leaned her whole weight against him. He let her.
-
-At twenty-three, she was rather old for the helplessness that had served her so well. Soon she would have had to find another way. It was fortunate that there had been only seven wolves.
-
-Hollis drew back and saw the blood on her cream sleeve.
-
-“Did he get you?”
-
-“I don't think so.”
-
-He turned her wrist carefully. There was no wound. The blood had come from the wolf, whose body she had fallen across. Hollis used a clean corner of his neckcloth to wipe it away.
-
-“Meg gets in a state over blood,” he said. “Doesn't matter whose. Last week a hen caught her comb on the wire and Meg wanted to bandage the whole bird.”
-
-Red smiled at the place where his bent head had begun to go bald.
-
-“How old is she?”
-
-“Six.”
-
-“Does she look like you?”
-
-“Poor thing.” He glanced up, pleased despite himself. “No. Her mother.”
-
-He saw that one of Red's plaits had come loose. The little red tie was caught in a twig. He rescued it, brushed the twig out of her blonde hair, and looked at the strands with a concentration he had not given the dead wolf.
-
-“I can do that,” she said.
-
-“So can I. These days.”
-
-She stood still while he divided her hair. His fingers were thick and scraped, but he did not pull. Once, finding a knot, he worked it apart with a thumbnail. Nobody had touched her hair so patiently in years.
-
-“Meg teaches you?”
-
-“Under protest. Says I'm a very slow pupil.”
-
-Red laughed. It came out before she had chosen it.
-
-Behind Hollis, the wolf's open eye was drying.
-
-When the plait was tied, she bent to gather the cakes. Most were ruined. She put them back in the wicker basket anyway, arranging the red-and-white cloth over them.
-
-Hollis had found the narrow brass band buried in the fur at the wolf's neck. He crouched beside it.
-
-“A collar.”
-
-“Her animals were all tame once.”
-
-He touched the worn engraving. Seven small points, almost rubbed away. “This one's been here a long time.”
-
-“Yes.”
-
-He tried the clasp, found it would not open, and left it where it was.
-
-The first time the captain had carried her away from the cottage, the wolf had worn that band on a man's wrist. She had been eight. Her mother had pushed her out through the kitchen door, into the captain's arms, while her father held the door shut behind them. Red remembered the captain's hands better than his face: broad hands, a split nail, the brass band bright against one brown wrist.
-
-Later there had been no hands. The guards had chosen fur and muzzles and the hard, four-legged bodies that Grandmother could not command. They still understood everything. None could speak to Red.
-
-When Red was twelve, the captain had scratched a crown in the dirt for her, and a little figure under it. Then he had laid his foreleg across the figure.
-
-She had understood that, too.
-
-Hollis picked up the axe.
-
-“Before we go on,” Red said, “there's something else.”
-
-He looked at the basket, then along the path. The sun was dropping behind the trees.
-
-“You said that was the last.”
-
-“It was.”
-
-She lifted the cloth. Under the cakes lay a small pot of beeswax and the knife she used to cut it.
-
-“The woman in the cottage is my grandmother. She was queen before the rising. People think she died.”
-
-Hollis waited.
-
-“Those were her guards. She killed my parents. They tried to stop her.”
-
-He put the butt of the axe on the ground.
-
-“What are you asking me?”
-
-“To see her. And then decide.”
-
-“You ought to have told me.”
-
-She let her eyes fill. This was harder than ordinary crying because she had liked the braiding.
-
-“You would have sent me back.”
-
-“I might've.”
-
-“I've been sent back all my life.”
-
-He rubbed the axe handle with his thumb. She could almost see the little girl in the space between them, waiting for him to choose as a good father should.
-
-“I have to be home tonight,” he said.
-
-“I know.”
-
-“I mean it. My wife knows where I've gone. Meg thinks I'm bringing her a feather.”
-
-“There are jays by the cottage.”
-
-He did not smile.
-
-Red took a lump of wax and worked it between her fingers.
-
-“She can make a human body do what she says. If you hear her and understand. Even when you don't want to.”
-
-“And you?”
-
-“It doesn't work on her own blood.”
-
-“So you could go alone.”
-
-She looked at the axe. After a moment, so did he.
-
-“I can't kill her by myself.”
-
-“Could you leave her there?”
-
-“I could.”
-
-Hollis looked back at the wolf. She thought she had lost him. Then he said, “I'll see.”
-
-She showed him two signals: a raised palm to wait, a closed fist to strike. If he chose to strike. She was careful to say that. He tested the wax in his ears before they went on; she had to tap his sleeve to make him turn.
-
-The knife went up her sleeve. The ruined cakes went back beneath the cloth.
-
-At Grandmother's door she put on her sweetest smile.
-
-* * *
-
-The cottage was much smaller than Hollis expected. She saw that in the way he ducked under the lintel and stopped, his shoulders nearly filling the doorway.
-
-It smelled of rabbit fat and old lavender.
-
-The bed stood against the back wall. The table and a single chair left a narrow passage to the hearth. A chain ran from a staple in the hearthstone, under the table, to an iron cuff round Grandmother's ankle. Mother had locked it there on the day of the rising. Red could still remember the snap of its fastening, and how pleased she had been to hear that small, final sound.
-
-Grandmother sat on the bed in a white nightdress. Her white cap had been darned with brown thread. Beneath it her face was long and heavy, with a broad, patient mouth. Her knees rose higher than the tabletop. Her shoulders would not have passed through the doorway straight on.
-
-The guards had fed her. They were sworn to preserve royal blood, and hunger had been one more harm they could not allow. They had left rabbits, deer, once a winter-starved boar. Red had watched the captain drag it through the snow until Grandmother could reach its feet.
-
-There were rabbit bones under the table now. Some had been broken for the marrow.
-
-“You took your time,” Grandmother said.
-
-Red shut the door behind Hollis.
-
-“I brought cakes.”
-
-Grandmother looked at the basket, then at the man. “So I see.”
-
-Hollis had one hand on the door latch. With the other he held his axe close to his leg.
-
-“Come here, fellow.”
-
-He did not move.
-
-Grandmother's eyes narrowed. She could make a man kneel with two words, strip himself with three, open his mouth and swallow whatever she gave him. Red's mother had been the only person at court who could say no to her. Until Red was born.
-
-When Grandmother died, that voice would be Red's. Until then she could ask, and wait, and ask again. In the city beyond the wood, the councillors ate every evening at Grandmother's long table. Red knew their names.
-
-Now Grandmother said, “Someone has been clever.”
-
-“He's only come to look.”
-
-“Has he?”
-
-“I told him you were my grandmother.”
-
-“How much of your grandmother?”
-
-Red set the basket on the table. Her hand shook a little, which annoyed her. She wanted it quite steady for the signal.
-
-Grandmother watched the door.
-
-“All seven?”
-
-Red nodded.
-
-The old woman shut her eyes. It might have been relief. When she opened them, they were wet.
-
-“That captain of theirs,” she said. “He used to carry you everywhere. Wouldn't put you down when you cried. Spoiled you rotten.”
-
-“He kept me in the woods.”
-
-“Oh, darling. So did I.”
-
-Hollis touched Red's shoulder. He pointed beneath the bed.
-
-She had forgotten how well he hunted. He saw what belonged and what did not.
-
-One of the skulls lay on its side, partly hidden by the counterpane. Her father's, with the broken tooth. Grandmother had stripped him first; Red's mother had lasted longer. There were still lengths of her mother's dark hair among the bones, caught in the clasp she had worn that morning.
-
-Red knelt and drew out the clasp. She had meant to do it tenderly. Instead she pulled too hard and a piece of scalp came with it, dry and light as paper.
-
-Hollis took her elbow. She laid the clasp in his open palm.
-
-“Mother,” she said, though he could not hear.
-
-He understood her mouth.
-
-“You were a terrible little eater,” Grandmother said. “Your mother used to make a whole performance of it. Here comes the horse. Here comes the carriage. All that trouble for a spoonful.”
-
-Red stood. The hunter let her go and closed his hand round the clasp.
-
-“Look at you now,” Grandmother said.
-
-Hollis stepped into the narrow passage. He kept out of reach of the old woman's hands, judging the distance, the chain, the low ceiling. Red moved to the foot of the bed where Grandmother would have to turn her head to watch her.
-
-“What a big girl you've become,” the queen said.
-
-Hollis looked at Red. He could still put down the axe. She saw the choice in his face, the sick effort of making it. Then he nodded once.
-
-Red closed her fist.
-
-The axe came down.
-
-Grandmother caught it.
-
-She thrust her left hand into the blade. It split the hand from the web of the thumb through the wrist; two fingers fell on the bed. Her other hand closed round the shaft. The edge went on far enough to open the side of her neck.
-
-Red had not believed anything could bear that pain and keep hold.
-
-Grandmother pulled.
-
-Hollis struck the table with his hip, hard enough to break a leg. The basket slid off. Cakes and wax went under his boots. He tried to wrench the axe backward, but the queen held it in the ruin of her hand and dragged him against her knees.
-
-With her good hand she took his ear. Her thumbnail went into it. The wax came out red.
-
-“Kill her.”
-
-The words were clear. The sound she made afterward was not.
-
-Hollis turned.
-
-Red had the knife out before he freed the axe. She saw him try to shut his eyes. They opened again, searching for her.
-
-“Run,” he said.
-
-His hands rose.
-
-She could have reached the door. She was nearer to it than he was. For one breath there was nothing between her and the path, the dead captain, all the places where she could go on being a girl with a basket.
-
-Behind Hollis, Grandmother had her torn hand clamped to her neck. Blood pushed between the fingers. She was trying to speak.
-
-Red went the other way.
-
-The axe cut her face as she passed him. She felt a blow, then heat. Her mouth filled with blood. She hit the end of the bed with her hip and climbed over it, scrambling into the space between Grandmother and the wall.
-
-Grandmother turned to catch her. The chain struck the broken table, dragging it over. She opened her mouth, but Red drove the little knife into the wound the axe had made.
-
-The queen's good hand closed round Red's wrist.
-
-They were face to face. Grandmother's breath smelled of lavender, as it always had. Her cap had fallen back. Beneath the thin white hair, Red saw the small pink scalp of an old woman.
-
-Hollis came round the foot of the bed.
-
-Red pulled her wrist free, leaving the knife. Grandmother struck her against the wall with the back of her bloody hand. Red's head hit the plaster. While she was trying to make her eyes focus, the queen reached for the knife. Red caught Grandmother's good hand on the hilt and pushed the knife deeper, her whole weight behind it.
-
-There was no cleverness left. She hung on. Grandmother's torn hand scrabbled at her hood, pulling the cloth over her eyes. She heard Hollis climbing onto the bed. His boot drove into the mattress beside her knee.
-
-“Please,” he said.
-
-She did not know which of them he was asking.
-
-Red pushed against the wrist she held. The knife moved. Grandmother's body heaved under her, and Hollis lifted the axe.
-
-The old woman's fingers opened.
-
-Hollis stopped with the blade above Red's head. For an instant he stayed there, arms trembling. Then he let it fall behind him.
-
-Red was on her knees in Grandmother's lap. The queen's head rested against the wall. Her mouth had fallen open, and she looked offended.
-
-The chain still ran across the room. Nothing had changed in it.
-
-Hollis got off the bed and was sick by the hearth.
-
-* * *
-
-Red had imagined bells. Not actual bells, necessarily, but something she would feel in her bones when the old queen's last breath passed into hers.
-
-Her face hurt. Her knees hurt. There was blood in one shoe.
-
-She touched the cut on her cheek and her fingertip went through into her mouth.
-
-“Hollis.”
-
-He flinched.
-
-She had only said his name.
-
-“Could you help me?”
-
-He did not answer.
-
-Hollis pulled the other lump of wax from his ear and threw it into the ashes. He looked at the queen, then at Red, as though he expected them both to move.
-
-“It's over,” she said. “She's dead.”
-
-“I know.”
-
-Red got off the bed. The floor shifted under her. She caught the bedpost, and Hollis started toward her before checking himself.
-
-“Could you find your cloth?” she asked. “Only if you want to.”
-
-He took it from his neck and held it out. She reached for his hand with the cloth, but he let go before their fingers met.
-
-“Thank you.”
-
-She pressed it against her cheek. He watched to see whether the bleeding slowed. There was still that much.
-
-The cottage was full of ordinary noises: a fly at the window, the shrinking coals, Hollis swallowing. He found Red's mother's clasp where he had dropped it. He set it on the unbroken end of the table.
-
-“Those bones,” he said. “You said the wolves were her guards.”
-
-“They were.”
-
-“What did they bring her?”
-
-Red followed his glance beneath the table.
-
-“Animals. Deer mostly. They wouldn't bring people.”
-
-He looked at the ankle chain.
-
-“They kept everyone away.”
-
-“They couldn't let her starve. They'd sworn to keep her alive.”
-
-“They swore to keep you alive too?”
-
-She could hardly speak round the cloth. She lowered it. “They'd sworn the same about me. Any of her blood.”
-
-He looked down at her shoes. She knew what he was seeing: the old wolf's mouth, her bare ankle, the teeth that had closed only on wool.
-
-“He wasn't going to bite you.”
-
-“He would have dragged me off again.”
-
-“You said—”
-
-“He would never have let me come here. None of them would.”
-
-Hollis moved the broken table aside. He did it slowly, putting the loose leg against the hearth. He picked up his axe, wiped it on the counterpane, and wrapped the head in a piece of sacking from beside the door.
-
-Red waited for him to turn back.
-
-“I couldn't stay in the woods forever,” she said.
-
-He lifted the latch.
-
-“Hollis.”
-
-His hand stopped, but this time it was his own stopping. He looked over his shoulder.
-
-“Will you come back?”
+“Did he get you?” the hunter asked.
 
 “No.”
 
-The door opened. Cold air entered, bringing the smell of crushed leaves. She could see a little blue feather caught in the briars outside. It stirred in the wind.
+“Any of them ever get you?”
 
-“Your cloth,” she said.
+She looked up. Tom was winding the string off his bow. He’d killed three of the seven, and she supposed he’d had time to wonder.
 
-“Keep it.”
+“You’ll get your money,” she said.
 
-He stepped out. The shape of his boot remained in the rabbit grease on the floor.
+“That wasn’t what I asked.”
 
-Red tried to straighten her hood. Grandmother had torn one tie loose and it would not sit properly. She tried again with the hand that was not holding her cheek. The cloth slipped. Pain went through her mouth, so sharp she made a small, surprised sound.
+“No,” she said again.
 
-Hollis kept walking.
+The first wolf had found her on the cottage path when she was eight. He’d walked her all the way home with her basket in his mouth. When she told him she could carry it herself, he’d set it down and said, “I know. I’m trying to be nice to you.”
 
-“Stop.”
+She’d told the first hunter that the wolf had followed her home. She’d left out the basket. The next six had been easier to explain.
 
-He had time to turn his head. One hand came up toward his ear. It stopped halfway.
+Tom took a handkerchief from his pocket and covered the last wolf’s eyes. His daughter had embroidered a duck in one corner. It was her first duck, and when she’d shown it to Red, Red had asked what the little dog’s name was.
 
-Red stood in the doorway. Beyond him, the path ran back to the last wolf.
+“You said I’d be paid at the cottage,” Tom said.
 
-“Come here.”
+“You will. I need you to see what happens in there, too. In case anybody disputes my claim.”
 
-He came.
+“Oh, they’ll dispute it. You could come down the hill wearing the crown and carrying her head and they’d ask where you got the crown.”
 
-She gave him the cloth.
+Red straightened her cloak. “Then you’d better come close enough to see.”
 
-“Clean my face.”
+The cottage had blue shutters and a low step worn smooth in the middle. There were two sets of scratches on the door. The high ones had been made by something trying to get out. The low ones were where the wolves had lain against it, dreaming and twitching their feet. Red put her hand on the latch. For eleven years she’d imagined this moment, and in every imagining she had remembered to smile.
 
-He bent over her. His fingers were as careful as before. He folded the cloth to find a clean place and wiped the blood from her freckles, from the corner of her mouth, from the soft skin under her eye. When it hurt, she caught his sleeve.
+“Grandmother,” she called sweetly. “I’ve come to see you.”
 
-“What will you tell Meg?” she asked.
+“About time,” said her mother from inside. “Your father’s got into the pie.”
 
-His lips moved. No words came.
+Red opened the door.
 
-Red held her cheek together to speak.
+Her father was standing by the stove with a knife in one hand and a piece of apple pie in the other. He made a hopeless little effort to put the piece back.
 
-“When you get home, tell her the wolf ate Grandmother. Tell her you cut him open and got me out. That you were just in time. Say it to me first.”
+“You’re tall,” he said.
 
-He drew a breath.
+It was such a foolish thing to say. She’d been seven when he died. Of course she was tall. She put the basket down carefully, because her hands were shaking, and her mother crossed the room and took her face between both palms.
 
-“The wolf ate your grandmother,” he said. “I cut him open. I got you out.”
+“Oh, there you are,” her mother said.
 
-“She'll want to know if I was frightened.”
+Red closed her eyes. She’d forgotten the rough spot on her mother’s thumb. She remembered it the instant it caught on her cheek.
 
-He looked at her.
+“Let her sit down,” said Grandmother. “She’s had a long morning.”
 
-“Tell her I was brave.”
+Grandmother sat at the head of the table. She wore a plain house dress and the gold crown Red had last seen on a cushion at her parents’ funeral. Back then, Red had been convinced somebody would ask her to kneel. She’d rehearsed a speech about how her shoes pinched. In the end nobody had paid her any attention at all.
 
-“You were brave.”
+“How?” Red said.
 
-Red closed her eyes while he cleaned the cut. There would be people to fetch, a journey to make, her place at the head of the long table. But she could stay here a little longer. Nobody could send her away.
+“A queen can take a day from anyone who’s ever knelt to her,” said Grandmother. “The old kings used to spend them on wars. You’d have a soldier on his feet a week after he should have died, and somewhere a baker would wake up a week older. I found a better use.”
 
-The cloth grew cool against her face.
+Her father put down the pie and the knife. “How many days?”
 
-“There now,” she whispered. “Say that.”
+“You ask me that every time.”
 
-“There now.”
+“And you never tell me.”
 
-She waited for his hand to cup the back of her hood.
+“It would only make you miserable.”
 
-It did not.
+Tom had stopped just outside the door. Red saw him take his hat off. His hair was damp from the climb. “It’s a steep hill,” he muttered, though nobody had said a word.
+
+“The wolves shut me in before I’d finished,” Grandmother said. “While they kept watch, I could spend what I had stored up. I couldn’t take any more. Do you know what they asked me to do when I ran out?”
+
+Red shook her head.
+
+“Open the curtains. They said your mother might like to see the sun one last time.”
+
+“I would,” her mother said. Her hands were still on Red’s face.
+
+Grandmother looked toward the open door. “Come in, Thomas. I remember you. You knelt all crooked at my coronation because you had a stone in your shoe.”
+
+Tom put his hat back on. Red heard his boots scrape once against the step.
+
+His hair went white in patches, like frost coming on over a field. He put a hand on the doorframe. The knuckles swelled. One of his knees folded, and Red’s father caught him under the arms and lowered him onto the step.
+
+Inside, the fire leaped. Steam rose from the pie again.
+
+“His little girl’s eight,” Red said.
+
+“Then she’s old enough to be a comfort to him,” Grandmother said. “Bring him a chair, dear.”
+
+Red’s mother took a chair out. She stayed beside Tom, one hand on his shoulder.
+
+“How much did you take?” Red asked.
+
+“Enough for a while. There are thousands who knelt. I can spread it more thinly now. Most people will lose a few weeks, perhaps a season. And when you’re queen, you’ll have a kingdom full of people ready to kneel to you.”
+
+Red looked at Grandmother. “You’d give me the crown?”
+
+“You thought you’d have to take it?” Grandmother touched the thin gold band, almost absently. “I’m tired. I was waiting for you to find a way past the wolves. I knew you would, once you wanted something badly enough.”
+
+Red had been wanting the crown since the winter her mother’s cousins came down from the city and sorted the contents of her house into piles. One cousin had asked if Red was attached to the chair she was sitting in. Red had said no, because she’d been afraid of what they’d do if she said yes. They’d carried it away with her feet still warm on the rung.
+
+She had wanted a room nobody could make her leave. She had imagined it bigger than this one.
+
+“Would they stay?” Red asked. “After you die?”
+
+“My days go with me, dear. You’d have to give them their first morning yourself.” Grandmother pulled out the chair beside her. “Sit down. Let your father cut you some pie. We can speak about the crown after supper.”
+
+Red sat. Her father found a clean plate. He slid a piece of pie onto it with the knife and turned the plate so the broken point faced him. He used to do that with toast when he burned one edge, as if there were any chance she wouldn’t notice.
+
+“Papa,” she said, and had to stop.
+
+He sat beside her.
+
+She could tell him everything. She could tell him about the cousins and the chair. She could tell him that each year on his birthday she put an extra potato on to boil, and each year she ate it herself like an idiot. She could tell him about the wolves, and he would still be there in the morning. She could take all the mornings she wanted from people she’d never have to look in the face.
+
+“Did you know?” she asked him.
+
+“At first I thought I’d been sick a long time,” he said. “Then a man came to the door looking for a place to sleep. Your grandmother took something from him. I asked the wolves to keep the door shut after that.”
+
+“You could have sent me a message.”
+
+“I did.”
+
+Red looked toward the path. There was a corner of handkerchief showing underneath the wolf’s chin. The little blue duck was upside down.
+
+“What did it say?”
+
+“That we loved you. That there was nothing in this house you owed a thing to.”
+
+“He said he had a message from my father,” Red said. “I told him my father was dead and if he said another word about him I’d scream. He carried the basket the rest of the way without a word.”
+
+Her father waited.
+
+“I knew by the third one,” she said. “I knew they’d have hurt me already if they meant to.”
+
+Out on the step Tom gave a small, dry cough. Her mother asked him if he wanted water. He said yes, please, in a voice Red wouldn’t have known a quarter of an hour earlier.
+
+“You can start with a village you never visit,” Grandmother said. “That’s what I should have done. There’s no sense in having to see it.”
+
+Red picked up the pie knife. Her hand had steadied. “Can you give him back what you took?”
+
+“Some of it. I could take the difference from somebody else.”
+
+“Give him what you can.”
+
+Grandmother studied her, then turned in her chair. For a moment Tom straightened. A little colour came into the skin beneath his eyes.
+
+“There,” said Grandmother. “Though you’ll find that sort of gesture makes very little difference to what people say about you.”
+
+Red leaned toward her. Grandmother saw the knife and caught her wrist with both hands. She had the grip of a woman who had spent years hanging on. Red’s father pushed back his chair, then stood there, face working, looking at his mother-in-law.
+
+“Wait,” Grandmother said. “I can give you another hour. You’ve only just sat down.”
+
+Red almost asked for it. An hour was very little. She could be good after an hour.
+
+From the doorway her mother said, “Do you still hate the crust?”
+
+Red looked at her.
+
+“You used to tuck it under the plate,” her mother said. “As if I couldn’t see the plate rocking.”
+
+“I eat it now,” said Red, crying.
+
+Her mother nodded, and went to the window and drew the curtains apart. Sunlight fell across the table. Her father moved into it. He shut his eyes and tipped his face up, the way he used to do at the end of winter when it was finally warm enough to sit on the step.
+
+Grandmother turned her head to look at him. Her grip slackened. Red drew her wrist free and drove the knife in beneath her grandmother’s ribs.
+
+It took longer than she’d thought it would. She held Grandmother upright because the old woman kept trying to see past her, to where her daughter was standing. At the end Red shifted a little in her chair so she could.
+
+She felt the crown brush her cheek as Grandmother bowed her head.
+
+The pie was cold by the time Red got up. Her father’s chair was empty. Her mother had left one handprint in the dust on the windowsill.
+
+Tom was still on the step. He took Red’s arm to get upright. She had to brace herself against the door to bear his weight.
+
+“Did you see?” she asked.
+
+“Most of it.”
+
+“Will you tell them?”
+
+He thought about it. “I’ll tell them about the wolves, too.”
+
+“Yes,” she said. “I’d like you to.”
+
+She fetched the crown. She carried it down the hill in her basket, wrapped in a dish towel so it wouldn’t rattle. They went slowly. Twice Tom had to sit down. The second time, with the village in sight, he asked how she meant to tell his daughter.
+
+Red had practiced a speech for the village square. It began with *As your rightful queen*. She’d spent most of a summer getting it to sound like something she would say.
+
+“Can we go to your house first?” she asked.
+
+Tom nodded. When he was ready, she helped him up.
+
+His daughter opened the door. She looked at Red, then at the old man leaning on her arm. She looked back at Red and waited for her to explain.
+
+Red set the basket down on the step and began with the first wolf.

@@ -1,123 +1,181 @@
----
-title: "A Good Enemy"
-created: 2026-11-10
-canon: false
----
+The man at Table Four could turn into a pillar of salt.
 
-# A Good Enemy
+“Can you turn back?” I asked.
 
-At my first Super Speed Dating I wrote my own alias in the box marked *Who would you fight again?* and slid the form over the registration desk. The fellow behind it gave me a fresh form without a word. It was the tact of the thing that did me in. I'd been laughed at by a whole sidewalk once, when I sent a papier-mâché swan up into the light fixture in the window at Vickery's. I had put out the second swan and made a sign that said MIGRATION, and business went on at Vickery's. If the fellow had laughed I might have been able to do something with it.
+“Of course I can turn back.”
 
-I could get the tip of a nail into the U in UPDRAFT on the first card in my coat pocket. I'd bought the coat for the occasion, green wool with the shoulders of a woman going into battle on a movie poster. The cards had been printed on Wednesday, though of course I'd ordered them as if there had been a previous batch and I was running out. The woman had talked me into a hundred. I thought of the people I might have to fight to get rid of a hundred cards, and then it occurred to me that if it went the way I hoped I could give the whole box to one person.
+“Sorry. First time.”
 
-The Comet Roller Palace on Garnet Street was still clearing away its six o'clock skating lesson. I could smell the wet coats before I got past the rental counter, where the attendant was spinning each wheel of a little pair of white boots and laying a finger on it to stop it. I could have stayed there a good while watching him. Out on the maple, a girl whose father had come for her followed a red stripe toward the gallery stairs. She kept her eyes on him the whole way, even when she had to swing both skates out from under herself to stop. “All the way to me,” he said, and held her coat open for her.
+“Mine too. I wish people would ask how tall.”
 
-At the end of the stripe you could look straight up into the mouth of the old changeover bell, hung off the open side of the landing a good nine feet above the boards. I'd have lit just the brass if I'd had it in a window. The attendant went up and pulled the rope to let us hear what four minutes sounded like when they were over. The clapper gave the brass a hard knock and a high note went out over the rink. I could still hear it over the thud of his shoes coming back down the stairs.
+I asked how tall. Nine feet, it turned out. He’d practiced in a Costco.
 
-All the heroes had to do the moving at Super Speed Dating. They put the villains at little tables on the rink. That way we could spend the interval watching somebody come toward us in full knowledge of what was waiting at the other end. When I'd read about that part it had struck me as the chief inducement to a life of crime, though when the time came I picked up the spoon they had left with the tea and found that it rattled against my glass. I put it down very flat.
+Then he asked what I did.
 
-The first man took his last step a foot above the boards. “I hear you get things off the ground,” he said, and sat down without doing any of the ordinary things you do with your knees.
+“I can put stolen things back,” I said. “The thief has to ask me.”
 
-I asked him if he'd ever noticed the brass letters above the doors of the King Edward. They used to light them from below and after the theater let out you could still see them on the backs of your eyes. I had thought about the E in Edward. “You could pass by three times in a day wondering where it had gone. Then at teatime a woman spots it five hundred feet over Garnet Street, and everyone else stops right where they are. That's where you come in, if you come in.”
+“What happens if they don’t?”
 
-He put his elbows on the table. “How long will it stay up?”
+“I have this conversation.”
 
-“Till it hits something. Here, have a look.”
+We laughed. He marked FRIEND on his card, which was kinder than leaving it blank. I’d been marking NEMESIS all night. At some point I’d started doing it before I sat down, in case anybody looked.
 
-I held the spoon out by the handle and let go. It went toward the underside of the gallery, bowl first. The flier had it before it touched wood. He came back holding it in the palm of his hand, so gently that I could believe it had landed there of its own accord.
+The bell rang. I went to Table Five. The woman there had positioned her chair so she could see the mural along the back wall.
 
-“With the E,” he said, laying the spoon between us, “you have to let me get to it before it gets away over the rooftops. That's a lot of weight to bring down and it's a different thing entirely once you've got somebody underneath you. I've been practicing with a sandbag at the Merritt gym and I could set the letter down on those brass studs so easy you'd swear it had never been gone. I'll tell you where you can stand to see it.”
+It showed a swimming pool from above. Twenty or thirty swimmers floated on their backs, their ears underwater, their eyes closed. The pool at the old rec center had been filled with concrete before I was born, but I recognized the woman in the yellow cap. She still wore the same shade to do laps at the Y.
 
-He pulled the saucer toward him and traced out Garnet Street with a finger, all the way from the tobacconist to the pawnshop. I watched the fingertip take the corners and thought how nice it would be to want the thing he was offering. He had actually gone out and lifted a sandbag in preparation for somebody like me. I asked him whether I could get away with the letter sometimes.
+“Do you know any of them?” my date asked.
 
-“We can work up to a big night for you,” he said. He went over my corner of Garnet Street a second time, adding a cross for the best place to put the cameras.
+“The yellow cap.”
 
-I kept the spoon and he left at the bell. Next came a woman dressed as a white tiger who wanted someone to lift the train of her coat just as she emerged from an explosion. She drew the entrance for me on a napkin, with flames in the shape of peacock feathers. I could see where she needed the effect and had to sit on my own hand to keep from taking the pencil. Then there was a man who had made every door in his apartment impenetrable and wanted to know what I had that would make him get up out of a chair. When he got up I slid the form under my saucer, just far enough to cover the empty box.
+“My mom painted her. She did the whole thing with a bad hip and a ladder she borrowed from a man she’d stopped speaking to.”
 
-***
+The woman’s name tag said ADA. Under it, in smaller letters, she’d written VILLAIN, then put a question mark after it. The question mark was crossed out so hard she’d torn the sticker.
 
-By the last round, the chill from the front doors had got to the tea. It tasted of the pot. I'd finally checked my coat at the rental counter and kept a single calling card. They'd given me a little silver tag stamped fourteen, with a hole through the top for the peg. I knew how long I could let my nail go round the hole before I had to look at the man who'd come to my table. I'd just heard a woman up the row say, “Oh, you again,” with such frank pleasure that I caught myself pressing my back teeth together.
+“What do you do?” I asked.
 
-“Still Life,” said the man. He said it in the tone people use to explain that the seat they're about to take is theirs. He had a dark red jacket with white piping. He set his glass of water on the one steady corner of the table, and I saw where his watch had kept the sun off his wrist. He put both hands on his knees. He looked capable of waiting while I finished with the tag.
+She set a paper napkin on the table and laid her palm flat on my chair.
 
-“What have you got?” he said finally.
+The chair disappeared. I landed on the floor. On the napkin was a little blue picture of the chair, complete with the silver screw I’d been trying to avoid sitting on.
 
-“I can make things fall up.” I'd left it at that on my entry, thinking anybody would ask for particulars. By now I could say it quite fast, so I didn't have to hear it taking up the space where other people had their trained clouds of bees or their armor.
+“I steal things,” she said. She leaned over to look at me. “I figured you’d catch yourself.”
 
-“What are you thinking of making fall up?”
+“With what?”
 
-I nearly told him about the E. I'd gone up to the King Edward one morning when the ticket booth was closed and found I could get my fingers behind the longest bar. I put the tag back in my pocket.
+She considered this. “I figured it very quickly.”
 
-“Something you were hoping would stay put,” I said.
+When I told her my power, she looked down at the napkin.
 
-He put his hand around his glass. “There was a woman here who can get out of any room you shut her in. The latch is still rattling and she's already out in the hall knocking to get back in. I thought I'd put her onto the school cup, which they keep in a cabinet with a little brass lock. If she got the cup out, what happened after that might be worth seeing. I got quite far into telling her where it was in the school when she opened her diary. She had the next three Saturdays marked for me to catch her, then on the fourth I was to watch her get away over the athletic field. She said she wanted blue smoke for that one. I spent half our time asking her where she'd get the blue smoke. With the right kind there'd be a gap where she'd passed through it. I wanted to know how long that place would hold.”
+“Put his chair back,” she said.
 
-He said this without looking around to see if she could hear him. At the next table someone was trying to keep a length of twine from crawling into his tea. Its loose end came up and tapped him quite distinctly on the knuckle. Still Life leaned over to pass him a saucer to set on it, then waited for me to say whether there was anything wrong with wanting blue smoke.
+Nothing happened.
 
-“If she did take the cup,” I said, “would you go after her?”
+“You have to mean it,” I said. “You’re still deciding if you want to see me sit down twice.”
 
-“I'd be out on the field, where I could see her come out of the building and keep seeing her. I spend all day looking at swimmers over at Foster Pool, and if I stand around inside looking at anybody else the same way, they wonder what's the matter with me.” He had been running a finger along the side of the glass as he talked. He took his hand away and hooked his nail under the handle of my spoon. “May I?”
+She laughed, then looked at the empty space beside the table. “Put his chair back. Please.”
 
-He lifted it to the height of his chin and let go. I heard its small noise leaving his nail. It hung there with the bowl toward me. My face was much too close in it, with the part in my hair on the wrong side. He looked me in the face and the spoon struck the table.
+It appeared where it had been. The napkin went blank.
 
-He slid it back to me. His hand had left a damp crescent where he'd been holding the glass.
+Ada picked it up and turned it over.
 
-I held the spoon the way I'd held it for the flier. In the street there'd be all the sky to put it in. Here there was the bright rim of the bell, worn by all the hands that had been put to it to quiet it.
+“My brother used to steal my bike,” I said. “One day he took it out in the rain and wrecked it, and he came home crying because he thought I’d never speak to him again. He asked me to put it back. We both thought I’d always been able to do it and had just been holding out on him.”
 
-“I think I can get the bell to ring before our time's up,” I said. “Without touching it.”
+“Were you?”
 
-His eyes went from the bell to the bottom of the stairs and came slowly back up.
+“I was nine. If I’d known, I’d have charged him.”
 
-“If you don't like the idea,” I said, “I can take the spoon home.”
+She pulled out my chair for me. As I sat down, she took an envelope from her coat and flattened it on the table. It had already been addressed to herself.
 
-“I was just wondering where I'd have to stand.” He wiped his fingers on his trouser leg and got up. “Let me have a look while you're thinking about how you're going to do it.”
+“They’re taking this place down on Monday,” she said.
 
-I had been thinking about it from the minute I could see into the mouth of the bell. I got up too. The boards gave a little when I went across them. I went as far as the bottom stair, then took a step out onto the stripe till I could see the ends of the joists and a scrap of green paint where they'd brushed too close to the brass. If I let the spoon go with my arm straight up, it would strike the bell where a clapper would.
+“I saw the signs.”
 
-I had thought he would go straight for the stair, and he went the other way. He took himself out where he could see the open stair and the bell in the same look. He'd left his jacket open, and it swung behind him as he stopped.
+“I asked for the mural. They said I could come take pictures.”
 
-He nodded to me. I let the spoon go.
+“Is that why you signed up?”
 
-It rose as easily as it had the first time, picking up speed as it went. The place he stopped it was a hand's breadth below the rim. I had been all set to hear it strike and kept hearing the place where the sound should have been. There it was in the middle of the light, with the bowl tipped up toward the brass. I could have reached as high as I liked from the floor and never put a hand on it.
+“The tickets were twelve dollars. Every other way into this room involved breaking glass.”
 
-Somebody near my table put a cup down. I backed toward the foot of the stairs. Another step and I could look like somebody who'd come over to see what was holding up the spoon. Still Life had one hand half open at his side, his weight forward on his feet. I wished I had given him more to watch.
+Behind her, people were switching tables. The organizer, whose hair burned a steady blue, held up the bell and announced the last round. Ada looked at the mural again. I watched her find somebody in it. Three people, maybe, the way her eyes moved.
 
-He backed up for his chair and caught hold of it on the second try. Its front feet squealed on the varnish as he dragged it along the red stripe with his head up, the way the girl in the white boots had skated to her father. Under the spoon he braced the chair with one hand and put a foot on the seat.
+“Wait until everyone’s out,” I said.
 
-I went up the stairs fast enough to set their hollow undersides ringing, and he shifted his shoulders a little, in a way that let me know I still counted. The handrail was gritty where they had repainted it. I could see the rim of the bell getting lower with each step and the spoon waiting below it, and then I could see down into his open collar. His free hand had come up as far as his face. I could still beat him to the bell.
+“Okay,” she said.
 
-I stopped two treads below the landing. I could see his raised hand under the spoon on the rink side of the bell. I reached between the rail's uprights and held the tag beneath the other edge, on the stair side where he could see it. I said “Still Life” out loud for the first time.
+I believed her. I think she believed herself, right up until the organizer added that the demolition crew had moved the start to six the next morning. “So have a last look at the mural on your way out, folks. I’ve got to walk the last of you out myself and lock up behind us.”
 
-His eyes were on the spoon when I opened my fingers. The tag rose toward the near edge of the bell. He looked straight at it. It stopped on its edge, and in the same instant the spoon shot up. The chair took his weight with a sharp complaint of wood on wood. He was up on it with his eyes still on the tag and his hand going for the spoon.
+Ada got up.
 
-I'd have known from that hand how much he wanted to catch it if I'd seen no other part of him. His cuff slipped down, and I could see the white band round his wrist and the tendons on the back of his hand sticking up as he tried to get his fingers far enough apart. He was doing it by the place where he'd last seen the spoon. There was the width of his thumbnail in it, maybe less. I felt my own thumb go to meet my fingers. If he got it, I was going to need something else to send up at him as soon as he turned around.
+I said her name. By the time she reached the wall, she was running.
 
-The spoon passed his fingers and struck the bell. There was a little tap, like somebody putting down her spoon too hard at the end of her tea. Then the high note came out clear. I had a hand on the rail, and I felt it tremble under my palm.
+She pressed her palm against the tile. The envelope in her other hand gave a little jerk. In the space where the swimmers had been, I could see the old locker room and a row of pipes painted the same green as the benches.
 
-All down the row nearest the stairs, people stood up, including a man who'd been halfway through saying “and that's why I never go anywhere with just one cape.” He had both hands flat on the table and stayed like that while he tried to see whether the bell was going to finish his sentence for him.
+Then the ceiling dropped an inch.
 
-The attendant came to the foot of the stairs to see who'd rung it. By then Still Life was off the chair with the spoon in his hand. He was still watching the tag. I went up another tread and took it out of the air. It had turned edgewise and I had to feel with my fingertip to find the hole. Only when I had a good hold of it did he let himself look down. There was a patch of red in the open collar that nearly matched his jacket.
+A steel brace fell with it. The organizer shoved the man crossing in front of her out of the way and went down under the brace. Her head hit the floor. The blue flame went out.
 
-***
+Behind the serving table, a pair of doors opened onto the parking lot. Somebody pushed them wide. People started through.
 
-The pencil at the matching desk had worn right down to its ferrule. Behind me a chair leg kept catching in the groove at the threshold as they cleared the rink. I put down STILL LIFE as evenly as I'd ever put down my own name. The attendant took the form. At my table there were two rings on the wood from the glass he'd put down, and for a little while I occupied myself trying to figure out when he'd moved it.
+Ada stood at the edge of the gap with the envelope bent in her fist.
 
-He came back from the desk holding my spoon by the bowl.
+“I thought the columns held it up,” she said.
 
-“I was half a step late onto the chair,” he said. He looked at the bowl of the spoon as if he could still see where he'd have put his hand. “Would you like to go again?”
+“Ask me to put it back.”
 
-“I put your name in.”
+She looked at the organizer. The woman’s shoulders were across the line where the wall had been.
 
-“I put yours in too. Did you see the star out front when you came in?”
+“I can take the brace,” Ada said.
 
-The star was the bit of the Comet Roller Palace sign that looked in daylight as though it had been knocked there from somewhere else. It was taller than Still Life and had one point bent up where a wind had got behind it. As a girl I'd spent a whole bus ride with my neck against the window, keeping sight of that point till the bus went around a corner. On wet nights the pink lettering shone on the pavement. The star caught the white lamp they'd set over the C and held a patch of light of its own. It would take that light along with it if it went.
+A bolt at the top of it creaked. The brace had caught between the floor and a beam. It was pinning the organizer down and keeping the beam up.
 
-“They've got a notice up at the rental counter,” he said. “It's coming down on Saturday to be painted. I'd like to be there when they take it off the front of the building. They've got to get it past the canopy and lower it into the street. There'll be a lot of chances for me to lose sight of it if you're any good at getting up there.”
+“Can anyone hold that?” I called.
 
-“Would you go up the front if you meant to steal it?”
+The man from Table Four came back through the doors.
 
-“I'd get up there before they did. But I wouldn't know what to do after that.” He put the spoon in my hand and we left the rink together.
+“How high?” he said.
 
-In the lobby I took the calling card out of my pocket and used the windowsill to write SATURDAY at the bottom. I gave it to him. He waited a little for me to add to that, then slipped it into the pocket of his red jacket. From where I stood, I could still see the top of the U.
+I looked at the beam. “Nine feet would be incredible.”
 
-He went out to see what kind of a view he'd get from Garnet Street. The door closed with a shudder and the damp air rolled in as far as the rental counter. I set the silver fourteen down on the wood. The attendant hung it back on its peg and passed me my coat with one shoulder turned in. I shook it out before I put it on. Somebody had wedged the side door open with a long wooden dolly. A new quilt lay folded on it and there was a card tied to the handle. FOR THE STAR. They'd bring the star around the back to where there was room to get the truck in. I put a hand on the quilt. Above the delivery ramp the sky was clear all the way to a low bank of cloud. From the same spot I watched him through the front glass take another step back, looking for a place where the marquee wouldn't hide anything from him.
+He took off his glasses and handed them to me. I slipped them into my pocket. He stepped beside the brace, put both hands up, and turned white from the fingertips down. Salt crackled across the floor. His shoes disappeared into a base that spread wider than his shoulders, and the beam settled onto him with a sound like someone biting down hard on a mouthful of ice.
+
+Ada touched the brace. It vanished. A picture of it appeared across her sleeve. She laid the envelope on the floor beside the organizer.
+
+I got my hands under the organizer’s arms. Ada took her boots. We’d moved her maybe a foot when she came around.
+
+“The bell,” she said.
+
+“It’s on the table,” I told her.
+
+“Good. I thought I swallowed it.”
+
+We dragged her clear. A chunk of salt struck the floor and broke. The pillar was bowing at the middle.
+
+“Put the wall back,” Ada said.
+
+Nothing happened.
+
+I looked at her. She was looking down at the envelope. Through the little address window I could see a woman in a yellow cap.
+
+“I know,” she said. “Give me a second.”
+
+She tucked the organizer’s coat under her head. Then she picked up the envelope and held it flat on her palm.
+
+“My mom painted herself in it,” she said. “Bottom left, where the water goes dark. She told everybody she was afraid to get in the pool.”
+
+I could hear the salt grinding.
+
+“Put it back,” Ada said. “I want him to be able to come out.”
+
+The wall came back hard enough to shake the tables. On the bottom left, a woman floated with her arms out, in water almost too dark to see her. The beam settled. A moment later a man in his socks stepped away from it and asked if I still had his glasses.
+
+Outside, the organizer sat in the open back of an ambulance, ringing her bell whenever anyone tried to take it from her. Ada gave a firefighter her real name and told him what she’d done. Then she came over to where I was sitting on the curb.
+
+“They’re going to fence it off,” she said. “The mural will still be in there come morning.”
+
+I moved over a little.
+
+“You could steal the bulldozer,” I said.
+
+“I was thinking about it.”
+
+“There’ll be a guy in it. He probably gets up at four.”
+
+“I could wait until he gets out for coffee.”
+
+I could see her working it out. I could also see that if I told her what I thought she ought to do, I’d be talking to the back of her head.
+
+“I’ll be here at five-thirty,” I said. “I’ll help you get the swimmers out if we can do it safely. If you steal the bulldozer, I’ll go find you.”
+
+“You’d have to get me to ask you to put it back.”
+
+“Yeah.”
+
+She thought about that for longer than I’d expected. Then she dug her match card out of her coat. There was grit in the crease. She brushed it out with her thumb and checked a box.
+
+“Five-thirty,” she said. “How do you take your coffee?”
+
+“Two sugars.”
+
+“Bring your own. I’m a villain.”
+
+She wrote something and handed me the card. She’d checked NEMESIS and written her number underneath. Above it, on the line marked NAME YOUR TERMS, she’d put two sugars.

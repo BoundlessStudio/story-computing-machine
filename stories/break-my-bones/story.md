@@ -1,315 +1,91 @@
----
-title: Break My Bones
-created: 2026-10-26
-canon: false
----
+The first picture Noah took for the cover of Cal’s creek booklet had a thumb in it.
 
-Vard was sitting on a suitcase full of money when I offered him an easy afternoon.
+“Leave it,” I said. “People will want to know how wide the creek is. Now they can see it’s about one thumb.”
 
-"Come downstairs with me," I said. "Sign where they tell you. I'll buy you something to eat on the way."
+“It’s my thumb,” said Noah.
 
-He bounced on the suitcase. One latch caught.
+“Then we’ll need your permission.”
 
-The casino's private box stood three steps above the gaming floor, behind a red velvet rope that no longer kept anyone out. I had ducked beneath it. Below us, empty card tables faced the great windows over the valley. A long card counter ran from the box steps almost to the rear wall. One table stood on its end halfway along the window side. Most of the windows were boarded, but the late sun came through the gaps and laid bright stripes on the floor. Beyond the rear wall, a pulley squealed.
+Cal asked Noah to get the stone arch in the next picture and walked down to the old mill road to show him where to stand. The bank gave way under his left boot. He sat down hard, slid into the creek, and went feetfirst through a gap in the iron grate across the mouth of the culvert.
 
-Vard looked me over: green coat, reinforced knees, cuffs and a folded prisoner hood on my belt. His attention stopped on the paper-wrapped sandwich sticking out of my breast pocket.
+I went after him. About halfway down the bank I overtook a rock I’d kicked loose at the top, which told me something about how fast I was going.
 
-"You brought lunch."
+I hit the stone apron beside the grate. My right foot was pointing at Noah, who was still at the top of the bank. The rest of me was pointing at the creek.
 
-"I missed it."
+“Dude, you must have broke like ALL your bones?”
 
-He got the second latch shut, stood, and closed his right hand.
+“Oh, I break my bones all the time,” I said. I took my heel in both hands, turned my foot forward, and pushed until the ends met. Then I straightened my wrist and held it against my chest while it set.
 
-My skeleton gave way. I folded through the velvet rope, bumped down the steps, and arrived on the gaming floor in a shape the coat had not been cut for.
+Noah made a small sound.
 
-The sandwich landed several feet away. Pickle juice spotted the boards.
+“Blue tow rope in the trunk,” I told him. “Keys are in my coat. Call for help while you’re up there.”
 
-From behind the card counter, a young man in a blue waistcoat stared at me. He had one hand over his mouth. He lowered it just enough to say, "Dude, you must have broke like ALL your bones?"
+“Dad?”
 
-I put my jaw back where it belonged.
+Cal’s voice came from inside the arch. I grabbed the grate and put my face to the gap. He was on his back in the water, one hand hooked around a bar. I could see the yellow toe of his left boot under a branch wedged inside the culvert. The current had rolled the branch onto his ankle.
 
-"Oh, I break my bones all the time," I said, drawing my wrists straight. My fingers settled into their proper places, one hand after the other. I didn't flinch. I was watching a dark patch spread through the sandwich paper.
+“Can you get your foot out of the boot?”
 
-The young man made a small, unhappy sound as my shoulders returned to their usual arrangement.
+“I tried.”
 
-"You can look away," I told him.
+“Okay. Keep that hand where it is.”
 
-He tried. His eyes got as far as my right boot and came straight back.
+He nodded. Water ran into his ear and he shook his head and got a mouthful.
 
-Up in the box, Vard dragged the suitcase down from its chair. He had dismissed me so thoroughly that he was humming.
+I put my good arm through the gap. My fingers brushed his sleeve. I could get my head through sideways, but my shoulder caught. The missing bar had left just enough room for a skinny twelve-year-old in a puffy coat. I had twenty years and a shoulder on him.
 
-I straightened my back. Hips next, then legs. My left knee resisted for a moment; a fold of coat had caught beneath it. I pulled the cloth free, finished setting the leg, and got up.
+Cal knew about my bones. When he was six he’d watched me break a finger shutting a window and asked me to do it again because he’d been looking at the cat. He knew they took about a minute to set. He knew I had to hold the pieces in place if I wanted them to set straight.
 
-The young man backed into the counter.
+He’d never seen me break one on purpose.
 
-"Careful," I said. "I can't do yours."
+“Look at my face,” I said.
 
-He looked down at his own knee, then up at me. "What are you?"
+“Why?”
 
-"Expensive to insure. Is that your employer?"
+“Because I’m going to make a face.”
 
-"Since nine this morning."
+I pulled hard against the edge of the grate. My collarbone gave. The break itself was a pale little flash. The weight of my arm afterward was something else. I got my shoulder through and dropped into the water beside him.
 
-"Long day."
+“Was that the face?” he asked.
 
-"He said watch the front door. That's all he said. He didn't say anything about—"
+“Pretty much.”
 
-Vard's suitcase stopped scraping.
+“It was a bad one.”
 
-I turned. He was standing on the bottom step with one hand on the handle, staring at me with the look people usually reserved for a bill they remembered paying.
+I got a knee under the branch and pushed. It rolled just enough for Cal to drag his foot out, and the boot went spinning down the culvert. He watched it go. It was three days old. He’d spent two of those days telling me he hated it.
 
-"You should be down," he said.
+Above us, metal rang. Noah was on the stone apron, threading the end of the rope through the grate.
 
-"I was."
+“The fire truck’s coming,” he yelled. “I told the lady we were at the old mill and she said, ‘Which old mill?’ I had to tell her the one with the stone arch. How many old mills do we have?”
 
-His gaze moved from my head to my boots. I let him finish. The reward notice had been specific: he had to see his victim and close his right hand. It also described what happened afterward. It hadn't mentioned a limit on how often he could do it. I had hoped for one.
+“Two,” Cal and I said together.
 
-Behind me, the young man whispered, "Should I get someone?"
+I caught the rope and tied it around Cal. By then I could feel the ends of my collarbone pulling toward each other. I told Noah to pull and steered Cal’s shoulders through the opening with my good hand. On the other side he got one sock on the stones and slipped. Noah hauled again. Cal caught a bar, found his footing, and stood.
 
-"You're doing very well with the someone you've got."
+I tried to follow. My shoulder stopped me.
 
-Vard ran.
+I’d let the bone set while I was getting Cal out. It had joined a little crooked, but the shoulder was high enough to catch on the iron. I got my head back inside the arch and took a breath. The creek had risen to my chin.
 
-For a man who could do that to people, he was pleasingly ordinary about luggage. He banged the case against the velvet-rope post, had to turn sideways to get it past, and lost enough time for me to reach him.
+“Do it again,” Cal said.
 
-Almost.
+I got hold of the bar. My right hand had begun to shake. I’d broken things in front of him before and gone right on buttering toast, looking for the remote, asking what he wanted on his pizza. I’d made a point of it.
 
-He glanced back, closed his hand, and I came apart again.
+“Cal,” I said, “I’m scared.”
 
-My forward motion continued. I hit the waxed boards on my side and slid past two tables, coat flapping behind me, until the brass foot of a roulette wheel stopped me.
+He looked at me for a second. Then he lay down on the wet stones and put his hand through the gap.
 
-That was worth remembering.
+“Okay,” he said. “Look at my face.”
 
-Vard had stopped too. He stood beside a card table, breathing hard, with the suitcase between his shoes. He hadn't expected me to travel so far.
+He had mud on his upper lip. His eyes kept flicking down to my shoulder and back up again. I took his hand. When the bone gave, he pulled. Noah grabbed the back of my shirt as soon as there was enough of it to grab. Between them they got me onto the stones, where I lay with my cheek against Cal’s one wet sock.
 
-Then he looked at the space still between us and took out his watch.
+“Still hate the boots?” I asked.
 
-I began with my jaw again. It made conversation easier. Hands, shoulders, back. He watched my legs, waiting to see when they could carry me.
+“I liked that one.”
 
-One of his suitcase latches had sprung during the run. While I worked, he tucked a roll of notes back beneath the lid. He never looked entirely away.
+A firefighter took Cal up the bank on his back. Halfway up, Cal remembered Noah had his phone and hollered for him to take a picture. Noah got the firefighter’s boots, a whole lot of mud, and me sitting on the stone apron with my arm in my lap. You could see Cal looking back over the firefighter’s shoulder. You could just make out his hand in the corner, held out toward me even though I was much too far away to take it.
 
-"Tavi," he said. "Bring the other case."
+He put that picture on the cover of his booklet. I asked him why he’d picked it when he had one of the arch in September with the maples turning.
 
-The young man behind the counter didn't move.
+“I took that one before I knew anything about the creek,” he said.
 
-"Tavi."
-
-"You said it was papers."
-
-"It is papers."
-
-"You said employment papers."
-
-Vard pressed the lid with his knee. "Bring it."
-
-"Stay there, Tavi," I said.
-
-He dropped behind the counter. Vard could no longer see him. That seemed an excellent beginning to a new career.
-
-As my feet straightened, Vard snapped his watch shut.
-
-"Ten seconds," he said.
-
-"You didn't have to watch."
-
-He picked up the suitcase and backed toward the rear wall.
-
-I stood. The casino settled around us: creaking boards, the little rattle of a loose window shutter, Vard's quick breaths. His fist remained closed at his side. He opened it slowly, ready for the next time.
-
-From outside came a bell.
-
-Tavi's face appeared at the end of the counter, low to the floor. "That's the car."
-
-The rear wall had one narrow door, half glass, with DOWNHILL lettered above it. Beyond the glass I could see a small railed landing over the drop. A cable carriage was rising toward it, its roof emerging against the valley.
-
-Vard had booked a private trip. The casino had been closed since autumn; nobody from the lower station would come up here to see who was using the ticket.
-
-"How long does it wait?" I asked.
-
-"A minute. Then they ring again. Then it goes. He was very particular about that when he ordered it."
-
-Vard tried to pick up the suitcase with his left hand. It was too heavy. He transferred it back to the right, watching me all the while.
-
-A row of tables separated my path along the windows from Vard's path down the center aisle. Both led to the downhill door. He was closer. He had brought most of a bank.
-
-The carriage bumped against the landing. Through the glass door, its gate slid open.
-
-Vard looked at it.
-
-I moved.
-
-He dropped the suitcase and raised his hand. I ducked behind the upended table, out of his sight.
-
-There was a short silence.
-
-"I'm still here," he said.
-
-"So am I."
-
-Tavi crawled to the counter's rear end, a few steps from the downhill door. He peered across at me, his blue waistcoat grey with dust.
-
-"Doesn't it hurt?" he whispered.
-
-"Not me."
-
-"Any of it?"
-
-"The coat costs a fortune."
-
-He looked at the broad patches over my knees. They were a shade darker than the rest of the green wool.
-
-"You do this on purpose?"
-
-"Sometimes landing is quicker than the stairs."
-
-My tailor had stopped asking. This was the coat's third lining. The first had survived a bell tower; the second had stayed on a brewery chimney after the rest of me went home.
-
-"When he's looking at me, keep down," I said. "When he's wearing the hood, you can come out."
-
-"And if he doesn't end up wearing the hood?"
-
-"Give me a minute."
-
-"The car only waits a minute."
-
-"Then don't distract me."
-
-He ducked. A moment later, one eye reappeared at the counter's edge.
-
-I checked that the hood hadn't caught under my belt, then loosened its fold. The cuffs were still clipped beside it. Beyond the table, Vard's case scraped forward a few inches, stopped, then scraped again.
-
-"Leave the case," I suggested.
-
-"Come out."
-
-"Leave the case and I'll think about it."
-
-The scrape stopped.
-
-Outside, the pulley gave a preliminary clank.
-
-My heel squeaked on the wax as I leaned forward.
-
-Vard said, very quietly, "Don't."
-
-I ran.
-
-Three strides behind the cover of the tables. Two more in the open, hard and fast. I aimed past him, toward the strip of floor inside the downhill door.
-
-Vard braced his feet and set down the case. I was level with him when his right hand closed.
-
-My knees went. I let the fall turn me onto my side, and the polished boards took over. The ceiling swept sideways. A chair leg passed close to my face. I slid the last few feet and stopped across the doorway, with my back against one jamb and my folded legs in front of the other.
-
-The open carriage waited beyond the landing.
-
-Vard stared at me. Then he looked up at the clock above the door.
-
-I lay still.
-
-For the first time that afternoon, I made no attempt to repair my jaw.
-
-The departure bell rang.
-
-Vard seized his suitcase. He had timed my last repair: jaw first, legs last. He could be inside the car before I got to my shoulders.
-
-He hurried toward me, his face tight with calculation.
-
-I watched his shoes.
-
-He planted one on the landing beyond my crooked leg and lifted the other to follow.
-
-I set that leg and lifted it across the doorway.
-
-His trailing foot caught my straightened shin. He pitched forward, the suitcase hit the landing, and he landed on his hands and knees with his back to me.
-
-My right hand came together. Then my arm and back.
-
-I pulled the hood from my belt and leaned forward as he started to turn. The black cloth went over his face. I held it there.
-
-He shut his fist.
-
-Nothing happened to me.
-
-"No," he said into the hood.
-
-I restored my other arm. We wrestled across the suitcase. He tried to drag the cloth away; I caught his wrist, and the first cuff closed. Getting both hands behind him took longer, but I was close now, and a man trying to wrestle with luggage between his knees has already made several poor choices.
-
-I closed the second cuff behind his back.
-
-For a moment we were both breathing hard. My left leg was still folded under me. Vard's expensive watch ticked beside my ear.
-
-"You took ten seconds before," he said.
-
-I put my jaw right.
-
-"Only when I do the whole job."
-
-The carriage gate began to close.
-
-Tavi shot out from behind the counter and caught it with both hands.
-
-"Now?" he said.
-
-"Now."
-
-I finished my left leg, stood, and got Vard upright. He needed help stepping over the suitcase. I gave him that much.
-
-Tavi hauled the case in after us. The gate caught behind it. We had just enough time to find seats before the landing slid upward past the windows.
-
-For a little while, Tavi said nothing.
-
-The casino withdrew into the cliff face. From below it looked respectable: long windows, pale stone, a small terrace where people had once drunk expensive drinks while deciding whether they could afford another expensive drink. Vard sat in the middle of the carriage, hooded and cuffed, with his money wedged between his shoes.
-
-I kept one hand on his shoulder. With the other I took out the reward notice.
-
-"Prominent nose," I read. "Grey at the temples. Signet ring on right hand. Yes. You look much more cheerful in this."
-
-"That's a drawing," Vard said.
-
-"Good likeness."
-
-Tavi watched me fold the notice.
-
-"You left your finger," he said.
-
-My little finger was pointing the wrong way. I set it straight and flexed my hand.
-
-Tavi took a breath. This time it came out as a laugh, too loud for the little carriage. He pressed both hands over his face and laughed again.
-
-Vard turned his hood toward him.
-
-Tavi stopped for a moment. Then he looked at the cuffs, looked at my hand on Vard's shoulder, and let the rest of it out.
-
-"Witness fee," he said at last.
-
-"What?"
-
-"You were going to need someone to say he did it. I saw him do it. Three times."
-
-"You were working for him."
-
-"Until you arrived. Very short employment. Mainly induction."
-
-I considered him. He had kept the gate open. He had also brought the suitcase, which would make the people paying my reward considerably more pleasant to deal with.
-
-"Twenty," I said.
-
-"Thirty."
-
-"Twenty-five."
-
-He reached inside his waistcoat and produced a small parcel of sandwich paper.
-
-"And I saved this. Only the bottom half got squashed."
-
-He unfolded it. Bread, cheese, pickle. A little flat on one edge, but perfectly edible.
-
-I looked at the sandwich. I looked at Tavi.
-
-"Thirty," I said.
-
-Vard made a disgusted noise beneath the hood.
-
-I took a bite, chewed, and swallowed.
-
-"I offered you lunch," I reminded him.
+He gave me the first copy. By then I’d set my shoulder straight again. Cal sat beside me while I read, leaning against that side a little at a time until he trusted it with his whole weight.

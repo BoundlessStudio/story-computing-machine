@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator says “I got eighty-two” before counting himself and Iona. Adding those two gives eighty-four, but he reports “Eighty-five.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e8f-1ab8-75b1-aa3f-691dd156048d",
+  "duration_ms": 6905,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "d3d2ff958aa6c11251fcb6f0691b6318c4ca4bd93282fcb24888ba7620713bcc",
+  "started_utc": "2026-11-27T19:50:24+00:00",
+  "finished_utc": "2026-11-27T19:50:31+00:00"
+}

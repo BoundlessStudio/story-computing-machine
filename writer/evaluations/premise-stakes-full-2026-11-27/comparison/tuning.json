@@ -1,0 +1,4212 @@
+{
+  "readers": {
+    "judge": {
+      "incumbent": 42,
+      "challenger": 84,
+      "unresolved": 34,
+      "net_challenger_preference": 0.2625,
+      "net_exact95": [
+        0.0850984879170667,
+        0.4273320783778799
+      ],
+      "exact_sign_p": 0.00022997764547415188
+    },
+    "plain": {
+      "incumbent": 23,
+      "challenger": 101,
+      "unresolved": 36,
+      "net_challenger_preference": 0.4875,
+      "net_exact95": [
+        0.32300934626672584,
+        0.6284607609158627
+      ],
+      "exact_sign_p": 7.472614336260692e-13
+    },
+    "both_readers": {
+      "incumbent": 21,
+      "challenger": 78,
+      "unresolved": 61,
+      "net_challenger_preference": 0.35625,
+      "net_exact95": [
+        0.1941210291324685,
+        0.5010615474432143
+      ],
+      "exact_sign_p": 6.88231823830183e-09
+    },
+    "qualified": {
+      "incumbent": 0,
+      "challenger": 1,
+      "unresolved": 159,
+      "net_challenger_preference": 0.00625,
+      "net_exact95": [
+        -0.026937410558986425,
+        0.03921672757962888
+      ],
+      "exact_sign_p": 1.0
+    }
+  },
+  "traits": {
+    "follow": {
+      "incumbent": 12,
+      "challenger": 43,
+      "unresolved": 105,
+      "net_challenger_preference": 0.19375,
+      "net_exact95": [
+        0.057951895018212934,
+        0.31964931624407944
+      ],
+      "exact_sign_p": 3.3053764732060564e-05
+    },
+    "heart": {
+      "incumbent": 12,
+      "challenger": 10,
+      "unresolved": 138,
+      "net_challenger_preference": -0.0125,
+      "net_exact95": [
+        -0.10821588679293415,
+        0.08396285594268998
+      ],
+      "exact_sign_p": 0.8318119049072266
+    },
+    "laugh": {
+      "incumbent": 14,
+      "challenger": 66,
+      "unresolved": 80,
+      "net_challenger_preference": 0.325,
+      "net_exact95": [
+        0.17430358371443866,
+        0.45960689603881133
+      ],
+      "exact_sign_p": 3.1365426901467503e-09
+    },
+    "talk": {
+      "incumbent": 0,
+      "challenger": 0,
+      "unresolved": 160,
+      "net_challenger_preference": 0.0,
+      "net_exact95": [
+        -0.0270160248575117,
+        0.0270160248575117
+      ],
+      "exact_sign_p": null
+    },
+    "size": {
+      "incumbent": 73,
+      "challenger": 0,
+      "unresolved": 87,
+      "net_challenger_preference": -0.45625,
+      "net_exact95": [
+        -0.5477839322780036,
+        -0.3397845181343228
+      ],
+      "exact_sign_p": 2.117582368135751e-22
+    },
+    "payoff": {
+      "incumbent": 2,
+      "challenger": 21,
+      "unresolved": 137,
+      "net_challenger_preference": 0.11875,
+      "net_exact95": [
+        0.027731574057453336,
+        0.20183166817619522
+      ],
+      "exact_sign_p": 6.604194641113281e-05
+    },
+    "prompt": {
+      "incumbent": 2,
+      "challenger": 19,
+      "unresolved": 139,
+      "net_challenger_preference": 0.10625,
+      "net_exact95": [
+        0.018008149226926944,
+        0.18720916915467511
+      ],
+      "exact_sign_p": 0.00022125244140625
+    }
+  },
+  "per_prompt": {
+    "s4-021257": {
+      "judge": "premise-stakes",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-003771": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-047856": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-037725": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-012977": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-033972": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-028430": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-002458": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-051045": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-026561": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-014831": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013162": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "current"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-052752": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-030464": {
+      "judge": "premise-stakes",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-016567": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-037006": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-029899": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-022380": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-036397": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-028249": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-007340": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-019703": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "premise-stakes",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-048075": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "current"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "current"
+      }
+    },
+    "s4-041574": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-022449": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-030257": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-011253": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-010427": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-048088": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013249": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-043926": {
+      "judge": "premise-stakes",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": null,
+        "size": "premise-stakes",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013211": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-035247": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-033483": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-017677": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-002850": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-041215": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-034921": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-050145": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-051425": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-044939": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-037899": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-048517": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-003106": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-033010": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-003226": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-008611": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-017267": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-024517": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-024947": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "premise-stakes",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-042726": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-031139": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-041220": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-026985": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-044455": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-024536": {
+      "judge": "premise-stakes",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-014386": {
+      "judge": "premise-stakes",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-015659": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-011301": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-020173": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-005421": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-016431": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-018447": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-001922": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-049239": {
+      "judge": "premise-stakes",
+      "plain": "current",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-011475": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-000752": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-026895": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-031410": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-032749": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-017099": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-031514": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "current"
+      }
+    },
+    "s4-022365": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-041586": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-001234": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-012474": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-005357": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-050610": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-017829": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-012893": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-003443": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-008614": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-028763": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-023240": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-022055": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-017476": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-035970": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-022720": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-003906": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-016618": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013694": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-020641": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-018098": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-007389": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-024013": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-049350": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-050585": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-045084": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-036134": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-022504": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-005745": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-034875": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-053021": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-034469": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-012858": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "current",
+        "size": "premise-stakes",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-010668": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013256": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-052261": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-041476": {
+      "judge": null,
+      "plain": "current",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-006649": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-011239": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-031069": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-040062": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-011750": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-016050": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-033039": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-015257": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": null,
+        "talk": "current",
+        "size": null,
+        "payoff": null,
+        "prompt": "current"
+      }
+    },
+    "s4-023261": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-047719": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-032734": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-031636": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-018351": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-011911": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-039038": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-051617": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-046018": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      }
+    },
+    "s4-033409": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-039374": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-017095": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013023": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-029568": {
+      "judge": "current",
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-035139": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-021981": {
+      "judge": "current",
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-007276": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-023023": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-031858": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "current",
+        "laugh": null,
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-027440": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-018935": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-041509": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-040328": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-049594": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-019697": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": "current",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-044711": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-016084": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-026322": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-028757": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-010300": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-013731": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": "current",
+        "heart": null,
+        "laugh": "current",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "current",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "current",
+        "prompt": "current"
+      }
+    },
+    "s4-044689": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      }
+    },
+    "s4-017004": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-032282": {
+      "judge": null,
+      "plain": null,
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-039562": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": null,
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-015830": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": "premise-stakes",
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-025302": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "current",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-045953": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "current"
+      }
+    },
+    "s4-051478": {
+      "judge": "current",
+      "plain": "current",
+      "both_readers": "current",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-020404": {
+      "judge": null,
+      "plain": "premise-stakes",
+      "both_readers": null,
+      "qualified": null,
+      "traits": {
+        "follow": "premise-stakes",
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "current",
+        "prompt": null
+      }
+    },
+    "s4-013788": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": "current",
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": "current",
+        "payoff": null,
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-014725": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": null,
+        "talk": null,
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": "premise-stakes",
+        "heart": "premise-stakes",
+        "laugh": "current",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    },
+    "s4-011964": {
+      "judge": "premise-stakes",
+      "plain": "premise-stakes",
+      "both_readers": "premise-stakes",
+      "qualified": null,
+      "traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": null,
+        "size": null,
+        "payoff": null,
+        "prompt": null
+      },
+      "identical": false,
+      "seven_question_traits": {
+        "follow": null,
+        "heart": null,
+        "laugh": "premise-stakes",
+        "talk": "premise-stakes",
+        "size": "current",
+        "payoff": "premise-stakes",
+        "prompt": "premise-stakes"
+      }
+    }
+  },
+  "seven_question_traits": {
+    "follow": {
+      "incumbent": 24,
+      "challenger": 106,
+      "unresolved": 30,
+      "net_challenger_preference": 0.5125,
+      "net_exact95": [
+        0.3480112002178411,
+        0.6522807718963252
+      ],
+      "exact_sign_p": 1.7154342149303736e-13
+    },
+    "heart": {
+      "incumbent": 61,
+      "challenger": 71,
+      "unresolved": 28,
+      "net_challenger_preference": 0.0625,
+      "net_exact95": [
+        -0.11760355871673966,
+        0.23961993130014836
+      ],
+      "exact_sign_p": 0.43353726974233237
+    },
+    "laugh": {
+      "incumbent": 41,
+      "challenger": 93,
+      "unresolved": 26,
+      "net_challenger_preference": 0.325,
+      "net_exact95": [
+        0.147747876512703,
+        0.48669721479096967
+      ],
+      "exact_sign_p": 8.233374857241955e-06
+    },
+    "talk": {
+      "incumbent": 20,
+      "challenger": 114,
+      "unresolved": 26,
+      "net_challenger_preference": 0.5875,
+      "net_exact95": [
+        0.4292375971614962,
+        0.717356357681611
+      ],
+      "exact_sign_p": 3.571325085937707e-17
+    },
+    "size": {
+      "incumbent": 151,
+      "challenger": 4,
+      "unresolved": 5,
+      "net_challenger_preference": -0.91875,
+      "net_exact95": [
+        -0.9713808267266496,
+        -0.8195635072458354
+      ],
+      "exact_sign_p": 1.0400614991961454e-39
+    },
+    "payoff": {
+      "incumbent": 56,
+      "challenger": 76,
+      "unresolved": 28,
+      "net_challenger_preference": 0.125,
+      "net_exact95": [
+        -0.05552334475056919,
+        0.29955422967296197
+      ],
+      "exact_sign_p": 0.09781221450141901
+    },
+    "prompt": {
+      "incumbent": 28,
+      "challenger": 96,
+      "unresolved": 36,
+      "net_challenger_preference": 0.425,
+      "net_exact95": [
+        0.25571378639909365,
+        0.5738335592576523
+      ],
+      "exact_sign_p": 6.539079219904663e-10
+    }
+  },
+  "prompts": 160,
+  "identical": 0,
+  "challenger": "premise-stakes",
+  "plain_positive_p": 3.736307168130346e-13
+}

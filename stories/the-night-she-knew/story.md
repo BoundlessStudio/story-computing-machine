@@ -1,537 +1,183 @@
----
-title: "The Night She Knew"
-slug: "the-night-she-knew"
-created: 2026-08-23
-created-at: 2026-08-23T17:29:57-04:00
-canon: false
----
+The night I decided to ask my daughter about the future, she was prying the kitchen doorframe off the wall.
 
-# The Night She Knew
+“Put the screwdriver down a minute,” I said.
 
-The gloves in the box were made for someone with square hands. The fingers hung an inch past mine, collapsing whenever I tried to unscrew the cap on the developer. I was shaking the bottle between my palms when my daughter said, “Since I was eight. Maybe nine. And no, the rabbit wasn’t the first thing.”
+“Can I have the flat one from your toolbox?”
 
-She sat backward on a kitchen chair, chin over the vinyl back, an old striped towel fastened at her neck with a clothespin. Her hair, divided into four clipped bundles, made her look like a very impatient satellite. She did not look at me. She was looking at the timer on her phone, though I had not mixed the dye yet.
+“What’s wrong with that one?”
 
-“What rabbit?” I asked.
+“It’s a spoon.”
 
-“Don’t.”
+She held it up. It was a spoon.
 
-The bottle slipped in my gloves and struck the counter. Not hard. Still, she closed her eyes at the sound as if I had dropped a plate.
+I got the flat screwdriver. When I came back, she was running her thumb over the pencil marks on the wood. MAYA, 6. MAYA, 7. At eleven she’d made her mother stand against the frame, too. RUTH, 39, CHEATING, I’d written, because Ruth had gone up on her toes.
 
-I had spent the afternoon arranging sentences. I had discarded *I’ve noticed some things*, because some things could mean cannabis or a report card. I had discarded *Is there something you want to tell me?* because at sixteen she had at least thirty things she did not want to tell me, most of them none of my business. While I covered the kitchen table with grocery bags and found the petroleum jelly, I had settled on a question plain enough to be kind.
+For five years I’d watched Maya do things I couldn’t explain. She’d shouted “Duck, Mr. Bell!” just as Mr. Bell stepped out of the library. He’d ducked, and the library sign had missed him by inches. Last winter she’d taken a thermos and two pairs of mittens to the end of our road on a clear afternoon. By dark it was snowing sideways and a woman had walked half a mile from her wrecked car carrying a little boy in sock feet.
 
-How long have you been able to see the future?
+Just a few hours ago Maya had brought the goldfish over to my sister’s. She’d given her the whole tin of food and shown her how to clean the filter.
 
-“I didn’t ask you anything,” I said.
+I handed Maya the screwdriver.
 
-She opened her eyes. “You were going to.”
+“I know you can see the future,” I said.
 
-The developer bottle had a pointed white nozzle. I snipped the tip too low, and a pearl of cream pushed out onto the printed instructions.
+Her hand closed around it. “Since when?”
 
-“I know you’re clairvoyant,” I said.
-
-Her mouth twisted. “Wow. SAT word.”
-
-“You know what it means.”
-
-“Yes, Mom.” At last she turned. There was an angry little patch of petroleum jelly above her left eyebrow where I had been careless. “That’s why I’m making fun of you.”
-
-It should have been the impossible part, saying it aloud. Instead the room stayed stupidly itself: the stove clock blinking 8:03 because I had never reset it after the last outage, the grocery bags crackling under my elbows, the chemical sweetness rising from the dye bottle. She reached behind her and tugged the clothespin loose.
-
-“Leave that,” I said. “You’ll stain your shirt.”
-
-“I’m already wearing the condemned shirt.”
-
-It was one of mine, gray with the ghost of a college logo across the chest. I had condemned it three years ago and continued to wear it for cleaning. She knew that.
-
-I squeezed the developer into the plastic bowl, emptied the color in after it, and stirred with the brush.
-
-“Turn around,” I said. “We have to start before this sits too long.”
-
-“Oh, now we’re worried about stuff sitting too long.”
-
-“The dye.”
-
-“Right.”
-
-She faced away again, toward the dark window over the table, where our reflections sat one above the other. I cut the first elastic and lifted the top section with the rattail comb. The dye was called Midnight Mulberry, though in the bowl it had the color and shine of wet cement. She had chosen it because the woman on the box had purple hair so dark it revealed itself only where light touched. According to my daughter, this was less annoying than having purple hair all the time.
-
-I painted the first line along her roots.
-
-“I can’t do lottery numbers,” she said.
-
-“I wasn’t going to ask that.”
-
-“Not lottery numbers exactly. Same kind of question.”
-
-I had been going to ask how accurate it was. Not for a test, I told myself. For context. If you learned your child had been carrying an unknown condition for half her life, you were entitled to understand its severity.
-
-In the window, her reflection found mine. She snorted.
-
-“What?”
-
-“Your face is doing the insurance form.”
-
-“I’m concentrating. Hold still.”
-
-“Accuracy, range, onset, adverse side effects.”
-
-Over the stove, the exhaust fan started its intermittent tick, one blade touching its housing every seventh or eighth turn. I pressed the brush too hard, and her head tipped forward.
-
-“Ow.”
-
-“Sorry.” I used the pointed handle of the comb to make another part. Her scalp appeared in a pale, vulnerable line. “Do you hear my thoughts?”
-
-“No.”
-
-The speed of the answer chilled me more than if she had waited.
-
-“Then how did you know?”
-
-“I don’t know what you think. I knew what you asked.”
-
-“Before I asked it.”
-
-“Yeah. Like forty seconds before. Maybe less.”
-
-I set the brush in the bowl. “So it’s fixed.”
-
-“What is?”
-
-“If you already heard me—”
-
-“I didn’t hear you.”
-
-“You knew the question.”
-
-“I knew me saying no. And the fan making that noise. And this hurting.” She touched the spot I had painted. “So I guessed the question.”
-
-The fan had ticked like that for months.
-
-“You could have guessed all of it,” I said, and watched her shoulders climb.
-
-I had not meant disbelief. I had meant that guessing was part of it, that what she called seeing might arrive tangled with ordinary inference. A useful distinction. A protective one. The kind of distinction that kept us from constructing our lives around a frightened child’s certainty.
-
-“Pick a number,” she said.
-
-“No.”
-
-“Take a card out of a deck. Decide which hand you’re going to use. Hide something under a cup. Come on, we can do all your classics.”
-
-“I have never done that.”
-
-She swung around. A wet strand escaped its clip and slapped dye against her cheek.
-
-“The stairs at Grandma’s. The two glasses of water. That time you drove past the pizza place three times because you kept changing your mind.”
-
-“We were early.”
-
-“You asked me where we were going.”
-
-“You said you knew.”
-
-“I was twelve.”
-
-The dye had made a comma on her cheekbone. I reached with my thumb. She jerked back before I touched her, chair legs scraping the tile.
-
-“Don’t.”
-
-My hand stayed in the air. “You have dye on your face.”
-
-“Give me the wipe.”
-
-I passed her one from the packet. She scrubbed too hard, leaving her skin pink. The stain lightened but did not disappear.
-
-“The pizza place closed six months later,” I said. “I thought maybe you’d seen the sign come down.”
-
-She stared at me. Then, despite everything, a laugh pushed out of her. “You thought I got a six-month vision about mediocre garlic knots?”
-
-“You cried when it closed.”
-
-“I was twelve. I cried because my charger cord bent.”
-
-“You said the new restaurant would have yellow chairs.”
-
-“And they’re orange.”
-
-“Yellow-orange.”
-
-“This is what living with you is like.” She turned backward again and shoved the loose hair off her face. “You keep all the hits in little baggies and lose the misses.”
-
-That was unfair. It was also accurate enough that I picked up the brush instead of answering.
-
-I had kept things. No baggies: a note on my phone titled Household, tucked beneath measurements for the hallway runner and the model number of the furnace filter. At seven, a year before her own count began, she had put both hands over her ears before the smoke detector failed during a storm. At eleven, she had carried my blue mug to the laundry room and left it on the dryer; an hour later the cupboard shelf came loose and broke every other mug. Last winter she had refused to get into the car until I checked the rear tire. The tire was low. Not dangerously low, the mechanic said. But low.
-
-There were misses, too. The bus she swore would not come and did. The math quiz she claimed had been postponed. The blood on my sleeve that turned out to be tomato sauce after the grocery bag split. I had cherished those. Each mistake made the others safer.
-
-I parted another narrow row of hair. “What was the rabbit?”
-
-“Nothing.”
-
-“You brought it up.”
-
-“You brought it up tomorrow afternoon.”
-
-“We are not doing that.”
-
-“I know. I answered it early so we wouldn’t have to. Tomorrow you ask if it was the first thing. It wasn’t.”
-
-The brush stopped. “I don’t understand.”
-
-“No kidding.”
-
-“I am trying.”
-
-“Yeah. Since dinner.”
-
-I snapped the next section free. The comb snagged, and she hissed through her teeth.
-
-“Sorry,” I said again.
-
-“You always say it after.”
-
-“That is generally when an apology happens.”
-
-She made a sound that might have been a laugh if it had contained any pleasure.
-
-We worked in silence. I painted, folded, painted. In the window her face stayed blank and brown-eyed under its four ridiculous horns; mine looked pinched with care. The dye took on a violet sheen around the edges. Each time I reached over her shoulder for the bowl, she moved the towel aside before I could ask.
-
-I tried not to form questions. The effort was like being told not to test a sore tooth. When does it happen? Does it scare you? Who else knows? Have you used it at school? Have you ever seen—
-
-“No,” she said.
-
-I dropped the comb.
-
-She gripped the chair back. Her knuckles had gone pale.
-
-“No what?”
-
-“I don’t know.” She swallowed. “There was the green towel. You said *ever*. Then the sink. Then you were in the hallway.”
-
-“Are you going to be sick?”
-
-“Stop picking things.”
-
-“I’m not picking anything.”
-
-“You are. You pick a question, then you decide it sounds awful, then you pick a different one. It’s like someone changing channels with the volume all the way up.”
-
-I made my mind blank. Or I tried. The green towel hung over the oven door. I could see its frayed corner. Seeing it made me think about lifting it, not lifting it, taking it to the bathroom, leaving it where it was.
-
-My daughter pressed the heels of her hands against her eyes.
-
-“Okay,” I said. “Okay. I’m not deciding anything.”
-
-“It’s still going.”
-
-“What do you want me to do?”
-
-“I don’t know!”
-
-The force of it surprised both of us. She shoved the chair back and stood. Half her hair hung loose and dark with dye, half remained clipped and dry. She took two steps toward the hall, caught her hip against the table, and knocked the bowl sideways. I trapped it with my forearm. Gray-purple dye climbed the bristles and pooled against the rim.
-
-She put one hand over her mouth.
-
-I stripped off the gloves. “Let me—”
-
-“Don’t touch me.”
-
-I stopped an arm’s length away.
-
-She moved into the hallway, where the light had burned out the week before. The bathroom cast a yellow bar across her bare feet. She leaned against the wall and breathed through her nose.
-
-“Do you need water?”
-
-No answer.
-
-“The bathroom bin is right there if—”
-
-“I know where the bin is.”
-
-I stayed in the kitchen. The dye needed to be finished. The floor needed checking. Her hairline needed wiping before it set. I held the stripped gloves, inside out, and did none of it.
-
-After a minute she lowered her hand.
-
-“It’s not the future,” she said.
-
-I waited.
-
-“Not like you mean it.” She kept her eyes on the opposite wall. “It’s pieces. Usually if somebody I know is going to do something that gets to me soon. I get the part where it gets to me.”
-
-“Like the question and your answer.”
-
-“Sometimes. Or a smell. A noise. The feeling of something in my hand. I don’t get reasons.”
-
-“The blue mug?”
-
-“I saw it on the dryer. Sitting in all the lint. So I thought that was where it went, and I put it there.”
-
-“I thought you were warning me.”
-
-“I didn’t know it was anything. And then the shelf broke. Maybe because you put the sugar up there instead, and the sugar was heavy, and the whole thing was my fault.”
-
-“A bag of sugar did not break that shelf.”
-
-“You don’t know.”
-
-“Neither do you.”
-
-She flinched. It was small, but I saw it.
-
-“No,” she said. “I don’t.”
-
-The alarm on her phone chimed from the table. She had set it for 8:20, probably to remind us about the episode of a baking show we watched together, the one where everyone made cakes shaped like food that was not cake. On any other Sunday, she would have accused me of secretly rooting for the mean judge.
-
-“We have to finish your hair,” I said.
-
-“Obviously.”
-
-“You can do it yourself, if you want.”
-
-“The back too?”
-
-“I said you can. I didn’t say it would look good.”
-
-Her mouth moved at one corner. Then she looked at my bare hands.
-
-“New gloves,” she said.
-
-I returned to the table and took the second pair from the box. She followed but did not sit. I waited until she turned her back to me. Only then did I touch the dry section near the clip.
-
-“The rabbit,” she said. “It was in third grade. The class rabbit. I saw an empty cage and Mrs. Whoever crying.”
-
-“Did it die?”
-
-“No. Somebody left the latch open. We found it under the portable.”
-
-“Then you were wrong.”
-
-“I saw an empty cage and her crying. Both happened.”
-
-I separated a section with my fingers. “But you thought it died.”
+“The library sign.”
 
 “I was nine.”
 
-“Why didn’t you tell me?”
+“Yeah.”
 
-She bent her head. For once there was no answer waiting.
+She put the screwdriver on the table. “What did you think I thought was happening to me?”
 
-I brushed dye down the roots and through the ends. The gloves whispered against her hair.
+Rain rattled in the range hood. I’d come in with a whole speech about giving her room to tell me when she was ready. It seemed to have been written for some other question.
 
-“I did,” she said finally. “I said something bad would happen to Clover, and you told me pets don’t live forever and I shouldn’t borrow trouble.”
+“I thought you knew you could tell me,” I said.
 
-I remembered the phrase because it was my mother’s, borrowed in turn. My daughter had cried into her cereal. I had thought she was learning about death.
+“I used to do it right in front of you.”
 
-“I didn’t know what you meant.”
+I sat down. She stayed by the door, barefoot, with a curl of paint stuck to one heel.
 
-“I didn’t either.”
+“What happens to the house?” I asked.
 
-I covered the last dry patch and twisted her hair under a plastic cap. This time, before wiping a crescent of dye from the back of her neck, I held up the cloth where she could see it. She nodded once.
+“You open the west spillway.”
 
-I set the timer for twenty-five minutes.
+I looked out the window. There was just enough daylight to see the rain bouncing off the gravel. From our kitchen you couldn’t see the river at all.
 
-“Who knows?” I asked.
+The spillway ran through what had been my grandfather’s hayfield. He’d sold the county the right to flood it in an emergency and spent the money putting a second story on the house. His whole plan, as far as I could tell, was to go upstairs.
 
-She looked toward her phone.
+I’d worked for county water operations for eighteen years. I’d opened that gate six inches every spring to prove to a man with a clipboard that it still worked. Six inches put water over the lane. All the way open would put it through the kitchen.
 
-“That was an actual question,” I said.
+“The river’s still below the warning line,” I said.
 
-“I’m aware.”
+“There’s a cottonwood coming down. It gets stuck under the highway bridge and all the stuff behind it piles up. The water comes up through the storm drains on Maple.”
 
-“Do your friends—”
+Maple was the trailer park. Thirty-one homes, most of them with a single step between the front door and the ground.
 
-“One of them thinks I get migraines.”
+“How long?”
 
-“Do you?”
+“The streetlights go out at seven fourteen.”
 
-“Sometimes.”
+The microwave said 6:51.
 
-“How often?”
+I took my phone out and called Ray, my supervisor. While it rang, Maya picked up her spoon and put it in the sink. The little clink it made was the most ordinary sound in the world.
 
-Her face closed.
+Ray picked up. I told him to get the Maple residents up to the high school and send somebody to the highway bridge. Then I told him I was opening the west spillway.
 
-“I need to know if you’re in pain.”
+“Based on what?”
 
-“You need a spreadsheet.”
+“A cottonwood is going to jam under the bridge.”
 
-“I am your mother.”
+“Is it there now?”
 
-“That’s not a coupon.”
+“I have twenty-three minutes,” I said. “You can spend them getting people uphill.”
 
-“For what?”
+There was a pause. Ray had been at my kitchen table three nights a week after Ruth died. He knew where the water would go.
 
-“Everything in my head.”
+“You got Maya out of the house?” he asked.
 
-“I’m not asking for everything. I’m asking if something is hurting you.”
+“Working on it.”
 
-“And then you’ll ask what brings it on. Then how far ahead. Then if it ever helps. Then if I’ve seen anything bad about school, or driving, or you.”
+“I’ll call the fire hall. Take your radio.”
 
-“I would not ask you about me.”
+I got up for my boots. Maya picked up the screwdriver again.
 
-She stared at me until the lie became embarrassing.
+“How many times have you seen it?” I asked.
 
-“Not tonight,” I said.
+“Eleven.”
 
-“You almost did.”
+“Does that take eleven seconds, or does it take eleven nights?”
 
-“When?”
+She worked the screwdriver into the seam. “The second one.”
 
-She put both hands flat on the table. “All the time.”
+A flake of white paint fell to the floor.
 
-I started to deny it. Before I spoke, the scenes arranged themselves: standing outside her bedroom with folded laundry while I imagined asking if she ever knew things; driving her to practice, my prepared opening swallowed when she turned up the radio; washing the blue mug after its rescue and saying, *Funny how you knew*, in a voice that gave her no safe answer.
+“Sometimes I can tell pretty quick how it’s going to go,” she said. “I shut my eyes and decide what I’m going to do, and then I’m doing it. The first time I took my bike down to Maple. I knocked until the water came up over the steps. Everyone kept asking where my parents were.”
 
-“You kept almost asking,” she said. “I’d get you saying it. Then I’d get you not saying it. Sometimes both. Once you asked me in the car and then we ate dinner and you acted like it never happened. Except you didn’t ask me in the car.”
+“What did I do?”
 
-The refrigerator clicked off. In its absence the kitchen seemed to enlarge.
+“You came looking for me.”
 
-“I thought I was giving you space.”
+She leaned on the screwdriver. The wood creaked.
 
-“You thought I’d confess if you waited long enough.”
+“The next time I stayed here so you’d know where I was. We waited for Ray to call. Then we tried the police. Then we called Mrs. Alvarez and asked her to knock on doors. She wanted to know which doors. I knew which ones by then.”
 
-“Confess is not fair.”
+Mrs. Alvarez taught third grade. She wore slippers to walk her dog on Maple. I tried to picture Maya telling her which doors and had to look down at my boots.
 
-“Fine. Perform a voluntary disclosure.”
+“Did opening the spillway work?” I asked.
 
-“I was afraid.”
+“Every time you got there before seven fourteen.”
 
-She folded her arms. “Of me?”
+“Then why eleven?”
 
-“For you.”
+The screwdriver slipped. I put out a hand to steady the trim.
 
-“That wasn’t the question.”
+“The first time you opened it, you said, ‘Your mother’s in that house.’” Maya watched my hand. “I knew what you meant. I wanted to see if I could get everybody out and let you keep it.”
 
-“Both, then.” The word came out before I could improve it. “I was afraid for you, and I was afraid I would believe you, and then every ordinary choice would become something I could hurt you with. Or something I should ask you about first.”
+I remembered coming back from the funeral with the casserole dishes and setting them exactly where Ruth always told me I couldn’t set hot things. I’d spent ten minutes looking for a trivet anyway.
 
-Her eyes narrowed. “You’re not supposed to say that.”
+“Your mother would have had that gate open before either one of us,” I said.
 
-“According to what?”
+Maya gave a short laugh. “She’d have made you move the car first.”
 
-She touched the edge of the plastic cap. “There was a different part.”
+“She’d have been right. Get your shoes.”
 
-“Of this conversation?”
+I got the screwdriver in behind the trim, close to a nail. Maya held the top while I lifted. It came away in a single piece, longer than I’d expected, with a cobweb stretched across the back. She carried it out to the truck like a plank she was taking somewhere to build something.
 
-“You said I didn’t need to be afraid, and then I yelled at you.”
+At the top of the lane I stopped so she could go the rest of the way to my sister’s on foot. She got the piece of trim out of the back, then leaned in through the open door.
 
-“I can still say it if you want.”
+“Take the upper road to the gate,” she said. “The lower one looks fine from here.”
 
-“Don’t make it weird.”
+“All right.”
 
-It was already weird.
+“You always say it’ll be faster.”
 
-The timer ticked down on the counter. Eighteen minutes. We moved the grocery bags and sat on opposite sides of the table. For a while she scrolled through her phone without absorbing anything. I peeled a dried skin of dye from the bottle nozzle. Ordinary time resumed.
+I looked at the turn for the lower road. I could have shaved four minutes off the drive.
 
-At twelve minutes, she said, “You took different routes home to see if I’d notice.”
+“Upper road,” I said. I drove past the turn and saw her wave in the mirror.
 
-“Twice on purpose.”
+At the spillway the rain blew sideways through the gaps in the platform rail. I flipped the cover on the controls and held the switch. The motor started up with the same slow, overworked groan it made every April. I’d never stood there long enough to hear it settle into a rhythm.
 
-“Six times.”
+My radio crackled. The fire chief had a crew at the bridge. There was a tree across two of the openings now, and another one bearing down.
 
-“Not all of those were tests.”
+“Maple?” I asked.
 
-“You don’t even know when you’re doing it.”
+“Working on it.”
 
-I wanted to itemize the other four routes. The impulse kept me quiet.
+I held the switch. Water went through the gate in a white rush, then spread across the hayfield and flattened the grass. It picked up the little bridge I’d built over the ditch when Maya was small. One end came up and for a second it looked as if somebody had thought to fold it away.
 
-At nine minutes, I began to wonder what help existed. A doctor would hear headaches, nausea, visual disturbances. Perhaps that was where we should start. But a doctor might call the rest delusion. A specialist would mean records. Questions. I pictured my daughter under bright lights, being asked to name cards; I pictured refusing, then pictured the relief of somebody competent telling me what came next.
+At seven seventeen, Ray came on the radio. They had a head count at the school. Mrs. Alvarez had brought her dog and two other people’s dogs and was demanding to go back for a fourth. He asked if I could do something about that.
 
-“No hospital,” she said.
+“Tell her you’re in charge,” I said.
 
-“I didn’t decide that.”
+“I tried that once.”
 
-“You did. Then you didn’t. Then there was a paper bracelet.” Her hand went to her bare wrist. “And orange soap. Or oranges. I don’t know.”
+I let go of the switch. Across the field, the porch light went out.
 
-“I was thinking about a doctor.”
+My sister had made toast. She always made toast when something happened after supper, as though the trouble might be persuaded to sit down and eat. Maya was on the kitchen floor beside the goldfish tank, holding a piece by its crust.
 
-“Stop.”
+“Everybody’s up at the school,” I told her.
 
-“If this is making you sick—”
+She took a bite. She chewed for a long time. Then she shuffled over to make room for me against the cabinet.
 
-“Stop choosing my whole life in ten-second pieces!”
+“What happens now?” she asked.
 
-She rose so fast the chair struck the wall. Her phone skittered across the table. I grabbed it before it fell, and she snatched it from me.
+“I’m going to eat some of your toast.”
 
-“I wasn’t reading it.”
+She handed me the rest of the slice. “After that.”
 
-“I know.”
+“I’ll call Ray in the morning. We can go see the house when the water goes down.”
 
-“Then why did you—”
+“I could look,” she said.
 
-“Because I saw it in your hand and a message open.” Her face changed. “Oh.”
+I could see how tired she was now that there was nothing left to do. I wondered how many times she’d made it all the way to morning before opening her eyes in our kitchen again.
 
-“What?”
+“Would you stay here with me a while?” I asked.
 
-“It wasn’t mine.”
+She laid her head against my shoulder. Across the room the piece of doorframe was propped beside my sister’s broom. A bare nail stuck out near the top.
 
-“Whose was it?”
+“I’m taller than the last mark,” she said.
 
-“I don’t know. Maybe yours.” Color rose above the petroleum jelly at her hairline. “I got it wrong, okay?”
+My sister was doing a crossword at the table. I asked to borrow her pencil. Maya stood up and slipped off her shoes, and when I set my hand on the top of her head, I felt her rise onto her toes.
 
-She stared at the phone as if it had betrayed her. I felt steadier, a response I was not proud of. Her mistakes still made the world safer.
-
-Then she bent over, one hand braced on the table.
-
-“Bathroom,” she said.
-
-I followed her into the hall. She waved me back without looking. The door shut, not quite hard enough to slam.
-
-Behind it, the tap ran. A cupboard opened. She coughed once. I stood with my hands useless at my sides and formed the question I had been circling all night: Had she seen something terrible coming? I did not want numbers or cards or routes. I wanted to know whether she was safe, and whether I was, and whether there was any danger I could still prevent if she would only tell me.
-
-The bathroom door opened.
-
-Her face was wet around the mouth. “I don’t know if you’re going to be okay.”
-
-“I was asking about you.”
-
-“No, you weren’t.”
-
-The denial rose quickly and found nowhere to go.
-
-“And I don’t know if I’m going to be okay either,” she said. “I don’t know that for anybody. I see your hand holding the green towel. I hear you say *tell me*. I smell the dye. That’s what I have. That’s all.”
-
-Her voice broke on the last word, and she looked furious about it.
-
-I wanted to tell her she should have trusted me sooner. I wanted to say I could have helped, a sentence that would have required us both to forget the pizza place and the two water glasses and six altered routes home. I wanted forgiveness shaped like reassurance.
-
-Instead I went back to the kitchen and took the green towel off the oven handle. I carried it to the bathroom because the timer had begun to beep and because her hair actually did need rinsing. She followed at a distance.
-
-The bathroom was too small for dignity. I knelt beside the tub while she leaned over it, and then we discovered the cap had leaked a purple line down her neck. She called the box model a liar. I said the model probably had a professional colorist. My daughter said that was class warfare. Neither of us laughed much, but we tried.
-
-I ran the water against my wrist until it was lukewarm. When I reached for the cap, she stiffened.
-
-I lowered my hand.
-
-“I believe you,” I said. “I should have said it before.”
-
-She watched the stream strike the white tub and curl toward the drain.
-
-“I’m not going to ask what you see,” I said. “I will probably— I already want to. But you don’t have to tell me because I want it.”
-
-She picked at a dried spot on her condemned shirt. “That sounds temporary.”
-
-“It might be.”
-
-“Great.”
-
-“I’m trying not to lie to you.”
-
-“You’re suddenly very brave about admitting you might be terrible.”
-
-“I contain multitudes.”
-
-“You contain expired coupons.”
-
-“Also true.”
-
-Water tapped the tub. Purple darkened the drain in one slow thread.
-
-“Can I rinse your hair?” I asked.
-
-She closed her eyes. For a moment I thought she had gone somewhere ahead of me again, into a bathroom almost like this one where I had already reached, already spoken, already failed or managed not to fail.
-
-“Right now I don’t have anything,” she said. She opened her eyes. “From you, I mean. It’s quiet.”
-
-I nearly asked if that was good. Her expression told me she saw the question on my face.
-
-“Okay,” I said.
-
-She knelt on the bathmat and bent backward over the tub. I slid one hand beneath her neck without touching her hair. She hovered there, holding up some portion of her own weight. Then she let it go.
+I made the mark where she wanted it.

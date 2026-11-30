@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Dave made it home on “the first three Mondays” and died “on the fourth.” They are still deciding whether to reset after his death, so only three resets have occurred. Yet the AI shows what the field did “on each use” in “Four pictures in a row.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Vetch says closing the opening will take “Every sound you’d have made for the rest of your life.” After June says “Shut” and the floor closes, “She could hear herself breathing.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-416f-7c53-80dc-1188c4fdfbf0",
+  "duration_ms": 8773,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8ea6de4d6d8d33615d3d369af26d17fec352b660e83b4d56bb760fe03946c6ea",
+  "started_utc": "2026-11-27T20:13:30+00:00",
+  "finished_utc": "2026-11-27T20:13:39+00:00"
+}

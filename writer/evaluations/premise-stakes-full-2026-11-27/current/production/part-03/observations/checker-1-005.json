@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The hearth has gone out when “his token had gone gray,” but the shopkeeper then sees “the chimney standing by itself.” The hearth was supposed to last “as long as any part of the house it had been sworn to stood.”\",\n      \"Edrin reports “Six made it to the hearth,” but Edrin himself was “already on the bench” after he died, and he later meets “six adventurers” who had also died and returned. That makes seven.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"When “the waterfront fell in one piece,” the narrator saw “the yellow stairs” falling with it. Afterward, the man in the silver helmet is still “at the top of the east stairs.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": [\n      \"Ellen “arrived with a doughnut, a leash, and no dog,” but says at the vet “the leash slipped out of my hand.” The jingle brings only “whatever she happened to be carrying” along with her.\",\n      \"Cal counts “seventeen children.” Ellen takes the injured girl alone, leaving sixteen, and then “we got two at a time after that.” Removing pairs from sixteen cannot leave the “three kids” Cal counts next.\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee2-5475-7110-9880-40bddcc36a3f",
+  "duration_ms": 15345,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "a2f5cd06428dbc81450e7a9154d21c4d72b55e10a26c7813e68228fc0777cf68",
+  "started_utc": "2026-11-27T21:21:18+00:00",
+  "finished_utc": "2026-11-27T21:21:34+00:00"
+}

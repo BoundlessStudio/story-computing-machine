@@ -1,401 +1,157 @@
----
-title: Scarlet Tower
-created: 2026-11-19
-canon: false
----
+The king’s ultimatum was three pages long. Lavinia read it twice, drew a line through the place for her signature, and gave it back to the herald.
 
-# Scarlet Tower
+“You’ve missed the other two places,” he said.
 
-The accounts already reaching us have Lavinia alone on the steps, with the royal army spread beneath her. I was beside her. My raven had one foot on her gold mantle, and she pushed his toes off without interrupting the herald. I don't particularly require a place in the accounts, but I object to the deletion of a useful bird. He carried the summons.
+“I’m refusing all three pages.”
 
-There were also six apprentices in the doorway, two battle companies waiting for an order, and a woman from Thornsett who wanted somebody to move the escort's horses so she could get her cart downhill. She had brought fleeces. I remember the smell because my new coat went on smelling of sheep all night.
+He looked down at the document. “I’ve never had one refused.”
 
-Below us the king's bowmen were taking the path on the eastern face of Red Tor in the last of the autumn daylight. They had perhaps forty paces left before the path narrowed. I kept my thumb on the third bead of my command string and watched their captain trying to hurry them without running himself. He knew we could see him.
+“Then you’d better take it back whole. They may want to see how I did it.”
 
-The herald demanded the surrender of Scarlet Tower and everyone within it.
+By noon, every town along the river had heard that Scarlet Tower had refused to give the crown its apprentices or the names of the households that had sheltered them. It was the first refusal anyone had made in the open. By sunset, the king’s infantry had closed the roads, and Dorian had rung the iron bell that summoned the Order’s battle mages.
 
-Lavinia let him lower the parchment.
+They came in through the rain. One had been halfway through a wedding. Another had been halfway through a bath. Dorian gave them both the same gray blanket and told them to sort it out.
 
-“We will not surrender the Tower,” she said. “We will not disarm the Order. You may tell the king that everyone in our keeping remains in our keeping, and that I have given you this answer before witnesses.”
+Below the tower, oxen dragged the first siege engines into position. In the cellar, Ysolith took down a book that had been chained shut for three hundred years. She asked for a bowl of hot water, a hammer, and someone who could read upside down. The apprentice who brought the water stayed for the other two jobs.
 
-One apprentice tried to applaud. The others stared at his hands, which put an end to that. I had picked out the adults who would help carry the litters when the shooting started; he was not among them.
+The final messenger came after midnight. He was younger than the first and had mud all the way up one side of his face. His horse had gone down in the ditch. Lavinia offered him a chair, which he declined, and a cup of tea, which he took with both hands.
 
-I told Lavinia I wanted the hill companies called before the bowmen reached the narrows.
+“If the tower hasn’t surrendered by dawn,” he said, “every village suspected of sheltering a mage will be burned.”
 
-“Call them now, Dorian. Let the herald hear.”
+Dorian had been standing by the fire drying his gloves. He put them down.
 
-I took the raven's hood off. He shook himself, driving both claws through the seam of my shoulder, and cried the Order's war summons into the cold air.
+“How many?”
 
-Every window of the Tower answered.
+“Twenty-three.” The messenger took a folded paper from inside his coat. “They gave the orders this afternoon. The detachments are already on the roads.”
 
-The herald asked whether he might withdraw. Lavinia inclined her head, and the escort backed its horses down the approach, leaving the woman with the fleeces to drag her cart clear of their hooves. Two of my mages went to help. From the lower bend came a long complaint of iron against stone. The first trebuchet was coming up on six wheels, with oxen leaning into its traces.
+Lavinia spread the paper on the table. The villages were listed beside the offenses alleged against them. In Bellstow, a laundress had washed robes belonging to the Order. In Hallow, a child had been seen lighting candles without a taper. Beside Low Wick someone had written *persistent reputation*.
 
-“Companies into the court,” I called. “No spells from the windows. I'll give the order to strike.”
+The messenger put a finger on the last name. Reed End.
 
-The mages came down carrying their field packs, some still fastening the eye badges at their throats. Men and women I had known as disputatious scholars took their places by company. A pair who had not spoken since spring stood shoulder to shoulder, sharing a length of red cloth to bind their sleeves. I counted the companies on my beads and told the gate guard to lower the bar.
+“My wife lives there,” he said. “I asked my captain for leave to fetch her. He said the warning was my leave.”
 
-“Not with me on this side,” the carter said.
+Lavinia knew what he was asking. Her signature would buy his wife a morning. It would put eighty-four apprentices in the king’s wagons and give him enough names to burn villages for a year.
 
-Her name was Hesta. She told it to me as though I had requested an inventory of everything I was shutting in.
+“Come downstairs with me,” she said.
 
-“My house is in Thornsett, under the hill. I have a horse waiting for his feed and a husband who'll think I've overturned on the road. I am not lodging here because you've quarreled with the king.”
+In the cellar, Ysolith had pried a stone out of the wall. It was red on its outer face and black on the back, where somebody had once burned a great many dinners.
 
-“His bowmen have the path. His engines have the road.”
+“A hearthstone,” said Lavinia.
 
-“Then I will go behind his herald. You let him out.”
+“They all are.” Ysolith sat back on her heels. “The first mages in this valley built the tower out of stones given by people who’d hidden them. I thought that was a sentimental way of saying the villages had paid for it.”
 
-“Let me clear the road first,” I told her.
+She handed Lavinia the book. On the open page was a drawing of a woman holding a stone in a doorway. Lavinia turned it the right way up and understood why the apprentice had been reading it upside down. From the other direction the drawing showed the same woman on the far side of the door, with a wall rising behind her.
 
-I could not open the doors again without exposing the companies. The guard lifted the bar into its sockets. Hesta stood with her hands on the cart shafts until the iron stopped ringing.
+“We can send the walls back,” Ysolith said. “The wards will go with them. A wall around every village that takes in one of us tonight.”
 
-Lavinia had gone into the long hall along the north side of the court. Her great gold shoulders made the mages give ground as she passed between them. Nine blind arches were sunk into its inner wall, cut from the same red stone as the tor. Lettering scored their blocked openings, so old that most visitors mistook it for ornament. Ysolith had a book open beneath the nearest, with the gold band of her sleeve tucked under its cover to protect it from the gritty ledge.
+“How long will they hold?”
 
-She was singing very softly. Her fair hair stirred away from a pointed ear, though the hall was sheltered from the wind, and she kept lifting her chin to find a note that pleased her.
+Ysolith glanced up at the ceiling as the first test shot struck the hillside. Dust fell into her hair.
 
-“May I have the old gates?” Ysolith asked her. “The hill companies needn't come up the road at all. I've found the joining spell. Listen to the end of it. The last sound is still going on when the next begins.”
+“How long have these?”
 
-She sang the phrase again, delighted, holding her book out as though Lavinia might hear better from the page.
+The messenger was looking at the little drawing. “And how do you ask a village?”
 
-Those spells had gone unused for three hundred years. The Order had once moved armies through such gates, then accepted royal protection and come to prefer a solid wall behind its soldiers.
+“We use the hearths. Every fire in the valley will hear us. Someone in each village has to invite one of us in, out loud, with the door open.”
 
-“I want the companies here,” Lavinia said. “Can you bring them?”
+“They’ll be frightened to open their doors.”
 
-Ysolith looked at me instead.
+“Yes,” said Lavinia.
 
-“Will you let them come, Dorian?”
+Dorian took the book from her. Some of the red lines ran from the cellar all the way up the tower. He traced them to the top with a finger.
 
-It was a fair question. I had made her stop the previous winter when an experiment put snow in the practice hall.
+“What’s left here when we’re done?”
 
-“Give me a passage wide enough to take a wounded man back through,” I said. “I won't bring a company by a road it can't retreat along.”
+“The hill,” said Ysolith.
 
-She turned a leaf and sang with her eyes shut.
+For forty years Lavinia had kept a room at the head of the stairs, with a narrow bed and a washstand and a view down the road. The room was hers now. Before that, she’d put children there on their first night and slept across the landing, so if they woke afraid they could knock on her door without going down a dark staircase. Dorian, who arrived at nine with a broken wrist, had knocked seven times. On the seventh he’d come to tell her she was snoring.
 
-The stone beneath the arch darkened. Pine branches moved across it. Cold air rolled into the hall, smelling of needles and horses, and a man in a riding coat stood where there had been a wall. He put out a hand and touched the carved edge from the other side. I recognized the hill captain.
+She had measured him on the doorjamb every year until he caught her standing on a stool to do it and declared himself finished growing.
 
-“Fetch your company,” I told him.
+“Get everybody down from the upper floors,” she told him. “Bring the people first.”
 
-He nodded and stepped backward into the pines. Ysolith's sleeves swelled around the book. She took a deeper breath, and I heard another voice beneath her own, low and far away, although no one else in the hall was singing.
+He closed the book. “I know.”
 
-Hesta had left her cart and come to look. She stood close enough for the wind out of the arch to flutter the wool caught on her cuffs.
+“I was reminding myself.”
 
-“I want a road like that,” she said.
+They brought the apprentices to the old entrance hall. They came with boots untied and cats in pillowcases. One boy had managed to pack a seven-volume history of the Order and had forgotten his trousers. The wedding mage gave him the blanket.
 
-“Not yet,” I told her.
+Ysolith knelt at the fire and read the names of the twenty-three villages into it. Her voice came back to them faintly, from a long way off, as if a woman in another house had repeated her words.
 
-***
+“The king has sent soldiers to your villages. Scarlet Tower can send you its walls. Open your door and say you have room for a mage.”
 
-By full dark the hill companies were in, and fine cold rain had turned the court grit to a red paste. The last man cleared the threshold, Ysolith let the note end, and the pines closed into stone behind him. The captains made their companies sleep in turns along the hall, packs under their heads, while she worked her way down the arches with the open book. Other houses sent birds asking whether the royal order was genuine and whether we had truly refused it. None sent a declaration of its own.
+For a while the apprentices made the only sounds in the hall. Then a woman’s voice came out of the fire.
 
-From the wall I watched mounted companies leaving the king's camp. They went south and west, taking light carts loaded with casks. I wanted our people together before we tried to break the ring.
+“I have room,” she said. “They’ll have to move the onions.”
 
-The herald returned without his escort. He came into the gate hall carrying a fresh warrant, with the king's seal hanging from a cord. Hesta was sitting on her cart shafts, eating an apple she had brought for the horse. She got up when she saw him.
+Where there had been a red wall between two windows, there was suddenly a kitchen door. Beyond it stood an old woman in a nightdress, with a braid hanging down to her knees. She held up a lamp. One of Dorian’s mages picked up a hearthstone and stepped across. The stone left his hands of its own accord. It went over the woman’s head and out into the rain, and the whole hall shook as a course of masonry tore itself free.
 
-He waited until Lavinia stood before him, then read.
+Through the door they heard the uproar of geese, and then the old woman saying, with enormous satisfaction, “Well, you can walk around it, then.”
 
-“The crown will receive the submission of Scarlet Tower until the first light of morning. Should the Tower remain in rebellion at dawn, every village suspected of sheltering a mage will be burned.”
+More voices came. A baker with room by his ovens. A man who spoke so quietly Ysolith had to put her head almost in the fire. Two children shouted together, and their father, in the background, shouted that of course they had room and to let him get his boots. The battle mages carried stones through each door. The apprentices began going with them, wherever people said they could take another.
 
-Ysolith stopped singing. In the sudden quiet I could hear the water dripping off the herald's cloak.
+As the walls left, Lavinia could see the king’s camp through gaps in the tower. The fires down there had burned low. Men were hauling on ropes around the nearest engine.
 
-He read nine village names, with Thornsett first and Bellfold third.
+Twenty-two doors opened. No voice came from Reed End.
 
-“My husband is in Thornsett,” Hesta said. “You passed through it coming up here.”
+The messenger knelt at the hearth.
 
-The herald held the warrant at arm's length.
+“Nell,” he said into it. “Nell, it’s Will.”
 
-“The warning is to be made known to all within the Tower.”
+There was a long silence, then a scraping sound.
 
-“You've made it known. Can I go down with you?”
+“Will? Where are you?”
 
-He looked at Lavinia, who had not unclasped her hands.
+“At the tower. Can you open the door?”
 
-“Finish,” she said.
+“They’re standing in the lane. They told us anyone who came out would be shot.”
 
-There were terms for submission. The Tower was to be delivered intact, its military stores surrendered, and all members of the Order placed in royal custody. Upon those conditions, the villages named in the warrant would be held harmless. The herald was empowered to receive our submission and signal its acceptance to the camp.
+Will leaned so close his wet hair hissed against the grate. “You can open it a crack. You just have to say there’s room.”
 
-Lavinia asked to see the warrant. I put a lamp on the narrow ledge beneath an arch. She laid the parchment beside it, turning the seal so she could examine its reverse.
+“Are you coming, too?”
 
-“The king has given you the power to stop the burning,” she said.
+He looked at Lavinia. She nodded.
 
-“If you submit, High Matriarch.”
+“Yes,” he said.
 
-“Today. Under this order. You can stop it.”
+They heard the scrape again. It was a table being dragged away from the door.
 
-“I am empowered to do so, High Matriarch.”
+The siege engine let go. Lavinia heard the release from the hill below, then the impact above her. For an instant nothing fell. She could hear the pages of the seven-volume history fluttering where the boy had left them on the floor. Then a slab came down across the stairs and shattered.
 
-I had carried that seal on my own commission for nineteen years, in the little cylinder at the end of my command string, and when rain worked into the case once I had dried each fold under my shirt before I would sleep. The stamp on the herald's warrant was unchanged. He had the authority he claimed. I wished he had brought something forged or conditional enough for us to throw back at him.
+At the far end of the hall a door opened the width of a hand. Lavinia saw a woman’s face, a pale strip of lane, and torchlight moving on wet ground.
 
-Hesta leaned over my arm. Her village's name was upside down to her, and she traced it with a dirty fingernail. The herald moved as if to protect the document. Lavinia looked at him, and he stayed where he was.
+“I have room,” Nell said.
 
-“I can hear how to join the western field,” Ysolith said. She was still standing with the book open against her breast. “Let me finish the phrase. Your company could step out behind the king's engines before the crews even turned their heads.”
+Dorian bent for the last hearthstone. It trembled against the flagstones and would go no farther. Overhead, something caught and held with a horrible slow grinding sound.
 
-It was close to what I had wanted. I had been imagining the trebuchets overturned, the approach cleared, our companies descending on men who had been looking uphill. Now I saw the mounted troops riding away in the dark.
+“The first hearth,” Ysolith said. She had blood running from one ear. “It’s trying to hold the tower up.”
 
-“The burning parties have gone,” I said. “I watched them leave. Even if we take the whole camp, those captains will still have their orders. We won't get riders to nine villages before morning.”
+Lavinia looked through the opening in the ceiling. She could see the foot of the bed in her old room and, beside it, the jamb with its little black lines. The whole upper floor leaned on a single red pier.
 
-The wind stirred the lamp flame. Ysolith shut the book on one finger, holding her place.
+“How do I let it go?”
 
-Lavinia said, “I could open the doors now.”
+“Cross,” Ysolith said. “It’s still your house while you’re in it.”
 
-I took my hand off the beads.
+Dorian got Ysolith up. Will was already squeezing into the gap, pushing the door wide enough for them. Across the lane, a soldier held his torch a handspan below a thatched eave, waiting for the dawn signal. Lavinia could see him looking toward the east.
 
-“I could tell our people to put down their arms,” she continued. “We would go into the king's keeping. Hesta would go home. Tomorrow these villages would still be standing. I want that considered plainly. Nobody down there took our vows.”
+The old habit almost caught her. She had stayed behind to count heads after fires, fevers, and a winter when wolves came up the road. She looked around the hall once more. There were books on the floor, one wet glove on the mantel, and nobody waiting for her to come and get them.
 
-No one spoke. In the court the hill captain was checking a sleeping mage's boot straps, working in the poor light rather than wake her. I thought of calling him in to hear what we were considering: he had brought his company through the old gate at my summons and was entitled to know if I meant to surrender them before he had even lain down. Then I thought of the others who would have to be called, and the hours that would go while we asked one another whether we could bear it. The captain tied off the strap and moved to the next sleeper. I let him go on.
+She stepped through.
 
-Lavinia unfastened the small clasp beneath the great red stone at her breast. The weight of the mantle shifted on her shoulders. It was the movement she made before sitting down to hear a petition, when she expected to be there a long time.
+The hearthstone passed between her and Will, warm enough that for a moment she thought it had brushed her hand. It struck the lane. Red stone unfolded from it in both directions, shoulder high, then twice the height of the houses. The soldier dropped his torch on the far side. All along the new wall, men were shouting to one another in the dark.
 
-“Dorian. If I give the order, will you obey it?”
+Beyond the fields, Scarlet Tower came down. The sound went on long enough for Nell to take Will by the arm and pull him the rest of the way into the house.
 
-“Yes.”
+At sunrise the soldiers tried the wall with ladders. Each time a man reached the top, another course of red stone rose under his hands. By breakfast the ladders were lying in the lane and the soldiers were marching back the way they’d come. A baker from the next village arrived with bread and the news that their detachment had gone, too. He’d had to walk along the new walls to find the gate. He said he hoped somebody would put up a sign.
 
-I had to swallow before I could say the rest.
+Nell brought out six cups. One leaked. Will put a saucer under it and took that one for himself.
 
-“I'll surrender the companies. But Bellfold is on that list, and we haven't had a mage there since the old schoolmaster died. A traveler sleeps in a barn next winter, or a child does something the neighbors can't explain, and the village will be suspected again. Surrender will cancel this order. Once we're in custody I won't be able to put a single armed mage between that village and the next order.”
+Lavinia drank her tea on the doorstep. From Reed End she could see the bare hill where the tower had stood. She kept thinking she could see the upper windows if she looked a little to the left.
 
-The herald said, “You are not asked to judge orders which have not been given.”
+Dorian sat down beside her.
 
-“No,” Lavinia said. “I am asked to judge this one.”
+“Nell says you can have the bed,” he said.
 
-She asked the herald to wait in the court while we considered our answer. I showed him to the archway and set a guard beside him, then returned to the ledge.
+“Where are you sleeping?”
 
-Her hand remained on the loosened clasp. I wanted her to fasten it, and kept my eyes on the warrant rather than let her see me watching her hand.
-
-Hesta straightened.
-
-“In Thornsett I know where the old people are. I could get them out of their houses if I was there. You've shut me up here, and now you're talking about whether it's better to let my house burn.”
-
-“That is what we are talking about,” Lavinia said. “I have no answer which makes it a choice you asked for.”
-
-“I want a way home.”
-
-Ysolith opened her book again.
-
-“I can give you one.”
-
-Hesta turned to her. So did I.
-
-“All nine villages,” Ysolith said. “I can open the old ways to them. The first spell finds the place; the joining holds it here. I have enough arches. Give me the whole list.”
-
-She drew the parchment across the ledge and moved the lamp closer. Her lips moved over each name, trying its weight. At Thornsett she looked up at Hesta.
-
-“Say it for me as you say it at home.”
-
-Hesta did, impatiently, flattening the first vowel.
-
-Ysolith repeated it. Her eyes closed, and her hair moved away from her face.
-
-“Their names will carry,” she said. “I can put you there before dawn.”
-
-“Will the passages stay open under attack?” I asked.
-
-“If I hold them.”
-
-“Then I need you to hear what I am asking. I will have men outside this hall, in the lanes. They must be able to get back when someone starts shooting at them.”
-
-“Yes, Dorian. And the men shooting can come after them. The gates will not know which army a man belongs to. Don't ask me to promise that. I can give you reach. You must defend what comes through.”
-
-She had spoken the last sentences without any singing in her voice.
-
-I copied the nine names onto the back of my muster roll and chalked the hall's arches on the bench, with pebbles for the companies. I put the reserve's pebble beyond the last arch, in the western field. When I wrote Bellfold into that arch, I pulled the pebble back inside the Tower. I would not send the company through the field way and close its passage home to make room for Bellfold.
-
-I assigned eight mages to each village and kept the rest with me.
-
-I put my finger on Thornsett.
-
-“This gives us the foot of the hill, below the siege train. I can send the reserve out here and take the engines from behind. But only if the court can stand their shooting while the company climbs.”
-
-Lavinia fastened her clasp.
-
-“I will stand in the court.”
-
-“I need command of that reserve. There won't be time to ask you again when I see the opening. If the village parties need it, I must be able to send it to them instead.”
-
-“You have command,” she said. “Use the force where you judge it is needed. Tell me what you need me to hold.”
-
-I told her where I would keep the reserve and where the companies would need room to pass. She followed each position with her eyes, looking from the arches to the court, making sure she could see what I meant.
-
-Lavinia turned to Hesta.
-
-“I am refusing the king. I am going to put our people in your village and the other eight. That is the defense I can offer. I cannot tell you to be unafraid of what I am choosing.”
-
-Hesta looked at the warrant, then at the empty arch beside it.
-
-“Don't put my door in the sheep pens. They've built the hurdles up for market. You couldn't get a stretcher round them. Put it in the lane behind the bell house.”
-
-Ysolith asked her to describe the lane.
-
-“There's a split post by the turning. Put it before that, opposite the old mounting block. The cobbles hump up in the middle, so you can't come at it sideways with a cart. My husband keeps saying that block should be taken out. Nobody's mounted a horse from it since his father was young.”
-
-She spoke as if she were giving directions to a carrier who had never been there before. Ysolith held the page open with both hands, listening with an attention she rarely bestowed on anything written in the last two centuries.
-
-I called the herald back. He asked whether that was our answer.
-
-Lavinia faced him. The lamp shone in the red stone at her throat.
-
-“Tell the king that Scarlet Tower will not surrender. Tell him the villages he has named are under our protection. If his men go to burn them, they will meet the Order.”
-
-He bowed, gathered the warrant when I released it, and went out. I kept my copy. Ysolith took it from me and laid it across the open book.
-
-Hesta watched the herald go.
-
-“I should have taken the horse's apples down before noon,” she said.
-
-Then she went to fetch her coat.
-
-***
-
-Before first light I went up the gate stair to look for movement among the engines. The stone was cold enough to hurt through my glove. Red grit came away under my thumb, and below me men were lifting the covers off the throwing arms, working by shielded lamps. I leaned farther over the parapet until Ysolith's voice brought me round toward the hall.
-
-She had laid the book on the ledge. She stood with her hands open and her face lifted, singing the two old spells together. The embroidered eye on her breast faced the arches. Her own eyes were shut.
-
-The first bay filled with a pale, cobbled lane. I recognized the split post Hesta had described. A little farther off stood the mounting block, with a basket turned upside down upon it. The bell house hid the far end of the lane.
-
-Then the second arch opened, and the third. The wind came from several directions at once. I smelled a bakehouse, wet thatch, the sharp smoke of peat; a cock crowed from behind one wall and was answered from another valley. The blocked stone gave way to fields, lanes, a market green. All nine villages stood within a few paces of me. I had assigned eight mages to each and laid their routes out with pebbles on a bench, but I had not expected the places themselves to arrive with the people still in them.
-
-A woman looked out of an upstairs window in Bellfold, straight into the Tower's hall. She shut the window, opened it again, and leaned out farther.
-
-Ysolith's voice rose. Her sleeves lifted clear of her wrists, and the leaves of the book stood upright on the ledge. The stone letters above every arch shone through the last darkness.
-
-I came down the stair and crossed the court. My mages were looking at me for the order, and beyond their shoulders I could see people moving through streets I knew, at distances which my feet refused to believe. My thumb had slipped off its bead. I found the string tangled round the raven's hood and had to separate them before I could give the order.
-
-The village parties went through. At Thornsett, Hesta pushed between the first two mages.
-
-“It's my lane. Let me past before you fill it.”
-
-She stepped over the threshold into her village. From where I stood she was three paces away; outside the ordinary gate, the road down to her house was held by an army.
-
-She took the basket off the mounting block and waved to someone I could not see. A door opened. Two people came out carrying an old woman in a chair. At Bellfold, a mage turned back with a village messenger at his elbow, both trying to speak to me over the other captains. Royal troops were in the green. The next party was already calling for more shields. People moved through every bay, carrying news out and neighbors who could not walk in.
-
-Down the hill the king's trumpets sounded. A stone cleared the ridge of our wall, and Lavinia stepped forward into the court with both hands raised. The air above her turned red.
-
-The stone struck it. The court shook under my boots. I put a hand against the ledge to steady myself, while the stone spun above Lavinia's upturned palm, broke apart and fell outside the wall in a shower of white chips. She lowered one hand and turned the other toward the engines. Her mantle dragged over the wet ground as she widened her stance. She had the whole front of the Tower under her hand.
-
-I took the hill captain by the arm and made a gap for him between the villagers coming through Thornsett. His company followed, squeezing past the chair. I waited until the last mage had crossed, then sent help to Bellfold. Its arch, where I had meant to put the western field, was full of villagers trying to bring a man through on a door.
-
-The reserve went toward Thornsett's market. With the company still screened by the houses, I took the stair back to the parapet. The company came out onto the slope as the bowmen on the eastern path were turning downhill to meet it.
-
-The hill captain raised his field shield. Arrows struck the pale plane and turned aside; behind him the ranks spread to get over a sheep wall, leaving men outside its cover.
-
-I sent the raven out over the wall. “Keep climbing. The engines. No stopping for the archers.”
-
-He went downhill, black against the first light, and called my order above the company.
-
-The Thornsett captain shouted for help. I looked back into the hall. My eight defenders had held the mouth of the lane while the reserve passed, but the king's men could see where the company had gone. More blue coats were coming in from the green, and the mages were yielding ground to keep their shields between the soldiers and the civilians.
-
-Hesta and a mage were lifting the chair over the raised cobbles at the threshold. The old woman gripped its arms and demanded they keep it level. Behind them a man stumbled toward us with a cloth pressed over his mouth.
-
-Some of the mages guarding the court were already crossing to help. I intercepted them at the foot of the stair.
-
-“Four to Thornsett,” I said. I pointed to the arch on Thornsett's left. “The rest there.”
-
-One of the shield casters kept going toward Hesta. I caught his sleeve and pulled him back to face the ordinary doors. His eyes went from me to the villagers, and I held on until he planted his feet beside the stair. Thirty of us remained between the outer entrance and the hall.
-
-I left him there and went back to the parapet. The reserve had stopped on the hillside. From the narrows above its right flank the bowmen had a clear shot. The first rank huddled under the field shield while the captain tried to turn the men behind him onto a less exposed line. The engines were close enough that I could see their crews hauling the arms down for another cast.
-
-I wanted the company back in Thornsett. I wanted the eight I had sent into each village standing where I could see their faces. The captain on the hill had raised his hand to me, asking whether he should continue, and I found I was holding the bead for his company between my finger and thumb as though the string could pull him back. I had made Ysolith promise him a road to retreat along. He would come down under arrows, reach the lane already filled with royal troops, and then we would have the whole reserve fighting for the doorway while the engines went on shooting at the Tower. I could see where the field shield ended. Two mages outside it were waiting for him to move, crouched behind a furze bush which would not stop the next flight of arrows.
-
-I held my hand up and sent him forward.
-
-At Thornsett, the first shield broke. A mage came backward through the bay and fell on his knees beside the chair. The blue coats drove past the split post, forcing our remaining defenders toward the opening. A royal pikeman drove his weapon across the threshold. Its head struck the ledge beside Ysolith's book.
-
-“Close that way!” someone shouted.
-
-Hesta was still on the far side, tugging at the sleeve of a man who had stopped to look for someone behind him.
-
-Lavinia turned from the engines.
-
-“Leave it open,” she said. “Keep our people coming through. Dorian, I am taking this doorway. Your company must finish its climb.”
-
-She crossed the court. I saw the red ward thinning above the outer doors as she passed under the hall's roof.
-
-The royal pikeman lunged through the bay. Lavinia caught the shaft below its head. Her mantle swung wide, and I saw her standing against Thornsett's lane, silver hair loose across one cheek, with the great red stone on her breast at the height of the pike. She spoke a word I knew from the practice ground, in a voice I had never heard her use there.
-
-The shaft split in her hand.
-
-The force of the spell went through the doorway. The front rank crashed back into the men behind it, shields flying. The lane cleared as far as the split post. Lavinia stepped to the threshold and spread her empty hands.
-
-“Captain, bring your wounded in. Take your line past me.”
-
-The Thornsett mages advanced on either side of her, forcing the king's men back toward the green. Hesta got her reluctant neighbor through. She reached for another man, took him by the belt and hauled him out of the path of a retreating shield.
-
-Ysolith kept singing. A pike had cut one of the gold cords on her sleeve, and the loose end flicked against her wrist each time the wind changed. She did not look down. Her face was lifted toward the arch letters, listening for the next note.
-
-The unshielded outer doors took a stone.
-
-It struck high on the left leaf. The upper hinge tore out of the masonry. The bar I had ordered lowered broke across its middle, and the falling timber caught a mage's leg before he could get out of its way.
-
-Two of his company took him under the arms. He cried out when they pulled, his boot still caught beneath the leaf. Through the gap, the royal assault was coming up the approach.
-
-“Stop pulling him,” I called. “Lift the door with me.”
-
-I went down the last steps with my palm raised, taking as much of the timber's weight as I could. The two mages got him clear, but one tried to turn back to the line before they had him safely in the hall. I put my shoulder against hers and drove her after him.
-
-“Stay with him. We've got the gate.”
-
-The shield caster I had kept beside the stair was still holding his field overhead, braced for the next stone. I took him by the wrist and lowered his hand until the field stood across the entrance, between us and the men climbing over the wreckage.
-
-“Shields forward. Hold the mouth of the gate.”
-
-We drove a windcast through the broken entrance. The first ranks went down against the men behind them. I felt the caster beside me beginning to shake and moved my foot against his, keeping our fields together while the assault tried to get round their edge. Beyond him, the wounded mage's boot dragged a red furrow through the grit. His companions had him inside the hall.
-
-I could not see the hill. A royal officer had reached the fallen door, shouting his men forward, and I had to step onto the broken leaf to force him back. The wood shifted under my heel.
-
-Above the officer's head a black shape wheeled over the nearest engine. My raven was calling. Scarlet coats moved among the wheels below him. A throwing arm rose crookedly, twisted out of its bearings and came down across the engine beside it. The next frame burst apart at its base. Its crew ran clear as the counterweight dragged the whole machine sideways.
-
-The assault began to turn. I saw the officer look over his shoulder, try once more to bring his men forward, then abandon the fallen door as the reserve reached the approach behind him. We drove them down the road.
-
-Lavinia was still in the Thornsett bay. Our village party had reached the green. The king's men were drawing back toward their horses. Hesta stood beside the split post with one of our mages, pointing into the bell house. Three more people came out, carrying bundles they would not put down.
-
-Across the hall, the other village parties began moving forward too. I could hear their captains passing the order down the lanes: keep the soldiers away from the houses.
-
-The king's trumpets sounded again, lower and farther off.
-
-It took longer to end the fighting in the villages than at the engines. At Bellfold the burning cart stood abandoned on the green. At Alder End I could see two smoking roofs and our mages bringing the fire down in sheets of sparks. By the time the sun cleared the Tower, every village party reported the royal troops driven off.
-
-I read the nine names again. Then I put the list into my coat.
-
-Hesta came through Thornsett's arch leading a man in a leather apron. She made him sit beside the old woman's chair.
-
-“My husband. He thought I was lying in a ditch.”
-
-He was cradling his hand. When she tried to open his fingers for one of our healers he drew them back, and she took his other hand instead, holding it until he let the healer come close. I stepped out of their way.
-
-The reserve was coming up the ordinary road with the king's prisoners. At its head the hill captain had a mage's arm across his shoulders; another mage walked close on her other side, carrying the torn field-shield case. I recognized the pair who had waited behind the furze bush. They stopped on the approach when the wounded woman's foot slipped. The captain let her put her weight on him before trying the next step.
-
-I went down to meet them.
-
-“Don't make her climb,” he said. “We need bearers. There's three more by the engines who can't walk. Send the litters through Thornsett and up the lower path. I'll take them back.”
-
-I put my hands out to the woman. She caught my sleeve so hard that the bead string dug into my wrist.
-
-“Wait,” she said. “Let me stand before you move.”
-
-We waited. Her companion kept the case tucked beneath one arm and used both hands to steady her.
-
-“She took an arrow when we left the furze,” the captain said. “We took the shield back for these two and went up with them under its cover. She said she could walk. She's been saying it all the way here.”
-
-I had watched her from above the field and sent her onward. Now she was trying to find somewhere to put that foot among the shards of the door.
-
-I called for a chair and the litter parties. When they came, the captain made them show him the slings before he would lead them out. I gave his prisoners to fresh guards. The rest of the company filed past us under the broken lintel, carrying the packs and shields of those still on the field. The other mage stayed with the wounded woman, refusing to move aside until the chair was squarely behind her.
-
-Lavinia came to us from the hall. Gray dust lay on the gold of her mantle, and there was a mark across one palm where she had taken the pike. She waited until the captain had gone down with the bearers.
-
-“Thornsett is clear,” she said. “I need the other villages' reports, and yours. Tell me what happened to the company.”
-
-“All nine held. Two roofs at Alder End burned through; the houses are standing. Our parties are still there. Three of the reserve are on the field to be carried in. One here who shouldn't have walked. The captain has gone back with the litters. I've sent guards for his prisoners, but I need to relieve the village parties too. Some have been casting since the first light. I've still got fresh people in the court, but once I send them out, that's the last of what I kept for the Tower.”
-
-The wounded woman had kept hold of my sleeve while I spoke. She let go when her companion rolled the empty shield case and set it under her foot. The bead string had been pressed into my wrist; when I lowered my hand, the cylinder with my commission swung against the chair.
-
-Ysolith's last note ended in the hall. Her sleeves settled; the book lay quiet beneath her hand. She came to the edge of the court, with the cut gold cord trailing from her wrist.
-
-“Listen,” she said. “All nine places at once, without a note from me. The joining's finished. I can close the ways now.”
-
-Beyond her, a woman had stopped under an arch with a boy asleep against her shoulder. She waited for someone to tell her where to go.
-
-Lavinia looked along the hall, from the woman to the waiting mages at the far thresholds.
-
-“Keep the village ways open,” she said. “Dorian, relieve the parties in turn. Let them rest in the villages if they have a place there; they needn't come up the hill to be sent down again. Keep the far ends guarded. Anyone who needs to come here may come.”
-
-My raven returned to the torn seam of my shoulder as I called the captains in the court to hear their relief orders. One went straight through Bellfold's arch to speak to the people on the green. Ysolith moved aside for the woman with the sleeping boy, then stood beneath the shining letters with her head lifted, listening to the nine places continuing into their morning.
-
-Lavinia watched the relief parties from the broken entrance. Beyond their scarlet coats, the open arches of the hall still led to every village the king had named.
+“By the fire. There are four of us there already.” He leaned against her shoulder. “If you wake up, you can knock.”

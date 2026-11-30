@@ -1,0 +1,98 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s4-016440",
+      "slot": 3,
+      "order": 2,
+      "sides": [
+        "c003",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-020724",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c011",
+        "c013"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-026465",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c010",
+        "c018"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-029147",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c040",
+        "c046"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-030647",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-030663",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c025",
+        "c024"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-031737",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c013",
+        "c018"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s4-032679",
+      "slot": 2,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c023"
+      ]
+    }
+  ],
+  "request_sha256": "331e6a7cb12268360d2a99bec87b473fc0ef66e828393b25e5096bc2a23ab737",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T19:15:31+00:00",
+  "finished_utc": "2026-11-27T19:15:38+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 one sure\nPAIR p002 one sure\nPAIR p003 two fairly\nPAIR p004 one fairly\nPAIR p005 two toss\nPAIR p006 two fairly\nPAIR p007 one fairly\nPAIR p008 one sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e6f-2c7c-7370-a240-24c0f9f43ad6",
+  "duration_ms": 6569,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

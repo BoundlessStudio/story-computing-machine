@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-11-27T17:41:45+00:00",
+  "finished_utc": "2026-11-27T17:41:51+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s1-025565",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c074",
+        "c081"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-030974",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c066",
+        "c056"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-045194",
+      "slot": 5,
+      "order": 1,
+      "sides": [
+        "c076",
+        "c046"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-015922",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c004",
+        "c019"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-022882",
+      "slot": 2,
+      "order": 1,
+      "sides": [
+        "c017",
+        "c024"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-027960",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c004",
+        "c013"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-031349",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c027",
+        "c010"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-032809",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c011",
+        "c009"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-046357",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c003",
+        "c021"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s0-033833",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c013"
+      ]
+    }
+  ],
+  "request_sha256": "b48c911889a042fceacc7a1230f4568e16900dfd0535e09bf1b1127969b23804",
+  "error": "You've hit your weekly limit · resets Dec 2, 7pm (America/Toronto)"
+}

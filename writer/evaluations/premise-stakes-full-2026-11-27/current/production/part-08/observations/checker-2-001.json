@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Singh counts the school and “six other evacuation points,” making seven, but later she has people stationed “at all six evacuation points.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef1-16e9-70d0-a738-c2c54a80f401",
+  "duration_ms": 6853,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "0ed1d79afd37f53843faf44ea10058c3aec8d9a213f1a76144581e7551c9977b",
+  "started_utc": "2026-11-27T21:37:26+00:00",
+  "finished_utc": "2026-11-27T21:37:32+00:00"
+}

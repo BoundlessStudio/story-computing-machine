@@ -1,0 +1,24 @@
+{
+  "selected": "causal-repair",
+  "scores": {
+    "causal-repair": {
+      "plain": 0.15,
+      "judge": 0.2,
+      "evidence_sha256": "7f01ada2d6e9b8cd1eb98725757d7bae84b02857f9964aecb83cc285300913a7"
+    },
+    "payoff": {
+      "plain": 0.0625,
+      "judge": 0.0625,
+      "evidence_sha256": "a5c18fc5b5d0743b0052f8f942950f625dd2715c0a991797c63abb8656df9a3e"
+    }
+  },
+  "settings_sha256": "1da0ef735a00c209de5e1e50806868a517e17e3f931ae8b65ea0f46f023d3819",
+  "confirmation_prompts_sha256": "7eaf29165ea418ca92351a9e8ccb2bf195dcdbc6538552d9b729f9ba52dcdfdc",
+  "runtime_sha256": {
+    "engine.py": "22f373a40c149699cd03986b06a3c720e34e90b73e0478da0ce8470eddecb554",
+    "flow.py": "44bfca3fb978c2b4983027d3825a04530f19141ec3ebe005e61583ac3d1db8f5",
+    "compare.py": "e97b59aacdc14f8ef30ceaf36ebf6b7cbe3675f7a9fa6b224212385926edcb02",
+    "study.py": "e512a91975c851eb7e566dc65a91533beb6bfd1784ca9aa141af82b4bd62fdb2"
+  },
+  "recorded_utc": "2026-11-27T20:18:59+00:00"
+}

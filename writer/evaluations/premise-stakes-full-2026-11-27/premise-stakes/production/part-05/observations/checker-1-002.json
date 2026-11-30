@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The ladder “stopped a good ten feet short” of the nurse’s window, but a firefighter later “scrambled up the last few rungs to the sill” with no change to the ladder’s reach.\"\n    ]\n  },\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efc-9ea8-7a63-8890-662dccb480e0",
+  "duration_ms": 8052,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "2153494f7cec1fb85cb7cfb32d5883862f4ce8be839a12a38298c9c2736a3816",
+  "started_utc": "2026-11-27T21:50:01+00:00",
+  "finished_utc": "2026-11-27T21:50:09+00:00"
+}

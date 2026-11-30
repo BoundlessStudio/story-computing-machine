@@ -1,115 +1,165 @@
----
-title: The Golden Mechanism
-created: 2026-11-21
-canon: false
----
+The gods had been arguing about what the golden mechanism wanted for so long that the argument had acquired a god of its own. He was a fussy little man named Pel, and he carried a folding chair because nobody ever thought to give him one.
 
-# The Golden Mechanism
+He was the only god who brought a chair to Neri’s hearing.
 
-In the ordinary way I have two jobs at the Feast of the Turning. I carry a brazier, and when somebody asks where I've put my worshippers I laugh. The brazier actually needs carrying. Orsen wants it burning when the sun goes down. It's earthenware through to the loop at the top, and if I use the edge of my sleeve to pick it up, the juniper and burnt wool get into the cloth and stay there till the next feast.
+“You announced your intention to activate the Crown,” said Orsen, who presided over the pantheon and, on alternate Thursdays, thunder.
 
-This year the brazier is on the stone beside me. I want both hands free. I'm out on the Near Step, a shelf of rock that sticks out over the roofs of Vessale. At the far end a band of gold passes within reach. I've watched it come round often enough to know what the light does just before it comes. The light crosses itself in fine lines on the iron spearheads. There isn't a place in Vessale where the whole mechanism will fit in your eye, but I can watch a piece at a time and I do. Last week a shell turned and I saw the underside of its ribs in violet light for most of one breath. There were grooves in there with little stars going round in them. I brought Orsen over later and he said, in the kindest voice, that he was pleased I'd found something of mine to do.
+“Yes.”
 
-Here he comes now, past the market stalls at the head of the Step, where the stone is still part of the hill. The streets go down in rings into the hollow in the middle of the gods' capital, and the gold turns over the innermost roofs. There's a white chimney on Wren Street just over the rail. Orsen takes the weight out of the far end of the Step with a lift of both hands. The rail rises against the chimney until just the pot is showing. I always look at that chimney. All around me the trays of clay weights clatter and the sellers lean back against the rail without looking down.
+“On what authority?”
 
-He keeps the Step level while a woman sets her clay weight on the offering stone. Then he puts his palm flat at his feet and gives us just enough extra weight to bend our legs for the blessing. I feel it through the fronts of my shins first. The hollows in the stone fit almost everybody. When I was very young I used to let my legs go loose just to see how gently he'd put me down. Tonight I keep one leg stiff so long that the heel of my boot catches the brazier on the way down. It tips. The smell of juniper comes up again with the coals rolling against my foot.
+“I thought if I asked for authority, you’d say no.”
 
-Across the drop a gold sphere swings into sight through the openings in the others. A spar reaches from it to the next shell, thick enough to fill Wren Street from one doorstep to the one across from it. One of the cages of light goes through the spar. Inside the cage the spar has two cut ends and a curl of something white shows in the gold. The gold is whole again where the cage has gone by. Then the first choir lifts its banners and I lose the spar behind them. They thank the mechanism for holding up the sky. The other choir comes in right on time to pray for the hour when the mechanism rolls up the sky and all its inhabitants go into the keeping of the Last Light. Each choir gets half the rail. The spearheads in it are the ones they used to put in each other.
+“We would have.”
 
-The singing ends. Orsen lifts his palm and tells us to rise. There is an interval here every year when the rest of us stand around waiting to hear whether a god has anything to say. I can feel my tongue sticking to the roof of my mouth. Orsen holds out a hand for the brazier, with his eyes still on the gold.
+“I’m glad I’ve saved you the trouble.”
 
-“I mean to set the mechanism going,” I say. “I saw stars turning under the gold last week. We've come this close for as long as anybody remembers, and nobody has been willing to reach out. I'd like to find out what happens when somebody does.”
+Pel laughed. Orsen turned his head, and Pel became very interested in a hinge on his chair.
 
-People laugh. Orsen has introduced me on the Step before as the goddess of any unoccupied seat. That's as near as I've got to a domain, and I suppose they think I'm trying out a better line. I still have a coal at my boot. I step over it and up to the end of the spearheads, where the turning gold comes close enough to warm the knuckles of my open hand. The laughter falls away so quietly I hear one of the clay sellers set a tray down.
+The Crown hung above them in the open center of the capital. Its outer sphere was so large that swallows nested in the gold reliefs along its equator. The inner spheres turned through fields of pale light, passing through one another with the ease of fish through water. Every morning the priesthoods rang their bells at the instant their own doctrine predicted the Crown would turn. The city was loud from dawn until lunch.
 
-Orsen comes after me at the same pace he uses when he is going to take somebody's offering from them. One corner of his mouth keeps dropping and he keeps lifting it. He is good at making people feel they have all the time in the feast to find their courage and give him a clay weight.
+Orsen had brought Neri up to the capital when she was small. He’d found her on a hillside where a new spring had come up. He’d assumed she was its goddess, but the spring already had one, who came out dripping and asked them both to get off her moss.
 
-“What have you got in mind to do to it, Edri? I take it you're going to ask us for something.”
+“We’ll find you something,” he’d told Neri as he carried her up the stairs of rain.
 
-“I'll have to do it with my hand. There's a band round the last sphere that comes this far out. I thought I'd give it a push. I'd take company, if anybody wants to see.”
+For a while he had tried. He’d given her a drawer full of petitions routed to the wrong gods. A woman had prayed to the god of doorways to let her son come home. Someone had asked the goddess of vinegar to sour the wine at his own wedding. Neri had liked that one. She’d wanted to know why he couldn’t just call off the wedding. Orsen had said anyone who asked a bottle of wine to stand up to his mother clearly had his reasons.
 
-The goddess of the Last Light leaves her own choir waiting on the other side of the Step. She trails her silver veil across the mouths of Orsen's singers and they take a step back to let her pass. She goes to stand almost touching Orsen's shoulder.
+She still had the drawer. She’d spent twenty-seven years forwarding prayers under other gods’ seals. Once, in a mischievous mood, Orsen had given her one addressed to him.
 
-“Orsen. Turn her back. Keep her off the gold.”
+It had been from a child who wanted to know what the Crown did.
 
-“Come back from the end, Edri.” He lets the corner of his mouth drop. “If you put your hand on the gold, I will kill you.”
+He’d shown her how to fold the paper into a boat.
 
-The gods have their own places at the head of both choirs. They come out from under the banners, one or two at a time. The god with a sheaf at the clasp of his cloak puts one hand on the Last Light's shoulder. “You speak for the rest of us, Orsen,” he says. The other gods move apart till there's a clear way to the gap by Orsen's elbow. I'd have liked to see them do that on any other day.
+Now he leaned over the table. “Neri. Tell us what you actually saw.”
 
-I'm looking at Orsen's hand. He has turned it sideways, the way he does when somebody has given him something he can't take just yet. I can remember thinking when I was small that I could get all my fingers between two of his. A line of light goes over the soft part at the base of his thumb. It goes on down the side of the Step, where the light from the feast lamps stops.
+“There’s a little gold tongue on the lowest ring. When the ring passes over the plinth, the tongue dips. I can reach it from the top step.”
 
-“You used to give me two fingers to hold when I could hardly see over this rail,” I say. “I thought you'd give me your hand now. What do you know about the gold that would make you kill me for touching it?”
+“The Tongue of Judgment,” said Sava, goddess of the forge. “Twenty-seven years forwarding other people’s prayers, Neri, and you think that gives you a say here?”
 
-“You need to think about where you are. Go down Wren Street at supper and you'll have to turn sideways to pass all the people on their front steps. There's mealtime at a thousand houses under what you want to move. If I told them that one of us meant to put a hand on that gold without knowing the first thing about what it might do, they would tell me to go up here and stop her. They'd be entitled to tell me worse than that.”
+“The Index of the First Hour,” said Istren, who kept the dead.
 
-“I've looked down Wren Street. I can see people setting the tables when they leave the shutters open. Would you go down there and tell them you know this thing holds up their sky?”
+Pel opened his mouth. He caught Orsen’s eye and closed it again.
 
-There is a sweep of light across the faces behind him and the hot feeling in my hand goes away. I can only see the back of the band now as it goes into the other spheres. It will take its time in there.
+“Have any of you touched it?” Neri asked.
 
-Orsen comes up beside me. “The morning I first took the weight out of this stone, the rest of them stayed at the city end. By then we'd fought so many wars for the closest place to worship that some of us couldn't name the first one. Now we were going to have to learn to stand together on the same stone. I told them I'd go out to the end and see how close I'd brought us. I put the heel of my hand on that last spear there. There was room to get a finger out as far as the band. I remember the gold had dents in it. You can't see the little ones from where we stand to sing.”
+A swallow came down from the Crown, skimmed a puddle in the square, and went up again.
 
-He puts his hand beside mine on the rail. The flare on the passing shells has gone soft and I can see his fingers again.
+Orsen said, “The moment you put your hand on it, you forfeit our protection.”
 
-“I thought I'd touch it,” he says. “I thought I'd come in and tell them what I'd found. Then I got to thinking that even if the whole Step came away, I could take the weight out of every stone and every person down there. I could bring them up hip to hip in midair. I tried to think what I would do if the sky itself began to change. In my head I had them all waiting for me to set them down, and I couldn't find a place for the first foot to go. And then I shut my eyes. I'd gone up to the end on both feet and I came back on my knees, with my palms flat to the stone the whole way. There are people in the choir who think I went down like that because I heard the gold speak. I let them think it. All I heard was my own breath.”
+“From what?”
 
-He lets go of the rail. Somebody way back in the crowd calls out that she's lost a shoe. The Last Light looks around sharply and in the quiet that follows I can hear a shutter knocking down on Wren Street.
+His fingers closed on the edge of the table. Neri knew those hands. He’d warmed them in his armpits before washing her hair when she was little and there’d been ice in the basin.
 
-“I wish I'd been here when you went out,” I say. “I'd have liked to look over your shoulder before you shut your eyes. You could stand with me now. You could have both your hands on the stone if you like and I'd try it. You could see what it does.”
+“From us,” he said.
 
-He looks at me for long enough that I close both hands on the rail. I can smell the burnt juniper all the way out here. I could go back to the brazier, set it upright, ask for some coals. I think he'd let me do that much without another word.
+She had meant to give a speech if it came to that. She’d practiced while carrying laundry across her room, stopping each time she thought of a better word. All she could remember now was that she’d decided against *cowards*.
 
-“Turn around now,” he says, with his voice as low as it will go and still carry to the city end. “You'll walk back beside me. Nobody will put a hand on you, nobody will ever be able to say we drove you off this stone, and tomorrow you can come out here again if all you want is the view. I'm offering my arm, Edri. I don't want you dead.”
+“Orsen,” she said. “That child asked a good question.”
 
-He holds it out. I want his hand and I've opened mine on the rail to take it. We could go back down the Step, set the brazier upright, and then I could ask him if he ever wants to see the dents again. I try to imagine how much of the way we can go with our arms linked before our shoulders get in each other's way.
+He got up. She ran.
 
-Over his sleeve, light spreads out in the fine strokes it makes on the spears just before the band comes back. There must have been thousands of times when somebody stood where I am and saw the light go like that. I could leave it to the next person who sees it. Tomorrow I'd come for the view and have both hands on the rail when the band went by. I'd remember how this hand was open and empty, close enough to put on the gold, and how I'd put it in Orsen's instead.
+She was a poor runner. Her sandals slapped the marble and one came off halfway across the square. Behind her she heard the scrape of Pel’s folding chair and his indignant *oh*, as though this were an inconvenient time for the hearing to end.
 
-I step around the spearhead. I have had the width of the gap wrong from behind the rail. I have to put my toes at the very edge to get my hand where the band will pass. There are Orsen's dents, each with its grain running down to the bottom. I feel the heat in the middle of my palm. Orsen is still holding one arm out when I put my palm on the band and push.
+The plinth had seven steps. She climbed six before Orsen called her name, and the seventh because he said it the way he had when she used to leap between the banisters at home. There had always been a moment just after, when he’d had to catch her, when the two of them laughed.
 
-The band moves the breadth of my hand. Then the gold is going so fast the dents are gone and the heat goes out of it. I take my hand away. I have a little crescent of dirt on the heel of my palm and in the first instant I think of washing it off and coming out to do it again.
+She reached up. The ring turned. The little tongue slid over the pad of her thumb, and she pushed.
 
-The sphere inside the band goes end over end. It brings the next shell round with it, and for the length of the turn I can look into the center, where the smallest sphere hangs with a point of light at either pole. I look for the stars in their grooves and get a glimpse of a whole row in the turning ribs. All the cages go the same way at once. They fold through the spars and out across the sky in panes with rose and green at their edges and violet where the corners cross. I watch one thin edge travel the length of Wren Street and go out over the neighborhoods past it. Before my hand has cooled there is a line of light around the far rim of Vessale, and all above that line is black water.
+It took about as much effort as a door latch.
 
-The sea stands upright. The waves go up it. I tilt my head almost to my shoulder and the small waves begin to look as if they could break on a beach. The roofs down on Wren Street turn over in the corner of my eye and I have to straighten up again. At the height where I'd expect the evening star, a wave goes over and rips into white along a length of water bigger than any street I know. I wait to hear it break. Down here I can hear the loose end of a banner ticking against the iron of the rail.
+The Crown stopped.
 
-The foam stays high up where the wave left it. Farther down there are two lights I take for whitecaps till the next wave takes them out of sight and I see them come out on the other side, as steady as before. There's a space of clear water ahead of them and I'd give a great deal to be able to put my face where I could see into it. All I can think is that there must be another pair behind them, and when I see it I start counting.
+Every swallow fell out of the air. Neri flinched, but inches above the paving stones they turned together and flew sideways into the gold. Their wings kept beating. She could see the pink skin through the thinnest feathers. Then they passed out of sight.
 
-A sheet of rain comes across the gap and strikes the tip of the Step. It hits me across the mouth. It's cold enough to hurt my teeth and it's salt. I put a foot back and get hold of the first spearhead I can reach. The spray is already curving up when a second sheet comes through. Down on Wren Street the shutters are opening all together. Smoke still rises out of the white chimney. Drops of water that get as far as the smoke curve out of it and streak back upward toward the sea.
+In the space between the second sphere and the third, something had opened.
 
-Orsen has both his hands out in front of him, with water on the inside of his elbows. He curls his fingers and pulls sharply down. Knees come down hard all the way back to the city. The shock goes through the Step and my arm takes my weight on the spearhead. There is a terrible noise from one of the clay sellers, a noise made with her teeth together. The rain keeps wheeling up. Some of it runs right past Orsen's knuckles and he turns his hand to look at the empty palm.
+Through it Neri could see a sea standing on end. Rain fell into it from the left. On a strip of black shore, a wave broke and drew back, and where it had wet the stones a row of windows lit one after another, deep below the beach. Something moved behind them. The windows were far enough apart that it took Neri a moment to understand she was watching the same shadow pass each one.
 
-Orsen leaves that palm open and uncurls the fingers of his other hand. The pull on my legs ends. A tray of votive weights goes over and spills down the stone. People get up with a hand on the rail or on their neighbor. The goddess of the Last Light lifts the silver off her mouth. She has to pull at it. There's rain running along the edge of her veil in one long strand.
+“Oh,” she said, and laughed once. She’d always imagined she would say something clever if she were the first to see a thing.
 
-“Keep us in the dark to come,” she sings. There is a place after that where she waits for the answer. A few of the singers' mouths are wide open as if they might be singing already, and their eyes follow the white water. I've always thought she sounded quite glad to be going into the dark. She draws the veil down as far as it will go. “Give them their knees, Orsen. Give them the weight they know.”
+The rain began to turn in the air. The drops nearest the opening came through and struck the square. One hit the temple steps, and all down the steps the marble took on the creases of an old woman’s palm. The lines went deep. Neri could see grass growing at the bottom of one.
 
-Orsen lowers one open hand and puts the weight of the blessing back into the worshippers' legs. One of the singers reaches for the rail too late, her knees already folding. I wait for the tug at my shins. I put a foot around the last spearhead and it goes just where I mean to put it. I see a man put his hand up to cover his wife's head as they go down together and then take it off again so she can see. The man and his wife are kneeling in the places worn for them. People are kneeling all the way down the Step, with their faces turned up into the rain. A man slips on a clay weight and the god with the sheaf catches him. Other gods along the rail reach out to steady the people on both sides. I can see straight back to the paving at the city end.
+Orsen raised his hand. “Be still.”
 
-I come away from the spearheads toward that paving. In the place where I knelt for the blessing I turn to see whether the first pair of lights is still there. It has come up nearer the surface. There's a dark shape below it and I think it might be carrying them. I beckon to Orsen with the hand that touched the gold. He looks at the dirt on my palm. He takes my hand, with his thumb beside the little mark, and turns us both toward the paving. I go a step with him.
+The drops hung motionless.
 
-“Look up, Orsen. There are lights moving under the water. You can see them from here.”
+Then, one by one, they began moving again. Orsen’s hand was still up. Neri had seen him hold a whole summer storm in place while a farmer brought his hay in. She had never seen him use both hands.
 
-He stops with one foot ahead of mine. I feel his hand move in mine as he leans back to look. His eyes go up with the foam. His thumb stiffens against my palm. I wait for him to look past the white, into the water where the lights are. He lets go so fast my fingers go right on trying to hold his. I'm still holding my hand out when he gets his eyes down to the stone and puts his palm flat on it. The weight comes back into my shins. My legs go loose the way they did for him when I was little, and I'm waiting for the stone to meet them gently when my knee hits the back of the hollow and something in the joint goes with a snap I can hear through the bone.
+He used both now.
 
-The woman whose husband covered her head gets straight to her feet at the sound. The god with the sheaf looks from my knee to the water. He leans back till the spearhead in his fist begins to bend. When he straightens he has his whole back to the sea. I have both hands down. I can go the whole way to the city if Orsen lifts the weight for long enough to let me up. The paving is clean and dry at the far end, and from where I am there's a split in one of the flags. I'll step over the split. I'll keep right on walking.
+Something below the shore passed the windows a second time. This time there were fingers against the glass.
 
-“Let me up, Orsen. I'll walk in beside you.”
+“Close it,” Orsen said.
 
-His hand stays flat. There's time to take several breaths in which nothing hurts any more than it did. I've got most of myself on my hands and there's one good foot. I want to tell him how much my knee hurts. I want to see the shape carrying the lights. If I slide one palm a bit farther back I can tip my face up without moving my knee. I get as far as seeing the foam overhead and the stretch of water where the lights ought to be.
+Neri tried. The tongue had gone flat against the ring. She pulled at it with her nail and felt a tug behind her breastbone. The opening widened by a finger’s breadth.
 
-The goddess of the Last Light lifts one hand toward the water. The feast lamps go out all along the Step, as far back as the market stalls. The white of the water goes on moving across her face. She puts her other hand up too. She keeps closing her fingers on the light and opening them again, faster than I can count.
+She took one breath, then another. With each beat of her heart it widened a little more.
 
-“Last Light,” Orsen says. He looks across me to the god with the sheaf. “Come down here. Both of you. Help me kill her.”
+“Get me down,” she said.
 
-Orsen shuts his eyes. His fingers spread against the stone.
+Orsen was already on the steps. He put an arm around her waist and pulled. She felt the tug again. The gold was clear of her fingers, and yet something inside her stretched toward it. Orsen managed one step backward. Neri screamed. He set her down so fast her heels cracked against the stone.
 
-He puts more weight on me and I get my elbow up to shield my face, and the stone catches the side of my mouth even as my arm makes a turn that an arm can't make, and there is a white bit sticking through the cloth of my sleeve. I try to get the sleeve over it. The air goes out in one rough rush, and by the time I hear it come back in a wet patter I've got two teeth loose against my tongue. A bubble of blood sticks to my chin and bursts against the stone.
+The next drop struck the goddess of the harvest on the shoulder. Her arm blossomed into wheat. She watched the grain ripen and bow. Then she gathered it to her chest with her good hand and ran.
 
-The iron cracks at the rail as the god with the sheaf breaks off the spearhead he bent. When he kneels beside me with it he still has his back to the water. The iron knocks twice against the stone before he drives it into my side. I try to get my hand around his. Something warm comes down the side of my body and my wrist slips in it.
+There were shouts from the houses around the square. Istren glanced back toward the eastern arcade. His daughter had a bakery there. Neri could smell the morning bread.
 
-The Last Light comes down beside my face and lays the silver of her veil across my mouth. I think she's going to wipe it. The silver pulls at the air left in my chest. I open my mouth wider and the breath goes on going out, even when I try to draw it in. The silver goes dark with my blood where she holds it.
+Orsen put his hand flat against her chest. She knew what he was counting.
 
-If I could get a finger under me I could leave a little room, just the width of a finger. My lungs are trying to make room for themselves and all they do is push back against the stone. Orsen is still pressing. I know it because I feel the lowest of my ribs give and then the ones above it come apart one after another. The ends go in. My mouth fills again around both loose teeth and I have to try to breathe through it.
+“Sava,” he said. “Bring your hammer.”
 
-There is a strip of the sea I can see without lifting my head. One of the pairs of lights comes all the way across it, with an extra light moving a little way behind. I can't see what's carrying them. There is blood between my hand and the edge of the stone. It swells out, clings, and lifts in long strings into the strip of light. My right hand is lying open with the little dirty mark showing. I want to pull my fingers in. I get one of them to scrape the stone and I am surprised by how much I need to do the same with the others.
+Sava looked at him. Then she looked up at the Crown.
 
-Edri's heart stops under Orsen's weight as the light behind the pair reaches clear water.
+“Her,” Orsen said.
+
+Neri caught hold of his sleeve. “You don’t know if that will close it.”
+
+“Put her heart back afterward,” he told Sava.
+
+“Do you know?” Neri asked.
+
+His eyes came back to hers. “Lie down, love.”
+
+She tried to get past him.
+
+He struck her across the face with the heel of his hand. She went down hard on the edge of the top step. Something small and white slid out of her mouth. For a moment she thought it was a shell from the beach she could see through the Crown. Then her tongue found the gap.
+
+Istren reached for her ankles. She kicked him in the chin before he got hold of both. His eyes were watering when he put his knee across her legs.
+
+“Neri,” he said. “My girl is back there.”
+
+“I know,” she managed. She used to deliver the girl’s prayers herself. There’d been a year when she’d prayed for a pony every morning. Istren had known perfectly well. He’d been saving up for one with spots.
+
+Orsen pinned her wrist under his knee. He nodded to Sava.
+
+The first blow caved in the left side of her chest. She felt her ribs give separately, in quick little snaps. She tried to scream and got a bubbling mouthful of blood. Istren flinched when it spattered his cheek. He kept his weight on her legs.
+
+Above them the opening faltered. The rain drew back as far as the lip.
+
+“Again,” said Orsen.
+
+Sava’s hammer slipped in the blood. It hit the step and threw a chip of marble into Orsen’s eye. He swore, a plain little household word. It was the word he used when the kettle burned him. Neri found she was still holding his sleeve with the fingers he’d left free. It took her a while to get them open.
+
+Sava drew back. The hammer came down. Neri’s chest split under it. Blood ran down the steps and under Istren’s knees. Her bare foot scraped twice against the stone. She was trying to turn her head far enough to see the windows one more time.
+
+There they were. All the way down the black shore, lights were coming on.
+
+Her heart gave one ragged beat. At the edge of the opening, a swallow came through with a wet wing and landed on the plinth.
+
+Neri died looking at it.
+
+For a little while everyone could smell bread burning in the bakery. Then Istren let go of Neri’s legs. Sava knelt, set her hammer aside, and laid both hands inside the ruin of Neri’s chest. She had made hearts from clay and slag. She pushed the broken bones back under the skin. She pressed until blood warmed her fingers again.
+
+The heart she made beat. Neri stayed dead.
+
+Istren called her by the name he’d been given to use at the gates. He called three times, then got up and went to find his daughter.
+
+The rain had stopped coming through. A single drop hung on the seam of the inner sphere. Orsen watched it for so long that Pel came out from under the table and climbed the steps to stand beside him.
+
+“Is it closing?” Pel asked.
+
+Orsen opened his mouth. The answer almost came out. There’d be a word for what they’d done by morning. Sava would find it in an old hymn, or Istren would remember hearing it in a dream. Orsen knew how to help them. He’d had practice.
+
+He looked down at Neri. One of her hands lay palm up on the step, as if she’d been caught out in the rain and wanted to see how hard it was falling.
+
+“I don’t know,” he said.
+
+The swallow took off. It circled the square, came back, and flew through the opening. Far below the shore, one of the windows went dark. Then another. Something was moving toward them, putting out the lights as it came.

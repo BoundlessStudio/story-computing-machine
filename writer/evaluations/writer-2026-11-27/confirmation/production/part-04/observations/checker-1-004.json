@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The bus was “carrying thirty-one people.” After “one woman” got out through the window, she said “there were thirty-one left.” Removing one from thirty-one leaves thirty.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21eb0-3782-7fa3-9ae7-1570db4adf0d",
+  "duration_ms": 6917,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "d30820ef7a4538a22dd2469660beadbf9e698ddb4a8674a8e3688515cd99eb03",
+  "started_utc": "2026-11-27T20:26:34+00:00",
+  "finished_utc": "2026-11-27T20:26:41+00:00"
+}

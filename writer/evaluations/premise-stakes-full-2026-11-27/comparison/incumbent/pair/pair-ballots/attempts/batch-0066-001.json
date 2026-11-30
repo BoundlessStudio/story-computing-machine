@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-27T21:58:44+00:00",
+  "finished_utc": "2026-11-27T21:58:59+00:00",
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s4-033409",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-033483",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-033972",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s4-034469",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    }
+  ],
+  "request_sha256": "e839af115f5f77fcdcc60db3d25ea1f2ed42565268df2adead64e6e8c5aa3bc7",
+  "error": "Voided a Codex reading that invoked a tool"
+}

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"Len is already “halfway out of number eight” when he reaches back and Elsie comes through “with her hands clenched around his wrists.” The later account says he “pushed her through ahead of him.”\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e8f-2471-7f02-8ac1-1fefa2423eae",
+  "duration_ms": 7118,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "a3fdbfb5a8efa497fe72b660ea4d48efdce3a36ae63c3208ddf8436b9c42619e",
+  "started_utc": "2026-11-27T19:50:26+00:00",
+  "finished_utc": "2026-11-27T19:50:34+00:00"
+}

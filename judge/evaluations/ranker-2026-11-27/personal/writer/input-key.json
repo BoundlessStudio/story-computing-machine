@@ -1,0 +1,41 @@
+{
+  "mode": "reader",
+  "model_sha256": "7b1bef3353246863bed88a499b0be6b9e1ff34709ec02c192681620a966d922d",
+  "inputs": {
+    "machines": {
+      "prompt_sha256": "c4b208f62ee22df83c076f1f9a1003ca223e863f08a9e17de0530704694e0a0c",
+      "stories": {
+        "A": "b14e7f34fc37c8731813d5171a15eff3c3130ab56c7b5238834a587858a07202",
+        "B": "77a9807e7721123c292f24f15cfb247d57585ec868c6db3aa83abca3e04c986c"
+      }
+    },
+    "body": {
+      "prompt_sha256": "b2239e1270816a6ace42ce3b0271e8bd23fc63a6c38021b6e9343cf4f5463282",
+      "stories": {
+        "A": "8b0389497560ef62b19782c5a0a3676a9f42561d22ecd0277ac37d0d27ef3316",
+        "B": "22e814e0a8f9c2cddb68f5908a5dab410c8aa886fa2b1cd10a4c559b87bdef07"
+      }
+    },
+    "town": {
+      "prompt_sha256": "7984ced99e705338607dc5faa415f7c0e191a38132d92a8b5c3f19433776a711",
+      "stories": {
+        "A": "948ae94ae49bcb5acb6a85f5f78c04abe8d683ab81e3353bf3309d52e76cf7a2",
+        "B": "557cf201093f40cf1d806faaf058fdd5bc80e6d31b2d9fcc5cf8343a794a02f6"
+      }
+    },
+    "briefcase": {
+      "prompt_sha256": "d2e529dc5e2a4e5e45c42ef8ff8fa702fc0ca99a68073e4845b002a8177e90ef",
+      "stories": {
+        "A": "b1056ab42ebe5a311e1cdddc34d85342dd52e9a30b102a9035914b81ea6c6d03",
+        "B": "89062df3b63288806458d17d32ccf0c752f4ad1197864981b521692378d35723"
+      }
+    },
+    "dragons": {
+      "prompt_sha256": "1a5f21a0a1aa95f7d56382f3a6484b6154598044296bd355a4f46009e4e47555",
+      "stories": {
+        "A": "76b5b24cebb8b9b64ff53d8b877888c3417c75572994463e656d63007dedee27",
+        "B": "2e6cb9a104a8c34cf1fc2d4576e4b8e229aa42a15a535c93e4a2c1fff742c96f"
+      }
+    }
+  }
+}

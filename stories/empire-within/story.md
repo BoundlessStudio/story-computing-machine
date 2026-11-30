@@ -1,447 +1,229 @@
----
-title: "Nobody Spends Her Name"
-slug: "empire-within"
-created: 2026-08-16
-created-at: 2026-08-16T08:57:40-04:00
-canon: false
----
+The police said Danny Bell died at eleven sixteen. It was eleven ten, and Danny wanted another piece of pie.
 
-# Nobody Spends Her Name
+“Finish that one first,” Inez said.
 
-By the time the runner bled through the second towel, Elspeth had been awake for seventy-six hours and somebody had learned to write with her hand.
+He looked down. He’d eaten the filling and left the crust in a neat little wall around the plate. He was nineteen. Inez had four years on him and, at the moment, considerably less sense than God gave a dog. She’d just tried to light the filter end of a cigarette.
 
-She was twenty-three. The runner had been old enough to carry her on his shoulders when she was small, and he had spent his last strength crossing two hostile rooms to put the papers at her feet.
+She put it down and reread the statement.
 
-He lay between the desk and the locked door of her private room, one shoe gone, breath bubbling thinly in his throat. Rain shone on the boards beneath him. He had come in through the back stairs, past three men who were supposed to stop a dying man before he reached her chair. One of those men now stood outside with his nose against the wall. The other two had left their posts on an order carrying her name.
+At approximately 11:16 p.m., I witnessed Inez Vale shoot Daniel Bell in the kitchen of the Mariner Social Club.
 
-The driver kept pressure on the runner's belly. She was twice Elspeth's age, gray beginning at her temples, sleeves rolled above old burn scars. She looked up once and shook her head.
+The kitchen was correct. The blood on Danny’s collar belonged to one of the policemen Leon had taken him from. The pie was cherry.
 
-On the desk lay two folded orders and a police deployment notice. The orders carried Elspeth's authorization marks, the phrases her crews expected, even the blunt little diagonal she cut across a date when she was angry. One sent four men toward the older rival's daughter. The other sent another crew after his younger son. The police paper promised a public-safety operation six minutes after the murders were meant to begin.
+“Who gave you this?” she asked.
 
-Six minutes: enough time for both houses to answer in blood, not enough time for either to clear its rooms before armored police arrived to collect guns, records, and whichever survivors could still be bought.
+“Frankie.” Leon sat across from her with his big hands flat on the table. “Said I could sign it now or they could find somebody who saw me do it with you.”
 
-The runner caught Elspeth's wrist. His nails were blue.
+“And the other pages?”
 
-“Not yours,” he said.
+“Underneath it on his desk. I figured if I was already fucked, I might as well read them.”
 
-“I know.”
+There were eleven names. Captains, collectors, the woman who ran Inez’s card rooms and knew which councilmen cried when they lost. Beside each name was an address. Three of those addresses belonged to people who’d moved their families since the trouble started on Tuesday. They’d given the new ones to Inez and Uncle Frankie.
 
-His grip tightened as though she had misunderstood. “Said your voice—wouldn't count.”
+Beside Leon’s name someone had written *cooperating witness*.
 
-His hand opened. The driver felt for a pulse anyway.
+“You could’ve been home by now,” Inez said.
 
-Elspeth read the first order again. The letters crawled out of line, then settled. Her eyes burned. Behind them, something small and black kept beating its wings.
+“Yeah. I’ve been trying real hard not to think about that.”
 
-“The teams,” she said.
+Through the kitchen wall came the scrape of chairs. In the front room, Frankie was setting out coffee for the midnight truce. Three nights ago somebody had killed a Bell collector in Vale territory. Last night the Bells had answered. Inez had spent the hours since talking grown men out of killing people they’d known since grade school. She’d thought Frankie was doing the same.
 
-“One car answered,” the driver said. “Already moving. Second won't pick up. We have a man following the first.”
+“Does my mother know?” Danny asked.
 
-“Get the lieutenant.”
+Inez checked the wall clock. Eleven fourteen.
 
-He was brought in by his collar. Twenty-eight, broad through the chest, and so frightened his teeth clicked when he saw the runner. He had used Elspeth's desk all afternoon while she settled trouble on other floors. He knew where the blank orders were kept. He knew which drawer held the seals.
+“She’s about to.”
 
-Elspeth struck him across the brow with her pistol. He went down on one knee. Blood threaded into his eye.
+Danny reached for his pocket and found it empty. His wrists were banded purple where the cuffs had been. Inez pushed the kitchen phone toward him and turned away while he dialed.
 
-“Who opened my room?”
+“Ma,” he said, and then he couldn’t say anything for a while.
 
-“Nobody.”
+Inez went to the back door. Leon caught her elbow before she opened it.
 
-She hit him again, lower. “Try it without the lie.”
+“Benny’s out there,” he said. “So are the twins.”
 
-His phone began to ring. He flinched toward it, then stopped himself with both hands in sight.
+“Those are my men.”
 
-The driver checked the screen. “First car.”
+“I know. I was there when you paid for Benny’s new teeth.”
 
-Elspeth held out her hand. The lieutenant gave her the phone. She put it on speaker.
+Through the glass she could see him. He’d taken a bottle to the face getting her out of a club. Now he stood in the alley with his coat open and both hands where she could see them. He looked up and met her eye. Then he looked at the ground.
 
-“Turn around,” she said.
+Inez let go of the door.
 
-Road noise filled the answer. A grown man breathing through his nose. “We were told you might say that.”
+Danny was still on the phone. “No. I know what you heard. You’re hearing me now.”
 
-She looked down at the lieutenant. “By my lieutenant?”
+He held the receiver out to her.
 
-The man did not answer.
+“Inez,” Dora Bell said. Her voice was so even that Inez could hear a turn signal clicking behind it. “I’m two blocks away. If you have a price, tell me before I get there.”
 
-Elspeth's attention slipped. For two seconds she stared at the dead runner's bare foot and could not remember which killing she was stopping.
+“I need you to come in alone.”
 
-“Which target?” she asked.
+“I’m his mother. I’m not an idiot.”
 
-“The daughter,” the driver said.
+“I’ve got one of my own men at the back door waiting to kill me, and I don’t know how many are in the front room. Pritchard’s people are outside. They’ve already written down what happened.”
 
-“Which target?” Elspeth said again, into the phone.
+“What happened?”
 
-“The daughter. But the underboss said your voice doesn't count if you call direct. Said you'd been awake too long and someone might have you at gunpoint.”
+“I killed your son. You came to kill me. The police did their best.”
 
-The lieutenant wiped blood from his eyebrow. His breath went out of him all at once. “He told all the floor leads that yesterday. Called it a continuity rule.”
+The turn signal clicked three more times.
 
-Elspeth looked at him. The underboss had built her authorization phrases years ago, when her feet had not reached the floor from the office chair. He had never needed her drawer. He had only needed everyone to believe he could speak for her when she was weak.
+“Where is he?”
 
-“Boss?” the man on the phone said.
+“Eating pie.”
 
-The pistol grip had gone warm in her hand. “Turn the car.”
+“He had dinner.”
 
-“I need to know which voice—”
+Danny, close enough to hear, said, “For Christ’s sake, Ma.”
 
-“Mine. Turn it, or the car following you puts you in the road.”
+Dora breathed out. Inez closed her eyes for the length of that breath. It felt wonderful. She could have done it for a year.
 
-Silence. Then the distant click of an indicator.
+“Pier Nine,” Dora said.
 
-The driver listened to another phone. “They're coming back.”
+Inez opened her eyes.
 
-Elspeth lowered her gun. The lieutenant stayed on his knee.
+“You want me to leave my people on the curb while I walk into a room full of yours,” Dora said. “You’ll give me Pier Nine in front of the other bosses.”
 
-“Stand up,” she said. “Find the second team.”
+Half the money Inez earned came through that pier. Her father had made her learn to drive there, in a station wagon with a door he had to hold shut on left turns. Frankie had stood on the dock pretending to direct a plane in.
 
-He stood. No thanks. That helped.
+“Yes,” Inez said.
 
-* * *
+Dora hung up.
 
-The driver took the long sedan south through rain, one hand on the wheel and one pressed to an earpiece. The lieutenant sat beside her with a towel against his eyebrow. Elspeth rode in the rear, the orders flat across her knees and the dead runner's blood drying in the creases of her hand.
+Inez folded the statement and put it in her pocket. She gave the list of addresses to Leon.
 
-The underboss did not answer any of her calls.
+“Call whoever you can. Tell them to get their families out.”
 
-The older rival answered on the first ring.
+“Where are you going?”
 
-“My daughter is alive,” he said. His voice moved slowly. It made room for every word to become a precedent. “My son is not at home.”
+“To get my teeth back.”
 
-“My first car turned back.”
+Benny was still looking at the ground when Inez knocked on the glass. She held up a hand before he could reach inside his coat and raised her voice enough to carry.
 
-“Then one of my children has not been murdered by you.”
+“Your address is on the list, Benny. The new place with the blue steps.”
 
-“Bring your daughter to the old athletic club. Basement pool. Keep her where you can see her; my second car isn't answering. We'll come in the south doors.”
+His eyes came up.
 
-The driver looked at Elspeth in the mirror, then shook her head. “South doors give him the gallery.”
+“Call your wife,” Inez said.
 
-Elspeth heard only *give him* and almost snapped at her. Then the rest arrived.
+He didn’t move until she turned away. Then she heard him tell one of the twins to give him a fucking phone.
 
-“East service door, then,” she told the rival. “That one's ours.”
+Dora called back from the curb. “I can keep my people in their cars till the meeting. You make sure those two West Ward bastards are there to hear you.” At eleven fifty-eight, Inez took Danny into the front room.
 
-He was quiet long enough for the rain to fill the car. “You used that door last time.”
+Frankie had set out the good cups. That stung worse than it should have. They were white with a little gold ship on each one, bought by her grandmother when the club opened. You got the thick brown mugs on an ordinary night. The good cups came out for christenings and funerals.
 
-“So you'll check it.”
+Frankie was sitting in Inez’s chair. The two West Ward bosses sat on either side of him. Deputy Commissioner Pritchard stood by the window, overlooking the street where he expected a war to start.
 
-“I'll check all of them.”
+Frankie saw Danny and put his cup down with exquisite care.
 
-He hung up.
+“Where’s Leon?” he asked.
 
-The driver took the next corner hard. “Second team still dark. One of ours from the first car has a chest wound. The daughter's people put rounds through the back glass before it turned. He needs a room now, not after.”
+“You were going to send him home,” Inez said. “I thought I’d give him the night off.”
 
-“Bring him to the club.”
+The front door opened. Dora Bell came in without a coat. She crossed the room and took Danny’s face in her hands, turning it toward the light.
 
-“He's leaking bad.”
+“Whose blood?”
 
-“Then bring the man who knows how to keep him alive.”
+“Somebody else’s.”
 
-The driver relayed it without arguing. In the front seat, the lieutenant called one number after another. Each time he said only, “Report,” listened, and ended the call. Older men had laughed when Elspeth first put him on a floor. They no longer laughed where she could hear it. Tonight he looked sick enough to be nineteen.
+She kissed him on the forehead. Danny put both arms around her, and for a second she looked as if he’d knocked the wind out of her.
 
-The ward captain answered on Elspeth's third attempt.
+Then she said, “Inez. The pier.”
 
-“I understand there may be heightened activity,” he said. “Any deployment in the district would be an independent response based upon credible indications of an imminent disturbance.”
+Frankie leaned forward. “Dora, take your boy and go home. I mean that kindly.”
 
-“Come to the club.”
+“I’ll take it kindly after I hear about the pier.”
 
-“That would create an appearance of coordination which, given the sensitivities—”
+“Pier Nine is yours,” Inez said. “Starting now. You two heard me?”
 
-“Say it again.”
+The West Ward bosses nodded. One of them took his hand out of his coat and laid it on the table.
 
-He started again from the beginning. Jurisdiction. Officer readiness. Unverified complaints from responsible residents. His words arrived ironed and folded, each one hiding the same dirty shirt.
+Frankie looked at her. “You can’t give away everything every time somebody puts a child in front of you.”
 
-Elspeth closed her eyes. The black wings beat behind them, and the second telling slid past her as the first had. “You have the paper I have.”
+Danny let go of his mother.
 
-He stopped.
+Inez took the folded statement from her pocket and set it beside the sugar. Dora read it first. She got as far as her son’s name before she pulled up a chair and sat down.
 
-“Basement pool,” she said. “Before your operation starts. Otherwise every house you ever took money from gets a copy before the first shield reaches a door.”
+“Your people can still be home by one,” Inez told Pritchard. “Call them off.”
 
-“Threats against public servants are taken seriously.”
+Pritchard drew the curtain back an inch. Across the street, men from both crews were getting out of their cars. Benny stood between them, talking into a phone with a finger jammed in his other ear.
 
-“Good.”
+“You pay me to keep this city quiet,” Pritchard said.
 
-She ended the call.
+“I pay you because when you get bored you find teenagers to arrest. Call them off.”
 
-The lieutenant twisted around. “Found the second car.”
+Pritchard let the curtain fall. “Officer Mendez.”
 
-“Where?”
+The policeman beside the door straightened.
 
-“Two streets off the club. Front seats empty. Nobody's looked in the back yet.”
+“Take Ms. Vale into custody.”
 
-“Fuck.” The driver pressed harder on the accelerator.
+Mendez looked at Inez. She remembered him at thirteen, sitting on the cellar steps with his sister asleep against him, both of them barefoot because her father’s men had taken them out of bed. She’d gone back for shoes after she unlocked the door. It was February. At the time that had seemed like the kind of thing an adult would remember to do.
 
-* * *
+“My sister had her baby,” Mendez said.
 
-The athletic club had been closed long enough for the foyer mirrors to wear gray skins. Below, the empty pool sank through the basement like an opened grave. Rainwater had collected in the deep end. Broken lane markers hung from rusted hooks, and the painted depth numbers on the tile had flaked down to single digits.
+“Yeah?” Inez said. “Everybody all right?”
 
-Elspeth entered through the service door with the driver, the lieutenant, and four others. One of the others was carried between two men, his shirt black over the ribs. Nobody asked where to put him. They laid him near the locker-room wall, behind tile and concrete, and the driver knelt to hold him still while another man worked.
+“Little girl. Everybody’s fine.”
 
-The older rival arrived across the pool deck with nine armed people and his daughter. The daughter looked older than Elspeth by perhaps five years. She wore a dark raincoat and held her pistol low, not hidden. Her father did not place her behind him. When one of his men tried, she stepped aside and the man let her.
+He stayed by the door.
 
-The rival stopped beyond the diving board. His people watched Elspeth's hands, the doors, the gallery above. None watched her face for signs of childishness. That insult had been beaten out of them somewhere else.
+Frankie looked around the table. The men he’d expected to back him had become very interested in the paper beside the sugar.
 
-“Where is my son?” he asked.
+“Is that the part you remember?” he said to them. “The shoes? She could’ve opened that cellar and let those kids run while her father was upstairs eating dinner. She came up to this room, put the key on the table, and asked him what he’d do if she let those kids go. She wanted you all to hear him say it.”
 
-“Not with my people.”
+Inez remembered her father wiping butter off his thumb. She remembered giving him a second chance to answer, because she couldn’t bear the first one.
 
-“That's not an answer.”
+*I’ll bring them back,* he’d said.
 
-“It's what I have.” Elspeth put the two orders and the deployment sheet on the wet tile. “A man bled out on my floor bringing me these. My marks. I didn't write them.”
+That was when she’d pointed the gun at him.
 
-His daughter looked down but did not approach. “Your car reached me.”
+“You stood up for me that night,” she told Frankie.
 
-“It turned.”
+“I stood up because you were seventeen and nobody else was going to go over and take the gun out of your hand.”
 
-“After it showed itself.”
+“You could’ve gone home,” Inez said.
 
-“Yes.”
+“Where the fuck was home supposed to be after that?”
 
-The rival looked at the papers on the tile and did not pick them up.
+His chair scraped back. Inez saw the gun in his hand about the same time Dora did. Dora shoved Danny down. Frankie’s shot broke one of the good cups. The second made him sit hard in Inez’s chair.
 
-The ward captain came in with two plainclothes officers and irritation arranged on his face. He saw the rival's force, then Elspeth. The irritation thinned.
+For a second Inez thought somebody else had fired it. Then she felt the gun in her hand.
 
-“This gathering is exactly the kind of escalatory event our planned visibility was intended to discourage.”
+Frankie looked down at himself. His mouth moved. She went around the table and knelt beside him because she thought he might be trying to tell her something about the men outside, or the list, or one last thing he’d done that she’d have to spend the rest of the night putting right.
 
-The rival's daughter gave a short, unbelieving laugh.
+“Your ear,” he said.
 
-“Planned visibility,” the captain repeated, softer. “A limited intervention to ensure that any emerging conflict remains contained and does not migrate into residential areas.”
+A piece of the cup had nicked her. He touched the spot with his thumb, the way he used to test her forehead for fever, and she put her hand over his to hold it there.
 
-Elspeth pointed at the deployment sheet. “You sent that before there was a conflict.”
+By the time the sirens went quiet outside, he was dead.
 
-“I don't authenticate material in criminal possession.”
+Inez stayed on the floor another few seconds. Pritchard answered his phone. In the quiet she could hear the man on the other end. “Still want us down at the pier, sir?” Pritchard looked at Dora.
 
-“Pull the raid and you keep your rank and your pension. You don't, the paper goes out and you're standing here when your men come through the doors.”
+Inez got up and stepped around the broken cup. “Call them home. Everybody.”
 
-“Units already deployed operate at the discretion of the commander on scene. Any recall at this stage would require a documented change in circumstances, which I am not presently in a position to—”
+One of the West Ward bosses pulled his chair close enough to hear both sides of the call. “You heard her,” Pritchard said. “Call it off across the city. Send everybody home.”
 
-“And you,” the rival said to Elspeth, as if the captain had stopped speaking. “If I walk out of here with no payment, every man who carries your seal learns two things. That my family can be hunted. And that afterward I will come to a meeting and talk.”
+Outside, the Bells started their cars. The Vales watched them go. There was some yelling, and somebody kicked in a headlight, and that was the gang war the city got.
 
-“Take payment from the man who spent my name.”
+Near dawn, Leon came back into the kitchen and found Inez with a dustpan full of pieces of the gold ship. “Last one just called in,” he said. “Benny’s wife made him go back for the cat.” He took the dustpan from her and set it on the counter. Then he put a piece of pie in front of her.
 
-“Put him in front of me.”
+“Danny ate all the cherry,” he said. “That’s lemon.”
 
-A door opened in the gallery.
+“Frankie hated lemon.”
 
-The underboss leaned over the rail. He had taken off his raincoat and rolled his cuffs neatly, as if he were about to carve a roast. Six of Elspeth's people stood behind him. Two kept their guns down. The others did not.
+“Frankie used to eat it over the sink so you wouldn’t see.”
 
-“There she is,” he said. “We have half the city awake, police moving, nineteen-year-olds in gun cars, and she's holding court in an empty pool.”
+Inez looked at him.
 
-The lieutenant's hand moved toward his weapon.
+“Whole fucking slices,” Leon said. “I don’t know what to tell you.”
 
-“Don't,” Elspeth said.
+She laughed once and covered her face. Leon sat beside her while she cried. He’d seen her do worse things with her hands.
 
-The underboss smiled at the command as though she had performed a trick he taught her. “Give me the pistol, sweetheart. We can still bring this in.”
+After a while she could hear footsteps in the front room. Men who’d waited to see who would come out alive were coming back to ask permission to open their clubs, to move their money, to go home. One of them straightened the chair Frankie had knocked crooked.
 
-“Call off the second team.”
+Leon glanced toward the door. “Want me to tell them to come back?”
 
-“Our people are here.”
+Inez cut the pie in two and pushed half onto his plate.
 
-“All of them?”
-
-His eyes moved to the orders on the floor. “You found both letters. Good. Saves us pretending this can be repaired privately.”
-
-The rival looked up at him. His people raised their weapons by degrees.
-
-The ward captain stepped backward. “I am not party to an internal succession matter.”
-
-“You don't need to be,” the underboss said. “Your operation begins on schedule. We settle the house and give you a quiet district by morning.”
-
-The captain went completely still.
-
-For a moment, every choice in the room showed its edge. The rival could kill everyone across the pool and call it family duty. The captain could let his approaching officers turn the basement into evidence and bodies. Elspeth's people could choose the man who had hired them, fed them, taught many of them the first rules—or the woman in front of the guns.
-
-Then the lights died.
-
-The first shot came from the dark behind the captain. It tore open one of the rival's men at the mouth. Teeth and blood struck the tile. The second shot broke the diving board. The daughter turned toward the gallery, and Elspeth saw the pale blink of a muzzle above her.
-
-Elspeth hit her around the waist.
-
-They went over the pool edge together. The daughter struck the sloped bottom on one hip. Elspeth landed across her and felt a bullet drag fire through the meat above her shoulder blade. Her face hit wet tile. Blood filled her mouth where she bit her tongue.
-
-Gunfire rolled around the empty basin, concussive and directionless. Tile burst in white sprays. A man toppled into the shallow end and landed with his leg folded backward; his scream ended under the next volley.
-
-“My father?” the daughter shouted.
-
-Elspeth lifted her head. Shapes moved against the red emergency lights. The older rival had taken cover behind a pillar. He was firing toward the locker-room door, where two of the missing team had appeared among the captain's men.
-
-“Alive.”
-
-“You're hit.”
-
-“Move.”
-
-They crawled along the pool wall. The daughter dragged one leg. At the ladder recess she turned and fired twice, not at the loudest target but at the shape descending the steps. The shape fell forward, gun clattering into the deep end.
-
-Above them the underboss shouted, “Hold your fire! We are not killing our own over her mistake.”
-
-Some of his people obeyed. Some kept shooting. One man in the gallery lowered his weapon and stared at it, unable to decide which act would make him a traitor.
-
-The driver appeared at the deep end, gray hair loose, one sleeve wet to the elbow with somebody else's blood. “Boss. Locker room's lost. We need the east door.”
-
-“Take it.”
-
-“Need two.”
-
-Elspeth looked up. “Lieutenant.”
-
-He had the ward captain on the floor behind the tiled bench. Blood covered half his face from where she had struck him, and more soaked his shirt at the side. He heard her the second time.
-
-“Lieutenant!”
-
-He glanced over.
-
-“East door. With her.”
-
-The driver shook her head. “He's opened up.”
-
-“Can you move?” Elspeth called.
-
-The lieutenant pressed his hand to his side and nodded once.
-
-“Then go.”
-
-He went. He left the captain down behind the bench and crossed through the shots bent almost double.
-
-The daughter watched him. So did her father.
-
-The captain clawed for his radio. “Units are entering.”
-
-Elspeth pushed herself up the slope of the pool. Her left arm hung badly, but it moved. “Call them off.”
-
-“The scene is active. Withdrawal would expose personnel to unmanaged risk.”
-
-A plainclothes officer beside him took a round in the neck. He clapped both hands over the wound and made a wet, astonished noise. The captain stared as the blood slipped between the man's fingers.
-
-“They come in,” Elspeth said, “they find you standing with him.” She nodded toward the gallery. “And one of yours dead from his gun.”
-
-The captain looked at the underboss. The underboss's attention was on Elspeth's crew, his hands spread as if calming difficult relatives.
-
-“Temporary hold,” the captain said into the radio. “All units maintain perimeter pending threat reassessment. Do not breach. Repeat, do not breach.”
-
-The sirens outside reached the building and stopped there.
-
-The gunfire thinned. The driver and lieutenant forced the east door open, and cold rain-air moved through the basement. Two of Elspeth's wounded crawled toward it. One of the underboss's men tried to block them. The driver shot him through the cheek; he fell choking against the wall, one eye working as his hands searched uselessly for the ruin of his face.
-
-“Enough,” Elspeth said.
-
-She climbed out of the pool with the rival's daughter braced against her good side. Her voice barely reached the gallery, but the shooting had thinned enough for everyone there to hear.
-
-The underboss's people looked down at them. At the daughter Elspeth had pulled under the first shot. At the lieutenant bleeding beside an open door. At the underboss, clean behind the rail.
-
-Elspeth pointed to the man who had frozen. “Put it down or use it.”
-
-His gun hit the carpet.
-
-Two others lowered theirs. One backed away from the rail. The remaining pair turned their weapons toward Elspeth.
-
-The older rival fired. One vanished backward. The other shot first, striking Elspeth's wounded man by the wall, before the driver killed him.
-
-The underboss's face lost its patient shape. He drew and fired at Elspeth. The rival's daughter shoved her aside; the shot broke tile between them. Then the underboss ran through the gallery door.
-
-Elspeth went after him.
-
-* * *
-
-The machinery corridor smelled of rust, chlorine, and hot wiring. Pipes crowded the low ceiling. Somewhere ahead the emergency generator hammered unevenly, loud enough to blur footsteps.
-
-The underboss waited beyond a bend, his back to the generator housing. His pistol hung beside his thigh.
-
-“Look at you,” he said. “We kept you alive all those years so you could bleed out in a condemned basement.”
-
-Elspeth leaned against the wall. The black wings behind her eyes had become a whole dark room. “You sent them.”
-
-“We built the house. We made the arrangements. We paid for every mistake you called instinct.” His free hand opened toward her, paternal even now. “Come here. Give me the gun. The captain wants stability, the rival wants his children, our people want breakfast without a war. I can still give them that.”
-
-“With me dead.”
-
-“Gone. It didn't have to mean dead.”
-
-She heard *had to mean dead*. “What?”
-
-“I said it didn't have to mean that.”
-
-The generator missed and caught again. Beneath it came a smaller sound: rubber dragging once on concrete behind the housing.
-
-Elspeth almost folded it into the noise. Almost.
-
-From the corridor behind her, the lieutenant gasped, “Left.”
-
-A crouched man rose from behind the housing. Elspeth fired toward the movement. His shot went into the ceiling; hers opened his chest and threw him against the pipes. He slid down, trying to hold himself closed.
-
-The underboss moved at the same time. His first bullet went through Elspeth's coat without finding her. She struck his gun arm aside, and he drove his forehead into her face. White light burst across her vision. He caught her wounded shoulder and squeezed until her legs failed.
-
-“We could have saved this,” he said into her hair.
-
-Elspeth put the pistol against the soft shelf beneath his jaw and fired.
-
-The shot snapped his head back. Bone and blood struck the generator housing. He remained upright for a surprised second, hands opening and closing, then folded across her legs. A loose bubbling came from what remained of his throat.
-
-She shoved him off and sat against the wall until the corridor stopped leaning.
-
-The lieutenant came up beside her. His hand was still clamped to his side.
-
-“You still with me?” he asked.
-
-Elspeth looked at him.
-
-“Stupid question,” he said. “Can you stand?”
-
-“Yes.”
-
-He offered his arm. She used the pipe instead.
-
-* * *
-
-Back at the pool, the older rival had his coat pressed against his daughter's leg. His surviving people held the deck. Elspeth's people held the doors. The arrangement could have become a war if anyone breathed wrong.
-
-The rival looked past Elspeth at the blood on the lieutenant, then at the underboss's pistol in her hand.
-
-“Finished?” he asked.
-
-“He's dead.”
-
-“My son?”
-
-The driver checked her phone. “Back of the second car, two streets over. Down in the footwell under a coat. Scared. Not touched.”
-
-The rival closed his eyes once. When he opened them, he looked at his daughter.
-
-“She pulled me clear,” the daughter said. Her voice shook now that nobody was shooting. “She got hit doing it.”
-
-Her father considered Elspeth across the ruined tile. Then he lifted two fingers. His people lowered their guns.
-
-“This settles tonight,” he said. “Not the road your car took.”
-
-“I know.”
-
-He turned to his daughter and began giving slow instructions about the car, the doctor, her brother.
-
-The ward captain stood carefully. Blood from his dead officer had reached the knees of his trousers. “The perimeter will remain while we conduct an orderly disengagement.”
-
-Elspeth held out her hand.
-
-He stared at it.
-
-“Your radio.”
-
-“That is official property.”
-
-“Then use it. Cancel the raid.”
-
-He glanced at the deployment paper, at the dead men belonging to both houses, at the underboss's surviving loyalists facedown by the gallery stairs. His next radio call contained provisional assessments, revised thresholds, and resource concerns. It took him ninety seconds to say the operation was over.
-
-Outside, engines started. One by one, the police vehicles moved away without entering.
-
-The driver pointed at the man who had dropped his gun. He was on his knees, staring at the bodies. “Him?”
-
-Elspeth had to follow her finger twice before she understood.
-
-“He froze,” Elspeth said. “He didn't turn.”
-
-“And tomorrow?”
-
-“He comes back without a gun.”
-
-The driver nodded and gave the man a strip of cloth for somebody else's wound.
-
-Elspeth surveyed what remained. Four active traitors lay dead. Two had surrendered. One had escaped through the kitchen and would keep running until fear or hunger made his next decision. Her runner was still back in her private room, cooling on the blood-soaked boards. The man with the chest wound had stopped breathing during the fight. The lieutenant sagged against the east door, upright only because the metal bar held him.
-
-“Get the wounded into cars,” she said. “Then go back for the runner.”
-
-The men on the doors moved, and the driver with them. The lieutenant moved first.
+“Tell them I’m having breakfast.”

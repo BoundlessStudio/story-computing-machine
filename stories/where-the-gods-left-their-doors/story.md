@@ -1,207 +1,187 @@
----
-title: "Where the Gods Left Their Doors"
-created: 2026-09-28
-canon: false
----
+The god of the east wind owed my mother eleven dollars. She kept his IOU on the fridge for twelve years after the gods disappeared. It was still good for finding a draft. Whenever somebody left the back door open, it tried to fly home.
 
-# Where the Gods Left Their Doors
+That was how I found the first way in.
 
-Talia carried her mother's stool out of the fire because her mother was trying to go back for it.
+I took the IOU to the harbor, where a bronze door stood in the ruins of the east wind’s temple. During his lifetime it had opened onto a broom cupboard. Now it opened onto a broom cupboard with a municipal sign explaining why the bronze door was of historical interest. I walked around it with the IOU until the paper stopped fluttering and pulled straight toward the hinge.
 
-It had three legs and a worn crescent in the seat. It was not worth a house. Talia got the stool under one arm, took her mother's wrist with the other hand, and pulled her away as the roof of their lane went down in sparks.
+I’d brought a screwdriver. The hinge had been installed backward.
 
-They reached the old temple with eight neighbors, including two children. The children's father had wrapped them both in a blanket. Another neighbor carried a loaf blackened on one side. The temple had stood through worse fires when the Hearth Nine lived there, and its stone walls held now. The vestibule had no door left, though. Wind came through the opening and gathered the smoke around their feet.
+It took me twenty minutes to reverse it, mostly because the municipality had painted over the screws. Then I opened the door and looked out over the bottom of an empty sea.
 
-“The inner rooms?” one of the neighbors asked.
+A palace stood where the seabed dropped away. White coral grew over its windows. A row of little stone fishes lined the steps, each with a drainage hole in its mouth. When I stepped through, the nearest fish spat a wedding ring onto my boot.
 
-Talia's mother shook her head. “Sealed.”
+I’d come looking for a ship.
 
-“We could sleep in the hall.”
+My brother Kit had gone down three years earlier with the *Tuesday Girl*. The coast guard found a life jacket, two drums of diesel and the skipper’s left shoe. The old harbor pilot told me wrecks sometimes washed up in the country of the wind gods. He’d been saying it about ships for forty years. Everybody in town knew which gods had once been in charge of the weather. What the weather did after they left was anybody’s guess.
 
-“With that wind?” Talia said. “They'll be coughing till morning.”
+I put the ring on the step where somebody might find it and went down into the palace.
 
-Her mother looked at the doorway where she had counted guests for thirty-one years. She had begun while the Nine still received petitioners, continued after their departure because someone had to tell the disappointed that there would be no audience, and stopped only when the temple was closed. The gods were not a story that old people disagreed about. Their names appeared on the city's charter beside human signatures. Three gods of storm had once signed a treaty in rain that did not run down the parchment. The parchment was in a glass case at the civic house. The gods were gone, and the case remained.
+“Mind the third stair,” somebody called.
 
-“There's a room behind the west wall,” her mother said. “There used to be.”
+I stopped with my foot in the air.
 
-Talia leaned the stool against the wall and went to look. Fire had cracked a painted panel from top to bottom. The picture showed one of the Nine extending a hand to a visitor, though most of the visitor had fallen off with the plaster. Talia put her fingers in the crack and drew a loosened piece away.
+“Kit?”
 
-Behind it lay something pink and ribbed. It withdrew from the cold air, then pressed slowly forward again. Its warmth came through the dust on her fingertips.
+“Oh, good,” he said. “Can you reach that shelf?”
 
-“Mother.”
+He was standing waist-deep in a pool at the bottom of the stairs, holding a little girl above his head. A shelf of stone ran from the third stair to just above his hands. He’d grown a beard. It had a bare patch on one side, exactly where I’d caught him with a fishing hook when we were children.
 
-Her mother pushed Talia's hand aside, held two fingers close to the living surface, and spoke the old three-note summons. Talia remembered hearing it at bedtime when she was small. In those days it meant a visitor inside wanted the human door opened for them. Her mother sounded every note correctly. Nothing moved.
+I stepped over the third stair onto the shelf, edged along it and knelt to take the girl. Kit climbed out, dripping, and leaned over the pool again.
 
-She tried once more, softer. The growth kept its slow pulse.
+“There’s another one.”
 
-“That was for someone asking to come out,” Talia said.
+There were six. The last was an old woman who climbed up Kit like a ladder and declined a hand from me on the grounds that she was nearly there.
 
-“I know what it was for.”
+Then Kit hugged me. He was so cold that I could feel it through my coat.
 
-Talia laid her palm against the ribs. They tightened around the heel of her hand. She almost tore free. The living seam drew back instead, opening a slit between two old stones. Air breathed out of it, dry and carrying the faint smell of extinguished candles.
+“I told Mum I’d bring you home,” I said.
 
-Her mother caught her sleeve. “It opened. That doesn't mean anyone invited us.”
+“Did you tell her you knew how?”
 
-Behind her, a child began to cough. Talia looked back. The others were bent around their small bundles, waiting for her to decide whether the space behind the wall was large enough to help.
+“I let her infer it.”
 
-“I'll find out what's there,” she said.
+“Ah. Your usual guarantee.”
 
-“Then I am coming.”
+He laughed into my shoulder and held on a little longer.
 
-“You said we weren't invited.”
+The pool had been a passage to a village built out of wrecks. The wind gods had caught ships in their sleeves, Kit told me, and emptied them there whenever they remembered. People had been turning up for centuries. The old woman had been born in a ship’s galley sixty-eight years ago. Kit was the village carpenter. He’d come up with the children first because he could carry two at a time.
 
-“I said no one invited us. I didn't say I'd let you go alone.”
+“How many behind you?”
 
-Talia told the neighbors to keep close to the stone wall and wait. Then she ducked through.
+“Forty-three.”
 
-The passage was two steps deep. On the third, the ceiling lifted away from her. She came out beside a broad round table of stone. Nine great seats followed its far curve. Their backs carried different marks: a crescent, a branching tree, a bird with its wings spread. Behind each seat stood a closed door bearing the same mark. Dust lay unbroken along all nine thresholds. Small benches for mortal visitors followed the near curve.
+The water cleared. We could see a street beneath it, with laundry strung between houses built from upturned hulls. People were wading toward us. At the far end of the street, the houses were coming apart. Boards rose soundlessly through the water and broke into sparks.
 
-The table was laid with plates of pale stone. Dust had settled into the shallow hollows where the food would have gone. At one side of the hall stood a hearth tall enough for Talia to walk into without lowering her head. Its logs were still stacked, but every piece was cold and furred with ash.
+Kit caught my arm and pointed up the stairs.
 
-There was a tenth place along the table's near curve, small enough for a human hand. Its plate had been turned upside down to keep the dust out. Talia righted it. On the underside someone had scratched a row of dates, each beside a visitor's name. The last date was from the year the Nine departed.
+I could see the bronze door from where we stood. Through it, fishing boats were straining at their moorings. Water ran out of the harbor in a broad sheet, over the temple steps and down the bare seabed toward us.
 
-Her mother came through behind her. For a moment she looked exactly as she used to at the temple entrance, counting what a guest had brought and whether there was room at the table. Then she looked at the empty seats.
+Two seas and neither one knew where to stop.
 
-“I used to stand there,” she said, pointing to the smallest bench. “If the Nine ran out of plates, I had to fetch more. They didn't run out often.”
+Kit pointed down the gallery and waited until a man in the flooded street pointed back. Then he picked up the smallest child and we all ran deeper into the palace.
 
-“This was for us?” Talia held up the small plate.
+At the far end of a gallery we found a round table with ten chairs. Nine were high-backed and worn smooth at the arms. The tenth was a plain wooden chair with a rush seat. Behind every chair stood an open stone arch. Stars burned in the spaces between them, close enough to light the floor.
 
-“For whoever arrived after the meal began.” Her mother read the last scratched name. “He was a man from the north road. He couldn't pay for lodging. The Nine gave him a seat, and I had to find him a spoon.” She set the plate back on the table. “I don't know what happened to him after that.”
+Ten white plates stood on the table, one at every place.
 
-Talia looked toward the distant end of the hall. “Did they build all this?”
+In the plate nearest me sat the palace we were standing in, at the foot of a mountain with a staircase cut into it. The mountain was small enough to hide under an overturned cup. Through the arch behind that chair I could see the same staircase rising behind the palace, wide enough for a procession, climbing into a deserted city. At the next place, a black sun hung above a country of white trees. At the next, rain fell upward from a field of graves.
 
-“I watched one of them pull that wall farther away to fit the winter guests. We carried the benches across the new floor.” Her mother put her hand on the table. “It was still here the next morning.”
+I recognized nine countries from school. We’d had to color in their gods’ territories on a map. I’d got marks off for drawing arrows between them. The teacher said he’d give me the marks back if I could tell him where to put the arrows.
 
-Talia went to the hearth. No heat waited beneath the ash. Above the nine doors, high arches opened onto a sky scattered with cold stars and a pale river of light. No wind came through them. The place was dry, but the stone had kept a long cold. She could feel it through her boots.
+Behind the wooden chair lay our harbor. The plate in front of it was empty. The sea was streaming through the arch now, though the stones beneath it stayed dry. I could hear the bell buoy ringing very fast.
 
-“They could fit everyone here,” she said.
+I set my hand on the back of the nearest chair.
 
-“They could lie here.” Her mother held out a hand. Talia took it. The fingers were shaking. “That isn't the same as keeping warm.”
+For a breath, a woman sat there with her sleeves rolled up. Her forearms were covered in names written in sailors’ ink. The east wind stood behind her, twelve years younger than I remembered him, with his hand on her shoulder. Around the table, gods crowded behind all nine chairs. Some I knew by the things they carried. Some I knew by the creatures they’d been kind to in the school stories. One wore an apron with flour on it.
 
-“Did the Nine have a kitchen?”
+Beyond their arches, all their countries ran together. Waves washed through the white trees. A funeral procession climbed out of the sea carrying a coffin full of stars.
 
-“We had a kitchen. We brought their food in from our side.”
+The woman scooped up a little of the water and set it on her plate. Then she pressed both hands down on the rim.
 
-Talia thought of the loaf outside, its burned crust and sound middle. She had wanted to find a room, not a banquet, but the bare plates made her hungry anyway.
+She vanished. The east wind went with her. Through their arch I saw the palace gather itself out of the seabed, stone by stone. Then I saw the mountain behind it wear down over a million years. I saw the first child born in the palace and the last servant walk away. I saw myself come through the bronze door carrying a screwdriver.
 
-“There was a guest annex beyond the Storm Three's court,” her mother said. “People slept there when the treaties ran late. I haven't walked there since the house was sealed, but I can try to find it.”
+I lifted my hand.
 
-Her mother walked to the far end of the hall. Talia followed past every empty seat. None had been pushed back as if its owner had only risen for a moment. Dust lay undisturbed on the arms. At the end was a narrower arch. Above it, two carved hands met without joining. One bore the Nine's hearth mark; the other held the forked crown of the Storm Three.
+“They did it here,” I said.
 
-“They visited,” her mother said. “They had to agree which court hosted the winter guests.”
+“Did what?”
 
-The arch led into a passage with small doors along both sides and a larger one at its end. The larger door was open. Beyond it stood three thrones on a height of black stone. The Storm Three had sat there when the yearly treaty was renewed; there were paintings, receipts, and the rain-signed parchment to prove it. Past the thrones ran a covered arcade; her mother remembered following it through a brick court to the guest annex. Now clouds hung close under the ceiling, translucent and hard-edged as cut glass. Their shadows moved over the thrones though nothing sat in them.
+I touched a second chair. Another god leaned over another plate. His people laid their hands over his until there were no hands left. Beyond his arch, a thousand years of white trees stirred in a wind that now belonged to their own country.
 
-Talia took a step onto the black floor. A clear pellet struck beside her boot and broke into shards. Another struck the empty middle throne, then a scatter of them rattled down the steps. Her mother pulled her back under the arch. A thin piece cut through the outer layer of Talia's sleeve and stopped against her skin.
+The gods had come here at the end of their lives. The table had taken what they gave it and made a beginning for each of their worlds.
 
-Three tall standards stood behind the thrones. Their fabric had fallen away, leaving bare poles and bronze catches. Hail struck the catches in irregular bright notes. Beneath them lay strips of colorless cloth stiff with old mineral deposits. Talia waited for the fall to slacken so they could cross to the arcade. It grew heavier instead, covering the first step until its edge could no longer be seen.
+Water broke over the bottom of the gallery. Kit handed the little girl to the old woman and shoved the heavy outer door closed. They leaned against it together. On the other side someone knocked three times, gently, and Kit threw it open again. Two men staggered in carrying a woman on a plank.
 
-“Was it like this when they lived here?” Talia asked.
+“June’s still down there,” one of them said.
 
-“No.” Her mother watched the hail strike the thrones. “When they wanted rain, they went outside.”
+Kit looked at me.
 
-The three seats remained empty while the weather worked above them. Talia had wondered, as she crossed the great hall, whether the Nine might still be somewhere in their house, too distant to hear. She looked at the storm court until the hail filled the steps with glittering chips. There was nowhere to call for anyone. Her mother had already turned down the passage, searching its smaller doors for another way to the annex.
+I sat in the wooden chair.
 
-One of them had no handle, only a black frame set by itself in a recess. Color flowed along the floor toward it in narrow living streams. Red curled up one side, blue over the lintel, green along the other side, with darker strands passing beneath. The currents divided around Talia's boots and joined again. Her mother lifted her hem clear.
+Through its arch I saw my mother step out of her house in her slippers. The water had gone out so far that people were following it, picking up crabs and filming each other. She was yelling at them to get uphill. In the bare white plate I saw what would happen if I gave it our harbor. The sea would come back. Every boat would settle into its own wet cradle. The coast would have a past and a future that belonged to it alone.
 
-“Is that paint?”
+I could take the people in the room home with me. The table would close around ten worlds, and everything still loose between them would go the way of those houses in Kit’s village.
 
-Talia crouched. Green thickened against her finger, firm and warm. The black slab swung outward.
+“How long to get the others?” I said.
 
-There was daylight on the far side, and a tree. Its nearest limb was broader than the street where their houses had burned. Forests grew on that limb, and on the branches above it. Beneath them, green stretched away until the world curved under a luminous rim. A flight of stone steps had been cut into a far bough, now half buried in moss. On its lowest visible riser was a crown of leaves Talia knew from the records of another departed pantheon.
+Kit glanced at the rising water. “Longer than that.”
 
-Warm air moved through the opening. For one breath she thought of bringing everyone into that green. Then she saw the space between the sill and the bough: too far for a person to step, with no ground she could see below. A winged animal crossed the gap and vanished among the leaves. Talia shut the slab. The red, blue, and green currents went on moving through the frame.
+The girl Kit had carried upstairs came and stood on my foot to see over the edge of the table. She studied the little palace on the plate.
 
-“There was a stair,” she said.
+“Is our house in there?”
 
-“There was no way to reach it.”
+I looked. The palace had its coral windows. Its steps had their stone fishes. I could see the ring where I’d left it. The village had lain just beyond its walls, in a fold of the world where wrecks collected. There were other folds. I could see them now where the stars showed through the arches. I looked through a coal door and down a covered street. A woman at a stall shook out a length of blue cloth and I felt a night wind on my wet sleeve. I tried a kitchen window halfway up a hill. There was no glass in it. A small moon was coming up through the branches outside. Then a bigger one rose on the other side of the hill and I could see the crack in the stove. Farther along was a dark field where somebody was carrying a lamp toward a door standing on its own.
 
-“I saw their mark.”
+The gods had brought their countries to the table. These places had nobody to bring them.
 
-Her mother had seen it too. She stood with her hand braced against the passage wall, looking toward the frame as if expecting its forest to show through the black stone again.
+I took the IOU out of my pocket. It pulled toward the palace arch, toward a man who had spent the last of himself giving the wind somewhere to go.
 
-The next small door opened at Talia's push. Red grass bent away from a white road. Seven-spoked seams ran through its stone and out across patches of bare ground. Talia had studied the city's survey made when witnesses saw the Road Seven roll this plain across what had been empty sky. The Seven's shrines had stood empty since before her mother was born. Overhead, doors drifted through a blue sky, some no larger than a palm and one wider than the temple roof. Far down the road a sleeping creature carried a city on its plated back. Copper towers and crooked awnings rose and fell with each breath. Among them stood an old stone shrine with the same wheel cut above its entrance. Copper braces held its cracked walls together; someone had built a stall against the side.
+I turned it over. There was room on the back.
 
-“They live there,” Talia said.
+“What are you doing?” Kit asked.
 
-A figure moved under one of the awnings. Smoke gathered across the road near a gate and took a shape she could not read from this distance. The grass before the threshold would give no shelter from the night air behind them, and the sleeping creature already carried a city's worth of people. Talia closed the door carefully. Her mother touched one of the wheels cut into the frame before moving on.
+“Giving it this room.”
 
-“They kept the shrine,” she said.
+He waited. He’d heard enough of my plans over the years to know there was usually a second sentence.
 
-“They built against it.”
+“If the room gets a beginning of its own, these doors can have somewhere to open. All of them. We can set a place for anybody who knocks.”
 
-“Both.”
+“And who lets them in?”
 
-One plain door remained in the passage. Twin wheel tracks ran beneath it. Her mother knelt beside an open hand carved near the floor.
+I could feel the rush seat through my wet trousers. In the plate I saw Kit on the temple steps, knocking at the bronze door. I saw my own hand lift the latch from this side. I looked for the day I went down those steps with him. He was an old man and I was still lifting the latch.
 
-“I know this mark. The servants brought extra beds this way. We were told to leave it shut.” She put her palm against the door and pushed.
+“Me,” I said.
 
-The door swung inward. On the other side was a room with narrow windows and a pale stripe of afternoon along one wall. Shelves stood empty between low niches. There was space along both walls for ten bedrolls, perhaps more, but the middle of the floor bore the polished tracks of wheels. Warm air came from an open arch at the far end, taking the bite off the stones.
+Kit reached to pull out the chair beside mine. His hand passed through the wood up to the wrist. He tried mine and got a solid grip.
 
-Beyond the arch lay brick galleries and firing pits. People with horns worked among racks of glazed bowls, passing boards of wet ware hand to hand. An old relief rose along one wall: a god with three arms holding a vessel over a kneeling visitor. The vessel's rim now supported the end of a kiln shelf. The workers had packed clay around it, not scraped it away. A white goose pursued a child between the racks until an adult scooped the child onto her hip.
+“Move over.”
 
-Talia had found the room her mother remembered. She was still deciding how many could sleep there when a worker came through the hot arch with six newly glazed bowls on a flat board. Her horns had brass caps. She lowered the board onto a trolley in the center of the annex.
+I took his hand. “Tell Mum she was right about bringing a sandwich.”
 
-“Stand back,” the worker said. “Glaze is wet.”
+“You can tell her that yourself.”
 
-Talia moved. The worker turned the trolley toward the door they had just opened.
+I turned the plate a little so he could see his hand at the bronze door, the knuckles big with age. He let go of my chair. He sat on the floor beside it and put his head against my knee, the way he used to when he was little and wanted me to stay awake until he fell asleep.
 
-“You carry these through the guest passage?” Talia asked.
+“Tell her I’m hungry,” I said.
 
-“To the red-grass road. Market takes our ware.” The worker looked from Talia to her mother, then toward the open service door. “You came through the old house?”
+He nodded once.
 
-“From the temple,” Talia said.
+On the back of the IOU I wrote *Come in*. I put it on the plate with my palm over it.
 
-“I thought the temple side had died.” She glanced at Talia's soot-black sleeve. “How many of you are there?”
+For a moment I felt every knock that would ever come to the room.
 
-“Ten. Two are children. We need a place to sleep.”
+A girl knocked on the inside of an airing cupboard with her elbow because she was holding a wounded bird in both hands. A conductor got down from his train and knocked on a door his passengers had been watching for three nights out on the sea. A man carrying a lamp knocked once, politely, then waited so long that snow melted off his boots before he tried again.
 
-“Not in the center.” The worker pointed down the wheel tracks. “We carry through here.”
+I opened to each of them. Every time I did, there was a world on the other side that had always been there.
 
-It was almost exactly what Talia had hoped to find. It was also clearly in use.
+Then I opened a door on Kit’s village. June stood on the far side with thirty-nine people behind her. She’d brought the kettle off her stove.
 
-“We'd leave a path,” she said.
+“Well,” she said, looking around the table. “I hope somebody rescued the tea.”
 
-“People say that before they're asleep.” The worker spread her arms to show how far the trolley's handles swept. “We move ware before dawn. If I have to wake your children to pass, the bowls will break and they'll be frightened. Then everyone is angry at me.”
+By the time Kit took the last of them through to the harbor, the tide had come back in. He stood in the arch with the little girl asleep against his chest. Beyond him, my mother was coming down the temple steps. I watched her slow when she saw him. She put one hand against the wall and stood quite still until he came close enough for her to touch.
 
-Talia looked at the room's width again. A blanket laid close against each wall would leave the wheel tracks clear. The doors at both ends would need space too. The people waiting in the temple had no other dry floor she knew of. But the worker's trolley was here now, not in a tale about the gods' return. She could not ask the woman to vanish from her own work.
+The arch went gently dark.
 
-Her mother knelt beside one of the niches. She brushed dust from a line carved at knee height: a small open hand, then a measure marked in finger widths.
+The first time my mother knocked, I was helping a boy find his way back to a city built on a whale. He’d got off at the wrong island. We had three islands and a whale spread out on a plate, and he kept pointing to an island with a sweet shop.
 
-“Mortal guests slept here,” she said. “The beds were kept back to this line.” She touched a second line nearer the wheel tracks. “The center was a walk. We used to leave it clear for the Nine's visitors.”
+I opened the harbor door. Mum had a bag tucked under her arm. She looked me over, set the bag on the table and felt my sleeve.
 
-The worker watched her trace the mark. “That's why the tracks fit.”
+“I knew you’d go in without a coat.”
 
-“I can stay by this door,” Talia's mother said, indicating the annex doorway facing the guest passage. “If one of ours spreads out or a child wakes and wanders, I'll move them before you bring the trolley. The other door stays free as well.”
+“I had a coat.”
 
-“All night?”
+“Where is it?”
 
-“Tonight.” Her mother straightened. “After that, we talk again. There are other people who use this way.”
+A woman who’d arrived in a nightdress from a burning orchard was asleep under it at the far end of the room. Mum could see her from where she stood. She took off her own coat and hung it on the back of my chair.
 
-The worker steadied the board on the trolley so the bowls would not knock. She looked at Talia, waiting for her answer rather than her mother's.
+Then she unpacked a sandwich, an apple and a little glass jar with eleven dollars in it.
 
-Talia had wanted a shut room with no other claims in it. She pictured the great hall's nine cold plates, the hail falling on three empty thrones, the stair disappearing into green growth, and the city rising on a sleeping back. None of those places had made an offer. The worker had given them a line to sleep behind and a duty to keep.
+“Kit and I went back to the temple,” she said. “There was money all over the broom cupboard.”
 
-“We'll bring our own food and blankets,” Talia said. “We won't use your shelves. The aisle stays open.”
+“Did you count it?”
 
-“Tonight, then.” The worker lifted the trolley handles. “I'm taking these through now. Watch the wet glaze.”
+“Of course I counted it.”
 
-She rolled between them. Talia and her mother stepped back into a niche until the last bowl cleared. Then they retraced the passage, leaving the warm room waiting.
+The boy from the whale edged up beside her to look in the bag. Mum took out a second sandwich and cut it in half.
 
-At the great hall her mother stopped beside the small bench where she had once stood to count plates. Talia did not ask whether she was reconsidering. Her mother put her fingers against its dusty edge, then walked on.
-
-The living gate opened when Talia set her palm to it from inside. In the temple vestibule, the neighbors had piled blankets against the wind. One child was asleep upright against her father's shoulder. The burned loaf had been cut into ten thin pieces. When Talia said there was room, nobody asked which god had granted it. They gathered the bread, lifted the child, and followed her through.
-
-The crossing frightened them. The great hall stopped them all. Talia let them look at the empty seats and the cold hearth. Her mother told the children which side of the table had belonged to mortal guests and guided them onward before they could sit on the stone and freeze.
-
-In the annex, Talia laid the first blanket along the marked wall. A neighbor laid another beside it. The man with the loaf passed the remaining pieces around while the children chose niches and disputed which one was warmest. From the guest passage came the clack of trolley wheels; from the kiln court, a goose's distant outrage. No one had yet slept, but their shoulders had begun to lower.
-
-Talia went back for the three-legged stool. She had left it against the temple wall in her hurry. She carried it through the living gate, past the great table, the storm arch, and the black frame with its restless colors. Her mother took it at the annex doorway and placed it just inside, beyond the sweep of the worker's trolley.
-
-“You used to sit by the temple entrance,” Talia said.
-
-“The living gate opens for you.” Her mother sat, tested the stool's legs on the stone, and moved it an inch to clear the carved walk line. “This one has people coming through.”
-
-From the kiln court the worker called that she had another load. Talia lifted the end of a neighbor's blanket back from the line. Her mother gave the worker room to pass, then turned to the child who had woken and was standing in the aisle with his piece of bread.
-
-“Come sit here till your father is ready,” she said, and shifted on the stool to make space.
+Somebody knocked. She held my place at the table while I went to answer.

@@ -1,311 +1,199 @@
----
-title: "All the Ways They Knew Her"
-slug: "everyone-knows-her"
-created: 2026-08-09
-created-at: 2026-08-09T22:03:08-04:00
-canon: false
----
+“You got your front teeth fixed,” said a little girl holding a paper plate with both hands.
 
-# All the Ways They Knew Her
+Nora had been picking up speed. She put a heel down and came to a stop beside the girl’s picnic table.
 
-The west gate was already narrowing when she rolled through it.
+“What?”
 
-A volunteer had one hand on a waist-high barrier and the other hand cupped over an earpiece. Beyond him, the old park road dropped in a long mild slope under strings of paper pennants. Food smoke blurred the first block. Tables pressed in from both curbs, and the crowd moved in all its usual directions at once: toward samples, away from strollers, sideways after children. The strip of pavement down the middle looked barely wide enough for a bicycle, which meant it was wide enough for her.
+“Your teeth.” The girl set down her plate and tapped her own. “They used to go like this.”
 
-“Wheels coming in,” the volunteer said, not quite to her.
+She put one finger across the other.
 
-She lifted two fingers without slowing. “Last one.”
+“I was eleven,” Nora said.
 
-He was already turning his shoulder to the barrier. Into his radio he said, “One still inside, heading east. Blue jacket, black shorts, red bag. Adult on skates.”
+“I know.” The girl took a bite of her corn.
 
-The description followed her down the hill, flattened by static.
+Halfway down the old park road, the festival always thinned out a little. The food stalls gave way to people selling wooden spoons, and you could skate without getting a purse in the face. Nora had done it every summer since she could tie her own skates. She knew the woman who sold honey, the softball team that ran the dunk tank, and the exact dip where spilled lemonade collected in a quantity sufficient to drown a wasp.
 
-She was late. Not disastrously late yet, but late enough that the repaired clasp in the zipped pocket of her bag had begun to feel heavier than a piece of metal that fit under two fingers. Her niece needed it at the children’s drum lineup at the east end. After that, she had promised to relieve her sibling at the family stall. She had twenty minutes if the road behaved as it had every summer since she had been old enough to decide that the closed avenue was an invitation.
+She knew none of the people on this stretch of road.
 
-It never quite behaved. That was the pleasure of it.
+“Nora!” called a man behind a table of wooden spoons. “Still got the yellow skates, then?”
 
-The old road had been patched in strips. Her left skate hummed over smooth tar while the right ticked across a comb of cracks. She let her knees take the difference. A man backed away from a spice table without looking; she changed edges and passed behind him. A child dropped a paper fan; she stepped over it without breaking stride. Two women stopped shoulder to shoulder, leaving a dark seam between their elbows and a planter. She aimed for the seam, watched one elbow lift, and slipped through as the gap widened around her.
+She looked down at her boots. The yellow had gone the color of old butter.
 
-Every summer, once the city closed the old road to cars and filled it with the festival, she crossed the whole length this way. On foot, the road was a chain of interruptions. On skates, it became a question that kept answering itself one opening at a time.
+“I bought new wheels,” she said, as if she owed him an account of the maintenance.
 
-Ahead, a worker started to pull a loaded handcart across the center lane. Glass bottles trembled in its stacked trays.
+An elderly woman folded up her lawn chair to let Nora by. “He said you’d come fast.”
 
-Another worker called, “Hold that. Blue jacket.”
+“Who did?”
 
-The first man stopped with the cart angled over half the pavement. His head came up. He looked directly at her, then hauled the handle backward.
+The woman pointed. “Down by the bandstand. Mind the cord.”
 
-“Through on your left,” he said.
+Nora rolled over the cord and saw her own face taped to a lamppost.
 
-“Thanks.” She took the outside of the cart, close enough to smell citrus syrup and the hot rubber of its wheels.
+It was a school photograph, the year she’d cut her bangs with the scissors from a first aid kit. There were her crossed front teeth. Underneath, in large black letters, somebody had written HAVE YOU SEEN MY SISTER?
 
-“Clear,” someone said behind her.
+She tore it down. The tape made an ugly little sound.
 
-She heard the cart clatter across the road as soon as she passed.
+At the bottom was a second line, in smaller type.
 
-The lane opened more generously after that. A vendor drew a display of painted jars away from a table edge before she reached it. A parent gathered two children by their shoulders. A woman carrying a tray waited in a doorway between stalls, although she could have crossed well ahead of her. Each movement made sense by itself. Skates asked strangers to calculate speed, and strangers usually calculated it badly. Perhaps the volunteer’s radio call had made them unusually careful.
+She might tell you she’s waiting for me. Please tell her she can stop.
 
-Then the jar vendor leaned over the table and said, “I thought that was you.”
+A man at the bandstand was standing on a folding chair, trying to untie a string of paper flags. He was about Nora’s age. He had her father’s narrow shoulders and a blue birthmark under his left ear.
 
-She coasted past on a shallow curve. “Me?”
+“Danny,” she said.
 
-But the vendor was already gripping the loose corner of a tablecloth. A gust from her passage lifted it. “Knew I should weight this side.”
+He turned so fast the chair folded under him.
 
-The answer, if it was one, vanished beneath a burst of drums from farther east.
+She caught his sleeve. He landed on both feet, and the chair clattered down between them.
 
-At the next crossing, a steward in a bright vest held back a family. The youngest child bounced on both feet, trying to see around an adult’s hip.
+“I practiced what I was going to say,” he said.
 
-“There she is,” the child said.
+“Was any of it from the ground?”
 
-“Stay in,” the steward said.
+He laughed. She knew the laugh as soon as she heard it. He put his hand over his mouth halfway through, the way he used to when he was about to get in trouble.
 
-The adult caught the child’s wrist. “Let the skater go by.”
+She held on to his sleeve. Twenty-six summers ago, by the water fountain, she’d told him, “Stand where you are.” He wanted to come down the hill with her, and she wanted, for one lousy minute, to go as fast as she could without looking behind her.
 
-She knew none of them. She was certain of that while they were ahead of her. After she passed, certainty loosened. The child might have been at the festival last summer, or the summer before. Children remembered recurring things adults discarded: the puppet with the missing eye, which stall gave double napkins, the woman who rolled down the road once a year.
+When she came back, his orange soda was on the fountain ledge.
 
-At the edge of her sight, the bright-vested steward pivoted a route post across the gap she had used. The family flowed into the space behind it.
+“Where did you go?” she said.
 
-Her phone vibrated against her back. She could not reach it without taking the bag off, and there was nowhere to stop without becoming an obstacle. She bent lower and let the slope return a little of the time she had spent late.
+“The brass band came through. I got out of their way. Then I couldn’t find the fountain.” Danny looked down the road. “It took me years to figure out why nobody could.”
 
-“Blue jacket coming,” a radio voice crackled from somewhere inside a fabric stall.
+Beyond the bandstand, the road carried on level into a row of brick houses. It should have dropped steeply to the softball diamond. Nora could see laundry hanging in a backyard.
 
-“Seen,” another voice answered.
+“There’s another city?” she asked.
 
-A volunteer pushed an empty rack flush to the curb. The vendor beside him did not look up until he did, then followed his gaze and pulled a box of ceramic cups under the table.
+“Same name as ours.” He pointed back the way she’d come. “Those old iron posts. I remembered them from the fountain. Our festival committee lets me put our barrier there every year, in case yours ever does the same.”
 
-“Not those,” the volunteer said. “Just keep the crossing open.”
+“This year they moved it for the new water main.”
 
-“You want a wheel through here, I want the cups under.” The vendor shoved the box in with a foot. “Last year I lost six.”
+“Is that what it took?” He rubbed his face. “I’ve been very polite to a lot of people at committee meetings.”
 
-She passed between the rack and the stall. The vendor watched her bag miss the cups by more than a meter and gave a satisfied nod that could have been meant for his own precautions.
+Nora looked back the way she’d come. The hill she’d just coasted down rose on the far side of two rusted iron posts. At its foot, a woman in a blue festival vest was waiting beside a striped barrier.
 
-The looks had become impossible not to count. A worker on a ladder paused with a pennant string in both hands. A teenager at a drink tub pointed before remembering to lower the pointing hand. Two older vendors turned together, one because the other did. A parent said, “Back a bit,” and three children shuffled backward while staring at her skates.
+“What happens when they move it?”
 
-None of the faces held the uncertain inspection of someone noticing a stranger at speed. They brightened, tightened, or simply arranged themselves for her arrival. People she had never met behaved as if she occupied a known place in the next few seconds of their day.
+“I suppose I won’t be able to see your hill anymore.” Danny looked at the clock on the bandstand. “Five minutes. They open the road at six.”
 
-She checked what they could see. Blue jacket despite the heat, because its inner pocket zipped. Black shorts. Red canvas bag, her thin stall shoes lashed beneath it. Hair tied up badly. A smear of pale grease might still mark one thumb from the clasp repair. The radios had been saying the jacket since the gate, which would account for the vests and the man with the cart. It did not account for vendors turning before she reached them, or the children, or the boy beside a stack of folded chairs calling, “She’s nearly here,” to someone she could not see.
+“Mom’s at the church pie stall.”
 
-Nearly where?
+He stared at her.
 
-The road flattened before the halfway crossing. Her wheels lost their borrowed speed, and she worked for it with two hard strokes. A cluster of performers waited behind the north barrier, their costumes wrapped in clear rain covers against cooking smoke and spilled drinks. They should not have been this far into position yet. One carried a tall fabric standard tilted above the crowd. Another rested both hands on the shoulders of a child in a painted cardboard helmet.
+“She runs it every year,” Nora said. “Same place. By the north entrance.”
 
-The child saw her and tried to roll one sneaker along the pavement as though it had a wheel.
+“She still comes?”
 
-“Not now,” the performer said, drawing the child back.
+Nora could have said that June was a good month for rhubarb or that the church needed a new roof. Instead she said, “She likes somebody to be there if you come back.”
 
-Across the road, someone called, “That’s the last—”
+Danny sat down on the bandstand step. The paper flags stirred above his head.
 
-A whistle cut the sentence in half.
+“Come on,” Nora said. “I can get you there.”
 
-The steward at the route post held one palm toward her and pointed down with the other: slow, then stop. Behind him, a family had begun to cross on a signal meant for them. One adult saw her, jerked the smallest child backward, and set off a chain of shoulders bumping shoulders.
+He looked up the road, and for a second she thought he would take her hand and run. Then he said, “My daughter’s at the dunk tank. I told her I’d be there when her shift was over.”
 
-She turned both toes inward and let the wheels scrub. Heat dragged through her ankles, and the plow shivered over a patched seam before she stopped with one hand around the route post.
+“How old?”
 
-The family hurried through. The last adult looked at her face as if confirming something, then looked away.
+“Eleven. She’s losing an argument with the city about whether they owe her minimum wage.”
 
-Halfway down the avenue, stopped for the first time, she saw what motion had hidden.
+Nora went to answer and found herself looking at the faces around them. At the man with the spoons, who had come over holding a spoon he must have forgotten to set down. At the woman with the lawn chair, who was crying quietly and making no effort to disguise it. These people knew Danny. Some of them had known him at seven.
 
-Behind her, the center lane no longer existed. The bright-vested workers had swung barriers across it in staggered sections. Carts stood crosswise where she had rolled. Families filled the open pavement between stalls. Farther uphill, she could just see the top of a rack being wheeled from one curb to the other. The road was closing in her wake, section by section, each closure following at roughly the pace she had set.
+“I can bring Mom here,” Nora said.
 
-Ahead, the performers were entering. The fabric standard dipped through a gap. A line of children pressed toward the curb to watch it pass. Her next opening was narrower than the last, and beyond it the road bent out of sight.
+Danny looked at the clock again.
 
-The steward’s radio said, “Confirm adult skater at half. Blue jacket, red shoulder bag.”
+“Stand where you are,” she told him.
 
-She looked from the radio to him. “Why are they describing me?”
+His face changed.
 
-He kept his palm raised toward the crossing while two more people hustled through. “Give me a second.”
+Nora had spent twenty-six years hearing herself say those words. This time she heard what they sounded like to him.
 
-She gave him less than that. “They’ve been saying my jacket since the west gate. Did I do something?”
+“Or come with me to the posts,” she said. “You can see me the whole way up the hill.”
 
-He dropped his hand when the gap cleared, turned the route post across it, and spoke into the radio. “Held at half. Don’t release the next foot group.”
+He stood. “I’d like that.”
 
-The answer broke under drums and static. He leaned closer to hear.
+The little girl with the corn took off toward the dunk tank to fetch his daughter. The woman with the lawn chair carried it up to the posts so Danny would have somewhere to sit, though Nora doubted he’d use it. The spoon man went ahead of her calling, “Wheels coming through,” with the authority of a man who had spent a good deal of his life telling people where to park.
 
-“I need to get to the east lineup,” she said. “The children’s drums. I was supposed to be there already.”
+At the posts, Nora’s front wheels met the old familiar incline. Ahead of her were two blocks of uphill, a crowd, and the pie stall.
 
-“You came in on the close. Noon reset went early.” He pointed uphill with two fingers, not taking his eyes off the performers gathering ahead. “West saw you inside after the call. You’re the last wheels. Each section holds until you clear, then they turn the road over behind you.”
+She got low and pushed.
 
-She remembered the barrier sliding as she went past it, and the volunteer’s shoulder already turning.
+A brass band was packing up beside the lemonade stand. Nora ducked under the raised bell of a sousaphone. Somebody yelled at her to slow down. A man in an apron watched her take the inside of a curve and raised his tray of sausages high above his head. She wanted to thank him and had breath for nothing.
 
-Her phone vibrated again. “So the whole road was told to look for me?”
+Her mother was counting change.
 
-“Crews. Blue jacket, black shorts, red bag, eastbound. Vendors hear the radios.” A woman with a folded stroller approached the post; he moved her back with his forearm. “Please wait there.”
+“Mom,” Nora said.
 
-The woman retreated, tugging the stroller sideways. Her companion asked, “Is that her?”
+Her mother looked up. “Your knee’s bleeding.”
 
-“Must be,” the woman said, her eyes on the steward’s raised arm.
+Nora looked down. She had no idea when that had happened.
 
-The steward had already turned back to the crossing.
+“I found Danny.”
 
-Downhill, a child called, “It’s the summer skater!”
+Her mother laid a quarter on the table. It rolled past the cash box and fell out of sight.
 
-Another child asked, “Who?”
+“Where?”
 
-The first pointed. “Her.”
+“Down by the old posts. We have to hurry.”
 
-Her face went hot, and for a moment she nearly laughed. She tightened her grip on the route post. The metal inside the red bag pressed against her ribs.
+Her mother came around the table and took four quick steps. On the fifth, her bad hip caught. She grabbed Nora’s wrist.
 
-“How do I get through?” she asked.
+“Go get him,” she said.
 
-“I can escort you on the road.” The steward looked east. “Slow pace behind the standard until the children’s units peel off. No passing, and you stop when I stop.”
+Nora looked down the hill. Beyond the crowd, she could just see the striped barrier. The volunteer in blue had her hands on it.
 
-“How long?”
+“Wait here,” Nora began.
 
-He listened to his radio. “Depends whether the next section has moved its equipment cart.”
+Her mother tightened her grip. “Take me as far as I can get.”
 
-“Ten minutes? Twenty?”
+A boy from the dunk tank crew was stacking empty water jugs on a flatbed wagon. Nora asked him for it. He looked at her mother, looked at Nora’s skates, and took the jugs off.
 
-“I don’t know.” His attention shifted past her. “Hold that barrier. Not yet.”
+“My supervisor’s going to ask,” he said.
 
-She turned. A worker uphill had begun to swing a panel shut behind her. At the steward’s signal, he froze with it diagonal across the pavement. People crowded toward the open side.
+“Tell him I stole it,” her mother said, and sat down.
 
-Her fastest route had always been forward. The east end lay beyond the bend, down a road that still showed strips of open asphalt between bodies. With an escort and a few firm strokes she could take back the minutes. She knew how to move without touching anyone. She knew exactly how little room wheels needed.
+The boy ran in front, hollering for people to move. Nora held the wagon back on the steepest part of the hill, her heel brake grinding. At the lemonade dip she pulled it around so hard that her mother put a hand down on the pavement to steady herself. Then the crowd parted and she could see Danny between the posts, standing beside a girl in a soaked dunk tank T-shirt.
 
-The children at the curb did not.
+The volunteer in blue blew her whistle.
 
-One mimed her stance, knees bent and arms loose. The child in the cardboard helmet copied him. A third put both feet on a wheeled board that an adult was trying to drag out of the road.
+From across the road came a second whistle. Danny grabbed his daughter’s hand.
 
-“Off it,” the adult said. “They said no wheels.”
+Nora pulled the wagon up short. Her mother stood crookedly, one hand on Nora’s shoulder.
 
-“She has wheels.”
+Danny had shaved that morning and missed a little patch under his chin. Nora could see it from where she stood. She wondered how old he’d been the first time he shaved and who’d shown him.
 
-“She’s with staff.”
+Her mother reached for him. “You had on one red sock and one blue one.”
 
-The explanation made the child lean farther into the lane to see.
+“Yeah,” Danny said. “You told me to change.”
 
-Ahead, the standard bearer started through the bend. An escort would put a bright vest beside her and clear a path through children already prepared to believe that where she went, wheels could go.
+“I was wrong. They looked good.”
 
-“No escort,” she said.
+He closed his eyes. His daughter held his hand until he let go of hers to take his mother’s.
 
-The steward had one finger against his earpiece. “What?”
+“Can you give them a minute?” Nora asked the volunteer.
 
-“I’m getting off the road.” She pointed to the barrier beside the performers’ waiting area. Beyond it, a rough service verge ran behind the stalls. “Can you open a side gap?”
+The woman looked across at her counterpart, who was standing with a whistle in her mouth and tears on her cheeks. She lifted one finger. The other woman nodded.
 
-“If you’re carrying the skates.”
+Danny and his mother used most of their minute holding hands. His daughter introduced herself as June and said she was sorry about her shirt. Nora’s mother asked her to come nearer so she could see her. June came close enough to lean against her grandmother’s arm.
 
-“Yes.”
+With a few seconds left, Danny said, “Next summer. Same place.”
 
-“Walk it, then. Nothing rolling till you’re past the barrier.” He spoke into the radio. “Half exiting on foot. Keep uphill panel open.” Then to a worker beyond the barrier: “Side only. Watch the stand legs.”
+Nora looked down at the square of fresh asphalt where the city had set the barrier. By next year the hole would be filled and the detour signs would be gone.
 
-No one applauded the decision. The vendor nearest the gap objected at once.
+“Same place,” she said, and took a photograph of the posts.
 
-“Not through my stock.” The vendor braced both hands on a tower of shallow produce crates. “There’s no clearance behind the scale.”
+The whistle blew again. Danny got June back across. The barrier swung away, and on their side of the posts the hill dropped to the softball diamond. The first car through came slowly, driven by a man eating a pie straight out of its tin.
 
-The worker lifted the end of the barrier. “In front of your counter, then behind the drink drums.”
+Nora’s mother sat down in the wagon. After a while she said, “June has your teeth.”
 
-“Her bag will catch the awning line.”
+“I paid quite a lot to get rid of those teeth.”
 
-“I’ll carry it,” she said.
+“I liked them.”
 
-“Carry it low,” the vendor said. “And don’t lean on those crates.”
+Nora turned the wagon around and began to pull her mother up the hill. She went slowly enough to hear the end of everything her mother said. There was quite a lot of it. Near the lemonade stand, her mother asked if she thought the city would put the barrier at the old posts again next summer.
 
-That route was a human-width kink between the barrier foot, the counter corner, and two plastic drums sweating meltwater. It was not skateable. She sat on the broad base of the route post and worked at her buckles.
+Nora said she’d start going to meetings.
 
-The first boot released easily. The second strap had taken grit and would not lift. Around her, the held section strained against the delay: radios ticking, the standard moving away, a stroller wheel knocking the barrier twice. Her phone vibrated for the third time.
+“You’ll have to be polite,” her mother said.
 
-“Lift from the inside,” the steward said.
-
-“I know my buckle.”
-
-She lifted from the inside. It came free.
-
-“Good,” he said, already looking elsewhere.
-
-She freed the thin shoes from beneath the red bag, pulled them on without socks, tied them once, and hooked two fingers through the frames of both skates. The sudden height loss made the crowd look different. Openings that had been lines became patches of ground occupied by ankles, dropped wrappers, cable covers, and the wide splayed feet of tables.
-
-The worker raised the barrier just enough. She ducked under, held the bag below the awning cord, turned sideways past the vendor’s crates, and stepped onto gravel.
-
-“Clear of the road?” the steward called.
-
-She moved both skates behind the barrier. “Clear.”
-
-He did not answer her. Into the radio he said, “Final wheeled traveler is off route at half. Close uphill through half. Foot units can release in sequence.”
-
-The panel behind her completed its swing. The stroller crossed. The family waiting near the post never looked her way; they were watching the first costumed performers arrive.
-
-She started east on foot.
-
-The service verge had no useful rhythm. Gravel slid under her thin soles. Awning ropes divided the passage at shoulder height, delivery tubs narrowed it at knee height, and every stall had somebody coming out backward with an empty tray. Carrying the skates forced her left arm away from her body. The frames knocked together until she wedged the toe of one through the heel strap of the other.
-
-At the next stall, a worker pushed a bin into the passage.
-
-“Can I get by?” she asked.
-
-“Not that side. Hot pan.” The worker drew the bin toward one ankle and gave her six inches beside a tent pole. “Bag first.”
-
-She fed the bag through, then the skates, then herself. By the time she reached the bend, the drums on the road had begun a steady marching measure. She could hear the children’s section marshal counting groups into place somewhere ahead.
-
-Her phone was finally reachable. Three messages glowed on the screen.
-
-The first asked where she was. The second said the lineup had been moved forward. The third contained only: **now**.
-
-She put the phone away and ran badly in shoes made to survive a shift behind a counter. The skates struck her thigh on every third step.
-
-At the east lineup, children with drums stood in two bent rows behind a temporary rope. Their harnesses made black angles over bright shirts. Her niece was at the end of the nearer row, the drum tilted against one knee while an adult worked at a knot in the short webbing strap. In place of the clasp, a length of cord had been tied twice and pulled hard. It held the drum too high.
-
-Her niece saw the red bag first. “Did you bring it?”
-
-She was already unzipping the pocket. “Yes. I’m sorry.”
-
-“The marshal said we go after this one.”
-
-“Then keep still.”
-
-“I am still.” The drum rocked against the child’s knee. “They tied it wrong.”
-
-The assisting adult raised both hands. “It was that or take her out.”
-
-“It held.” She crouched and got a thumbnail under the first loop. It did not give.
-
-“It’s jammed,” the adult said.
-
-Her niece pulled the drum toward herself. “Can you cut it? Just cut it.”
-
-“With what? Let go, you’re pulling it tighter.”
-
-The child let go at once.
-
-The line marshal called, “Near row, ready. Far row, check straps.”
-
-“That’s us. That’s us!”
-
-The assisting adult pinched the knot while she worried the cord backward with the flat end of the repaired clasp. One loop loosened. The second gave enough to slide free.
-
-“The little strap,” her niece said. “Not that one, the little one, they always put it on the—”
-
-“I’ve got the little one. Hold the drum level.”
-
-She threaded the clasp through the short strap, turned it so the repaired spring faced away from the shirt, and pressed until the tongue seated with a small, hard click. She pulled once. The webbing took the weight. Her niece rolled one shoulder, testing the height.
-
-She sat back on her heels. “Jump. Once.”
-
-The child bounced carefully. The clasp held.
-
-“Near row,” the marshal called. “Forward.”
-
-Her niece moved with the others, stopped after two steps, and looked back. “You have to go do the stall now.”
-
-“I know.”
-
-“You’re late.”
-
-“Forward,” the marshal called again.
-
-Her niece turned and went.
-
-The family stall was another five minutes along the service side. By the time she arrived, her sibling had sold down most of the cold drinks and was packing fresh ice around the remaining bottles. A customer waited with coins spread across one palm.
-
-Her sibling looked at the skates in her hand. “What happened?”
-
-“Clasp is on. Go, or you’ll miss her row.” She slid behind the counter.
-
-“You’re half an hour—”
-
-“I have the counter.”
-
-Her sibling hesitated only long enough to point under the counter. “Small change is in the left tin. Ice under the towels. Don’t open the last crate of bottles till these in front are sold.”
-
-“Go.”
-
-The customer pushed the coins toward her. “Two lemonades.”
-
-She set her skates beneath the counter, toes pointed east, and reached into the ice.
+“Apparently it’s a family skill.”

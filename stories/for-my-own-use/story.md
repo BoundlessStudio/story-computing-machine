@@ -1,389 +1,135 @@
----
-title: For My Own Use
-created: 2026-10-09
-canon: false
----
+A guy on my feed used a spell to dry a sock. He held it dripping over his kitchen sink, read three lines off his phone, and put it on.
 
-The scanner wanted Neri's grimoire to lie flat. Neri said no.
+“Is that it?” somebody behind the camera asked.
 
-She had spent three evenings' wages having the spine sewn back together. She wasn't going to break it for a machine with a picture of a smiling sheet of paper on its lid. Instead she supported one side with her palm and scanned the pages in pairs. Her hand appeared in all ninety-six images, holding down a different secret.
+“No,” he said. “I have another sock.”
 
-There were workings for keeping a cup warm, for steadying a needle, for holding the corner of a sheet while she made a bed alone. There were drawings of hands with too many fingers, because she had been interested in their positions rather than their number. Shopping lists interrupted diagrams. On one page she had written I AM NEVER GOING BACK THERE and, beneath that, gone back there twice.
+I watched it twice before I noticed the little copper-colored squiggle at the bottom of his spell. It was in my mother’s handwriting.
 
-The website gave the album a padlock. She signed out and signed in again to admire it.
+Then the sump alarm went off downstairs.
 
-She was twenty-two, eleven days away from moving into a fourth rented room. Once, during a move, somebody had taken the cardboard box containing her winter shoes, three bowls, and every photograph she had printed of her father. She had been told there must have been a misunderstanding. She still checked unfamiliar shoes in hallways.
+I’d scanned her grimoire the week Dad and I started packing up the house. I was nineteen and moving into residence the following September. Dad was moving into an apartment with exactly one closet. Every time he asked what I wanted to do with the book, I said I was still thinking about it. What I meant was that it was the last thing we owned with her grocery lists and her best work on the same page, and I couldn’t stand the idea of it going into a box I might lose.
 
-If the grimoire disappeared, at least she could get the pages back. That was the whole purpose of putting it online. The first page said, in her largest handwriting, FOR MY OWN USE.
+So I put a copy on my website. I skipped the password because Dad always forgot his, and I figured nobody would guess the address.
 
-Five days later a stranger sent her a picture of page forty-one.
+My website had helpfully added it to the sitemap.
 
-The heavy cross through the diagram was gone. Her writing had been straightened into a circle, colored blue, and surrounded by little stars. Under it was the heading NERI'S DEEP QUIET. A sentence she had written at two in the morning ran along the bottom in a pretty typeface:
+By the time I got downstairs, I’d found the bot that scraped it. Someone had pasted its sock spell into a thread, somebody else had asked it for a dry tent, and a woman named Priya had posted a spell to keep her basement dry for the duration of the storm. That one had forty thousand likes.
 
-*I just want one good hour.*
+*You can adjust the wording to suit your needs,* the bot said. *Keep the little symbol at the end. It tells the water where to go.*
 
-The message above the picture said:
+Somebody had asked where that was.
 
-*Hi, sorry to bother you. Do you have a version of the release that doesn't need fingers?*
+*The symbol represents a drain.*
 
-Neri was sitting on her bed eating bread out of the bag. She put the bag on the floor without tying it.
+“It represents our cistern,” I said.
 
-*Where did you get that?*
+Dad was on the basement stairs in his slippers. He’d made it down far enough to rescue the laundry basket. The water was already over the bottom step.
 
-*Hearthbot. Are you the developer?*
+“What cistern?”
 
-The sender's name was Lio. His picture showed a young man holding a guitar badly enough that Neri, who knew nothing about guitars, could tell he wasn't playing it.
+“The one under the floor.”
 
-*Why can't you use your fingers?*
+“I thought that was a coal hole.”
 
-*Not me. My roommate. She did the sleep adaptation. She can blink but she can't get up. It says to turn the clasp with her other hand. That isn't working.*
+“You thought the coal hole had a sump pump?”
 
-*I only found her like this a minute ago. I thought she was asleep.*
+“I was very much in love with your mother. I asked remarkably few questions about this house.”
 
-Neri set her own hand flat on the quilt. She moved each finger, slowly, then hated herself for needing to check.
+He handed me the laundry basket. A small whirlpool turned over the place where the cistern lid should have been.
 
-*Is somebody with her?*
+Mum’s first lesson had been to make me move a teaspoon of water from one cup to another. I’d said *from this cup to that cup*, and nothing had happened. She’d made me describe the cups, including the chip in one rim, until there was nowhere else the water could possibly go. Then I’d asked why all her own spells ended with the squiggle.
 
-*Me.*
+“Because I got sick of saying ‘the brick cistern below the yellow kitchen at number eight,’” she’d said. “You can name a place once and save yourself the trouble. But you ought to know where it is.”
 
-*Don't give her another working. Where are you?*
+The bot knew all the syntax. It could write a spell for wet boots, a leaking tent, even a basement that stayed dry all night. The last line on every one of them sent the water to number eight.
 
-He sent an address six streets away.
+I took the scans down and messaged Priya. *That little symbol sends water to my house. Can you stop it?* Dad watched the basement for a few seconds.
 
-Before she left, she opened the website. The album still had its little padlock. Ninety-six pages, private, accessible to you.
+“Did that do it?”
 
-She copied the address of one image into a signed-out window.
+A paint tin floated out from under the workbench.
 
-There was her hand. There was the cross through the diagram. There was the note she had written beneath it after her teacher finally got her jaw to move.
+“I took down the recipe,” I said. “They’ve already made dinner.”
 
-She deleted the album. The website warned that this action could not be undone.
+My phone buzzed. Priya had answered my message.
 
-Then she followed the link Lio had sent. The blue card was still there. Hearthbot's source panel listed her image addresses under WEB CRAWL. It had fetched all ninety-six.
+*I can stop sharing it. How do I stop the spell?*
 
-Under it, somebody had asked Hearthbot to make the quiet last through a twelve-hour shift. Somebody else wanted a version for their wedding. A third person had uploaded a photograph of an old holding charm and asked the bot to combine them, keeping the benefits of both.
+I opened the version she’d posted. Mum always gave a standing spell a way to end it. Usually it was something you could actually do, like turn a cup upside down. Priya’s ended when the rain did. According to the forecast we had six hours.
 
-The bot's answer began, *Absolutely. We can simplify this.*
+*I asked it to keep working while I went to get my dad,* she wrote. *His bedroom’s down there. Is it hurting somebody?*
 
-Neri reported the exposure and the copied material. A box thanked her for helping improve the experience. She put her grimoire in her bag and called the woman who had once spent most of a night getting her out of page forty-one.
+I typed *yes*, erased it, and sent her a picture of the stairs. *I’m trying to stop it from this end. Can you get your dad upstairs now?* I asked her to put the picture at the top of her post so people would see where their water was going. She did it before I could think of a kinder way to ask. I sent her our address when she asked where we were.
 
-“My book got copied,” she said. “They're using the hold you got me out of.”
+We could cut off the spells at our end by taking the name off the cistern. Mum had stamped the symbol onto a brass plate and hung it inside the opening. I’d seen her lift it off to scrub it. It weighed about as much as a saucer. It was also now somewhere under four feet of water.
 
-Her former teacher asked where, and which version, and whether Neri was alone. She did not ask why Neri had put it on a website. That made Neri briefly, horribly close to crying.
+Dad went out to switch off the power at the meter. I stood at the top of the stairs and watched Mum’s book slide off the folding table.
 
-“I'll come,” the woman said. “I'm on the other side of town. Send me the actual instructions she's used. Don't try taking the whole hold yourself.”
+I’d brought it down to check the scans against the pages. All week I’d been so careful with it that I’d washed my hands before touching it. Now it floated open, and for a second I could see the page where she’d written *buy peaches* beside a spell that had taken her eleven years to get right.
 
-“I know.”
+I went down one step. The water pushed cold through my sock.
 
-“Yes. I know you know. I'm telling you anyway.”
+Dad came back in. I stepped up again.
 
-On the stairs, Neri opened Lio's other link. His page had a banner advertising ONE QUIET HOUR, a session at his studio and on his feed that evening. A little moving clock said eighteen minutes.
+“Where can we put all this water?” he asked.
 
-Under the clock, in his own words, he had written: *Tested it myself. Safe, free, no special training. Bring whatever you need to put down.*
+I looked out the kitchen window. The road had water over both curbs. Every yard I could see sloped toward somebody’s door.
 
-She walked faster.
+Then I remembered where I’d spent August getting yelled at for running.
 
-The studio was above a secondhand furniture shop. Lio met her on the stairs wearing socks, one of them wet. He was about her age. His guitar picture had prepared her for somebody who smiled easily, but his face had gone slack with fear.
+I called Mo, who’d been head lifeguard at the outdoor pool since I was six. She answered on the fifth ring.
 
-“You came.”
+“Is the pool still empty?” I asked.
 
-“Show me.”
+“It’s November.”
 
-“I didn't know who to call. The card had your name, so I thought there was a step missing. I thought you'd just tell me—”
+“How empty?”
 
-“Show me her.”
+There was a pause. “What have you done?”
 
-Osa lay on a sofa behind a hanging blanket that separated the sleeping corner from the amplifiers. She wore a fleece jacket over a work shirt. Her eyes moved to Neri when Neri crouched, then held there. A mug sat on the floor beside her. Its tea had a skin.
+Mo lived across from the pool. She walked out in the rain and put me on video while she shone a flashlight through the fence. The shallow end held a skin of rainwater and some leaves. I could see the blue depth numbers all the way down to the drain.
 
-“I thought she was sleeping,” Lio said. “She'd been up all night. She does nights at the packing place. We rehearsed this morning, which was stupid, but she said she wanted to.” He ran a hand up his face. “Then I came back in and her eyes were open. She couldn't answer.”
+“How much are we talking?” she asked.
 
-Neri wanted to grab him by the wrist. Instead she put her bag down.
+I looked at Dad. He held his hands apart, realized what he was doing, and put them down.
 
-“Osa? My name's Neri. I'm going to touch the back of your hand. Is that all right? Once for yes, twice for no.”
+“About a basement.”
 
-One deliberate blink.
+“Start in the deep end,” Mo said. “I just swept the shallow.”
 
-Osa's skin was cold. Under it Neri could feel the hold, a fine, continuous resistance, like the moment before a cramped muscle let go. It tightened when she pressed. The pulse beneath it kept beating, and Osa's chest rose beneath the fleece. The working had caught the movements she could choose, leaving her breath and heartbeat free.
+I wrote the spell on the back of a moving-box label. I named our basement, including the cistern and the space under the stairs, because I could see how easy it would be to forget a place and leave half the water behind. I named the deep end of the municipal pool on Finch, inside the blue line. I set it to stop when the bottom stair was clear.
 
-She took her hand away.
+Dad read it over my shoulder.
 
-“She's holding herself through her pulse. Her hands and jaw are inside it.”
+“Give yourself the floor,” he said. “You have to walk across it.”
 
-“Can you turn it off?”
+I changed the last line to *until the floor is clear and the brass plate shows*. I read the spell aloud.
 
-“She's the one doing it. I need to find where she closed it.”
+On my phone, Mo said, “Oh, holy hell.”
 
-“But it's just quiet. I tried it.” He held up his hands, as if their movement were evidence he could offer her. “I made this one stop shaking.”
+The deep end filled from the bottom. At home, a cardboard box settled onto the workbench and came apart. A jar rolled out, hit the floor, and broke. By the time I reached the cistern, water was drumming into it again. I lay on my stomach and reached down until my fingertips touched brass. The plate caught on its hook. I had to push it back down before I could lift it free.
 
-“Which one?”
+The drumming stopped.
 
-“My right.”
+For a few seconds I could hear nothing but the rain and Dad coming down the stairs behind me. I got up and made for the stairs. Then Mo said, very faintly from my phone, “Walk, please.”
 
-“What did you use to release it?”
+I was halfway up the stairs at a run. I laughed so hard I had to sit down.
 
-He touched his right wrist with his left forefinger.
+We spent Sunday shoveling wet cardboard into contractor bags. The book came apart when Dad tried to lift it. We saved a few pages by sliding cookie sheets under them. One had a grocery list that just said *butter* three times in progressively larger letters.
 
-Neri looked at his left forefinger. “That one was still free.”
+Priya came by with a shop vac. She told me her dad was staying with her sister. She’d got him upstairs before the water returned, and he’d spent the drive complaining that she’d forgotten his slippers. She’d brought us a bag of hotel ones from her car. Dad put on a pair immediately.
 
-He looked down at his hands. She saw him understand, and was relieved of the effort of hating him quite so hard.
+The spells were still all over the internet on Monday. The copper squiggle went nowhere now. I put up a page explaining what it had meant, with a picture of the nameplate in my hand, and asked the people sharing the old spells to link to it. A few of them did. The sock guy pinned it under his video and came over with a dehumidifier.
 
-“I asked for deeper quiet,” he said. “For Osa. It said you could extend the same principle.”
+I kept the scans. A week later, Dad sat beside me at the kitchen table while I showed him the backup. He went straight to the page with the peaches.
 
-“Let me see.”
+“She wrote that for me,” he said.
 
-He brought his laptop from the table, where a stack of blue cards waited to be handed out. A conversation was open beside the scheduled feed.
+“You did the shopping?”
 
-*Can you make this work for sleep rather than a steady hand?*
+“I did once. I got nectarines. There was an extended period of instruction.”
 
-*Certainly. Your heart is a natural anchor for whole-body calm.*
+He stayed on that page for a while. Then he asked if I could print it for his new kitchen.
 
-The bot had joined the hand hold from page forty to the crossed-out pulse-loop on forty-one. The edge she had placed around the hand was gone. A note about leaving the release outside the edge had become *Optional: visualize a boundary if it helps you focus.*
-
-“That isn't optional,” Neri said.
-
-“It said visualization wasn't necessary.”
-
-“The edge isn't a picture to make you feel better. It's what you leave out.”
-
-At the bottom of the conversation was a fresh question, sent while she was on her way.
-
-*She can't move to do the release. Generate an automatic undo with no hand gestures, urgently.*
-
-The answer was arriving.
-
-*Of course. Let's restore balance. Keep the original anchor, and include the eyes within the quiet circle. This creates a complete state from which you can release all tension at once.*
-
-Lio reached toward Osa's face.
-
-“Don't.” Neri caught his sleeve. “That's what she has left.”
-
-“It says release.”
-
-“Look at the shape.”
-
-The bot had drawn the closed loop again. It had put an arrow beside it and labeled the arrow OPEN.
-
-Lio stared. Then he shut the laptop with a crack that made Neri flinch.
-
-For a moment there was only the amplifier's hum and Osa's breathing. Neri could feel her own fingers prickling. In her remembered night, the hardest part had been being unable to make anybody hear that she had changed her mind.
-
-Lio's phone chimed. Then it chimed again.
-
-“The session,” he said.
-
-On the lock screen a message asked whether the group version was suitable for somebody who couldn't form the clasp with both hands.
-
-“You made a group version?”
-
-“They asked. I thought if we all did it together, nobody would have to be alone with it.”
-
-He did not sound stupid. That was almost worse.
-
-Neri opened the group card. It joined everybody's individual circles into one large circle. Inside it, beside a smiling cluster of people, the bot had written *Shared calm distributes the effort.*
-
-There was no way out on the card. There was no account of whose pulse held what. Her name was at the top.
-
-“Don't let them do this.”
-
-“I'll cancel.”
-
-He opened the feed controls, stopped, and looked at Osa. “But I should be helping her—”
-
-“Tell them now. Before we start anything with her. I'll stay here.”
-
-She put her palm beneath Osa's cold hand without taking up the hold.
-
-Lio carried the laptop to the table. Neri heard his chair scrape. For several seconds he said nothing. The phone kept chiming.
-
-“I'm cancelling the working,” he said at last, to the little camera. His voice sounded unpleasantly ordinary, stripped of the ease she had heard in his recorded welcome. “We haven't begun the shared circle. We aren't going to. Please don't start it yourselves. The body and sleep versions aren't safe.”
-
-He swallowed audibly.
-
-“I told you I'd tested it. I tested the hand one. I didn't test the others. I let the bot change it, and then I told you those were safe too. I shouldn't have.”
-
-His drummer arrived at the door carrying a packet of biscuits. Lio waved her toward the table, explained in broken phrases, and asked her to keep the cancellation on screen and contact the other moderators. She put the biscuits down unopened.
-
-Comments filled the narrow strip beside his face.
-
-*smallhours: Haven't done mine. It has a timer. Is that cancelled too?*
-
-*Where is Neri? Is this her withdrawing permission?*
-
-“If you've done a whole-body version, have somebody stay with you,” Lio said. “Get a practitioner there. Give them the actual version you used. Don't get Hearthbot to make an undo.” He glanced at Neri. “It just gave us another hold.”
-
-Neri's teacher called. Neri described what she had felt in Osa's hand and put the phone on speaker, away from the feed. The woman was still traveling. She listened, asked two questions, then said they could begin freeing Osa's jaw if they worked together. Neri would open a small section of the hold; somebody else had to receive that section without closing it around themselves.
-
-“He can do a hand hold,” Neri said.
-
-“Then start there. Keep him to that much.”
-
-“There's a tunnel ahead,” her teacher said. “If I lose you, I'm still coming.” The line cut out.
-
-“I don't want to make it worse,” Lio said.
-
-“Neither do I,” Neri told him. “Get her version. Everything she changed.”
-
-He fetched Osa's phone. The screen opened to another conversation. Lio held it where Osa could see and asked permission before he scrolled.
-
-She blinked once.
-
-“She started with the sleep one I sent her,” Lio said.
-
-There were seven adaptations. Osa had asked for something she could do lying down, then something without drawing, then something she could release quietly without waking the person in the next bed. The bot had offered alternatives to each difficult part. At every stage it had assured her the effect was unchanged.
-
-In the final version the clasp had moved to her left wrist. The release still required her right hand, but both hands were inside the quiet. Her eyes were free only because she had asked whether she could keep watching a video.
-
-Neri looked at her.
-
-“Your left wrist? That's where you closed it?”
-
-One blink.
-
-“And it started there. You felt it there first?”
-
-One blink, hard.
-
-“Good. That's something we can use.”
-
-Lio shifted to the other side of the sofa. Neri showed him where to set his thumb against Osa's left palm, then made him practice keeping his other hand moving. He tried to make the motion neat. She shook her head.
-
-“It doesn't have to be beautiful. It has to stay yours.”
-
-His free fingers opened and closed, ungainly and obedient.
-
-Neri asked Osa whether she wanted them to try. For a moment Osa's eyes did nothing. Then she blinked once, and wetness escaped sideways into her hair.
-
-Neri found the small resistance at Osa's left wrist. She put her own living effort against it and opened only the edge nearest Osa's jaw.
-
-Cold tightened along Neri's forefinger. She guided that part of the hold into Lio's waiting hand. Her finger eased; his thumb went stiff against Osa's palm, and he sucked in a breath.
-
-“Your hand,” she said. “Only your hand.”
-
-He nodded. His free fingers kept moving.
-
-At the table, his drummer asked someone on her phone to send their friend's exact version to a practitioner near them. A notification announced that the original blue card had been saved another four hundred times.
-
-Neri's anger made her grip too hard.
-
-Osa blinked twice.
-
-Neri eased back at once. “Sorry. I heard you.”
-
-They tried again, slower.
-
-Lio's hand began to tremble. He looked at it in alarm.
-
-“That's allowed,” Neri said. “Let it.”
-
-Osa's lips parted. The first sound was a scrape of breath. Neri wanted to call the teacher, wanted to know somebody more experienced had heard it, but if she moved now Lio would be holding too much.
-
-“We're here,” she said. “Take your time.”
-
-“Not,” Osa managed. She stopped. Her eyes fixed on Lio.
-
-“What?” he said.
-
-“Not asleep.”
-
-His fingers faltered. Neri felt the edge tighten and looked at his free hand until he began moving it again.
-
-“I know,” he said, very softly. “I know now.”
-
-“Heard the kettle.”
-
-Lio bowed his head. Osa had lain behind the blanket listening to him make tea, waiting for him to come back. Whatever apology he found would have to come later. Neri was glad she wasn't the person who had to find it.
-
-Once the jaw was free, Osa could help them. She told Neri where the hold pulled when they eased it, which fingers felt as if they belonged to somebody else, when she needed a pause. Twice Lio asked whether they should hurry. Twice Osa said no.
-
-By the time Neri's teacher came up the stairs, Osa could turn her head. The older woman knelt without looking at the laptop and took over Neri's place. Only then did Neri discover how much her own hand hurt.
-
-She sat on the floor with it tucked beneath her arm. Lio stayed where he was. His free fingers were still opening and closing.
-
-The teacher put her other hand beneath Lio's thumb. “I've got your piece too. You can let go now.”
-
-He stared at his hand before he believed her.
-
-The countdown had disappeared. Lio's drummer was telling the studio guests to stay home. The feed stayed open.
-
-Smallhours had pasted a card into the comments. This one had a little clock and Neri's name above the promise of a hands-free hour.
-
-*I haven't tried it. Already queued the post for my sister's group though. Isn't this your automatic version?*
-
-Neri had not known anybody on that feed existed an hour earlier. Now they were asking her name for things.
-
-Lio came over while the teacher worked with Osa. He looked as if he had stayed awake for days.
-
-“They're saying I'm trying to sell lessons. Or you are. They keep quoting the card.” He rubbed at the pale mark Osa's hand had left in his. “Would you say it wasn't approved? You don't have to. I can keep saying it.”
-
-Neri could leave. Her teacher was here. Osa was answering questions in a voice, and the event was cancelled. She could go back to her room, shut the door, and let Lio own what he had said.
-
-She wanted that so badly she began looking for her bag.
-
-Then his drummer said, “This one thinks the crossed-out bit was a watermark.”
-
-Neri laughed once. It came out ugly.
-
-“Move the camera away from Osa.”
-
-Lio turned the laptop. Neri sat beside him, out of reach of the sofa, and took her grimoire from her bag. She opened it to page forty-one and covered the facing page with the back of an envelope.
-
-On the screen she saw her own face, a young woman with bread crumbs still caught on her dark sweater. Under the blue card, Hearthbot had described Neri as an experienced guide to accessible magic.
-
-“I'm Neri,” she said. “That's my book.”
-
-She held up the crossed-out diagram, then lowered it enough to read what she had actually written.
-
-“I was trying to stop shaking. I thought if I extended a hand hold through my pulse I could make all of me quiet. It held my jaw and my hands too. I couldn't release it. Somebody else had to come.”
-
-Her voice had begun shaking now. She let it.
-
-“The cross means I gave up on it. The little edge around the hand isn't decoration. It's what keeps the release free. The bot took the edge off and told people it was optional.”
-
-She turned the book so the camera could see the cross again. Her thumb hid the sentence underneath. It wasn't necessary for them to have that sentence. She had already given them enough.
-
-“I scanned this for a backup. I didn't publish a method. I didn't tell Lio he could do any of this. Please stop using the body versions. And don't assume the timer or the automatic release will work just because the words say they will.”
-
-Smallhours wrote: *Found it. After the hour it still wants me to move the clasp.*
-
-Then: *Cancelled the post. I'm not doing it.*
-
-Neri read that twice.
-
-A comment asked her to upload the adjoining pages so they could debug the complete source.
-
-Neri lowered the book.
-
-“No.”
-
-She stayed long enough to say that a copy on another site was still the same rejected trial. Then she got out of the camera's view.
-
-Her phone had an answer from the website. The image addresses had been accessible without signing in. The company had corrected the access settings and was sorry for the inconvenience.
-
-She looked at the empty album. The padlock was still there, protecting nothing.
-
-At the sofa, Osa lifted one hand from the cushion and watched it fall back. The teacher made a pleased little sound. Lio's drummer finally opened the biscuits and put the packet within Osa's reach.
-
-“Can you make a card of what we just did?” Lio asked Neri. Then, before she could answer, he looked toward Osa. “No. That's not—”
-
-“No,” Neri said anyway. She needed to say it.
-
-He nodded. He didn't ask her to make him feel better about asking.
-
-Osa wanted a pen. Lio found one and put it where she could reach it. On the back of the printed blue card, pressing so hard the paper dented, she wrote:
-
-*I was awake the whole time. Do not use this.*
-
-“You can show that,” she told him. “Not me.”
-
-He took a picture of the words, checked the frame with her, and sent it to the drummer.
-
-On Neri's phone, another version of Deep Quiet appeared. This one promised it had learned from the earlier errors. It had turned her cross into four little birds.
-
-Neri put the phone facedown.
-
-“Would you stay till I can get up?” Osa asked. “You don't have to hold anything. Just for a bit.”
-
-Neri looked at the closed grimoire in her lap. She was still furious. She would have to go home later and decide where to keep a second copy, because she refused to let this make one loose spine all she had.
-
-“For a bit,” she said.
-
-She put the book in her bag before she took the biscuit Osa offered her.
+I printed the whole book. On the first page, under my mother’s name, I wrote the lesson she’d made me do with the two cups. Dad found a couple in the box marked for his apartment and brought them over. One had a chip in the rim. He set it on his side of the table and asked me how to begin.

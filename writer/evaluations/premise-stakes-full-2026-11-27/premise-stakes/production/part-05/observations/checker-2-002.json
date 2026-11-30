@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"Gus “tucked it into my coat pocket,” and the narrator later says, “I buttoned my coat around him.” With Gus still “downstairs,” the narrator nevertheless says at the bakery, “I took the sandwich bag out of my pocket.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efc-c793-7ef1-8c28-920efb2fc774",
+  "duration_ms": 7933,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "3c5710013893eac6d30bceb41f5d9f300532ae2eb22f85e959f4f50150f26c80",
+  "started_utc": "2026-11-27T21:50:12+00:00",
+  "finished_utc": "2026-11-27T21:50:20+00:00"
+}

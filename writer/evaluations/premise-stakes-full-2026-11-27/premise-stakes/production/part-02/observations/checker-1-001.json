@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"At the final visit, the saucer holds “an orange, peeled and pulled into two halves,” but only one half should remain because “He’d eaten his.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-097b-7722-b2df-9f429c104b83",
+  "duration_ms": 6768,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "2883afcbc5fc0b3a769b2350cc0a38257400ceb94a37bfdd9cdb18da405aabfa",
+  "started_utc": "2026-11-27T21:18:48+00:00",
+  "finished_utc": "2026-11-27T21:18:55+00:00"
+}

@@ -1,313 +1,137 @@
----
-title: "By Tooth and Threshold"
-slug: "by-tooth-and-threshold"
-created: 2026-08-10
-created-at: 2026-08-10T18:48:27-04:00
-canon: false
----
+The woman on my porch was wearing my belt around her left ankle.
 
-# By Tooth and Threshold
+“I washed it,” she said. “There’s a debt to pay.”
 
-At 6:14, the knock came while Dev Kaylor was trying to decide whether a trap that size belonged in an evidence bag or under a welding blanket.
+I’d spent the last three days telling people I’d saved a wolf. The wolf had been the size of a chest freezer, so nobody believed me, and I’d gotten into the habit of finishing the story with, “Fine. Next time I’ll leave it there.”
 
-Three knocks, evenly spaced. Not a neighbor's knock, and no one he knew would have come around to the mudroom at dusk.
+Now the woman on my porch opened her mouth and showed me the gap where the wolf had been missing a tooth.
 
-He set the blanket over the steel jaws, though he had wired them open, and wiped his hands on his jeans. Four nights of dried creek mud still clung inside the hinge. He had photographed the trap where he found it, photographed the spring numbers that had been ground away, and then done the stupidest useful thing available: brought it home. For four days it had lain on the pole-barn floor under a feed sack while he read wildlife statutes at night and called nobody. This evening, after unloading fence posts at the lower pen, he had finally carried it up to the house to photograph again under a decent light.
+“You could’ve led with the belt,” I said.
 
-Through the door glass he saw a woman standing beyond the storm door with both hands visible. She was perhaps his age, thirty or a little older, in a rain-dark coat. Her right trouser leg had been cut up the seam and fastened again with safety pins. She kept her weight on the other foot.
+“I did.”
 
-Dev left the inner door on its chain.
+On Tuesday I’d followed a noise in the woods that sounded like a dog trying very hard to be quiet. I found the wolf sunk to her belly in ferns. Every time she pulled against the bear trap, she made that little noise. I got the jaws apart and held them there with my face about a foot from hers. I had to wait for her to trust me enough to pull her leg out.
 
-"Front door's around the house."
+I’d told her, “You’re doing great,” in the voice my wife used to use when I was parallel parking.
 
-"I need the trap you took from the creek."
+Afterward the wolf let me wrap her leg in a strip of T-shirt and buckle my belt around it to hold it in place. Then she walked into the woods with my belt and my T-shirt and half a ham sandwich I’d been saving for lunch.
 
-His hand settled on the dead bolt. "Okay. Who are you? How do you even know I've got a trap? I haven't told anybody. I haven't told the county, and I'm supposed to have told the county."
+“I thought the sandwich squared us,” I said.
 
-She looked past him, not into the house but toward the covered shape on the workbench. Dev shifted to block that line.
+“It helped.” She looked down between her boots. “Put your shoes on. Is there anybody else in the house?”
 
-"Audra Liske." She had to stop for breath before the rest. "You pulled that trap off me four nights ago. I came to pay the debt before the man who set it gets to your door."
+“Just me.”
 
-"What man? Coming here how? Nobody knows it's here."
+“Good. Can you feel that?”
 
-"I've been behind his vehicle since the creek. I know how it smells. Four days he's driven your side of the valley, stopping on the ridges to listen with a box in his hand." She glanced toward the lane. "Tonight he turned up your road."
+I could. Something under the porch gave a slow, gritty scrape. The flowerpot beside her slid an inch toward the door.
 
-Dev studied her face for the prelude to a smile. None came.
+“That’s the trap,” she said. “It followed you home.”
 
-"I pulled it off a wolf."
+I looked past her. A chain lay across the street where I’d backed the car out that morning. The links were as long as my forearm. One by one they lifted out of the asphalt, trailing black crumbs.
 
-"You tried the tire iron first. It slipped. You wrapped your left hand in the blue corner of your groundsheet before you touched the second spring. When you got the jaws apart, you moved uphill instead of toward the trail because I was between you and it." She paused to breathe through something. "You left the iron. I pushed it into the creek so he wouldn't find your grip on it."
+“Why?”
 
-Only the wolf could have seen the iron go into the water. Dev had assumed the current took it.
+“Because you opened it with a wolf inside. It was made to catch whoever came to help.”
 
-"You were huge," he said, and then, because that was no use to anybody, "Show me your hands."
+“Who makes a thing like that?”
 
-She raised them a little higher. Empty, scraped, trembling at the fingertips.
+“Somebody who understood wolves.” She put a hand on the doorframe. “Anybody coming to help you?”
 
-"Turn around."
+I almost said my wife’s name. It had been eleven months, and I still sometimes looked up when the ice maker dropped a load in the freezer. From the other end of the house it sounded like her kicking off her shoes.
 
-"No."
+The woman waited.
 
-"If you want in—"
+“You, apparently,” I said.
 
-She didn't answer that. She took her weight off the bad leg for a second, put it back, and looked at the lane.
+“That’ll do. Get your shoes.”
 
-He had already asked too much and still had questions stacked behind his teeth: what she was, how a wound got from one body into another, how long she had stood out here deciding to knock.
+I stepped toward the porch in my socks. The front door jerked sideways so fast the knob caught me in the ribs. The woman grabbed my shirt and hauled me clear. We landed together on the hall rug. The door swung open again, slow and sweet as anything.
 
-"There's a transmitter on it," she said. "It clicks, then it sends. When I fought the trap, it clicked every three minutes. When I lay still long enough, it quit." She breathed. "It started again when you carried it in. I heard it from your fence."
+“It knows which side of the door you’re on,” she said.
 
-"There's no transmitter. I went over the whole thing. I was looking for a tag, a name, a phone number, anything I could hand somebody."
+“You might have mentioned that.”
 
-"Look under the swivel housing. I had my face on that chain half a night."
+“I thought you’d put your shoes on. You people are usually very particular about it.”
 
-From beneath the welding blanket came a small, hard tick.
+The kitchen window was my idea. She watched me stick the broom handle outside. The sash came down and took six inches off the broom.
 
-Both of them heard it. Audra looked at the watch on Dev's wrist.
+I put my shoes on.
 
-"Time it from that."
+By then the house had developed a tilt. I could see all the way under the refrigerator, which was a view I’d been spared for seventeen years. The woman looked down the hall at the front door. It stood wide open again. Beyond it the porch steps led to a strip of ordinary lawn. A dandelion down there was having a perfectly normal Saturday.
 
-Dev's thumb found the timer. "I thought that was the freezer." He was already counting back. "So it talked the whole drive home, till I got out of his range. Then it lay in the barn and went quiet. And tonight I carry it into the house and it tells him right where—" He stopped. "Then it doesn't matter what I do with it now. He's got the house."
+“It’ll try the door again,” she said. “I can hold it. When I tell you to go, you go.”
 
-"Yes."
+“How do you get out?”
 
-"So what are you doing here? You said a debt. There isn't one. It was a trap, I had a tire iron, anybody walking that creek would have—"
+“With any luck, right behind you.”
 
-Audra had turned her head toward the lane before he finished. "I can hear him on your road. That's what I came about."
+She sat down on the bottom stair and unlaced her boots. She set them side by side under the banister.
 
-Dev heard nothing. Then an engine labored somewhere beyond the first rise, too slow for the paved road. He looked through the side window. The lane was still empty, but wet branches beyond the bend showed brief washes of light.
+“I bought those yesterday,” she said. “If you get a chance.”
 
-He unhooked the chain and opened the inner door without opening the storm door. "Okay. Mudroom. The kitchen door stays locked, sorry, it just does. This one I'm leaving unlatched. You want out, you push it and go. I'm not shutting anybody in with anybody."
+Then she leaned forward, and a wolf came down on all fours in the hall.
 
-Audra put two fingers to the storm-door latch, pushed it open an inch, and let it fall back against the frame. Then she opened it and stepped over the sill. The cramped room held a boot rack, utility sink, freezer, workbench, and too many tools hung in outlines on the wall. Dev locked the door into the kitchen and put its key in his pocket.
+Seeing her in the woods had been frightening. Seeing her next to the umbrella stand was ridiculous. Her shoulders came up past the light switch. She turned her head to look at me and knocked my wedding photo off the wall with one ear.
 
-Audra sat on the bench beside the outside door. Up close, her skin had the pale, taut look of pain worked on too long. Blood had dried above her boot.
+She took three limping steps to the door. The boards rose under her paws. She lunged, put both forelegs out on the porch, and drove her shoulders up against the top of the frame.
 
-Dev pulled the blanket off the trap. Its jaws spanned most of the bench. One blunt tooth still held a dark tuft of coarse fur.
+The house came down on her.
 
-"That one," Audra said.
+She stayed up. Under her belly there was a gap just big enough for me to crawl through. She made a short, furious sound. I took it for *go*.
 
-Dev looked at the tooth, then at her leg, and made himself stop comparing them. "I've got a proper kit. Can I get those pins out and cut whatever's under there?"
+I got as far as the porch. Behind me she made the little noise I’d heard in the woods.
 
-"Yes." She was already working the top pin loose. "There's a wrap. No alcohol on it."
+Her bad leg had folded under her. When she tried to drag it free, the frame slid down her back an inch. She could hold it open or move. I could see her figuring that out.
 
-Dev set the first-aid box within her reach. She took out the scissors and handed them to him, then turned her knee to give him access. The wrap was improvised and dirty. Under it, two deep pressure cuts curved around her lower leg in the same spacing as the jaws on the bench. They had begun bleeding again.
+I looked through the opening and saw Lise’s piano.
 
-He rinsed with saline only where she pointed, laid clean gauze over the cuts, and stopped when she took the roll from him. She wrapped the leg herself.
+The delivery men had set it down six inches from where she wanted it, and those six inches had cost us a Sunday and most of the goodwill in our marriage. When we finally got it in place, she sat down and played the little tune the washing machine played when it finished a load. I’d spent the next twelve years threatening to put that on her headstone. When the time came, I went with her name.
 
-The timer showed one minute forty-eight seconds.
+I crawled back inside.
 
-"How far is his receiver good for?" Dev asked.
+The wolf snapped at the cuff of my jeans. She missed. I think she meant to.
 
-"He climbs to listen. The ridges, not the hollows."
+I got behind the piano. The floor sloped toward the door now, and for the first time in its long residence the miserable thing wanted to move. I leaned into it. The casters tore two pale tracks across the floor.
 
-"So farther on open ground. How much farther?"
+I’d meant to stop it at the doorway, upright. One wheel caught on the rug and the piano went over sideways. It struck the threshold with every note it knew.
 
-"I don't know."
+The frame hit the piano and held.
 
-"Does it log where it's been, or only where it is? Is it directional? What frequency is it?"
+The wolf dropped flat. I squeezed past her onto the porch, got an arm under each of her forelegs and pulled. For a second she fought me, scrabbling for purchase on the boards, and then she went still and let me help.
 
-Audra tightened the gauze and shut her eyes for a moment. "I don't know. I only ever heard it from the wrong end."
+We fell down the porch steps together.
 
-Dev turned the trap on its wired-open side. Beneath the chain swivel, a black capsule sat inside a shallow steel guard. A braided cable no thicker than a bootlace fixed it to the baseplate.
+Behind us came a sound like somebody closing a very big book. The porch, the roof, and the upstairs room where I’d been sleeping on one side of the bed folded into the ground. The last thing I heard was one high piano note. Lise used to strike it with her little finger to see if I was listening.
 
-He reached for the bolt cutters. Audra opened her eyes at the sound of them coming off the wall.
+Then the chain went slack.
 
-"Not those. They'll crush the case on the plate."
+We lay in the grass until I could get a full breath. At some point the weight against my side became a woman again. She sat up and counted her toes.
 
-"The cable might be hardened." But he hung them back and took down the small cutters. "I want it in one piece. Sooner or later I'm explaining this to a game warden, and I'd like to have more than a story about a wolf."
+“Ten,” she said. “I was worried about two of those.”
 
-He braced the braided cable clear of the capsule and leaned his weight down. The cable parted with a sound like a clipped guitar string.
+Across the street, my neighbor’s sprinkler came on. It made half a turn and sprayed straight into the hole where my living room had been.
 
-The capsule came free into his glove. A yellow diode flashed once.
+“Are we square?” she asked.
 
-"Still awake," Audra said.
+“I think the piano paid for most of it.”
 
-His timer reached three minutes. The capsule ticked in his palm.
+“Then I owe the piano.”
 
-Dev dropped it into a galvanized parts can, pressed the lid tight, and nested that inside the steel cash box he used for receipts. He ran a thumbnail along the hinge seam. "Steel might hold it in. Might not." He shut the lid anyway.
+“It would want you to have some socks.”
 
-The engine went silent beyond the bend.
+She looked down at her bare feet. I started laughing. I had one shoe on. I couldn’t remember losing the other one, and the harder I tried to remember, the harder I laughed. She leaned against me and after a while I realized she was laughing too.
 
-Dev called emergency services. He gave his address and reported that a man was tracking an illegal steel trap to his house. The dispatcher asked whether he could remain inside. He looked at the trap, at the mudroom's two doors, and at Audra's eyes fixed on the dark glass.
+My car was in the driveway. I’d left my camping gear in the trunk because there hadn’t been anybody to tell me to take it out. There were two blankets, a dented kettle, and three cans of soup.
 
-"Not safely," he said.
+I told her about the soup.
 
-The nearest response was coming from a long way out. Dev put the phone on speaker and lowered the volume.
+“Got any ham?” she asked.
 
-Audra tested her leg, winced, and stood. "Give me the box." She waited for the leg to settle. "South, down your draw. He follows it away from the house."
+“You ate my ham.”
 
-"In which body?"
+“I was hoping you’d bought more.”
 
-"The one that can go down the draw without a light."
+I helped her up. She was heavier than she looked and careful with where she put her feet. We got as far as the car and sat on the bumper with a blanket around both of us. I called my sister. When she asked how many beds to make up, I looked over at the woman. She’d already fallen asleep with her head against my shoulder.
 
-"On that leg? Carrying his signal?"
-
-"That's what I came for."
-
-Dev pictured the wolf in the creek bed, enormous and silent, lifting a ruined foreleg while he fought the springs. He had spent four days telling himself the animal had understood that he meant help. Now understanding had arrived at his house and was trying to turn itself into bait.
-
-"No," he said.
-
-Audra's face closed.
-
-He caught his own mistake before he could build a fence around it. "I mean I carry the box. It's my address on his receiver now, and I'm the one who wants the evidence. You choose the route."
-
-She watched him for a second. "The draw. It comes out under your lower pen."
-
-"The stock pen." Dev could see it before he'd finished saying it. "Okay. Road gate at the top, off the old stock track. Sorting gate at the bottom. The lane between them's too narrow to turn anything around in. And my pickup's sitting crosswise past the far end, because I unloaded posts there this evening and never moved it. So he drives in after the signal, I shut the road gate behind him, and he can't go forward and he can't back out without tearing something up. We open the box once down there, let it send, he comes to the pen instead of the house, and we keep him there till the sheriff's people show. If he tears the gate out, fine, he does it on camera. On my phone, anyway, propped on a fence post."
-
-"He'll walk the high edge first. The wind's off the road. It comes down the draw to us."
-
-"Then we stay low."
-
-Audra looked toward the lane again. "He has a launcher. And a pole with a wire loop. He used both at the creek after you left."
-
-"On you?"
-
-"He missed. Keep a gate between you and him."
-
-Dev fetched a coil of rope, a gate clip, a headlamp, and his canvas tool bag. He added gauze and water. The pry bar knocked against the wrenches, and Audra flinched each time.
-
-"He'll hear that from the road."
-
-Dev took it back out. She was looking at the open patch of rubber mat. "After I change, I can't talk. One scrape, stop. Two, go. If I hit the fence wire, get behind the nearest gate."
-
-"Go where? Which way is go?"
-
-She touched the outside of his left boot with hers. "I touch the side I want. Don't reach for me."
-
-"How long does it—"
-
-"Seventy seconds. Once it starts it doesn't stop. I can't talk through it, can't hold anything." She touched the new gauze. "Twice inside an hour, this opens up."
-
-Dev looked at the upper windows. "Can you do it now? Can you hurry it?"
-
-"It goes when I start it. Nobody else starts it." She nodded at the mat. "Clear that. Time it, if you want."
-
-Dev moved the cutters, wire ends, and cash box away from the open patch. Audra touched her coat's top button, then left the coat on. She lowered herself to both knees and placed her palms flat.
-
-"Now," she said.
-
-Dev started the timer.
-
-The first changes were small failures of fit: shoulders pressing against cloth differently, fingers losing their workable spread, shoes collapsing as the feet inside them altered. Then the shape of her occupied more floor. Clothing lost its separate edges wherever the body changed, neither tearing nor remaining as something that could snag. Dev had no category that helped. He kept his attention on the timer, the table corners, the freezer latch, anything she might strike.
-
-At thirty seconds she could not have stood as either woman or wolf. At forty-five, the wound opened through a lengthening foreleg, blood darkening the new fur. She made no human sound and could not tell him to move when her hindquarters crowded the boot rack. He moved it anyway, without touching her.
-
-At seventy seconds, exactly, the enormous wolf drew one complete breath. Her coat was rough charcoal along the back and wet-black at the shoulders. The right foreleg hovered above the mat.
-
-Dev stopped the timer. Audra looked at the cash box, then at him, and scraped once.
-
-Stop.
-
-Headlights passed slowly across the upper windows. A door closed near the lane.
-
-When the light moved away, Audra scraped twice.
-
-Dev put the cash box in the canvas bag and took the weight himself.
-
-They left through the mudroom door at 6:54. Audra went first into the draw, placing three feet with care and the fourth barely at all. Dev followed below the lip, bent under wet grass. Twice she touched his right calf and moved him deeper when the wind shifted. Once she scraped, and he froze while a narrow white beam traveled across the yard above them.
-
-The parts can clicked inside the cash box. Muffled, but audible against Dev's hip. He kept both lids shut.
-
-At the cutbank below the old pen, Audra stopped beneath a fringe of hanging roots. The sorting lane lay uphill: wire fence on one side, plank rails on the other, road gate open behind it. Dev's pickup stood crosswise beyond the far gate, precisely where he'd left it, making the lane a pocket with one way in. He had never been so grateful for his own unfinished work.
-
-Audra smelled the air. She touched his left boot.
-
-They climbed on the downwind side.
-
-Dev set the phone against the road-gate post with its camera aimed uphill at approaching vehicles. He tied the rope to the gate, ran it along the fence, and took the free end back to the sorting post. The next pulse was due in twenty-two seconds. He carried the cash box to the feed trough halfway between the gates, opened it, and lifted the parts-can lid with one gloved finger.
-
-Tick.
-
-The yellow diode flashed. Dev sealed both lids and ducked behind the sorting gate.
-
-An engine started above them almost at once.
-
-The setter's utility vehicle rolled down the old stock track without headlights. A pale screen glowed near the steering wheel. As the rear bumper cleared the open road gate, Dev hauled on the coil. The gate swung shut, and he snubbed the line around the sorting post. The vehicle nosed deeper into the lane. Its headlights came on, found Dev's pickup across the far end, and it stopped.
-
-The driver stepped out carrying a short launcher in one hand and a receiver in the other. A loop pole leaned against the open door. Dev could see no part of his face clearly under the brim of his cap.
-
-"Where's my trap?" the setter said.
-
-Dev stayed behind the gate. "Not here. Police are on the way."
-
-"Open the far end."
-
-The receiver gave a sharp electronic chirp. The setter looked toward the trough, then saw Dev's phone on the post. He raised the launcher.
-
-From beneath the plank rail, Audra struck the fence wire.
-
-Dev dropped behind the sorting gate. A dart cracked against his pickup's rear quarter panel and spun into the mud.
-
-The setter took the loop pole and moved along the vehicle's side. "Down," he said toward the dark beyond the rails. "Stay down."
-
-Audra emerged inside the pen, broad enough to fill the space between two posts. She did not change back. The command did nothing except fix the setter's attention on her.
-
-He thrust the loop through the rails.
-
-Audra gave ground until the cable ring passed her muzzle. Then she turned under it, caught the aluminum shaft behind the loop in her teeth, and wrenched sideways. The pole slid through the setter's hands. She dragged it low across the gatepost, feeding the loose cable into the narrow angle above the bottom hinge.
-
-One scrape.
-
-Dev stopped with his hand on the gate.
-
-Audra shifted her bite farther down the shaft. The cable tightened around the hinge pin instead of her neck.
-
-Two scrapes.
-
-Dev pulled. The sorting gate swung its remaining foot and pinned the pole against the post. Aluminum folded. The cable snapped back into the rails and stayed there, kinked beyond use.
-
-Audra released the shaft. Blood ran along her lifted foreleg, but she did not cross the fence toward the setter.
-
-The setter dropped the ruined pole and reached for the launcher. Dev shouldered the sorting gate back open. Its edge struck the launcher from the setter's hand and knocked it beneath the plank rail, inside the pen.
-
-For a moment the setter had the receiver and nothing else. Sirens carried faintly above the wet fields.
-
-He got back into his vehicle.
-
-"Don't," Dev said, seeing the reverse lights.
-
-The vehicle accelerated backward. Its rear bumper caught the closed road gate, bowed it, then tore the upper hinge out of the post. The gate fell under the tires. The vehicle fishtailed onto the stock track and climbed toward the road with one rear light broken.
-
-Audra could have cleared the fallen gate before it reached the rise. Instead she stood beside the disabled loop, watching until the engine faded.
-
-The receiver lay in the lane where it had fallen from the open door. The launcher lay inside the pen with a spare dart beside it, and the spent one was somewhere in the mud by his pickup. Dev took his phone off the road-gate post and left the rest where it was for the responders.
-
-Audra touched his left boot and headed down into the draw.
-
-Under the cutbank, out of sight of the lane, she lowered herself onto the grass. Dev checked his watch. Thirty-six minutes had passed since her first change.
-
-She looked at the road, then at the right foreleg. Before he could ask, she lowered her nose between her paws, and the change back began.
-
-Dev set the timer and cleared the canvas bag away. He could do nothing during the seventy seconds but keep the ground open and listen to the sirens grow. The body contracted through shapes that had no stable balance. At fifty seconds the wound bled faster. At seventy, Audra lay curled on her side in her restored coat and clothes, breathing in shallow pulls.
-
-When she opened her eyes, fever had put a bright, unfocused sheen in them.
-
-"Second change inside an hour," she said. "Bleeding. Pain. Fever. Water."
-
-Dev opened the tool bag. "Can I wrap it now?"
-
-"Over the first. Keep the knee free."
-
-He did. Her skin was hot even through his gloves. She took three measured swallows from the bottle and refused a fourth by turning her face away.
-
-"We're square, Audra."
-
-Audra pulled the cut trouser seam closed over the new bandage and fumbled a pin through it. "Good. I'm tired of owing you."
-
-He wanted to know where she would go, who would look at the leg tomorrow, whether she could get far enough before the fever climbed.
-
-"Which route?"
-
-"South down the draw." She shut her eyes and opened them again. "Their lights stay up on the road."
-
-"Can you make it?"
-
-She put her weight on the leg and tested it. "Give me six minutes before they come down to the gate."
-
-Dev gave her the six. He went back to the mudroom and photographed the separated trap where it lay. He packed his laptop, medication, lease papers, and two changes of clothes into a duffel. The setter had his address whether the transmitter ever sent again. Dev would give a statement, preserve the evidence, and sleep somewhere else.
-
-At 7:44, the first wash of emergency lights reached the upper trees. Dev switched on the yard floodlights and aimed every bright angle toward the broken pen. Below them, unseen from the drive, grass whispered along the draw and then went still.
-
-The gate would need a new post. His pickup's side panel bore the dent from the dart. Audra's blood marked the mudroom mat and the lower fence. Dev added the damaged gate and truck to the notes on his phone, left the wired-open trap uncovered on the bench, and went out with empty hands when the first response vehicle came through.
+“Two,” I said. Then I reached into the trunk for the other blanket.

@@ -1,187 +1,185 @@
----
-title: "The Dress They Brought Her"
-slug: "the-dress-they-brought-her"
-created: 2026-08-27
-created-at: 2026-08-27T20:12:07-04:00
-canon: false
----
+The guard had given Mara a cigarette on the understanding that if anyone asked, she’d had it when she came in.
 
-# The Dress They Brought Her
+“They took the wire out of my bra when I came in,” Mara said. “How am I supposed to have got a cigarette past them?”
 
-The guard had crushed the cigarette's filter when he slipped it through the meal hatch, but he had given her more than half. She sat on the edge of the cell's bolted bed and made it last. One drag, a wait while the ember considered going out, another drag. The ventilation pulled the smoke toward the door and then changed its mind.
+Ellis considered this. “You were wearing two bras.”
 
-In the steel mirror above the sink, her dark hair looked as if somebody had searched it and found nothing. It had been messy before the cell and was messier now. Her eyes were the same dull grey under every light. Her skin was covered in tattoos chosen over years: the black leaves climbing her left hand, the blue match on one finger, the bird with three crooked wings along her ribs, the old bright shapes crowding both arms. Piercings caught the ceiling glare at her brow, nose, lip, ears, and in glints all over her body. Some were metal, some clear prison retainers, all noted on the intake map as circles and numbers.
+It was the best explanation either of them had come up with. Mara took a drag and leaned her head back against the cell wall. In the steel mirror over the sink she could see that the booking officer had missed a stud in her left ear. He’d also taken her hair elastic, which felt more personal. Her dark hair stuck out on the side she’d slept on. The skin under her grey eyes looked nearly as grey as the eyes themselves.
 
-She had bummed the cigarette off the guard by looking at his breast pocket, then at him, until he sighed through his nose. Neither of them had spoiled the arrangement with words.
+A man in a suit came down the corridor carrying a garment bag. Ellis let him into the cell.
 
-Footsteps came down the range. The guard appeared first, his shoulders held differently. Behind him walked a man in a charcoal suit that had been brushed clean except at the cuffs, where pale dust remained in the weave. He carried a flat white case and wore neither prison insignia nor tie pin. A black credential rested against his shirt with its face turned inward.
+The man unzipped the bag and handed Mara a sparkly pink dress and a wand.
 
-The door opened. The suited man entered her cell as if entering a room he had reserved.
+“The other magical girls are dead. You are the last one.”
 
-He set the case on her bed, released two silver catches, and lifted out a sparkly pink dress. The skirt had enough layers to stand up by itself. Tiny hard stars had been sewn along the hem. Beneath it lay a pink wand with a silver handle and a five-pointed head, the sort of object that ought to have been either priceless or sold beside birthday candles.
+Mara held the dress up. “Did you think I’d been getting smaller in here?”
 
-He put the dress into her arms. Then he placed the wand across it as carefully as a medic settling a splint.
+“It stretches,” he said.
 
-"The other magical girls are dead, you are the last one."
+It did. She hated that he knew that.
 
-The guard watched the cigarette. The suited man watched her face.
+His name was Vale. She remembered him from the licensing office, where he’d once returned a photograph of her because the nose ring obscured a facial feature. He’d written *nose* in the margin so there would be no confusion about which feature he meant.
 
-She drew in smoke until the paper warmed her fingers. Then she let it out over the glitter.
+“Who?” she asked.
 
-Nothing in the dress stirred. Nothing in the wand answered. The star at its tip was molded around a seam; one point bore a shallow scrape. She rolled the handle against her palm. No hidden weight shifted. No warmth entered her skin. The dress smelled of new plastic, sealed cloth, and the faint burnt odor that had got into everything since the western sky went white.
+“Ada, Priya, and June. At the river gate this afternoon.”
 
-The suited man took a tablet from inside his jacket. Its first card showed a plain numeral above a thin grey line, and two empty fields below that.
+Ada was forty-one. She’d kept telling the licensing office that if they wanted her to answer an emergency call during school pickup, they could issue her a wand with a booster seat. Priya was new enough that she still apologized to people after saving them from something. June had made Mara’s going-away cake when she quit. She’d piped GOOD LUCK BEING NORMAL on it in icing as violently pink as the dress.
 
-`era-local ultrahuman count: 1`
+Mara put the cigarette down on the edge of the sink. She had to try twice to get it to balance.
 
-`IDENTITY: UNAVAILABLE`
+“And the girl from the report,” Vale added. “Solstice Evening Bell.”
 
-`LOCATION: UNAVAILABLE`
+Mara looked up. “You found a body?”
 
-He touched the screen. A separate card slid over the count: a packet number, an amber recovery seal, and her booking portrait. In the photograph her hair had been wet from the intake shower. Her expression had been the one she saved for cameras owned by other people.
+“No. We accepted your statement.”
 
-The man drew his finger from the count of one to her face.
+That was funny enough that under other circumstances she might have laughed. The city was prosecuting her for lying about where she’d taken Bell. Apparently it could accept her statement long enough to get a dress out of storage.
 
-She looked at the join between the cards. A narrow dark line remained there. The number knew no name. The packet claimed it did.
+Three weeks ago, after the Battle of the Bay, Bell had waited for Mara in the laundromat where she worked. She’d folded an entire dryer of somebody else’s towels before she’d managed to ask whether a magical girl could quit even if she was the queen.
 
-He opened the packet. Most of its pages were thumbnails with heat-blackened edges. Pink crests. Dense columns of old print. A uniform diagram had lost everything except one white glove and the curve of a skirt. Another page displayed a row of little crown shapes, each crossed through in red. Whatever the packet had once known, fire and water had eaten the useful parts first.
+“Of course,” Mara had said, with the confidence of someone who had only ever tried it at thirty-two.
 
-At its end sat a clean white human outline stippled with marks.
+Bell had shown her the letter. She was to report to the river gate. Reporting was mandatory.
 
-Her marks.
+Now she was living above a bakery two bus rides uphill. The baker had started paying her to count out rolls in the mornings. When the woman who ran the laundromat came to visit, she brought a question from Bell. Was it stealing to eat the ones that came out shaped wrong?
 
-The bird at her ribs had been reduced to three dots and a code. The leaves on her hand were a shaded patch. Rings and bars became numbered circles. Beside the outline appeared her booking portrait and the number `P-80417`.
+Mara had told her to be hard to count.
 
-The suited man enlarged the match result. Green brackets settled around the tattoos visible above her prison shirt. A percentage climbed. It was high enough to make his shoulders loosen.
+“What happened at the gate?” she asked.
 
-She pinched the dress fabric between finger and thumb. The outer layer rasped. One star snagged against the blue match tattoo. She freed it without haste.
+Vale took a folded map out of his inside pocket. He spread it on the bunk. The river made a blue hook around the lower city. A red line crossed it at the gate.
 
-Another gesture brought up a transfer route. Cell. Intake. Exterior recovery gate. Vehicle court. The last two boxes lay beyond the prison hold. An authorization mark was already green; there was no request for her consent and no place for a signature.
+“The west pier came out. Ada and the others put up a shield across the gap. It held long enough to clear the bridge.”
 
-For a moment she saw only the exterior gate. The battle had broken half the cameras on the wall and pulled staff into twelve-hour shifts. Beyond the vehicle court were roads with dark traffic lights, abandoned checkpoints, houses standing open after evacuation. Recovery custody would still be custody. The man would still be watching. But it was movement, and movement sometimes developed gaps.
+Mara looked at the three pencil marks on the riverbank where their wands had been fixed. She remembered Ada teaching her to set a wand between stones. *Push on it first. Water will find out more about a rock in ten seconds than you will in your whole life.*
 
-She could put on the dress. She could let their mistake carry her past concrete and wire. Later, if later arrived, she could become difficult in a place with windows.
+“The east pier is still standing,” Vale said. “We have another anchor point on the west side. We thought you could put up one more shield.”
 
-The wand remained dead in her hand. The tablet's green brackets held the ink on her skin as though strangers had put it there for this purpose.
+“I retired. I can’t charge a wand.”
 
-She dragged the packet thumbnails sideways with one fingernail.
+“The dress has one charge left in the hem. They found it when they checked the returns.”
 
-The man allowed it, and tilted the tablet toward her so the ceiling glare slid off the screen.
+She remembered leaving it in there. At the returns counter she’d thought about using it to put a pink shield over the clerk’s wastebasket, just to give him something to do. June had been waiting outside with the cake.
 
-At the left edge of the body map, nearly cropped away, was a black-and-white measuring strip. She knew the thickness of those bars. She had stood against them barefoot while an intake camera flashed, the same week the prison's intake sheets were going straight into the evacuation station's scan line with everything else. In one corner was the triangular shadow of a property-bag seal. The page was the first sheet of her prison booking.
+Mara looked from the red line to the pencil marks. Three girls on a shield meant three girls who could feel every pound the anchor took. They would have known when it started to go. They would have felt each other hanging on.
 
-She tapped `P-80417`, then tapped the same number on the band around her wrist.
+“Your new anchor point,” she said. “Who checked it?”
 
-The man nodded too quickly.
+Vale smoothed a crease in the map. “It’s a fire engine.”
 
-She swiped upward. A source strip appeared: five burned packet pages scanned at the evacuation station, a thin black rectangle labelled unreadable, then the body map one minute later. The strip grouped all seven pages beneath the recovery seal. At the far end, almost hidden by the portrait card, sat a property-bag icon behind a lock.
+“How much does a fire engine weigh?”
 
-She touched the icon.
+“I know.”
 
-The tablet asked for internal property verification.
+Below the red line, a row of little blue arrows showed where the flood was expected to go. The bus depot. The flats. The all-night pharmacy, which was where Mara had gone to buy Bell a toothbrush while she was still figuring out what to do with her.
 
-She pointed down the range, toward intake.
+Mara put a finger on the pale curve that ran from the gate behind the prison.
 
-The guard's gaze moved from her finger to the bundle in her lap. The suited man tapped the transfer route. A new green check appeared beside personal effects.
+“Is this the old channel?”
 
-Good enough.
+“It’s dry.”
 
-The guard held out his palm for the cigarette. She took one last drag, pressed the ember dead against the steel lip of the sink, and gave him the butt. He wrapped it in a scrap of foil from his pocket. His eyes rested on the wand, then on her.
+“I know it’s dry. I walk around it for forty minutes every day.”
 
-They took her out without normal waist restraints, on the strength of the suited man's credential. Nothing she had said in here had ever bent a rule that far. She carried the dress folded over one arm, badly, its stiff pink skirt knocking against her thigh. The wand lay along her forearm. Glitter collected on her prison shirt.
+Now that she was looking for it, she could see the shape of the old river in the prison exercise yard. The stone lock wall along one side still had iron mooring rings. There was another ring in the corridor outside her cell. She’d asked Ellis about it once, and he’d told her it was for tying up prisoners who asked too many questions.
 
-The man walked half a pace ahead. At every security door he presented the tablet before the guard could reach his own badge. Cellblock grey gave way to the sour cream paint of intake. Emergency cables ran along the floor under black rubber mats. Through a wired window at the final turn, she could see a slice of outdoor evening and the high lamps of the vehicle court.
+“If I take the shield from the east pier down to the lock wall,” she said, drawing the diagonal with a fingernail, “the current will run along it. Straight into the old channel.”
 
-She slowed at the window.
+Vale followed her finger. “Through this building.”
 
-The suited man looked back. He showed her the route again, tapped the green exterior box, then pointed ahead.
+“Through the ground floor.”
 
-She shifted the dress higher and followed.
+Ellis stepped closer to the map. “Laundry’s in the basement. They’ve got six people down there.”
 
-The property counter stood behind mesh and thick glass. Nobody occupied the chair on the other side. The night system worked by itself: a shallow pass-through drawer, a receipt scanner, and a belt that brought sealed bags from the caged shelves. To the right, the recovery transfer reader made a doorway of blue light. Beyond it, an exterior gate stood open by the width of a hand.
+“Get them upstairs,” Mara said. “Everybody on this floor too.”
 
-The guard scanned her wrist. Somewhere behind the wall, machinery clacked into motion. A clear bag slid down the belt and struck the drawer.
+“The governor has to sign off on opening that many cells.”
 
-`P-80417` showed through the plastic.
+Vale reached for his phone. He stood there for a second with his thumb over the screen. Then he put it back in his pocket.
 
-Inside were the metal pieces intake had made her exchange for clear retainers, a black cord, three coins, a comb missing two teeth, and the clothes she had arrived in. A folded carbon receipt sat in a sleeve on the outside of the bag. Her thumbprint smudged one corner purple. Across its top, half hidden by the fold, ran `NEW BOOKING — PROPERTY P-80417` and the same minute shown beneath the packet's final page.
+He leaned toward the radio on Ellis’s shoulder. Ellis pressed the button for him.
 
-The blue transfer reader brightened. The suited man put his palm toward it. The tablet displayed the next step: live identity anchor. Once she crossed that light, a fresh scan of the body that matched the intake map would replace the packet's damaged proof.
+“Open the cells,” Vale said. “I’ll take the count on the upper landing. If the governor asks, I gave the order.”
 
-Outside air touched the wet corner of her eye through the narrow-open gate. It smelled of hot pavement and rain that had not yet fallen.
+Mara got into the dress. The skirt sprang out around her thighs with the same officious little bounce it had when she was fourteen. Through a gap in the tulle she could see the tattoo on her knee. It was a slice of cake with crooked lettering so small that only June, who’d made the original, had ever been able to read it.
 
-She set the dress on the counter.
+Ellis looked at her boots. “Did it come with shoes?”
 
-He lifted the wand from her arm and held it out to her handle-first, then tipped his head toward the blue doorway.
+“Yes,” said Mara. “I learned to run in them. Then I learned to buy boots.”
 
-She took it by the silver handle but turned away from the light. She jerked the carbon receipt from its sleeve so hard that the bag skidded half out of the drawer, and the guard's hand jumped toward her.
+By the time they reached the ring in the corridor, water was coming in under the door to the yard. Vale’s voice came over the radio clipped to Ellis’s shoulder, asking for a count on the upper landing. Numbers came back from all over the building. One voice said six from laundry, then corrected itself to seven. Somebody had counted the guard.
 
-The counter flashed a warning. She flattened the receipt beneath its red beam. Purple thumbprint. New-booking header. `P-80417`.
+Mara pushed the wand through the iron ring. It was a good fit. The toy star on the end was too wide to pass through.
 
-Her custody record filled the display. The booking portrait appeared beside the body map, but this time the header was plain: prison intake, property opened, property sealed, with nothing on it about crowns, pink crests or survivors.
+“You can leave it there?” Ellis asked.
 
-Before either man moved, she hooked the star of the wand through the strap on the suited man's tablet. She pulled its lower edge across the counter and under the red beam.
+“I have to keep hold of it while the shield’s up.”
 
-The guard drove her forearm down against the laminate. "Drop the wand." Pain struck from wrist to elbow, and the wand clattered onto the counter. The suited man caught his tablet with both hands.
+He looked down at the water, which had reached the soles of his boots. Then he unbuckled his belt.
 
-The scanner had already read the packet code. Both records appeared side by side. Between them, `P-80417` burned red.
+“That won’t reach upstairs,” Mara said.
 
-A conflict banner rose, outside file against internal property number, and beneath it the raw sequence opened, stripped of the seals and green brackets the recovery tablet had laid over it. Five burned pages, one black unreadable separator, one prison body map. The time under the last burned page and the time under the body map were sixty-three seconds apart. Above the body map, the counter restored a clipped line from its own copy:
+“It’ll reach me.”
 
-`NEW BOOKING — PROPERTY P-80417`
+He looped it around her free wrist and took hold of the other end.
 
-Below the black rectangle sat the conclusion the recovery system had supplied: `PREVIOUS PACKET CONTINUES`.
+From the corridor window Mara could see the surviving pier. A streetlamp on it still burned. She sighted the wand on the lamp and squeezed.
 
-The suited man stopped pulling on the tablet. She kept her cheek near the counter where the guard's hold had put it. From there the answer was almost offensively clear. Charred pink paper ended. Her white intake sheet began. The missing separator had let one file swallow the next, and the first thing it swallowed was her body.
+The dress lit from the hem up. For one second every tattoo on her arms showed through the pink glare, sharp as the day she got it. Then a wall of pink light went up across the water at an angle, so bright she could see a bicycle tumbling underwater on the far side. The river hit. The wand lurched against the iron ring and Mara’s shoulder struck stone.
 
-The guard looked to the suited man.
+The ring held.
 
-The suited man raised one hand. The pressure left her arm.
+For a moment nothing else seemed to happen. Then the water climbed the shield and came roaring down its length. It hit the prison broadside.
 
-He enlarged the raw sequence, not the match percentage. His eyes moved once from the sixty-three-second gap to the restored booking line, then to the carbon receipt still under her fingers. He photographed the three together with the tablet's rear lens. He did it again after moving the dress so its glitter did not cover the number.
+Windows went first. A blue plastic chair sailed out of the governor’s office. The wall across the exercise yard was younger than the old lock, made of concrete blocks with razor wire along the top. Water piled against it and came back at them. At the foot of the wall a block slid out like a drawer.
 
-The blue transfer reader pulsed. Its light divided the floor at her toes. Past it, the exterior gate opened another hand's width with a hydraulic sigh.
+“Upstairs,” she said to Ellis. She could feel him sliding on the floor.
 
-The route remained authorized. No alarm had cancelled it. If she stepped forward, the live reader would fasten her tattoos and piercings and grey eyes to the burned packet. It would also take her through the exterior gate, into a night close enough to smell.
+He put both hands on the belt. “I’m still one short.”
 
-He looked from the evidence to her. His thumb rested on the hold control and did not press. She could guess the sum he was doing: somewhere inside his system there was still one anonymous danger, and he had come prepared to leave with a person.
+“All seven are up.”
 
-She could give him one.
+“I meant the one in pink.”
 
-She stepped backward.
+A whole section of wall tipped out into the old channel. The wire went down after it, slowly enough to see each loop catch the light. Through the gap Mara could make out the dip in the land where the river had once run. Water rushed through at yard level, muddy and pink, and kept going.
 
-The reader's light fell away from her body. She gathered the dress with both hands, trapping the wand in its pink folds, and pushed the bundle against the suited man's chest. He had to take it or let it fall. He took it. The tablet went face-down on the laminate while he got both arms around the skirt.
+She could let go now. The river had a way down.
 
-Then she scanned the carbon receipt again, alone.
+Her hand wouldn’t open.
 
-Her prison record returned. `P-80417`. Custody unchanged. External identity blank.
+She’d spent years learning to close it no matter what else was happening. She could hear Ada’s voice, close enough that she nearly turned to look. *Even if I let go, you hold on till you know where the water’s going.*
 
-She turned the suited man's tablet screen-up on the counter, kept its code beyond the beam, and swiped back to the source strip. With one finger she walked it: burned page, burned page, burned page, burned page, burned page, the black separator. Then she set her fingertip in the thin gap between the separator and the new-booking page and held it there.
+It was going past her. She could see the bicycle again, out beyond the yard where there’d been grass a minute ago.
 
-The man watched her finger. After a long moment, he reached past her hand and dragged the packet's boundary to the place where it rested.
+Mara opened her hand.
 
-The body map slid out of the recovery packet. Her portrait went with it. The packet collapsed to five damaged pages and an amber field where a person had been.
+Ellis hauled on the belt. She landed on him on the bottom stair and they climbed the rest on their hands and knees. Halfway up, the last light went out of the dress. The wand stayed in the ring until the water rose over it. After that Mara couldn’t see.
 
-`IDENTITY: UNASSIGNED`
+On the landing, Vale was handing out the silver blankets from the emergency cabinet. He had one over his own shoulders. Somebody had taken his jacket to wrap around a woman from the laundry.
 
-He opened the grey count card beneath it.
+“Everyone?” Mara asked.
 
-`era-local ultrahuman count: 1`
+He gave her the clipboard. There was a tick beside every name. He’d included hers.
 
-The number held at one, with no face and no map beneath it. Whatever it counted, her record had never been part of it, and nothing on the card pointed toward anyone else.
+She borrowed his phone and called the laundromat. The woman who ran it answered on the fourth ring. “Hold on. She’s here. We’ve had the radio on.” In the background Mara heard quarters spilling onto tile, then Bell picking up the receiver.
 
-The suited man saved the raw scan. He touched the hold control on the transfer route.
+“Did they make you do it?” Bell asked.
 
-The exterior gate closed.
+“They brought me the dress,” Mara said. “I did something with it.”
 
-He tucked the wand fully inside the dress so that only one silver point showed, then carried the pink bundle under his arm. It looked less like a relic that way and more like something returned to the wrong shop. At the corridor door he paused. His gaze dropped to the red mark rising along her forearm where the guard had pinned it. Then he turned his credential outward for the first time and used it to cancel his own extraction.
+“Are you coming here?”
 
-The guard resealed her property bag. He returned the carbon receipt to it, keeping her number with her things. When the belt had carried the bag back into the cage, he gestured toward the cellblock.
+Mara looked at Ellis. He was sitting against the wall with his legs out, holding up his trousers with both hands. He tipped his head toward the stairs that led up to the street.
 
-She went with him.
+“As soon as I find a coat,” she said.
 
-At her cell, he opened the door and waited until she was inside. Before closing it, he took the foil from his pocket. The butt inside was crushed but whole. He held it between two fingers, coaxed the ember back with his lighter, and set it on the steel sink lip.
+“I saved you a roll. It’s supposed to be a rabbit, but one of the ears fell off.”
 
-The lock engaged. The suited man's footsteps receded with the faint rasp of stiff pink fabric.
+“Did you save the ear?”
 
-She sat on the bolted bed. Glitter remained in the black leaves on her hand. She picked it out piece by piece, then reached for the cigarette. The smoke went toward the door, reversed, and spread thin against the ceiling.
+There was a small, horrified silence.
+
+“I ate the ear.”
+
+Mara tucked the phone closer and started up the stairs. “Well,” she said. “I’ll take what’s left.”

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The arm peels off a warehouse roof and “the roof went into a bright opening in the hull.” After reaching toward the hospital, the arm still has “the roof of a warehouse still clutched in two of its joints.”\",\n      \"Before the ferry moves, the narrator says, “Then I lowered my hand and pointed at the gate again.” As the boats pass, the narrator says, “I kept my hand up until the smaller one cleared the gate,” and only then says, “I lowered my hand.”\"\n    ]\n  },\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee2-33d4-7630-9730-b8ebb1f0c448",
+  "duration_ms": 8282,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "694b16a8aea82972e060eb4bcc31cfed439e967b22e97255b69f94c6a836d997",
+  "started_utc": "2026-11-27T21:21:10+00:00",
+  "finished_utc": "2026-11-27T21:21:18+00:00"
+}

@@ -1,121 +1,203 @@
----
-title: Hold for the Photograph
-created: 2026-11-09
-canon: false
----
+The Angels had twelve minutes until the final bow when their handler spoke through their earrings.
 
-I paid for the test photograph from Paris. In the corner there’s a man trying to drink his coffee without holding up the procession of dress racks. He bends almost double to get his mouth to the lid. I used to be an expert at that kind of thing. You could stand in the corner of an embassy reception all evening, waiting for a man to say the name of a ship, and the one person who saw you would remember that you took your coffee black.
+“One of the women walking tonight is an assassin.”
 
-What I wore at the Palais de Tokyo was black, with silver bones laid over the outside. I want you to know about the bones because I took the trouble to learn to walk in them. In the Galerie Basse the catwalk went up a slant and turned around a concrete pier. All the chairs were on the outside of the bend, facing the pier. Behind the pier the audience lost you at once. On the way down, if you led with your head, the little skull on your shoulder swung forward and gave you a kiss with its lower jaw. A model with two silver wings over her shoulders had shown me that you could stop it by taking a slower second step. By the time I thought to thank her, her wings were going through the doorway one at a time.
+Inès looked down the line of models. A woman in a three-foot collar was eating a banana with a pair of embroidery scissors.
 
-The three designers sharing the bill at Paris Fashion Week had a jeweler in common. We’d traced a stolen experimental dart gun to his shop. It fitted inside a ring about the size of a sugared almond. The office wanted the Angels in the show, and our bookers had photographs from Milan and São Paulo to send the designers.
+“How sure are you?”
 
-There was a man from the show taking test photographs against a drape in the fitting lane. When it was my turn he asked me to give him the shoulder with the skull. The second time he left a little space above my high black ponytail. On the proof monitor a silver cross showed against the braids at my temple, and the woman wearing it had the air of someone keeping a joke to herself. I asked if he ever sold the proofs. While he looked for his card my dresser put a square of violet velvet down and tapped the heel of my left boot. “Della, left boot again, please.” She bent to straighten a lace. You could feel the chill of the concrete through the velvet. It had rained all that last week of September. Wet wool hung on the rails and you got the smell of it every time somebody went past.
+“She called me. Said she was walking tonight and she meant to kill Béraud on the runway. Asked me to get you three out first.”
 
-Beyond the rail Romi was coming through with two fists full of the sage-green train from her first look. Some of the silver stars had caught between her rings. “Could I borrow your wheels, darling?” she asked the young man with the coffee. “You see how they’ve given me the whole sky, and I have to get it down an aisle this wide without losing any of it. If you come a little to the left we might both get where we’re going.” By the time he understood what she wanted he was walking the rack around the pier for her. I was beginning to think we might do well enough to be asked back.
+“What did she sound like?” asked Bea.
 
-The bass came up on the other side of the drape. I felt it in the floor, and then the cross at my ear made the sound of a button being done up.
+“French.”
 
-“Look Six. One of the women walking tonight has the ring. She’s being paid to fire it at you during the closing photograph.” The handler always sounded as if a delay had inconvenienced us both. “Twelve minutes, please. I’ll need her name.”
+Bea glanced around the dressing room. “That’s narrowed it down.”
 
-My dresser slid the boot under my foot. I slipped the photographer’s card into the pocket of her apron where she kept my earrings. On the wall over her shoulder the clock said 20:48. They were taking the closing picture at nine.
+They had come to the Hôtel de la Marine for the ring on Étienne Béraud’s right hand. The patron of tonight’s couture show ran a private transport company, and his signet held the ledger that recorded where his trucks took people. The Angels had spent seven months finding the names of the missing. Three of those names belonged to women who had worked on the collection.
 
-Nari was beside me in black chiffon, with wine-red webs of it trailing from her arms. She held one red nail beside her mouth and made the man with the test camera back up far enough to get the whole width of her sleeves. Then she put the same nail on the back of my boot. “Your left heel is on the lace.”
+At the final bow, Béraud would join the designer on the runway. It was the only time all evening he would be out from between his bodyguards.
 
-Romi lowered her train across my foot while I shifted it. “Say your boot has split. I’ll walk you out to our car before they put on the second record.”
+“Get the ledger before she kills him,” said their handler. “The ring seals when his pulse stops.”
 
-“She’ll see me go. We’ll lose her before I reach the car.” I could picture a woman stepping out of a dress and away from a rail, becoming one of a hundred people I’d stood beside all week. I’d spent enough of my life being that woman. “Get me close to her. Nari can tell me when.”
+A dresser knelt to close Bea’s silver platform boots. “Can you feel your toes?”
 
-Nari touched her platform toe to the floor. “My camera’s down here.” Two taps came up through my own heel. “Wait for my hand.” She had used the same two taps with her knuckles once to keep me from lifting my head while a transport plane came apart around us and Romi tried to get three men in dinner jackets into parachutes.
+“Yes.”
 
-At the entrance I waited for a woman whose gold earrings threw spots onto her bare shoulders whenever she turned. She went in sideways to take the length of her teal skirt past the pier. The caller waved me out into the space she’d made. The loose silver jaw kept time all the way up the slope.
+“Give it a minute.”
 
-* * *
+The runway ran through two gilded salons, past three rows of chairs and into a bank of photographers. The house had laid ivory carpet over the old parquet and polished the mirrors until you could see the audience seeing itself. Backstage there was a steam iron, one working toilet, and a strip of tape on the floor beyond which nobody was allowed to say the word *zipper*.
 
-I came back down the slope at 20:51 and went straight from the heat of the lamps into the smell of wet wool. The dressers had their steamers hissing right up to the slit in the drape. Nari was kneeling beside the last one with her phone low enough for me to look over her shoulder.
+The Angels had already walked in the opening looks. Now dressers swarmed them for the last passage. Solène stepped into a translucent pink gown sculpted in broad petals from hip to shoulder. Inès let two women unfurl a sweep of pale silver-blue silk behind her. Bea lifted her arms so the dressers could settle the hanging sleeves of her fitted blue-green gown. Its color changed as she breathed.
 
-“I got one useful frame. They came past my foot together, the dragon and Mireille.” She widened the image with two fingers. A red jewel showed directly under the scalloped edge of a wing. A black slot went into the metal where you’d expect a claw to hold the stone. I followed the hand back to the wrist with my finger, but where I should have been able to see a sleeve I only had the silver underside of the wing. Nari took the phone back.
+The designers in the front row seemed to have brought secrets of their own. One had hidden a sandwich in his opera hat. Another had sent his assistant backstage to photograph the inside of a rival’s sleeve. The house designer, Madame Vautrin, had left a seat empty beside Béraud. She’d put a place card on it herself.
 
-I went to the board. Tilda’s name was under a photograph of the dragon dress, its wings magenta and a silver serpent coiled across the front. The wings took up enough of the frame that they’d had to fit a second photograph in below it for the rings. Somebody had drawn a circle round the big red one and written in the margin that it was to come straight back to the rail. The man who’d designed the dress had been watching me look. He took the card off its pin, folded it so the note was inside and went off with it tucked under his arm.
+ANA ROUX, PREMIÈRE D’ATELIER.
 
-Mireille’s card listed the red crosses hanging from her white sleeves and every last glass drop at her ears. There was no ring. I’d just seen her behind the pier with both arms out for a dresser. One hand had stayed well forward while the other sank into its sleeve.
+Béraud turned the card facedown when he sat.
 
-I went to the dragon’s rail to see the underside of that stone. A woman coming the other way on clear blocks lifted a great drift of lilac gauze so I could duck under. I got to the rail as the dragon model’s dresser was lifting off the wing. The metal caught on an upright. I took the weight of it and the model ducked her head. Her freckles ran down to where the dress took over. She smelled of orange peel and hairspray.
+Mireille Roux had the closing look. She stood at the end of the line in red-orange satin with a liquid metallic cape spilling from a collar of hammered gold. A dresser asked her to lift the hand resting at her stomach. Mireille lifted it, then pressed her palm flat against the satin before the woman could get a pin in.
 
-“Shall I take the ring while you get clear of the wing?” I held my hand out for it.
+“Are you feeling sick?” Solène asked.
 
-She slid it off with her other hand. I saw the back of the stone for less than a second before she closed it into her fist. “They made me promise to give that one back myself.”
+“Hungry. I’ve been feeling sick since the banana came out.”
 
-I knew how to open a hand in the time it took to ask a person to open it, and the glitter on her knuckles gave me a mark for my thumb. I’d spent all morning glad that somebody who had to get two wings through a door had stopped to tell me where to put my foot.
+Solène gave her the sugar cube she’d stolen from Béraud’s coffee tray. Mireille took it with her left hand.
 
-The caller shouted for Look Nineteen. My own face was on the card at the end of the aisle. A woman with silver stars running from her throat to the toes of her black boots was already at the slit in the drape, leaning forward to go on if I missed my cue. I set the wing down hard enough to make the rack ring.
+“Your sister cut my coat for the fitting,” Solène said. “She put a pocket inside the pocket. For things you wanted to hide from people who already knew where you kept things.”
 
-My dresser got the red lacquer skirt over my hips with seven seconds left to put my arms in it. A seam of green metal ran from the high collar to the floor. As she lifted the collar the red took the light in a strip of bright orange. She snapped the left cuff shut over the spring plate I’d had fitted there. A hard bend of my wrist would bring the plate across my palm. In a trial it had knocked a knife out of a man’s hand. Here it had to look like the long point of a gauntlet. We were halfway into the other sleeve when the caller put out a hand to bring me through.
+“She does that for everybody she likes.”
 
-“Give me the rest of it,” I told her. She laid the unfastened length of lacquer over my right elbow and sent me out holding it like a stole. The woman nearest the light raised her phone to see how I had done it. I could have blessed her for that. By the turn I’d worked out how to let the red slip a little each time I stepped, showing a finger’s width of black lining.
+Does, Solène thought.
 
-Coming back past the pier I caught the third designer laying a new strip of tape for the photographer in the low pit. He waited till the other houses’ people were looking up the runway before he crouched. I heard him say the magazine had paid for a clear angle on the closing four, and that for once he wanted a picture nobody had walked across.
+“Pink, ready,” called the show caller.
 
-Romi was at the quick-change rail in silver net and starry boots, her long braid looped up so the dressers could get to the rings in it. Beside her the wing dresser had opened a velvet box with two places for rings. Both had worn the same little hollow in the lining.
+The music changed. Solène went out.
 
-“Best have them bring the rings back themselves,” Romi told her. “Let the other dresser send one across and you’ll be getting it in an empty powder tin next week. Which girl has the other one? I can fetch her.”
+Eight minutes.
 
-The dresser shut the box with her thumb and leaned in close to Romi. “Mireille.” Across the aisle Mireille’s designer was telling an interviewer how her own workroom had made every piece of her jewelry.
+Bea pressed her right platform into the floor. A little map of the building appeared in the underside of the cuff that curved from her wrist to her knuckles. Her boots could pick up the pulse of unfamiliar machinery through the floor. The ring was a green dot. The Angels’ equipment showed blue. A red dot flickered near the runway entrance and vanished.
 
-“I want you on the outside of the turn, darling,” Romi said. “I’ll send them past you close enough to need both hands on their skirts.” I told her about the designer and his tape. She tipped her head so the dressers could take the rings out of her braid as fast as they could open them.
+She pressed harder. Red again, half a step from Mireille.
 
-Nari had her blue dress laid flat across her forearms. She turned back the left sleeve to check the little snare sewn into it. “I need the wrists together, within a hand’s breadth of my sleeve.”
+Solène came off the runway and found Bea crouched beside a rack, pretending to settle a buckle.
 
-The clock went to 20:58. My cross clicked. “Look Nineteen,” said the handler. “How are we doing?”
+“Could be the collar,” Bea said. “I get a signal every time she shifts her fingers.”
 
-“Two women, one picture of a hand,” I said. “Give me the turn.” The next music was already coming up through the concrete.
+Solène looked over. Mireille’s palm was still flat against the satin.
 
-* * *
+Inès gathered her train for her entrance. The silk could read the ring through direct contact while Béraud was wearing it. She needed five seconds. So far her plan was to ask him to help untangle her hem and rely on the sort of man who liked being watched helping beautiful women.
 
-Two minutes to nine, and even on the blind side of the pier I could feel the bass through both soles. A strip of light crossed the plywood at the bend, where the outside bank of chairs and the photographer in the low pit would have your face as soon as you stepped into it.
+“Find out where the cape is pointed,” she said. “I’d like him upright for the whole five.”
 
-Romi picked a flared trouser hem clear of her acrylic platform and stepped to the edge. The designer was crouched beside the photographer with his roll of tape. When Romi leaned down toward them her sleeves hung in long sheets of copper and blue. The crystal at her throat swung through the patch of light the photographer wanted for the closing pose.
+She walked. Bea and Solène went to Mireille.
 
-“Look up here a second, darling.” Romi swung a sleeve across the line of his camera. “Imagine that’s the dragon coming through where I am. How long before you can see past her? Give us two more feet at the turn and I can leave her the inside. We’ll pick up our hems as we go. You’ll see every face coming at you, and then you’ll have all four of us at the mark.”
+“Your sister made the cape, too?” Solène asked.
 
-The photographer stayed crouched. He put his eye to the camera and followed the pendant as it swung back. The designer climbed onto the plywood and peeled up the tape marking our turn.
+Mireille shook her head. “She made the dress. The cape arrived this afternoon.”
 
-“I had understood we were keeping the marks,” Mireille said.
+“Who brought it?”
 
-Her dark hair was caught up under a crown set with red stones. She had enough blue velvet on each shoulder for a footstool, and she made it look natural to give an instruction by turning only her head. Her train dresser laid the wine velvet into her left hand a fold at a time, and Mireille pressed each fold into place with her thumb. A second dresser came up at her right with the ring box. “If you’ll leave the box open, I can do that one myself.” Mireille turned her head back to Romi, her thumb poised for the last fold.
+“I did,” Mireille said.
 
-“You’re very kind to think of the dress,” she told Romi. “We’ve practiced for two days to get the weight off the hem just as I turn. That’s where the border opens up for you. If my dresser ever lets me take it home I mean to spend an evening walking round my own furniture to see if I can do it again. I can give it to your photographer where we rehearsed it, and he’ll have every inch. From the edge he’ll get the three of you and a woman standing in a heap of her own clothes.”
+The dresser looked up. Mireille smiled at her in the mirror. “Could you give us a moment? Famous people being difficult.”
 
-Romi touched the new tape with the toe of her clear platform. “Here, love. That’s one good step. Pick up your own skirt when you get there and I’ll be behind you if it gets ideas.”
+“Take two. I’m going to eat that bloody banana.”
 
-Mireille looked at her for the length of a phrase in the music. “I’d be glad to let you.”
+The moment the dresser was gone, Bea showed Mireille the red light in her cuff.
 
-The caller pointed me to the outside mark and told Tilda to come round me on the inside when she came up the slope. Nari came up to my right, blue-black hair sleek except for the two strands along her cheeks, her arms held out at the elbows to let the long drops of shot silk swing. The dress went from teal to violet when she leaned. She crossed her stiletto platforms as close to my skirts as I’d ever seen anyone put a foot.
+“You called our handler,” Solène said.
 
-“Keep that left cuff close,” she said. I let the other sleeve fall in behind me to give her room. Romi took the place nearest the photographer, alongside Mireille.
+“I called the number Ana sewed inside my coat.” Mireille looked straight at Solène. Her right hand stayed flat against her stomach. “I told him I’d kill Béraud on the runway. I asked him to get you three out of the building.”
 
-The dragon model had a blue stone the size of a plum set among the peach scales on her bodice. Her copper braids went up in a knot so the pale wings could open all the way below them. When she started up the plywood I could see the cape had sea dragons of its own, stitched in colors you had to catch sideways. I stopped with a heel on the outside mark. Her cape came within an inch of my boot. She turned to me and put both palms up to catch the folds. There was a pale groove around one finger of her right hand where the big red ring had sat. Her blue nails closed round the chain at the edge of the cape. She held the cape spread a beat longer than she needed and looked straight at me. I’d been ready to put my thumb to one of those knuckles. I gave her the whole width of the new mark. The last lavender dragon went round the pier and out of the light.
+“Why us?”
 
-I was looking at Mireille’s hands when she came through the same narrow part beside my boot. She gave the velvet one good lift. Her left hand had hold of it and her right hovered over the floor, perfectly disposed to take the rest. The rest dropped. I saw the border turn under at her feet, all the tiny gold figures her dresser had laid out for the camera, and she let it go. In the white dress she had held her hand clear of the jeweled crosses as though making room for someone to pass. The courtesy was the same now. Her thumb slid up the side of the red stone and lifted it. There was a slot in the metal underneath.
+“Ana liked you.”
 
-Mireille stepped in toward me a pace before she was due to stop for the picture. Her heel caught the flared edge of Romi’s trousers, drawing the cloth tight from knee to floor. As Romi stopped, the photographer came up on one knee and swung his lens down after the snag.
+From the salon came the sound of a hundred people clapping at once. Inès was on her way back.
 
-Mireille drew the open ring back against her velvet. Nari sent the two taps through my heel. The photographer was looking straight at the place where her hand would have to go. I kept the spring plate flat and waited for her to find a way in.
+Mireille took a breath. “Béraud said he’d tell me where she was if I wore his foundation’s pin for the photographs. I wore it to three fittings. This afternoon he sent flowers. Said he looked forward to seeing the pin on me at his winter gala.”
 
-The pier was one long step away. I could have taken myself out of the picture there, and if I dragged Mireille with me I’d take the open ring beyond Nari’s reach. Out here the man in the pit could see my whole face. My tongue was jammed against a tooth and I’d have liked to be able to turn my head. I put my foot down in the light, spending the weight the way the woman with the wings had shown me, and let my left wrist come out of the sleeve. I left it palm up between us.
+“His ring can tell us where she is,” Bea said.
 
-Mireille looked down at the lens and took my wrist. She tugged the long point of the lacquer across her ring, turning the slot up toward the gap above my collar. She spread her fingers over the lacquer where the camera could see them.
+Mireille looked past them to the runway entrance. Béraud’s head was visible through the gap, bent toward a woman in diamonds. “You’ve known about that ring this whole time?”
 
-Mireille put her weight on her front foot and leaned in under my cuff. Her other heel came off the cloth.
+“Seven months,” said Bea. “Tonight’s our first chance to touch it.”
 
-Romi drew her hem clear. “All yours, darling,” she called down into the pit, sweeping the copper sleeve across the photographer’s view of our hands.
+Mireille’s mouth moved. Solène thought she was going to ask how a thing like that could take seven months. She wanted to ask it herself sometimes.
 
-Behind that bright fold Nari reached across my waist, her fingers smoothing my sleeve even as the filament drew tight around the two wrists. Mireille’s chin came up. The loop brought her hand with mine when I twisted it, and I bent my wrist hard so that when the dart came on the next beat of the music the plate was already across the stone. Through the lacquer it felt exactly the way a door feels through your knuckles when somebody knocks from the other side.
+Inès came in with her silk over one arm. “Why are you holding your stomach?”
 
-Mireille pulled once. I let my weight follow, and the two of us came up on the mark together. Romi finished her turn and let the sleeve fall. Nari raised her silver claws to her temples, framing her face between the long blue drops. The photographer got his four faces. Someone clapped out of time, and the rest of the room went with her.
+“The clasp is under my hand. I pressed it to arm the cape while the dresser was working. When I take my hand away, the cape fires wherever I turn my shoulder.”
 
-At the pier I said Mireille’s name into the silver cross. The clock on the other side of the drape had just turned to nine. The handler thanked me in the same voice she’d used to ask. Nari slipped the ring off while Romi gathered the velvet to keep it clear of the service door. Two people from our car were waiting there. When they took Mireille’s arms, Nari opened the loop. Mireille laid her red nails against the velvet. “I’d be obliged if my dresser could have the dress before we go out. It would be such a shame to take it down the steps in the rain.” One of them went for her dresser.
+Bea studied the cape’s reflection. It moved in the mirror a fraction after Mireille moved. “Can you put it down?”
 
-I had the test photographer’s card back in my hand when the monitor came up with the picture from the pit. Romi’s copper was still in the air. You could see the green spine of my dress all the way to the floor, and Nari had got the light on her peacock blue. I could just make out the cuff under Mireille’s velvet. She looked down along her cheek at the place where she held my wrist, with the calm of a woman about to leave a dress to somebody in her will.
+“If I could put it down, I’d have done it when she gave me the sugar.”
 
-The magazine’s caption said the four of us had made a pact to share the last turn. The photographer had caught me looking straight down his lens, with my mouth open on the only laugh I’d had time for.
+“Blue-green, ready,” called the show caller.
+
+Bea looked at Solène’s pink petals. “You told me those could stop anything.”
+
+“I said that to get you to stop poking them.”
+
+“Were you lying?”
+
+“About half the things I say at a fitting.”
+
+The show caller raised two fingers. Bea had to go.
+
+Solène caught Mireille’s eye in the glass. “My dress can take it. You have to turn your shoulder toward me.”
+
+“I could miss.”
+
+“I’ll come close.”
+
+Bea walked out. As she passed Béraud, one of her hanging sleeves drifted toward his knee. His bodyguard put out a hand. Bea let the silk settle over the man’s wrist and retrieved it with a small, amused look that made the photographers’ shutters rattle. On the way back she lifted the other sleeve and the cameras swung to meet it. By the time she reached the wing, the audience had learned to look wherever the sleeves went.
+
+The first three notes of the finale sounded.
+
+Vautrin came out of her dressing room in her black work trousers. The show caller pointed her toward the entrance. On the other side, Béraud rose and buttoned his jacket.
+
+“Madame,” Mireille said. “I need you to stay here for a moment.”
+
+Vautrin looked at her, then down at the red-orange gown. She smoothed a crease just below Mireille’s hand.
+
+“Take your time,” she said.
+
+Mireille walked.
+
+The cape came behind her in a single molten sheet. In the mirrors it looked as if the rooms were on fire. She reached the end of the runway and turned for the photographers. Her hand was still at her stomach.
+
+The Angels came up behind her for the bow. Béraud stepped out to meet them, smiling toward the place where Vautrin ought to have been. Inès swept past him and her train caught on his signet.
+
+“Oh, would you?” she said, and offered him a handful of silk.
+
+He took it. He was already turning the gesture into a picture.
+
+One second.
+
+Bea crossed in front of them and lifted both arms. Her sleeves opened like curtains. Every camera swung with her.
+
+Two.
+
+Solène came alongside Mireille. Close enough to hear her breathe. A petal of pink brushed the red satin.
+
+Mireille was looking at Béraud’s face.
+
+Three.
+
+Solène held out her hand. Mireille turned her shoulder toward the pink petals. Then she lifted her hand from her stomach and took Solène’s.
+
+The cape cracked. White light ran through the ribs of the pink gown. For a second Solène could see the bones in her own fingers. She smelled sugar burning and held on. Down at the photographers’ end somebody shouted “Encore!”
+
+Four.
+
+Béraud jerked his head around. Inès held his gaze and laughed as though he’d said something charming. His fingers stayed in the silk.
+
+Five.
+
+“Got it,” said Inès.
+
+Vautrin stepped onto the runway. She passed Béraud, went straight to Mireille, and lifted her free hand for the bow. Solène bowed with them. When she straightened, the pink petals had cooled to their proper shade. There was a little color coming back into Mireille’s face, too.
+
+The audience stood. Béraud gave them a little bow of his own before two women from the front row showed him their badges and walked him out through the gilded doors.
+
+Backstage, there were dressers waiting to catch the trains, and somebody had finally opened the champagne. Bea sat on the floor to pull off her platforms. Vautrin had picked up Ana’s place card and carried it back with her. She put it beside Mireille on the dressing table, faceup.
+
+The handler read them the addresses from the ledger. Teams were on their way to all three. At the first, a warehouse outside Rouen, someone had heard knocking from inside a truck.
+
+They waited among the garment bags. The room emptied around them.
+
+Then Bea’s earring rang. She pulled it off and put it into Mireille’s palm.
+
+There was wind on the line, and a woman asking somebody to give her a minute, please, yes, she could stand.
+
+“Mireille?”
+
+Mireille closed both hands around the earring. “I wore your dress.”
+
+A pause. Then Ana said, “You put your hand in the pocket?”
+
+Mireille looked down. She slid two fingers into the seam beneath the place she’d been holding all night and drew out a sugar cube wrapped in paper.
+
+She laughed so hard that Vautrin had to take the earring before she dropped it.

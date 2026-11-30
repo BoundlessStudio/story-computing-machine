@@ -1,347 +1,185 @@
----
-title: Until I'm Big
-created: 2026-10-11
-canon: false
----
+I put a spell on the sugar bowl.
 
-# Until I'm Big
+“Go on, then,” I said. “Tell Mum who ate the last doughnut.”
 
-The cup stayed where it ought to have smashed, four inches above the kitchen tiles.
+“Your father,” said the sugar bowl. “Over the sink, like an animal.”
 
-I had knocked it off the table with my elbow. I shut my hand and said, “Stay!” as if it had done something naughty, and there it was, hanging with its big yellow handle sticking up. A drop of tea fell out of it and landed on my foot.
+Dad lowered his coffee. Mum grabbed the bowl with both hands and put its lid on.
 
-“Mum,” I said. “Look.”
+“That does nothing,” said the sugar bowl.
 
-She was looking. So was Dad. Mum had stopped squeezing the dishcloth, and water was running down her arm.
+My sister Nora covered her mouth. Everyone else looked as if I’d pulled a pin out of something.
 
-Enna put her fingers over her mouth. She made a small noise behind them.
+“Did you feel anything before you said it?” Mum asked.
 
-“I did that,” I said.
+“Annoyed about the doughnut.”
 
-Dad came round the table very slowly. “Have you done it before?”
+“Anything in your hands?”
 
-“No.” I opened my hand to show him. “There's nothing.”
+I held up my spoon. Dad took it from me.
 
-The cup stayed where it was.
+For the next two days, everyone in my family spoke to me with the care you’d use to tell a dog it was standing on a bee. Dad took the batteries out of the smoke alarm after I told it to give us a minute. Mum followed me into the garage and said, very casually, that she’d prefer I didn’t have a conversation with the car.
 
-Mum spread the dishcloth underneath it. She asked if I could let it down.
+Nora alone seemed to be having a wonderful time. I caught her smiling into the fridge. Once, while we were brushing our teeth, she looked at me in the mirror and gave a little snort that cost her a mouthful of toothpaste.
 
-I didn't know. I pointed my open hand at it and said, “All right. You can go.”
+“What is wrong with you?” I asked.
 
-It dropped onto the cloth with a clunk. Mum picked it up and checked the handle. Dad asked me to tell him exactly what I had said, from the beginning.
+She rinsed. “Can you do it again?”
 
-Enna was still smiling.
+“I don’t know. Nobody will leave me alone with anything that has a lid.”
 
-All that Thursday evening she kept smiling, even when she thought nobody could see. Once, while Mum and Dad were talking in the kitchen with the door shut, she gave a little chuckle and shook her head.
+She took me to her room. Her suitcase was open on the bed, packed for the train she was taking the next morning. She’d got an apprenticeship at a bakery three hours away. I’d been promised her room, including the good radiator, and had been trying to look appropriately bereaved.
 
-I went to bed waiting for somebody to be pleased with me.
+“Ask the window where my train ticket is,” she said.
 
-By breakfast, Dad was calling everything I said “interesting.” He had never found my opinions about porridge interesting before. Mum asked me not to experiment until they had talked to somebody who knew about these things. When I reached for the marmalade, Dad passed it to me so quickly that the lid fell off.
+“Why would the window know?”
 
-Enna chuckled into her sleeve.
+“I left the ticket on my desk. When I came back, it was gone and the window slammed shut.”
 
-“What?” I asked her.
+I felt stupid looking a window in the latch, which was the closest thing it had to an eye.
 
-“Nothing.”
+“Tell me where Nora’s ticket is.”
 
-“You keep doing that.”
+“In the downspout,” said the window.
 
-Her smile tried to get bigger. She pressed her lips together.
+Nora sat on the bed. She had that smile again, but her chin was trembling.
 
-I put the marmalade down. I was ten, and I knew when people were laughing at me.
+“I knew it,” she said. “I knew you took my driving-test forms, too.”
 
-“It was a whole cup,” I said.
+“You were going to drive on the motorway,” said the window.
 
-“I know.”
+“Hang on,” I said. “Are you the window or the house?”
 
-“I could do something bigger.”
+“The house. Is it easier if I use the radiator?”
 
-“Let's leave bigger for a bit,” Mum said, and Enna laughed again. This time Mum looked at her.
+“No,” Nora and I said together.
 
-My sister was eighteen. She had been eighteen since spring, and supposed to leave since summer.
+There was a long silence. Then the house said, much more quietly, “I can do quieter.”
 
-She had a place at a theatre in the city, where she was going to learn to paint forests that rolled up and castles that could be carried through doors. She'd shown me the letter until the folds went white. There would be a room above a bakery. The theatre had sent her a list of things to bring, including stout shoes and clothes that could get paint on them. Enna said she had been training for that part all her life.
+Nora put a hand on the sill. “I can hear you just fine.”
 
-On the morning she was first meant to go, she couldn't get through the garden gate.
+For as long as I could remember, Nora had talked to the house. She thanked the front door when it stuck long enough for her to remember her lunch. She called it a petty old cow when it locked her out after curfew. I’d thought it was like the way Dad talked to the printer. Now I wondered how many of those conversations she’d had standing still, waiting for an answer.
 
-She could open it. She could put a hand through the bars. But when she tried to walk out, her next step wouldn't happen. She stood with one foot lifted, looking cross, then frightened. Dad took her bag and told her to try again without it.
+“I can buy another ticket at the station,” she said. “I’m going tomorrow. You know that, right?”
 
-She had tried facing backwards, with her eyes shut, and over the back wall. She'd thrown her bag onto the road and gone upstairs to see if she could make herself forget it was there. She remembered within a minute and came down crying.
+The suitcase snapped shut on the sleeve of her jumper.
 
-The woman who came to look at her said somebody had set a hold. She felt round Enna's shoulders and along the garden wall with her eyes half closed. At the gate she drew her hands back.
+Nora looked down at it. “I was hoping we could discuss it.”
 
-“I can tell you it's there,” she said. “I can't tell you who made it. Only its maker can let it go.”
+By the time we got downstairs, the front door was gone. Dad was standing in the hall with its handle in his hand. There was a strip of wallpaper where the door had been, complete with the little pencil marks Mum had made every year to measure us.
 
-After she left, Mum said that a person's first spell could happen without them knowing. Dad said it was a very big change, moving to the city. Perhaps Enna wasn't quite ready.
+“I thought I’d get her case in the car tonight,” Dad said. “Save us rushing.”
 
-Enna said she was ready.
+“That was nice of you,” said the house through the letterbox, which was now at ankle height.
 
-They talked about it a lot that summer. Sometimes I heard Mum say, very gently, “You can admit it, darling.”
+Dad dropped the handle.
 
-I told my friends Enna would go when she was ready.
+Mum came out of the kitchen. She looked at the letterbox, then at me. “Oh,” she said. She sat on the bottom stair.
 
-Meanwhile, we had the theatre in my bedroom. Enna had made it out of a grocer's box, with a curtain on a knitting needle. She painted the scenery and worked the curtain. I did the puppets and nearly all the voices, because she said mine were much worse. My knight had a foil helmet. His horse was a sock with buttons for eyes.
+“You knew it could do this?” I asked.
 
-“Where is your noble steed?” she would ask, in a queen's voice.
+“I knew it could lock doors.”
 
-“In the wash!” I would squeak.
+“Mum,” said Nora. “What did you ask it to do?”
 
-It was not the best joke in the play, but she always laughed.
+For a moment I thought she wouldn’t answer. Then she reached for Nora’s sleeve where the suitcase had creased it and smoothed it with her thumb.
 
-There had been plenty of plays that summer. Sometimes she said she was tired, or wanted to paint her own things, and I would hang about outside her door making the knight clear his throat.
+“When you were six, you ran out the front door after a ball. You were under the van when I got to you. I could see your shoes.” She let go of the sleeve. “When we brought you home from hospital, I told the house to keep my children safe. I said whatever it takes.”
 
-After breakfast on Friday I carried the yellow cup upstairs. Enna's door was open. Her bag lay on the bed, packed again. It was always packed near the end of a month, when another letter came from the theatre. This time they had said they could hold her place until Saturday.
+I remembered the bathroom lock popping open the night I fainted. I remembered a stair lifting under my heel when I slipped carrying two plates. I’d spent a week trying to make it do that again.
 
-She was sorting paintbrushes. Each handle had a little rag tied round it to keep the bristles from rubbing.
+“Tell it to stop,” I said.
 
-“I can do it again,” I said.
+“I’ve tried. The spell ends when the house says the job is done.” Mum looked down at the letterbox. “I used to stand out on the step and beg it to tell me what it needed. You two thought I’d taken up smoking.”
 
-She looked up at once.
+“You said you’d taken up smoking,” said Dad.
 
-“Can you?”
+“I needed you to stop coming out with the fire extinguisher.”
 
-I put the cup on her desk. “I could try on you.”
+A little laugh escaped Nora. The letterbox flapped.
 
-The smile left her mouth, but stayed somewhere in her face.
+“I liked it when you laughed in the hall,” said the house.
 
-“What do you mean?”
+Nora crouched beside it. “I’ll laugh in other halls, too.”
 
-“You can't get unstuck. I made the cup get unstuck.”
+“I won’t be there.”
 
-Enna sat down on the edge of the bed. She looked at the cup for so long that I thought she'd say it was different, or too dangerous, or wait till Mum had spoken to somebody.
+“No,” she said. “You won’t.”
 
-Instead she said, “Get your shoes.”
+The hall shrank by the width of a floorboard. Dad caught the banister. From upstairs came a succession of little crashes as the bedrooms folded in on themselves. The house pulled the coat hooks down into the wall, right through Dad’s jacket.
 
-At the gate I set the cup on the flat top of the post. Then I knocked it sideways, shut my fist, and told it to stay. It hung with its yellow handle pointing at Enna.
+“Nora,” it said. “I’ve made you somewhere.”
 
-She was looking at my hand.
+At the foot of the stairs was a small room with no corners. Her duvet lay on the floor. Beside it was the stuffed rabbit she’d lost when she was nine.
 
-“Do that again.”
+She made a sound I’d never heard from her and had to swallow before she could speak.
 
-“I have to let it go first.”
+“I wondered where he went.”
 
-“No. What you said.”
+“He has hard eyes,” said the house. “You used to sleep with him under your cheek.”
 
-“Stay.”
+Nora picked him up. She held him by an ear exactly the way she had as a kid, then put her other hand under his feet.
 
-She caught her breath. For a moment I thought she was going to laugh again.
+“You remembered everything that ever hurt me,” she said. “Did you remember what I did afterward?”
 
-“You had my sleeve,” she said.
+The house was quiet.
 
-“What?”
+“After the van,” she said, “who taught me to ride a bike?”
 
-“The morning I was leaving. You wouldn't let go of my sleeve.”
+“Your father. You were eight. He said he was holding on and he wasn’t.”
 
-I remembered. Her bag had been beside the gate. Mum was looking for the tickets, and Enna had bent down to say goodbye. I had got a fistful of her shirt and pulled her back towards the house.
+“I was holding on for most of it,” Dad said.
 
-Stay home till I'm big. Then I can come too.
+“You fell,” said the house.
 
-The cup hung between us.
+“Yeah. Then what?”
 
-“You think I did it?”
+“You got back on. You told him to go inside because his face was making you nervous.”
 
-“I think you might have.”
+Dad wiped his face with his sleeve.
 
-“I only said something.”
+Nora sat down in the little room with the rabbit in her lap. “I’m nervous now, too,” she said. “I’ve never had a job where I had to get up at four. The woman I’m renting from sends texts that just say ‘OK.’ With a full stop. I’m going to miss you.”
 
-“So did you yesterday.”
+“Then stay,” said the house.
 
-I wanted to hit the cup. I wanted to throw it all the way down the road.
+Nora looked at Mum.
 
-“Why didn't you tell me?”
+Mum could have said all sorts of true things just then. That the bakery paid badly. That Nora had never met the landlord in person. That vans were bigger than they used to be. I knew because she’d said every one of them over dinner that week.
 
-“I didn't know.” She rubbed her face. “Last night I thought, perhaps. And then I thought, don't be stupid, you'll only be disappointed again.”
+Instead she said, “I’ll get up at four and call you the first day, if you like.”
 
-“You've been laughing.”
+“Five,” Nora said. “I’ll be awake enough to talk at five.”
 
-“Yes.”
+“I can do five.”
 
-“At me.”
+The wall beside me gave a long creak. I put my palm against it. I could feel the house shivering.
 
-“No.” Her voice came out too loud. She looked past me at the house, then lowered it. “I started to think they were right. That I didn't really want to go. You don't know how many times I've stood here trying to want it properly.”
+“You can still be where she comes home,” I said.
 
-She made that small noise again. “And then you went and stopped a cup. It might not have been me at all.”
+“Will she?”
 
-“You could have asked me last night.”
+“Try keeping me away at Christmas,” said Nora. “I know what Dad spends on cheese.”
 
-“I could have.” She swallowed. “I wanted to see you do it again.”
+Something rattled at the bottom of the downspout. A wet orange train ticket came through the letterbox and landed on the mat.
 
-“Mum said you weren't ready.”
+“I think I’m done,” said the house. “Can I be done?”
 
-“I know what Mum said.”
+“Yes,” Mum said. She had to say it twice.
 
-Enna looked so angry that I stepped back. The cup was still hanging over the gravel. I opened my hand towards it.
+The hall stretched back out. The front door appeared with a round hole where its handle should have been. Dad got down on his knees to look for the screws.
 
-“You can go.”
+In the morning, Nora left with her suitcase and the rabbit tucked under her arm. At the bottom of the steps she stopped and came back to hug me.
 
-It fell. Enna caught it against her stomach and set it on the post.
+“You could’ve told me what you were smiling about,” I said into her coat.
 
-“Could you try?” she asked.
+“I’d spent ten years trying to get one word out of this house,” she said. “You asked a sugar bowl one question and it grassed up Dad.”
 
-I stared at her shoes. They were the stout ones from the list, with white paint on the toes. She had worn them all summer.
+She started laughing again. I did too, which made it easier to stand there and let go of her.
 
-I didn't want her to go. I wanted the cup back in the kitchen, and breakfast to start again, and Enna to say something rude about my porridge.
+After the car pulled away, I went inside. The front door swung back and caught me on the heel.
 
-I held my open hand towards her.
+“Ow,” I said.
 
-“You can leave home,” I said. “You don't have to stay.”
+“Sorry,” said the house.
 
-She put one foot through the gate.
-
-Then the other.
-
-She stood on the road with her arms a little way out from her sides. She looked down at herself. A cart rattled past, and she moved aside for it, two quick steps that made her look astonished.
-
-She turned towards the corner.
-
-“Wait!” I cried, and my hand shut.
-
-Enna stopped with one heel off the ground.
-
-Her arms jerked. She tried to put her foot down. I could see the muscles moving above the edge of her shoe, but the heel stayed up.
-
-She turned her head towards me.
-
-“Open your hand.”
-
-I did.
-
-“Let me go.”
-
-“You can go.”
-
-Her foot came down hard. She stood with her back to me for a moment, then walked to the corner. I waited beside the gate, afraid to call after her.
-
-She came back along the road. She could do that now. She stopped just outside.
-
-“Are you leaving?” I asked.
-
-“Tomorrow. My train is tomorrow.”
-
-“I thought—”
-
-“I'm going to finish packing. And I'm sleeping in my bed.” Her voice shook. “I don't want to be scared to come home.”
-
-I moved away from the gate.
-
-She walked past me carrying the cup.
-
-Dad was at the back door. He had seen her on the road. When she reached him, he put a hand out, then let it fall.
-
-“You told us,” he said.
-
-“Every time.”
-
-“Yes.” He looked at the cup in her hands. “We should have listened.”
-
-She gave it to him and went upstairs.
-
-I stayed in the garden until Mum came out. I thought she would tell me off. She sat on the step beside me instead. There was dirt on the knee of her good trousers.
-
-“I said she could go,” I told her. “I did.”
-
-“I saw.”
-
-“Then I made her stop again.”
-
-Mum looked at my hand. “Did you mean to stop her?”
-
-I tried to explain about the corner, and how Enna had turned without telling me how far she was going. It sounded worse when I said it. I stopped.
-
-“We need help with this,” Mum said. “The woman who came to see Enna is coming back tomorrow afternoon. Dad and I will be with you. Until then, no trying spells on people.”
-
-I nodded.
-
-Mum picked some dirt off her knee. “And I was wrong to keep saying your sister wasn't ready. She wanted to go.”
-
-Mum stayed on the step with me.
-
-After supper Enna came into my room for the scissors. She had a parcel to tie up. I was sitting behind the little theatre with the knight on my hand.
-
-“Could we do one?” I asked.
-
-“Not tonight.”
-
-I rattled the knight's helmet. “Just the short one.”
-
-She looked at him, and then at me.
-
-“I have things to do.”
-
-I let the puppet fall. She took the scissors.
-
-For a while I sat behind the curtain, which had a little hole where Enna had pushed the needle through too hard. I could see the corner of my pillow through it. I thought about going to her door with the horse, but I stayed where I was.
-
-I tried the play by myself.
-
-The knight asked for his horse in the queen's voice. I had to stop and change voices. Then I couldn't pull the scenery across because the horse was on one hand and the knight was on the other. I put down the horse. The knight fell backwards into a forest, and the curtain came off its needle.
-
-From Enna's room came the sound of paper being folded. Mum asked if she wanted another blanket for the journey. Enna said yes, please.
-
-I took the puppets off my hands.
-
-Behind the theatre were the pieces Enna had cut out but never painted. There was a mountain with three peaks. I had asked for it in spring, for a play where the knight had to climb all three and kept finding he'd dropped something at the bottom.
-
-I fetched my paintbox. The mountain wouldn't fit in Enna's bag, so I drew a smaller one on the back of an old cereal box and tore it out. My middle peak came out crooked. I tried to match the purple she used for distant things, but my blue was nearly gone, and it turned out very red.
-
-I painted snow on the peaks. Some of the red came through and made the snow pink.
-
-Enna brought the scissors back while I was making a little stand for it.
-
-“What's that for?”
-
-“Your room. Above the bakery.”
-
-She knelt beside me. There was a bit of string caught in her hair.
-
-“Those are extremely warm-looking mountains.”
-
-“The snow went wrong.”
-
-“I can see why it's melting.”
-
-I pressed the glued edges together. She waited while I did it.
-
-“I'm sorry,” I said.
-
-She sat down properly on the floor.
-
-“I know.”
-
-“I didn't know I was doing it when I had your sleeve.”
-
-“I know that, too.”
-
-I looked at the mountain. I had left fingerprints in the snow.
-
-“But this morning,” she said, and stopped.
-
-“I know.”
-
-We sat there a little longer. Then she stood the mountain on my desk to dry and went back to her packing.
-
-In the morning, she wrapped it in a clean handkerchief. She put it between two books in her bag.
-
-Mum was going with her to the station. Dad carried the parcel as far as the gate. Enna carried her bag. She stopped beside me and bent down. I put my arms round her neck, loosely, because I was thinking about the shirt sleeve.
-
-She hugged me hard.
-
-“You can squeeze,” she said into my hair.
-
-So I did.
-
-Then she straightened up and went through the gate. Mum followed. Dad handed over the parcel, and they started down the road.
-
-I put my hand flat on the gatepost. The yellow cup wasn't there anymore. It was in the kitchen, with all the others.
-
-Enna was almost at the corner when I took a breath to call.
-
-“Where is your noble steed?”
-
-She turned. There were people on the road, but she put her free hand on her hip and answered in the knight's dreadful squeak.
-
-“In the wash!”
-
-I laughed. So did she. Then Mum said something to her and she turned the corner, still laughing.
-
-Dad put his hand on my shoulder. I stood there with him until the gate swung shut.
+I waited. The door stayed right where it was. I rubbed my heel, then found Dad’s old rubber wedge and propped it open.

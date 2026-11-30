@@ -1,357 +1,157 @@
----
-title: "When the Needle Finds You"
-slug: "when-the-needle-finds-you"
-created: 2026-08-23
-created-at: 2026-08-23T17:17:13-04:00
-canon: false
----
+At midnight the Crimson Jester put a record on the turntable and heard herself scream.
 
-# When the Needle Finds You
+She’d played four hundred and eleven of the things. She’d heard people beg for their mothers, call their dogs, try to explain to God why there was a second set of books. She’d heard a man spend his last breath telling a paramedic that his wife took her coffee with one sugar. She’d never known, until now, how quickly a person could recognize her own voice through that much pain.
 
-By eleven fifty-seven, the woman in Sivra Ossik’s loading bay had stiffened around the steering column.
+“I knew what was feeding him,” she heard herself say.
 
-The fire crew had cut the wheel free rather than peel her fingers from it. Sivra hooked the chain beneath the woman’s arms and worked the winch with her boot. The body came out of the wreck backward. Glass whispered from the coat. One leg ended in a blackened fan of bone below the knee, and the opened belly dragged a wet red rope across the bay floor.
+Then came a long drag of breath, a sound like someone trying to draw air through a wet sleeve.
 
-Yesterday’s record had contained a horn, a tire screaming sideways, and that woman begging someone not to leave her in the car. The city had listened. Somebody had found her first and taken whatever could be sold before the recovery call reached Sivra.
+“Use both hands, sweetheart.”
 
-At midnight, every radio in the garage clicked on.
+The needle reached the center. Nell took her foot off the pedal that kept the microphone closed.
 
-Sivra’s receiver had no plug. She had pulled it months ago. Its dial still rolled by itself until the needle found the pirate frequency, and a trumpet played three bright, stupid notes.
+“That was the midnight record,” she said. “This is the Crimson Jester. If you recognized the voice, give me a minute before you call.”
 
-“Good midnight,” said the Crimson Jester. His voice was velvet laid over a hook. “Yesterday has kept its appointment. Shall we hear who tomorrow loves enough to murder?”
+Her daughter gave her eleven seconds.
 
-The record dropped.
+“Mom?”
 
-First came a low rotary hum. Something tapped once per revolution. A man drew breath through his teeth and said, “I knew all eleven were inside. I bolted the doors. Sivra didn’t know.”
+Nell took off the red clown nose she wore for a radio audience that couldn’t see her. It had started as a joke with the kids. They said if she could put it on and tell the landlord he was getting his money Friday, she could put it on and tell a city of two million people anything.
 
-Sivra stepped off the winch control. The corpse settled onto the concrete.
+“Jo,” she said. “Where are you?”
 
-A body struck metal. A woman nearby said nothing, only breathed in the flat, patient rhythm Sivra used when lifting dead weight. Then the man said, very softly, “Siv. Hold it. Hold the brake.”
+“On the bus.”
 
-The tapping became a wet puncture. He screamed. Olt had always gone high when pain surprised him, even at thirty-seven: one thin pitch before his voice remembered it was grown. Beneath it came the brittle scatter of teeth striking metal, then a bubbling cough.
+“Get off.”
 
-The record ran for six more seconds. A needle grated through something softer than shellac.
+“It’s moving.”
 
-“Olt Ossik,” the Jester said. “Former finder of blood, faithless little brother, beloved arsonist. Twenty-three hours and fifty-nine minutes remain. I have his spotting ledger. At sunset I begin reading the addresses he sold me, with the secrets attached. If he wants to bargain for the pages, he knows the red room.”
+“At a stop, Josephine.”
 
-The woman’s ruined car ticked as its engine cooled. Sivra took her keys from the hook and left the chain taut around the corpse.
+“Good thing you said that. I was already halfway out the window.”
 
-* * *
+Nell heard the bus announce Mercer Street. Two stops away.
 
-She found Olt late in the afternoon, sixteen hours later, asleep in the office above a shuttered tire shop. She had searched three betting rooms, two women who hated him, and a freight yard where a loader tried to sell her the wrong brother. The city had spent the day listening with its windows open. Every hour the Jester replayed a little more of Olt’s scream, then aired a clipped confession from someone Olt had once selected for him.
+“Do you have the money I gave you for a cab?”
 
-Olt woke under Sivra’s hand with a pistol against his cheek.
+“I have the money you gave me for a cab when I was fourteen. Every time I try to spend it, your voice comes out of the Queen.”
 
-“Private family wake-up,” he said. “Very warm. Missed you too.”
+“Jo, listen to me. You have to get off that bus.”
 
-His left palm wore a fresh bandage. She tore it off. The cut ran diagonally under his thumb, three days old and clotted badly.
+“Who were you calling sweetheart?”
 
-“Who took your blood?”
+Nell could have said anything. She’d been making things up for weeks. She’d told Jo the landlord had gone to visit his sister. She’d told the landlord’s sister he’d gone fishing. She’d told herself she would stop as soon as Leon could keep food down.
 
-“Nobody took it. Glass broke.”
+“You,” she said, and heard the front brake of the bus squeal.
 
-“Where?”
+Every record arrived the same way. At ten to midnight the old station’s mail slot rattled, and a warm black disc struck the linoleum. Whenever Nell opened the door, nobody was there. Once Nell had crouched right up against the slot and put two fingers through it. A man on the other side had taken her hand in both of his, very gently. She’d yanked it back and found the record on the floor behind her.
 
-“As if I’d tell you with that thing in my face.” He tried a smile. “You look tired, Siv.”
+The first voice she recognized had belonged to Dennis, who ran the bakery. He confessed to skimming from the church raffle and said, “Oh, you stupid bastard,” as his van rolled over him. Nell had taken his keys away the morning after the broadcast. At noon a delivery truck hit the parked van while Dennis was underneath it, changing a tire.
 
-She pressed the pistol harder. “Eleven.”
+After that she told people what she could hear around the deaths. A crossing bell. A particular dog. A sprinkler ticking against a window. People still died, but sometimes somebody got to them in time to take their hand.
 
-His eyes went still before the rest of him did. Then he laughed too quickly. “Radio theater. He splices dead voices. You know that.”
+When Leon’s record came, she knew him by the breath he took before he screamed. He’d broken his nose at twelve trying to jump a set of stairs on a bike. The whistle it left had driven Jo out of the bedroom they shared.
 
-“I know your voice with teeth missing.”
+His confession was that he’d sold the bike Nell thought was stolen. His last words were “I want my mum.” He was twenty-two. He’d said it in a loading bay with the weight of a forklift on his chest.
 
-Sivra dragged him up by his collar. “Shoes.”
+Nell had been there to take his hand.
 
-The dead radio on the office shelf snapped alive.
+After the funeral, she’d wanted to hear him say *mum* again.
 
-“A revision,” the Jester said, almost pleased. The new groove hissed beneath him. “Our guest has let his sister collar him. Predictable, but touching. Olt, the woman from room six is waiting where you broke your glass. She would like you to remember her.”
+From under the desk came a little whistle.
 
-Olt stared at the receiver. “He knew you’d come.”
+That first night after the funeral, she’d left the transmitter off, set his record on the turntable and lowered the needle. She’d unplugged the monitor speaker as soon as the fingers cleared the grille. The fingers went on coming. They were Leon’s. There was the dent in the thumbnail where he’d shut it in the fridge, showing Jo that the light went out. Nell held on to that thumb while the rest of him worked its way through, skin first, with loose wet things swinging inside it.
 
-Sivra lifted the radio’s cord. The bare plug swung beneath the shelf. “Nobody plugged it in, Olt.”
+The next night he told her he needed a pair of lungs.
 
-He stared at the plug. Then he shoved his bare feet into boots. “Back stairs. Now.”
+Nell went to the studio door and slid the bolt across. On the other side of it, at the end of the hallway, the public entrance opened.
 
-Olt hurried down the back stairs, Sivra at his heels with the radio’s strap hooked over her belt. At the bottom he veered toward the parts counter.
+“Mom?” Jo called.
 
-“I chained the back door,” said a rasping voice beside the inspection pit.
+Under the desk, something took a breath.
 
-The woman who stepped into view was near Sivra’s age. Old fire had drawn the left side of her face tight and glossy, lifting that corner of her mouth into a permanent expression of disgust. In her good hand she carried a short chopping blade.
+“Josephine,” Nell said quietly, close to the door. She heard her daughter’s shoes stop. “Go out the way you came.”
 
-“Room six,” Olt said.
+“You locked me out?”
 
-“Six years and nineteen days,” the woman said.
+“I did.”
 
-Sivra looked at Olt’s cut palm. “You took his blood.”
+From under the desk, Leon said, “Is that the bus rat?”
 
-“He put his hand through a bottle when I told him I’d lived.” The woman touched the burned seam of her cheek. “I took the Jester the rag he bled into, his ledger, and what I watched him do.”
+Jo hit the door hard enough to rattle the glass. He’d called her that one summer when she took three buses across the city to bring him lunch at work. He used to set an alarm so he could be out in the lot when she arrived.
 
-“That book was mine,” Olt said, offended before he became afraid.
+“Mom. Open it.”
 
-He swept a second pistol from beneath the parts counter and fired. The bullet tore through the meat of the woman’s upper arm. A thumb-sized plug of flesh slapped the lift behind her, and the arm dropped uselessly.
+Nell had been looking at the shelf above the desk, where she kept the records. There was a gap where Leon’s belonged.
 
-She came at him anyway.
+“Leon,” she said. “Where’d you put it?”
 
-Sivra caught the chopping wrist before the blade reached Olt’s throat. The woman twisted, and the edge opened Sivra’s forearm from elbow to palm. Skin spread. A pale flexor tendon lifted into the cut like a wet cable, and her last two fingers folded uselessly.
+He came out on his elbows. He wore a sweatshirt Dennis’s wife had given Nell for the clothing drive. His neck was so thin that each swallow pulled a seam down the front of it.
 
-Pain emptied the bay of everything except weight.
+“In the other room,” he said. “On the big one.”
 
-Sivra drove her forehead into the woman’s scarred cheek. Olt lunged for the blade as she reeled. The woman recovered first and chopped at his reaching hand.
+The old station had two turntables. The big one was in the production room across the hall. Its output was still wired to the transmitter. Nell had tested it last Christmas, when Jo wanted to play a carol on air and picked one that turned out to have six verses. They’d stuck it out through all six, eating oranges over the console.
 
-Two of Olt’s fingers jumped away together. They struck the concrete with little damp taps.
+“My hand shakes too much, Mum. I’m scared I’ll scratch it. You always put the needle down for me.” He listened a moment. “How many radios are on?”
 
-He stared at the squared white ends in his hand. His mouth opened, but the scream took a moment to arrive.
+The voice was so precisely his that Nell almost answered.
 
-Sivra had heard that delay on the record.
+He’d come through one speaker when she played his record after he died. She thought of all the kitchens and cabs tuned in right now. All the people who liked to fall asleep to her voice.
 
-She took the pistol and hooked it into her belt, then pinned Olt against the truck with her shoulder. The scarred woman leaned on the lift, blood running from both sides of her ruined arm.
+“Jo,” she said. “Go straight across the hall. Take the record off the turntable. Bring it here to the door.”
 
-“The old tenement,” she said. “There’s a coal tunnel under it that comes up in the Baths. You want his studio, that’s your door.”
+Leon pushed himself upright. His feet made a sound like wet towels hitting the floor.
 
-“Why tell us?” Sivra asked.
+“Why?” Jo asked.
 
-“Because he’ll call me a liar until you see what’s behind the fire door.” She looked at Olt. “Then I want him alive long enough to say it where everyone hears.”
+“The day I dropped it, his wrist split open.” Nell put her hand on the bolt. “I should’ve broken it then.”
 
-Olt clutched his hand to his chest. “She’s fucking insane.”
+“You dropped my record?” Leon said. He sounded offended. It was such a small, stupid thing, and for one second Nell wanted to laugh with him so badly her ribs hurt.
 
-“Yes,” the woman said. “You left me in a furnace.”
+Something moved behind his front teeth. A second row settled over the first.
 
-* * *
+Across the hall the production-room door creaked. Leon hit the studio door beside Nell’s head. The bolt came away with a strip of wood still screwed to it.
 
-Sivra wrapped her arm in a mechanic’s shirt, cinched it with a cargo strap, and drove one-handed. The scarred woman sat beside her with her shot arm tied against her chest. Olt folded himself against the passenger door, making a raw animal sound each time the truck hit a seam in the road.
+He went for Jo, and Nell caught his sweatshirt and pulled him sideways into the doorframe. The blow should have rung off his skull. It went through with a soft crunch. He turned his head, and a flap of scalp stayed plastered to the frame.
 
-“Take me to him,” he said. “He’ll deal for the pages. He always deals.”
+“I’ve got it,” Jo said.
 
-“After the tenement,” the woman told him.
+Leon tore free of the sweatshirt. He got as far as the hallway before Nell put both arms around him and said, in the voice she’d used when he woke sick in the night, “Here I am. Come here.”
 
-“You’re leaking into your boot,” Olt said.
+His head swung toward her. She saw him decide. Then he put his mouth to her throat and bit down.
 
-She shut her eyes at the next seam and did not answer.
+She screamed. She’d known it was coming and it still surprised her, the force of it, the way her heels hammered the floor. He’d opened something deep. Blood hit the wall beside her in a fan, and when he lifted his head she saw the white loop of her own collar hanging out of his mouth. She tightened her arms. He was horribly strong. She found the split in his wrist and got her thumb into it. He shrieked in the landlord’s voice.
 
-The radio crackled. “Sunset is such a long wait,” the Jester said, and read the first address from Olt’s ledger. He followed it with six words of a confession—a dying man admitting that he had emptied his mother’s medicine into the sink. The street number meant nothing to Sivra. Olt knew it. He shoved his mutilated hand under his opposite armpit and rocked.
+Jo came to the doorway holding the record against her chest.
 
-“You told me you found monsters,” Sivra said.
+“Harry,” Nell said. She was trying to tell Jo who it was she’d just heard. To tell her she’d called him down here herself, told him she finally had the rent, and opened the door while Leon waited behind it. Harry had brought two coffees. She’d stepped over one to shut the door.
 
-“He was stealing pills.”
+Leon bent his head to his wrist. His jaw worked against her hand.
 
-“From his mother?”
+“I knew what was feeding him,” Nell said.
 
-“From everybody. Fuck, I didn’t interview the neighborhood.”
+She felt the next breath coming. The one she’d heard through the studio speakers. It hurt too much to be afraid of hearing it anymore.
 
-Olt glanced at the radio. Then he slapped blood onto the fogged side window and wrote with the blunt gap of his hand: MASTHEAD BATHS.
+Jo looked down at the record. Leon’s eyes went with hers. They were still brown, still a little darker in the left, and when he spoke he used the voice of the boy in the loading bay.
 
-Sivra looked at him.
+“I want my mum.”
 
-“Old municipal pool,” he said. The words ran over each other now. “Condemned, south district. His studio’s under it, or was, I only went twice, maybe three times, fuck, Siv, don’t do the face. I found people. That was all. A cut from a bar glass, a secret they thought nobody knew. I brought him ingredients. I never touched the record.”
+Jo made a noise Nell remembered from when she was little and trying to be quiet about crying. She had the record in one hand now. With the other she reached for her brother.
 
-“You fed him people.”
+“Use both hands, sweetheart.”
 
-“Bad people. Mostly. People already halfway dead.”
+Jo set the edge against the steel doorframe and leaned into it. The first crack ran from her brother’s recorded scream to the paper at the center. In Nell’s arms he jerked so hard his elbow knocked a hole in the wall.
 
-On the radio, the Jester inhaled with mock delicacy. “Olt, you wound me. Say it again, nearer the dash. I want that little wobble.”
+Jo leaned harder. The record broke.
 
-Olt struck the dashboard until the stump bled through its wrapping. “He can hear us. He can fucking hear—”
+He came apart across Nell’s lap. The weight of him was the last thing to go. She had one hand under his head by then. Her daughter knelt down and took the other.
 
-Sivra reached under the dash and tore the radio’s wires loose. The speaker went on hissing.
+The next night, at ten to midnight, the mail slot rattled.
 
-“I gave him your blood,” the scarred woman said. She had to stop and breathe. “And the book.”
+Jo had come back for her mother’s coat. She stood for a long time with it over one arm and the new record at her feet. Then she picked up the disc. In the studio someone had left an orange on the console. She moved it to the windowsill, where there was room beside the clown nose.
 
-Olt stopped hitting the dash. “And what did you call the truth?”
+At midnight she lowered the needle. A woman screamed, confessed she couldn’t swim, and called for someone named Benny. Behind her, faint but perfectly clear, a little boy was asking if he could take his shoes off now.
 
-“I saw you bleed the dealer in room four into a jar while he slept. I watched you bolt the rear doors. You poured fuel down the front stairs. You saw me crawl out through the coal hatch and ran.”
+Jo took her foot off the pedal.
 
-“Lying cunt,” Olt whispered.
-
-“The Baths’ surface doors are poured shut,” the woman said. “We go in through the fire room.”
-
-“She’s one of his pets,” Olt told Sivra at once. “There’s nothing in that cellar. No bodies, no locks. The Baths have a loading door. I’ve used it.”
-
-“Six years ago you told me that block was cleared.”
-
-“It was. That’s what I’m saying.” He leaned toward her, gray with pain. “You want to save me or hold court? You’ve got maybe an hour of blood left for either.”
-
-Sivra angled the truck toward a clinic. Olt saw the turn and grabbed the wheel. “Not a fucking clinic, he’s reading me out, Siv—” The truck mounted the curb, sheared off a mirror, and nearly folded itself around a light standard before she tore his hand away. Beneath the shouting, the record changed. For nine seconds the tooth sounds vanished; in their place, Olt died of glass in his throat.
-
-“Possibility remains generous,” the Jester said, and turned another page.
-
-Until sunset he read the ledger a page at a time, giving each address and withholding each name. Olt offered the scarred woman money, then protection, then the promise that Sivra would leave her beside the road. She did not answer him. Sivra drove past Masthead Baths to see for herself. Every door, the loading door included, was a gray slab of poured concrete.
-
-At dusk, Sivra drove to the tenement.
-
-* * *
-
-The building had burned six years before. Its front had fallen into the street, but the rear stairwell still stood behind a skin of soot-black brick. The scarred woman led Sivra and Olt through a cellar window as the last daylight thinned. Olt kept saying there would be nothing to see.
-
-The utility corridor stank of wet ash and old fat. Sivra’s flashlight found a steel fire door bowed inward. The bolt was still seated in brackets welded across the outside.
-
-“That could’ve been after,” Olt said.
-
-She kicked the lower panel. Charred plaster broke away.
-
-Behind the door, eleven bodies had burned where they crowded for air. Heat had fused them through collapsed vinyl flooring into one dark mass: ribs, hips, a skull with both hands cooked against its mouth. When Sivra put her light low, she saw fingernails embedded in the melted underside of the door. Some had torn loose with the skin still attached.
-
-She knew aftermath. She knew the sweet rancid odor released when old fire damage was disturbed. She knew how a body bent when tendons contracted in heat, and how several bodies became impossible to count unless you followed each spine.
-
-Eleven.
-
-The rest she had always known and kept folded shut: Olt loading fuel tins into her truck; Olt saying the block had been cleared; a dull pounding under the roar after she lit the stair rubbish. She had asked him what it was. The boiler, he’d said. Drive.
-
-She had driven.
-
-Olt’s light wandered across the dead. “They were extorting everybody on the row. Dealer in room four cut a boy’s face. You don’t know what they were.”
-
-Sivra lowered her light to the fingernails in the door and held it there.
-
-“Siv, I needed the witness gone. What was I supposed to do, knock on every door?”
-
-The word *witness* reached Olt a moment after he said it. His face collapsed.
-
-From the portable radio clipped to Sivra’s belt, the Jester whispered, “Again, please. We lost the first syllable.”
-
-Olt kicked the corpse mass. One fused arm broke at the elbow. “Fuck you. Fuck every one of you.”
-
-Sivra seized him by the throat and held him against the fire door. She could kill him there. The certainty felt clean enough to rest inside.
-
-Then the radio played the motor, the needle, her own breathing. The record did not end in this cellar. It ended beside that motor under Masthead Baths, and she still needed Olt to get there.
-
-She released him.
-
-“You believe me now?” asked the scarred woman.
-
-Sivra switched the radio off. This time it stayed off.
-
-The woman’s knees buckled. She sat against the welded door, her makeshift sling black with blood. “Tunnel’s behind the old boiler wall. Red lever, then the ladder.”
-
-“Come with us,” Sivra said.
-
-“I won’t make the ladder.” She nodded at the radio. “Leave me that. When you find his microphone, tell them where the bodies are.”
-
-Sivra set the receiver beside her. The woman put her good hand over it as if holding a wound closed.
-
-* * *
-
-The coal tunnel took hours, most of it on hands and knees. Twice Sivra came to on her face in the dark with Olt’s boots ahead of her. He never once felt for a turn. They climbed into Masthead Baths at eleven thirty-eight.
-
-The drained pool opened below them, tiled walls dropping into darkness. A red bulb burned beneath the deep-end ladder. Under it, a steel hatch stood open.
-
-The studio occupied the pump chamber. Acoustic felt covered the walls. A broadcast desk crowded the rim of a circular iron platform wider than a dining table, belt-driven by the old pool motor. Above the platform hung a jointed cutting arm whose outer sweep passed the desk. Its stylus was as long as Sivra’s hand.
-
-The motor was already turning slowly.
-
-The Crimson Jester stood at the desk in a lacquer-red coat with black lapels. Round smoked glasses made mirrors of his eyes. His grin was broad and unhurried; his pale gloves reached almost to his elbows.
-
-“Ms. Ossik.” He indicated the microphone. “You have done magnificent work while leaking on my floor.”
-
-Olt snatched the pistol from Sivra’s belt and raised it. The Jester touched one fader, and the speakers filled with Olt choking. His arm jerked. Sivra took the pistol before he could fire and hooked it back into her belt.
-
-“Show me the record,” she said.
-
-“Not how. Not why. Straight to the relic. You really are the better sibling.”
-
-He removed his glasses. His right eye was ordinary and brown. Over the left lay a black, glossy film ringed with branching red vessels. He pinched its edge between two gloved fingers. The eye rolled toward his nose as he peeled. The membrane came free with a string of clear fluid and a soft sucking sound.
-
-It widened in his palm. Grooves appeared across it, tightening inward around a blood-colored pupil. Across the exposed eye, another black film was already knitting itself from the red vessels.
-
-Olt retched.
-
-The Jester laid the membrane on the broadcast turntable. “Fresh blood introduces us. A truth the owner has buried gives the eye somewhere to look. It shows no commandment, only the likeliest noise of that life ending before our next appointment. Your lady from room six supplied both. You supplied half that shelf before she supplied you.”
-
-He lowered a fine playback needle. The speakers gave them the pump motor, Sivra’s breath, Olt’s voice: *I knew all eleven.*
-
-“But we changed it,” Sivra said.
-
-“Repeatedly. Room six nearly cut his throat. He nearly bled empty in your cab. I heard every revision.” The Jester’s smile showed small, immaculate teeth. “All she asked in trade was a confession on air. Prediction is such a frail animal. One must keep breaking its legs in the desired direction.”
-
-Sivra looked past him at the shelf of sleeved membranes. Her good hand settled on the pistol.
-
-The Jester turned the microphone toward Olt. “One plain fact buys you the right to propose an alternative.”
-
-Olt’s gaze moved from the needle to Sivra. “I knew all eleven were inside. I bolted the doors. Sivra didn’t know.”
-
-The pump motor revolved beneath his words. Even the breath between *inside* and *I* was the breath from the record.
-
-Olt edged toward the desk. “Her blood’s fresher.”
-
-Sivra looked at him.
-
-He could not meet her eyes, so he spoke faster. “She burned the building. I only locked it. She heard them pounding and drove anyway. That’s a true secret, isn’t it? Take hers. Peel one for her. Put her on tomorrow and let me walk.”
-
-The Jester tilted his head. “You ask your sister for rescue so beautifully. You offer it less well.”
-
-“You need a show.” Olt grabbed Sivra’s wounded arm and tore the cargo strap loose. The cut opened to the tendon again. Blood sheeted over his wrist. “Here. Enough for a fucking season.”
-
-Sivra hit him with the pistol. He staggered, then drove his shoulder into her. They struck the turning platform together.
-
-The Jester did not move to help. He opened the microphone.
-
-“Dear city,” he said, “the forecast has arrived.”
-
-Olt shoved Sivra facedown beneath the cutting arm. Its heavy stylus passed a finger’s width from her eye. He was sobbing now, whether from pain or terror she could not tell.
-
-“Just stay down,” he said. “For once, Siv, stay the fuck down.”
-
-She hooked her good hand behind his knee and rolled. His mutilated hand struck the iron. He screamed and kicked her ribs until she lost breath. The platform carried him around. His coat snagged on a recessed bolt and dragged him flat, head toward the center.
-
-Sivra reached the brake lever. Her bad hand could not close around it, so she trapped it in the crook of her elbow and hauled. The platform slowed. Olt’s face stopped beneath the suspended stylus. Its point rested against the white of his left eye, dimpling without breaking it.
-
-“Siv,” he said.
-
-She leaned her weight into the brake. The torn tendon slid under the skin of her arm. Her grip was already going.
-
-Olt stretched toward her with his good hand. For one beat she believed he wanted help. Then his fingers entered her wound and hooked beneath the exposed tendon.
-
-He pulled.
-
-White pain erased the room. Sivra heard herself breathing exactly as she had on the record.
-
-“Hold it,” Olt begged. “Hold the brake.”
-
-She let go.
-
-The platform jumped to speed. The stylus punched through Olt’s eye and burst it against his temple in a wash of vitreous fluid and blood. Rotation pulled his face under the fixed point. It carved through the bridge of his nose, opened his cheek to the back teeth, then struck those teeth one by one. Enamel sprayed across the desk. His jaw tore sideways. He remained alive long enough to inhale the blood flooding his mouth.
-
-The next turn drove the stylus under his jaw and through the soft floor of his mouth. It came out beneath his tongue. He coughed red foam around the metal, heels battering the platform, while the arm advanced inward by another groove.
-
-On the third turn, the point opened his throat. Blood crossed the room in a hot line. His kicking weakened, stopped, began again as small reflexes. Sivra watched the pulse in the wound empty him. She watched until the chest no longer lifted and the remaining eye no longer followed her.
-
-The Jester kept one hand on the faders. With the other, he held the microphone close to capture the wet last turns.
-
-“There,” he whispered. “No splice. No lie. Tell them you heard the truth, Sivra.”
-
-She could hear the broadcast returning through his headphones, a thin echo delayed by one heartbeat. Olt’s death had already gone out live.
-
-Sivra seized the jointed cutting arm and swung it off Olt.
-
-The Jester finally raised his gloved hands. Not to defend himself. To protect the microphone.
-
-She drove the stylus into the black-veined eye.
-
-The globe ruptured with a thick pop. Black membrane spilled across his cheek in folded layers, each one scored with minute grooves. He made no polished sound then. He screamed like a man surprised to find a body under his costume.
-
-Sivra put her shoulder behind the arm. The needle grated against the back of the socket, punched through thin bone, and entered his head. His legs thrashed against the desk. One pale glove closed on her hair and tore out a fistful; the other kept the microphone pressed against his mouth until his teeth cracked on it.
-
-Every stored record in the studio began to scream.
-
-Shelved membranes shivered in their sleeves. Voices poured from the monitors over one another—confessions, prayers, curses, children’s names spoken by dying adults, the blunt animal noise at the end of language. The Jester’s remaining eye fixed on Sivra. She forced the arm deeper until blood ran from his nose and ear and his grip opened.
-
-His body slid down the console, pulling half the switches with it.
-
-The transmitter took Olt’s completed death and threw it across the city. The motor’s belt snapped. A bank of tubes flared white. Sound struck Sivra hard enough to rupture something inside her left ear. Breakers slammed down, leaving half the console dark and the red broadcast lamp alive.
-
-She crawled to the hatch, but the old pool motor had torn loose from its mounts. Masonry had dropped across the passage, sealing the tunnel behind her.
-
-Olt’s death began again. The Jester’s falling hand had caught a repeat switch.
-
-Sivra crawled back to the desk, shoved his body clear, and killed the loop. The studio clock read eleven fifty-seven. One channel still showed a signal. The microphone lay between the Jester’s broken teeth.
-
-Sivra sat between her brother’s opened body and the Jester’s red coat. She tightened the strap above her elbow with her teeth. Her left ear heard only a high, unbroken tone; her right heard the small sounds the dead continued making as metal cooled and blood found the low places.
-
-She wiped the microphone on the Jester’s lapel and opened it.
-
-“Masthead Baths,” she said. “Pump room under the drained pool. Bring cutters and a stretcher to the old tenement south of here. Rear cellar. Welded fire door. Eleven bodies.”
-
-Her voice came back through the surviving monitor, blurred but hers.
-
-“Room six, if you hear me, Olt is dead. The Jester is dead. Stay by the receiver.” She looked at her brother’s remaining eye. “My name is Sivra Ossik. I carried the fuel. I lit the stairs. I heard pounding and drove.”
-
-The console clock rolled to midnight while she repeated the locations and her name.
+“If you know the woman who called for Benny, or the little boy asking about his shoes, call me. Even if all you know is where the boy’s going to be, call. I’ll be here.”

@@ -1,0 +1,1202 @@
+{
+  "3acfa223-389f-43cf-8c65-96ef9e3f2dab": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "218cfc1c-1949-425e-9c89-6e7629abccbc": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "f0b0c20e-83b2-4be9-aea8-071acb3b372c": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "f26aa887-0b9f-464c-bb83-7e78575fd8ee": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "52a2fb84-ab9a-47aa-a03e-08e8474a0fe9": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "79e92836-9e68-4268-b68b-d559efc9f438": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "09d54454-b70c-46c7-9926-e5a450d9ef46": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "30188d0e-f401-48bd-9dc4-c8f80e78a96b": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "b13df5be-948d-4181-ba23-641e6631ec63": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "bb76d339-344c-4aaa-8bd1-2ee0afb5fb73": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "5586d2c7-bd8d-4e59-ab59-81b340d4b299": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "c987ce6c-b9d1-46a5-bf15-90882362e44d": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "0dcff044-f1e8-498b-beb8-d580b830e150": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "baa86ed7-9d72-4919-9197-adecdf96ef91": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "6fc96444-8649-43f2-9035-49d5419fff21": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "f9045874-b2af-44a7-a6ed-0be8c2549954": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "b7a9748a-07b4-4065-b087-b99ccde16902": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "d6b5a5a2-cd59-45f2-8382-d38a3a51480c": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "7061a75e-dfd2-47ac-a5c6-a25a03c77396": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "dcfac59b-28ee-461e-aa9c-d355557829e2": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "7e561f7a-1da2-4561-afdb-f0fa594d9d9b": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "009953fb-d38e-436f-8f07-93641d6173d6": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "f2f37976-e9c0-42a7-80f0-30848628bc81": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "be12b7ab-0614-4141-95c1-32d1afe44fb5": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "a4e1e1d2-507f-4fab-91a4-81ce45d26e70": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "f3512bbe-1f85-4bca-9270-613b0398fa63": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "4f60715a-7cc5-40ec-8bfe-534222829969": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "29755def-014c-47b5-a64b-982dcf740533": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "bcc43c44-4753-44e7-836c-1d0892adb93b": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "3b779990-9573-4248-b691-597a3d065ad1": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "df148a71-0947-4c8d-8989-bccd564b2401": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "9aef5787-e2df-4a80-8c5b-66cd5a5a32f5": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "9c3fa93a-7c6f-496f-aca6-52fe23e5eccb": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "77ee1e75-33e2-4d54-84c2-90bfa754979b": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "64ca5c84-81b2-470c-8c0d-bc26bc634d63": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "ad923c8c-564a-45ec-b0d3-7273812913dc": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "085533cd-5f7c-4265-bdd6-8986bcdea6de": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "49ca5c5f-d52b-42d4-940f-701ac4a4b62d": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "d826487d-e26b-4d74-b28a-9ac16c29d4c1": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "0c693082-53a8-419c-9de8-837915e4278b": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "aab81ec7-3bfb-49db-8afd-b14cfdce482e": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "5bb66cb6-092b-4b68-8632-2924cf4c0854": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "59231e71-c105-41dd-a1ec-cc69b4ab0fd3": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "7702f716-8f6a-4f78-9600-3d535066a547": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "bf0250ef-1b63-4717-872f-9584384d10e3": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "f237a334-3908-4be5-9a6d-fee572f127b0": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "2716cd17-6259-4d60-8c89-7b340a75778b": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "9aadefc9-28e8-44f5-8e5b-6e9424ff0bc7": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "8da9c209-88bc-47f6-8be6-a8816d4ed45f": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "6a338118-e32e-488b-a7f7-b0961a455aba": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "4ed008e2-c084-4dd1-b8e5-3c543dc483a9": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "d032c8aa-aa44-4627-bb3c-227cc16256fd": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "600c7bc3-e698-4146-be37-94080a576383": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "7aa98317-fe5f-4657-b5f4-bb74a828e23c": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "4ec36041-23a2-4a50-89c9-cc2c7fec9105": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "d91b0222-b919-446b-bcf5-a4cb5a21a2db": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "69c02576-251a-4bca-8e45-85079c7e4216": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "88733632-58d3-465f-b261-bbe3c012ad7e": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "bc8b5477-8582-425b-9217-12e5dbb1b9e4": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "eb270df6-f5ee-44e9-a698-1dac27ddb60b": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "2c664f0f-e815-492b-ae26-57ac00531d11": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "f76df5cd-4c28-478e-bb2f-af1ff84458fc": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "6f389218-4b4f-4b68-b5ae-cdeaa8821e4f": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "ba1c1da0-84c5-4b4b-8484-f1a571a8644d": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "17988b5b-d48b-4e97-8404-1b33cbf97ede": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "23492281-fcd9-4cf6-b5f8-939ed37d10b2": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "e804ee8e-a729-47bf-8730-29a1eb161194": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "d39384b6-d350-45c4-91c9-c6eff0c55644": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "93f4af4c-66fc-4096-a68f-c62837d39ab8": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "305a4d3b-1e1c-4b38-b48e-84d87ed78b46": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "e1ae3129-7e95-4dda-81c1-e93b7c25a856": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "612edc7d-c90e-4096-95f4-8b80281df786": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "44b8085b-d699-47ae-ad65-c73c8a19c829": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "84963772-fa06-4f41-bc82-2b8e6ec71de0": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "4162872b-0258-4105-b437-09fd3222415f": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "00b95c1a-bbd4-42cd-b526-38bc8491d76d": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "c96ded7a-aec8-4e6d-ada7-08379c070747": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "e8a24dc9-ccfe-48f3-8b2b-b3b37d58372e": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "acba9619-0255-46ed-b107-fd043fc0f28c": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "1ce8457e-a349-444d-a9a1-9dc3b9f99027": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "1dacbc9a-3f41-4f65-818f-008393973d32": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "af278454-119f-4040-8a8c-b39e48ef429b": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "04561049-4b43-4d96-b4e0-eed5f6e17e24": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "689b26da-08c6-41ba-94ac-ccf19e341775": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "7c3741c2-e470-47d2-84bb-4742d73fd050": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "56576d08-140d-4130-aef3-c9bced5af442": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "22e87d72-21ab-4e3c-962c-4e7a143ae596": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "2d0c4f1f-4178-4a7f-b9a5-a42113ede962": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "265223be-3ce3-485a-9c8b-28deed2001fa": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "6cef52ed-80c1-4745-aa78-c1c476c0e2fc": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "2198499f-2fce-466f-aedd-0090a4a7c031": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "5514b0e3-ea42-45d0-bfb5-bb204daeb92e": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "4740a40c-b293-4e07-aa10-cb4970c97a24": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "b97d6b3b-6f67-4577-b7b7-44efb9623077": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "795c5179-c78d-4fb9-9a16-7adb54bb49ab": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c001",
+      "accepted": false
+    }
+  },
+  "5394ab45-371f-4c62-bad2-f02baf6e51fa": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "705910f5-e4af-4df7-ac1e-8c0c52efc0e2": {
+    "judge": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c001",
+      "reverse": "c001",
+      "accepted": true
+    }
+  },
+  "3e017a27-ac91-42d6-a1b8-7c1c1fe9d566": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  },
+  "bbc251b1-126e-4f60-8f42-99a01f83eca9": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": false
+    }
+  },
+  "cbc39fc5-8e75-41b7-a1bf-6b538471196c": {
+    "judge": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    },
+    "plain": {
+      "choice": "c002",
+      "reverse": "c002",
+      "accepted": true
+    }
+  }
+}

@@ -1,453 +1,129 @@
----
-title: "A Very Good Dog"
-slug: "ultimate-evil-dog"
-created: 2026-08-12
-created-at: 2026-08-12T10:52:57-04:00
-canon: false
----
+Brightguard had owned Pickle for nine years, and in all that time he had never turned down a piece of cheddar.
 
-# A Very Good Dog
+“Spit out whatever you found on the sidewalk,” she said.
 
-Inside the body of Brightguard’s much-pampered dog Pickle, Maledict discovered at seven-oh-three in the morning that breakfast had rules.
+Calamity opened his mouth.
 
-Brightguard, already dressed for patrol from the waist up and wearing old gray running shorts below, set down a bowl of chicken, rice, and something green. She waited. Maledict advanced.
+She checked under his tongue. He had once held the entire Tri-City Area hostage from a chair made of lightning. Now a fifty-three-year-old woman in reading glasses was poking around in his mouth, and the worst part was that he’d eaten something off the sidewalk. He’d seen it, smelled it, and eaten it before he’d even found out what it was.
 
-“White foot first, sweetheart.”
+“Maybe you’re finally getting some sense,” she said, and ate the cheddar herself.
 
-He looked down. Pickle’s left forepaw ended in a neat blaze of white fur. His right was brown. Maledict offered the white one as if granting a boon.
+He decided he wanted it immediately.
 
-Brightguard took it, squeezed once, and touched two fingers to his nose. “There you are.”
+Calamity could turn himself into any animal he’d touched. To get the security chip that let Pickle through every door in the Fortress, he’d needed to borrow the whole dog. That part had gone smoothly at the public dog park. His butler, Ellis, had snapped the paired brass bands around their necks while Brightguard was tying a child’s shoelace. One flash later, Calamity was a black mutt with a white front paw, and his own body was on all fours trying to get a tennis ball out from under a bench.
 
-Only then did she slide the bowl across the heated tile.
+“Fourteen hours,” Ellis had said, gathering up the leash. “I have managed longer dinners.”
 
-Maledict had spent eleven months designing the exchange device and six weeks studying the security shell around Brightguard’s condominium. He had not allocated a minute to the dog’s table manners. He had certainly not expected the smell of roast chicken to erase, for several alarming seconds, the location of Brightguard’s private response key.
+The Fortress was a seventy-story glass skyscraper with a grocery store on the ground floor and the Tri-City emergency power reserve in the basement. Brightguard lived on sixty-eight. Her dog had better elevator clearance than the mayor.
 
-He ate. There was no dignified way to do it, so he did it thoroughly.
+By eight that morning Calamity had slipped downstairs, pushed the device he’d carried in a pouch on his collar into a slot in the power reserve, and returned upstairs in time for breakfast. At five past nine that night, the device would drain the reserve and fry the Fortress’s systems. Brightguard would have to spend her evening getting seventy floors’ worth of people down the stairs. Calamity would have his own body back by then, and he’d planned to go on television in a fresh shirt and take credit.
 
-Above him, Brightguard drank coffee while scrolling through overnight incident reports on a translucent wrist display. She was sixty-one, with silver threaded through her close-cropped hair. The blue fabric across her shoulders was impact mesh, not a cape, and the bright plates stacked beside her tablet would unfold into the field harness that let her lift a bus without putting the full complaint through either knee.
+Then he discovered the bed.
 
-She glanced down. Maledict had licked the bowl into the pantry.
+The bed had a firm edge he could rest his chin on and a dip in the middle exactly the size of his body. He circled three times, caught himself doing it, and went around once more because he’d been right the first three times.
 
-“You left the peas.”
+From the kitchen Brightguard said, “Huh. You usually hang your head off the side.”
 
-He froze.
+He spent most of the afternoon finding out what happened when he sighed loudly. The first time, she opened the balcony door. The second time, she fetched a different blanket. The third time, she put down her laptop and sat on the floor with him.
 
-“Since when do you leave peas?”
+“Okay,” she said. “Me too.”
 
-He ate the peas individually. Brightguard watched the last one disappear, then bent with the careful hip hinge of someone whose lower back had been through three collapsing buildings.
+She took off her glasses. There was a deep red mark on either side of her nose. He tucked his head under her hand, expecting her to scratch his ears. She leaned her cheek against his instead. He lay very still. He couldn’t remember the last time somebody had touched him without checking first whether it was safe.
 
-“And no kitchen victory lap.” She rubbed behind his ears. “You feeling off?”
+At Calamity’s house across town, Ellis placed a bowl of water on the kitchen floor. Pickle drank from it eagerly, soaking the sleeves of a shirt that had been tailored in Milan.
 
-Maledict intended to recoil from his enemy’s touch. Pickle’s ears, traitorous structures, leaned into her fingers. The spot was astonishing.
+“You have hands,” Ellis said. “We did cover this at lunch.”
 
-He could correct course. The response key lived in the home office, keyed to Brightguard’s pulse but transportable when she wore it. At the emergency tone, Pickle fetched her left wrist guard from the office, though never on the first request; the office floor hummed, and he made her ask twice. Maledict had arranged an emergency. At nine, drones would begin peeling the municipal archive’s roof like the lid from a tin.
+Pickle gave him a hand.
 
-Until then, he had only to behave like a dog.
+“Yes. That’s a good boy.”
 
-Brightguard opened a cabinet. “Salmon crisp?”
+Ellis had worked for Calamity for twenty-two years. It was the first time he’d said that in this kitchen. The dog gave him the other hand just to be sure.
 
-His studies had not covered this either.
+Shortly before nine, Ellis brought Pickle to the Fortress. Calamity was supposed to wait until Brightguard was distracted, then use Pickle’s chip to slip downstairs. Ellis had picked out a quiet corner of the lobby for the swap. Afterward he’d give Calamity his fresh shirt and hand Pickle over to the concierge, saying he’d found him wandering by the service elevator.
 
-He accepted the little pink square cautiously. Salt, smoke, fat. It shattered between his teeth.
+Upstairs, the sound of a siren drifted in from the avenue. Brightguard glanced down at Calamity.
 
-Maledict sat without being asked.
+“You usually sing with those.”
 
-“Oh,” Brightguard said. “So we remember that one.”
+He tried. The noise that came out made her laugh so hard she had to lean against the kitchen counter. Encouraged, he made it again. She tossed him a piece of cheddar. He caught it in midair.
 
-***
+The brass band warmed against his throat. The bands would swap them back at nine if they were both wearing them. After that, he and Pickle would have to touch the bands together to get home.
 
-Across the Tri-City Area, on the seventy-first floor of a black glass skyscraper with its own weather instruments, Maledict’s butler removed a bronze letter opener from Maledict’s mouth.
+Calamity hooked a claw under the clasp, wriggled free, and shoved his band under the bed. Tomorrow he could go back to being Calamity. Tonight there was a blanket in the dryer.
 
-“No, sir.”
+At nine, in the lobby, Pickle spotted his reflection in the elevator doors and licked it. Ellis looked at his watch.
 
-Maledict’s human body released it readily and put both hands on the carpet. The body was forty-two, tall, and ordinarily carried with enough menace to make a room rearrange itself. At present it sniffed the butler’s cuff, sneezed, and crawled under a steel console after a stray almond.
+“Oh, for heaven’s sake.”
 
-The butler closed his eyes for half a second. His employer had described the contingency as *temporary cognitive misalignment*. The brass dial on the exchange console said 00:11 ELAPSED and 13:49 TO RETURN. Its paired silhouettes—one human, one canine—glowed a reassuring green.
+Two minutes later Brightguard’s watch went off. She read the alert, crossed the room, and pulled her jacket on over her pajamas.
 
-Nothing else about the morning was reassuring.
+“Something’s pulling power out of the reserve,” she said into her watch. “Transfer the hospitals first. Tell me when they’re clear.”
 
-He canceled the nine-thirty intimidation of a zoning commissioner. He redirected three senior operatives from the residential floor. Then he moved the glass coffee table, sealed the interior stairs, and spread a duvet on the carpet where Maledict’s body could lie without bruising adult knees.
+Calamity had scheduled his blackout for a clear night. He’d checked the weather a week ago. Monday’s storm had since taken out two substations, and apparently the Fortress was still carrying both hospitals.
 
-“Water,” he said, placing a shallow mixing bowl beside the duvet. “Please take it slowly.”
+He scrambled under the edge of the bed for his band. By the time he backed out with it in his mouth, the elevator was closing on Brightguard. He squeezed through the gap.
 
-Pickle-in-Maledict’s-body slapped one hand into the water and looked delighted.
+“Pickle, stay.”
 
-The butler fetched towels.
+He sat. It was an incredibly annoying thing to find himself doing.
 
-The instructions lay open on the console, written in Maledict’s compressed technical hand.
+The elevator stopped at the lobby. The instant the doors opened, a man in a wet silk shirt lunged inside and threw both arms around Brightguard. She caught him by the wrists, staggered half a step, and got a long, loving lick up the side of her face.
 
-EXCHANGE PRESERVES TWO LIVING OCCUPANTS. NO BLEND. NO COPIES. NO DELETIONS.
+“Pickle?” she said.
 
-DEFAULT RETURN: FOURTEEN HOURS.
+The man sat hard enough to shake the floor.
 
-OCCUPANT HOLD: COLLAR RIVET, CANINE SIDE ONLY.
+Ellis arrived, out of breath, carrying a garment bag. “I had a whole story about a service elevator,” he said. “I don’t think I can use it now.”
 
-There were two more lines beneath a black security strip. The butler tried a lamp, a polarized lens, and a document scanner. The strip remained black.
+Brightguard looked down at Calamity. He still had the brass band in his teeth.
 
-Pickle’s attention shifted to the apartment door. The human body bounced once on the balls of its feet, then glanced back.
+“You ate the cheddar eventually,” she said, sounding personally offended.
 
-“I regret that the terrace is inadequate.” The butler touched the secure lift control. “We will use the service garden.”
+The elevator kept going down. Through Brightguard’s watch came a voice saying the first hospital was clear and the second needed four minutes.
 
-Pickle bounced again.
+“They have two,” she said.
 
-“Yes. Now.”
+The doors opened on a room lit red. The device jutting from the wall was the size of a fist. Brightguard ran toward it and stopped just shy of touching it. Calamity had put a little display on the front to tell people what would happen if they tried to pull it out. He’d spent half a day getting the skull to wink.
 
-***
+“Calamity,” she said. “How do I turn it off?”
 
-At eight fifty-seven, Brightguard’s alarm gave three rising notes.
+He gave her the most articulate bark of his life.
 
-Maledict sprang from the heated oval bed in the living room and sprinted for the office. At last, the plan.
+Pickle stuck close to her, his big human hands fluttering uselessly. She reached back without looking and laid a palm on his chest. He settled at once.
 
-“Guard, Pickle,” Brightguard called after him.
+Calamity trotted up to him and nudged his knee. Pickle dropped to all fours. Calamity raised the band in his teeth, Pickle dipped his head, and the two pieces of brass clicked together.
 
-He crossed the office threshold. A low electrical hum prickled through his paws, unpleasant but tolerable. Brightguard stopped fastening her field harness.
+The floor suddenly seemed a very long way down. His wet cuffs were cold. At Brightguard’s feet, a black dog crawled halfway into the leg of her pajamas and shook.
 
-“Pickle.”
+Calamity went to the device and pressed his thumb to the skull’s eye.
 
-He kept going. The left wrist guard lay in its charging cradle beside the response key, a flat red wafer no larger than a thumbnail.
+“Cancel,” he said.
 
-“You hate this floor.”
+The red lights went out. The reserve hummed. Brightguard’s watch said something about the second hospital, and she leaned both hands against the wall and let her head hang.
 
-Maledict turned. Brightguard stood in the doorway with one silver brow up.
+“I picked a clear night,” Calamity said.
 
-He had skipped the part where Pickle refused. He backed onto the hall runner and looked reluctant.
+She looked up at him. “You could have picked a night to go to the movies.”
 
-“That’s more like you.” She pointed at the guard. “Can you bring it?”
+He had an answer for that. It was a pretty good answer if you were standing on a roof with a cape blowing behind you. It sounded ridiculous in his head with Pickle still shaking on the floor.
 
-He had rehearsed this. He trotted to the cradle, ignored the current fizzing through his pads, and took the guard gently between his teeth.
+He sat down a few feet away.
 
-The red wafer sat half an inch away.
+“I took your bed,” he told Pickle. “You can have it back.”
 
-One sweep of the tongue—
+Pickle came over, sniffed both his sleeves, and sneezed.
 
-“Not the key.”
+By morning, everyone wanted to know where Calamity had gone. The police checked his house. The news ran footage of him from eight years ago with the words *WHERE IS HE NOW?* underneath. A man in the grocery store told Ellis he’d seen Calamity get into a submarine.
 
-Brightguard’s tone changed less than her posture did. Her knees softened. Her right hand settled near the harness control at her ribs.
+Ellis bought two bags of dog food and said he wouldn’t be surprised.
 
-Maledict lifted his head with the guard and attempted Pickle’s innocent expression. He had practiced it from surveillance stills. Judging by Brightguard’s face, he had produced an expression associated with tax fraud.
+Upstairs, Brightguard filled out a form for a second security chip. Under FLOORS PERMITTED she wrote *Lobby and 68*, then checked the box to apply the change to both dogs. A small brown dog with enormous ears watched from a folded towel on the living room floor. She’d given him the towel after Pickle took one look at him approaching the good bed and spread all four legs as wide as they would go.
 
-She took the guard, wiped dog saliva from its inner seam, and clipped it on. “Office stays locked today.”
+“You can have your own bed,” she said. “And you can come with us to the park. I need you to pick a name I can yell in public.”
 
-From a wall screen came an aerial view of three drones descending toward the archive. Brightguard swore mildly. Maledict’s chest filled with satisfaction.
+The brown dog considered this. Then he put his head down and closed his eyes. In the blank on the form she wrote *Bean*.
 
-“Somebody’s getting predictable.” She tapped her wrist. “City response, this is Brightguard. I’m three minutes out. Keep people off the west roof.”
+That evening a siren passed the Fortress. Pickle threw back his head and sang. Bean joined him a little late, in the wrong key. Brightguard laughed in the kitchen and opened the refrigerator.
 
-She crossed to the balcony launch panel, then looked back at him. He sat exactly where she had left him.
-
-Pickle, he recalled too late, brought her shoes.
-
-“No shoes?”
-
-He ran for the entryway, selected a blue sneaker, and returned with it.
-
-Brightguard stared at the shoe. “Those are for walking. You bring the red boots for work.”
-
-Maledict dropped it.
-
-The building shook as the launch doors opened. Wind pressed the fur flat along one side of him. Brightguard hooked her helmet to the harness, its clear visor waking with maps and civic channels.
-
-“Blanket’s on the sofa. I’ll be home for the noon walk.” She hesitated. “Don’t eat the key.”
-
-Then light gathered under her boots, and she shot between the towers.
-
-Maledict waited until the balcony sealed. He raced back to the office. The door rejected paw, nose, voice, and one shoulder-first assault that hurt more than it accomplished.
-
-He found Pickle’s communication mat under the kitchen bench. Six rubber buttons offered OUT, WATER, PLAY, BLANKET, BRIGHTGUARD, and CHEESE in Brightguard’s recorded voice. He pressed OUT, then BRIGHTGUARD, then CHEESE by accident.
-
-A dispenser chimed and released a small golden cube.
-
-He ate it.
-
-After a moment’s reflection, he pressed CHEESE again.
-
-The dispenser said, “All done.”
-
-“Rrrr,” said Maledict.
-
-At nine twenty, the cleaning robot emerged. At nine twenty-one, Maledict remembered that Pickle rode it from room to room on Tuesdays. He climbed aboard for camouflage. The robot warmed its top panel, played quiet jazz, and took him directly past the locked office toward a broad window full of morning sun.
-
-Maledict woke at eleven forty with his chin on the robot’s soft bumper.
-
-***
-
-The service garden occupied the skyscraper’s fifty-sixth floor, a strip of turf between solar fins. Pickle-in-Maledict’s-body refused shoes but consented to socks after the butler rolled each one over a human foot slowly enough to be inspected. The suit was impossible. The butler found a black tracksuit in the private gym.
-
-“This arrangement is temporary,” he told the head of security through the closed garden door. “Mr. Maledict is unavailable.”
-
-Behind him, Pickle chased a falling leaf, caught it against the glass, and looked for praise.
-
-“Well done, sir.”
-
-Pickle grinned with Maledict’s entire human face. The result was dreadful. The butler nevertheless clapped twice.
-
-At 04:26 ELAPSED, he offered a meal on an unbreakable plate. Pickle rejected toast, eggs, melon, and an expensive mushroom preparation. Chicken disappeared. Peas went next. When the butler placed the salmon garnish down, Pickle made a breathless sound and offered his left hand.
-
-The butler took it. “Thank you.”
-
-Pickle touched his nose to the butler’s fingers.
-
-The gesture was so practiced that the butler looked toward the exchange console.
-
-He had assumed the animal body was a disguise selected for access. He had not considered that the animal might have come from an occupied life.
-
-At four hours and forty-five minutes elapsed, he searched Maledict’s planning files. The target packet included Brightguard’s address, patrol routes, dog-walker cancellations, food orders, and a photograph of a small brown dog with one naturally white forepaw asleep under a lemon-yellow blanket. The animal was labeled ACCESS BODY: PICKLE.
-
-The butler returned to the residential suite. Pickle was sitting at the secured elevator, one human hand resting on the seam.
-
-The butler crouched beside him. “Home?”
-
-Pickle looked at him, then at the door.
-
-“Yes,” the butler said, mostly to himself. “I thought as much.”
-
-***
-
-Brightguard returned at noon with a smear of drone lubricant on her cheek and no patience left for mysteries.
-
-Maledict met her at the door because the lunch pouch at her belt smelled like beef. Pickle usually spun twice before greeting. Maledict remembered after one turn, attempted another, and collided with the umbrella stand.
-
-Brightguard caught it without looking. “All right. Kitchen.”
-
-She set her helmet on the counter and crouched. Up close, fine fatigue lines webbed the skin around her eyes. “Show me what hurts.”
-
-Nothing hurt. Maledict pressed CHEESE.
-
-“That wasn’t the question.”
-
-He pressed OUT.
-
-“We’re going. First, paws.” She picked up Pickle’s soft walking harness. “Blue or green?”
-
-Maledict selected blue because blue was the color of dominion.
-
-“You’ve refused blue since it pinched you at the lake.”
-
-He removed his paw.
-
-“And you’ve never forgiven the mail carrier, but you let her scratch your ears this morning.” Brightguard thumbed up his lip and checked his gums. Then she sat back on her heels. “What is going on with you?”
-
-Maledict pressed OUT with emphasis.
-
-Her wrist display pulsed. She read the caller identification, and her face went still.
-
-“This is Brightguard.”
-
-The butler appeared on the kitchen wall screen, framed by dark stone and a slice of cloud. “Madam. I serve the man you know as Maledict. I believe I have your dog.”
-
-Maledict lunged for the wall controls. Brightguard closed one hand around the back of his harness and lifted him onto the counter.
-
-“Show me.”
-
-The image widened. Maledict’s human body crouched beside a lemon-yellow throw the butler had evidently found in a guest room. The moment Pickle saw Brightguard, he scrambled upright. His hands struck the screen. Then he vanished from view and returned carrying one black dress shoe in his teeth.
-
-Brightguard’s breath caught.
-
-“Red boots for work,” she said.
-
-Pickle dropped the shoe, searched frantically offscreen, and brought back a burgundy house slipper.
-
-“Close enough, baby.”
-
-He spun twice.
-
-Brightguard gripped the counter until the composite edge creaked. When she spoke to the butler again, her voice had the clipped steadiness of civic radio traffic. “Is he injured?”
-
-“No. He has eaten, taken water, rested, and used the garden. I’ve barred the stairs. His distress increases at closed exterior doors.”
-
-“He’ll want home. Don’t promise it unless you can deliver.”
-
-“Understood.”
-
-“Can it be undone?”
-
-“The device indicates automatic return at nine this evening. Fourteen hours after exchange.” The butler glanced aside. “There are concealed instructions I have not yet opened.”
-
-Maledict found Brightguard’s field tablet docked beside the communication mat. Its keys, built for gloved hands, were just wide enough for a paw. He pawed laboriously:
-
-THIS IS A DEEPFAKE.
-
-Brightguard looked at the message, then at him.
-
-He added:
-
-I AM PICKLE.
-
-Onscreen, Pickle shoved his borrowed slipper at the camera and whined.
-
-“No,” Brightguard said. “You’re really not.”
-
-Maledict began typing a threat. Brightguard opened the beef pouch.
-
-He lost his place.
-
-The journey to the skyscraper required a ventilated carrier, because Brightguard did not fly with unsecured passengers. Maledict, with nothing left to pretend, lay flat on the green harness until she buckled him into the blue. He refused the carrier, too, until she lined it with Pickle’s lemon-yellow sofa blanket. He then discovered a cooling vent at nose height and spent the flight with his chin on folded fleece, watching the Tri-City Area stream beneath him.
-
-The butler kept Pickle on the residential side of the laboratory door, away from the body that had been taken from him. Brightguard moved back and forth: checking the device with the butler, sitting on the floor with Pickle, bringing Maledict measured snacks so he could not claim starvation and could not eat himself sick. Maledict meant to use those hours to recover command of the situation. The tower supplied warmed towels, a silent brush with flexible rubber teeth, and braised beef whose preparation had once occupied a chef through an entire hostage negotiation.
-
-By eight thirty, he had revised his strategic objectives.
-
-***
-
-At eight fifty-three that evening, four occupants waited in Maledict’s private laboratory: Brightguard in full harness; the butler beside the exchange console; Pickle in Maledict’s body on a padded exercise mat; and Maledict in Pickle’s body beneath the main worktable, finishing a bowl of braised beef.
-
-The two anchor plates stood eight feet apart. One was human-sized. The other held the imprint of four small paws. A line of violet light joined them through the floor. In the console, the exchange’s single braided filament had blackened at both ends; it retained enough charge to complete this one finalization cycle and nothing after it.
-
-“Seven minutes,” the butler said.
-
-Brightguard knelt beside Pickle. The human body was exhausted from being strange. He leaned his forehead into her shoulder while she rubbed between his shoulder blades.
-
-“You’re going home,” she said. “Then the vet, then your own bed.”
-
-Pickle lifted his head and stared across the room at the blue harness on his own body. He whined. Under the worktable, Maledict bared Pickle’s teeth.
-
-“Green tomorrow,” Brightguard told Pickle, her hand still moving on his back. “I heard you.”
-
-The butler had exposed the hidden writing with heat from the console’s own vent. He read it again. “The automatic return is intact. When the dial reaches fourteen hours, each occupant returns to the body in which the exchange began. No memory or identity transfer beyond that movement.”
-
-Maledict climbed onto the smaller plate. A black rivet nestled beneath the edge of his collar.
-
-Brightguard saw his paw move. “Leave that alone.”
-
-He pressed the rivet three times.
-
-The console struck nine o’clock and went violet.
-
-Pickle jerked against Brightguard. Maledict remained a dog. The dial cleared and printed OCCUPANT HOLD 01:59:59.
-
-The butler leaned over it. His composure narrowed to a white line around his mouth. “You’ve engaged the occupant hold, sir.”
-
-Maledict went to the field tablet Brightguard had brought so he could answer questions.
-
-I REJECT REVERSAL.
-
-Brightguard moved between him and Pickle. “You don’t get to reject it for both of you.”
-
-THE BODY SUITS ME.
-
-“That body is Pickle’s.”
-
-I HAVE CONQUERED IT.
-
-Brightguard picked up the tablet before he could continue. “No. Pickle gets Pickle.” She passed the tablet to the butler. “Read me the rest of the instructions.”
-
-Maledict barked at her. The sound had more outrage than menace. From the mat, Pickle barked back using Maledict’s human lungs—one rough, startling syllable—then hid his face against Brightguard’s side.
-
-The butler set the tablet on the floor and traced the concealed lines below the instructions. The violet light had made more text visible.
-
-“The hold suspends return,” he said. “It opens a two-hour finalization window. At expiry, the present exchange becomes fixed.”
-
-Brightguard’s gaze cut to the descending seconds. “Other options.”
-
-“Mutual restoration.” His finger moved. “Or restoration followed by source recast.”
-
-Maledict stopped barking.
-
-The butler read silently for several seconds. “Recast returns both occupants first. It then reshapes only the initiating body—your body, sir—around its restored occupant. The dog’s body and occupant are excluded. The change is irreversible and requires continuous confirmation from you after you are human again.”
-
-Maledict pawed the tablet toward himself.
-
-DOG?
-
-“An available template,” the butler said, and indicated a small key on the console marked DOG.
-
-WITH BED?
-
-Brightguard stared at him. “We’re at one hour fifty-eight, and that’s your first question?”
-
-Maledict typed:
-
-SNACKS ALSO.
-
-“Pickle’s bed is Pickle’s. Pickle’s snacks are Pickle’s. Pickle’s home is Pickle’s.” Brightguard unsealed her helmet and set it aside. “Recast yourself, and you sleep in my living room, where I can see you.” She rested a hand on Pickle’s borrowed shoulder. “He comes first there. Separate bed. Separate bowls. No office. If Pickle wants you across the room, you go across the room.”
-
-The butler folded his hands behind his back. “I will manage your legal affairs, salaries, surrendered equipment, and restitution. If you remain in Pickle’s body, I notify emergency services now.”
-
-Maledict looked from one to the other. His message came more slowly.
-
-NO TOWER?
-
-“Not unsupervised,” the butler said.
-
-NO MONDAY BRIEFINGS?
-
-“No.”
-
-NO ZONING COMMISSIONER?
-
-“Canceled.”
-
-Maledict sat. Pickle’s tail swept once across the plate before he mastered it.
-
-The laboratory waited. Beyond the glass, three cities burned in the harmless colors of traffic and office lights. Brightguard checked the timer, checked Pickle’s breathing, and said nothing.
-
-At last Maledict stood on his hind legs and pawed the DOG key.
-
-The console offered a rotating field of canine forms. He nosed past anything resembling Pickle and stopped at a deep-chested black dog with long legs, upright ears, and a small gray patch under the chin. Distinct silhouette, distinct coat, no white forepaw.
-
-“Larger,” Brightguard said. “We’ll need another gate.”
-
-Maledict selected the form.
-
-The butler led Pickle to the human plate and placed Maledict on the canine one. “Restoration first. You will wake in your own body, sir. If you remove your hand from the confirmation field, recast stops before alteration begins. Once alteration begins, releasing your hand will not reverse it. Do you understand?”
-
-YES.
-
-“Pickle?” Brightguard held out her palm. Pickle placed Maledict’s left hand into it. She squeezed once and touched two fingers to his nose.
-
-He went still.
-
-The butler activated mutual restoration.
-
-For one breath the violet line rose into a bright wall. Pickle’s dog body folded gently onto the smaller plate. Maledict’s human body straightened on the other, inhaling with his own lungs.
-
-“Brightguard,” he began, his restored voice sonorous with habit, “you stand before the voluntary apotheosis of—”
-
-“Pickle first.”
-
-She had already unclipped the dog harness. Pickle tumbled into her arms, licked her chin, wriggled free, and ran two ecstatic circles around her boots. He offered the white-furred forepaw. Brightguard took it with both hands.
-
-The butler checked the console. “Identity separation stable. Both occupants restored.”
-
-Maledict placed his hand in the confirmation field.
-
-“Thirty seconds,” said the butler. “You may still release.”
-
-Maledict looked at the paperwork waiting on three screens, at his butler, and at the beef bowl beneath the table.
-
-“Will the heated bed be of equivalent quality?”
-
-“It will fit you, sir,” the butler said.
-
-Maledict kept his hand down.
-
-The field closed around his consenting human body. Its light was opaque and brief. When it cleared, a black dog stood on the human plate, long-legged and entirely unlike Pickle. The gray at his chin gave him the grave appearance of a magistrate until he smelled the beef bowl and stepped directly into it.
-
-Pickle retreated behind Brightguard.
-
-“Across the room,” she told Maledict.
-
-He started to object, found himself without a tablet, and went.
-
-***
-
-The veterinarian cleared both dogs at one forty in the morning. Pickle’s original body was unharmed. Maledict’s new one was healthy, microchipped, and increasingly offended by the indignities of a thorough examination. Brightguard carried Pickle home although he was perfectly capable of walking. The butler followed with Maledict on a reinforced lead and two shopping bags from an all-night pet store.
-
-By breakfast, Pickle had slept in his heated oval bed, rejected the blue harness again, and inspected every room. His bowls, blanket, buttons, and place on the sofa remained exactly where they belonged.
-
-Maledict’s new bed waited on the other side of the living room. It was larger, orthopedic, and—after a quiet adjustment by Brightguard—not quite as warm as Pickle’s.
-
-The morning news displayed Maledict’s skyscraper behind a reporter. Authorities had found disabled drones, canceled operations, and records moving toward an independent investigator. Maledict himself remained missing. The butler, exact even at seven in the morning, had issued no comment on his whereabouts.
-
-Brightguard set down two bowls. Pickle approached his and offered the white forepaw before she asked. She squeezed it once and touched his nose.
-
-Maledict shoved in beside him.
-
-Pickle growled.
-
-“Wait,” Brightguard said.
-
-Maledict backed onto the mat. He watched Pickle eat the chicken, rice, greens, and first salmon crisp. His ears followed each crunch.
-
-Brightguard stretched one knee, checked the time on her wrist guard, and let him wait through the whole familiar ritual. Then she set down the second bowl.
-
-Maledict forgot the news, the skyscraper, and breakfast decorum all at once.
+Both dogs came running. Pickle got there first. Bean sat beside him and waited for his piece.

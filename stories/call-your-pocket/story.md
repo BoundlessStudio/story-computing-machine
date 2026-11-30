@@ -1,107 +1,201 @@
----
-title: "Call Your Pocket"
-created: 2026-11-21
-canon: false
----
+Kit leaned across table six and put the cue ball exactly where she wanted it. Then she looked up to see where she’d put my eyes.
 
-# Call Your Pocket
+“Evening, Cinmax.”
 
-I’d made the tie on a Sunday when I had the shop to myself. The last good length of black silk was just enough for the wide end, and the tail took two scraps. I put the join where it would spend its life against my shirt. I liked that tie. I liked to have it straight.
+“I was checking your bridge hand.”
 
-By ten on Friday night the bench at the Bobbin was full behind me. I’d been watching Riva Tallis’s left hand at the far end of the table. When she took a shot that hand lay down on the cloth as flat and sure as if somebody had put a weight on it. There was a red rose inked above it. Tonight there was also a flash of red under her tartan where she leaned. My hand went to my knot a third time and she grinned at me over her shoulder as if she’d been counting. She had a patent heel on the bad board I knew to step over on my way to the chalk shelf. She pressed down. The board let out a squeak.
+“I know. I moved it ten seconds ago.”
 
-“Your eyes work,” she said. “That’s a good start. Do you know how long you’ve been standing there with your beer? Every time I look, you make as if you’re going to drink it. By all means go ahead, Jory. I’ll give you a second.”
+She straightened. Her red hair was pinned up with two cue pencils, and her shirt was another button short. I’d found Tuesday’s under the table and carried it around in my pocket for three days like a man with a perfectly normal understanding of souvenirs.
 
-She turned back to the ball. The strike was so quiet I could hear a hanger scrape on the coat rack behind me. Then the ball went down and the rest of the table made itself felt, the rails and the whole long stretch of green between us. I left my beer on the window ledge and went down the side.
+“One game of eight-ball,” she said. “Winner takes whatever they desire from the loser.”
 
-“Eight-ball,” she said, and wiped the blue off the end of one finger with the end of another. “One game. If you win, you take whatever you want from me. If I win, I take whatever I want from you.”
+Kit had never lost a game. She’d never refused a wager, either. As for money, I’d once watched a man offer her six hundred dollars to let him keep his singing voice. She’d made him count it out, then asked him to sing her one last song while she counted it back.
 
-I looked up at the lamp. I knew where to put my eyes with the lamp.
+“What do you want?” I asked.
 
-Its light made the green cloth the brightest thing on our side of Ternwick. Back when the Bobbin was still the Daker Mill club, you could see that green from the factory gate. You could see it farther down the road now with the mill windows dark. I’d been playing under that lamp since I was eighteen and had learned to look for the bulb where one piece of amber glass was cracked. Once I saw that narrow white line I could settle in for a shot. At thirty-five, I’d been playing elsewhere on Fridays for most of the summer on account of the woman who kept getting to the table before me.
+“This place.”
 
-“The shade,” I said. “I’d take the shade if it’s yours.”
+The pool hall had eleven tables, a leak above the men’s room, and my father’s name on the deed until four months ago. The ice machine had been making a sound like a dog trying to say a word since I was twelve.
 
-“Oh, it’s mine.” She looked past me at the owner, who was stacking coasters by the till. “He’d only just got it rewired when he bet me the shade against my good cue. I put the eight away with him standing right where you are. Day after was my thirty-eighth birthday and he had a card for me with fifty inside. He waited till I’d opened it to tell me what he thought the fifty should buy.” She raised her voice so he could hear the rest. “I told him the shade could stay up. If he wanted it to be his again, he could try and win it off me.”
+“You can have the ice machine now.”
 
-I’d heard a dozen plans for how to beat her. Nobody had done it yet and she was still taking every wager they brought her. The people who tried to pay her cash when they lost had to carry it home. The owner picked up the stack of coasters and straightened it against the bar. His ears had gone red. This one still had money in his wallet and her lamp over his table.
+“I want all of it. I’ve been paying rent on the room over this kitchen for seventeen years. I want to walk downstairs in my underwear and know everybody I scandalize is there by my invitation.”
 
-“I’d leave it there myself,” I said, “and I’d get to tell that story from now on.”
+“People will pay extra.”
 
-“You can leave it on the damn floor if you beat me.”
+“I’ve seen your books. They’ll have to.”
 
-She drew herself up and I saw the second rose on the inside of her right arm, where my tailor’s chalk would leave a mark if I took her sleeve in. I liked where that white crewneck sat on her without any help from me. She set the triangle on the felt and looked at me over it. I put my thumb on the seam in my tie where I’d pieced the silk.
+I rubbed the button in my pocket. “I want the night my dad died.”
 
-“I’ll break,” I said, and held my hand out for the rack.
+Kit set her cue down.
 
-Riva lifted the triangle by two corners and set it into my hands. “You’ve got one game to figure out where to leave your eyes,” she said. “I want to see what you do with it.”
+I’d come in the following morning and asked her to take that night out of my head. I’d been awake for thirty hours and I could still taste the coffee from the hospital vending machine. When I asked her for a game, she let me put the memory up as my stake. I’d broken dry.
 
-The break cracked all the way through the clubroom and a solid dropped. On my next stroke I sank the ten in the side and took stripes. When I walked to the end to set up for the thirteen, Riva beat me to the foot rail and leaned over it with her back to me. She kept her palms on the wood and turned one hip out just enough that the tartan shifted over the black lace of her stocking.
+Four months later I could tell you what my father had eaten for lunch on the last day of his life. I could tell you what shirt I’d put on the next morning. Between those two things was a clean white space. Sometimes I was halfway to reaching for the phone before I fell into it.
 
-“You could tell me to move,” she said.
+“You’re sure?” Kit said.
 
-I came up off the cue and let myself look properly. There were pink bows tattooed high on the backs of her thighs. On the one nearer me the ends of the ribbon curved all the way out of sight. She tipped her face till she could see mine past the sweep of copper hair on her cheek. I wondered if the whole bench could tell how glad I was she’d bothered to ask me to play. By the time I lowered the cue again I could see all the way to the corner. The thirteen ran straight down the rail and dropped.
+“I keep thinking he died alone. I know I was there because you told me I was. I’d like to know it for myself.”
 
-“So you can look and shoot,” she said. “I was hoping I wouldn’t have to pick which I got to see.”
+She picked up her cue.
 
-My next stripe went down and then a hard cut ran along the lip of a side pocket. Somebody on the bench behind the head of the table said I’d missed by half a finger. Riva made two solids down the same rail, the second with a stop shot soft enough to make the first sound loud. She walked up the side to see the angle for the next one.
+“Call your pockets,” she said. “And keep your hands off my cue while I’m shooting.”
 
-The chalk shelf ran along the back of the shallow recess where the old club phone had been, a pace beyond the foot rail. Riva set her cue against the wall below its two bare screws and took the chalk I was holding out. She laid it on the shelf and reached for the knot at my throat. She stopped her hand where I could see it.
+“Just the cue?”
 
-“Can I see what you’ve been doing to that thing all night?”
+There was that sideways grin again. “I’ll let you know.”
 
-I lifted my chin. She closed a finger and thumb on the knot and lifted the wide end out of the way. At the shop I could fit a collar by having a man lift his head exactly this far, and most men would hold still as long as I let them see my hands in the mirror. I had to look right at Riva while she ran a fingernail over the join on the underside of the short end.
+She broke hard enough to make the light above us swing. A stripe went down. She took another in the side, then bent over a long shot to the corner. I came around to the end of the table, where she could see me, and unbuttoned one cuff.
 
-“That your stitching?” She rubbed her thumb over it again. “I figured you’d have the sense to buy yourself one good tie.”
+“Is that all?” she said.
 
-“I did at Christmas. It looks good on the gentleman who bought it off me in January.”
+I rolled up my sleeve.
 
-“You kept this one. If a man offered twice what it cost, you’d send him to the one in your window.” She let the tie fall and turned her hip. With a finger she tapped the pink bow above the lace. “Put your hand here if you want.”
+She got down on the shot, looked up once more, and stood again.
 
-She took my wrist and set my hand at the edge of the stocking. I ran two fingers along the ribbon. Her leg was warm even this close to the draft from the door. I could see the five past her elbow, sitting right where she’d left it. I wanted her to go back to that easy shot with something from me still in her head. I laid my palm over the bow and held it there till she settled against my hand and looked back at me.
+“That’s obscene,” she said.
 
-“You put your tongue in the side of your mouth when you’ve got a shot nobody else likes,” I said. “You did it just now. I could see that little bit of cheek move from all the way down here. I’d like both these bows over my shoulders, Riva. I’d like to find out what kind of noise you make when you quit thinking about who’s listening.”
+“You’re welcome.”
 
-Over by the bar the racks rattled as the empties went in. Riva turned in my hand and the stocking caught hard on the callus on my middle finger and let go. I saw the color come up all the way to the roots of her hair. She had her face close to mine when she answered.
+She sank the ball.
 
-“Both shoulders,” she said. “Listen to you. Better get a good grip when you get down there. I can tell you’re going to want to stop and straighten one of these fucking stockings. Leave it where it lands, Jory. I’d like to see what you can do if I don’t let you tidy up after yourself.”
+She sank another stripe, but drew the cue ball back too far and left herself behind my three. She studied the rails a while, then played safe. I had an awkward reach for my next shot, and as I went up on my toes she put two fingers through my back belt loop.
 
-She picked up her cue and fitted the chalk back in my hand. I had it upside down and got blue in the lines of my palm. On her way back to the shot her right heel struck the bad board and she made a short, surprised sound that was almost the start of a laugh. At the side rail she flattened out her left hand. Then she raised it and put it down again a fraction closer to her body. I could see the line from the five to the corner. I’d had that shot a hundred times under that lamp.
+“This all right?” she asked.
 
-The five caught the near jaw of the pocket and kicked back out. She stayed down, watching it roll back along the rail, and I saw her hand open and close around the cue. By the time she stood up she could see the whole grin I was trying to get under control. Her own started to come back as she leaned her hip on the rail.
+“Yes.”
 
-“Hell of a thing to do to a woman who’s just told you where to put your hands,” she said. “I could have made that five in the dark. You get over here and take your turn while I remember what else I can do with the lights off.”
+She took them out.
 
-Two stripes off the foot rail, and then I missed a long one. She put away the five and two more solids on her next turn. Between shots people started coming away from the bar with fresh drinks and taking their old places on the bench. The smell of orange peel from somebody’s old-fashioned reached the foot rail before she handed the table back. By then she had one solid left, the blue two, and I could see the black in the middle of the cloth.
+I missed by half a diamond.
 
-After putting the fourteen away I went down to the foot to see the angle on my last stripe. The twelve was near a corner, with a cut thin enough to let the cue ball come back into the upper half for the eight. My hand was still on the rail when Riva’s heels came to a stop beside me. She was looking down the same line I was.
+“That,” I said, “was vicious.”
 
-“You had one like that the night your phone went off on the bench,” she said. “You were already down on the ball and you stood up and went all the way over to shut it up. Then you came back and put it away. I wanted to know if you could do that twice. It was a pretty shot.”
+“You should see what I can do with a whole hand.”
 
-“I nearly bought you another beer that night,” I said. “I kept trying to work out how many swallows you had left. I thought if I bought it at the right time you might come over to watch.”
+She made two more stripes while I considered it.
 
-I stepped back into the recess to chalk my cue. Riva followed and put her elbow on the shelf. I set the chalk down beside it. She turned the short end of my tie over, found the seam again, and slipped my top button through its hole. After that there was plenty of room for her fingers inside my collar.
+When she came around my side of the table, I held out my palm. “My turn?” Kit put my hand low on her back, then slid it down another couple of inches. I gave her a squeeze. She backed into my hand. “Now,” she murmured, “if you could only judge speed like that with your cue.”
 
-I stood my cue up against the wall and put my hand on her hip. She tipped her mouth up and opened the hand at my collar enough to let me come the last inch myself. When she kissed me back, the cotton pulled tight all the way to the nape of my neck. I had one of her fingers on my pulse and a strand of her hair caught between my cheek and hers. The pleats of her skirt opened under my chalky palm as she leaned into it. Then she took her mouth away and kept me by the collar, close enough to speak under my ear.
+“You know,” I said, “I’ve got something of yours already.”
 
-“I want this tie, Jory. Picture me in it with everything else on the floor. Take a good look. I might even let you hold the wide end in your teeth while I decide where to put the rest of you.” She pulled her hand free and let the collar go. “I still want you to make that fucking shot. Give me some work to do for it.”
+“Do you?”
 
-The knot sat low enough that the two points of my collar stood apart. Riva had one hip against the wall where the phone used to be. A walk to the bar and back would have given me time to get my shirt straight and my eyes back on the game. But I could already picture the stripe dropping and the cue ball coming back where I needed it. I wanted to put that twelve away while I could still taste her, with her right there to watch.
+I pulled the button from my pocket with my free hand.
 
-I picked up my cue and bent over the rail. I needed to catch the outside edge of the stripe and I saw it perfectly. In the last inch of the stroke my grip tightened until I could feel the points of my fingernails and the cue jumped in my hand. The twelve clipped one jaw, then the other, and sat in the mouth of the corner pocket.
+Kit laughed so hard she put her forehead on my shoulder. There were four customers left in the hall. All four of them suddenly found private business at the other end of it.
 
-I could still see how to make it. There it was a foot from the end of my cue. I could have picked that ball up and dropped it in the pocket with my fingers. Riva walked past me and around to the blue two. It landed in the side with a clap. She’d let the cue ball run wide and by the time it stopped she had a bank on the eight across the middle. If she missed, all I had to do was knock my stripe in and get back for the black.
+“Three days,” she said into my shirt. “I wondered how long you were going to carry that around.”
 
-I set my cue against the chalk shelf. Down at the end of the table I could still talk low and reach her. She got her shoe down on the bad board to give herself room for the shot. Her tartan shifted. I had the sudden, precise thought that the bow I’d put my fingers on would fit in the hollow just below my collarbone.
+“You noticed me pick it up?”
 
-“I can get down a little lower if you want,” I said. “Give you somewhere to put those bows.”
+“Honey, I dropped another one yesterday. You walked right past it.”
 
-The corner of her mouth lifted under the sweep of copper. She took her bridge hand clean off the cloth and stood, turning the whole of that grin on me. By the time she’d straightened my hand was halfway to my throat, and I left it hanging in the air.
+She took the button and slipped it into her breast pocket. Then she lifted my hand and gave my palm a little kiss. I felt it in both knees.
 
-“Stand right where you are,” she said. “I’ve spent half this game getting you to look at me and I want you to see this one. Side pocket.” She pointed to the one on my right.
+She missed her next stripe.
 
-She got down again and the rose above her wrist faced the lamp as she opened her bridge. She took two practice strokes. I heard a shoe scuff at the head of the table and a pint glass make a half turn on the bar. I could see where the black had to hit the far cushion and the white line in the amber glass above it. Next Friday I could come in under my own lamp, with this tie on, and see if she was there to win it back. I wanted the ball to run wide of the pocket. I wanted her watching when I made the twelve.
+Neither of us said a word about it.
 
-The cue clicked. The eight crossed under the lamp, struck the cushion, and came back at the place she’d pointed to. The white of the number went round and came up again. Somebody on the bench took a breath that carried. The eight went the last foot slower than I’d have dared to send it. It drifted into the mouth and dropped so cleanly I heard it roll the length of the return.
+I ran five solids before I got out of line on the six. Kit came to stand by the corner pocket, chalking slowly. I could have tried the cut. My father used to say that if you were going to leave a woman a present, you ought to at least wrap it. I tucked the cue ball behind the eight instead.
 
-A palm hit the bench hard enough to set a glass jumping. I worked a finger in at my throat and undid the knot in front of everybody. The silk slid free with a little catch where I’d sewn it. I laid it on the rail. Riva took it with her left hand and looped it around her throat, loose over the white shirt. The short end hung with the seam out, where the light caught all my little stitches.
+Kit walked around the table twice.
+
+“You did that to me the first time we played,” she said.
+
+“You kicked off two rails and ran out.”
+
+“I was hoping you’d forgotten.”
+
+She kicked off one rail this time. She hit her stripe clean, but it stayed up.
+
+“You remember that whole night?” I asked.
+
+“The night we played?”
+
+“The hospital.”
+
+She set the chalk down. “Yes.”
+
+“Do you get it the way I did?”
+
+“I get it from where you were sitting. The chair was too low. Your knees hurt.”
+
+I could picture the chair. I’d sat in it plenty of other nights. Hearing her tell me how my knees felt in it was something else.
+
+“When does it come back to you?” I said.
+
+“Mostly when somebody leaves a television on with the sound off.”
+
+I looked along the bar. Since my dad died, Kit had switched off the television as soon as the game was over, sometimes in the middle of a sentence. I’d thought she hated postgame interviews.
+
+“How come you let me bet it?”
+
+“You asked me to take it before you asked me to play.” She rubbed a fleck of chalk off the rail with her thumb. “I knew I could beat you. I thought you needed to sleep.”
+
+“I did,” I said.
+
+She looked at me then. I’d been saving up a mean speech about that morning for four months. Standing there with a cue in my hand, I couldn’t find a single word of it I wanted to say.
+
+I made the two. I tried to get too cute leaving myself a shot on the eight, and the six rattled in the jaws of the side pocket and stayed there. Kit put away her last stripe and got a thin look at the eight up in the far corner.
+
+She called it, got down, and stayed down.
+
+“You want to know what I want if I win?” I said.
+
+“You told me.”
+
+“After that.”
+
+Her eyes flicked to mine.
+
+“I want you to come downstairs next Thursday,” I said. “I’ll make coffee. You can wear whatever you like.”
+
+She looked back down the cue. “Cinmax, the things I’d wear to drink your coffee would get us both arrested.”
+
+Her cue went forward. The eight caught the near jaw and came back out.
+
+It rolled all the way to the middle of the short rail.
+
+Kit stood up slowly. “I should’ve made you wager the coffeepot.”
+
+I had the six hanging in the side, with the cue ball close enough that I could have breathed it in. Getting shape on the eight was the trouble. I hit the six a shade harder than I meant to. The cue ball went to the long rail and came back too far. I had a bank, long and ugly, with the cue ball right up against the cushion.
+
+“Corner,” I said, pointing with my cue.
+
+Kit moved out of my sight line. For the first time all night she gave me the whole table.
+
+My dad had taught me to bank on this cloth. He used to make me watch where the object ball hit the rail, even after I’d missed by enough to know it. I got down until my chin brushed the cue. My bridge hand shook. I took it off the rail, spread it flat, and planted it again.
+
+The eight hit the cushion where I’d looked. It crossed the table slowly enough for me to decide I’d hit it short, then long, then short again. It touched the far point and dropped.
+
+For a second all I heard was that damn ice machine.
+
+Then Kit came around the table and put her hand in mine.
+
+“Tell me what you want,” she said.
+
+“The night my dad died.”
+
+The hospital television had been showing a man grouting a shower. My father watched him do a whole wall before he said, “He’s left the spacers in.”
+
+I’d told him they’d get them in editing.
+
+That made him laugh. A little puff of air, almost nothing. I’d climbed halfway out of the awful chair to turn off the TV, and he’d caught my sleeve. I’d thought he wanted to see the end of the shower. Then I sat back down and he held on to my sleeve for another eleven minutes.
+
+I leaned against table six and cried until my nose ran. Kit fished a couple of napkins out of her back pocket and gave me both. She stayed close. When I could see again, there was a wet patch on her shoulder, and I had her shirt bunched in my fist.
+
+“Careful with that button,” she said. “I’m running out.”
+
+I let go of the shirt. She took my hand and put it back on her waist.
+
+“Thursday?” she said.
+
+“I can make coffee now.”
+
+Kit looked at the four people at the far end of the hall.
+
+“Finish your drinks,” she called. “I’m about to take my pants off.”
+
+They finished their drinks remarkably fast. She kept her pants on. We sat on table six with our feet on the rail and drank terrible coffee, and I told her about the shower. It was a stupid joke, and it took me two tries to get through it. She laughed in all the right places.

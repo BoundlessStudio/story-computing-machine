@@ -1,337 +1,109 @@
----
-title: "The Queen After Ten Thousand Years"
-slug: "the-ten-thousand-year-queen"
-created: 2026-08-26
-created-at: 2026-08-26T18:15:48-04:00
-canon: false
----
+My grandmother was the first of the dead to ask for a lawyer. The rest of us were still getting used to having teeth.
 
-# The Queen After Ten Thousand Years
+“We have a lawyer,” said the woman in the white coat.
 
-The first thing Merneith knew was that the gold was wiring.
+“Whose?”
 
-It climbed the black wall in bright, branching channels, entered the spread feathers of a solar falcon, and vanished beneath the stone couch where she lay. Turquoise coolant ticked through glass capillaries under her palms. Everything had been made to resemble a tomb by people who did not believe in tombs.
+“The museum’s.”
 
-She sat up too quickly. The room tipped. A woman caught her by the wrist, laughed once, and let go when Merneith stiffened.
+“Then you have a lawyer.”
 
-“Good,” the woman said. “You dislike being handled. They'll be disappointed.”
+The woman in the white coat looked down at the consent forms in her hand. “I’m a geneticist. I was supposed to be gone by six.”
 
-Merneith knew six languages, three systems of orbital mechanics, the chemistry of the coolant, and the probable century of her own death. She remembered lessons delivered across the accelerated years of her body's growth: diagrams, rehearsals, arguments with patient tutors. She remembered no husband, no son, no First Dynasty court. The life pieced together from seals, tomb goods, and later scholarship was a house whose foundation plan she had studied from outside.
+My grandmother took her hand. “What’s your name?”
 
-According to every instrument, she was a clone made from ancient DNA: surviving sequence where the fragments allowed, modeled genes where decay had erased them. No instrument could call her the woman who had died.
+“Samra.”
 
-The woman beside her wore gray laboratory cloth. Her shaved head made the long planes of her face severe. She looked familiar because Merneith had been taught the surviving statues.
+“Go home, Samra. We can be dead again in the morning if they insist.”
 
-“Hatshepsut,” Merneith said.
+That was how Queen Meret acquired her first loyal subject, although Samra was forty-three, had two children, and would have laughed at the word.
 
-“That is what they hope.”
+Ten thousand years had passed since they shut the door on my tomb. I had been the last pharaoh they buried. I remembered being forty, and the hands they gave me were twenty-five. I kept turning them over to look at the uncracked nails. On the beds beside mine lay a king who remembered dying of a toothache and a queen who had once charged Meret two donkeys to borrow a boat. There were nine of us altogether. I went down the row twice looking for my mother.
 
-Beyond the glass wall, geneticists and custodians watched without pretending not to. One held a ceremonial collar on a cushion. Another held a museum contract.
+The priests had promised we would rise in our own bodies in a kingdom without end. The museum had grown our bodies from what it could salvage of our bones. It had found our memories pressed into the little clay tablets the priests put under our tongues. Samra said thousands of tablets had been catalogued as receipts before anyone thought to read them sideways.
 
-Merneith looked down at herself. Adult hands. Fine scars where growth monitors had entered the skin. Black hair, still damp, falling almost to her waist. “How long was I sedated?”
+“They’re mostly receipts anyway,” said the queen with the boat. “I’m fairly sure you still owe me a donkey.”
 
-“Three weeks, this time. Before that it depends where you start counting. Since the last pharaoh was put under stone? Ten thousand years, give or take the arguments. Since they pulled your viable sequences out of a tooth and began filling the gaps? Nineteen. Your body reads about twenty-five. They grew us fast.”
+“I paid you both donkeys,” said my grandmother.
 
-Merneith swung her feet to the floor. The technicians had warmed the stone, an unnecessary kindness she resented because it worked.
+“You paid me the same donkey twice.”
 
-“Did you wake with memories?” she asked.
+The museum had sold tickets to watch us eat our first meal. By the time they brought the bread, my grandmother had obtained a lawyer, cancelled the performance, and granted the museum exclusive rights to her likeness in exchange for a broken pumping station and six months’ wages for its crew. Afterwards, she asked Samra to show her where they’d found us.
 
-Hatshepsut shook her head.
+I went along. They’d excavated my tomb from the top with a machine that took the rock away in neat cubes. My mother’s grave was somewhere east of mine. I remembered the walk there, the basket of dates I carried, and a ledge where I’d sat down because my feet hurt. At nine, I had been too embarrassed to ask anyone to carry me. I told Samra all this. She marked a wide patch on her map.
 
-“Did any of them?”
+“We can look,” she said.
 
-“No.”
+My grandmother put a hand on the map to keep it flat in the wind. “Put the first wages I pay myself toward it.”
 
-Merneith pressed two fingers to her brow, absurdly searching for a seam. Nothing opened. She had expected nothing else; she had been taught the limits until she could recite them under sedation. Still, a person might be reasonable and disappointed at once.
+“Mine too,” I said.
 
-On the wall, a translation of an ancient burial promise glowed above the observers: the name enduring, the body renewed, the ruler joining eternity. The laboratory had used it in every funding appeal.
+The pumping station stood beside a reach of the Nile so salty you could dry your shirts stiff in the spray. The people there bought their drinking water from freighters. The freighters came when the price suited them. My grandmother walked the bank with the old king who’d died of a toothache. He’d spent most of his reign dredging canals and the rest complaining that nobody remembered him for it. Beneath the asphalt of a loading yard he found the turning of a channel that had fed a freshwater marsh in his day.
 
-“They call it the Return of the Sovereigns,” Hatshepsut said. “Until one of us complains. Then they call it the Heritage Genome Initiative.”
+Samra spent her annual leave in the station with the crew, persuading machinery older than her father to take orders from a borrowed controller. My grandmother paid the loading yard’s owner to let the old king dig up his asphalt. On the evening the pumps came on, she carried a cup of water across the road to a woman who had let us fill our jugs from her kitchen tank all summer.
 
-“And what do you call yourself?”
+“How much?” the woman asked.
 
-“Hatshepsut. For now. It opens doors, and I like the shape of it.” She folded her arms. “They cannot give it to you. That part is yours.”
+“As much as you gave me.”
 
-The glass door opened. A custodian entered with the collar and a smile disciplined by months of rehearsal.
+“You drank a hell of a lot.”
 
-“Your Majesty,” he began, in reconstructed court Egyptian.
+“I was hoping you’d forgotten.”
 
-His vowels were dreadful. Merneith knew that because her tutors disagreed about them.
+The woman drank, then fetched her biggest pot.
 
-She glanced at the contract. Six years of appearances in the Giza Renewal Vault, supervised interviews, approved clothing, no political endorsements. Beyond the custodian, the observation gallery held the silhouettes of donors who had purchased the privilege of seeing history blink.
+When the freighters stopped coming, three towns pooled their money for a second station. My grandmother took payment in a share of every pot of water it sold. She borrowed against that income to buy a desalination plant, then put up orbital mirrors to keep it running through the night. By the time the freighter owners figured out how to cut their prices, she was selling water to the ports that serviced their ships.
 
-“Show me the Nile,” she said.
+I kept the books. The queen with the boat took over shipping and instituted a rule that every passenger had to declare their livestock. In the first years my grandmother settled disputes in a folding chair at the station, and people brought their own chairs if they expected to be there a while. Later the courts had buildings. Later still I could walk into a court on the far side of the Pacific and hear a fisherman use the same water law we’d written for the woman with the pot.
 
-The custodian faltered. “The orientation sequence—”
+There were wars. One government seized its pumps and shelled the people who came to get them back. Meret sent ships, and the admirals who signed the surrender spent the rest of their lives saying she’d conquered them for their own good. She taxed them anyway. Elsewhere people voted to join. She could offer a city with a dying coast a seawall it could pay off over a hundred years, with the first payment due when its children could turn on a tap. In thirty years the empire covered all but a handful of the world’s inhabited coasts and most of the land between them. Its freight sleds crossed deserts on cushions of air. At night in the capital you could see the sun’s reflection travel from mirror to mirror long after sunset.
 
-“The map. Now.”
+In all that time we found the ledge where I had sat with my basket. My grandmother went out to see it and came back with dust up to her knees. She said she remembered someone rubbing my feet that day. I told her I would have remembered that.
 
-The wall abandoned the funeral promise. A river appeared, shrunken by drought and studded with the lights of quarrelling city republics. There was no Egypt on the political layer. The name survived only on archaeological zones, commodity brands, and the laboratory beneath her feet.
+“You were asleep,” she said.
 
-Merneith touched the nearest light. It opened into power prices, blackout hours, clinic waiting lists, a municipal appeal unanswered for eleven months. The figures were new to her and instantly intolerable.
+Four years later, rain fell on the upper basin for eleven days. The reservoir above the capital was still rising when a whole hillside slid against the dam and jammed its gates.
 
-“How long has it been divided?” she asked.
+There was a spillway. On the plans it was a blue line through the royal valley and out into the desert. We’d built the intake and left the far end unfinished while the archaeologists worked. My grandmother had signed the delay herself, three times. The cutting machines had been sitting there so long the archaeologists used them for shade.
 
-“Since which partition, Majesty?” said the custodian. “There have been several.”
+The chief engineer brought the flood projection into the old pumping station. We still used the station as an operations room. Samra, who had retired twice, was already there with her glasses on a string.
 
-Hatshepsut snorted. Merneith looked at her, and the other queen tried unsuccessfully to make her face innocent.
+“Once it overtops, the back of the dam will wash out,” the engineer said. He spread his fingers over the low districts of the capital. “We have sleds lifting people from here and here. We need six hours to clear the rest. The dam has two.”
 
-Merneith turned back to the custodian. “I choose Merneith,” she said. “Let the historians keep their question marks. The name is mine.” She lifted the ceremonial collar from its cushion and placed it around her own neck. It was too heavy and one clasp pinched. “Now show me who owns the solar fields.”
+My grandmother looked at the blue line. “And if you finish the cut?”
 
-* * *
+“The valley will take it.”
 
-Her second throne had wheels.
+“Can we save anything from the dig?”
 
-It rolled along the half-built audience hall in Alexandria on a magnetic track while welders worked above the petitioners. Black composite columns rose around old blocks of limestone too damaged for any museum to want. Gold conductors ran openly along their sides. At the far end, the wings of a solar falcon spread thirty meters across the wall, each feather a heat exchanger feeding the district grid.
+Samra said, “The tablets we’ve found are on a sled on its way out of the valley. They’re getting the people out now.”
 
-Merneith had ordered a fixed throne. Hatshepsut had put it on the track so construction crews could move her out of the way.
+They had found my mother’s name that spring, on a strip of painted wood that might have come from her door. I’d seen a photograph of it that morning. The archaeologist had put a pencil beside it for scale. I had spent a foolish amount of time looking at the pencil.
 
-“Symbolism should be useful,” Hatshepsut said when challenged.
+My grandmother asked the engineer how long the cutting machines would need. “Forty minutes to open it,” he said. “Then another hour before the level at the dam starts to fall. That’s if the hillside stays where it is.” She sent him outside to call his crews.
 
-“It symbolizes that my chief builder is insolent.”
+Then she said to me, “I can ask for another ten.”
 
-Four years after the Vault, the river cities had not so much bowed as discovered that Merneith's power contracts grew cheaper for every council that stopped charging its neighbors at the boundary junctions. She had bought failing solar fields, relaid their conductors in gold, and linked them to a single Nile spine. Cities joined because the lights stayed on. They stayed because neighboring cities had joined first.
+I wanted her to. I knew every digger by name. I knew which one would go back down a shaft if I called her. For a moment I could see her doing it, handing up a fragment of bone in one gloved hand, carrying my whole childhood up a ladder.
 
-This was not the return she had been promised. It was better. A dead queen could only be admired. A living one could make herself difficult to remove.
+On the wall behind my grandmother was a screen showing the sleds over the city. One had landed at a school. The children were coming out in a line, holding on to a yellow rope. They had to drop it to climb aboard. A little boy kept trying to bring his end with him.
 
-She dismissed three tariff petitions and opened the route survey for the southern conductor. A straight gold line crossed the map.
+“What would my mother do with ten minutes?” I asked.
 
-Hatshepsut reached over her shoulder and bent it east with two fingers.
+My grandmother watched the boy for a while. “She’d come over here and make me do my job.”
 
-“Put it back,” Merneith said.
+She called the engineer back in and signed on the edge of his map. Her pen skipped where the paper crossed a fold. She went over her name again.
 
-“There are houses there.”
+We felt the cutters start through the floor. Once they broke through, the reservoir poured into the valley. By dawn it had torn away the ledge and the road and the marked squares where the archaeologists had been digging. The capital lost power. Ships from the Pacific courts’ district brought generators, and a city Meret had taken in the war sent its freight sleds back for a second load of evacuees. In the low districts, people came home to find the flood had stopped below their windowsills.
 
-“The survey says scrubland.”
+I went out to the valley a week later. My grandmother was there ahead of me, sitting on the hood of a survey truck. I climbed up beside her. In the brown water I could see the tip of one of the stakes we’d used to mark the dig.
 
-“The survey is nine years old. I went.”
+“She told me I could be late for my coronation,” I said. “I’d forgotten that. She said they could hardly start without me.”
 
-“You went?” Merneith disliked how childish the question sounded.
+“You were late,” my grandmother said. “I told everyone you were in prayer.”
 
-Hatshepsut enlarged the ground image. Courtyards clustered under patchwork shade. A child had drawn blue fish on a door. The new line curled around them and cost an additional eleven days.
+“I was eating an egg.”
 
-“Straight lines are excellent for dead kings,” Hatshepsut said.
+“I knew. You had yolk on your collar.”
 
-The petitioners heard. One covered a smile with both hands.
-
-Merneith restored the curved route. “Twelve days,” she said, because yielding eleven would look affectionate.
-
-“Cruel woman.”
-
-“You may spend the extra day apologizing to the survey office.”
-
-Hatshepsut leaned against the throne, close enough that their shoulders touched. She had taken to growing her hair and cutting it again whenever sculptors settled on a likeness. She accepted no title longer than her name. Merneith had offered her First Royal Builder, Co-Sovereign of the Two Banks, Beloved of the Renewed Sun. Hatshepsut had asked whether any came with better boots.
-
-Their arguments became part of the court's machinery. Merneith pushed until Hatshepsut showed her what would break. Hatshepsut repaired what Merneith refused to abandon. Between them, the Nile spine reached the sea.
-
-At night the solar falcon shone over Alexandria, each feather carrying more current than the Giza Vault had consumed in a year. People began stamping Merneith's profile on batteries without permission. She sued the first manufacturer, licensed the second, and bought the third.
-
-When the last river council signed the union charter, Merneith removed the wheels from her throne.
-
-Hatshepsut kept them in her workshop.
-
-* * *
-
-Ramesses woke twelve years after the Vault and spent his first public morning arguing about furniture.
-
-“Equal height,” he told the attendants. “The historical record is unambiguous.”
-
-“It isn't,” Hatshepsut said.
-
-“My building program alone—”
-
-“You have not built anything. You have been awake for eight days.”
-
-He turned to Merneith. He had the broad face reconstructed from the mummy and the immense confidence reconstructed from everything else. “Great Queen, I speak of precedence.”
-
-“You speak of six centimeters.”
-
-“Six visible centimeters.”
-
-Merneith let the attendants raise his chair. They had gathered beneath the completed falcon in Alexandria, where warm light moved through its gold veins and turquoise fluid carried heat toward the night farms. Beyond the palace, aircraft lifted silently from the harbor. Above them, the first Egyptian mirrors were opening in orbit.
-
-A petitioner waited inside the throne map, transmitted from a drought-struck coast beyond the western desert. Wind tore at his robe. Behind him, a salt storm had turned noon brown.
-
-“We need nine rainfall towers,” he said. “Your physicians too, if the fever crosses the camps. We're not asking for soldiers, flags, or a queen.”
-
-“He's asking for weather,” Hatshepsut murmured as Ramesses drew breath.
-
-“Weather has always been strategic ground,” he said.
-
-The petitioner squinted at the three of them. “Is that one new?”
-
-Ramesses sat straighter on his elevated chair.
-
-Merneith concealed her pleasure. “The towers require orbital mirrors. The mirrors require defended ground stations. I will not place Egyptian crews beyond Egyptian law.”
-
-“Then sell us the machines.”
-
-“You cannot maintain them yet.”
-
-“Teach us.”
-
-That was the dangerous answer. Merneith admired him for finding it.
-
-She offered a twelve-year compact: shared courts for the stations, local command beneath an Egyptian shield, physicians without charge, engineers paid by both governments. At the sixth year, a vote. At the twelfth, another. She made the words sound temporary and the power sound immediate.
-
-“And if we vote you out?” the petitioner asked.
-
-Merneith looked at the brown sky behind him. “Then you will know how to keep what we build.”
-
-Hatshepsut tilted her head and studied Merneith the way she studied a weld someone else had made.
-
-The compact passed. Then three more did. Ramesses took command of the shield fleet after making Merneith repeat before the court that he served as a king in alliance, not as a general in obedience. She repeated it. He heard what he needed and became magnificent in battle.
-
-There were battles. The old states did not vanish because Egypt kept its lights on. One bomb opened the western spine and left eight million people counting the hours in their batteries. Ramesses broke the blockade without burning the cities behind it, though he complained that restraint made poor relief sculpture. Merneith used the victory to bind eleven governments into a shield league. Hatshepsut used it to force a second conductor into every later design.
-
-At the compact's twelfth year, twenty-four years after the Vault, the coast voted to leave.
-
-The throne map put the result in Merneith's palm. Fifty-two percent. The ground stations now protected three neighboring territories, two of which had joined the empire, and the rainfall towers brought rain to fields across every border. Withdrawal would darken the shield for thirteen minutes and leave the eastern farms without rain by the next summer unless Egypt built a separate lattice. By evening her ministers had drafted a postponement: the vote would take effect when that lattice existed.
-
-Hatshepsut came in from the coast after the ministers had gone. Ramesses was pacing between the thrones, and the draft was still open in Merneith's hand.
-
-“I was at the count,” Hatshepsut said. “Out in the salt. They queued half a day for it, and your petitioner counted the last box himself. He runs two of the ground stations now. He asked me what a postponement was, and I didn't have an answer he'd like.”
-
-“Then give him mine,” Merneith said. “His vote stands. It is recorded, it will be honored, and no Egyptian soldier will set foot on his coast to overturn it. What I am postponing is the dark. Thirteen minutes without a shield over three territories that were never asked, and a dry summer on farms whose owners had no ballot. When his own lattice is lit, he may leave with my engineers' manuals and my congratulations.”
-
-Ramesses stopped pacing. “They accepted protection. They used our blood to defend it.”
-
-“It was mostly machines,” Hatshepsut said.
-
-“I am speaking as Usermaatre Setepenre, Sovereign of—” He stopped, one hand still raised for the rest of it. “They cannot spit us out once the harvest is in.”
-
-Neither woman answered him. Hatshepsut was watching the draft.
-
-Merneith approved the postponement. She also funded the separate lattice at triple speed, forbade Ramesses to occupy the coast, and sent the petitioner the construction schedule under her own seal.
-
-The coast left nineteen months late. Its neighboring territories did not.
-
-* * *
-
-Thirty years after the Vault, Merneith's throne faced east.
-
-At forty, it faced the entire Earth.
-
-The map changed faster than the regalia. Gold entered the northern ice cities by treaty, the eastern island belts after a cyclone season, the inland federations behind Ramesses' shield ships. Turquoise marked medicine. By fifty years the colors touched across three oceans, and the New Egyptian Empire governed more human beings than all the states beyond it together.
-
-Merneith crossed it in ceremonial aircraft whose wings echoed the falcon at Alexandria. She opened genomic clinics where children stopped inheriting the poisons of ruined soil. She watched autonomous foundries raise black towers from desert glass. In one mountain city, people threw apricots instead of flowers and stained her gold mantle orange. In another, they turned their backs because an accession governor had taken grain for a launch rail. She removed the governor and kept the rail.
-
-The other sovereigns awakened one by one. A young king accepted his ancient name, served six months, and left to repair fishing craft under the number from his birth room. A queen whose face existed on ten thousand banners refused to look at any of them; Merneith gave her a house where the walls held no screens. Two rulers joined Ramesses. One became a composer. None remembered Egypt.
-
-Merneith made their freedom a law and their faces a pageant.
-
-“Your fishing-boat king was up behind you again at the winter audience,” Hatshepsut said one year. “Forty meters tall. I had tea with him last month. He's got a hull on blocks and a knee that won't bend, and he asked me to ask you to stop.”
-
-“The crowds need to see where their empire came from,” Merneith said. “It costs him nothing.”
-
-At the next audience his face was there again.
-
-Merneith's hair remained black long after the first silver appeared, thanks to an indulgence so minor she refused to be ashamed of it. Her hands would not cooperate with the same vanity. Veins rose beneath the skin. The imperial rings had to be widened twice. In audiences, she learned to keep one hand open over the map so its tremor became command.
-
-Fewer people entered the room unfiltered. Petitions arrived cut to ninety seconds, then forty. Governors learned that one weeping child survived compression better than a thousand figures. Merneith knew this and still remembered the children.
-
-Hatshepsut alone walked in without being announced. She brought broken components, unflattering reports, fruit with bruises. Sometimes she sat on the lowest step of the throne and read while Merneith ruled most of the world. Sometimes she disappeared for a year to build something too ordinary for court notice.
-
-Merneith never asked her to stay.
-
-* * *
-
-Sixty years after Merneith opened her eyes, the last great accession unfolded above the Giza Renewal Vault.
-
-The equatorial republics had signed at dawn. Their votes gave Egypt an unbroken planetary energy exchange and put nearly four people in five beneath the double crown. Celebrations filled the approaches to the pyramids, but deep underground the Vault remained cool and nearly silent. The old viewing gallery had been removed. In its place stood three thrones beneath the winged falcon: Merneith's at the center, Hatshepsut's and Ramesses' one step lower.
-
-Merneith had ordered the tableau for the noon transmission. One timeless royal house. Ancient promise, modern dominion. The words had tested well in seventeen languages.
-
-Ramesses inspected his chair. Age had thickened him and softened none of his sensitivities. “One step.”
-
-“It is a shallow step,” Merneith said.
-
-“It is photographed from below.”
-
-“Everything is photographed from below when I commission it.”
-
-He almost smiled. Then he saw Hatshepsut had not dressed for the transmission.
-
-She wore gray work cloth like the day of Merneith's waking. Her hair was cropped close again. On the center throne lay the museum contract Merneith had refused, its old surface crazed with age.
-
-“Where did you find that?” Merneith asked.
-
-“The wheels were in the same cupboard.”
-
-“What do you want?”
-
-“To leave before noon.”
-
-Ramesses looked from one woman to the other. “Leave the room?”
-
-“The court.”
-
-“Today?” His offense was almost tender. “We have just acquired the world.”
-
-“Most of it,” Hatshepsut said. “Do try to leave someone unconquered. It gives the maps texture.”
-
-“Hatshepsut,” Merneith said.
-
-The joke died. Hatshepsut slid the contract toward her.
-
-“They grew us, dressed us, and arranged us in this room so strangers could see the dead agree with them. You walked out. I helped you walk out.”
-
-“You helped me build.”
-
-“I did. I chose it. Then I chose it again.”
-
-Ramesses touched the back of his throne as if steadying it. “You carry office. There are oaths.”
-
-“My office expires in nine days. She wants me to renew it on camera.”
-
-Merneith had prepared concessions: a five-year term instead of life, independent budget, veto over new accessions. Each one sounded smaller in the Vault.
-
-“You could have told me you meant to leave before the chairs went in,” she said.
-
-“I have told you for thirty years. You hear engineering beautifully.”
-
-Merneith turned to the falcon. Its glass channels carried the same turquoise pulse she had seen on waking, though every pump behind them had been replaced. Above its bronze head, a dark mirror reflected the three rulers without flattering any of them.
-
-The transmission director signaled from the doorway: six minutes.
-
-“If you leave now,” Merneith said, “they will make it a repudiation.”
-
-Hatshepsut was already fastening her work coat. “Then say something kind about me at noon. They'll repeat whatever you say.”
-
-Merneith wanted one witness from the impossible morning who could look at all this and call it a return.
-
-“Say it once,” she said. Her public voice had entered the room without permission. “Say you recognize what I have restored.”
-
-Hatshepsut took a long time to answer. “I recognize you.”
-
-The director raised five fingers.
-
-Merneith removed Hatshepsut's nameplate from the right-hand throne. The magnetic catch resisted, then released with a hard little snap. She handed it across.
-
-“Your transport?” she asked.
-
-“Waiting.”
-
-“Of course it is.”
-
-Hatshepsut put the nameplate into the pocket of her work coat. For the first time that morning, she looked uncertain. She reached toward Merneith's hand, changed her mind, and touched two fingers to the old contract instead.
-
-Then she left by the same door through which the custodians had once entered with a collar.
-
-Ramesses watched her go. “What shall I tell the court?”
-
-“That Hatshepsut has resigned.”
-
-“They will ask whether she remains Hatshepsut.”
-
-Merneith looked at him until he glanced away.
-
-The noon transmission showed two sovereigns beneath the falcon. Hatshepsut's empty throne remained outside the frame. Merneith accepted the equatorial republics into the New Egyptian Empire. Orbital mirrors flashed in sequence over most of the Earth; deserts lit under solar wings; current moved through a continental conductor whose first crooked segment still bent around a cluster of houses east of the old survey line. In the square above, millions spoke her chosen name.
-
-Afterward she returned alone to the Vault. The floor carried the warmth of machines through her thin soles. Someone had removed Hatshepsut's throne. Merneith sat in the central chair and let her old hands lie where they pleased.
-
-Ramesses appeared at the door without attendants, crown, or visible grievance. He stood there long enough to lose the sentence he had prepared.
-
-“Great Queen,” he said at last. “May I have a private audience?”
-
-The remaining chair was still one step lower and several meters away. Merneith released its floor catch, took the gilded arm in both hands, and dragged it up the shallow rise until it stood beside hers.
+She had brought food in a cloth bag. We sat there and peeled the eggs she’d boiled. She finished hers first. Somewhere behind us a driver leaned on his horn, and she raised one hand without turning around. The horn stopped. She picked a piece of shell off my sleeve, and the whole empire waited while I ate.

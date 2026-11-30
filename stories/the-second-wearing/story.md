@@ -1,521 +1,151 @@
----
-title: "The Second Wearing"
-slug: "the-second-wearing"
-created: 2026-08-31
-created-at: 2026-08-31T21:34:20-04:00
-canon: false
----
+“I thought you lost that down a toilet,” my new owner said.
 
-# The Second Wearing
+“I told you she made that up,” said her mother. “Your gran would have made the plumber take the toilet apart.”
 
-There is no darkness in a box. Darkness is something the sighted have described to me, usually while fastening me for an evening in which they expect to be admired. A box has pressure.
+I would have insisted on it myself. I was a gold wren with a ruby eye. I had been worn to three weddings, a christening, and a fistfight at a church supper. I was entitled to a plumber.
 
-Velvet presses my enamel face. My chain lies in three cold turns across my back. The lid gives a constant, faint answer to the rise of my setting, and the answer does not change when I address it. I cannot speak through velvet. I cannot tug the chain. I cannot make the box resent its hinges on my behalf.
+Molly, who had been six the last time I saw her, knelt in the kitchen doorway and lifted the lid of my box all the way. She had her grandmother’s habit of using her teeth as a third hand.
 
-Warmth comes and goes. Sometimes pressure rolls from one edge of me to the other amid a long juddering, then settles with my chain rearranged. Sometimes fingers handle me through cloth, firm and brisk, and new velvet replaces old. No skin. No mind opening at my touch. The silver around my enamel develops first a peppering roughness, then a drag I cannot polish away. I count changes until counting becomes a form of boasting and abandon it.
+“She’s fastened it through the lining,” she said.
 
-I tell myself Pavia is making a point.
+My pin went through the velvet and through the ends of two steel straps poking up through a slit in the bottom of the box.
 
-Pavia had a talent for making points last longer than comfort required.
+I tried to shout. I’d had twenty-three years to practice what I would say to whoever opened the box, and I’d got it down to two words. But a brooch needs skin to talk to, and Molly had her thumb on the velvet when she opened my clasp and lifted my pin clear.
 
-The great disruption begins with a blow beneath me. Weight piles against one side of the box, releases, piles again. Long runs of sliding pressure end in short collisions. The temperature falls, rises, then holds at the stale mildness of an occupied room. Vibrations multiply around me: loads set down, drawers shunted, footsteps approaching and retreating. I can distinguish activity from silence. I cannot distinguish an hour from a week.
+The two straps sprang apart with a sound like a spoon hitting the inside of a bell.
 
-Pressure lifts from my face.
+The box jumped out of Molly’s hands. She caught me by my beak.
 
-Air reaches the tarnished edge of my silver. My chain tightens above me and draws me out, but the chain is only chain. Whatever hand holds it might be Pavia's, or a thief's, or the final careless hand before a furnace. I hang without balance, blind to my own display.
+“OH, YOU ASS,” I said.
 
-Then my back meets living warmth.
+She dropped me.
 
-A pulse strikes through me.
+I’d meant to say, “Don’t unpin.”
 
-It is quick, uneven, glorious. A body shifts beneath my weight; breath lifts me and lets me fall. Bone carries the tiny thunder of a swallow. Contact opens the inward path that is mine alone, and after so long without a mind to receive me I rush into it without courtesy.
+The kitchen had been added to the house by Molly’s grandfather, who figured a man could learn foundations on the job. Some years later the river rose and took most of his education with it. Molly’s grandmother had come down in her good dress to find a crack across the kitchen doorway wide enough to see the water through. She’d run a steel strap from under the kitchen floor through a hole in the old wall and shown me where it overlapped another strap she’d sunk into the stone.
 
-*Pavia? At last. Your handling has become appalling.*
+“Can you hold that?” she’d asked.
 
-The pulse kicks. Fingers hook under me and wrench me away.
+I’d said of course. I’d spent the afternoon holding a piece of lace over a stain the shape of Portugal. I was desperate for promotion.
 
-Warmth vanishes. Balance vanishes. The living mind closes so completely that my next words have nowhere to be.
+Now the kitchen dropped the width of a hand. Every drawer opened. Molly fell backward into the hall, and her mother, who had been standing at the sink wrapping mugs in newspaper, slid the other way. She caught the handle of the oven with both hands. A mug went past her and broke against the back door.
 
-Tension travels in an arc through the chain; I collide with something hard and come to rest on a surface that answers the impact with a flat vibration. Larger tremors follow. Perhaps the person is pacing. Perhaps something else has been dropped. I know only that I am not being worn and that the pulse was not Pavia's. It had the wrong cadence. Too much hurry, too little warning.
+“Mum?”
 
-A bare fingertip touches my rim.
+“I’m here,” her mother said. “I’ve got hold of the oven.”
 
-The path opens, narrow but sufficient.
+The oven shifted an inch out of its alcove.
 
-*Yes,* I say at once. *That was me.*
+“Oh,” her mother said.
 
-The finger leaves.
+I lay on the hall floor, where I could see the kitchen strap retreating through the hole behind the tea tin. Molly crawled toward me. A teaspoon went the length of the kitchen and hit the back door hard enough to stick in it.
 
-It returns.
+She picked me up by one wing this time.
 
-*If you are testing for persistence, I persist.*
+“What are you?” she whispered.
 
-Gone.
+“Currently your best option. Is that pipe hot?”
 
-Again.
+A thick iron pipe ran along the hall beside her knee.
 
-*You are making an unnecessarily suspenseful experiment.*
+“What?”
 
-The touch breaks. A length of uncertain cold follows. Then the chain draws taut and supporting pressure falls away. No contact travels through the links. Whoever holds me understands at least that much.
+“Touch it.”
 
-My back meets skin again, deliberately this time. Fingers pin me just below a collarbone. Pulse, breath, balance—and a voice, carried inward through bone.
+She did. “Cold.”
 
-“Can you hear me?”
+“Does it move?”
 
-*Now I can.*
+She gave it a hard yank. It had been bracketed to the old stone wall back when people installed central heating with the expectation of being buried in the house.
 
-“Why now?”
+“No,” she said.
 
-*You are wearing me.*
+“Good. Give her your scarf.”
 
-“I'm holding you against me.”
+It was a long green thing with tassels, the sort of scarf you buy at a craft fair because the woman who made it is watching you. Molly took it off, tucked me between her lips, and wound one end around the pipe. Her fingers worked at a knot, slipped, and started again.
 
-*A provisional wearing, then.*
+“Use me,” I said.
 
-“Don't be difficult.”
+“Will the wool hold?”
 
-*I have been in a box beyond the useful reach of calendars. Difficulty is among my fresher pleasures.*
+“If I’m through it, yes.”
 
-Her pulse slows by one beat and then resumes its haste. I decide this means I have amused her.
+She pushed my pin through both layers of wool. I put my point through the pipe. Molly made a small sound at that, but managed to shut my clasp.
 
-“Who is Pavia?”
+When I fasten two things together, the smallest part of either thing can bear the weight of the whole. That was how I’d held a kitchen by a pair of straps all those years. I’d been made to keep a woman’s dress shut in a high wind. There had been some room for interpretation.
 
-The question shears the pleasure from contact.
+“Catch this,” Molly called.
 
-*Who are you?*
+Her mother lifted one hand from the oven. The first throw fell short. The second landed across her wrist, and she grabbed it just as the oven came free. It went down the slope on its back, still neatly displaying the time.
 
-“Odelia Strake.”
+Molly’s mother swung against the counter. The scarf pulled tight.
 
-The surname arrives through her sternum with a low roughness Pavia's voice never had, though Pavia's used to travel through me the same way: not heard at a distance but built in pressure, teeth, throat, and bone.
+My clasp bent.
 
-“And you?”
+Every year when the river rose I’d felt the kitchen grow a little heavier. For the last few winters I’d had to listen to Molly’s gran knock ice out of the sink while I wondered which of us would go first. I’d figured I’d get a good rest when she died. I’d figured a lot of things.
 
-*Lustre.*
+Molly gripped the scarf at the pipe, her thumb against my wing.
 
-“Of course.”
+“Molly,” I said, “get her up here now.”
 
-*Pavia Strake wore me.*
+Her mother hauled herself along the scarf until Molly could lean over the edge and catch her wrist with her free hand. Her mother got a foot into an open drawer and shoved. The drawer came with her. For a second Molly had her full weight, and I had both of theirs.
 
-“She was my aunt.”
+Then Molly’s mother found the edge of the hall with her elbow and heaved herself up. They landed nose to nose on the runner.
 
-*Was?*
+“Have you got all your teeth?” her mother asked.
 
-Odelia's fingers tighten. “She died in February.”
+Molly ran her tongue over them. “Have you?”
 
-I wait for some concealed piece of me to answer with Pavia's death: a break, a fading, a final stored word. Nothing does. I have only Odelia's warmth and the coarse patch of tarnish along my edge.
+Her mother thought about it. “All the ones I came with.”
 
-*How long?*
+We heard the gutters tear away from the roof. Molly put a finger on my back. The far end of the scarf had caught under a cabinet that was traveling steadily toward the river. Beside her knee one of the pipe brackets began to pull out of the old wall, taking a piece of stone with it.
 
-“Since February?”
+“Open me,” I said.
 
-*Since she put me away.*
+She tried. The catch had folded over the pin.
 
-“Thirty-one years, according to the label.”
+“You’ll break,” she said.
 
-The number has no shape I can trust. It is too large for warmth and cold, too neat for the shocks of travel, too obscene for the patient argument I have been conducting with Pavia.
+“Bend my tail back. You’ll have to mean it.”
 
-*Labels are not always accurate.*
+She put a thumb on either side of my tail and bent it. I felt something give all the way up to my ruby eye. The scarf whisked through the gap. The kitchen went with it, low and fast, and hit the river flat enough to send a sheet of brown water halfway up the garden wall.
 
-“This one had dates.”
+Molly opened her hand. My pin lay across her palm beside me.
 
-*Pavia could have taken me out again before she died.*
+“Can you still hear me?” she asked.
 
-“Did she?”
+“Yes. How’s my tail?”
 
-*Not in contact.*
+She put the pin in her coat pocket. “I think you’re a wren. They have very short tails.”
 
-Odelia draws me a fraction away. The inward path thins and snaps. For one blank interval I hang by the chain. When she lets me touch her again, her pulse has quickened.
+“Don’t tell me what a wren looks like.”
 
-“Are you Pavia?”
+She laughed so hard she had to lie down again. Her mother lay down beside her. From the river came the sound of the back door finally opening.
 
-*Certainly not.*
+After a while Molly asked what she’d been wrapping the mugs for.
 
-“Do you have her memories?”
+“I thought you might want one,” her mother said. “You used to drink your milk out of the one with the goose.”
 
-*I have my memories. Some involve her.*
+“The goose wore a bonnet.”
 
-“Can you read mine?”
+“Yes. You were very particular about that.”
 
-*No.*
+They watched a cupboard door go past. Molly put her head on her mother’s shoulder and said, “I remember.”
 
-“Can you see?”
+In the spring a jeweler offered to give me a new pin. Molly held me in her hand while he explained where he’d heat the gold. I asked her how she felt about necklaces. I’d done enough holding things together for a while, and I wanted to see what people had for lunch.
 
-*No.*
+She wears me on a chain now. On Sundays she goes to her mother’s for tea, and I get a good view of both of them. One mug has a duck in a top hat and the other has a goose in a bonnet.
 
-“Make me do things?”
+The first time her mother handed her the goose, Molly said, “You found another one.”
 
-*I can make recommendations of exceptional quality.*
+Her mother turned her mug around. The duck had a chip right through its hat.
 
-“That's a no.”
+“I bought those for your gran,” she said. “Forty years ago. She said the duck looked smug, so I kept him. Then she said I couldn’t very well split up a pair.”
 
-*It is a tragically qualified no.*
+Molly traced the goose’s bonnet with her thumb. I could have told her that her mother used to bring both mugs over on Saturday mornings to have tea with Molly’s gran before anyone else woke up. I could have told her who chipped the hat, too.
 
-“Can you stop talking?”
+I gave her a little tap against the breastbone.
 
-I begin to explain that after thirty-one years a demand for silence borders on decorative cruelty, but her thumb shifts under my rim.
+“Ask her about the duck,” I said.
 
-“Stop.”
-
-I stop.
-
-Her pulse continues. A breath enters, holds, leaves. Another follows. Contact remains open, and I occupy it without speaking. The exercise is vulgar but clear.
-
-“All right,” she says. “Start.”
-
-*You might have led with your relationship to Pavia.*
-
-“You shouted her name inside my head. I threw you.”
-
-*I did not shout.*
-
-“You sounded like you lived behind my teeth.”
-
-*I do not choose the architecture of reception.*
-
-“That's exactly how she used to argue.”
-
-The likeness pleases me. I take Odelia's continued contact for attention; I cannot feel her attention except as body.
-
-*I knew Pavia intimately,* I say. *I rested over her pulse for years. I heard what she said when no one stood close enough to hear, accompanied her beyond rooms you likely never entered, and knew every change of breath before she admitted—*
-
-“What did she do the last thirty-one years?”
-
-*I was not worn.*
-
-“Then don't sell me ‘intimately.’”
-
-*The years before a person makes a regrettable decision do not become worthless merely because later years occur.*
-
-“You don't get to grade which of her years mattered.”
-
-Odelia's words shorten when her pulse rises. Pavia's lengthened. I decide she is merely impatient.
-
-*I can tell you about her,* I say, with less flourish.
-
-“That's why you're still against my skin.”
-
-The admission warms me more thoroughly than the body itself.
-
-*Then fasten the clasp. Your grip is unnecessary.*
-
-“I don't like jewellery at my throat.”
-
-*I am a pendant. The chain is incidental.*
-
-“Your chain's cutting into my fingers.”
-
-She shifts it. My weight slides across skin and lifts away. The path breaks.
-
-I do not know what expression she makes in that silence, or whether my insistence has cost me the only chance I possess. The chain makes small metallic adjustments, none of them mine. A length of it is drawn up and around, over a shoulder or behind her neck, and both ends come together below me and stay there, held. My clasp remains open.
-
-Skin returns.
-
-“Huh,” Odelia says. “You can't hear me when I hold you off.”
-
-*A mean use of accurate observation.*
-
-“Why did she stop wearing you?”
-
-*Taste can fail without warning.*
-
-“Try again.” Her other hand is busy with something that crackles, paper perhaps, the sound arriving thin through her ribs.
-
-*We disagreed.*
-
-“About?”
-
-*Standards.*
-
-“Whose?”
-
-*Mine, principally.*
-
-Odelia holds still. I take stillness for victory and continue.
-
-*Pavia chose an inferior ornament for an evening. Cheap metal, red glass, an absurd multiplicity of dangling parts. She called it festive, which is what people say when they mean that craftsmanship should be excused.*
-
-The pulse beneath me changes so sharply I lose my next sentence.
-
-“The cherries.”
-
-*You know them?*
-
-“I bought them for her at a winter fair. I was eleven.”
-
-There are moments when thirty-one years become suddenly credible.
-
-*I was not informed that a child's involvement altered the standards of metalwork.*
-
-“She wore them to my recital.”
-
-*She told me the occasion required something cheerful.*
-
-“She was sparing your feelings.”
-
-*She admitted the cherries had an unreliable clasp.*
-
-“It was. What did you do?”
-
-*I objected.*
-
-“How?”
-
-*Precisely.*
-
-Odelia lifts me off her skin again. Contact goes.
-
-When it returns, she says, “Just tell me what happened. I don't care what you thought of the cherries.”
-
-Fear sharpens every phrase available to me and makes all of them sound like clauses in a losing contract.
-
-*She held me where you are holding me. She said she would wear the cherries. I said I would not be treated as a second choice. She said it was one evening. I said one evening revealed a hierarchy. She told me not everything was an appraisal.*
-
-“That sounds like her.”
-
-*I told her that if she valued scrap above me, she could put me away until she was prepared to wear me properly.*
-
-Odelia takes one shallow breath. “And?”
-
-*She said, ‘All right, then.’*
-
-For the first time, Odelia laughs. It begins as a held tremor, three beats trapped under me, then escapes through her nose with no elegance at all. The sound strikes a seam in my memory so exactly that for one foolish instant I prepare to address Pavia.
-
-I do not.
-
-“Oh,” Odelia says. “She did exactly what you asked.”
-
-*I did not ask for three decades.*
-
-“Did you give her a duration?”
-
-*It was implicit that she would reconsider.*
-
-Odelia does not answer that. Her free arm reaches away from me, and a scrape travels up it into her ribs: something with corners, dragged closer.
-
-“She moved five times after that night. I helped carry this box out of two apartments. The velvet in it isn't thirty-one years old.”
-
-I press into the only defense left to me. *Preservation is not wearing.*
-
-“No. It isn't. She relined it herself. Those crooked corners are hers.”
-
-*You cannot know she meant to return.*
-
-“Neither can you.”
-
-Odelia's thumb rubs once across the roughened silver, then stops.
-
-“The label on the box says, ‘For Odelia, if wanted.’”
-
-*Then Pavia intended you as my next wearer.*
-
-“She gave me a box. My throat wasn't in the will.”
-
-*That is an excessively literal distinction.*
-
-“It's my throat.”
-
-I hurry, because the chain has begun to shift. *Naturally. I merely mean that inheritance carries reasonable expectations. Care, continuity, some respect for the evident purpose of the object—*
-
-“No. You're dodging.”
-
-Her hand tightens on the gathered ends of the chain.
-
-*Pavia discarded me.*
-
-“Pavia kept you.”
-
-*In a box.*
-
-“After you told her to.”
-
-*She could have touched me. Once. She could have answered.*
-
-“Maybe. Maybe she was angry. Maybe she respected what you said. Maybe she forgot for years at a time and then felt guilty and changed the velvet. I don't know.”
-
-Neither do I. I know the hard little *all right* that came through Pavia's bones. I know cloth closed around me afterward, so no last plea reached her. I know journeys, relinings, temperatures, tarnish. I have made motive from pressure because motive was warmer.
-
-“Did she promise to come back?” Odelia asks.
-
-*No.*
-
-“Did you ask her not to leave you?”
-
-The chain slackens as Odelia bows her head or lowers her hand; I can feel the alteration, not its cause.
-
-*No.*
-
-“What did you want her to understand?”
-
-There is an answer about worth. I have been polishing it since the lid closed.
-
-*That I could be hurt.*
-
-Odelia's pulse stumbles once.
-
-“You could've said that.”
-
-*I thought I had said something finer.*
-
-“You said something else.”
-
-The chain slides from around her neck.
-
-*Wait. There are distinctions between intent and—*
-
-She removes me.
-
-The world contracts to cooling silver, a chain settling beside me, a hard surface below. Vibrations cross it and fade. Odelia might be sitting one reach away or leaving the apartment, and the lid might already be waiting above me; nothing I can feel tells one from the other.
-
-I compose explanations and discard each before it is finished. With no mind open, even the best phrase is only a private pressure that never moves metal.
-
-Something warm touches my rim.
-
-The narrow path opens through a fingertip.
-
-*I am sorry I hid the part where I ordered the box,* I say.
-
-The fingertip remains. I cannot hear Odelia's answer through it. I say nothing more.
-
-Touch leaves.
-
-Cold spreads again. A short age or a long minute passes.
-
-Then the chain lifts and goes around her again, its ends in her hand, and Odelia sets me against her skin, beginning the third wearing. Her pulse is steadier now, though one finger holds my lower edge away from the tenderest place at her throat.
-
-“That was better,” she says.
-
-*I had time to edit.*
-
-“Of course you did.”
-
-*Odelia, you inherited the pendant. You did not inherit an assigned collarbone.*
-
-“Right.”
-
-*I would still like to be considered for the position.*
-
-Her breath catches. Not grief this time, I decide. Amusement.
-
-“Here's what I'm deciding today,” she says. “I can leave the box open. I can keep you somewhere I can choose to touch you. I can find someone who actually likes wearing jewellery. Or I can close the lid.”
-
-The old answer—*wear me*—arrives bright and imperious. Behind it is the word I could not offer Pavia because it seemed too small for me.
-
-*Please do not close the lid.*
-
-“All right.”
-
-The ease of it is almost insulting.
-
-“Why me?” Odelia asks.
-
-*Because you are Pavia's—*
-
-Her finger begins to lift me.
-
-*No. Because you came back after you knew enough to leave.*
-
-She lets me settle.
-
-“Don't. It was one decision.” Her pulse stays quick under me. “And don't call me Pavia again.”
-
-*Your pulse is quite different.*
-
-“That's a strange apology.”
-
-*It was meant as one.*
-
-Odelia reaches behind her neck with both ends of the chain. My clasp closes; I feel the catch take. She lets go, and it holds. My full weight rests against her. She has chosen the contact; still, I wait.
-
-“Just for a bit,” she says. “I'll set a timer. We stay in here; I'm not parading you anywhere.”
-
-*How long?*
-
-“Seven minutes.”
-
-*Seven minutes is an appraisal.*
-
-“Six.”
-
-*Seven has dignity.*
-
-“Do you want the six minutes?”
-
-*Yes.*
-
-Small taps travel through Odelia's frame while the chain gives brief changes of tension. When her hand returns to me, its tendons are quick under my edge.
-
-“I have one question,” she says. “What exactly did Pavia say about the cherries?”
-
-I search my own memory, not hers. Pavia's pulse had been brisk with lateness. The cherries were already somewhere outside my reach. Cloth waited beneath me. She said one more thing. I left it out earlier because I could not tell whom it was about.
-
-*She said, ‘She'll look for them.’*
-
-For three beats Odelia holds her breath. Then the same graceless laugh escapes through her nose.
-
-“I did,” she says.
-
-*I know that now.*
-
-“She kept them. One hook broke. She wore them twice more anyway.”
-
-This is an injury to taste and a gift of information.
-
-*Did she still laugh like that?*
-
-“Until breathing got hard. Even then, sometimes.” Odelia shifts her weight. “She grew terrible tomatoes. Accused everyone else of cheating at cards. Stopped answering calls during treatment and then complained nobody called.”
-
-*Was she alone?*
-
-“Sometimes. Not all the time.”
-
-Her pulse accelerates while her voice becomes flatter. I do not tell her what it means. I cannot smooth this rhythm or reach into the thoughts above it. I remain where she put me and listen to what her body carries when her words stop.
-
-After a while Odelia says, “You don't get all thirty-one years tonight.”
-
-*No.*
-
-“Good.”
-
-Then she walks.
-
-The first step swings me a fraction outward; the next seats me against her again. Balance rolls through her from heel to forefoot. Her left side leads each turn. One restless finger catches the chain, releases it, catches it again. Motion returns in layered measures—pulse under breath, breath under stride, stride lifting my weight through the room. Pleasure goes through me so suddenly that speech would only cheapen it.
-
-Odelia is not Pavia with years missing. Pavia settled her weight into her heels and paused before changing direction. Odelia turns sharply, doubles back, stops without warning. I knock once against the small hard ridge below her collarbone.
-
-“Sorry,” she says.
-
-*Do not slow down on my account.*
-
-She walks again.
-
-When the timer shudders through her hand and ribs, every argument I have rehearsed since the box crowds the inward path. One more minute. Tomorrow. A longer chain. A promise. I hold them where they cannot become her burden.
-
-“Time,” Odelia says.
-
-*Thank you.*
-
-“Don't make it ceremonial.”
-
-*It was only thanks.*
-
-Her fingers reach for the clasp.
-
-“Tomorrow isn't decided,” she says.
-
-*I understand.*
-
-“Do you?”
-
-*Not fully.*
-
-Contact lifts. Pulse, balance, breath, and bone-borne voice vanish together.
-
-Odelia sets me on something hard and cool. No velvet presses my face. No lid answers my raised setting. After a moment, the surface takes a nearby weight with a faint settling tremor, and warmth reaches one edge of my silver.
-
-A fingertip rests on the enamel. The inward path opens. I could fill it.
-
-I wait.
-
-Pressure comes twice—tap, tap—then lifts away.
-
-Room-cool moves over me from every side, and the hard surface carries Odelia's small, irregular shifts beside me.
+So she did.

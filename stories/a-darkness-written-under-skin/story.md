@@ -1,326 +1,129 @@
----
-title: "A Darkness Written Under Skin"
-slug: "a-darkness-written-under-skin"
-created: 2026-08-06
-canon: false
----
+The doctor who delivered me checked the soles of my feet, the roof of my mouth, and, to hear Dad tell it, the inside of the pillowcase.
 
-# A Darkness Written Under Skin
+Then she wrote *No tattoo found* on my birth certificate.
 
-"Keep it flat," the practitioner said. "You've moved twice."
+Dad liked the *found*. He said it left the doctor room to be wrong.
 
-You flattened your palm on the dye table. The wood was cold despite the steam that had lived in the workroom all night. Under your wrist, old stains made a dull geography: madder red in the knife cuts, walnut brown around a peg hole, one thumb-shaped island of blue that your mother claimed had been there before you were born.
+By the time I was twelve, I wished she’d been a little more definite. Being the first person ever born without a tattoo meant that every year somebody wanted another look. The school nurse made me take my socks off in front of my whole class. A woman at the county fair offered Dad fifty dollars to let her find my tattoo with a divining rod.
 
-The practitioner drew a glass rod through the vial meant for tomorrow's graft. The ink climbed after it in a gray thread, neither dripping nor quite holding. A good match, she had said twice already. Your mother still watched the gray thread as if it might answer something.
+“Fifty up front,” he said, and she went away.
 
-"Three days or five?" she asked. Her sleeves were rolled above the red-lake whorls at her elbows. Whenever she flexed her hands, the marks darkened and the damp cloth hanging behind her stopped bleeding color into color. "The clinic gave me both."
+Two weeks after my fifteenth birthday, the bowling alley switched on its black lights. My shoelaces lit up, the carpet broke out in pink stars, and an open hand appeared on the inside of my wrist.
 
-"Three if you sit still for a living. Five for the vats." The practitioner touched the thread to a square of test paper.
+I stared at it until Dad came back with our fries.
 
-"Five," your mother said, and pulled the aftercare sheet closer.
+“Look,” I said.
 
-Your younger brother snorted from the other end of the table. He had been told to hold the black-light inspection lamp and had spent the last ten minutes trying its violet beam on everything except the vial. White lint flared on his shirt. A smear of soap shone along the basin. His own birth mark, a loop of amber resin running from palm to forearm, disappeared under the strange light instead of brightening.
+He put the fries down very carefully. Then he picked them back up because he’d set them on somebody’s bowling shoes.
 
-"The soap's glowing," your brother said.
+Under the black light, the hand shone a pale, milky blue. When I turned my wrist over, it disappeared. I turned it back. There it was, fingers spread.
 
-The practitioner held out her empty hand. He took another look at the basin before bringing the lamp back over the table.
+“I’d have taken a dot,” I said. “A dot would’ve been fine.”
 
-Every child was born carrying some ink-like fluid in a pattern beneath or across the skin. Soot, resin, metal suspended in oil, substances with no names outside the families who passed them down: the fluid varied, and the pattern shaped the faculty. No one before you had been found empty.
+Dad put his arm next to mine. His tattoo was a little square nail in rust-brown ink. He repaired boat lifts for a living. He could touch a motor and hold it in midair while he got a bolt started, which saved him the cost of a hoist and, by his accounting, justified every other tool he’d ever bought.
 
-The practitioner lifted the paper. The artificial ink had spread into a narrow fork and stopped within the chalk ring. Tomorrow, under numbing salve, she would feed it into channels cut shallowly along your inner arm. Months later, if your body accepted it, the graft would let you hold a chosen color steady while you worked: no drift in the bath, no pale seam where cloth folded against itself. Not the broad, effortless command your mother's birth tattoo gave her. Something narrower. Something reliable. Something yours because you had signed for it and saved for it and spent six years saying you did not need it before admitting that you wanted it.
+He touched the paper cup beside the fries and slid it halfway off the table. Then he slid it the rest of the way. It hung there with his finger on the lid.
 
-"Here," the practitioner said, tapping the test paper.
+“Go on,” he said. “See if yours does anything.”
 
-Your brother aimed it at the paper. His wrist bumped yours.
+I put a finger on the lid. Nothing happened. I kept it there and pressed the inside of my wrist to his little square nail.
 
-Violet light spilled across your hand.
+Dad took his hand away. The cup stayed where it was.
 
-The practitioner's glass rod halted against the paper.
+I could feel the ice shifting. All that weight, hardly any at all, sat in the small bones of my wrist. When I lifted my finger from the lid, the cup fell. Dad caught it against his shirt and took a strawful of root beer straight up the nose.
 
-At first you thought the gray graft ink had splashed. A black-violet stroke lay beneath the skin of your wrist, so dark it seemed cut into the bone. It curved once around the tendon. Fine branches broke from it and vanished at the edge of the beam.
+We laughed so hard the people in the next lane moved their fries.
 
-Your brother moved the lamp.
+We tried it three more times. I could take over something he was already holding. When I tried sliding the cup off the edge myself, Dad had to catch it.
 
-The line moved with the light, appearing ahead of it and going invisible behind.
+“What would you call that?” I asked him.
 
-"Wait," the practitioner said.
+“Help,” he said, and wrung out the hem of his shirt.
 
-"What?" your mother asked.
+By Monday I’d picked out the person I wanted to tell first, changed my mind twice, and told the lunch lady by accident. By Friday half the town knew. Most of them wanted me to hold a cup. Dad started bringing an empty one.
 
-"Don't move the light."
+The following spring, after three days of rain, the river took out the far end of the footbridge. The near end stayed fastened to its concrete landing. The middle should have folded into the water. Dad was on the landing with his palm flat on the rail, keeping the bridge level.
 
-"I'm not." Your brother's voice had risen. The beam shook over your hand. The buried line trembled with it, now black, now bruised purple. "I didn't spill anything."
+I’d come down to bring him his lunch at the boat shed. I could see his truck with the driver’s door open.
 
-"Spill what?" your mother said.
+There were six people on the bridge. I counted them twice before I understood that one of them was lying down. A piece of railing had come loose and trapped her leg against the deck. The others were trying to lift it off her.
 
-"The stand," the practitioner said. "Put the lamp in."
+“Single file coming toward me,” Dad called. “Leave your bicycles.”
 
-No one did.
+Nobody needed to be told twice about the bicycles. Two men helped a little boy over the buckled boards at the landing. The boy had one yellow boot. He kept looking back for the other.
 
-You took your hand off the table. The practitioner reached after it. You pulled your arm out of reach.
+The two still out there tried to lift the rail again. The woman screamed, and one of them nearly went over backwards into the river. Dad called them both in. As they passed him on the landing, he sent the last man up to the road to flag down the rescue crew.
 
-"Don't," you said.
+I started down the steps toward Dad.
 
-Her hands stopped in the air. You turned your wrist yourself.
+“Stay up there, Nell.”
 
-At last your brother obeyed. The workroom changed under the fixed violet glow. Detergent flashed in the grain of the table. The boiled linen around the graft tools became painfully white. Where the light found your forearm, the hidden stroke divided and divided again, fine as frost under a windowpane, except frost lay on a surface and this did not. You turned your arm. The pattern turned inside it.
+His fingers were trembling. Where the rail met his palm, something the color of rust was running down the white paint. His nail had gone pale around the edges.
 
-Your mother came around the table, passed you, and slid the bolt across the workroom door.
+“How long have you been here?”
 
-"Turn it off," she said.
+“Long enough that you can forget about the hot coffee.”
 
-"Not yet."
+The river shoved a tree trunk into the bridge. I expected the deck to move. Dad’s knees bent instead.
 
-The refusal surprised you. All your life other people had leaned closer to the absence, as if enough attention might produce what they expected. Now there was finally something to look at, and your mother wanted darkness back. You held your arm nearer the lamp.
+I put my hand on the rail beside his.
 
-"Anyone could come down."
+“You had a cup,” he said.
 
-Your brother stared at your lit skin. "Does it hurt?"
+“Yeah.”
 
-You did not know whether he meant the line, the light, or finding it. "No."
+“A cup, Nell.”
 
-The practitioner slid the graft vial away from the beam and stoppered it. She bent close to the light without reaching for you.
+The woman had got both hands around the rail across her leg. She was trying to lift it herself now. Her fingers kept slipping.
 
-"Could the lamp have made it?" your mother asked.
+“You can get her out,” I said.
 
-The practitioner looked up at her. "I don't know what it is."
+Dad looked down the bridge. I’d seen him look at a seized bolt like that, with the whole job arranged in his head, right down to where he was going to put the wrench when he was done.
 
-"Turn it off," you said.
+“The second I’m back on the concrete,” he said, “you take your hand off.”
 
-The practitioner reached past the stand and clicked the switch. Ordinary yellow lamplight returned. Your skin was bare. Not faded, not pale: bare, as it had been in every mirror and every examination room of your life.
+I pressed my wrist to the nail.
 
-You rubbed your thumb over the place. Nothing rose under it.
+For an instant I felt the ice shift in the cup again, a thing my body remembered and offered me because it had nothing else. Then came the bridge. I got my other hand around the rail and sank to my knees.
 
-The practitioner took a fresh cloth and held it up where you could see. "Water."
+Dad waited until I nodded. He took his hand away.
 
-You kept your wrist against your chest. She poured from the covered pitcher into a clean bowl and waited. At last you laid your arm on the table. The cloth passed over your wrist once, cool and rough. No color came away. Under violet light, the line returned with the same branches.
+The bridge stayed up.
 
-The practitioner put a clear glass plate between the lamp and your arm. The pattern remained. She nodded toward your other wrist. You gave it to the light. More black-violet lines rose there, thinner but unmistakable. At the bend of your elbow, the pattern climbed past your rolled sleeve.
+He went out low, stepping over the bicycles. At the woman’s feet he knelt and looked along the deck. One end of the loose railing was caught under a board. He worked it sideways until it came free. When he lifted it, she dragged her leg clear with both hands. When he bent to pick her up, she reached for the handbag lying beside her.
 
-"Enough," you said.
+“Got anything good in there?” he asked.
 
-She switched the lamp off at once.
+“Half a sandwich.”
 
-The practitioner drew the dark cloth around the graft vial.
+“What kind?”
 
-"Why are you packing it?" you asked.
+She looked up at him.
 
-"I'm not putting new ink through that."
+“Right,” she said, and put both arms around his neck.
 
-"Tomorrow?"
+I watched his shoes. There was a place where two boards had peeled up. On the way out he’d stepped over them. Coming back he couldn’t see them past the woman’s legs.
 
-She shook her head. The graft had been mapped for tissue everyone believed empty. Whatever lay under your skin turned every shallow channel into a crossing she had not planned.
+“Left,” I said.
 
-You had spent months saving for tomorrow. Now the morning coach would leave without you, and the cancellation made no sound beyond the stopper pressed into the vial.
+He looked at me.
 
-For weeks you had measured tomorrow in clean bandages and coach times. You knew which hand would lift the kettle, how long you could sleep without rolling onto the new channels, which vat you would try first when they healed. None of that preparation had included wanting the graft after someone found the thing you were supposed to have wanted instead.
+“Your left, Dad.”
 
-"Thank God," your mother said.
+He found the gap with his toe and stepped across it. The woman was crying into his collar. Somewhere up on the road the boy in the yellow boot had started yelling that they were coming.
 
-"Don't."
+Dad put one foot on the concrete. I felt the weight shift as the other came off the deck.
 
-"I didn't mean—"
+“Now,” he said.
 
-"I wanted it," you said.
+I got my left hand off. The fingers of my right had closed so hard I couldn’t open them. Dad set the woman down and crouched beside me. He peeled my fingers off the rail one at a time with his good hand.
 
-She had called you whole at clinic counters, at school meetings, in the kitchen after relatives tried to be kind. Now the edge of the aftercare sheet collapsed between her fingers.
+The far end went first. The deck turned over, and for a second I could see the bicycles still standing on their handlebars underneath it. Then the river carried the whole thing around the bend.
 
-"I know." She folded the aftercare sheet across the middle, missed the crease, and folded it again.
+For six weeks Dad and I had one good pair of hands between us. Mine was the left and his was the right, which was convenient for carrying groceries and a disaster for folding sheets. We ate a lot of things you could open with your teeth.
 
-Behind her, a drop fell from the draining cloth into the stone trough. Then another.
+The first time we went bowling again, Dad tied my left shoe and I tied his right. We ordered fries. When the black lights came on, I put my wrist on the table, where I could look at it as long as I liked.
 
-"Can you tell what it does?" your brother asked.
+Dad came back with two paper cups. He set one down in front of me. The lid was snug all the way around. I could tell he’d checked.
 
-"Couldn't tell you."
-
-Your brother rubbed his palm. "That winter the wall froze. When you slept in my bed."
-
-"What about it?"
-
-"I couldn't warm your feet. Not properly. I thought you were kicking it away."
-
-"You were eight."
-
-"Nine. And you did kick."
-
-Your mother looked sharply at the practitioner. "The stitches. The pain-worker kept saying you were fighting her."
-
-"I remember the stitches," you said.
-
-"And the naming oil," she went on. "It wouldn't stay on you. Then the fever—"
-
-"The kettle burned me," you said.
-
-The burn had blistered two of your fingers for a week. Your mother looked at your hand as if it had interrupted her.
-
-"That was boiling water."
-
-"I know."
-
-Your brother looked at you. "Did mine work? Other times, I mean."
-
-"Sometimes."
-
-"Sometimes?"
-
-The practitioner set the unused graft tools back into their case, piece by piece. Their little metal mouths clicked against the felt.
-
-"Try it now," you said.
-
-"No," your brother said.
-
-You held out your hand anyway.
-
-"I burned the cuff."
-
-Until tonight he had told that story as a joke, changing whether the iron or the stove took the blame. Now he kept his thumb over the singed place as though it had become evidence against him.
-
-"You said the iron did that," your mother said.
-
-"I don't know what did it."
-
-"You use your mark in the setting bath every day."
-
-"That's cloth."
-
-"Please," you said.
-
-He looked at your hand, then rubbed his amber-marked palm hard against his trousers.
-
-The practitioner sat opposite him and offered her palm. "On me first."
-
-His amber loops darkened. Nothing came from them on their own. He drew a breath, pressed his fingers into hers, and warmth spread a pink flush up her hand.
-
-"That's enough."
-
-He let go. The practitioner rubbed her thumb across the warmed center of her palm, then moved out of your place at the table.
-
-You put your palm against his. His skin was clammy.
-
-"Your hand's freezing," he said.
-
-"Start."
-
-The amber deepened. Warmth flowed into your palm, as ordinary-seeming as sun through a window, then climbed to your wrist. You had expected resistance and found none. The surprise loosened something in your shoulders.
-
-"Oh," you said.
-
-"Too much?"
-
-You shook your head. Warmth was still moving toward your wrist when the practitioner tapped the table at five. Your brother released you, looking relieved.
-
-"Again," you said. "With the lamp."
-
-"You felt it."
-
-"I want to see."
-
-The practitioner fitted the lamp into its stand. Black-violet branches appeared through your hand and ran up beneath your cuff. "Same hand," she told him.
-
-You remembered the pain-worker leaning over your split chin when you were eleven, her blue mark open across her throat, telling you to stop fighting the quiet she was offering. You had not known how to stop. You had only known you did not want her inside your hurt while she spoke as if your fear were disobedience.
-
-Not him, you reminded yourself. The warmth.
-
-You set your feet under the table. You watched the amber lines in his palm. When he touched you, you imagined a door you had never seen and made no picture of closing it. You simply held the edge of yourself where it was.
-
-His mark darkened.
-
-Pressure. Damp skin. No warmth.
-
-Under the violet light, the lines within your palm drew tight around each place his fingers met yours. They did not flare or reach for him. They held.
-
-Your brother swallowed. "I'm doing it."
-
-"Don't force it," the practitioner said.
-
-"I'm not." His fingers tightened anyway. "It's warm on my side. It's just—"
-
-He tore his hand away before five and tucked it under his opposite arm.
-
-"I didn't want it," you said.
-
-He looked at you.
-
-"The heat," you said.
-
-"I know."
-
-He said it too quickly and did not offer his hand again. The places where his palm had pressed yours cooled in separate damp patches.
-
-The practitioner leaned toward the dark lines. "Again."
-
-"No," you said.
-
-"They said no," your mother said.
-
-The practitioner looked at you as if she had only just heard herself. Then she switched off the lamp.
-
-Your brother fetched the little tin cup from beside the sink and held it between both palms. His amber loops darkened before he seemed to notice. The metal gave a soft tick.
-
-He set it down too quickly. You moved it away from the edge of the table.
-
-Heat entered your fingertips. Nothing beneath your skin answered it.
-
-Your brother watched you put the cup down. Whatever had failed between your palms, it had not been warmth itself.
-
-Afterward your brother tucked his hand under the other arm again.
-
-Your mother reached for the inspection lamp. "The paper's upstairs. We take both to the registry."
-
-"Leave it."
-
-"They'll say we changed something. They'll say the lamp was wrong, or you moved, or—"
-
-"I'm not going to the registry."
-
-"You have to go somewhere."
-
-"The clinic. For the appointment."
-
-"And after?"
-
-"I don't know."
-
-She let go of the lamp. "It has already been twenty years."
-
-You had no answer that would make twenty years shorter. Your mother pressed one fingertip after another against her thumb, making a count only she understood.
-
-"I kept every receipt," she said. "Every stupid little bottle they told us to try."
-
-Your brother rubbed his hidden palm against his trousers. "You said you didn't want it."
-
-"The heat."
-
-"I heard you."
-
-"What did you think I meant?"
-
-He picked at a loose thread on his cuff. "Nothing."
-
-You wanted to tell him the first warmth had felt like relief. By the time the words arrived, he was worrying the thread loose, and saying them would have sounded like another correction.
-
-The practitioner opened her case, took out the blank morning form, and wrote while the three of you watched. She turned it for you to read. Existing channel structure suspected. Planned graft contraindicated pending consultation. No claim about faculty. No description of the lamp.
-
-"Does it have to say existing?" you asked.
-
-"If it doesn't, they'll send another vial."
-
-"Nothing about the lamp."
-
-She drew a line through the blank space below the note.
-
-You signed beneath her note. Your hand shook only when the pen left the paper.
-
-Your mother noticed. "You've got ink."
-
-A black smear from the pen crossed the side of your thumb. She set the damp cloth beside your hand. You wiped the ordinary ink away yourself.
-
-Across the table, your brother busied himself wrapping the cold inspection lamp in its frayed cord. He made a knot too tight, picked at it, and finally left it tangled.
-
-The practitioner packed the sealed graft vial in ice for return to the clinic. Your mother covered the unused aftercare food and put the kettle back on the stove. Nobody suggested waking the house.
-
-The bolt stayed across the workroom door. Each time a floorboard sounded overhead, your mother looked up, but she did not move toward it.
-
-By the time gray morning reached the high windows, the workroom looked almost ready for an ordinary day. Tools cased. Cloth folded. Consultation form tucked inside your coat. The tin cup had cooled beside the form; you carried it to the sink with the other dishes.
-
-Your brother switched off the lamp at the wall, though it had already been dark for half an hour.
+I drank the root beer before either of us could get any ideas.

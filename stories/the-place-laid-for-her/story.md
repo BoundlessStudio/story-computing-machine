@@ -1,385 +1,131 @@
----
-title: "The Place Laid for Her"
-slug: "the-place-laid-for-her"
-created: 2026-09-24
-created-at: 2026-09-24T17:18:38-04:00
-canon: false
----
+“No weapons allowed in this establishment, ma’am.”
 
-# The Place Laid for Her
+“My consciousness is in the sword. The humanoid body you’re looking at is a glamoured mannequin I’m puppeting.”
 
-“No weapons allowed in this establishment, ma'am.”
+The usher looked down at his clipboard. “I have a box for walking sticks.”
 
-“My consciousness is in the sword, the humanoid body you're looking at is a glamoured mannequin I'm puppeting.”
+“I can walk without it being a stick.”
 
-The host of the Ousel Room looked down at the sword, then up at the woman holding it. Ildesse had given the mannequin dark eyes, a long nose, and a mouth that looked well in repose. At present the mouth was doing a smile she had rehearsed for somebody else.
+“Could you demonstrate?”
 
-“Would you be willing to have the scabbard tied shut?” he asked.
+I drew myself halfway out of the slot in my mannequin’s back. My knees folded. The usher caught me under the arms and lowered me into the chair he’d been using to prop open the theatre door.
 
-“Yes, certainly.”
+“That was a poor choice of demonstration,” I said, once he’d pushed the blade home.
 
-He fetched a silk cord from beneath his desk. She held herself out horizontally in the mannequin's two hands while he wound it between the guard and the scabbard buckle. It was a very pretty scabbard, pale green leather tooled with leaves, selected to suit her dress rather than her blade. The dress was copper silk. Its skirt required a generous interpretation of doorways.
+He looked about seventeen. His good jacket still had the tailor’s stitching across the pockets.
 
-“And the reservation?” he asked the pommel.
+“Who are you here for?”
 
-“Ildesse.” Her voice came, as usual, from the mannequin. “It's still this end for conversation.”
+“Tess Vale. She built the dragon.”
 
-“Of course. Two at eight. Your gentleman hasn't arrived.”
+“Oh,” he said. “You’re the mother.”
 
-She had intended to arrive three minutes after Brevot, giving him time to sit down and begin wondering whether the copper dress appearing between the curtains could possibly be for him. To accomplish this, she had come early to ascertain the arrangement of the room, meaning to withdraw afterward and come back once he was seated. The host was now tying a second knot. Above his head, the clock began striking eight.
+It was the first thing he’d said that made me want to tip him.
 
-“Not over the little cap, please.”
+He found my ticket on the clipboard. Front row, aisle. Tess had written MUM on it in pencil. Then he set it down beside the cash box.
 
-He moved the cord. The pommel's feeding cap had loosened in the carriage; with one wooden fingertip she pressed it home. Beneath it, a wet wick nourished the warm, pulsing thread that ran down through the tang into the blade. Her living flesh was narrow, delicate, well protected, and presently cross. The magic that moved her mannequin and dressed its plain head in features came from there. She could send that body six paces from herself, but not a seventh; the sword had no means of following. Being put in a cloakroom would have made an exceptionally short evening.
+“The man who runs the theatre lost two fingers breaking up a fight here,” he said. “He checks my work. Is there a way to make you safe to sit next to?”
 
-The host tested his knot, offered her the cord's two ends for inspection, and showed her in.
+“You could ask me to promise.”
 
-There was a banquette against the wall, a chair opposite it, candles, small glasses, folded napkins. Her flowers had arrived. The musician stood near the far curtain with his fiddle under his arm; he caught her eye and raised two fingers. Two pieces, as agreed, beginning with the first course. She acknowledged him with a small nod, the sort that looked discreet unless one was wearing three copper feathers in one's hair.
-
-Forty-three years old, and she had spent most of the afternoon choosing those feathers. She would have done it again. In the long mirror beside the curtain, her skirt moved like an expensive liquid.
-
-She was laying the sword along the banquette, behind the place where she meant to sit, when a man said, “Ildesse?”
-
-Brevot had arrived without waiting for her entrance.
-
-“Yes. Just a moment.”
-
-The point of the scabbard was on her wrap. She lifted it, freed the wrap, and discovered that the mannequin's elbow had caught the flowers. Brevot steadied the vase. Now they were both holding things and looking at each other across an extraordinarily large white bouquet.
-
-“Shall I put this somewhere?” he asked.
-
-“In the middle. No, nearer the wall.”
-
-He put it nearer the wall.
-
-“There,” she said, and stood properly. “Good evening.”
-
-“Good evening.” He smiled, and she was glad she had bought the feathers.
-
-His portrait had been done by a friend who disliked noses, but otherwise it had prepared her. He was handsome in a worn, uneven way, with a broad mouth and gray beginning above his ears. Thirty-eight, he had written; vain about his hair and helpless before a well-turned ankle. She had been considering that last confession for eleven days.
-
-“I nearly wore my other coat,” he said. “Then I remembered telling you how much I hated this one. I thought you might like to see what all the fuss was about.”
-
-“The buttons do look distressed.”
-
-“It's the left sleeve. Watch.”
-
-He reached for his chair. The sleeve rode halfway up his forearm, and a bright inch of lining protruded from the cuff.
-
-She laughed. His answering grin was immediate and unceremonious. There he was: the man who had sent her four pages about his landlord's campaign against pigeons and then, in the margin, admitted to feeding them.
-
-They sat down.
-
-“You look—” he began.
-
-“The complete supper for two?” asked a server at his shoulder.
-
-“Yes, please,” Ildesse said. “As I ordered.”
-
-The server departed. Brevot looked at the unused plates before her, then toward the entrance.
-
-“Are we expecting someone?”
-
-“No.”
-
-“I thought you couldn't eat.”
-
-“I can't.”
-
-He looked back at the plates.
-
-“I ordered supper for two,” she said. “That is how they sell it.”
-
-“Ah.”
-
-The menu had described a procession of little dishes brought beneath silver covers. When reserving, she had pictured the lifting of those covers, the steam, his delighted surprise. She hadn't pictured having to account for the second quail.
-
-“You needn't eat all of it.”
-
-“I probably shall. I missed lunch.”
-
-She had hoped for something less hungry, though she couldn't reasonably have said what. She arranged her hands on the table. He glanced at them, at the slim gloves with their pearl buttons. The mannequin could return touch as well as sight and hearing; if he put his hand over hers, she would feel it. His fingers were broad, with an ink stain just beneath one nail.
-
-He reached into his coat.
-
-“I brought you something.”
-
-“Did you?”
-
-A narrow parcel emerged, wrapped in blue paper. For the instant before he unfolded it, she let it be earrings.
-
-“It's a poem,” he said.
-
-She kept smiling while he opened it. “A new one?”
-
-“Finished this morning. I wanted you to be the first to hear it.”
-
-Four months ago she had sent a letter to the review in which his verse appeared, objecting to its editor's habit of cutting out the funny stanzas. Brevot had written back. Since then there had been books, arguments, the pigeons, accounts of parties they separately refused to attend. She had praised two of his poems extravagantly and found fault with the rest. He said hers were the only letters he opened before breakfast.
-
-“It's for you,” he said.
-
-This was better than earrings. Possibly. She folded her hands together to keep them from making any premature decision.
-
-He took out three sheets, smoothed them, and moved the flowers an inch to the left.
-
-“It's called ‘The Unsheathed Heart.’”
-
-Behind her, silk cord held her firmly shut. She did not mention it.
-
-Brevot began softly. His reading voice was lower than his speaking voice, and slower. She liked hearing him take care over something. In the first stanza a blade rested among lilies; in the second it remembered the men who had carried it; by the third, a battlefield had appeared. The grass of that battlefield was compared to young hair.
-
-She tried to keep hold of the pleasure of being written for. He had worked on this at his desk, thinking of her. He had bought blue paper.
-
-“Before the field remembers grass,” he read, “she dreams its brief red flowering—”
-
-The server appeared at the far curtain with two covered bowls. The fiddle began immediately behind Brevot's left ear.
-
-He flinched, lost his place, and turned. The musician smiled at Ildesse over the instrument. She had asked for the old air with the long rising phrase, the one in which a lover arrived beneath a window and insisted that being married to somebody else was no great impediment. Without its words it was perfectly respectable. With its words it was one of her favorites.
-
-“Could you wait?” Brevot asked.
-
-The musician stopped with his bow lifted.
-
-“Just until I've finished,” Brevot added.
-
-“I asked him to play,” Ildesse said.
-
-“Oh. Sorry.” He set the poem down. “Yes. Of course.”
-
-The musician looked from one to the other. “Shall I start again?”
-
-“Please,” she said.
-
-He started again.
-
-Ildesse put one hand beside Brevot's, close enough that he could take it without reaching. He watched the musician. She could not decide whether he was listening intently or waiting for it to be over. The server arrived with the bowls and tried to catch her eye. Ildesse gave a small shake of the head. Just until the rising phrase was over. Then the covers could come off.
-
-It was not a short air. She had liked that about it when choosing.
-
-Brevot smiled at her once, apologetically. She smiled back. He looked down at the soup cooling in the server's hands. She could have dismissed the musician, but they were approaching the part for which she had hired him. By the time they reached it, she had to count the phrases to make herself listen.
-
-The last note lingered. Brevot applauded too soon, then again when the bow came down.
-
-“Beautiful,” Ildesse said. “Thank you.”
-
-The soup was set before them. Brevot picked up his spoon.
-
-“And the second piece, madam?”
-
-“In a little while.”
-
-“I'm engaged at the other end of the room in a little while.”
-
-She was paying to interrupt the regular program. He had explained the arrangement clearly in his note. The whole evening had looked much more spacious on paper.
-
-“Then now, please.”
-
-Brevot lowered his spoon.
-
-“You can eat,” she told him.
-
-“I don't want to be rude.”
-
-“It doesn't trouble me,” said the musician, and began the second piece.
-
-This one was quicker. Brevot ate his soup. With no spoon to occupy her, Ildesse held her hand on the table until it began to look as though she were waiting to have it examined. She brought it back into her lap.
-
-When the music ended, Brevot thanked the player with evident feeling. Ildesse watched the musician go to a table where three women were happily shouting over one another. None of them stopped when he began to play.
-
-“You don't like music,” she said.
-
-“I do. Sometimes. I never know where to look when somebody's playing it at me.”
-
-“I thought it would be lovely.”
-
-“It was well played.”
+“Would you?”
 
 “Yes.”
 
-He glanced at the pages beside his bowl. “Shall I put the poem away?”
+He thought about it. “Would you also let me tie the hilt down?”
 
-“No, go on.” She meant it. Something might yet happen in the poem that would bring the evening round. The blade might be taken dancing.
+So I stood with my back to him while he threaded a length of red ribbon through the guard and around my waist. He tied the bow where I could reach it myself. I promised to leave it there.
 
-He finished the third stanza and read two more. There were banners, a dead king, and a final image of the sword laid across the knees of a man too weary to lift it. That last stanza was good. She could see the man in the dark, his legs cramped under the cold weight, ashamed to wake his companions and ask for help. Unfortunately, she could see nothing in it that resembled their correspondence.
+Tess was waiting in the wings with a needle between her lips. She saw me and came over to straighten my collar.
 
-Brevot lowered the pages.
+“You wore Dad’s hands,” she said.
 
-“Well?”
+“I always wear Dad’s hands.”
 
-“The end is very good.”
+“You’ve got the work ones.”
 
-He waited.
+I’d forgotten to change them. My left thumb had a black crescent where I’d shut it in a drawer the winter Tess learned to walk. Her father had offered to sand it out. By then she’d started looking for it whenever she took my hand.
 
-“The man in the last stanza. I like him.”
+“My best ones are terrible at clapping,” I said.
 
-“But?”
+She slipped the needle into her sleeve. “Watch the dragon’s neck. Everyone watches the wings, but I did something clever with the neck.”
 
-“Must there be a but?”
+“Will I know it when I see it?”
 
-“There always is in your letters.” His thumb rubbed the edge of the paper. “I'd rather have it.”
+“It can scratch its own belly.”
 
-She looked at the little ink stain. “It's a great deal of war to give someone over dinner.”
+She hurried off before I could tell her I’d spent two hundred years with an itch between my shoulders.
 
-“I thought you'd enjoy a proper attempt. After all those dreadful epics we've been sending each other.”
+In the second act, a king sent six children up a mountain to be eaten. The mountain was a wooden platform at the back of the stage. The youngest child missed his cue and asked the king, in a voice that carried to the back row, whether he could take his shoes off first. The king told him to ask the dragon. Everybody laughed.
 
-“I enjoy being rude about them. I don't wish I were in one.”
+Then a lamp fell behind the painted trees.
 
-“No, but it isn't meant to be you. Not a portrait. I know it's a sword, and you're a sword, so I can see how it looks, but I didn't sit down and decide you were a battlefield.”
+I saw the flame run up the cloth. It moved slowly enough for me to put both hands on the arms of my chair and think that somebody ought to fetch a bucket. By the time I stood up, the fire had reached the stairs to the platform.
 
-“You said it was for me.”
+The usher threw open the street doors. The audience ran. Onstage the king shouted for the children to jump, then put his arms up and showed them how far they’d have to fall.
 
-“It is for you. It is. Only some of it's just what the poem wanted. The dead king wanted to be in it, I tried to get him out twice. It doesn't mean every line's about you.”
+Tess caught my wrist as I climbed onto the stage.
 
-No, it didn't. She knew that perfectly well. She had defended poets against precisely this complaint, in print, and at considerable length.
+“The dragon,” she said.
 
-“I'm sorry,” she said. “I expected something different.”
+It waited in the wing on four folded legs, green canvas stretched over a wooden frame. Six people worked it with poles. They’d dropped the poles when the lamp fell.
 
-“What?”
+“I can’t move canvas,” I said.
 
-She made the mannequin pick up her glass. It was an old social trick: the little pause, the excuse to look down. She could not drink from it, and he knew that, and now she had a glass in her hand.
+“The legs are ash. The jaw’s oak. There’s a slot behind the tongue where the head pole goes. I measured it for you.”
 
-“Something amorous.”
+I looked at her.
 
-He looked at her for so long that she put it down again.
+“For opening night,” she said. “I thought you might want a go when everybody went home.”
 
-“But it is amorous. I thought it was the most amorous thing I'd ever done. I was worried it went too far.”
+The smoke was coming down. On the platform a girl had got the youngest boy’s jacket over his head and was holding him by the belt.
 
-“How?”
+“Untie me,” I said.
 
-He turned back to the first sheet. “The lilies. That whole first stanza. They're meant to be my letters, sort of. And the poems. And the blade's lying there among them dreaming about the next fight, the next but, so they wilt a bit.” His thumb found the edge of the paper again. “It's affectionate. Mostly.”
+Tess pulled the ribbon loose. We reached the dragon crawling. I put my hands on its lower jaw and pried the mouth open. Tess took hold of my hilt.
 
-She had liked the lilies when he read them. Oh, dear.
+She knew what would happen to my body if we left it there. I could see her looking at the hands.
 
-“I praised two of your poems,” she said. “Without reservation. I was most careful about that.”
+“Put me in,” I said.
 
-“I know you did. I kept those. It's only a poem, everything gets bigger in a poem, I didn't mean you actually—”
+Tess drew me out. My mannequin slumped against the dragon’s teeth and its glamour went with it. The hands in its lap looked like what they were, two pieces of pearwood worn shiny where a little girl had held them. Then Tess pushed me into the slot.
 
-He looked past her at the large bouquet, then quickly back at his poem. She had selected every stem herself.
+I came to on four knees, with two wings I could do nothing about and a tail that had been screwed on crooked. I put one foot down. I’d never had so much weight to set on a foot before. The stage complained all the way to the front row.
 
-“May I?” The server held a plate of quail at Brevot's elbow.
+Then I found the clever thing Tess had done with the neck.
 
-Ildesse made room. The server replaced both soup bowls and brought potatoes, a sauceboat, two more knives. Brevot folded the poem in half before a dish could be put on it.
+I could bend it twice, once at the shoulders and once behind the head. I got my jaw flat against the lip of the platform. The children stared down my throat. They’d spent six weeks rehearsing how to run away from me.
 
-For a time he ate and she watched candlelight collect in the untouched sauce on her plate. She had paid for a real dress because no glamour could give her the drag and whisper of its silk. Its bodice fitted the mannequin beautifully. Beneath the table, a wooden knee pressed against a crosspiece; she adjusted it, hearing the small click through the room's talk.
+“Shoes off!” Tess yelled.
 
-“Would you like my quail?”
+The little boy sat down and started unlacing his boots. The girl with his belt picked him up bodily and stuffed him in. The others came after him. I felt their heels against the roof of my mouth, and one small hand found the guard of the sword and held on.
 
-“Not yet, thank you.”
+I backed away with my head high. At the edge of the stage I hesitated. There were three steps down to the aisle. I’d taken them on the way up without a thought. Each one was now the depth of a child’s skull.
 
-He cut a potato. She let herself stop smiling.
+The usher was still at the street doors.
 
-“I was nervous,” he said eventually. “About reading it. That's why I started so soon.”
+“Front feet toward me,” he shouted. “I’ll tell you when.”
 
-“I didn't mean to arrange an interruption.”
+I trusted him with the feet. I trusted Tess with the neck. She walked beside me with both arms up, telling me when to tuck my chin and when to lift it, the way she’d tell any of her crew. Behind her, the canvas trees came down over the spot where I’d left my body.
 
-“No. I know.”
+In the street, I put my jaw on the pavement. Five children crawled out. The smallest was still working on his laces. The usher lifted him out and knelt down to help him with the knots.
 
-She moved her plate toward him, just a little, ready for later. He asked whether she had finished the novel they had been discussing. This was familiar ground. Yes, she had finished it; she had stayed up until three.
+By morning the fire brigade had let Tess onto what was left of the stage to look for my hands. She found one of the little brass hinges her father had made for the thumbs. The pearwood had burned away from both ends of it.
 
-“Worse than the second volume?” he asked.
+She sat down beside me on the curb. I was still in the dragon, though most of my canvas had gone and the firemen had had to saw off a wing to get their engine past. Without bellows I couldn’t ask to see what she’d found, so I laid my jaw across her knees.
 
-“Much better. She goes back for him.”
+“Do you remember how he did your voice?” she asked.
 
-“Surely not.”
+I tapped once against the curb. Yes.
 
-“Yes. After the duel.”
+“I don’t think I can make it sound the same.”
 
-“Then he hasn't died? What was the point of forty pages of his dying?”
+I tapped once again. She put the hinge in her pocket and leaned her forehead against my snout.
 
-“I liked those pages.”
+After a while the usher came out carrying my ticket. The pencil had smudged where somebody had put a wet cup on it, but you could still read what Tess had written.
 
-He laughed. She didn't.
+He tucked it between two of my teeth.
 
-“Oh,” he said. “You really did?”
+“You left this inside, ma’am.”
 
-“I like a long death scene. You can settle into it.”
-
-“But you called the second volume indefensible.”
-
-“It is. I read it twice.”
-
-“I thought you hated it.”
-
-“I thought you'd laugh at the bit I copied out.”
-
-“I did.”
-
-She remembered lying awake after writing that letter, inventing things he might say in reply. His answer had arrived with a parody of the dying man's speech. She'd laughed so much her concentration had gone and her mannequin's eyebrows had disappeared. It had been a very happy morning.
-
-“I thought you liked it too,” she said.
-
-“The things you wrote about it.”
-
-“Oh.”
-
-He put his knife down. “Tell me what you liked about the ending.”
-
-She began. At first he listened; then he asked why the woman hadn't simply sent a servant to find out whether the man was alive. It was a sensible question. It had an answer, something to do with the woman's brother, but she couldn't recall it under his attention. She tried explaining the scene at the staircase instead, the wounded man coming down because he couldn't bear to wait for her to come up. Halfway through, she heard herself apologizing for the stairs.
-
-“Never mind,” she said.
-
-“I didn't mean to spoil it.”
-
-“You haven't. I shall read it again.”
-
-He nodded. She sat with her bare disappointment, which had no particular facial expression she wanted to give it. The mannequin looked peacefully attentive.
-
-“I should have suggested somewhere simpler,” he said. “I don't do very well with all this.”
-
-“I like all this.”
-
-“Yes. I can see that.”
-
-She looked at the flowers he had shifted, her place laid with things she couldn't use, the beautiful room in which she had placed him. He hadn't asked for any of it. She had hoped he would arrive and know what to do.
-
-“You wouldn't have liked the third piece either,” she said.
-
-“Was there another?”
-
-“Only one I decided against.”
-
-“Ah.” He took a little more sauce. “No, probably not.”
-
-She nearly laughed, but didn't feel obliged to help him enjoy saying it.
-
-Dessert came in two shallow dishes. She asked for the bill before he had finished his. He looked up, spoon still in hand, and then nodded.
-
-When the bill arrived he reached for it. “Let me.”
-
-“Half the supper.”
-
-“I ate nearly all of it.”
-
-“I ordered it. Half, please.”
-
-He considered her, then counted out his coins. She paid for the flowers and the music and her half of the food. The number looked startling even though she had known it beforehand. Brevot left something extra for the server and wrapped his poem again. The blue paper made a loud, fussy noise.
-
-“Would you like to keep it?” he asked.
-
-She wanted to say yes for the man who had spent his morning finishing it. But she would have to open the parcel at home. She could already feel how it would be to read those lilies again.
-
-“No, thank you.”
-
-He pressed the fold flat. “All right.”
-
-They stood. He offered her the wrap, and she bent her head while he laid it around her shoulders. His fingers briefly touched the back of her neck. She felt their warmth, and the care with which he avoided the feathers. For a moment she wanted to turn and try the whole evening again, starting here.
-
-Then he stepped away to retrieve his hat.
-
-Ildesse lifted the sword from the banquette and tucked it under her arm. She looked at the flowers, then asked the server to keep them.
-
-At the curtains Brevot stopped. “Your dress is wonderful, by the way. I was trying to say so when we sat down.”
-
-“Thank you.”
-
-“I should have tried again.”
-
-She smoothed a fold in the copper silk. “I would have liked that.”
-
-He looked as though there were several things he might say next, and she waited. Then he wished her good night. She returned it. He went out first, taking the poem with him, and she stood by the host's desk while a carriage was called.
-
-The host offered to cut the cord, but she could undo it herself at home. It did no harm where it was.
-
-Outside, her skirt took up most of the pavement until she gathered it. She climbed into the carriage with the sword held close and settled among the rustling folds. The tallest feather brushed the carriage roof. She reached up to take it out, then stopped.
-
-She had imagined asking Brevot to take them out. All afternoon she had been imagining it. She lowered her hand and left the feathers where they were.
+I found I could bend just far enough to scratch my belly. I showed him. It seemed as good a way as any to say thank you, and it made Tess laugh with her forehead still against mine.

@@ -1,411 +1,131 @@
----
-title: A Womanly Career
-created: 2026-10-16
-canon: false
----
+“Good Lord, Beatrice, you’re a lady from a highborn family. Why can’t you choose a womanly career? I fire a ninety-caliber sniper rifle. Your grandmother was a tank gunner and radio operator.”
 
-“Good lord,” Father said. “You're a lady from a highborn family! Why can't you choose a womanly career, like firing a .90-calibre sniper rifle like your mother, or being a tank gunner and radio operator like your grandmother?”
+“I was only a radio operator because the gunner’s seat was nearest the radio,” Grandmother said. “They gave me two medals for sitting in one place.”
 
-He had been cutting a pear into six identical boats. At the word *nursery*, he had stopped with the knife in the air.
+Mother laid the commission on my plate. Her own mother had signed one like it twenty-eight years before. The army had already printed *Lady Beatrice Vale* on mine. There was a space beneath it for my signature and another for the name I wanted painted on my rifle.
 
-Cressida took the plate from beneath it.
+“I’ve accepted an apprenticeship,” I said.
 
-“I don't want to join the army.”
+Mother took her hand off the paper. “Doing what?”
 
-“We have established that. Your mother has suggested the marines.”
+“Undertaking.”
 
-Mother looked up from the paper. Her grey hair was cropped close above the collar of her dressing gown; she had a faint square of paler skin where her regimental badge usually sat against her throat.
+Grandmother put down her toast. “What do they pay?”
 
-“I suggested the marines because you like the sea.”
+“Eight shillings a week.”
 
-“I like swimming.”
+“Ask for ten. People hate to haggle with an undertaker.”
 
-“Yes?”
+Mother got up so fast that the dog rushed to the door, expecting a walk. “Men are good at that work, Bea. They know what to say to people.”
 
-At the head of the table, Grandmother turned down the receiver of her old field radio. On retirement she had discovered that civilian broadcasts consisted largely of people speaking while other people were still speaking. She followed three such programmes with mounting professional disgust.
+“I know what to say to people.”
 
-“Which nursery?” she asked.
+“You once told the Duchess of Pressen that her husband looked better in the coffin.”
 
-“Little Orchard.”
+“He did,” said Grandmother. “He’d stopped sucking his teeth.”
 
-“The one behind the shops?”
+Mother looked from her to me. “When do you start?”
 
-“It has a garden.”
+“Today. Mr. Pell says I can come with him to the bridge.”
 
-“Behind the shops,” Grandmother confirmed. “What do they pay?”
+The dog came back and sat under her chair. Mother sat down very slowly.
 
-Cressida told her. Father put down his knife altogether.
+“At noon,” she said. “The truce lasts till one. You’ll be gone by a quarter to.”
 
-“That's the apprenticeship,” she said. “It goes up when I'm qualified.”
+“That’s what Mr. Pell said.”
 
-“By how much?”
+“And if you find a woman in a red scarf at the far end, leave her rifle where it is.”
 
-Cressida told her that too.
+It was the first time she’d ever told me where to find someone she’d shot.
 
-Outside the long windows, the gardener was coaxing a climbing rose away from the stone woman who had captured three forts with a broken collarbone. He had reached her left boot. It would be another hour before he reached her bayonet.
+We’d spent five days waiting for the armies to agree on an hour in which to fetch their dead. At eleven that morning, Mr. Pell’s horse lay down in the shafts and refused to get up. Mr. Pell, who was seventy-two and had one good hip, looked at the horse with frank envy.
 
-“You'd have your own quarters with us,” Mother said. “Your pay would be yours. And your pension.”
+“I can pull the cart,” I said.
 
-“I've seen rooms I can afford.”
+“You could pull it there. Coming back is the part I charge for.”
 
-“Rooms?” said Father.
+“I’ll come,” said Mother from the doorway.
 
-“A room.”
+She wore a blouse I remembered from before the war. I knew she’d chosen it because an undertaker’s bearer had to cross in civilian clothes. I also knew she’d been carrying her army coat to the mender for three weeks because she couldn’t sew a button on. I went up and did the two at her wrists.
 
-Mother folded the paper, lining up its edges. On the sideboard stood the long leather rifle case she had brought home yesterday. Cressida's initials were stamped beneath hers.
+At noon my grandmother sat in the customs house with the radio set and read our names to both armies. Mother listened to hers go out over the river.
 
-It was not a new rifle. Mother had carried it through seventeen years, and Cressida had first been allowed to fire it with Mother lying beside her, correcting the position of her shoulder. She remembered the weight of Mother's hand much more distinctly than hitting the target.
+“Your father used to do the buttons,” she said once we were on the bridge.
 
-“The mess has a room kept for you on Thursday,” Mother said. “They want to hear about the college match.”
+“I know. He taught me.”
 
-Cressida had won the college match. She had enjoyed winning it. She could see the room: the red lamps, the women she had known since she was small enough to be handed from knee to knee, somebody already ordering her a drink before she asked.
+“He taught you to sew?”
 
-“I haven't said yes to Little Orchard,” she said. “Today is a trial. On both sides.”
+“He taught me to do yours. He said you’d have me believe it required a university education.”
 
-“Then try it,” said Grandmother. “But ask whether that pay continues through the holidays. And whether you can afford to be ill.”
+She laughed. It came out once, like a cough, and then we both saw the first body.
 
-“I have savings.”
+His name was in his coat. Private Simon Wells, twenty-three. Mr. Pell had given me a book in which to write down where we found each person, and anything that could go home to their families. Wells had a photograph of a dog wearing a paper crown. I wrapped it in a square of clean cloth. Mother took off her hat while I did this, and then we lifted him onto the cart.
 
-“So did I. I enjoyed acquiring more.”
+At the far end we found the woman in the red scarf lying against a broken wheel. Mother climbed down the bank and knelt beside her.
 
-Father rose. He had said everything there was to say last night, including that children deserved a properly trained man. He was too well bred to say it all again before ten o'clock.
+“I waited all morning for her to put her head up,” she said.
 
-“I suppose you'll need your box.”
+A hand came out from underneath the woman’s coat and caught her by the sleeve.
 
-He brought it from the hall with both hands.
+Mother recoiled. I dropped the book.
 
-For a week he had helped her make a theatre from a wine case. The curtain ran on brass rings; six flat pasteboard animals stood in slotted wooden feet. The goose had a working wing. Father had painted individual feathers while explaining that if she simply wanted the company of children, she might marry a nice young man and let him arrange some.
+“Water,” someone said.
 
-He set the box beside her chair and lifted the curtain with a finger.
+A girl lay in the shallow space between the wheel and the bank. She had the same grey uniform as the dead woman. One foot was bare. When Mother put the canteen to her lips, she drank twice and tried to turn her head.
 
-“The mole's nose was loose. I've fixed it.”
+“Is Elsie covered?” she asked.
 
-“Thank you.”
+I pulled the red scarf up over the dead woman’s face. The girl let her head go back.
 
-“And don't let them pull the goose's wing backwards.”
+Mother looked up at the clock over the customs house. It was six minutes past the time she’d told me to be off the bridge. We had nine minutes of truce left. It had taken longer than that to pull the cart across.
 
-Mother watched Cressida put on her coat. Neither of them looked at the rifle case.
+“Can you take her feet?” she said. “We can carry her between us.”
 
-“Shall I tell them Thursday is still possible?” Mother asked.
+“Which way?”
 
-Cressida looked down at the little brass curtain rings, all in a straight row.
+Mother looked toward the far road. The enemy guns had it in full view. Their burial wagon had turned back ten minutes earlier with its last load. The grey girl would have to get all the way to the ridge before she reached a doctor. Our dressing station was just behind the customs house.
 
-“Yes,” she said.
+“If we bring her home,” Mother said, “they’ll see us take a prisoner. That ends the truce.”
 
-***
+The girl’s eyes were shut. I wanted to ask her which way she’d rather go. By then I think I only wanted someone else to decide.
 
-Mr. Brindle answered the nursery door with a red cardigan over one shoulder and a child's sock over the other.
+“I’ll ask Grandmother for time to bring her to our dressing station,” I said.
 
-“Come in. Excuse the sock. Its owner has opinions about seams.”
+Mother got the cart as close as she could. I scrambled up the bank to the bridge and waved my hat. Grandmother came out onto the customs-house steps. I shouted that we had a wounded woman in grey and needed time to bring her in.
 
-He was a lean man with a long face and large, capable hands. His hair was pinned back with two pink clips. When he saw Cressida looking, he touched one.
+She went inside. I stood there watching the doorway until she came back.
 
-“Being improved,” he said. “You can put your coat in the cupboard.”
+“They’ll give you till ten past,” she shouted. “They want a name and somebody to swear she’ll be returned.”
 
-Ten children occupied the room in ways no inspection could have anticipated. A girl lay on her back beneath a table, singing one word over and over. Two boys were moving wooden bricks from one basket into another with the solemnity of undertakers. Beside the window, a very small person in a yellow smock was licking a mirror.
+I ran back down the bank. The wounded girl had come round enough to grip the boards of the cart. Mother asked her name. On her third try the girl said it loud enough for me to hear.
 
-“That's Orri,” said Mr. Brindle. “He'll show you where things go. Orri, we look with our eyes.”
+“Annie Moss,” I shouted up the bridge. “Tell them I’ll bring her back.”
 
-Orri detached himself from his reflection and examined Cressida.
+There was another wait. Mother held the canteen between Annie’s lips. A little water ran out at the corner of her mouth.
 
-“Are you somebody's mother?”
+“They want an officer’s word,” Grandmother called.
 
-“No.”
+Mother climbed up onto the road.
 
-“Why?”
+“Tell them Colonel Vale gives it.”
 
-“I haven't had any children.”
+Grandmother stayed on the steps. “Your orders say no guarantees on exchange. They’ll take your commission for it.”
 
-He considered this disappointing explanation, then pointed to her theatre.
+“I heard you,” Mother called back. “Tell them before the clock strikes.”
 
-“What's in there?”
+At one, we were halfway across. The clock had a pretty chime, the kind you put in a town square when you expect the people below to be buying apples. With every note I could hear the little iron wheel on our cart squeak.
 
-She showed him the goose. He made its wing move once, then again very slowly, watching the little joint. Cressida crouched beside him. There was a wing. How did it work? On her afternoons as a volunteer, she had often stayed beyond her promised hour, watching a child work out a hinge or a buttonhole.
+Mother walked backward, pulling beside me, so she could see Annie’s face. I looked past the cart at the road on the far bank. A woman in grey had come down to the water. She stood with both hands on top of her head until we reached the customs house. Then she lowered them and sat down right where she was.
 
-A father at the doorway interrupted them.
+Annie kept her foot. In spring I took her back across the bridge, as promised. She walked the last few yards herself. The woman who’d stood at the water was there waiting, and Annie called her Mum.
 
-“Lady Cressida? I didn't realize.” He straightened his son's collar. “Does he salute you, or—”
+By then I’d been working for Mr. Pell for four months. My mother had been out of the army for three. She came with me on Fridays, when there were usually two funerals and Mr. Pell’s hip was at its worst. She had a good black coat and had grown quite good at standing in a kitchen while somebody told her, for the third time, how their sister took her tea.
 
-“Miss Varn,” Mr. Brindle said. “And he says good morning.”
+One Friday a boy asked whether his mother could be buried with the lopsided clay cup he’d made her. I said of course. Then he wanted to know if we could get it into her hand, so she’d know where it was.
 
-The father laughed uncertainly. “Well, a little discipline might do him good. His mother says he's getting soft.”
+I was still trying to find the right thing to say when Mother knelt beside him.
 
-His son pressed his face into the man's trouser leg.
+“Show me how she held it,” she said.
 
-Mr. Brindle knelt and said something Cressida couldn't hear. The boy answered into the cloth. They stayed like that for a while. Cressida discovered she was standing very straight, with the goose held against her waist.
-
-At college, the answer to a departure had generally been a whistle.
-
-Eventually the boy consented to show his father the brick baskets. Father had to put three bricks in each. Only then could he leave.
-
-“We'll start with the story after fruit,” said Mr. Brindle. “Would you like to tell it?”
-
-Cressida would.
-
-She had practiced *The Goose Who Went Visiting* in the mirror until she could give the badger a voice quite unlike the mole's. There were six animals, six houses, a refrain, and an excellent opportunity to count. Father thought the houses too plain and had added window boxes.
-
-Four children came to sit on the rug. Mr. Brindle asked the others whether they wanted to listen. One joined them. The girl beneath the table continued singing *ham*.
-
-Cressida put the goose through its door.
-
-“One morning, Goose decided—”
-
-“That's mine,” said Orri.
-
-“You can have a turn afterward.”
-
-“I was doing it.”
-
-“You were looking at it. Now we're having the story.”
-
-She smiled at him. He did not smile back.
-
-“One morning, Goose decided to visit her friend—”
-
-“Why?” said a girl with a scab on her chin.
-
-“Because she wanted to see him.”
-
-“Was he ill?”
-
-“No, he was—”
-
-“My father was ill.”
-
-“I'm sorry.”
-
-“He was sick in a hat.”
-
-This information interested everyone. A boy who had declined the story came over to hear more about the hat. Cressida waited until they had finished, then made the goose knock at the mole's door.
-
-“Is this the house of my friend Mole?”
-
-Orri reached across and took the goose.
-
-“Not yet,” she said, taking it back. “There are other people watching.”
-
-He held on. The little wing caught the edge of the stage and bent.
-
-“Careful!”
-
-She said it in her range voice.
-
-Orri let go at once. So did the boy holding a brick. Beneath the table, *ham* stopped.
-
-Cressida sat with the goose in her hand, its wing pointing out at an angle Father had explicitly forbidden.
-
-Mr. Brindle came to the edge of the rug.
-
-“Put it on the shelf a moment,” he said quietly.
-
-“I can mend it.”
-
-“Put it down first.”
-
-She did. Her face was hot. The girl's father was still sick in the hat somewhere in the story she had not managed to begin.
-
-“I shouted,” Cressida said to Orri. “I'm sorry.”
-
-He pushed the theatre curtain closed.
-
-“I wanted the wing.”
-
-“I know. It belongs to the theatre, so we have to be gentle with it. I can show you again when it's fixed.”
-
-He pushed the curtain open, then closed it. He seemed to have finished with her.
-
-Two children began to leave.
-
-“What happens to the goose?” asked the girl with the scab.
-
-Cressida looked at Mr. Brindle.
-
-“Do you need the goose to tell it?” he asked.
-
-“No.”
-
-“Then you've still got listeners.”
-
-She told the rest to three children, using her empty hand for Goose. The girl wanted to know whether the badger had a sick hat. He didn't, but Cressida thought he might have a biscuit. A boy ate the imaginary biscuit off her fingers. She made him return one for the badger, who had done all the baking.
-
-When they finished, Orri was still opening and closing the curtain.
-
-“All done,” she told him. “Would you like a turn with the animals?”
-
-He shook his head.
-
-He held out his hand to the girl who had been singing under the table. She crawled out, went behind the little stage and said, “Ham.”
-
-Orri opened the curtain.
-
-“Ham,” she said again.
-
-He closed it.
-
-They performed this entertainment eleven times. Cressida found herself waiting for the twelfth.
-
-***
-
-By four, her knees hurt. She had wiped a nose with the wrong tissue, misplaced the lid of the paint box, and learned that announcing there were only two biscuits left did not cause the remaining children to become good at subtraction.
-
-She had also spent nearly twenty minutes beside a boy who was drawing a dog. He had drawn the dog's feet in a row along its back. Every time she thought he had finished, he found another place it needed to go and added a foot to reach it.
-
-She had not helped him. She had wanted to. Then she had wanted to know where the dog would go next.
-
-While the last children put on their coats, Mr. Brindle gave her a folded sheet.
-
-“The terms we discussed. Take them home. Ring me by Friday.”
-
-“You still want me?”
-
-“You'll need to learn. You knew that when you applied.”
-
-“I thought I knew.”
-
-“Yes,” he said. He retrieved the sock from the windowsill. “Could you look under the table for its partner?”
-
-On the way out, Cressida checked the notice about pay. It continued through the holidays. The school paid for a limited number of sick days. After that she would need her savings.
-
-She could go on Thursday. She could walk into the mess and be understood. Nobody would make her explain why a story with six painstakingly painted animals had required her hand to become a goose.
-
-She stood on the pavement with her theatre box until a man pushing a pram said, “Excuse me, miss,” and she realized she was blocking the nursery gate.
-
-***
-
-At home, Father saw the wing before she had taken off her coat.
-
-“Oh, Cress.”
-
-“I know.”
-
-“I said—”
-
-“I know.”
-
-He took the goose out of its slot. She had wrapped a handkerchief around the joint to keep it from getting worse.
-
-Mother came in from the drawing room. She was dressed for dinner, her regimental cross fastened to a dark green silk jacket. The rifle case was gone from the sideboard.
-
-“Well?”
-
-Cressida had prepared an answer on the walk. The children had loved the theatre. The school had asked her to stay. Both statements were sufficiently true to be defensible.
-
-“I shouted at a boy,” she said.
-
-“Did you?” Father looked up from the goose.
-
-“He was pulling that and I grabbed it back, and then I frightened everyone.”
-
-Mother glanced at the wing.
-
-“It's a delicate thing for children.”
-
-“I took it. I told him he could have a turn. He thought he'd already been having one.”
-
-Father touched the bent paper with a thumbnail.
-
-“Did any of them like the story?”
-
-“Three. One kept asking about a hat. Two others just opened and closed the curtain and said ‘ham.’ They liked that very much.”
-
-Father's mouth moved. She couldn't tell what he was going to say.
-
-“Was that in the story?”
-
-“No.”
-
-“I should hope not. You cut my whole second verse.”
-
-She laughed, suddenly and painfully, and had to sit on the hall chair. Father took the box and the goose into the drawing room.
-
-“Perhaps,” Mother said, “you've found out what you needed to find out.”
-
-Cressida rubbed a spot of dried paint on her wrist. Beneath it was the little crescent scar where a hot case had once caught her. She could hear the mess women laughing over the college match.
-
-“Yes,” she said. “I think I have.”
-
-Mother began to smile.
-
-“I'm going to take the apprenticeship.”
-
-The smile stopped before it had properly arrived.
-
-Cressida kept her eyes on her mother's face.
-
-“I like them,” she said. “Even when they didn't like my goose. I want to go back and learn how to do it.”
-
-For a time Mother said nothing. From the drawing room came Father asking Grandmother to stop turning the goose's wing, and Grandmother saying she was establishing the nature of the damage.
-
-“Your own quarters,” Mother said at last. “Your own pay. Women who'd stand beside you.”
-
-“I know.”
-
-“You could be very good.”
-
-Cressida nodded. This was the part she could not make harmless for either of them.
-
-“I know.”
-
-Mother looked away first.
-
-“Will you live here?”
-
-“For the trial term, if I may. Then I'll take the room over the bakery.”
-
-“I thought it was the bookshop.”
-
-“The bakery costs less. I did the sums again after what Grandmother said. I need to keep more back.”
-
-Father appeared in the doorway.
-
-“Your clothes will smell of bread.”
-
-“Yes.”
-
-“Everything you own.”
-
-He retreated before she could answer. A moment later he returned with the goose.
-
-“I'll make a second one with cloth at the joint,” he said. “For handling. This one can stay on the stage.”
-
-“Can you show me how?”
-
-“After dinner.”
-
-Mother was still standing by the drawing-room door. Cressida stood too. They were almost the same height, but she had to stop herself lifting her chin.
-
-“Could you meet me tomorrow?” she asked. “When I finish. At four.”
-
-“What for?”
-
-“To walk home.”
-
-“The carriage can—”
-
-“I'd like you to.”
-
-Mother pressed a finger against the clasp at her throat.
-
-“I have a fitting until half past three.”
-
-Cressida waited.
-
-“I'll see,” said Mother.
-
-***
-
-Cressida had rung Mr. Brindle after dinner, accepted the place, and arranged to start the next morning.
-
-The following afternoon, Cressida came out carrying a sheet of paper. The dog now had seventeen feet and an upstairs.
-
-The nursery gate was crowded with fathers. They stood in twos and threes, exchanging things from little bags and stooping to greet children.
-
-Mother stood among them in her green jacket. Her hands were empty. A man was telling her something at length, holding up two very small cardigans for comparison.
-
-Mother looked from one to the other with the fixed attention she gave to briefings in an unfamiliar field.
-
-Then she saw Cressida.
-
-She raised a hand. The man raised both cardigans, thinking she had decided, and Mother had to turn back and explain.
-
-Cressida waited for her at the gate.
+He put his fingers through the handle. There was room for all four of his, or two of hers. Mother watched closely, and when he was ready, she took him in with her to get it right.

@@ -1,403 +1,183 @@
----
-title: "All the Good Things"
-slug: "the-rule-between-courses"
-created: 2026-08-24
-created-at: 2026-08-24T19:41:52-04:00
-canon: false
----
+Mara had asked us to meet her for dinner because she had something to tell us. Pell ordered a fish big enough to require its own chair.
 
-# All the Good Things
+“It was looking at me through the glass,” he said.
 
-Linette had just asked whether she wanted to order now or wait for the others when Ceret heard herself say, “Now, please. The smoked-pepper char and the lemon potatoes for Veslina, and Mezzara will want—”
+“Most things do when you press your nose against the glass,” said Mara.
 
-Linette laid three menus on the table, though only one chair was occupied. “You may choose water for people who aren’t here.”
+“I was reading the price.”
 
-“Veslina always orders the char.”
+“With your nose?”
 
-“Last time she ordered the mullet.”
+“The print was very small.”
 
-“Only because the char was sold out.”
+The fish arrived on a blue platter, its skin crisp and scored into diamonds. There were little roast potatoes tucked into the curve of its belly and a lemon cut so thin we could see the blue through it. The boy who brought it had to turn sideways to fit between our table and the fiddler’s stool.
 
-“She can tell me when she arrives.” Linette turned the empty glasses upright. Her black tail curved behind her apron, still except at the tip. “I’ll bring the water.”
+“Cheeks are the best part,” Pell told him.
 
-Ceret folded her hands under the table before she could straighten the menus into a single exact fan. “And three plates?”
+“I know,” said the boy. “I work here.”
 
-Linette set a folded napkin at each place on her way past and went for the jug.
+Mara laughed hard enough to fold her ears back. I’d been watching her all evening for some clue as to what she wanted to tell us. I took the laugh as permission to stop.
 
-The restaurant’s one small room glowed in layers of amber: candle cups on the tables, shaded lamps along the plaster walls, a copper shine from the open kitchen hatch. The chairs had curved gaps beneath their back rails so tails could hang or curl without being trapped. Ceret had chosen the round table near the guitarist, close enough to hear the brush of fingers on strings but not so close that conversation became work.
+We’d been coming to the Blue Dish since we were old enough to pay for ourselves. Back then we used to order one bowl of stew and take turns remembering we’d already eaten. The owner always brought three spoons. She kept a fiddle player by the kitchen door, where the plates made the most noise, and a slate by the entrance with the old house rule written on it.
 
-Joia sat on a low stool in the corner, tuning quietly. She drew one string down, listened with one russet ear inclined, and adjusted it by a fraction. Around her, the early diners kept their voices low without seeming to mean to.
+*If someone runs, set them a place.*
 
-Since spring, the three friends had managed hurried cups of tea and meetings in pairs, but no supper together. Ceret had missed the interruptions as much as the talk.
+When Pell’s little sister asked why, he told her it was because running made you hungry. For years she did a lap of the block before dessert.
 
-Ceret checked the door. Then she checked it again.
+Mara served us with her left hand. She’d taken to doing that since she hurt her wrist hauling the boat up last winter. She could still get the serving spoon under a fillet without breaking it. I tried once and gave Pell a plate of fish gravel.
 
-Linette set down the water. “Bread while you wait?”
+“Len came down to look at the boat today,” she said.
 
-“They’ll be here any minute. It’s only the rain.”
+“What’s wrong with it now?”
 
-Linette brought a small basket of bread anyway and left it by the empty chairs.
+“Nothing. He wants to buy it.”
 
-The door opened before Ceret had touched the bread. Mezzara entered first, unfastening her damp green coat as she walked, and Veslina crowded in behind her with a striped shawl over her head and a paper parcel tucked under one arm. Rain had darkened their sleeves and tails. At the sight of them, Ceret stood so quickly that her knee struck the table and made all three empty glasses chime.
+Pell put a potato in his mouth and looked down at his plate. He’d known.
 
-“That was almost musical,” Veslina said.
+“What did you tell him?” I asked.
 
-Mezzara kissed Ceret’s cheek, then pressed two cool fingers to the silver-speckled fur at the base of her ear. “You’re early.”
+“I told him he could have it for eight hundred if he took the spare motor too.”
 
-“I’m on time.”
+I waited for her to say what Len had offered back. She spooned some of the lemon butter onto my potatoes.
 
-“For us, that’s early.”
+“He said yes,” she said.
 
-Veslina embraced Ceret one-armed, still protecting the parcel. She smelled of rain, citrus soap, and the cold street. “Please tell me there’s food coming.”
+Through the wall I could hear the kitchen tap running. The fiddler was playing the tune Pell’s sister used to do her lap to. She’d had very short legs. Sometimes he’d have to play it twice.
 
-“Linette wouldn’t let me order yours.”
+“Eight hundred’s low,” I said.
 
-“Good.” Veslina dropped into her chair and guided her tawny, dark-ringed tail through the open back. “I changed my mind on the walk.”
+“I asked nine last month. He went home.”
 
-Ceret sat more slowly. “About the char?”
+“Last month.”
 
-“About everything. Then back again about most of it.”
+“Yes.”
 
-Mezzara hung her coat on the wall peg. The fur along one dark ear was still beaded with rain. “We took the wrong tram.”
+Pell picked up the little dish of salt and put it down again.
 
-“It wasn’t wrong,” Veslina said. “It went past the soap shop, and I needed soap, I’ve needed soap for a week, you can ask anyone—” She lifted the parcel as evidence. “Two bars.”
+“What are you going to do on Sundays?” I asked.
 
-“We got off six streets away,” Mezzara told Ceret, and wrung the rain from the end of her tail.
+“Sleep, the first one. See what it’s like.”
 
-Linette arrived with a folded cloth for the damp table edge and waited while Veslina moved her parcel. She did not glance at Ceret.
+I must have made a face.
 
-Veslina read the menu from top to bottom, lips moving slightly. “I’ll have the char.”
+“You only see the boat on Sundays,” she said. “I see it on Tuesday in the rain with a bucket between my feet.”
 
-Ceret looked at Linette, who remained professionally blank.
+“You could’ve called me.”
 
-“With the green olives, not the potatoes,” Veslina added.
+“I did. You said you’d come down Sunday.”
 
-“You don’t like olives,” Ceret said.
+I remembered the call. I’d been standing in the grocery with a cabbage in each hand, trying to decide whether the smaller one was worth the same price as the big one. I remembered telling her I’d bring buns.
 
-“I didn’t. Someone has been putting them in rice at home, and apparently I like them when I’m not told in advance.”
+Pell pushed the potatoes toward her. “Tell him about the school.”
 
-“Who is someone?” Ceret asked.
+Mara took one. “I’ve got a place in the bread course. It starts in two weeks.”
 
-Veslina opened her mouth, but Mezzara spoke over her. “Salt-baked bream for me, please. And the tomato salad.”
+“You hate getting up early.”
 
-Ceret turned. “Not the river trout?”
+“I hate getting up early and then being wet.”
 
-“I can have trout another day.”
+“What does it cost?”
 
-There was no sensible answer to that. Ceret picked up her own menu, which she had already read twice. “Then the herb-roasted bass. We’ll share all three.”
+“Eight hundred,” said Mara.
 
-“If you ask before moving food onto my plate,” Mezzara said.
+That got me. I laughed with my mouth shut and had to reach for my water. Mara smiled at her plate. She had a little dark spot on one of her front teeth that I’d known since we were nine.
 
-“When have I not asked?”
+The kitchen door swung open. The boy came through carrying a stack of bowls. His heel caught the doorstop and the top bowl hit the tile.
 
-Mezzara and Veslina looked at each other.
+He made it halfway down the aisle before he found a table with room to set the other bowls down. Somebody stood up to help. The boy saw the movement, turned and ran for the kitchen.
 
-“All right,” Ceret said. “I’ll ask.”
+I could have told you afterward how many strides he took. I could have told you which foot he’d put down next. My grandmother’s people were lynx, and there’s a moment when something breaks cover that feels like the answer to a question you’ve been waiting all day to hear.
 
-Linette took the menus. “Gilt fish and fennel first, then. They came in this morning.”
+The fiddler stopped. Pell’s chair scraped. His eyes had gone to the gap between the stool and the kitchen door, where he could get ahead of the boy.
 
-Once she was gone, the first few minutes broke apart pleasantly. Veslina wanted to know whether Ceret had cut her own fringe; Ceret insisted it had merely dried badly in the rain. Mezzara asked whether the guitarist was new, and Ceret, who had asked Linette the same thing a week ago, said Joia had played here since midsummer. Ceret asked why Mezzara had a streak of white dust on her sleeve, and Mezzara brushed at it without answering. Veslina unwrapped one of the soaps to let them smell it, then complained that the rose scent was much stronger in the warm room than it had been on the street.
+Then Mara took my bread plate.
 
-“You’ve bought a cupboard fragrance,” Mezzara said.
+She set it down in front of the empty chair. Her wrist shook against the rim. She reached for a fork, and I found I was holding mine out to her, handle first.
 
-“It smelled like orange peel outside.”
+Pell sat. He put a potato on the plate.
 
-Ceret pushed the soap farther from her water glass. “Give it to the someone who taught you to eat olives.”
+“Give him a good one,” Mara said.
 
-Veslina started folding the paper around it again. “They chose the other one.”
+“That is a good one.”
 
-“They?”
+“You’ve given him the one with the eye.”
 
-“I’ll tell you. I was going to tell you.”
+Pell looked at it. He took it back and gave the boy two.
 
-“After the soap?”
+The kitchen door eased shut. The fiddler started again, midway through the tune. The woman at the next table lowered herself into her chair. Under it, her tail was wrapped twice around her ankle.
 
-Veslina’s ears tipped outward. “The soap was meant to lead there.”
+We ate for a while. The fish had cooled enough that you could taste how sweet it was under the lemon. Mara had to ask me twice to pass the salt.
 
-Mezzara reached for the water jug. “You started at the wrong end.”
+“Your mum taught me to gut a perch on that boat,” I said finally.
 
-“Then I’ll begin again after food.”
+“She taught you to gut half a perch. You went green and she did the rest.”
 
-The small fish arrived on a dark oval plate, their skins crisp and gold, laid over fennel shaved thin enough to turn translucent at the edges. Preserved lemon shone between them. For a while the talk narrowed to ordinary negotiations: which fish had the fewest bones, whether Veslina had taken all the lemon, who wanted the last piece of bread while it was still warm. Ceret asked for it before she reached, and Mezzara pretended to think it over.
+“I was ten.”
 
-“This was our first table,” Ceret said when only tails and bright smears of oil remained on the platter.
+“You were twenty-three. I was there.”
 
-Mezzara looked toward the window. “No, the first one was against that wall.”
+Pell covered his mouth with his napkin.
 
-“It was this table. I remember the candle wobbling every time the kitchen door opened.”
+Mara picked a bone from her fish. “I thought you’d ask to buy it.”
 
-“There wasn’t a candle,” Veslina said. “It was afternoon.”
+“I was about to.”
 
-“It was dark.”
+“I know.” She laid the bone on the edge of the platter.
 
-“Because it was raining.”
+I could have managed eight hundred. Then I’d have had a boat down at the landing, and Sunday would have come, and I’d have called her to ask where she kept the fuel can.
 
-“It was night,” Ceret said. “We had spent all day moving Mezzara’s boxes, and the bottom came out of the one with the blue bowls.”
+“Does Len know about the latch on the motor cover?” I asked.
 
-“The bottom did not come out. The knot slipped.” Mezzara extracted a neat backbone from the last fish and placed it at the side of her plate. “Also, there were eight bowls.”
+“I showed him.”
 
-“Twelve,” Ceret said.
+“Good.”
 
-“Eight bowls and a blanket.”
+The boy came out of the kitchen with a broom. He swept the broken bowl into a dustpan and stood for a moment looking at the potatoes on the bread plate.
 
-Veslina pointed her fork at Mezzara. “A wet blanket.”
+“Those for me?”
 
-“Because you set it in a puddle.”
+“If you want,” said Pell.
 
-“To catch the bowl I saved.”
+“I get supper when we close.”
 
-“You saved no bowl. Ceret caught the stack against her coat.”
+“What are you having?”
 
-Ceret could see it as soon as Mezzara said it: her younger self kneeling on slick paving stones, a tower of blue ceramic pressed to her ribs, rain dripping off her chin. She had forgotten the weight of the bowls. She had remembered only Veslina laughing and Mezzara saying, with terrible calm, that the blanket would wash.
+He looked down at the pieces of bowl. “Soup, if there’s anything to put it in.”
 
-“We came in because we could smell grilled fish from the street,” Ceret said.
+Mara pulled the chair out with her foot. He checked the kitchen. The owner nodded from the doorway, then pointed a finger at the broom, which he leaned against the wall before he sat.
 
-“We came in because you wouldn’t let us carry another box before supper,” Veslina said.
+I lifted one of the cheeks out with the tip of my knife and put it beside his potatoes.
 
-“We came in,” Mezzara said, “because it was open.”
+“I know,” he said, and grinned.
 
-They considered these accounts.
+By the time the platter was down to bones, Mara had told us what she needed for school. Two white aprons, shoes with thick soles, a notebook she could get flour on. Pell offered her the notebook he’d bought to keep track of his household expenses. It had one page filled in. At the bottom he’d written *probably fine*.
 
-“All of that can be true,” Veslina said.
+Outside, Mara dug in her pocket for her keys. The boat key was on a cork float worn dark where her thumb rested. She worked it around the ring with her good hand and tucked it into a pocket by itself.
 
-“Not the candle,” Mezzara said.
+“Len’s coming at seven Sunday,” she said.
 
-Joia began to play before Ceret could defend it. Her thumb kept a soft, quick pattern on the lower strings while the melody passed above it, light enough that the clink of cutlery stayed part of the room. Ceret watched Veslina’s ears turn toward the corner. Mezzara rested both wrists beside her plate. At another table, a child stopped trying to balance a spoon on one finger.
+“I thought you were sleeping in.”
 
-No one at Ceret’s table spoke until the piece ended. Their applause joined the room’s, brief and warm. Joia nodded without standing and started another tune.
+“I’ll hand him the key and go back to bed.”
 
-The second tune left longer spaces between its chords. Ceret let her eyes settle on the candle. This one did wobble when Linette passed with a tray, though there was no kitchen draft anymore.
+Pell put his scarf on. One end was tucked into his coat and the other reached his knee. Mara straightened it for him.
 
-When Joia paused for tea, Linette cleared the first platter and brought the tomato salad. Mezzara caught Ceret looking at the white mark on her sleeve again.
+“Would you come to breakfast when you wake up?” I asked her.
 
-“Plaster,” she said. “I looked at a room this afternoon.”
+“Where?”
 
-Ceret expected the rest: a temporary room before another journey, a place to leave two cases while Mezzara worked elsewhere. “For how long?”
+“My place.”
 
-Mezzara spooned tomatoes onto her plate. “I hope for years.”
+“Can you make eggs?”
 
-Veslina bit into a strip of bread, apparently unsurprised.
+“I can make one egg. Pell can make the other two.”
 
-“Here?” Ceret asked.
+“Why am I working at your breakfast?” Pell said.
 
-“Three streets over. Above a cabinetmaker. The room has an east window, and the little alcove is wide enough for a table.”
+“Somebody has to tell us which part of the egg is best.”
 
-“I thought you still wanted to go north in the autumn.”
+Mara laughed. Then she thought about it.
 
-“That was four autumns ago.”
+“Eleven,” she said. “I might sleep till eleven.”
 
-“You said you’d never live where you could hear the same bells every day.”
-
-Mezzara’s mouth bent. “I said I would never live above the bell shop again. The apprentice tested them before breakfast.”
-
-Veslina covered a laugh with her napkin.
-
-“Oh,” Ceret said, and picked up the salad spoon. “Does the alcove get the morning light?”
-
-“Some. The building across the lane takes part of it.”
-
-“Enough for a lemon tree?”
-
-“Perhaps herbs. The sill is deep enough for pots.”
-
-“And the plaster?”
-
-“I leaned against the wall while the landlord found the key to the cupboard.”
-
-“Is the cupboard good?” Veslina asked.
-
-“We never found out. He had brought the cellar key.”
-
-Veslina brightened. “So there’s a cellar. Do you get a shelf in it? You could keep apples down there, or—no, you’d forget them. I would forget them.”
-
-Ceret began to offer the name of another street, another landlord, a sunlit top floor she had once passed on her way to the market. She stopped after, “There’s a building near—”
-
-Mezzara waited.
-
-“What do you want in it?” Ceret asked instead.
-
-The question seemed to please her more than Ceret had expected. Mezzara put down her fork. “A table I don’t have to clear before I eat. A cupboard that closes. Light enough to sew black thread without carrying the sleeve to the window. Two comfortable chairs.”
-
-“Only two?” Veslina asked.
-
-“Other people can sit on ordinary chairs.”
-
-“I have a green chair you can take.”
-
-“I said comfortable.”
-
-“It’s comfortable on the right side. It only leans if you sit on the left, and nobody has to sit on the left—”
-
-“It leans toward the door. I have sat in it.”
-
-Their main plates arrived while Veslina was still defending it. Linette carried the fish one at a time: the char with dark pepper and a bowl of glossy olives; the bream under a shell of salt that she opened at the table, sending up a clean thread of steam; the bass surrounded by roasted tomatoes, herbs, and small yellow potatoes. She turned each platter so the serving spoons faced inward.
-
-“The peppers are hotter at this end,” she told Veslina, already turning toward another table.
-
-They tasted each fish before returning to anything important. The bream was tender and sweet beneath its salt crust; the char left warmth at the back of Ceret’s tongue. Veslina discovered that she liked the green olives less on their own than she did in rice, and deposited two on Ceret’s plate without asking.
-
-“The someone,” Ceret said.
-
-Veslina drank water. “Yes.”
-
-Mezzara, occupied with a fish bone, said, “Try the middle this time.”
-
-Veslina arranged her fork and knife, then rearranged them. “I’ve been seeing someone. No, that sounds recent. We’ve been together for a while. They stay most nights. Nearly every night, except their early mornings are easier from their own rooms, so some weeks it’s four nights, and some—”
-
-“How long?” Ceret asked.
-
-“Since late winter. Properly. Before that, it depends what counts.”
-
-“Who gets to decide when it started?”
-
-“We do. Differently.” Veslina’s tail tip tapped once against the chair leg. “I wanted to ask whether they could come to supper sometime.”
-
-Ceret paused with a piece of bass halfway to her plate.
-
-Veslina went on at once. “Not every time. Not this table, I mean this table is fine, but I don’t mean they belong at every supper because that would make it a different—unless you wanted—”
-
-“Ceret is holding hot fish in the air,” Mezzara said.
-
-Ceret put it down. “I was wondering if they eat fish.”
-
-Veslina blinked. “They eat almost everything. Not fennel.”
-
-“Then the first plate would have been difficult.”
-
-“They could move it aside.”
-
-“What are they like?” Ceret asked.
-
-Veslina’s shoulders lowered. “Patient with kettles. Impatient with hems. They read the last page first, which I object to, although not enough to stop lending them books. They leave tea in every room.”
-
-“That’s what you do,” Mezzara said.
-
-“I leave cups. They leave tea in the cups.”
-
-Ceret laughed.
-
-“You’ll both understand when you see the windowsill.” Veslina rubbed her thumb over the edge of her napkin. “I wanted you to meet them. And I wanted this sometimes. Still.”
-
-Ceret had been ready with questions about work, family, how they had met, whether they treated Veslina well. They crowded behind her teeth. She asked none of them. “Do they know how much you talk during the quiet parts of songs?”
-
-“I don’t!”
-
-Mezzara looked toward Joia’s stool. “You whispered through half the last piece.”
-
-“That one was all gaps. You have to put something in the gaps, or you just sit there waiting for the next—” Veslina turned to Ceret. “You see why I need another person on my side.”
-
-“I’d like to meet them,” Ceret said. “Bring them one evening, if they can come.”
-
-Veslina smiled, not broadly, but for long enough that Ceret had time to notice. “All right.”
-
-“And some suppers can still be three,” Ceret added.
-
-“Please.” Veslina picked up her fork again. “That was the part I kept making worse in my head.”
-
-Mezzara passed her the char. “You’ve been trying to ask us since spring.”
-
-Ceret reached for an olive from Veslina’s plate, and Veslina tapped the back of her hand away with two fingers. “Ask.”
-
-“May I have the olive you don’t want?”
-
-“No. But you may have this one.” Veslina selected another, apparently identical olive, and set it on Ceret’s plate.
-
-Mezzara leaned back while Linette replaced their water. “What about you, Ceret?”
-
-“What about me?”
-
-“You’ve let us talk all night. You’ve told us nothing.”
-
-“Nothing has happened.”
-
-“Did they fix the window over your sink?” Mezzara asked.
-
-“Yes. In May.”
-
-“And the damp patch?”
-
-“Dry. Mostly.”
-
-Veslina tucked one foot beneath her chair. “Did you move your bed away from the cold wall?”
-
-Ceret looked at her. “Last month.”
-
-“Does your shoulder hurt less in the morning?”
-
-“A little.”
-
-“And the basil?” Mezzara asked.
-
-“Dead.”
-
-Veslina clicked her tongue.
-
-“It was a weak plant,” Ceret said.
-
-“You said it had survived two winters,” Mezzara said.
-
-Ceret drew a bone out of her bass and laid it carefully on the rim of her plate.
-
-“What did you put in the pot instead?” Veslina asked.
-
-“Mint. My sister gave me a cutting.”
-
-Mezzara looked up. “The one that tastes like pepper?”
-
-“No, the ordinary kind. She won’t part with the pepper one.”
-
-Veslina served herself another potato. Mezzara waited until she had finished, then said, “You were going to have supper with your sister on Thursdays.”
-
-“I do. When she isn’t working late. Her youngest has decided soup is an insult, so we eat a lot of bread.”
-
-“And the clarinet downstairs?” Veslina asked.
-
-“Upstairs. The boy knows six notes now.”
-
-“Last time it was four,” Veslina said.
-
-“The fifth was a difficult week.”
-
-They both laughed, and Ceret did too. Mezzara had kept count of the basil’s winters. Veslina had remembered the wall by her bed and the boy’s four notes.
-
-“I’ve been leaving work early on Tuesdays,” Ceret said. “Not early. On time. I walk home by the long street and buy whatever fruit is cheapest.”
-
-“What was cheapest this week?” Mezzara asked.
-
-“Small red plums. Sour ones.”
-
-“You like those,” Veslina said.
-
-“I’d forgotten.”
-
-Joia returned to her stool. She tightened one string, played a chord, and looked toward the kitchen hatch. Linette lifted a hand to say she had heard. The next set began with a slower tune, low notes opening beneath a plain melody.
-
-At Ceret’s table, forks settled. Veslina wrapped both hands around her glass. Mezzara’s ears inclined toward the music, and the candle traced a narrow line along the dark fur of her cheek. Ceret listened without trying to decide what the tune was about. Joia repeated the melody, changed two notes, and let the last chord fade under the murmur of the room.
-
-During the applause, Linette offered them honey cakes. They agreed to one plate and then, after Linette looked at the cleaned fish, two. Veslina claimed she could eat only half and finished a whole cake before the second song.
-
-Joia played three more pieces. Between them came the sounds the music had made room for: a chair easing over the floor, rain ticking at the window, someone near the kitchen laughing into a napkin. Veslina’s tail curled loosely around one ankle. Ceret’s lay warm against the leg of her chair.
-
-When Joia finally set the guitar aside, the room’s conversations rose by degrees. Mezzara lifted her teacup and frowned into it.
-
-“I never finished telling you about the room,” she said.
-
-“You reached the cupboard,” Ceret said.
-
-“Barely. I didn’t tell you the measurements.”
-
-Veslina leaned closer. “How wide?”
-
-“Five and a half paces, not counting the alcove.”
-
-“Your paces or the landlord’s?” Ceret asked.
-
-“Mine. His were enormous and he kept stepping on the hem of his coat.”
-
-Veslina moved the candle toward the center of the table. “Say this is the window.”
-
-“That is the alcove,” Mezzara said. “The window is the sugar bowl.”
-
-“Then where’s the warm wall?” Ceret asked.
-
-Mezzara shifted the cups aside and laid one hand flat beside Ceret’s plate. “Here. The bed would go along it, and the table would face this way...”
+“Come at twelve,” I said. “I’ll get the buns.”

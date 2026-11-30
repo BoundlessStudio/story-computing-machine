@@ -1,335 +1,143 @@
----
-title: "A Crown for the Endless Fire"
-slug: "a-crown-for-the-endless-fire"
-created: 2026-08-09
-created-at: 2026-08-09T15:32:15-04:00
-canon: false
----
+My father had always told me that if I dropped a tool down a hole, I should let it go. I took a rope after him. I thought he might appreciate the distinction.
 
-# A Crown for the Endless Fire
+The rope got me as far as a flight of steps cut into the rock. I followed them down until I came out beneath the mountain and found a woman standing on a bridge above an endless fire. She wore a crown of antlers with candles burning at some of the tips. Wax ran down the tines and collected in the hollows above her ears.
 
-By the last surveyed gallery, my lamp flame had begun leaning uphill.
+She looked at my rope.
 
-That was wrong. The mine drew from the upper vents in summer. Air should have slipped past my cheek toward the deep headings, cool enough to keep sweat from my collar until I reached the winzes. Instead it climbed out of the abandoned lower cut with a dry, mineral taste, as if the mountain had taken breath through hot teeth.
+“How much have you got?”
 
-I was the mine's ventwright, so I sent the last two muckers up and tied a red rag across the gallery. They objected because muckers object to any order that leaves someone else below. I told them I was checking a blocked vent, which was true as far as it went, and made them repeat that no one was to follow before morning.
+“Eighty feet.”
 
-Then I went down alone.
+“Good. I’ve been meaning to hang a curtain.”
 
-I carried two water skins, chalk, three iron wedges, a claw hammer, smoke cups, a folded neck cloth, and one rope. The rope was my return route. I doubled it around a stone horn at the top of the lower slot and fed both ends through my belt ring as I descended, so I could pull it free and take it home if the slot behaved. It did not behave. Heat came in fits. Each time the air stilled, the rock around me warmed; each time the draft rose, grit whispered upward past my ears.
+Below her, flames rose out of flames. I could see a long way down between them, far enough that the blood went out of my feet, and everywhere I looked there was more fire.
 
-At the bottom I struck a smoke cup. The gray thread flattened against the floor, hesitated, then fled back the way I had come.
+Then someone on the far side coughed twice and spat. I’d heard my father do that every morning of my life.
 
-“Blocked beyond,” I said, to learn whether the cut threw my words back. It did not.
+“Dad?”
 
-The cut narrowed past any survey peg I knew. I went sideways for forty paces, paying rope behind me. Old chisel work showed under black glaze. The last seam had a pale crust around it, salt or something that only looked like salt, and the air leaking through was hot enough to tighten the skin across my knuckles.
+“Go home, Nell.”
 
-Beyond that seam, the mountain stopped.
+There were four people with him on a shelf of rock. I recognized Ivo by the lamp tied to his helmet with pink ribbon. His daughter had done that. Someone was lying down with a coat over his legs.
 
-My lamp showed a black bridge, rail-less and no wider than two outstretched arms, running perhaps thirty paces into a gulf. It reached a square opening in the far wall. Beside that opening, an iron shutter stood closed across a shaft mouth.
+The woman stood at the edge of the solid part of the bridge. Between her and the miners, six stone arches hung above the fire. I say hung because I could see right through them. Where the candlelight touched the stone, it was solid enough to show the marks of a chisel. Everywhere else it was as thin as breath on glass.
 
-Below the bridge was fire.
+The woman took a step toward my father. A flame guttered. The stone at the toe of her boot turned transparent and her boot went through it. She drew her foot back.
 
-I could not see what burned. There were no beds of coal, no timbers, no floor. Flame moved far beneath me and close beneath me at once, folds of orange and white passing through a depth my eyes could not settle. It filled the gulf in both directions beyond my lamp. When I leaned out and looked down, the light went on until smoke and glare erased distance. I dropped a chalk chip. It flashed once, fell past sight, and gave me no sound back.
+“How long have they got?” I asked.
 
-At the bridge’s center stood a woman.
+“You see that white line on their wall?”
 
-Her boots were planted on a six-pointed mark. Both hands gripped a hooked iron pole set against the stone. An antler crown pressed into a thick pad around her head and neck. Exactly six candles burned in iron cups along the antlers, which swept forward and out past her shoulders so that every cup hung at the edge of her sight. Their flames did not gutter in the furnace breath. Four bent toward the far wall. One stood high and thin. The candle third from her left leaned toward me and burned blue-white at its base.
+It was a stripe of chalk about a foot below my father’s boots.
 
-The bridge shivered. Not much. Enough to blur the woman’s outline and set my teeth together. Her knees gave, caught, and held.
+“I had your father mark it when they landed,” she said. “The fire was twenty feet below it.” The tips of the flames were a yard shy of it now.
 
-“Water,” she called. No greeting. Her voice carried raggedly over the low rush below. “Have you got any?”
+I unwound the rope. “Can anyone catch an end?”
 
-“Two skins.”
+“I can,” Dad called. “Ivo could climb it. Pete’s got two broken legs. I’m holding his coat closed because he keeps trying to see how bad they are.”
 
-“Where are you standing?”
+“I’d like to know,” said Pete.
 
-“Near abutment. Mine side.”
+“You’d like it less than you think.”
 
-“On the pale seam or behind it?”
+I held out my lamp to the woman. “Will this work?”
 
-I looked down. One boot had crossed the crusted line. “Behind now.”
+She put a hand under it. The yellow light fell straight through her fingers. I could see the bones.
 
-She shifted one hand on the pole. The antlers dipped with her head, and her shoulders jerked as if someone had hung a new weight from them. “Good. Water first. Then smoke at that seam. Don’t seal it.”
+“The bridge takes years,” she said. “One to an arch.”
 
-The water I could send at once. What to do about the seam was my trade, and I did not take orders on it from a stranger.
+“Whose?”
 
-I looped my return rope through the neck of one skin, went flat, and pushed the skin along the bridge. At eight paces the heat through the black stone forced me back onto my knees. I flicked the skin ahead. It skidded to within a pace of the central mark; she pinned its loop with the hooked pole and dragged it to her boots without moving them. She worked the loop off the neck with the hook, and I drew my rope back.
+“Mine so far.”
 
-She drank badly: too fast, coughed, held the skin against one cheek, drank again.
+Up close I could see that several of the candles had burned down to little black nubs. The antlers grew from her head. The skin around their bases was shiny and stretched.
 
-“Small pulls,” I said.
+She bent toward me. “If you’ve a whole year to give, put your thumb on a bare tip and say ‘one.’ You’ll have a candle. Keep your hand steady. It hurts enough that you’ll want to pull away.”
 
-“Come wear this and show me how.”
+“Take mine,” Dad called.
 
-I lit another smoke cup at the pale seam. The smoke drew into it, then split. Most ran upward into the mine. A smaller strand crawled under the bridge lip and vanished along the third of six dark ribs I could see beneath the deck. Those ribs ran the bridge’s length into sockets at either wall. The third had a bright crack just beyond the near abutment.
+“You’re on the wrong side,” said the woman.
 
-“Your bypass is shut,” I called, pointing to the shutter beyond her.
+“I can hear you fine from here.”
 
-She drank once more before answering. “Jammed after the tremor.”
+“So can I,” she said. “It’s been a long afternoon.”
 
-“How long?”
+I climbed out beside her. Behind us, the bridge was ordinary grey stone all the way to the steps. She had put herself between the fire and the way home. For the first time I wondered what would happen to her after the candles burnt down.
 
-“Long enough.” She pressed the water skin against the back of her neck. Beside her boots lay a curved wick knife and another neck pad, black with sweat. Scorch marks crossed the center stone in short old arcs. “Smoke going under third?”
+“How many years have you got left?” I asked.
 
-“Some. Crack in it.”
+She tipped her head so I could reach the first bare tine. “I tried for a candle before you came. I got a drop of wax.”
 
-She shut her eyes for one breath, no more. “That rib’s cup went out.” Her breath caught. “Came back blue.”
+Dad called my name again. I knew the tone. He’d used it when I was nine and he’d found me on a roof with no idea how to get down. He’d used it the previous Sunday, when I’d told him I’d taken a job keeping the books at the mill. I’d said I wanted to work somewhere with windows. He’d asked what he was supposed to do with the second lunch tin.
 
-I almost asked how a cup could follow a rib, but the question would not move any air. “Counting from your left?”
+I put my thumb to the antler and said, “One.”
 
-She touched the blue-white flame’s iron stem, then pointed her pole toward the cracked rib. The flame leaned toward me as the hook passed below it.
+It felt like shutting my hand in a door. When I took it away, a candle as long as my finger stood on the tine, with a bright, straight flame. Beneath it, the nearest arch came up grey and solid. A chip of stone fell from its edge. I watched it fall until it burned.
 
-“Direction is heat?” I asked.
+“One,” I said again.
 
-“Hot end.” Her next breath stopped halfway. She forced it out. “Blue’s bad. Stone going soft. Dark’s worse.” Another breath. “Don’t let one go dark.”
+By the fourth I knew enough to tuck my other hand into my coat so the woman couldn’t see it shaking. By the fifth she had put her hand on my elbow. The fire touched the chalk line. Across the gap, Dad and Ivo lifted Pete between them in his coat.
 
-I watched the other five while she breathed. The high thin flame was the fourth cup, next to the blue one. If the third rib was failing, the fourth would be carrying for it. Height for load, then.
+I reached for the sixth tine and the woman caught my wrist.
 
-Her shoulders jerked again, and the antlers dipped toward her chest though nothing had touched them. She hauled them upright. “These get heavier when the six disagree.”
+“Look behind you.”
 
-The gulf brightened. All six flames lengthened, and the bridge’s hum climbed through my palms. The woman folded lower over the pole.
+The fire had reached the underside of the bridge. Through a widening crack in the old stone, I could see a reach of flame so white it made my eyes water. The steps were three strides away. As I watched, they became four.
 
-I knew leaking seams. A leak robbed a shaft of draw; close the leak, make the air take the proper road. She had said not to seal it. I did not mean to seal it, only to narrow it. The pale seam would take my middle wedge. I wrapped my hand, set the iron point, and drove it twice.
+“You’ll need a year for that too,” she said.
 
-The smoke thread shrank.
+I looked across at Dad. He had Pete by the shoulders. His trouser cuff had caught fire and he couldn’t put him down to slap it out. Ivo stamped on it for him and nearly went over the edge.
 
-For half a breath, I felt right.
+“Can you make the far arch and hold it long enough to get them here?”
 
-Then the third and fourth candles stretched higher than my hand. Blue-white climbed the third wick. A sound like a bow drawn across a copper rim came from under the bridge. The woman’s pole skated. One antler tip struck her shoulder, and she dropped to a knee without leaving the mark.
+“Yes,” she said. “I can do that.”
 
-“Out,” she said.
+I gave her the sixth year.
 
-I was already on the hammer. “Two more and it seats.”
+She walked out and the arch gathered under her feet. Dad and Ivo brought Pete onto it. I met them there and took the shoulders from Dad. Pete was heavier than I expected. Halfway back his coat tore and he grabbed my collar with both hands.
 
-“Out. Now.”
+“How bad is it?” he asked me.
 
-I reversed the hammer and pulled. The wedge had taken a blue temper, and the seam held it as if pinched. I struck sideways once, twice. On the third blow it sprang free and spun toward the gulf. I caught it between both gloves, losing a strip of skin through the leather, and rolled away from the opening.
+“You’ve ruined a perfectly good coat.”
 
-The seam inhaled. Smoke spilled under the lip again. The tall flames shortened one after another, but the third kept its blue root.
+“It’s your father’s.”
 
-“I narrowed the wrong relief,” I said.
+“Then I’ve got some good news for you.”
 
-“Yes.”
+We got him onto the old grey stone. The other miners crowded up behind us. Dad came last, with one trouser cuff burnt black and the woman keeping pace at his elbow. He saw the gap to the steps. Then he saw me reach up.
 
-There was no satisfaction in it. She was busy levering herself upright.
+He took my hand and moved it out of the way.
 
-I set the warped wedge on bare stone where it could cool. “The shutter takes these surges?”
+“You said I was on the wrong side,” he told the woman.
 
-She nodded.
+She bent her head.
 
-“And with it shut?”
+His thumb touched the antler. “One.”
 
-She adjusted the pad with two fingers. The pole shook against the deck. “I spread them. Across the six.” A breath. “Badly now.”
+A little wax came out, scarcely enough to run. It caught fire. The flame was the size of the one you get on a match just before it goes out. Across the gap, a single paving stone hung in the air.
 
-“Can you leave the mark?”
+Dad stared at it. So did I. I could hear Pete breathing through his teeth.
 
-She looked at the six flames instead of me.
+He turned his hand palm up. I put mine in it.
 
-“Right,” I said. “Third rib first.”
+“Let me,” I said.
 
-“Water,” she said.
+He held it steady while I gave the seventh year. The little flame burned alongside mine, and the stone it lit was the first one he put his foot on.
 
-I pushed the second skin out along the stone. This time I crawled ten paces before sending it, counting the bridge pulses through my elbows. It slid almost against her pole; she stopped it, wet the spare pad, and shoved the cool cloth under the crown’s rear band. A hiss came from damp wool. Her face eased for perhaps three breaths.
+Ivo and I carried Pete up the steps. On the first bend I looked back. The woman with the antlers was still standing on the bridge. She had her face tipped up toward us, and through the tines I could see the bare rock of the mountain ceiling.
 
-“What do I call you?” I asked.
+“Come on,” I said.
 
-“Lemra.”
+She looked down at her feet. I don’t know how long she’d been standing there. She lifted one boot, set it down on the new stone, and came after us.
 
-“Uldek. I can sling the cracked rib at its root. Then I cross and work the shutter.”
+My father lived until February. He packed my lunch for the mill every morning he could get down the stairs. The first day he couldn’t, I brought the tin up to his room and we shared it on the bed. He took the half with less cheese. I saw him do it and traded with him while he was looking out the window.
 
-“With what line?”
+The woman came to the funeral in a hat she’d made herself. It was about three feet wide. Nobody sitting behind her could see a thing, so I moved over and made room for her in the front.
 
-I put my hand on my return rope.
+Afterward we went back to the house. I brought out the second lunch tin. Dad had taken to keeping his screws in it, and under the little paper packets he’d written his name in pencil. I washed it out and put the last of the sandwiches inside for her to take home.
 
-Her gaze followed it back to the narrow cut. “Any other way up, your side?”
+She opened it on the doorstep and checked.
 
-“Not on mine. Yours?”
+“You’ve given me both halves,” she said.
 
-“Service stair. Longer.”
-
-“Sound?”
-
-“Last week.”
-
-I crawled back into the slot and pulled one end of the rope. It rasped over the stone horn above, then fell around my shoulders in a warm, dusty coil. Once it was down, the direct ascent was gone. I found the midpoint by matching ends, laid the rope across my knee, and cut it with my belt knife. Two lines would brace both sides of the split rib’s saddle. Neither would reach the horn again.
-
-“Return route spent,” I said.
-
-“I heard.” Lemra had turned one ear toward the dragging rope. “Third dropped a finger. When you pulled.”
-
-“Then watch it. Tell me if it rises.”
-
-“I’m watching the blue.”
-
-At the bridge root, black scale hid two deck mouths beside the third rib. I scraped them clear. Each opened into a U-shaped maintenance chase: down around one side of the rib’s saddle, then out through a slot in the near abutment face within my hammer’s reach. A worn stone eye sat between each mouth and its matching slot. The crack lay between the two chases and opened and closed by the width of a fingernail. Chalk dust vanished into it with every opening.
-
-I tied one of my small sound wedges to the first rope end as a messenger and dropped it point-first through the inner mouth. It rattled around the saddle. The tip appeared in the matching face slot; I caught it with the hammer claw and drew the rope through until it made a full sling beneath the rib. I brought both ends into the stone eye and hauled. The crack stopped breathing so widely.
-
-The bridge tremor changed. Lemra struck the deck once with her pole.
-
-“What?” I shouted.
-
-She pointed to the crown. The blue-white base had narrowed.
-
-I set the first knot and tied my other small sound wedge to the second line. The next furnace surge came without warning. Flame rolled up the gulf wall. The seated rope snapped taut across my palm; the bridge lifted under my braced knee, then dropped. Lemra said something I could not hear.
-
-“Dark?” I yelled.
-
-She shook her head hard, regretted it, and bent under the antlers. Two fingers pointed toward the outer edge. The fifth candle stood lower there.
-
-“Sounder side?”
-
-One sharp nod.
-
-I fed the wedge through the outer mouth. When it appeared at the second face slot, I clawed it out and drew the rope around the other side of the saddle. I shifted its hauling end to the outer side of the stone eye, where Lemra had pointed, then tensioned and seated the second knot. The rope tremor steadied into three distinct beats: pull, rest, pull. The cracked rib no longer rang alone.
-
-I crawled upright. Both rope halves remained under the bridge, already browning where heat touched them. There would be no taking them back.
-
-“It will hold for a crossing,” I said.
-
-“One?”
-
-“Mine first. Yours if the shutter takes.”
-
-“If it doesn’t?”
-
-I checked the far opening, the thirty paces of bare stone, the fire. “Then I come back before the sling cooks.”
-
-She checked the blue-white flame again and said nothing.
-
-I wrapped my burnt palm and went low. The bridge had no rail. Square rail sockets along its edges held nothing but black scale. I kept three points against the stone. At the sixth pace, heat pressed through my boots. At the tenth, the fire below opened white lanes inside the orange, and awe took my count away. I could see no bottom, no fuel, no wall closing under us. Just motion going down past what sight could keep.
-
-“Uldek.”
-
-Lemra’s voice brought back the bridge. I was at twelve.
-
-“Outer edge.” The hook swept out over the side she had pointed to at the sling. “Less load.”
-
-I shifted two steps toward it, until the drop was an arm’s length from my hip. The vibration softened.
-
-At the central mark there was not room for dignity. Lemra could not move her boots. The antlers spread wider than her shoulders, six iron cups burning above them, and I had to pass beneath the lowest tine without touching crown or woman. I went on one hip along the outer edge. She lifted the hook clear. I wet my sleeves from a skin at her boot. A drop rolled off my cuff and across the bridge, steamed, and disappeared before reaching the side.
-
-“Neck?” I asked.
-
-“Later.”
-
-“Can you keep the mark for sixty pulses?”
-
-“Stop counting me.”
-
-“Forty, then.”
-
-“Open the shutter.”
-
-I passed her and crawled the remaining fifteen paces. The far abutment was hotter. Three crown flames leaned after me. The shutter covered a side chimney cut upward through the wall. Its lifting bar had jumped its guide and bitten into a lip of softened stone. I struck smoke beneath it. The smoke flattened toward the bridge instead of rising into the chimney.
-
-“Jammed at the guide,” I called.
-
-Lemra lowered the pole, listening through it.
-
-I set my smallest wedge under the bar and lifted until the shutter opened one finger. Air screamed through. The bridge tone rose instead of falling.
-
-Lemra chopped her hand down.
-
-I stopped. “One finger open.”
-
-She held up two, pointed to the high candle on her right, then crossed her wrists.
-
-“Two ribs crossed in load?”
-
-She shook her head and struck the pole twice against the bridge, the second blow harder. The two high flames were not equal; one fluttered at twice the other’s beat.
-
-“Twisting,” I said. “It wants more at the far jamb.”
-
-Her shoulders sagged once in assent.
-
-I let the shutter settle half a finger, moved the wedge to the far side of the bar, and lifted there. The opening widened crookedly—one finger at the near jamb, two at the far. The shriek became a rough draw. Smoke tore upward. Behind me the bridge dropped from a copper whine to a bass hum.
-
-“Color?” I called.
-
-Lemra looked from flame to flame. “Third—still blue. Less. Sixth amber edge.”
-
-“I need the bar clear of the lip.”
-
-“Small.”
-
-“How small?”
-
-She held thumb and forefinger apart, changed her mind, narrowed them to the width of the wick knife lying at her feet.
-
-I worked by that measure. Lift the bar a knife-width. Wait through three bridge pulses. Move the wedge. Test smoke. Each gain strengthened the chimney draw, but twice the third rib complained through the rope sling and Lemra signaled me back. On the second retreat she did not speak. She touched the blue candle’s cup, then put her fist against her throat. I lowered the shutter until she could lift her chin again.
-
-The next trough in the fire came as a dimming rather than silence. The orange folds sank somewhere below sight. The bridge vibration ran down through my soles and thinned.
-
-“Now,” Lemra said.
-
-I drove the wedge under the bar, put my shoulder to it, and freed the guide from the stone lip. The shutter jumped. I caught its chain before it could fly fully open and wrapped the chain twice around my forearm. Heat bit through the wet cloth.
-
-“Three fingers,” I said. “Holding three. Check one through six.”
-
-Lemra looked up and to each side, cup by cup. “One amber. Two amber. Three—” Her mouth stayed open, but no word came. She pointed to the third cup.
-
-Its flame had gone upright and orange at the edges, blue no longer visible.
-
-“Three amber,” I said for her. “Four?”
-
-She touched four, then five, then six, giving one nod at each. All six flames stood straight and amber. None stretched above the others.
-
-The bridge reached the bottom of its vibration. For a moment the rope sling under the third rib hung without quivering. The six flames stayed upright and amber. Then the next pulse came, smaller and even, and traveled through all six ribs together without bending them.
-
-Lemra waited through it. She waited longer than I wanted, eyes moving over each flame while the chimney drew a steady hot wind past me. At last she put down the pole and took up the curved knife. One hand slid beneath the crown’s iron band, the other loosened a rear catch hidden in the wet pad.
-
-“Stay there,” I said. “I’ll take weight when I reach you.”
-
-“No.” The word came cleanly now. “Keep the shutter where it is.”
-
-She bent her knees, lifted the antler crown with both hands, and set it into a low stone cradle beside the central mark. No flame jumped to her skin, to the bridge, or to me. The six candles simply shortened in the improved draft. Lemra capped them one by one with the bowl of the wick knife. Six threads of smoke drew toward the far chimney.
-
-Without the crown she swayed as if the bridge had risen under her. Then she sat down hard and pressed both hands to the sides of her neck.
-
-“Forty,” I called.
-
-“You stopped counting.” Her voice was fuller but rough.
-
-“I lost it at the shutter.”
-
-“Open it one more knife-width. Slow.”
-
-We left the shutter at four fingers on the far jamb and three on the near, its chain locked around a stone cleat. The bridge hum stayed low. I crossed back to Lemra, and she showed me how to lash the crown’s cradle closed without touching the hot cups. Both rope slings remained seated in their near-root stone eyes. At the far landing she pulled a maintenance chain. Iron lattices dropped across both bridge mouths, their descent visible through slots in the deck. We pinned the far chain and chalked the pin.
-
-Then we took the service stair.
-
-It was longer than my direct route by enough that I complained twice. Lemra complained five times: about the stair pitch, about my pace, about the makers putting rest niches on the hotter side, and twice about the water being warm. At each fork she chose the landing; whenever the stair warmed, I tested the wall seams. We stopped three times to wet her neck pad and once to retie my palm.
-
-At the stair head, the first junction where the air ran cool, she sat with her back to the wall while I unwrapped the soaked neck pad. The skin beneath was bruised in two branching lines, and along the pad’s edge it had reddened and blistered in three places. I folded my clean cloth into a broad collar, wet it with some of what remained in the second skin, and held it while she tied it loosely.
-
-“Too tight?” I asked.
-
-“It pulls on the left.”
-
-I shifted the knot.
-
-“Now it’s on the burn.”
-
-“You have several.”
-
-“That does make your work harder.”
-
-She drank, this time in small pulls.
-
-On the junction wall I drew the closure mark and wrote beneath it: BRIDGE SHUT. THIRD RIB ROPE-SLUNG. SIDE SHUTTER HELD UNEVEN, FOUR FINGERS FAR, THREE NEAR. NO ENTRY.
-
-Under materials spent I added one return line, cut into two slings. Under materials retained I listed two good wedges and one heat-bent wedge, not for reuse. I had carried the warped one up in my tool wrap so no other ventwright would drive it into a seam and call it sound.
-
-Lemra leaned over the list. “One full water skin.”
-
-“Consumed in service.”
-
-“By me.”
-
-I chalked it the way I had said it.
-
-She took the chalk from me and added a clean neck pad to the replacement list. Then she gave the chalk back and asked where I had put the second skin.
-
-It was beside her boot. I pointed. She picked it up and finished what was left.
+“Yes,” I said. “I meant to.”

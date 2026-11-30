@@ -1,0 +1,106 @@
+{
+  "tasks": [
+    {
+      "arm": "plain",
+      "pid": "s1-001724",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c005",
+        "c002"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-003379",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c003",
+        "c007"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-006624",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c010",
+        "c008"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-012413",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c005"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-012928",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-013320",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c004",
+        "c003"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-014054",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c007",
+        "c014"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-015203",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c004",
+        "c001"
+      ]
+    },
+    {
+      "arm": "plain",
+      "pid": "s1-019496",
+      "slot": 1,
+      "order": 1,
+      "sides": [
+        "c015",
+        "c010"
+      ]
+    }
+  ],
+  "request_sha256": "2431a5dbd587b42dc83c937af24dc9785891a403273390f9ea072d72a3ac90ab",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:41:06+00:00",
+  "finished_utc": "2026-11-27T17:41:14+00:00",
+  "attempt": 1,
+  "raw": "PAIR p001 two fairly\nPAIR p002 two fairly\nPAIR p003 two fairly\nPAIR p004 two sure\nPAIR p005 one fairly\nPAIR p006 two fairly\nPAIR p007 one toss\nPAIR p008 two fairly\nPAIR p009 one toss",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "0fe17037-1459-4b1b-9b9d-b11042baa4ab",
+  "duration_ms": 3175,
+  "stop_reason": "end_turn"
+}

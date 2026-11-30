@@ -1,0 +1,16 @@
+{
+  "prompts": 96,
+  "comparisons": 3,
+  "unique_accepted_requests": 1106,
+  "accepted_writer_requests": {
+    "full-writer": 442,
+    "single-plain": 96,
+    "single-brief": 96
+  },
+  "pair_ballots": {
+    "single-plain": 384,
+    "single-brief": 384,
+    "minimal-repair": 156
+  },
+  "ballot_table_sha256": "969aacd00a058e461919ccde5896a8ff02e182d40fccb9f5a95e32ff0ce17664"
+}

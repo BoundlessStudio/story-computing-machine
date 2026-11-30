@@ -1,385 +1,161 @@
----
-title: "The Way Around"
-slug: "the-way-around"
-created: 2026-08-26
-created-at: 2026-08-26T08:00:10-04:00
-canon: false
----
+Tavi’s application to the Explorers’ Hall came back with a note in the margin.
 
-# The Way Around
+*The examiners agree that the shot was impossible. This is why we are asking where you concealed the second arrow.*
 
-At the mouth of the Azhra Labyrinth, Ivara aimed away from the door.
+She brought the letter to the desert to use as kindling. On their third night Nesh caught her smoothing it out beside the fire.
 
-The bow nearly spanned the sandstone slot. Its upper limb scraped a sunlit wall; its lower tip hovered beside Tressa's boot. Ivara set her shoulder against the opposite rock, weathered green cloak bunched over a dust-brown leather coat, and drew until the string pressed a line into her bracer.
+“It has their seal on it,” she said.
 
-Mazin, a coil of rope over one shoulder, flattened himself around the water skins. “If it comes back at us, I want it recorded that I objected.”
+“So does a bill for your dues.”
 
-“If it comes back,” Ivara said, “duck.”
+“I’m keeping that too.”
 
-Tressa had already opened her ledger. “I will not record that as a safety plan.”
+At dawn they found the mouth of the labyrinth. Three stone lintels leaned against one another in a hollow, far below the level of the surrounding sand. A copper notice hung from the lowest lintel. Somebody had taken the trouble to translate *entry forbidden* into six languages. The last translator had added, in small letters, *this includes you*.
 
-Ivara smiled without looking at either of them. A shelf of stone hid the old entrance latch. The arrow had no clear road to it, only a pale patch on the left wall, a dark chip high on the right, and the narrow breathing slit above the door. She could feel the shot anyway: not as a line, exactly, but as three small certainties waiting for one another.
+Nesh read it twice. “I always think that’s a nice touch.”
 
-She released.
+They left his aunt at the winch above the hollow. She’d lent them the mule and most of the rope, and had extracted a promise from Tavi that if they found the golden throne, Tavi would check whether it could come apart before trying to bring it up.
 
-The blunt head struck the pale patch, skipped upward with a sound like a snapped cup, kissed the dark chip, and vanished through the slit. A heartbeat later, iron clacked behind the sealed door. Sand poured from its seams. The stone sank into the ground.
+“We’re looking for the bronze seal,” Tavi had told her.
 
-Mazin peered after the arrow. “And when we want out? Does it open from in there?”
+“That should come up in one piece, then.”
 
-“I'll shoot it open again.” Ivara slid through before the sinking slab could reconsider.
+The seal belonged to the ruler of a city called Orra, back when the desert had a sea. A hundred years of explorers had looked for it. The Hall’s own map showed their progress in little diminishing dashes, ending at a gate that could only be unlatched from the far side.
 
-Tressa lingered long enough to touch both impact marks. Brown hair had escaped Ivara's braid and stuck to her damp cheek; she pushed it back while waiting for the verdict.
+Tavi stood at the gate and shot down a side passage. The arrow ticked off a flint nodule, went through a crack no wider than her little finger, and lifted the latch.
 
-Tressa wrote. Her pencil made a dry, stingy noise.
+Nesh pulled the gate open. “Where did you conceal the second arrow?”
 
-“Well?” Ivara asked.
+She’d been waiting three days for him to say that. She went through grinning.
 
-“Two observed deflections. One concealed impact.”
+Beyond the gate, the passages stopped behaving like passages. They found a flight of steps with worn treads on the underside. A doorway six inches high let in a wind strong enough to blow sand into their eyes. Nesh knelt to look through it and very quietly asked Tavi to take hold of his belt.
 
-“You could write impossible.”
+On the other side, three miles away, his aunt was hanging her washing on the winch.
 
-“I could also draw you taller.” Tressa stepped into the dark.
+Tavi could see her own shirt billowing from a peg. She shot an arrow through the tiny doorway. Aunt Ren’s shout came from just the other side. “If that’s you, you’ve put a hole in your shirt.”
 
-The door opened on stairs too steep for comfort and too clean for a ruin. Their lamps found treads, a wall, and then nothing. Above, the afternoon remained a hard blue strip between the cliffs. Below, the dark took the lamplight a few treads down and gave none of it back.
+The next doorway was painted on a solid wall. Tavi sent an arrow through the paint with survey cord tied behind the head. The arrow lodged somewhere they couldn’t see. For as long as the cord ran through it, the painted doorway stood open.
 
-Ivara retrieved her arrow from the latch and led them down.
+Nesh stuck his head in. Tavi heard him laugh once, in disbelief, then cough.
 
-The warning pillar outside had called the labyrinth forbidden in three surviving scripts. Tressa had copied all three, then sketched the whole entrance while the light was good. Mazin had propped the water skins against a squat dark stone beside the door, moved them again when it proved hotter than the air, and read the row of older expedition marks cut beside the pillar. He had asked why people who wanted to be great explorers so often began by ignoring dead ones.
+He came back with snow in his hair.
 
-Ivara had not answered. Tressa's signed account could carry a find past tavern disbelief and into the expedition halls, where the wall maps held names she had known since childhood. Those names crossed white wastes, drowned archives, cities under roots. None belonged to a hunter hired to fetch other people's relics from places already measured.
+Tavi put a hand through. Snow fell on her fingers. Far below, dark trees grew along a shoreline shaped exactly like the crescent of dunes they’d crossed that morning. She had the peculiar conviction that she could walk down to the shore and spend the rest of her life in a country nobody at home had ever heard of.
 
-She needed one place the maps had failed to contain.
+Nesh reeled in the cord. The doorway closed on a few white flakes, which melted on the floor.
 
-The stairs ended at a sandstone shutter. Its release lay beyond a gap no wider than two fingers, around a bend in the wall. Ivara knelt, laid her cheek to the stone, and listened while Mazin tapped the far side with a knife pommel.
+“We have enough to take back,” he said. His voice had changed. “Tavi, I can draw this. I can draw how it works.”
 
-“Again,” she said.
+That was when she saw the bronze disk across the chamber. It was as wide as a saucer, green at the edges, with a crowned woman stamped into its face. The woman’s nose was rubbed nearly flat, exactly as it was in the print Tavi had pinned up over her bed at fourteen.
 
-He tapped.
+“I can get it from here.”
 
-She sent a narrow arrow through the gap. It scraped once out of sight, struck something with a bright metallic note, and the shutter folded downward in four slabs.
+Nesh caught her sleeve, a half second after she let go.
 
-Beyond it, rings filled the earth.
+The arrow threaded an opening in the disk and knocked it from its socket. Tavi heard it land. Then she heard something much heavier begin to turn.
 
-They were not wheels. Some stood on edge, some lay flat, some entered the walls and continued on the other side. The nearest was broad enough for a wagon road. The farthest rose through the lamplight until its curve disappeared, suggesting a circle large enough to cup a city. Each ring was built of close-fitted blocks scored with shallow channels. Dust lay everywhere except inside those channels.
+The far wall sank into the floor.
 
-Mazin lifted his lamp. “You wanted something that wouldn't fit in the ledger.”
+Below them lay Orra. Terraces of white houses ran down to a harbor crowded with ships. There were washing lines overhead and hundreds of people in the nearest square, all looking up. Above the harbor stood a wall of water so tall that Tavi could see the undersides of fish in it. A ship hung upside down near the crest.
 
-Tressa turned a page. “I brought more paper.”
+For one breath the water held still. Then the ship fell.
 
-Ivara laughed, and the rings gave the sound back from places too distant to see.
+A woman on the landing below them swore and charged up the stairs. She wore a carpenter’s apron, and she had a wooden mallet in her hand. Nesh backed up so fast he sat down.
 
-They followed a ledge between them. The route curled downward, passing square windows that looked only onto stone. At the third window, a slab sealed the ledge from wall to wall. Somewhere beyond it, a loose chain ticked in a draft.
+“Who pulled it?” the woman asked.
 
-Tressa put a hand on Ivara's quiver. “We have enough. The size, the construction, the entrance mechanisms. We leave, bring a lawful party, and return.”
+Tavi held up her bow.
 
-“With whose claim?”
+“Pick it up, then.”
 
-“Ours, if we stop shooting open locks. Two doors forced already. Any hall that wants this find will call that looting.”
+Tavi ran across the chamber and scooped up the disk. The woman took it from her and tried to shove it back into its socket. With each turn of the buried machinery the socket narrowed. She hit the disk twice with her mallet. On the second blow the mallet bounced out of her hand and went over the rail.
 
-“A lawful party brings its own names.” Ivara eased Tressa's hand away. “They'd put mine at the bottom. If they put it anywhere. Listen, that chain's a latch.”
+“That held the sea?” Tavi asked.
 
-“You cannot see the chain.”
+“It held the whole afternoon.” The woman got both hands on the disk and leaned into it. “We were supposed to stay here until they finished the stair.”
 
-“I don't need to see it. You're here to write down what I do.” It was out before she heard it. “I mean, so they'll believe it. So somebody will.”
+“What stair?”
 
-Tressa opened her ledger to a clean page and wrote the hour at the top.
+The woman jerked her chin toward the square. At its far end two pillars rose from the paving. Between them was a drop into the street below. A little girl sat on one of the pillars, her feet bare and tucked up, as if she’d jumped there on a dare and was waiting for someone to lift her down.
 
-Ivara nocked the recovered narrow shaft. The expected route bent left off the ledge, glanced from the window's inner edge, and entered the hidden space behind the slab. She held the ticking chain in mind. Its sway. Its height. The small oval link her arrow would catch.
+“The stair out,” said the woman.
 
-At full draw, another route appeared. It used no surfaces. It cut through the slab's thickness: the fact of the arrow here and the chain there, with the troublesome stone made unimportant.
+In the harbor a mast struck a house sideways. The sound came up to them a moment later.
 
-Ivara released before the feeling could vanish.
+Tavi looked back toward the labyrinth. Their own steps had folded away with the wall. The slit they’d come through was high overhead now, and getting higher.
 
-The arrow flew left. There should have been a scrape, then a ricochet. Instead came a heavy knock from directly behind the slab. The concealed chain snapped taut. The whole barrier lifted.
+“Could you hold this?” the carpenter asked.
 
-Her arrow lay on the other side. The slab's face was whole from edge to edge, and fine red powder coated the arrowhead.
+Tavi braced the disk with both hands. The bronze shuddered. She felt every tooth of the wheel behind it. The carpenter pulled a chisel from her apron and hammered it into the gap with a stone. The wheel slowed. Down by the harbor a roof came off in a single piece and sailed inland.
 
-The nearest ring answered with a pulse too low to be sound. Dust jumped from its channels. The pulse passed into the next ring, then the next, descending and rising through the dark until Azhra seemed to take one immense stone breath.
+“That’s what we have,” the woman said, looking at the chisel. Then she went down the steps two at a time, shouting for everybody in the square to get above the market.
 
-Tressa shut her ledger. “Now we go.”
+Nesh stood beside Tavi at the rail. He took out his notebook. His fingers were shaking so hard he had to flatten the page against the stone.
 
-Ivara stared at the arrow. The impossible route remained in her mind, faint as an afterimage. It led through the wall, though it had already been used.
+“The winch,” he said. “You can hit it from here. If you can get an arrow through, we can try a second one with the cord. Hold a way open for them, like we did with the painted door.”
 
-“Ivara.”
+“From the doorway I could see it.”
 
-“You saw it.”
+“Ren drove a spike into the upright to hang her kettle. I complained because it split the wood. You said it would hold.”
 
-“Yes.” Tressa's voice had lost its dry edge. “That is why we go.”
+Tavi remembered the dark crescent of the split and the old smoke stains around it. She could almost feel how the arrow would leave her fingers. Straight up through the roof of the cavern, across three miles of sand.
 
-Ivara ducked under the lifted slab for the arrow before they turned back. Its narrow hardened head had come through the stone without a bend. The ledge carried them around one curve, then another, and past a chamber none of them had seen on the way down.
+She tried. The arrow went up past the hole they’d entered through and struck stone. It fell all the way back and splintered at her feet.
 
-They saw it through a crack in the ledge wall, thinner than an arrow shaft, at the height of Ivara's eye. Beyond a hand's thickness of stone lay a small room with no door in any of its walls. Pale sand covered its floor. A stone peg protruded from the far wall beneath a carved relief of nested rings. Cold air breathed through the crack.
+What came back to her then was the snow on Nesh’s head. She’d been so pleased with the shot that she hadn’t thought about the trees. They’d followed the very same crescent as the dunes. Her arrow had found the desert on an afternoon when trees grew there.
 
-Mazin took the chalk from Tressa and marked the ledge. “One look. Then we follow our mark out.”
+She looked down at the two pillars.
 
-“That chamber is inside the ring,” Ivara said.
+“Nesh. Bring the cord.”
 
-“Wonderful. It can stay there.”
+They ran to the square. Water was coming up the lower streets now, tapping at doors and sloshing over thresholds. People streamed past them uphill. One old man was going the other way, holding a shoe. The carpenter caught him by the back of his coat and steered him around without breaking stride.
 
-The stone peg held a dark metal loop. A small relic. Portable proof. Ivara pictured an arrow curving through the enclosed chamber and clipping it free.
+Tavi scrambled onto the base of the nearer pillar. There were little holes down its inner face where someone had marked the rise of every step. She put her eye level with the first mark and sighted along the flight that should have been there.
 
-Tressa saw her reach for the quiver. “Don't.”
+A thin white edge came into view.
 
-“One shot.”
+She moved her head and lost it. She moved back. There was the edge again, a stair tread sharp enough to cut a heel. Behind it she could see another, and another. Sunlight lay across all of them. In the square below, the light was the color of the underside of a wave.
 
-“That is what the last one was.”
+“The top,” she said when the carpenter reached them. “Where was it supposed to come out?”
 
-Ivara loosed.
+“On the headland. There was a lookout post.”
 
-The arrow met the wall a hand's width from the crack, went into bare stone, and came out inside the chamber without breaking either face of the wall. It struck the peg. The loop rang loose onto the sand.
+Nesh bent over his notebook. “The hollow. Ren said those lintels looked like they’d fallen off something.”
 
-For one bright instant, Ivara felt the clean snap of every locked door in her life coming open. The arrow had found a way because she had asked it to.
+The little girl on the other pillar said, “My mother was working up there.”
 
-Then the path stayed open. An arrow-thin line ran through the wall from the spot the shaft had entered, joining the ledge to the sealed chamber. Cold air hissed along it. The line widened to a black seam, and pale sand began spilling through—not down, but sideways, spraying past Ivara's boots into the dark.
+Tavi kept her head steady. At the top of the sunlit steps she could make out a woman kneeling with her back to them, rubbing grit from a joint. There might have been an afternoon when she finished it and went home to get her daughter’s supper. Tavi could see her working in it.
 
-All around them, the rings moved.
+Tavi had one arrow left. She held it out behind her and felt Nesh tie on the cord.
 
-Mazin caught Ivara by the back of her cloak as the ledge tipped, and the rope slid off his shoulder across her boots. Tressa fell to one knee, clutching her ledger. A wall dropped between Mazin and the other two. It missed Ivara's hand by less than a finger and came down across the rope.
+“If it catches the wrong thing,” he said, “I can pull it loose.”
 
-When the stone stopped, Ivara and Tressa had the ledge to themselves.
+“I know,” she said. She was glad he’d said it. It gave her one small thing she might get wrong, and somebody who could help if she did.
 
-Mazin's lamp shone from a square window twenty paces away, though his muffled swearing came through the wall at Ivara's shoulder.
+She drew. The woman at the top set down her tool. Tavi let the arrow skim the near pillar where the first tread should have met it. It struck white stone that had never been laid. She heard it skip a second time, farther up. For a moment the cord ran into an empty gulf. Then it ran up a stair broad enough for six people abreast, through a blue afternoon, past a mason who looked up and wiped her brow with the back of her hand. At the top the arrow went through the skinny black shadow of a lookout post and buried itself in the split beside Aunt Ren’s kettle spike.
 
-“Are you hurt?” Tressa shouted.
+Aunt Ren said something about the washing.
 
-“Only in my judgment.” His voice arrived again, much fainter, from somewhere below. “And I have one skin of water. You have the other two.”
+“Leave the arrow in!” Nesh shouted.
 
-Ivara put both palms to the partition. The old way to judge distance—echo, grain, the minute change of air against her face—broke into several answers. Mazin was an arm's length away. He was twenty paces away. He was below them, above them, and standing in the cold chamber with sand flowing past his knees.
+Tavi jumped to the second pillar and put out a hand to the girl. The girl climbed down by herself, gripping Tavi’s wrist only at the last moment when she had to step from stone to air. Her bare foot landed on the bottom tread.
 
-She snatched her hand back.
+People began to climb.
 
-Tressa reopened the ledger. “Describe what you see.”
+There were so many of them that Tavi lost the sound of the water under the sound of their feet. Nesh stayed at the foot of the stair to keep the cord from tangling in anybody’s clothes. The carpenter went from house to house with two men from the market until the water took the street and they had to swim back. At the top, Aunt Ren hitched the cord to the winch. Then she sent the first people who could still run for water and blankets.
 
-“A wall,” Mazin said.
+The bronze disk struck the paving as the last of them were going up. Tavi heard it because she had spent years imagining the sound it might make if she dropped it on the examiners’ table. She saw it roll across the square, wobble, and fall flat.
 
-“Mazin.”
+Nesh was one flight above her. He’d seen it too. He held out a hand.
 
-“Several walls. One has teeth.”
+She took it. At the top they helped Ren crank the winch. The loose end of the cord came skipping up the steps, and the sea struck the other side of the afternoon.
 
-Ivara paced to the window. Mazin's lamp vanished before she reached it. In its place, for half a second, she saw a slice of night sky freckled with unfamiliar stars. Then stone covered it.
+For weeks there were people sleeping between the dunes, in the shade of laundry hung from every stick that would stand up. When the examiners came, they asked for Tavi by name. She was helping the carpenter put a door on a house. Neither of them had made the opening quite square, and they’d been taking turns blaming the other’s tools.
 
-“The chalk mark is gone,” Tressa said. She was on her knees with the lamp, sweeping the ledge with her palm. “It was here. I watched him draw it. It was here.”
+One of the examiners took off his hat. He asked whether Tavi would come to the Hall and give an account of what she had found.
 
-“The ledge moved.”
+“Yes,” she said. “Do you mind waiting until we hang this?”
 
-“After your shot.” Tressa sat back on her heels. “You looked pleased.”
+He put his hat on the ground and took one end of the door.
 
-Ivara rounded on her. “Would you prefer I couldn't do it?”
-
-“At present, very much.”
-
-The wall pulsed. A trickle of sand rose from the floor and crawled into a channel overhead.
-
-Mazin knocked three times from inside the stone.
-
-“Still in here,” he called. “Sand going down my collar. Would one of you talk to me?”
-
-Tressa drew a line across the page. “Tell me about the teeth.”
-
-His answers came in pieces, sometimes through the wall, sometimes from the floor. A row of triangular blocks. A dark loop beside the fourth, or perhaps the fifth. The floor sloped toward him unless the water was lying. He could reach the loop but not pull it; the block above it shifted whenever he put weight on the rope.
-
-“How large is the loop?” Tressa asked.
-
-“Thumb-sized.”
-
-“Whose thumb?”
-
-“Not Ivara's. She has absurd little thumbs.”
-
-“These little thumbs opened the door you walked in by,” Ivara said.
-
-“Yes, and look where I am,” Mazin said.
-
-Tressa's pencil paused. “Can you put the rope through it?”
-
-After some scraping and a bitten-off curse, the trapped length of rope jerked beneath the fallen wall. Mazin tugged twice. The second tug came from the square window, now visible high above them.
-
-Tressa drew what he had described, then turned the ledger sideways. Her neat diagram made no sense. She rubbed out half of it with her thumb.
-
-“Stop making it a room,” Ivara said.
-
-Tressa redrew the half she had rubbed out, exactly as before.
-
-Ivara crouched over the trapped rope. Its fibers tightened at an angle the floor denied. “It isn't a room from here. Give me the part that matters.”
-
-Tressa's mouth tightened. Her pencil shook, but it kept moving. Then she tore a strip from the margin of her precious ledger and folded it twice. “The loop is here, at the fifth tooth. The shifting block bears here. If Mazin pulls, the bottom edge lifts.” She held the folded paper against the wall, not as a map but as an angle. “You need to strike behind the loop, upward.”
-
-“I said the fourth tooth,” Mazin called.
-
-“You said perhaps the fifth.”
-
-“It became the fourth when I counted again.”
-
-Ivara closed her eyes. She felt Tressa's paper angle against the back of her fingers. Mazin tugged once, then twice. The rope's strain gave her a direction no corridor could be trusted to provide.
-
-She fired at the floor.
-
-The arrow vanished point-first into sandstone. Mazin yelped. A hard crack followed, then the clatter of a released block. The partition rose to the height of a knee.
-
-Mazin came under it sideways, shoulder first, clutching the water skin. Gravity changed its mind halfway. He struck the floor beside them in an explosion of chalk dust and dignity.
-
-“Fourth,” he gasped.
-
-Then every route opened.
-
-Cold air poured from the sealed chamber. Hot wind rushed from a corridor that showed blue noon at its end. The slice of starry sky spread across a wall like spilled ink. Sand fell up, down, and across. One of Tressa's water skins sailed into the noon corridor and vanished; the other struck a rising block and split, its stream crawling up the wall. An arrow Ivara had lost minutes ago flashed through three rings at once, each copy casting the same crooked shadow, before all of them vanished.
-
-Tressa hauled Mazin upright. “Can we leave now?”
-
-Ivara looked for the stairs and could not remember what *up* felt like.
-
-“I can't find the stairs,” she said.
-
-Tressa did not let go of Mazin's arm.
-
-The rings shuddered again. Their ledge cracked. Beyond the fracture, every available passage curved toward the same dark opening.
-
-Mazin wiped chalk from his beard. “Then I vote for the hole not pretending to be daylight.”
-
-They went inward.
-
-* * *
-
-The central hollow had no proper floor. A bridge of fitted blocks crossed its middle, curving beneath their feet and above their heads until the distinction failed. Rings crowded the dark in all directions. Their channels glimmered only when an old arrow route passed through them, a brief polishing of stone by something that had no business touching it.
-
-The oil windows on both lamps showed almost empty. It had been afternoon at the entrance. Whatever the routes had done to distance, ordinary hours had carried on without them.
-
-On the bridge's central plinth, the nested-ring relief appeared again. Tressa set her lamp close. No writing surrounded it, only grooves: circles within circles, each cut open at one point. All the openings connected by a single wandering line. At the relief's upper edge, the line ended against an uncarved wedge.
-
-“A shut-stone,” Tressa said. “The outer closure, perhaps.”
-
-Ivara traced the grooves without touching them. Every route she had fired still pressed at the edge of her awareness. They crossed, shared pieces, and reached for fresh ways around one another. The relief's blank wedge was the only place none entered.
-
-The lattice had not chosen a thing. It had taken the aim she supplied and made more road than the shot required. Each arrow had left it another answer. Now those answers were tangling the place apart.
-
-A section of bridge disappeared between one flicker of the lamps and the next. Through the gap lay a white chamber where dust hung motionless in the air. Mazin jerked back before his foot crossed into it.
-
-“Can you hit the wedge?” Tressa asked.
-
-Ivara set an arrow to the string and aimed at the relief. The target felt dead beneath her attention.
-
-She lowered the bow. Four arrows remained. Only one had the narrow hardened head that had survived the stone.
-
-“It isn't here,” she said. “This is showing the outside.”
-
-Mazin looked around at the inward-curving dark. “Excellent. We'll step outside.”
-
-The cold route widened with a boom. The lamp flames bent toward three different drafts. Somewhere, far off or immediately behind them, stone began to fall.
-
-Tressa flipped backward through her ledger. “The entrance faced northwest. The first stair descended roughly east, then the large ring carried us south—”
-
-“No.” Ivara's own sense of those directions turned over like a sick stomach. “Don't give me a route.”
-
-Tressa read on over her. “—west along the ledge to the chamber, then the wall came down, then—”
-
-“Tressa, please. I don't need the way there. I need the stone.”
-
-Tressa pressed her lips together and flipped another page, still trying to arrange observations that would not hold still. Mazin, meanwhile, was staring at the relief's blank wedge.
-
-“There was a dark cap near the entrance,” he said. “Outside. I put the water against it while you two admired the warning.”
-
-Tressa frowned. “A capstone?”
-
-“A hot rock.”
-
-“Shape?”
-
-“Rock-shaped.”
-
-The plinth lurched. Ivara caught Tressa's ledger before it slid into the white chamber. A loose page crossed the boundary and stopped, hanging flat in the air a pace below and impossibly far away.
-
-“Mazin,” Ivara said. “Put your hand the way it lay on that rock.”
-
-He planted his broad palm against the plinth, fingers slanting down. “Like this. It was hotter here. Gritty at the edge, smooth in the middle. There was a little groove under my second finger.”
-
-Tressa caught his wrist. “Crescent groove.” She found the first page of her entrance sketch. “I drew its shadow. The exposed stone tilted eleven degrees from the doorway face.”
-
-“Eleven?” Mazin said. His palm tipped on the plinth. “It tilted a bit. Like this.”
-
-“Eleven. I measured it.”
-
-“Stop.” Ivara had already lost the picture by trying to decide which of them was right. Around her, the routes hummed through stone, eager without wanting, multiplying without thought. “One at a time.”
-
-They looked at her.
-
-She swallowed. Her mouth tasted of old dust. “Tell me what I didn't see.”
-
-Tressa started with the doorway because that was where her certainty lived: the capstone's upper edge, the thin shadow it had cast, the relation between its crescent groove and the warning pillar. Halfway through, Mazin interrupted to say the groove was chipped on the left. Tressa snapped that the shadow proved the chip was on the right.
-
-“From inside or outside?” Ivara asked.
-
-Tressa stopped. Looked at her sketch. Turned the ledger around.
-
-“His left,” she said.
-
-Mazin gave a short, frightened laugh. “A historic day.”
-
-Then he described the stone by touch: sun-hot center, coarse rim, one pocket that held cooler sand. He could not explain the smell until Ivara offered words—baked clay, lamp soot, rain—and he rejected all of them.
-
-“Like the first hot day after you store a blanket all winter,” he said at last.
-
-Tressa held two fingers at the capstone's slant. Mazin set his palm beneath them. The ledger gave the wedge a relation to the buried rings. His skin gave it heat and grain. Neither knew the stone whole.
-
-The target arrived. Not north. Not above. Not a distance. A sun-warmed shut-stone on the exterior of the vast thing enclosing them, chipped on Mazin's left, crossed by Tressa's crescent shadow. A place Ivara had stood beside while she watched the slit above the door.
-
-She nocked the hardened arrow. The bow resisted as though the string had been tied around all the rings of Azhra. Her shoulders shook. The routes crowded her mind: through wall, under bridge, across cold chamber, into the false noon, along the strip of stars. Every one ended inside.
-
-She did not choose among them. She held the outer stone and drew.
-
-Tressa's fingers stayed angled in the corner of her sight. Mazin's palm stayed braced below. Neither spoke. The bridge dropped a fraction beneath them.
-
-Ivara released.
-
-The arrow did not fly across the hollow. Its head departed first, then the shaft followed into a point in the air too small to contain it. The fletching twisted once and was gone.
-
-For a breath, nothing happened. Then an impact struck from beyond every wall.
-
-It came up through Ivara's boots and down through her teeth. The nested channels flared with rushing dust. One by one, the wrong spaces pinched shut: the white chamber folding to a line, the noon corridor going dark, the stars snapping to a single point. Cold sand splashed to the bridge and fell in one ordinary direction.
-
-The rings stopped. Weight returned so hard Ivara dropped to both knees.
-
-Across the hollow, blocks ground aside. Behind them lay a steep stair packed with sand and open at the top to a thread of predawn gray.
-
-Mazin stared at it. “That had better be the real sky.”
-
-Tressa closed her ledger around the loose pages. “If it isn't, don't tell me yet.”
-
-They climbed.
-
-No route shortened the stair. Sand collapsed under their boots. Mazin's remaining water skin had split at the neck, and they shared what was left in three mean swallows. Tressa had to be pushed through the half-sunken entrance; Ivara lost a glove digging Mazin free when the last tread gave way. By the time they crawled beyond the warning pillar, dawn had bleached the desert and all three of them were too tired for greatness.
-
-For several minutes they lay in the cooling sand.
-
-Then Tressa sat up and opened the ledger.
-
-“I am not writing that the arrow went around reality,” she said.
-
-Mazin had draped a sweat-dark cloth over his face. “Write that reality was unhelpful.”
-
-“I can substantiate walls, discontinuous chambers, conflicting orientations, and one appalling use of my margin.”
-
-Ivara rolled onto an elbow. The labyrinth entrance was stone again. The dark cap beside it bore a fresh, pale chip across its crescent groove.
-
-“Write the impact,” she said.
-
-“I did not see it.”
-
-“You felt it.”
-
-“I felt the floor move. I cannot write down where.” Tressa looked toward the chipped cap, then down at her first sketch, and wrote for a while without saying what. “And you did whatever that was.”
-
-“And I carried the water,” Mazin said from under the cloth. “Until architecture attacked it.”
-
-Tressa tapped her pencil against the page. “The finding needs a primary name.”
-
-She looked at Ivara and waited, pencil raised.
-
-Something hissed overhead.
-
-All three looked up too late. An arrow dropped out of empty morning, struck the sand between them, and buried itself to the fletching. The hardened head was gray with dust from the outer capstone. A thin crescent of dark stone had lodged behind one barb.
-
-Ivara's hand moved toward it, then stopped.
-
-Tressa went still. Mazin pulled the cloth from his face, sat up, and stared. Only when both of them had seen it standing there did Ivara reach for the arrow.
-
-Tressa lowered her pencil to the ledger. Beside the fresh entry, she ruled one line wide enough for three names.
+Across the camp Nesh was teaching the little girl to use a surveyor’s level. She kept swinging it around to look at passing people’s noses. On a shelf in the house behind Tavi there was a wooden bowl the girl had brought with her from Orra, one of a stack her mother had made. That morning they’d eaten breakfast out of it together. When the carpenter called for a wedge, the girl put down the level and went to fetch one.

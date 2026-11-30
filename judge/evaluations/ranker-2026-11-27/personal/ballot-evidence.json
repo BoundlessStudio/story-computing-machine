@@ -1,0 +1,24 @@
+{
+  "digests": {
+    "pre-ballot.json": "5665bc0a443f48cff57ba59aa07efdd093d78842d623457fb3d351ec8a6077a8",
+    "historical-record.json": "18ce03ab6be418248e08e8fb4872462d4878a05b5f2f4f5005491cabb2fcf67c",
+    "READ-briefcase.md": "6fdb28fdfe6ebb8bf49af82fea3fea60ca295d8034249c1d214ff4ad40a58192",
+    "human-briefcase.json": "2abd061c1761187a5d078731e8d8e3204d26cd3e88debd3ec06b256ee4dbdea5",
+    "READ-dragons.md": "5dcaad151989342b01ecc662808f960475d1aad204eb88df86fbb802b4b85926",
+    "human-dragons.json": "fc385ada0905f2ea6ce9cb7e29afe206be61d887b561fc122b5ea6b62b7903b0"
+  },
+  "cases": {
+    "briefcase": {
+      "human": "B",
+      "selected": "B",
+      "qualified": "B",
+      "plain": "B"
+    },
+    "dragons": {
+      "human": "B",
+      "selected": "B",
+      "qualified": null,
+      "plain": "A"
+    }
+  }
+}

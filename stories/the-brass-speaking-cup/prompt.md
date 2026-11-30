@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The magical races enslaved magic-less humans centuries ago. To expand their empires, the magical races travel and conquer different dimensions. They soon stumble across and try to conquer a magic-less world full of humans. It did not go well.

@@ -1,129 +1,131 @@
----
-title: The Late Set
-created: 2026-11-16
-canon: false
----
+My husband wanted a clause guaranteeing him one shelf in the refrigerator.
 
-The day I meant to ask Rilla to marry me again, I carried a printer's proof home on the tram, taking it by the corners as if the printer had buttered it. The blue was still wet enough to leave a crescent on my thumb. A man in front of me asked if I'd mind lowering the proof so he could read out the dates to his wife. She had her furled umbrella up against her shoulder. I had to put my chin right into the wet folds of her umbrella to oblige him. I'd had Rilla's name made bigger this year. *The Lark house orchestra plays the arrangements of Rilla Toller.* My own name was at the foot of the bill, under *Lark Assembly Rooms, Fellcross*. I held it there a little longer to give the wife a chance at Rilla's name.
+“You have a shelf,” I said.
 
-Last November Rilla signed our marriage contract lying down, with me holding it flat against a book, and we put *Band Room* on the line for where we could still see each other after she died. When she came back in December she sat in the good chair by the radiator as if I'd got up to make her tea five minutes earlier. Miss Hurst brought up two cups and Rilla took one out of her hand.
+“I have a shelf until you buy a cabbage.”
 
-Our year was up at midnight. I was going to ask for the ballroom this time.
+“A cabbage has to go somewhere, Ben.”
 
-That Saturday, the first of November, Freda Searle came to the till at eleven with her dance shoes in one hand. The draught from the street went straight up my sleeve when I put out a hand to make change. Every week since Rilla died, Freda had found a way to offer me a dance. This time she set her shoes down and waited, her weight on the knee she could still turn on. Rilla had written two extra beats into “First Night on the Hill” for that knee.
+“So do my pickles. That’s why I’ve brought this to the table.”
 
-“Will you feel up to it tonight, Ellis?” Freda asked.
+He laid the jar between us. Somebody had stuck a label on it that said BEN. It was my handwriting. I’d put it there so I could tell which jar I was allowed to eat out of with my fingers.
 
-“I'll let you know in time for the late set.” Come back at twelve, Freda, and ask my wife for yourself whether I ever could dance.
+I penciled in *one shelf, shared by mutual agreement*. Ben read it upside down and slid the pickles closer to his elbow.
 
-Miss Hurst came over from the coat rail. She'd worked the till last winter when I was bringing Rilla her meals in bed. I told her I'd come back for the late tickets at twelve. A man at the rail held up his cloakroom check. She held up a forefinger for him to wait. “Take your time, Mr. Galt,” she told me, already reaching down for the second tray of change. I took the proof and the renewal upstairs.
+We’d been renewing our marriage at the kitchen table for seventeen years. The black clauses covered ordinary things. Who called the plumber. How much either of us could spend without a conversation. The year his sister moved in, we’d gone three rounds over the definition of *a few weeks*.
 
-On the landing I put my thumb against the brass knob in the place where the polish had worn away. I'd stood there the first time Rilla left the band room after she died. She pulled the door open from inside and stepped through. I watched the landing for her shoe, which ought to have followed the hand, and there was nothing on the boards but the light from downstairs. I put my own foot where hers would have fallen and felt the loose board give. When she was alive I could follow her into the next room, even if by the time I got there I'd forgotten what I meant to say.
+Then there was the red clause. You got one of those, if you both agreed. A red promise kept itself.
 
-Rilla was in the good chair tonight with her coat folded over her lap. The room smelled of dust off the radiator. The brass grille in the skirting rattled on the low notes from downstairs. I put the proof down and she took hold of my thumb, turned it over and rubbed at the printer's blue.
+The previous year, after Ben took a job on the night ferry, I’d asked him to sleep at home every night he could. He’d said there was no point spending red ink on *could*. He wrote the clause himself.
 
-“Did you come all the way on the tram with that up in the air?” she asked.
+*Ben will come home to Ruth every night and stay until morning.*
 
-“Most of the way.”
+In February, the ferry went down. They brought nineteen people out of the water. At sundown Ben walked into the kitchen while I was sitting at this same table with a police officer and a cup of tea I hadn’t touched.
 
-“I thought so. You've got rain in the neck of your shirt.” She reached behind my hip for the knot of the apron and put her other hand on the hem. I felt her find the penny that had worked into the seam. She always tried to get it out when she felt it. This time she gave it a rub between finger and thumb and left the apron on me.
+The officer looked at Ben, then down at the wedding ring on his own hand.
 
-The pianist downstairs got to the turn in “First Night on the Hill.” Rilla held up a finger. “He's going to cheat Freda of a beat. Listen.” The next chord came up through the grille a beat early. “If she makes it round, she'll see up somebody's nose.”
+“I’ll give you a minute,” he said.
 
-I'd heard Rilla's own tunes with her through that grille all year. I wanted to see her face with a whole room of people playing and dancing where she could put out a hand and reach them. I slid the proof over to her. She set her cup on the middle of her printed name and drew the contract free from under it.
+He took his hat. We never saw him again.
 
-“Where did you want us?” she asked.
+Now it was October. I’d put the refrigerator clause first because I knew we could get through it.
 
-“The ballroom. You can have the big table by the door where you get a draught. I'm always being asked how long it's going to be before I feel up to going out on my own floor. I'd like to take you over to Freda at the start of the late set and ask her to make room for my wife.”
+I turned to the last page.
 
-Rilla lifted her cup far enough to read the name. “You've given me the good size.” She set it down again.
+“I’ve changed ‘stay until morning’ to ‘stay for the year,’” I said. “I miss having breakfast with you.”
 
-“I was already paying for blue. I could have put your name right across.” I ran my thumbnail down one of the edges. “I think they'll want to ask you for a few tunes. I'll tell the band to give you the whole evening off if you want it.”
+“Ruth.”
 
-“I'd like a ballroom,” she said.
+“And ‘home’ could mean wherever we are together. We could go somewhere. You used to want to see the Grand Canyon.”
 
-I got the pencil from my apron and put the point to the room line. Rilla took a folded programme out of her coat and opened it right across the line, under my hand. *The Plover Rooms, Old Market. Saturday Late Set. Rilla Toller and her orchestra.* The folds were already going white.
+“I still do.”
 
-“The Plover's in the town where I live now,” she said. “I want you to come across to me this year, Ellis. Put that room down.”
+“Then read it.”
 
-I put the pencil down and brought the programme closer to the lamp. Seven players' names followed hers. I read her name again. I would have reached for my spectacles if it had been any smaller, and I wished it had been. “I thought you played one or two numbers when people asked you.”
+He put a hand on the paper. For months I’d been warming his hands between mine when he first came in. I’d got so used to doing it that when he laid one flat like that, I reached for it without thinking.
 
-“At first I did. I went in for tea in February and there was a piano with two keys that wouldn't come back up. I played round them for a few weeks till Ned Spald fetched the man who used to tune it. When we got the two notes back I said I'd play a whole Saturday if Ned would find me a drummer. By August we were taking money at the door, with Ned at the piano for the early set and me for the late one. There's a woman who saves me the last of her lemons every week because I played for her and her brother the first time he came out dancing. Her name's May. I've told her about you, and she'll give you her chair if you like, although she wants it back for the polka.”
+He let me take it.
 
-She'd told me about the two keys one night when I was doing the books. I'd asked her if the man had charged for tuning the whole piano. I remembered waiting for her to tell me how much so I could tell her what I'd paid the last time ours needed doing.
+“Where do you think I go in the mornings?” he asked.
 
-“If we put the Plover down, that's our one room for the year,” I said. “I'd hoped you'd be able to meet people here. I'd have liked you to come down and see what I've done with the floor.” There was a long board I'd had changed by the cashbox because she'd always fussed about the sound it made under a heel. I'd already imagined her coming off the floor that way, and how long I'd be able to wait before I asked if she'd noticed.
+I’d imagined all sorts of places. His mother’s kitchen, mostly. She’d been dead nine years and would have given him breakfast twice if he asked.
 
-“I thought if you came to the Plover you could see what I'd done, too.” Rilla ran the backs of her fingers along the old fold. “These people know I've got a husband. I want them to meet him.”
+“I don’t know.”
 
-I had my hand out for the renewal. “Well, there's still the band room. You've got your Saturdays and I've got mine. I could close the till early on Fridays and come up before the last dance. We'd have that much more of the evening to ourselves.”
+“The engine room,” he said.
 
-“I can tell how busy you've been by how far up your sleeve your arm is cold when you get here. I've got very good at warming it up. I want to take you over to May and get two chairs at her table. I'd rather let our year run out than spend another one hearing you take the stairs after the last coat's off the rail.”
+Outside, a car pulled up, idled a while, and drove on. Our neighbor Mae had been doing that lately. In February she used to knock. I’d got very good at standing still until she went away.
 
-She turned the contract face down and left a hand on it. I reached for the corner and caught her cuff. I put two fingers under it to the bare skin, and she let me keep them there. My watch said twenty minutes to twelve. I could put the good chair by the radiator tomorrow and set the cup without a crack within reach of it, and at the end of the night I'd have a full cup to carry back down the stairs.
+“There’s a wrench on the floor,” Ben said. “Every morning I get one foot down off the ladder and the wrench slides past it. Then the lights go out.”
 
-The bass cut out and the grille gave one last knock against the skirting. A man's voice came up through it. “Can we have 'The Red Fan' the way she played it?”
+“All day?”
 
-Rilla used to make the drummer roll so softly before the first chord of “The Red Fan” that I could hear the cashbox shut across the floor. The piano came in before the drummer tonight. I tried to put Rilla in the chair beside the one May was saving for me. I still had her at the piano.
+“It’s about a minute, where I am. I get to the door sometimes.” He rubbed his thumb across my knuckle. “I always think I’ve got time to open it.”
 
-“That chair you want me to have at the Plover,” I said. “Where will you be when the music starts?”
+I looked down at what I’d written. *Stay for the year*. The red letters still shone.
 
-“We were going to dance 'The Red Fan' at eleven,” Rilla said. “Our anniversary, when you wore the shoes with the patent toes. I'd left the music out for the band so I could get down and dance with you. When eleven came somebody wanted to dance with his daughter before they caught the tram. I played for them and then I saw you fetch your chair up close. A boy came to the piano with three more requests on the back of a programme. I took it out of his hand and stood it in front of the music I'd put out for us. I could see your face from the bench. I was quite pleased with myself because I could play the whole list and still have you sitting there when I'd finished.”
+“Then this fixes it,” I said. “You stay here. No more mornings down there.”
 
-“I sat there till half past twelve,” I said. “Then I took my shoes up to the landing outside this door. There was one of those screws that won't quite go down in the edge of the step, and I had a foot on it all through the last dance. I heard you play 'The Red Fan' without anybody asking what I'd done with my shoes. When you covered the keys I got them back on so you'd think I'd just come up. You asked whether I'd had a good night and I told you I thought you'd played very well.”
+“I thought so too.”
 
-Rilla turned her wrist till I could feel the soft inside of it against my thumb. “I'd still have played for the man and his daughter,” she said. “They were going to miss their tram. I could have left the boy to take his list home.”
+That stopped me. I’d expected to have to sell him on it. I’d had a whole speech about the Grand Canyon.
 
-I let go of her and brought my cold hand round the side of her cup. She'd told me afterwards that night that my new shoes looked as if they'd hardly touched the floor. I'd taken it for a compliment about the polish.
+“In May,” he said, “when you went to your sister’s for the night, I came home and you weren’t here. I sat on the stairs till your taxi pulled up. You’d told me you’d be back Sunday, and there you were Saturday in your slippers.”
 
-“I'd have come down in my stockings if you'd come up for me while the music was still on,” I said. “Would you let somebody else play a late set at the Plover? I'd come for it if you could give me the whole set. I'd like to be able to ask you to dance while everybody else is getting up.”
+“I left my shoes at her house.”
 
-“I could have you there after it's over. There are two lamps by the piano I could leave on for us.”
+“You said you’d left your shoes. You also said you’d had a lovely time. You were crying before you got your coat off.”
 
-“I'd be waiting for you to finish at the piano. You've spent a year waiting for me to shut the till.”
+I pulled my hand free. “You could’ve said something in May.”
 
-Rilla took my wrist where the cuff had ridden up. “I've played every late set since August,” she said. “There'll be somebody who asks when I'm coming back up.” She let go, turned her programme to the row of dates and picked up the pencil. She put a short line through her name above the first of November and wrote Ned's beside it. “I'll give him tonight. He can have what I'd make for it. I want to be there when you come in.”
+“I wanted you to come home.”
 
-I could still see her name through the pencil. “When you told me about the keys, I asked what the tuner charged,” I said. “What did you play on the ones that worked?”
+I could hear the refrigerator humming. Ben had taken it apart the winter we bought it and fixed it with a part he’d ordered from a man who kept pigeons. When he died, I’d gone through his phone looking for somebody to tell. I’d found the pigeon man’s number under *Fridge* and rung him. He talked to me for forty minutes. We’d never met.
 
-“I played 'First Night on the Hill' low down, where all the keys came up.”
+“If I don’t sign,” I said, “what happens in the morning?”
 
-The pencil was still across the programme. “Would you give Ned the set next month, too?” I asked.
+“The promise ends at midnight.”
 
-“Come and hear me play whenever you like,” she said. “Give me the first Saturday for us. Ned's good at the fast things. If I tell him to bring his own book, I'll have to listen to what he does with it. I can do that once a month. Can you get away on the first Saturday?”
+I waited.
 
-“That's the one night I have to keep two trays of change at the till,” I said. “Miss Hurst knows how to run it. I can pay her to take the late set.”
+“I suppose I find out what comes after the wrench,” he said.
 
-Rilla lifted her cup clear of my proof and set it beside the Plover programme. “We ring the old market bell a little after your twelve to start the late set. I'll be on the floor when it goes.”
+I wanted to tell him there would be something. His mother with a plate, or sunlight, or a hand on the other side of the engine-room door. He waited while I tried. Seventeen years and he still gave me the time to finish a sentence, even when he could see I’d started the wrong one.
 
-There was a quarter of an hour left. I looked at the door. “If I needed to get back to Miss Hurst, could I?”
+“Would you sign it if I asked you to?” I said.
 
-She got up and took hold of the brass knob. “Open this one after twelve and think of the Plover. If you want to come home, step back through. You've seen me do it.” She took her hand away and I put mine in its place. Where her thumb had been was warm.
+“Yes,” he said.
 
-“I'd better go and offer Miss Hurst the key,” I said.
+That was the worst of it. He’d have taken the pen right then.
 
-“Write it down before you go.” Rilla came back to the table with me. She turned the contract over and took the fountain pen from behind the upright of the radiator where she'd put it to get warm. I wrote *The Plover Rooms, Old Market* on the line where we'd put *Band Room* last year. Under it I put the late set on the first Saturday of each month, when I'd be off the till. She put down Ned Spald and the fee, then set the nib to the paper in the space we had left and wrote *together* in a hand I could have recognized across the room. She signed while I kept the paper steady with my thumb. When she passed me the pen I lifted my hand and she put hers down where it had been. I let her hold the paper for me while I wrote my name.
+I picked up the contract and folded it along the line where I’d wanted to give him the whole world, wherever I happened to be standing in it. Then I folded it again.
 
-* * *
+“How much time have we got?”
 
-I heard a tram squeal at the turnaround as I reached the till. Miss Hurst had the yellow tickets ready, and kept one hand on them while I took off the apron and gave her the cashbox key. I counted out the sum I'd paid her for a night last winter and asked if she'd take the late set. She put the money in her pocket and the key on its hook under the till.
+He looked at the clock. “Enough for a sandwich.”
 
-“You'll want to put that apron somewhere,” she said. “If you leave it here I'll be wearing it by the time you get back.”
+We split the last of the cheese. I opened his pickles. He watched me put my fingers in the jar and said, “Seventeen years. I knew if I waited long enough I’d catch you.”
 
-I left it there. I found Freda just inside the door with a shoe on each side of her bag. “Rilla's expecting me for the first dance,” I said. “Can I ask you for yours another week, Freda?”
+At five to midnight he put on his coat. I went with him to the front door. There was rain in the porch light, just a little, the kind you can stand in for a while before you feel wet.
 
-“Next Saturday, then,” she said. “You'll have to come over and ask me.” She passed her bag to her husband and sat down to put on her soft shoes.
+He took his key off the ring and put it in my palm.
 
-Rilla had gone. She'd taken her programme and left the signed contract flat on the table. I pulled the door shut on the good chair and waited out on the landing. When the clock struck twelve I put my thumb on the worn place on the knob and thought of the Plover Rooms. I had to pay attention to the name. I could still hear the floor under our late crowd until I turned the handle.
+“Mae’s got a spare,” he said. “I gave it to her in case I locked myself out.”
 
-The first thing I got from the Plover was the smell of hot lemon peel. There was a square of ridged matting under the door, and I had to lift a foot to get it over the edge. I kept my hand on the handle and put the foot back once. My own landing board gave under it, in exactly the place it always did. Then I took the other step and let the door close.
+“You never locked yourself out.”
 
-The Plover still had the old iron columns from when it was a market, and lamps hung over the tables where the stalls must have been. The piano was up three steps, close enough to one of the columns that people put a hand on the iron to come round it. Rilla was at the bench with her book shut. She left it on the piano and started down. At the middle step she met a man coming up with a book of his own and put two folded banknotes into his hand. He got them into his waistcoat without having to set his music down. Rilla got as far as the last step before she looked back to see where he put his fingers.
+“I did twice. We agreed you didn’t need the satisfaction.”
 
-A woman pushed a chair round the column towards me. “Ellis?” She had one hand around a glass with a curl of lemon in it. “I'm May. You can have this till the polka.”
+I laughed. I’d been trying so hard to get a good look at him that I’d forgotten he could still do that to me.
 
-She set the chair next to hers and pulled it a little forward so I could see past the column. I sat down in it. I heard Ned try a note twice, with a little click when the key came up each time. A man at the foot of the steps put a folded request into Rilla's hand. She had her thumbnail under the fold before she looked over and saw me sitting there. She gave the request up to Ned still folded and came round the column as the market bell sounded.
+He kissed me and stepped out onto the porch. This late in the year, I could usually see my breath. For the first time since February, I could see his.
 
-“Will you dance with me, Ellis?”
+He looked down at the little cloud. Then he took another breath, just to watch it happen.
 
-Ned gave the band a chord to start from. I offered my left hand the way I did when we danced round our kitchen table. Rilla took it till we'd reached the floor. Then she let it go and took my right. A couple ahead of us had got up close to the iron and were trying to turn. Rilla put her whole hand flat on my back and gave them their two beats. Then she took me round in the space they'd made, with the piano at our backs and the late set barely begun.
+In the morning I carried the pickle jar over to Mae’s. She opened the door in her dressing gown. I hadn’t thought past knocking. I held up the jar between us like an idiot.
+
+“Have you got any bread?” I said.
+
+She looked at my face for a second, then moved her slippers out of the doorway.
+
+“I’ve got a whole loaf,” she said.

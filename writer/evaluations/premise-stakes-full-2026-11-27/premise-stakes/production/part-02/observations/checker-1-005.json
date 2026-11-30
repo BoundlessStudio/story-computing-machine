@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\n    \"When Elias wakes in his bed, the painted fish is “across the room.” When Mara locates that same bed, it is “beside the painted fish.”\",\n    \"Elias says his induction was “nine years earlier,” before Kit, now a “seven-year-old,” was born. Yet he recognizes his physical body by “the little scar in his eyebrow that Kit used to poke with one finger when she was a baby,” even though his only visit home was in the suit “when Kit was three.”\"\n  ]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-240e-7e33-92a3-dcc899839b37",
+  "duration_ms": 9820,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "ba03ce1653004393acd2d8d633a928132c0046275d90813526e024ceb0c5c65d",
+  "started_utc": "2026-11-27T21:18:55+00:00",
+  "finished_utc": "2026-11-27T21:19:05+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "tasks": [
+    {
+      "pid": "body",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "pid": "briefcase",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "pid": "dragons",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "pid": "machines",
+      "stage": 1,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "request_sha256": "9ad123ddfd49b39c901d1edff3cb47c2ffc860298ab8e3584e1666c98bfc4b05",
+  "reason": "Voided a Codex reading that invoked a tool",
+  "started_utc": "2026-11-27T18:01:30+00:00",
+  "finished_utc": "2026-11-27T18:01:50+00:00"
+}

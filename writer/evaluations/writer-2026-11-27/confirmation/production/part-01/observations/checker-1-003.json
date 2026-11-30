@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"In the recording, the car makes “a little rattle after *peaches*,” before “I’m coming home.” Larry later calls it “the little noise at the end,” and in their replay, “at the end, Zac made the rattle himself.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-a410-72d0-894e-d6f76599b6e4",
+  "duration_ms": 7907,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "a78e21d57ef2b0635e72c17b348c9081f576a06061b57f8c93b1142b55f54a23",
+  "started_utc": "2026-11-27T19:56:27+00:00",
+  "finished_utc": "2026-11-27T19:56:35+00:00"
+}

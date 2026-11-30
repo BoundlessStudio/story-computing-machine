@@ -1,361 +1,119 @@
----
-title: "The Fourth House"
-slug: "fourth-house"
-created: 2026-08-09
-created-at: 2026-08-09T09:18:25-04:00
-canon: false
----
+My brother inherited the river at breakfast. By supper it had taken his boots, our henhouse, and the bottom six stairs of the town hall.
 
-# The Fourth House
+“I don’t think it knows I’m in charge,” he said.
 
-Zorevi Nask had put the fired-clay rings in order of thickness twice when Pelmara Jossan reached across the source-room table and moved the largest one back.
+“It knows,” said Councillor Vale. “It’s waiting for you to tell it.”
 
-“That one lies,” Pelmara said.
+Tom was nine. His feet, in two pairs of my socks, swung above the floor of the gatehouse. Through the window we could see the floodgate judder in its grooves. It had come down all but a foot. Water was getting through that foot fast enough to peel the cobbles out of River Street.
 
-“It has been measured.”
+Vale set the oath book on the table.
 
-“Measure the glaze.” Pelmara tapped a pale blister along the inner curve. Her fingernail made a dry, high sound. “The body underneath cooled crooked.”
+I put my hand over it.
 
-Zorevi turned the ring so the blister faced her. She had been in the room since sunrise arranging the morning into columns: warm basin, clay strips, load frame, witness seals, five copies of the termination form. The old coupling from Pelmara’s current job sat apart on a folded rag, stained copper-green at the throat. She had not made a column for things that lied.
+Our father had sworn the river oath before either of us was born. He could tell the river to lie flat as a sheet, and it would. He could also walk exactly as far as the ash tree on the road out of town. When I was little, I used to get him to chase me there. I’d stand on the far side of the tree and pull faces until he laughed. It took me years to wonder how he felt about the game.
 
-“I’ll mark it irregular.”
+“How long would I have to stay?” Tom asked.
 
-“Mark it thin under the blister. If you call it irregular, Ishket will spend half an hour deciding whether irregular means unusable.”
+Vale opened her mouth. I kept looking at her until she said it plainly.
 
-At the far end of the table, Ishket looked up from the load-frame screws. “It does.”
+“All your life.”
 
-Pelmara pulled out the chair beside Zorevi’s, then did not sit. “My permit dies at noon. The cistern keeper already thinks I’m inventing paperwork to avoid his west stack.”
+“Oh,” said Tom. “I thought maybe till Tuesday.”
 
-“Your permit expires,” Zorevi said. “Permits do not—”
+From below came a hammer blow and a word I’d never heard before. Mistress Pell of the Studied House climbed up through the hatch, dripping.
 
-“Tea?” Uvena asked from the kettle. The Inherited examiner had brought Pelmara’s file and left it open beside the cups, weighted with a spoon.
+“Have you got it?” I asked.
 
-“No.” Pelmara flexed both hands, one finger at a time. “Thank you.”
+“I have a beautiful proof that the gate should go down.” She laid a bent iron tooth beside the oath book. “I also have this.”
 
-Beral Quor stood by the narrow window with his coat buttoned to the neck though the room was warm. For ten years, whenever Pelmara used his gift to soften fired pipe, some measure of heat had gone out of him. The contract called that burden acceptable within declared hours. His grey lips never had.
+I knew that tooth. I’d greased the ratchet every Thursday since my arms were long enough to reach it.
 
-“We can renew,” he said. “Noon comes, you’ve got no permit. I don’t mind the cold.”
+“If we can pull the gate the rest of the way down,” I said, “I can drive a bar through the wheel. It’ll hold.”
 
-Pelmara’s fingers stopped. “You’ve got your coat done up to the chin, Beral.”
+“How many people would it take to pull?”
 
-He left the button where it was.
+“Twenty on a dry day.”
 
-“We settled that.” She took her hands off the table. “Zorevi. Before noon.”
+We looked out at the narrow stone walk where the hauling rope lay. Water washed across the stones. You might get six people out there if they liked each other.
 
-Zorevi checked the wall clock: two hours and fourteen minutes. Her first certification chaired without a senior assessor in the room, and the subject had already corrected her rings and her vocabulary. She could not fault either correction.
+Vale turned to the third member of the council, who was wringing out his cuffs over a bucket. The saint of drowned sailors had given Brother Oswin the power to walk on water. The river had spent the afternoon demonstrating what it thought of that. He’d come in sideways three times, each time with somebody on his back.
 
-She drew the termination form between them. “Beral Quor, you affirm that the clay-softening faculty currently used by Pelmara Jossan was supplied by you, remains yours to recall, and has not been divided or supplemented by a second giver.”
+“I can get the people off the town hall roof,” he said. “There are forty more at the school. How long have I got?”
 
-“The first two, yes.” Beral came to the table. “The last I can’t swear to. I know what I gave. I don’t know every hand that ever touched hers.”
+We listened to the gate rattle.
 
-Zorevi’s pen hovered.
+Tom put both feet on the floor. “Show me where to sign.”
 
-“Write that,” Pelmara said.
+He said it in the voice he used when he wanted me to think a splinter didn’t hurt.
 
-So Zorevi did.
+I lifted my hand off the oath book. Tom laid his on the cover. “Do you remember sitting with Dad when he was sick?” I asked.
 
-The city recognized three houses because every licensed faculty had, until that morning, entered a worker’s life in one of three ways. A Studied practice could be taught and repeated by another qualified living user. An Inherited faculty appeared during development and recurred in a family. A Gifted faculty was supplied by another living person and could, according to its terms, be withdrawn. The register was ink, linen paper, and municipal confidence. It decided who might legally reline a kiln flue before lunch.
+Tom nodded.
 
-Beral washed his hands. Pelmara did the same, holding them under the warm stream longer than necessary. When they faced each other, she offered both palms. He took them lightly, thumb below her left forefinger, two fingers against the pulse of her right wrist.
+I’d sat by the bed counting the seconds between Dad’s breaths. Tom had told him about a beetle he’d found in the woodpile, in such exhaustive detail that Dad had opened his eyes to ask whether the beetle had a name. It did. The beetle had a surname, too, by the time Dad went to sleep.
 
-“You’ll lose the numbness first,” he said. “Possibly some strength for a minute.”
+“I need you to do something like that for me,” I said. “Come out on the walk and keep talking while I try the rope.”
 
-“Possibly?”
+“About what?”
 
-“I’ve never taken one back before.”
+“Anything you know a lot about.”
 
-Pelmara gave him a look worn smooth by ten years of similar answers. “Go on.”
+He thought for a minute. “You’re going to be sorry you said that.”
 
-Beral closed his eyes. He drew one slow breath through his nose, held it, and breathed across their joined hands.
+Pell came with us. So did Vale, after she put the oath book up on a high shelf. Oswin went to fetch the people off the roof.
 
-Nothing in the room lit. No seal turned, no ring chimed. Zorevi watched the living points of contact because that was where the act was. Pelmara’s shoulders tightened. Beral’s breath hitched on the second draw. Heat rose under his skin in patches: first along his knuckles, then his wrists, then a flush climbing from his collar. Pelmara tried to pull one finger inward and could not.
+The rope ran from the gate wheel through a pulley at our feet. Four of us hauled. On the third pull I felt the gate move, and I had just enough time to be glad before it dragged us forward. Vale caught the rail. Pell caught Vale. I went down on one knee and Tom caught the back of my dress.
 
-“Wait,” Beral said.
+“I’ve got you,” he said.
 
-She waited. On his third breath, her fingers snapped shut around his.
+He weighed about as much as a wet coat. I could feel his two fists in the cloth.
 
-Beral let go at once. Pelmara spread her hands and stared at them.
+“Hold on, then,” I said. “I’ve got the rope.”
 
-“Cold?” Zorevi asked.
+The next time the gate pulled, my knee lifted clear of the stones. So did Tom’s heels. We stayed where we were.
 
-“Sharp.” Pelmara rubbed her thumb across her fingertips. “Table’s rough. Soap under the nail. I’d forgotten soap stayed.”
+A pale line ran from my wet sleeve into the cloth bunched in his hands. I could see every stitch my father had put in that seam, lit up in the dark.
 
-Beral unbuttoned his coat. A little color had come back to his mouth.
+“Tom,” said Vale. “Is that you?”
 
-Zorevi recorded the time. “Withdrawal completed at nine fifty-two, subject reporting restored ordinary sensation. Giver displaying returned thermic capacity.”
+Tom shook his head. He looked as bewildered as I felt. When he changed his grip, the light went out under the fingers he lifted. When he put them back, it returned.
 
-“Heat,” Uvena said. She had abandoned the tea and was watching Pelmara’s hands. “Write heat.”
+“Give me your other hand,” Pell said to him. “I’ll hold you.”
 
-Zorevi crossed out *thermic capacity*. “Returned heat.”
+He reached for her. The light ran up between their palms. The rope came toward me an inch.
 
-The first clay strip lay on a black tile. Beral set two fingers on it. Under his touch, the fired strip bent slowly upward, soundless as wet leather, and held the curve when he removed his hand. The warmth left his face again, not as deeply as before.
+Vale took Pell’s belt. A woman from the town hall waded out and put her arms around Vale. She was barefoot and still had her shop apron on. I knew her as the woman who used to weigh my thumb along with the sugar if I reached onto her scales.
 
-Pelmara tried the second strip. She placed her fingers exactly as Beral had. Nothing happened.
+“Jo’s behind me,” she said. “I’ve got you till Jo gets here.”
 
-“Again,” Ishket said. “Harder, right in the middle.”
+Behind her I heard splashing, and somebody asking whether they could hold a trouser leg. Then I heard Oswin’s voice asking people to move over. The walk only held six, but the line bent at the steps and went up them, through the gatehouse and out onto the road. As each person took hold, a little more of the rope came through my hands. I could hear people grunting all the way up the steps. Somewhere near the door a man said he had to put his baby down, and two voices told him at once that they had his place.
 
-“The Gifted test is complete,” Zorevi said.
+The gate sank another inch. Then another. Just as it touched bottom, the hole for the bar came round to me.
 
-“I like to see a thing twice.”
+“Hold it there,” I said.
 
-Pelmara pressed. The strip stayed hard. This time her skin whitened around the edges of it.
+Tom wedged his feet against the pulley housing. Pell had him by the waist. He took hold of the rope beside me. His hands were so small they didn’t go around it.
 
-“It’s fired clay,” she said. “I can’t argue it back into mud.”
+I let go. For one awful moment I thought the whole thing would go dark. The light between Tom and Pell shivered as the weight came on.
 
-Beral turned his own curved strip over. “The softening is mine. Fully.” He set the strip down and looked at her hands instead of the form. “I didn’t know about the soap.”
+“How long?” he asked.
 
-Pelmara nodded once. “I didn’t tell you.”
+“Long enough to tell me about the beetle.”
 
-Ishket took custody of the untouched strip. As the Studied examiner, he wore no house colors, only a leather cuff crosshatched with old burns. “Watch my left hand. I’ll show the standard transfer sequence without supplying power. Thumb here. Two fingers braced. Breathe on the release, not the application.”
+By the time he got to the surname, the bar was in. I had to hit it with the heel of my hand to seat it. Then the weight went off the rope, and all the way up to the road people fell over.
 
-He demonstrated. Pelmara followed. Zorevi followed after her, because a technique another qualified person could learn belonged under Ishket’s authority, and she held a junior qualification in material-working methods. The clay remained fired in all three pairs of hands.
+In the sudden quiet, we heard our hen complaining. She’d ridden the henhouse into a pear tree and was furious that nobody had come to open the door.
 
-“Change the breath count,” Ishket said.
+The next morning, Vale brought the book down from the shelf. There were three places to enter a working, according to how the person who did it had come into their magic. She dipped her pen, hesitated, and asked me whose name to put first.
 
-They did.
+We went to find the woman with the shop apron. She insisted on finding Jo, and Jo wanted the man with the baby, who’d gone home to get some sleep. In the end Vale drew a fresh column and left the book open on the table. People came in all day to put their names down. Some could only remember the person they’d held on to. Vale wrote those names in, too.
 
-“No softening,” Zorevi recorded after the fourth variation. “No repeatable response to qualified instruction. Therefore the withdrawn faculty is not retained as a Studied technique.”
+By noon people were calling it the Fourth House. By evening somebody had brought a petition about the drains.
 
-Pelmara had gone still beside her. Her right hand rested on the old coupling’s green-stained throat, and her attention had narrowed to the pad of her first finger. She turned the coupling a fraction on its rag.
+Tom and I took the high road to fetch our hen. At the ash tree he stopped. I’d stopped there myself without thinking. It was as far as Dad and I had ever gone together.
 
-“Who packed this?” she asked.
+Tom put one foot past the tree. Then he looked back at me.
 
-“You did,” Zorevi said.
+“Are you coming?”
 
-“Who dropped it?”
-
-No one answered.
-
-Pelmara lifted her hand, looked at the coupling, and touched it again closer to the flange. “It wasn’t running there yesterday.”
-
-Ishket stepped nearer. “What wasn’t?”
-
-“The break.”
-
-The coupling had one visible hairline crack along the outer flange. Zorevi had copied it into the condition record herself. “That crack is documented.”
-
-“Not that one.” Pelmara’s fingertip traveled no more than the width of a grain. “Inside. From the throat to—don’t pick it up.”
-
-Uvena’s hand stopped above the piece.
-
-“Load line?” Ishket asked.
-
-“No. Yes. It wants to be.” Pelmara pressed her palm flat against the curve. “It reaches when the weight sits. That screw frame—put it under. Rag too.”
-
-Ishket slid the coupling and rag into the low iron frame. Its screw applied measurable weight and its brass needle recorded movement. Zorevi checked the jaws herself.
-
-“You are reporting a concealed fracture by touch,” she said.
-
-Pelmara shook her head impatiently. “No split yet. A pull. Tight here, empty there.”
-
-“Stress,” Ishket said. “Existing stress?”
-
-“What else would it be?”
-
-“Have you sensed it before today?” Zorevi asked.
-
-“Not like this. Yesterday the clay gave when I told it. Today it stays hard and tells me where it won’t hold.” Pelmara shifted her thumb, searching. “There. No, that’s glaze. Under it.”
-
-Uvena crouched to look through the frame, Pelmara’s file open on her knee. “She had no such report at fourteen. Or sixteen, when the south guild examined her hands.”
-
-“I had hands at sixteen,” Pelmara said. “Not these ones.”
-
-Uvena turned a page in the file. “Anyone in the family?”
-
-“My father roofed. My mother kept bees. They found cracks after rain and honey on the floor like anyone else.”
-
-“Nothing at fourteen, nothing in the family.” Uvena stood. “Then it isn’t one of mine.”
-
-Zorevi wrote more slowly now.
-
-Ishket added one quarter-turn to the frame. The coupling gave a faint grit against the rag.
-
-Pelmara caught his wrist. “Stop.”
-
-He stopped.
-
-“Where will it fail?” he asked.
-
-She bent close. “Throat. Under the old green. Once the stack sits on it, it opens inward.”
-
-“Can you mark the line?”
-
-Her chalk mark curved around a section with no visible damage. Ishket laid his fingertips where hers had been.
-
-“Surface roughness. Pressure from the jaw,” he said. “Nothing beneath.”
-
-Zorevi tried next. Pelmara moved her thumb twice, more impatiently the second time, but Zorevi found only the cool glaze and the drag of chalk.
-
-“Nothing for either of us,” Ishket said. “Might come with practice. Not on the first try.”
-
-He fixed a listening fork to the frame—not magical, just thin brass meant to carry a fracture’s sound—and increased the load by one eighth-turn. The fork clicked once. Uvena found the new vibration at the end of Pelmara’s chalk.
-
-The morning tipped under Zorevi. A sensation could be skill, guesswork, residue, fraud, or the beginning of an entry no form had room for. She should have halted and summoned a senior assessor, whose arrival might take the rest of the day. Delay would not solve her obligation. The west stack waited. Pelmara’s permit shortened by every minute.
-
-“Can you alter the stress?” Ishket asked.
-
-Pelmara stared at the coupling. “Maybe.”
-
-“Can the alteration transfer to another user? Can you reverse it? Does it preserve total load? Does it require fired clay, or any ceramic, or—”
-
-“One question,” she said.
-
-He considered. “Where would the damage go?”
-
-Pelmara touched the outer flange. “Here. Replaceable. It’ll chip.”
-
-“The throat would remain intact?” Zorevi asked.
-
-“Long enough to prove it. Not under the stack. This piece is dead.”
-
-Zorevi heard herself become more exact as certainty left her. “One controlled redistribution of already present mechanical stress, performed within the shielded load frame, with no representation that damage is reduced or eliminated and with immediate cessation upon pain, loss of sensation, tremor, joint stiffness, or altered—”
-
-“Yes or no?” Pelmara asked.
-
-Zorevi looked at her hands. Their sensation had returned less than half an hour ago. “Yes. Once.”
-
-Ishket lowered the clear shield. Uvena took the observation card. Beral moved the warm basin within reach, saying nothing.
-
-Pelmara put her left hand around the coupling’s throat and her right against the flange. For several breaths she merely held it. Then her wrists turned against each other, so slightly the motion could have been fatigue.
-
-The brass fork began to hum.
-
-Pelmara’s eyes shut. “No. Not—tighten a hair.”
-
-Ishket’s fingers went to the screw.
-
-“A hair is not a unit,” Zorevi said.
-
-“Then watch the needle,” Pelmara snapped. “First notch. Slow.”
-
-He brought the needle to the notch. The hum climbed. Pelmara’s right shoulder jerked, but her hands did not move.
-
-“Where now?” Ishket asked.
-
-“Coming round. Flange. Flange—”
-
-The chip struck the shield with a small, hard tick.
-
-Everyone watched the throat.
-
-It held.
-
-Ishket released the screw. The needle returned to zero. Uvena lifted the shield and examined the coupling without touching Pelmara. A crescent was missing from the outer flange exactly where Pelmara had indicated. Under the green stain, her chalk line remained unbroken.
-
-“Again,” Ishket said.
-
-“Wait.” Zorevi reached for the coupling.
-
-“Don’t.” Pelmara’s voice had thinned. “Can’t let—hands.”
-
-Her fingers were locked around the clay.
-
-Beral pushed the basin close. “There’s nothing of mine in her now. I can’t open them.”
-
-“Warm the wrists,” Pelmara said. “Not fingers. Uvena, take the weight when—when I tell.”
-
-Uvena cupped the coupling from below without pulling. Beral poured warm water over Pelmara’s wrists. Zorevi watched the water collect in the basin and hated that she had written down when to stop and never how Pelmara’s hands would let go.
-
-“What transfers?” Ishket asked, quieter now. “Pain? Stress? Motion?”
-
-Pelmara swallowed. “Not now.”
-
-“We need—”
-
-“Not now,” Uvena said.
-
-For almost a minute, the only speech was practical.
-
-“Warmer.”
-
-“This side?”
-
-“Left. Hold it level.”
-
-“Towel.”
-
-Pelmara’s smallest finger loosened first. Then the next. When her left hand finally opened, Uvena took the coupling’s whole weight. Beral kept pouring until Pelmara could lay both hands flat on the table. The knuckles stood pale and high.
-
-Ishket examined the chipped flange, then the throat, then the frame record. “We need reproduction.”
-
-Zorevi’s mouth was dry. “Agreed. After documented recovery.”
-
-Pelmara raised her head. “No.”
-
-Ishket set down the calipers. “Once isn’t something I can insure. Say you do that on a live stack and your hands lock halfway up it. Who repeats it? Who undoes it?”
-
-Pelmara tried to curl one finger. It moved halfway. “You got one coupling. One move. The break went where I said and my hands won’t close. I’m not buying you a second answer with them.”
-
-Zorevi looked at the house field on the form: three printed houses with their empty boxes, and a ruled line beneath them for remarks. Her first impulse was still the neat one: renew Beral’s gift, issue Pelmara a familiar permit, send everyone to lunch. Beral had offered. It would keep Pelmara working.
-
-It would also write a lie about whose power she used.
-
-“Beral,” Zorevi said, “could your supplied faculty leave an operative residue after complete recall?”
-
-“Habit, maybe. Callus. Judgment.” He touched the unbroken throat with one warm fingertip. “I gave her softening. I did not give her this. I will not claim it to make your paper easier.”
-
-“Could you do it?” Ishket asked.
-
-“I can’t even feel it.”
-
-Zorevi found Beral’s sentence in the record, the one about hands he could not vouch for. “Did anyone else ever give to your hands?” she asked Pelmara.
-
-“Burns. Splinters. My mother’s beeswax on the cuts.” Pelmara glanced at Beral. “Nobody gave me anything but him.”
-
-Zorevi wrote that down and kept writing. “The faculty is embodied in a living user, arose after sustained use of a separate supplied faculty, cannot currently be transferred by its former giver, has no other known giver, was not present during development, has no established family recurrence, and has not been reproduced through qualified instruction.”
-
-Pelmara breathed through her teeth. “Shorter.”
-
-Zorevi looked at Pelmara’s hands on the table, the knuckles still high and pale, the calluses ten years deep, and past them to the basin gone cloudy with clay dust. Grown, though no one had meant to grow it.
-
-“Cultivated,” she said.
-
-Ishket grunted and reached for the frame record.
-
-Zorevi wrote the word on the ruled line beneath the three printed houses. The nib caught once in the paper.
-
-Then she turned the form to the scope lines. “What can you do safely? I need it for the scope.”
-
-“Find strain in fired pipe,” Pelmara said after a moment. “Maybe tile. Don’t write tile. I haven’t tried tile. I can tell where a coupling wants to open under its own load. Moving it...” She rubbed warmth back into her knuckles. “One. Then these need to unlock. Properly, not halfway.”
-
-“One redistribution followed by witnessed recovery before any further use,” Zorevi said. “Diagnosis permitted without alteration, subject to cessation at stiffness or loss of motion. Fired ceramic pipe and couplings only. Ten-day provisional term, with every use recorded by the job holder and submitted for reassessment.”
-
-“Who counts as witness?” Pelmara asked.
-
-“A licensed site keeper, guild mender, or source assessor.”
-
-“The cistern keeper can sign. He’ll complain first.”
-
-“Complaining does not invalidate a signature.”
-
-For the first time that morning, Pelmara smiled. It vanished when she tried to close her right hand.
-
-Ishket did not smile. “Write that Studied insurance doesn’t attach. And put down that I objected. Her hands locked on one coupling.”
-
-Zorevi wrote his objection in beneath the scope, in his words.
-
-Beral signed the withdrawal section and moved the pen toward Pelmara, then paused when he saw her hand. He set it down instead. She made her mark with both hands around the shaft. He did not offer renewal again.
-
-By the time Zorevi pressed the municipal seal into ink, the wall clock showed eleven twenty-three. On the remarks line of the house field, *Cultivated* feathered into the linen along the final downstroke. The form still printed only three choices; she had written the fourth by hand.
-
-Ishket packed the frame readings. Uvena wrapped the coupling so the chipped flange stayed visible. Beral left carrying his coat over one arm, warmth still high in his face.
-
-Pelmara tried to lift her tool crate and failed to get her fingers through the handle.
-
-Zorevi picked it up. “This does not authorize you to redistribute stress at the west stack today.”
-
-“Wasn’t planning to.”
-
-“Or diagnose by magic while the stiffness persists.”
-
-“The keeper can drain the line while these rest. Then I measure the seats. If my hands open, diagnosis. If they don’t, eyes and tapping.” Pelmara shouldered open the source-room door. It caught on the damp floor, and she kicked the lower corner without looking. “Then I replace the failed run the ordinary way, if he stocked the right diameter for once.”
-
-Zorevi turned toward the west stair.
-
-“Not that stair,” Pelmara said. “South passage.”
-
-“The west stair is shorter.”
-
-“And has three turns. Crate clips the second rail.”
-
-Zorevi shifted the weight against her hip and followed her south.
+I took his hand and we went to see how far the road went.

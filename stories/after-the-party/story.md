@@ -1,103 +1,139 @@
----
-title: After the Party
-created: 2026-09-28
-canon: false
----
+The motion before the guild was to require helmets in passages under six feet. Dorrin had just asked whether this applied to dwarves when a woman on the wall said, “Wait. I’m still in here.”
 
-# After the Party
+We all looked up.
 
-For the first seventeen minutes, the recording agreed with the report.
+The woman stood on a dungeon stair with a coil of rope over one shoulder. Rain shone in the open doorway above her. A hand reached in from outside, withdrew the brass pin that held the door open, and disappeared.
 
-Kell's party entered the Hall of Teeth in good order. A palm-sized camera of black glass was clipped to the front of his shield. A blue rune glowed as it stored half an hour of silent images in a removable memory crystal. It showed the hall, the three figures who rushed them with blades, the flash of Kell's smoke charge. It showed Davin falling. As the party retreated, a blade caught its clip. The camera struck the floor facing back down the hall.
+Mara, our newest assessor, touched her slate. The woman froze with one boot raised.
 
-The report ended there. The camera kept recording.
+“Her name is Nessa Vale,” Mara said. “She was hired to rig the descent at West Stair.”
 
-Irel paused the recording. Sixty guild members sat in the meeting room, their faces turned toward the pale light of the guild’s viewing glass. Beside Irel, Guildmaster Harrow gripped the back of an empty chair.
+I had approved the West Stair account that morning. Eleven adventurers, eleven badges checked at the surface. A successful expedition with a modest haul and an immodest claim for boot repairs.
 
-"Davin was your brother," he said quietly. "You don't have to do this."
+“Play it,” said Dorrin.
 
-"I know what happens next." Irel touched the viewing glass. The images moved again.
+The door shut. Nessa took the last three steps at a run and struck it with both hands. Behind her, a broken handrail rose from the floor. Splinters flew up to meet it and slotted neatly into place.
 
-The party's boots disappeared from the frame. Smoke held in the corridor. For nearly a minute, nothing moved except its slow drift toward the camera. Someone in the second row coughed.
+Something caught Nessa’s boot.
 
-A low door opened in the wall the party had passed. One of the hall's inhabitants came out on hands and knees, dragging a smaller figure by its clothing. Another followed with a blanket over its head. They went back through the door, and more came out: some upright, some carried. They had hidden there while the party fought the three with blades. The smoke had reached them anyway.
+She put a hand down to pull herself free. Her fingertips sank into the step. The rope dropped off her shoulder and lay unraveling beside her, each strand finding a crack in the mortar. She managed to get her other hand under her chin before the stair took that, too.
 
-Irel had watched this part six times. She still looked for the small one with the striped sleeve. A larger inhabitant lifted it, held its face close, then laid it down and folded the sleeve over its still hand. The larger one sat beside it until two others came to help move the bodies.
+The last sound she made was a quick, embarrassed little laugh. The sort you make when you’ve fallen in the street and people are looking.
 
-A boot entered the frame. Davin's. He lay just beyond the camera's view, where Irel could see only the sole she had mended last winter. The inhabitant who had stabbed him came forward with one arm hanging uselessly. It knelt, pulled Davin's cloak over his face, and stayed long enough to make sure it would not blow away.
+Mara stopped the recording.
 
-Irel paused the recording before its last image.
+We had put cameras in the field six weeks earlier to settle arguments over treasure. They were glass discs the size of a biscuit. You could stick one to a wall, watch through it on a slate, and slide a finger back over anything it had seen. At West Stair the party had stuck theirs high up to get a clear view of the haul coming out. They’d forgotten to take it down. It kept sending pictures until the dungeon folded it into a light fixture.
 
-"He still killed him," said Kell from the table's far end. His cheek bore a pale seam from the same fight.
+“Where is she in the account?” Dorrin asked.
 
-"Yes," Irel said.
+I opened the ledger to show him. I had been about to say she wasn’t there. Then I saw the last entry under equipment.
 
-She had wanted Kell to say it. She did not want Davin made innocent by turning his killer into a saint, or his killer made a beast because Davin was dead.
+*Rope and rigging, supplied on site. Four crowns.*
 
-Harrow looked around the room. "What was behind that door?"
+“Four crowns,” I said.
 
-"We thought it was stone," Kell said. "The three came at us. We threw smoke so they couldn't come through the hall together."
+“Five,” said Mara. “Four for her work. They promised her another crown to use her own rope.”
 
-"The smoke is in the guild manual," someone said. "It keeps a party alive in a narrow passage."
+Dorrin took off his glasses. “Do we know this happens anywhere else?”
 
-"It did," Irel said. "And it went under the door."
+Mara put up a recording from the Salt Chapter. Their camera had been hung over an open shaft to settle a dispute about how far a silver chest had fallen. When the expedition shut the door, a man hauling buckets at the bottom of the shaft ran for the ladder. The wall took him at the waist. The camera was still sending the following morning when another party climbed down past a stone carving of a man holding a bucket.
 
-A few chairs shifted. Nobody disputed what the camera had shown. Several disputed what it meant. Perhaps the hidden ones were young fighters. Perhaps the blanket concealed weapons. Perhaps the one with the striped sleeve had been sick already. Irel had made each argument herself in the first hour after she found the recording. None changed the smoke entering that room.
+One adventurer hung his pack from the bucket’s handle.
 
-The guild had bought twelve cameras at spring's end to settle arguments about kills and reward shares. A collection party recovered Kell's with Davin's body the next morning; by then the corridor was empty. Irel played the entire crystal because she wanted to know whether his companions had come back for him. When she asked the chapters for every recording that had kept running after an expedition left the frame, they sent five more. In each case, the expedition had been paid before anyone watched the end.
+The carving said, very softly, “Please.”
 
-She slid a second memory crystal into the viewing glass.
+The adventurer snatched up his pack. “Talking trap,” he called to the others. They gave it a wide berth.
 
-A chamber of red stone appeared. An adventurer held a trophy horn up to the lens, grinning. The party departed. When the last torch vanished, the chamber's inhabitants came from cracks too small for the adventurers to have noticed. They bound a wounded one's leg with strips torn from their own bedding. A third recording, which Irel had watched that morning, showed people at the foot of a stair carrying smaller bodies away from a collapsed barricade. They were not the same kind of people as those in the Hall of Teeth. Irel could not tell what any of them called themselves.
+Mara touched her slate again. A third chapter came up on the wall. This time the dungeon door was already open and the rain outside was falling hard enough to bounce off the threshold.
 
-"How many show people left behind?" Harrow asked.
+“That one’s live,” she said. “Bell Pit. They went in at dawn.”
 
-"Five recordings show survivors. Four are from rooms we reported as cleared. Four show people who never held a weapon on the recording."
+I knew the man passing packs up to the surface. My son had his father’s habit of doing things one-handed when he wanted people to see how easy they were.
 
-"And the sixth?"
+“Where’s their guide?” I asked.
 
-"The lens broke."
+I’d met her when I brought Kit his lunch the night before. She was a retired ferryman named Eda. She’d told him twice to pack dry socks. He’d packed one.
 
-Across the table the contracts steward shut his account book. "Survivors don't prove they won't attack the next party."
+Mara leaned close to the slate. From somewhere below the camera came the scrape of wood against stone.
 
-"No," Irel said. "They prove we don't know what we're clearing."
+On the wall, Kit handed up the last pack and called, “Six badges. All clear.”
 
-Harrow rubbed the bridge of his nose. Above him hung Davin's sword. The guild had put it there after his funeral, before Irel had seen the recording. He had died trying to pull Kell back out of the smoke. That part of the report was true as well.
+The party leader reached for the pin.
 
-"There are three clearance contracts leaving tonight," the steward said. "The deposits are paid. One village has been waiting all winter for the road through the lower vault to open."
+Mara pressed her thumb to the slate. “Leave the pin in.”
 
-"They may have real dangers below them," Kell said. He pointed at the frozen image of the red chamber. "Those three at Teeth didn't ask us to leave. They came at us. If you make my people stand in a doorway and take a blade while they decide whether the next room is a nursery, I'll bring you more dead members."
+Her voice came back to us a fraction later through the camera. The party leader looked up at the little glass disc. Kit stopped with a foot on the threshold.
 
-Irel turned toward him. "Then don't enter the next room. Get clear. Watch it. Speak if you can. Defend yourselves if you're attacked. But don't put smoke through a wall because the people on the other side might have knives."
+“Mum?” he said.
 
-"And if they won't speak?"
+“Different woman,” said Mara. “Same instruction.”
 
-"Then we still don't know."
+Kit peered over the edge. “Eda went ahead.”
 
-That answer displeased nearly everyone. Irel was glad of it. For years the guild had treated not knowing as permission to write *cleared*.
+“Did you see her outside?”
 
-Harrow reached for the manual on the table. The section marked **Party Safety** opened beneath his hand: smoke first in a narrow chamber; collect trophies as proof; count a site clear when armed resistance ends. Each rule had kept a sword-bearer from walking blind into danger. Each rule had also permitted the guild to stop looking when the sword-bearers left.
+He looked out into the rain. Then he turned and ran down the steps.
 
-He took a pen. The steward said, "You can't cancel three contracts on a recording."
+For several seconds we heard his boots and saw an empty doorway. The party leader kept her hand on the head of the pin.
 
-"I can hold them," Harrow said. "The deposits can be returned. The road can stay closed another month."
+“Take your hand off it,” I said.
 
-He wrote slowly enough that Irel could see where his hand hesitated. No use of smoke, fire, or collapse against anyone not attacking, or in any unexamined space. No tally of a clearance based only on the departure of an armed party. No bounty approved until every recording had been watched to the end. Defense against attack remained permitted. New contracts waited for a way to approach inhabitants without making them prove their innocence under a blade.
+She did. I sat down, because up until then I hadn’t realized I’d stood.
 
-It was an emergency order, not a peace treaty. Nothing in it told Kell how to speak across an unknown language, or brought the striped sleeve back to its wearer. Irel watched Harrow sign anyway.
+Kit came back into view beneath the camera. He was half carrying Eda. Her left boot caught on each step and she swore at it every time, as though the boot were an apprentice she had nearly given up on.
 
-The second recording had reached its last moments. On the wall, a small red-stone inhabitant noticed the abandoned lens. It came close enough that its face filled the frame. It looked at the machine for a moment, then drew a piece of bedding over it. The wall went dark. A blue mark in its corner kept counting seconds.
+“Where were you?” the party leader called.
 
-Harrow gave the signed order to a runner. Two of the three parties had not yet passed the city gate. The third was already on the road.
+“Holding the ladder,” Eda said. “You told me to hold the bloody ladder.”
 
-Irel took her coat from the chair.
+The last climber had kicked a wedge loose, and the ladder had come down across her ankle.
 
-"Where are you going?" Kell asked.
+On the second-to-last step Kit stopped to change his grip. The party leader went down to take Eda’s other arm. Together they brought her out into the rain.
 
-"The east road," she said. "I issued that party a camera."
+“May I pull it now?” the leader asked.
 
-"A runner can catch them."
+“Ask her,” I said.
 
-"The runner can give them the order. I can tell them what happened after we left."
+Eda twisted around. Her face came so close to the camera that for a moment we could see nothing but one wet gray eyebrow.
 
-She went out beneath Davin's sword. Behind her, the blue counter kept moving through the dark while the guild began arguing over which words in the new regulations would be hardest to obey.
+“Check under the ladder,” she said. “I heard somebody coughing.”
+
+Kit looked back down the stair. His hand tightened on Eda’s sleeve before he let go.
+
+Kit reached up for the camera. For a moment we saw the inside of his fist, then the steps going down. It took the party another forty minutes to come out. While they were below, Mara sent the two recordings to every chapter with a camera slate, and the rest of us worked through the dispatch bells. No expedition was to pull a pin. The hill chapters had been using the same three bell strokes for a lunch order and an emergency recall for nearly a century. We sent the recall twice and got back a query about soup.
+
+At Bell Pit, Kit and his party found a man built into a low wall under the ladder. He could move his head a little. He told them his name was Jem and asked if the people who’d hired him had come back for him.
+
+Kit was quiet long enough that I knew he was trying to think of a kind answer.
+
+“They sent us,” he said at last.
+
+Jem showed them which stones they could lift without hurting him. It was slow work. Twice he asked them to stop. The third time he asked for a drink, and Kit held a canteen to his lips. When they got him through the door he was breathing on his own. His legs were still stone. Eda told the party leader to fetch a cart and waved away her turn on it.
+
+By then the helmet motion had been amended on the back of the agenda. Dorrin read the new rules aloud. Every person going below would have a name on the expedition sheet and an exit check of their own. The door stayed open until someone at the surface had seen each of them come out. Anybody could call a halt. Word of somebody still inside would keep the door open even when every name was checked. Work crews would be paid while the party searched, and a party that abandoned a search would answer to the guild before it could draw another contract. The chapters would send crews back wherever a recording or a witness could put a missing person.
+
+The quartermaster ran his thumb down the page. “Who pays the crews we send back into the old sites?”
+
+“The guild,” I said.
+
+“Out of which fund?”
+
+I turned the West Stair ledger so he could see the column on the right. The guild had taken a fifth of every haul since before either of us had learned to write. We kept some of it in the vault downstairs, in bars stamped with the names of the dungeons it had come from.
+
+He looked at the column for a while. Then he asked me for the vault key.
+
+We passed the rules with the dispatch bells still going. Dorrin voted last. His first expedition had been to the Salt Chapter, forty years earlier. As we cleared the table, he asked Mara to play the bucket recording again. He bent so close to the wall his glasses touched it.
+
+“I know him,” he said.
+
+I left him a sheet of paper.
+
+At West Stair the next morning, we drove a second pin into the door before we went down. Mara carried a camera. I carried a hammer and the West Stair account folded in my pocket. We took Eda’s advice and brought wedges enough for the whole flight.
+
+On the third step from the top were five shallow marks, almost worn away. I spread my fingers beside them. They were close enough. I set the hammer down and laid my palm flat on the stone.
+
+“Nessa Vale,” I said. “We’ve come to take you home. Can you tell us where to start?”
+
+For a while the stair was just a stair. Then a little grit shifted near my thumb.
+
+“Other end,” she said. “That’s my foot.”

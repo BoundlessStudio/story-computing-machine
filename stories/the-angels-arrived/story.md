@@ -1,243 +1,149 @@
----
-title: The Angels Arrived
-created: 2026-10-30
-canon: false
----
+The first angel arrived at dusk. It hung above the river with six white wings folded around its body and a ring of light where its head ought to have been. People came out of their houses to look. Someone brought a trumpet.
 
-The gun had been left two streets away because nobody wanted it in the photographs.
+The angel waited until the bridges were full of people. Then it opened its wings.
 
-Sevrin had agreed. The angels were coming down through the night sky, and people were climbing onto bus shelters to see them. Light ran along the great wings in veins of violet and copper; the windows across the square filled with their colors. The black shapes at their centers were hard to look at directly. Pyramids, he thought, until one turned and showed him another dozen faces.
+Three nights later, Len found the trumpet in the mud beneath the west bridge. The bridge was gone. The trumpet still had its little cloth tied around the valves.
 
-Someone behind him began to sing. He was smiling when the nearest angel spread its wings above the welcome platform.
+He put it down and went back for the gun.
 
-The shutters beneath its body opened. Light struck the square.
+His daughter was sitting on the bonnet of the truck, watching him wrestle the case out of the back.
 
-Sevrin found himself underneath the platform, with his cheek against a bolt he had watched a workman tighten that morning. The singing had stopped. A length of red carpet hung through the broken boards and stirred against his face.
+“You said you could carry it,” Mara said.
 
-He tried to push himself up. The platform came down another inch.
+“I can carry a sofa. It still takes me a minute to get it out of a truck.”
 
-“Don't,” said someone beside him. “It'll finish the job.”
+“You’ve never carried a sofa. You bought a house with one in it.”
 
-Corporal Bera lay with one foot trapped beneath a crossbeam. Her radio handset was still clipped to her collar. Its little speaker was shouting at both of them.
+Len opened the case and got the gun strap over his shoulder. The railgun was as long as he was tall and weighed about as much as Mara had the last time she’d let him pick her up. She’d been twelve and had a fishhook in her foot. She was twenty now. She handed him the two slugs, one at a time, so he could find a pocket for each.
 
-Sevrin got an elbow under himself and looked out. A white furrow ran from the distant hills through the southern half of the square and on between the buildings. The angel hung above it. One vast ribbon of a wing passed through the smoke, dark purple along its edge and lit a brilliant green from within.
+Across the river, the angel hung over the old freight yards. Its white wings caught the light of the fires. At the last count there had been seventeen more like it around the world. Mara’s radio station had been keeping count until stations began dropping out faster than she could cross them off the board.
 
-Then the defensive fire began to arrive.
+This one had worked its way through the city a block at a time. At its current pace it would reach the north tunnel before morning. Four thousand people were walking out through that tunnel. Len could see their lights on the far bank in twos and threes, close to the ground.
 
-He saw the rounds bursting against the wings. From the gun positions beyond the city, that was all there was to hit: layers of moving black armor, folded around the central body. The explosions left pale stains that vanished as the wings turned.
+He’d spent the previous night watching footage from the bridge. Most of it ended when the light came. One phone had fallen through the railing and lodged on a girder. From there it caught the angel directly overhead.
 
-The angel drifted toward the station on the square's northern edge. People were running down the station steps. Its underground platforms were the nearest shelter. Sevrin watched a man come back up, catch someone by the sleeve, and pull them toward the entrance. Above them, the wings spread again.
+For about half a second, as the wings spread, a seam in the belly opened. Inside, Len could see a bright fork with a black hinge at its base. The fork swung down, pointed at the bridge and fired. The seam shut again before the phone hit the water.
 
-From directly below, Sevrin saw something the distant gunners could not. Beneath the central pyramid, armored plates drew apart. Behind them was a deep chamber full of white light. Rings were turning inside it, each turning faster than the one around it.
+He’d worked on industrial cutters for twenty-six years. On the old ones, you could lose a whole machine to a crack in the hinge that held the cutting head. He had no idea what held an angel together. He reckoned the thing that let it aim was worth a bullet.
 
-The wings covered everything except that opening.
+The first army gunner to try had put six rounds into the white armor. Len had watched those rounds break up like drops of water on a hot pan.
 
-“Bera. Your radio.”
+“You still have the picture?” he asked.
 
-She unclipped the handset and gave it to him.
+Mara tapped her coat pocket.
 
-“Station entrance, clear it,” he said. “It's going to fire down the steps.”
+“Send it again. Tell them where I’m standing when I shoot.”
 
-There was no answer he could pick out of the shouting. The man at the entrance hauled his companion down past the first turn in the stairs. They vanished from sight. The steps disappeared in white light.
+“You’re standing here.”
 
-The blast passed over Sevrin's shelter. The bolt beside his cheek grew hot. When he could see again, the shutters had closed. Voices rose from below the station entrance, calling for people to keep moving. He watched the place where the plates had met as he gave Bera the handset, then started digging around her boot.
+“I’ll be down by the lock.”
 
----
+“I know, Dad. I’m practicing what I’ll say when you change your mind.”
 
-They got her out without lifting the platform. Sevrin pulled loose bricks from beneath her heel, and Bera drew her foot down through the gap, making a small, furious noise between her teeth.
+He looked at her. She was trying out a smile that had worked on him when she brought home a stray dog. It nearly worked again.
 
-She could stand if she leaned against something. Other people were crawling out of the rubble now. She called them over, found two who could help each other walk, and sent them toward the station's side entrance.
+“You’ve got enough petrol to get uphill?” he asked.
 
-“Where are you going?” she asked Sevrin.
+“Half a tank.”
 
-“For the gun.”
+“Good.”
 
-“They've been firing at the angel all this time.”
+She took his sleeve. “When it opens, how long do you have?”
 
-“From the wrong angle.”
+“Half a second.”
 
-He pointed up. The angel was passing over the roofs, its wings hanging low around the pyramid.
+She waited.
 
-“It has to open to fire. Underneath. That's where I'll put it.”
+“I’ll be aimed before it opens.”
 
-Bera looked from him to the thing in the sky.
+That was the part he’d been able to solve on paper.
 
-“You'll have to be right under it.”
+The lock stairs were slippery with river weed. On the last turn, the barrel caught between two railings and Len had to back up three steps, holding the whole weight of it away from his body while his legs shook. A man could carry the gun. A man could even carry it in a hurry, provided afterward he had a little time to sit down.
+
+At the bottom of the stairs he sat down hard.
+
+Above him, the angel moved. Its wings stayed folded, and the ring tilted first, as if looking where it meant to go. When it had crossed half the freight yard, Len dragged the gun onto the lock wall and looked through the sight.
+
+From the truck, he’d picked a chipped white mark on the angel’s breastplate to aim beneath. From here he could see the belly, broad and smooth, and a hundred places that might be the seam. The white mark was on the other side.
+
+He took his finger off the trigger.
+
+“Mara.”
+
+The radio crackled against his cheek. “Here.”
+
+“On the picture. Is the opening in front of the little black nubs, or behind?”
+
+A few seconds went by. The air over the river had begun to hum.
+
+“Behind. There are three of them in a row.”
+
+He found the nubs. They were hardly bigger than nailheads through the sight. He moved back along the line they made.
+
+The wings lifted. He saw the split appear, saw white light in it, and fired.
+
+The gun rammed his shoulder into the wall. Through the ringing in his ears he heard a sound like a coin dropped in a bathtub. A streak of orange went spinning off the angel’s belly.
+
+Then the angel fired. The freight yard disappeared behind a sheet of dust.
+
+“Dad?”
+
+“Hit the lip.”
+
+He’d fired as soon as he saw light. The fork was still coming down. He’d been so afraid of missing his chance that he’d taken it before it was there.
+
+When the dust cleared, the angel was turning north. The freight yard had been its last obstruction. Now there was a clear run to the tunnel mouth.
+
+Len got the spent carrier out of the gun. His right hand wouldn’t close, so he loaded the second slug with his left. He tried to lift the barrel. His shoulder gave way and the stock clattered down onto the stones.
+
+“Can you see the tunnel?” he asked.
 
 “Yes.”
 
-She handed him the small radio from her belt. “Use the company channel. I'll stay at the side entrance.”
+“How many still outside?”
 
-The gun lay beside the wreck of its truck, one rail smoking gently where a strip of bunting had caught on it. Someone had fired it since the attack began. There were three darts left in the magazine and enough charge for all three, according to the green marks on the power block.
+“Plenty.” She took a breath right into the microphone. “They’re carrying people up the bank. A man just went back for a wheelchair.”
 
-Sevrin pulled the sling clear of a wheel. He had carried that model for three years. With its long paired rails and thick power housing, it was longer than he was tall and heavier at the stock than anywhere else. Carry it too far forward and the power block banged his hip. Too far back, and the muzzle swung into the ground.
+Len looked up the lock stairs. He could probably climb them. He could leave the gun where it was and get to the truck before the angel fired. He pictured Mara moving over to let him drive. She always did that when she was scared, even though she was the better driver.
 
-He worked his left arm through the sling, lifted with both hands, and got it across his chest. The weight settled onto his shoulder. His knees bent a little.
+“Keep talking,” he said.
 
-“I've got it,” he told Bera.
+“About what?”
 
-“Good. Half the city's on this channel.”
+“Anything.”
 
-“Then tell them to listen.”
+“Your sofa has a broken spring. I’m telling you now because you can’t make me help move it.”
 
-He went through a shop because the street outside was blocked. The muzzle caught the doorframe and stopped him so abruptly that he nearly fell backward. He swore, backed up, and turned sideways, working the long gun through ahead of him.
+Len got a knee under the stock. That gave him enough height to settle the barrel on the wall again. The angel was farther away now, and he could only make out two of the nubs. He lined them up anyway.
 
-Beyond the shop, a wall had fallen across his route. He lifted the railgun onto it, climbed after it, and hauled it down the other side. The sling cut into the same place on his shoulder. By the time he reached the open square, his forearms were trembling.
+“Been broken since I bought the house,” he said.
 
-There was a broken stone balustrade near its center. Behind it he could see almost straight up. He rested the forward casing on the stone and let his hands open for a moment. They hurt as the blood came back into them.
+“Oh, for God’s sake.”
 
-The angel drifted overhead. Its wings filled the square's reflection in every surviving window.
+He heard her laugh once. Then the radio went quiet. In the sight, the wings began to lift.
 
-“I'm in position,” he said.
+Len kept his finger still as the seam opened. White light. The fork started down. For an instant he could see the dark of the hinge behind it, like the hole left by a missing tooth.
 
-“Can you see it?”
+He fired.
 
-“Nothing but armor yet.”
+The fork swung sideways. Its beam cut a white line along the empty tracks, lifting rails end over end, then went out. The angel’s wings came down at different speeds. It listed out over the river, sinking until one wing touched the water. The current caught it and the whole machine rolled, slowly enough for Len to see the dark ring go under edge first.
 
-He brought the stock against his shoulder and looked through the sight. The pyramid slid across the glass. Beneath it, six plates met in a closed black seam.
+For a while he just knelt there. Small waves came up the lock steps and went out again.
 
-He moved the muzzle with both hands, following that seam. The great wings lifted.
+Then Mara was on the radio.
 
----
+“Tell me exactly where you hit it.”
 
-The plates began to part, and Sevrin fired.
+He told her. She made him say it again, slower, while she wrote it down.
 
-A blue-white line split the dust above him. The railgun drove back into his shoulder hard enough to knock his teeth together. Stone burst beneath the forward casing.
+By the time she came to get him, two stations had answered. One had a gun and a crew in position under an overpass. They’d been firing at the wings for an hour.
 
-His dart struck the edge of a moving plate.
+Len left the gun on the wall. Halfway up the steps, he sat down and let Mara take his good arm. Together they watched the last few lights cross the far bank and disappear into the tunnel.
 
-The plate broke inward. For a moment the angel's whole underside vanished in a blaze of escaping light. Then something larger than the station roof spun out of the brightness, trailing one of the long, iridescent wings. The angel lurched. Its gathering beam went across the empty roofs instead of down into the square, sputtered, and stopped.
+Len and Mara were in the truck near dawn when the crew at the overpass came back on the radio. The voice was faint. Mara had to hold the dial in place to hear it.
 
-“Sevrin?”
+“Waited for the hinge,” the gunner said. “It’s down.”
 
-“Too soon. I caught the plate.”
+Mara reached for the microphone. A third station came on before she could speak, asking the gunner to repeat what he’d done.
 
-“You hurt it.”
-
-The severed wing was falling slowly, folding over itself as it came. Above it, the pyramid rolled. The torn joint turned toward him, and through the wrecked shutters he could see the chamber. There was no outer armor in the way now.
-
-The remaining wings stiffened and leveled the body. Inside the torn chamber, the rings spun faster. White light was gathering to a point again.
-
-Sevrin shoved the muzzle higher. The sight came off his eye. He bent his knees, set his boots farther apart, and found the opening again.
-
-The gun's ready light turned green. He put the sight inside the torn rim and fired his second dart.
-
-The bright rings broke.
-
-For a fraction of a second he could see each one separately, tilted out of place in the white chamber. Then light burst from the seams of the pyramid. One black face lifted away from the others. The remaining wings lashed outward, scattering panes of color across the smoke.
-
-The central body dropped. Sevrin was already pulling the gun off the stone. He got the sling over his head and ran toward the shop, the power block hammering against his thigh.
-
-Behind him, the severed wing hit the square.
-
-The ground threw him onto his knees. He held the gun clear, got one foot underneath himself, and stumbled on. A shadow passed over him. When he looked back, the balustrade was gone beneath a dark sweep of metal.
-
-Farther away, the pyramid struck the emptied blocks along its own white furrow. The impact came up through the soles of his boots.
-
-He reached the shop wall and stopped there, gasping. “It's down,” he said.
-
-Bera said nothing.
-
-“Bera. It's down.”
-
-“I can see.” Her voice was different now. “Where did you hit it?”
-
-“Beneath the body. The plates open when the wings spread. Get directly underneath and wait until they're clear. Put the round into the rings.”
-
-She began repeating his words on the wider band. He heard another voice ask her to repeat them, and then another.
-
-Sevrin looked at the gun's counter.
-
-One.
-
----
-
-The largest angel had been above the western hills. Now it was turning.
-
-Sevrin watched its wings rise out of the smoke. He had thought the first one enormous. This one's trailing ribbons reached from the hilltops to the edge of the city. Black pyramids hung around its central mass, turning without touching it. Light moved along its wings in bands of red and gold and colors that made his eyes water.
-
-It followed the white furrow toward the square. The station stood north of its path, though the ribbons of its wings reached across the roofs.
-
-“One more round,” he told Bera.
-
-“I heard. Come back this way.”
-
-He looked at the station's side entrance. People were still going down it.
-
-“Keep them moving.”
-
-The gun was pulling his shoulder lower. He shifted the sling to the other side, using the wall to take the weight, then lifted it again. The nearest wing passed above the roofs. The dust on the street stirred toward it. Every loose scrap of paper rose.
-
-Sevrin walked out from the shop.
-
-He could see the underside of the great body, but not the chamber. The lower wings overlapped too deeply. From here, a dart would go into armor. He kept walking.
-
-The barrel dipped as his left hand weakened. He caught it with his right, lifted it across a fallen sign, and stopped to breathe. There was no wall ahead of him to put it on. The dead angel's wing covered the balustrade and most of the square.
-
-The living one moved over him. It made a sound he felt in his chest before he heard it: a deep, continuous note that set the broken shop windows singing. He tried to raise the railgun. The muzzle climbed, wavered, and fell.
-
-“Come on,” he said to it.
-
-He lowered himself onto one knee. With the sling still tight across his back, he set his forward elbow on his raised knee and worked the stock into his shoulder. The long rails rose across the sky.
-
-Above him, the black seam was still closed.
-
-He had needed two darts to finish the first angel; now he had one.
-
-He looked along the rails until his eye found the sight. The wings spread. His view was steep enough now. He saw the plates begin to slide apart.
-
-He did not fire.
-
-A white crescent appeared behind the first plate. His hands shook. The crescent moved to the edge of the sight, and he hauled it back into the center.
-
-More of the chamber came into view. The machinery inside was already turning. It was going to fire straight down at him. Far above his head, light began gathering into a single point.
-
-He waited for the last plate to clear.
-
-“Sevrin,” Bera said.
-
-The plate moved.
-
-He fired into the open chamber.
-
-The recoil knocked his elbow off his knee and flung him onto his back. The gun landed across his thighs. High above him, a small, violent burst lit the chamber. The point of white light spread sideways. A crack ran up one face of the pyramid, bright all the way to its apex.
-
-For a moment the wings held their full reach above the city.
-
-Then the white point went out. The great body pitched forward.
-
-Sevrin rolled the gun off his thighs and struggled onto his feet, pulling at the sling.
-
-It would have been easier to leave it. There were more darts in the army trucks. Somewhere, there were more darts. He got it off the ground and ran for the narrow stair beside the shop.
-
-The angel was still carrying forward. Its central body dropped along the furrow, past the square toward the burned blocks. A trailing wing raked the station roof. Tiles cascaded down its walls, and Sevrin could hear stone breaking ahead of the shadow.
-
-He reached the stair with the gun across his body. The muzzle struck the handrail. He turned, dragging the power block against the wall, and fell down the steps sideways.
-
-Something vast struck the street above. The stair went dark. Dust filled his mouth. He curled around the railgun while the masonry overhead ground together, and held on until the noise ended.
-
----
-
-The radio was still talking.
-
-“Red Plain Three to city relay. We got under it. We waited.”
-
-Sevrin lay still and listened.
-
-“Round went clean into the opening. It's down on the north ridge. Do you hear? It's down.”
-
-Bera answered them. Another team came on, asking about the angle. She told them. Somewhere much farther away, a voice began giving a gun crew corrections, then cut out beneath the snap of a discharge.
-
-Sevrin put a hand against the stair wall and sat up.
-
-He could see the faint glow of the ruined street between the broken steps above him. He worked the railgun up first, rail by rail, then climbed after it. At the top he had to rest on both knees before he could lift it onto its sling.
-
-The great pyramid lay in the furrow beyond the square, broken into black slabs. One of its wings had curled over the station and come to rest above the square. Color still flickered along it, fading in little patches. Most of the ticket hall's roof was gone, but the side stair was still open. A lamp moved below its first turn, and voices were coming up from the platforms.
-
-The radio carried more voices. A southern team had fired. A northern one needed another minute. Red Plain Three was already moving toward a second target.
-
-Sevrin looked up through the ragged opening between the dead wings. Beyond the smoke he could see three stars, small and steady.
-
-People were coming out of the station's side entrance. Bera stood among them, leaning on another soldier. She saw him and lifted her hand.
-
-He tried to lift his own. The railgun began to slip, and he caught it with both hands instead. She started across the square toward him.
+Len rested his forehead against the cold window. As the truck climbed out of the river valley, a light came on in a house above the road. In the kitchen, someone lifted a kettle with both hands.

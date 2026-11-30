@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The narrator says there are “a hundred and sixteen people” to evacuate. After “I counted a hundred and fifteen,” two colonists still have to cross: “The man with the hammer crossed just ahead of us,” and then “Eleanor stumbled on the sill.” That brings the total to 117.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"Streak is already on the roof “hauling the captain out by the wrists” through the emergency hatch before the team lowers the gangway. Afterward, the story says, “The girl came out of the hatch first.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efd-9af7-7640-8572-7fe3bc4730a1",
+  "duration_ms": 8702,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "939c762479a8fdfe5210fd62d11214dd011c5d10edcc5da8db962ab4c163dada",
+  "started_utc": "2026-11-27T21:51:06+00:00",
+  "finished_utc": "2026-11-27T21:51:14+00:00"
+}

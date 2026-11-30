@@ -1,381 +1,125 @@
----
-title: "A Busy Year for Dying"
-slug: "a-busy-year-for-dying"
-created: 2026-09-21
-created-at: 2026-09-21T22:10:35-04:00
-canon: false
----
+The sixth time I died after the end of the world, my widow sold my boots while I was still wearing them.
 
-# A Busy Year for Dying
+“After the service,” June told the buyer. “He wanted to be buried with them on.”
 
-Kelro was still waiting for his left leg to straighten when somebody claimed his coat.
+From inside the coffin I heard the buyer go away. I lifted the lid an inch.
 
-"Leave it," said another voice above the rubble. "We might get him out."
+“I wanted to walk to the coast in them.”
 
-An iron bar scraped along the stone over his head. Kelro held his breath, although that was hardly necessary. A little gravel ticked against his cheek; then the bar withdrew and boots retreated across the scree. The quarry had been shedding pieces of itself all afternoon. Now even the men who had come to steal the cutting machinery were prepared to respect it.
+“You’ve got another pair in the boat.”
 
-"When we come back," the first man said. "I'm saying I want the coat."
+“They squeak.”
 
-Kelro closed his eyes. It was excellent wool, red outside, quilted within, with enough room in the shoulders to wear two shirts underneath. He had acquired it during a particularly good marriage eighty years ago. His body repaired itself. His possessions required looking after.
+“You can haunt me about it later.”
 
-This was his fifth death that year.
+She lowered the lid again. We’d drilled air holes in the end by my feet. It turned out I could hear the mourners better through those than through the lid, which meant I got to listen to a man I’d worked beside all winter describe me as adequate.
 
-Before the cities fell, he had generally managed thirty years between deaths. He would put on spectacles, acquire a slight stoop, complain about his knees, and eventually go on a journey from which he failed to return. Once he had left an entire shipping business to himself. There had been solicitors. He missed solicitors. A solicitor might remember a face for thirty years, but he would not follow it across a continent carrying its boots.
+Before the world ended, I could get twenty years out of a name. Then I’d move somewhere nobody knew me, and take a job where nobody asked for a birth certificate. After the end, I thought I’d manage thirty. Who was going to check?
 
-The collapse had seemed promising. Records burned; borders ceased to matter. Kelro had expected to keep one name for a century. Instead, everyone who remained traveled between the same few places, and they watched one another with the attention once reserved for royalty and public executions.
+Everybody, as it turned out. There were three bridges left across the valley. Everyone crossed them eventually. A woman came down from Harrow with a sack of beans to trade, saw me fixing a pump, and said she’d personally shoveled dirt onto my grave. I told her I was my own brother. She said she’d shoveled dirt onto him, too.
 
-Yesterday a fragment of brittle metal had caught him across the forehead. The man in the yellow scarf had seen blood running into Kelro's eyebrow. A few minutes later, when Kelro forgot himself and wiped his face, the man had come close and pushed back his hair.
+June knew because she’d seen me get crushed under a truck. She’d sat with me until I came around, then asked if I felt up to helping her get the jack back. Two months later, she’d asked if I felt up to getting married. When I said yes, she’d made me specify which question I was answering.
 
-"Where's the cut?"
+We’d planned the funeral after the man from Claybank turned up. I’d pulled three miners out of a shaft there. He remembered that, and he remembered the foreman padlocking me in the lamp room so I’d be available to go down again in the morning. He’d brought a basket of eggs to apologize. There were good people in Claybank. Some of them had stood right outside that door and argued over whose sons I should look for first.
 
-An ordinary question, and usually the beginning of trouble. Kelro had spent eleven months of an earlier life shut in a wealthy man's house while people argued about whether his blood would benefit their employer. They had fed him very well and refused to let him leave.
+By sundown, June and I were supposed to be on the river. The mourners would go home, she’d come back with a shovel, and I’d spend the rest of my days looking for a place where the roads went in more than three directions. That was the idea, anyway.
 
-So this afternoon, when everyone ran from the groaning quarry face, Kelro had made sure they saw him hesitate in his red coat. He had stepped into the descending dust. Getting underneath a rock had been an unwelcome addition to the performance.
+June had just started telling everyone how much I’d loved fishing. I could hear the smile in her voice. She was still on the subject when the spillway bell rang.
 
-By dusk his leg would bear him. He worked free of his coat, which the fallen stone had caught by the hem, and crawled through a gap toward the far end of the quarry. Nothing but a sleeve was visible from above. They would have to shift a considerable weight to recover the rest.
+Three sharp strokes. A pause. Then somebody kept pulling on the rope.
 
-On the ridge he looked back once. Then the cold got through his shirts, and he found it necessary to walk faster.
+The funeral emptied in the time it took me to sit up.
 
-* * *
+“Stay there,” June said. She took two steps toward the spillway and looked back. “Or come with me. I was talking to the coffin.”
 
-As Jalmot he lasted a fortnight.
+We ran.
 
-He attached himself to Ruldo's wagon, which carried lamp oil, salt, six travelers, and a fiddle nobody could play. They stopped at a camp in the shell of a freight yard to trade for winter food. Kelro helped unload. When he complained about the questions people asked in the crowded tents, Ruldo found him an empty signal hut on a strip of cinders beyond the tents and lent him a blanket.
+The creek had been rising all morning. Now it was up over the first tier of sandbags, carrying branches sideways past the closed spillway gate. Open, the gate would let the creek run into the old gravel pit. Closed, it would send the creek down Mill Street. That was where most people had gone when they heard the bell. From the bank I could see them getting children through upstairs windows.
 
-It was almost a home. The door latched. There was a shelf at the correct height for a cup.
+At the gatehouse, two men leaned on the wheel. It went around as easily as a bicycle tire. Something in the works had snapped.
 
-On the ninth day Glessa arrived with a cart of clothes. His coat hung from the highest rail, shaking its empty sleeves in the wind. He went straight to it.
+“There’s a release on the gate itself,” June said. She’d helped clear the spillway last summer, when it was shallow enough to stand in. She pointed toward the iron rail of the inspection steps. “Follow that down. There’s a yellow handle. Pull it out, then up.”
 
-"That patch pulls," he said.
+Her son, Cal, was already taking off his shoes.
 
-Glessa turned it around. She had a long pin between her lips and several shorter ones stuck in the cuff of her own coat.
+He was twenty. For weeks he’d been practicing how to say goodbye to me in little pieces, mostly by asking whether I’d packed enough socks. He was staying to run the bakery, and I’d promised him we’d be back when the apples came in. He knew what a promise like that was worth from me. He’d packed us bread anyway.
 
-"It's a large hole."
+“I can hold my breath a minute and forty,” he said.
 
-"You could have taken cloth from inside the pocket. Nobody would have seen it."
+“In the bath,” said June.
 
-She removed the pin. "You can mend it how you like after you buy it."
+“Where was I supposed to practice?”
 
-The lining still had its small scorch mark beside the inner breast pocket. He touched it with a thumb.
+I caught him by the back of his shirt. He turned around. There were twenty people on the bank by then, including the man who’d bought my boots. Most of them had just come from my funeral and were staring at me.
 
-"Two tins of fat," she said.
+“You can have them now,” I told the buyer.
 
-"For something pulled off a dead man?"
+Nobody moved. I sat down in the mud, unlaced them myself, and asked Cal for the rope off the bell.
 
-"I washed it."
+Cal tied it around my waist. His hands worked quick and sure. When he finished, he kept hold of the knot.
 
-"It used to have horn buttons."
+“How many times?” he said.
 
-Glessa looked at him. He let go of the lining.
+“Underwater? I don’t know.”
 
-"Coats of this quality generally did," he added.
+“Does it hurt?”
 
-"Then you'll know what they cost."
+“Yes.”
 
-He had one tin of fat. She put the coat back on its rail.
+He nodded once. He’d asked me the question in front of everybody, and everybody heard the answer.
 
-Three days later he cut his wrist on torn metal beneath Ruldo's wagon. He clapped his other hand over it before Ruldo could look and accepted a strip of cloth. By supper he had thrown away the bandage and forgotten the injury. Ruldo noticed the bare wrist while passing him a bowl.
+June placed my hand on the rail. “When the gate goes up, let go. We’ll pull you clear.”
 
-"Let me see that."
+Cal shoved his feet back into his shoes and dug his heels into the mud.
 
-Kelro obediently held out the bowl.
+The creek took my legs out from under me on the second step. I hauled myself down the rail hand over hand. At the bottom, I felt along the gate until I found the handle. It had a little loop for a finger. In the summer, a child could have lifted it.
 
-"Your hand."
+I pulled out. I pulled up. It moved about as far as a bad tooth.
 
-There was no mark. Ruldo turned it over once, looking for the injury that had soaked Kelro's sleeve.
+My breath went. Then the creek went away.
 
-"You heal quick."
+I came back with the rope taut around my waist and my cheek pressed against the gate. They were pulling me up. I got one elbow through the railing and hung there until they felt me resist and gave me slack.
 
-"Always have."
+The next time I put both hands on the handle and braced my feet against the gate. I thought about Cal in the bakery with his elbows deep in dough, complaining to whoever would listen that I’d gotten creek water into the bread. I wanted to be there to hear it. I wanted him to have ten years’ worth of complaints about me.
 
-"My sister has a sore on her leg. Nothing closes it. When we get north, could you have a look?"
+The handle came free so suddenly I hit my forehead on the railing. The gate rose. The creek turned toward the gravel pit and took me with it as far as the rope would reach.
 
-Kelro drew his hand back. He had nothing to offer the sister. He could not even decide which parts of himself to repair; the little nick in his ear had healed six times after six attempts to look different.
+When I opened my eyes on the bank, Cal was kneeling over me. One of his shoes was still in the mud where he’d dug his heels in.
 
-"I'm no physician."
+“Did it go?” I asked.
 
-"I didn't say you were. Something you eat, perhaps."
+He sat back. Beyond him the windows on Mill Street were full of people. The water had stopped at the bakery’s bottom step.
 
-"Whatever you put in that bowl."
+“Yeah,” he said. Then he put both hands over his face and started laughing. I was still coughing too hard to join him.
 
-Ruldo waited. Kelro ate, although the beans had burned to a black crust on one side. For years after the collapse he had expected hunger to become less offensive through familiarity. It hadn't.
+The man from Harrow found me that evening at the bakery. It was his sister who’d buried me. He stood in the doorway with his cap in his hands and said she’d made a stone for my grave. It had taken her most of a winter to get the letters right.
 
-Two nights later a gale tore a sheet of roofing loose from the signal hut. The sheet struck his lamp. He woke to heat and orange light, with his blanket burning at the foot of his bed.
+I’d always pictured my abandoned graves as holes the rain would fill.
 
-By the time Ruldo shouted from the cinder strip, Kelro had reached the broken rear window. He could have answered. He could have climbed out and joined the men dragging the nearest tent farther away. Instead he left through the darkness behind the hut, crouched beyond the railway embankment, and kept going.
+“What did she write?” I asked him.
 
-The burning blanket had been Ruldo's. That troubled him more than he cared to examine. His feet troubled him too; he had not found both boots. The next morning his remaining tin of fat bought a boot that was too big.
+“‘Here lies John Bell, who always came when called.’ She asked me whether there was a comma after Bell. We argued about it for a week.”
 
-* * *
+I asked him to tell her I was sorry I’d lied to her at the pump. Then I asked him where she lived, so I could tell her myself.
 
-Orvett was clean-shaven, quiet, and going south. After eighteen days of abandoned camps and roads buried in ash, he came north again. The only pass still usable before snow delivered him to a trading gathering beside a broken freight engine.
+June came in carrying my spare boots. She put them down beside the stove.
 
-Kelro counted the wagons. Twelve. There had been a town here, once, and twelve wagons would scarcely have supplied one street. Now they made a crowd he hoped to disappear into.
+“The boat’s still there,” she said.
 
-A man was trying to juggle three tin cups beside the engine. He caught two, picked up the third, and asked for contributions. Nobody moved. Farther along, a woman gave off little blue sparks between her palms to light a customer's pipe. The customer paid her with a button.
+I looked over at Cal, asleep at a table with his head on a sack of flour. Someone had laid a coat across his shoulders. In the morning he’d wake up and make bread, and after that he’d need a hand getting the mud out of the bell rope.
 
-Kelro had just decided to spend his last beans on something hot when he saw the coat.
+“I’d like to stay,” I said.
 
-Glessa had mended the patch again. It hung straight now. He crossed to her cart before caution could remind him what coats had cost him lately.
+“For how long?”
 
-"Better," he said.
+It was a fair question. She’d married a man who’d kept his good coat rolled up under the bed.
 
-She followed his gaze. "Still two tins."
+“Can we put a hook up for my coat?”
 
-She remembered the customer but apparently hadn't heard about the fire. He let his rehearsed story about a lost brother go unused.
+June sat down next to me. After a while she said, “You can have the one by the stove. Cal’s been hanging his apron there, but he makes enough money to buy his own damn hook.”
 
-Then Ruldo came around the engine with a sack over his shoulder.
+I stayed. Come spring, the woman from Harrow crossed the bridge again. She brought beans and a rubbing of the gravestone, with the comma plainly visible. I hung it in the gatehouse, where I took my turn on bell duty with everybody else.
 
-He stopped. Set down the sack. Walked up to Kelro and touched his sleeve, lightly at first, as if confirming the presence of cloth.
+Underneath we put a shelf for the things people wanted kept dry in an emergency. By summer it held a bag of spare socks, three photographs, and a pair of secondhand boots. The man who’d bought them had left a note inside.
 
-"Jalmot?"
-
-"Orvett," Kelro said. "My brother was Jalmot."
-
-Ruldo kept hold of the sleeve.
-
-"He mentioned you," Kelro added, which he regretted immediately.
-
-"Did he? When?"
-
-"Before we parted."
-
-"I only met him five weeks ago."
-
-"A different Ruldo, then."
-
-Glessa had stopped rearranging her stock.
-
-Ruldo said, "I haven't told you my name."
-
-Kelro looked past his shoulder. The man in the yellow scarf was approaching them, smiling with the peculiar delight of someone who had recognized an acquaintance and did not yet remember why he shouldn't.
-
-"Kelro! We thought you were under the quarry. How did you get out?"
-
-Ruldo turned to him. "You know this man?"
-
-"He was with us three weeks. That's his coat."
-
-Glessa took it down from the rail and folded it over her arm.
-
-"I bought it," she said.
-
-"Nobody's disputing that," Kelro said, although he was. "There has been considerable confusion."
-
-"We went back," said the man in the scarf. "We pulled out your coat. Couldn't find anything else."
-
-"Thank you for trying."
-
-"You could have come and told us."
-
-Ruldo released the sleeve. He took a spoon from his pocket, a bent thing with a bit of cloth wrapped around its handle.
-
-"This was outside your hut. I found it in the morning. Been carrying it because I didn't like to throw it away."
-
-Kelro reached for the spoon. Ruldo closed his hand.
-
-"I sat out there all night. Thought you might call from underneath. By morning we could get near enough to lift the roof. One of your boots under it, and ash. Nothing to bury."
-
-"I wasn't underneath."
-
-"I can see that now."
-
-Kelro could usually meet displeasure with an account of difficult circumstances. Nothing he could safely say explained why he had heard Ruldo shouting and chosen to stay silent. He stood with his hand still extended until he noticed it and lowered it.
-
-The juggler came over, carrying his cups. So did two women who had been sorting engine parts. Kelro wished the juggler success in a distant location.
-
-"We had a drink for you," Ruldo said. "I told them you were coming north to help my sister."
-
-"You asked me to look at her leg. I never promised I could cure it."
-
-Ruldo regarded him. "So we're finished with the brother?"
-
-"Yes," said Kelro.
-
-Glessa laid the coat inside her cart. "And the wound on your head?" She nodded at the man in the scarf. "He told me about it when he sold me the coat. Blood all over you, then nothing."
-
-"There was blood," the man said. "No cut when I looked."
-
-"His wrist, too," said Ruldo. "Wouldn't let me look at it until later."
-
-The small audience grew quiet. Kelro felt the old, familiar calculation begin around him: what he might be worth, what he might be made to do. The woman with the pipe-lighting sparks had only a threadbare shawl. Magic was common enough to be badly paid, but his particular variety attracted people with rooms that locked from outside.
-
-Glessa looked from his unmarked forehead to his empty hands.
-
-"Were you begging? Pretending you were hurt?"
-
-The opening was so unexpected that he nearly denied it.
-
-"No," he said carefully. "I used to perform."
-
-That, at least, was true. There had been a theater, two hundred years ago, where he had been responsible for assassinations and very minor kings.
-
-"Paint?" Glessa asked. "On your skin?"
-
-He allowed her a small, reluctant nod.
-
-The man in the scarf said, "What about the quarry?"
-
-"You found an empty coat."
-
-"But we saw you go in."
-
-"And then you couldn't see anything. Dust everywhere."
-
-That was true as well. Kelro almost felt honest.
-
-Ruldo looked at Kelro's wrist, the one he had turned over by the wagon, and did not ask to see it again. He put the spoon away. "You did it on purpose. The hut. You meant us to think you were dead."
-
-"The fire was an accident."
-
-"You could still have called out."
-
-"Yes," Kelro said.
-
-Ruldo waited for more. Kelro looked at the spoon's outline in Ruldo's pocket and said nothing. Letting Ruldo mourn him had been preferable to being kept as a remedy.
-
-Glessa reached into her cart and brought out a cracked tin of red lip salve.
-
-"Show us."
-
-* * *
-
-The salve was stiff with cold. Kelro warmed a little between his fingers and put it across his brow. From three paces away, with his hand over it and the appropriate expression, it looked very well. He dipped a rag into Glessa's cup and wiped it off.
-
-The man in the scarf stepped closer.
-
-"You made a noise when that bit of metal hit you."
-
-"I said I used to perform."
-
-Somebody laughed. Kelro hoped the laugh would spread. It did, but Ruldo stayed beside the cart, his sack at his feet.
-
-"Could you do the quarry again?" Glessa asked.
-
-"Here?"
-
-"There's old canvas. Plenty of things to fall over."
-
-"I hardly need to demonstrate every possible disappearance."
-
-"You said you could perform."
-
-He looked toward the pass. A half-day's walk through the wind would take him out of sight of this gathering, after which there would be more wind, no food, and no new face waiting for him. Beside him was the cart with his winter coat. Behind it, the juggler had begun practicing with two cups instead of three.
-
-"A brief demonstration," he said. "If someone can lend me a screen."
-
-Glessa immediately began asking for payment from the people nearest her. When one protested that he had already seen the trick, she said the man was going to be buried alive next.
-
-"Nothing heavy," Kelro told her.
-
-"Empty tins," she said, pointing to a stack beside the engine.
-
-Two clothes rails and a piece of canvas made the screen. Kelro arranged empty packing tins behind it, and the juggler lent him a straw-filled sack that ordinarily cushioned the cups. It would make a tolerable body if nobody insisted on knowing it personally. He borrowed trousers from Glessa's rail, drew them over the bottom, and reached for his coat.
-
-Glessa held it away.
-
-"No."
-
-"They saw the red coat in the quarry. That's the point."
-
-"It's not going under those tins. I've mended it twice."
-
-She made him wrap the tins' bent edges in scraps of cloth, watched him cover the sack, and only then allowed him to dress it. He caught himself worrying about the new patch. She was being quite reasonable.
-
-By the time he stepped in front of the canvas, the juggler was collecting contributions with all three cups.
-
-Ruldo came up beside him.
-
-"First you tell them."
-
-"I'm going to explain the illusion."
-
-"Tell them who you are. What you did."
-
-Kelro glanced at the spectators. The two women had brought their engine parts to sit on. Someone had found a length of dry sausage. There was room for anger to become a great deal worse with an audience.
-
-"My name is Kelro," he said. "Recently I traveled under the name Jalmot."
-
-"And Orvett," Glessa called, remembering.
-
-"Briefly."
-
-"He let me sit beside his burnt hut until morning," Ruldo said. "Thought he was in there."
-
-There were no laughs. Kelro waited while Ruldo looked at the people in front of him, making sure they had heard. Then Ruldo took up a place at the side of the screen.
-
-Kelro bowed. It was a poor beginning, but in his experience there were few beginnings that a sufficient quantity of movement could not improve.
-
-He went behind the canvas, put on a battered hat, and reappeared with the solemn gait of a man approaching unstable rocks. He had meant to give a short account of the dangers. The man in the scarf interrupted.
-
-"We ran. You just stood there."
-
-"I shall stand there presently."
-
-"You were scratching your neck."
-
-Kelro scratched his neck. This received more appreciation than his bow.
-
-He retreated behind the screen and set the hat on the sack. The tins fell with a splendid crash. A red sleeve flopped out at the foot of the canvas, and the hat rolled out after it. Kelro left the dummy there and, doubled up behind the screen, made for the other end.
-
-"He's down there," said a woman at the side.
-
-"You can't stand there," he told her from his crouch.
-
-"You didn't say."
-
-"Nobody was standing at the back of the quarry!"
-
-"There was a cliff," said the man in the scarf.
-
-They moved her to the front. Kelro dragged the sack out, reset the tins, and began again. This time, when he emerged on the far side and dusted himself off, people clapped.
-
-He held up the sack. "You recognize a hat and a coat. You think you've seen a man. By the time you can look properly, he's somewhere else."
-
-"We never saw a body," the man in the scarf said to his neighbor. "Only the sleeve."
-
-Kelro bowed again. The juggler's cups rattled. Glessa came forward and removed the coat before he could devise anything further for it to suffer.
-
-"Now the burning," somebody called.
-
-"I have no intention of setting fire to anything," Kelro said.
-
-Glessa was already bringing him an orange shawl. She shook it. The loose fringe flickered in the light.
-
-He looked at the shawl, the two rails, the sack sprawled at his feet. For a moment he was back in a theater that no longer existed, watching an audience settle for a burning city represented by three boys and a length of silk. They had enjoyed themselves. He had too, until the leading actor's grandchildren began asking questions.
-
-"We'll need someone to wave that," he said.
-
-* * *
-
-After the second performance Glessa counted the takings on the folded canvas. There were beans, buttons, a tin of fat, and half the sausage. Kelro sat on a crate in his red coat. She had let him put it on while they discussed terms.
-
-"Food, a place on the cart, and you keep the coat," she said. "Until the thaw. Two performances at each stop."
-
-"One."
-
-"They paid for two."
-
-"They paid to watch an argument. The performances were incidental."
-
-"Then we'll have an argument at each stop."
-
-He tucked his hands under his arms. The coat was warming through. Across the gathering, Ruldo was showing the spoon to someone and pointing toward him. Kelro would have to become accustomed to accounts of his conduct delivered without consultation.
-
-"No actual fire," he said. "No real stones. And I don't perform before breakfast."
-
-Glessa gave him a piece of sausage. "Until the thaw?"
-
-He chewed. Swallowed. "Until the thaw."
-
-She went to settle with the juggler. Kelro had eaten the rest of his sausage when a fresh party arrived from the north. Glessa met them, pointed at the canvas, and returned with a pleased expression.
-
-"Jalmot first this time. They heard about the fire on the way here."
-
-He was already getting to his feet. "The quarry makes a better beginning. I have an entrance."
-
-Ruldo had come to collect his own sack. He stopped beside the crate.
-
-"You were asleep in the hut," he said. "Start there."
-
-Kelro considered explaining the difficulty of opening a performance with an unconscious protagonist. Then he looked at Ruldo and thought better of it. He went behind the canvas, lay down in the warm coat, and began to snore.
+FOR JOHN BELL. HE CAN PAY ME WHEN HE GETS HERE.

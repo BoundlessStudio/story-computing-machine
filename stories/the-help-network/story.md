@@ -1,315 +1,179 @@
----
-title: "The Help Network"
-slug: "the-help-network"
-created: 2026-08-25
-created-at: 2026-08-25T08:53:06-04:00
-canon: false
----
+The Magical Girls’ Help Network began on the back of a pizza menu. There were four names on it. Next to Priya’s I wrote CAN FLY. Next to Bea’s I wrote HAS LADDER.
 
-# The Help Network
+We used the ladder more. Priya could fly, but she couldn’t carry anybody heavier than a reasonably ambitious goose.
 
-On the third afternoon after the showcase, Cassia balanced an index card on her knee in the back stairwell at Northbridge Secondary and wrote **BACKUP CONTACTS** across the top.
+For the first month, the network covered both sides of the railway tracks and the housing estate past the reservoir. Then Bea helped a girl at a swim meet, and the girl took a picture of the menu. Somebody translated it into Portuguese, including the coupon for two large pizzas. By November, we had a directory in fourteen languages, a volunteer in Reykjavík who fixed the directory whenever I broke it, and a standing offer from a girl in Recife to explain the difference between a mermaid and a woman who wanted you to get off her rock.
 
-The phone beside her shoe was warm from messages. It had been quiet during the two mission-free nights they had promised one another—properly quiet, with the compromised relay disconnected and no copied voice telling anyone what to do. On the second night Bryn had sent a two-line warning about copied voices, under their three aliases and nothing else, to the few girls they already knew around town. The questions had started coming back the next day.
+We still had the menu. It was under a magnet on my fridge when the ferry called.
 
-Nobody offered a surname, a school, or a face. A girl who watched the rail yards wanted to know how Mothlight's team had realized their channel was wrong. Someone near the river sent a seven-second voice note consisting of wind, traffic, and, eventually, *Do you have another number if yours goes bad?* A third person typed that she was “asking for later,” then added three question marks when no one replied for eleven minutes.
+“I got your number off a sticker in the engine room,” a girl said. “It says you help anywhere.”
 
-“We give them ours, they give us theirs,” Cassia said. “That's it.”
+Her voice was very level. I’d heard girls sound like that before. Usually there was somebody younger within earshot.
 
-Drita took the card from her and crossed out the heading. Her wrist was still taped beneath her sweater cuff. “Backup for what?”
+“We do,” I said. “I’m Nell. Where are you?”
 
-“For anything.”
+“We left San Telmo twenty minutes ago. There was a bridge, and then there wasn’t. Now there’s water as far as I can see.”
 
-“Absolutely not for anything.”
+“Is the engine running?”
 
-Bryn sat one step above them with foam plugs in her ears, though the stairwell was empty except for the radiator knocking in the wall. She opened a fresh note on her phone. “Categories. Transport, observation, relay, first aid—”
+“Yes. It’s on fire.”
 
-“Not first aid,” Drita said. “Somebody will read that as medical.”
+Behind her a man called, “It’s out!”
 
-“Recovery snacks?” Cassia suggested.
+“It’s stopped being on fire,” she amended.
 
-“That's worse,” Drita said.
+Her name was Inés. She was fifteen. She’d been coming home from her aunt’s with her little brother. She said there were nineteen passengers on the ferry and two crew, and the river was coming up through the floor.
 
-She wrote a new heading, **CONTACTS—ASK BEFORE FORWARDING**, and passed the card up to Bryn, who gave up on her note and ruled four columns: alias, offered help, limits, and permission to pass the contact onward. Cassia leaned over and added a fifth for when the person was usually awake. Drita drew a hard line through it.
+I put the call on speaker and opened the directory. Three months earlier, after the school bus went into the storm drain, I’d added a box to every emergency form: *What can we call you on the line?* I typed *Inés* in it and *21* under *People needing help*.
 
-“Time window,” she said. “Not sleep schedule.”
+Then I searched for rivers with missing banks.
 
-“Right. Obviously. I knew that.”
+There were six results. Four concerned maps. One was a spirited argument about a sandbar. The last was a voice recording sent in by a girl called Salma, who lived near a river that had been moved to make room for a road. In the recording, she explained what happened when the old river came up and took a boat. Then she told her grandmother to go away because she was making a training resource. Then her grandmother took the phone off her.
 
-“I know you did,” Drita said.
+“Invite them in,” her grandmother said. “Like you would a guest. Stand at a door you’re allowed to open. Say who the invitation is for. They need an opening at their end and they have to be ready to step through it. Pay attention to that last part, Salma. You nearly put your uncle through a cupboard.”
 
-It felt good to have all three of them there, cutting a huge soft wish down to things that could fit on a card.
+I called Salma. She answered on the second ring and said, “Before you ask, he was fine.”
 
-The first entries were uneven. One girl offered rooftop sightlines but not pursuit. Another would stay on a call after a frightening transformation, but only by text and never past her household's bedtime. Someone else wrote, *can carry heavy / cannot do blood*, then asked that the last part not be forwarded. Cassia put down Mothlight, listening and relay, **any time**.
+“How fast can you do twenty-one?”
 
-Drita crossed out **any**.
+There was a pause. I heard a chair scrape.
 
-“I mean it,” Cassia said.
+“I can do one at a time. My grandmother can take another at her flat. How many doors have you got?”
 
-Drita wrote **evenings, usually** in the margin beside it. Then, after a moment, she added **okay to forward** and pushed the card back.
+I looked at our directory. There were a thousand names in it. Most of them had given me the equivalent of *HAS LADDER*. Some had put down things like *can turn teeth into moths*, which I’d filed under Other. It had never occurred to me to ask who could open their front door.
 
-They photographed it against the gray stair tread. Bryn sent the image to four alias-only contacts. One of those contacts asked permission and sent it to two more.
+I sent the call to everyone marked available.
 
-By the time the late bus groaned into the school loop, the photograph had left their hands.
+*We have a sinking ferry. We need people at doors. You can do this without a wand. Instructions coming.*
 
-* * *
+Then I sent Salma’s grandmother explaining the spell, including the part about the uncle. It was thirty-eight seconds long. We had time for people to hear it once.
 
-The first altered copy came back with a tea ring over Cassia's entry and the word **SOURCE?** squeezed into Bryn's columns.
+Inés took her phone up to the passenger cabin. There were glass doors at either end. The crew had put a bench against the one at the back to keep it from swinging in the swell. That left the front door, a strip of deck beyond it, and a railing. If the invitation worked, the door would open somewhere else. Inés asked the deckhand to stand beside it and make sure nobody ran through until they could see who was there to meet them.
 
-That addition arrived because a warning about blue sparks at a bus shelter had traveled across town as if it applied to every shelter, every kind of magic, and perhaps the color blue. By lunch, three people had stayed away from a harmless blue-painted mural. By dinner, the girl who had actually seen the sparks wrote, with some irritation, that the problem had been one leaking charm wedged behind the timetable at one particular stop.
+“Can you get everybody in a line?” I asked.
 
-Bryn began tagging messages **SAW IT**, **HEARD IT**, or **GUESSING**. Other people changed the words to versions they liked better. Cassia liked **GUESSING**, because it made uncertainty sound less like failure.
+“I can ask. They’re adults, so they’ll want to discuss it first.”
 
-The requests were rarely grand. Someone wanted company on the walk from a bus stop because a false alarm had left her shaking. Cassia stayed in her earbud and described the dog in the apartment window until the girl reached home. Someone asked whether terrible hunger after using magic meant something was wrong. Cassia wrote that it happened to *her* after too many decoys, then passed the question to two girls whose magic ran on different systems with different costs. A check-in about a closed underpass became gossip about a cape caught in a bicycle wheel. The owner of the cape entered the thread to say the cape had behaved with dignity and the bicycle had not.
+I heard her turn away from the phone.
 
-Cassia answered through algebra, through the scrape of dinner plates, through her mother calling from the kitchen that the recycling would not develop legs. She learned the little pulse of usefulness: a question, the brief open space before anyone replied, then her own thumbs filling it.
+“Anybody who wants to get off before the boat sinks, line up behind my brother.”
 
-At school, Drita put a carton of juice on Cassia's worksheet.
+There was a rush of feet.
 
-“I have juice.”
+“Good,” she said. “Leon first.”
 
-“You have an empty box in your bag.”
+Leon was six. He didn’t want to go first. I knew this because he announced it right into the phone.
 
-“That is a historical juice.”
+Salma came onto the call. “Leon, my name is Salma. I’m opening my door for you. Inés says you have a dinosaur on your shirt. I want to see it.”
 
-“Drink this one.”
+“It’s a crocodile,” he said fiercely.
 
-Cassia peeled the straw from its wrapper. Her phone vibrated twice against the desk. She turned it over without looking, which felt so virtuous that she expected Drita to notice.
+“Then you’d better come and show me.”
 
-Drita did not. “How many messages did you answer last night?”
+Inés sent us a picture later. In it, Leon stood on Salma’s doormat with his belly thrust forward so she could see the crocodile properly. Beyond him you could still see the deck, and beyond the deck a red plastic chair floating on water with no shore.
 
-“Two.”
+At the time all I heard was a little gasp from Inés, followed by Salma saying, “I’ve got him.”
 
-The phone vibrated again.
+I crossed out *21* and wrote *20*.
 
-“Two that needed me,” Cassia amended. “Some of the rest were just forwarding.”
+The first six took three minutes. A woman from a bakery in Kuala Lumpur took a man holding a fish in a shopping bag. I could hear him asking her for a bucket. In Reykjavík, the girl who fixed our directory opened the staff door at the swimming pool for two women in matching church dresses. The first stood on the tiles holding the door open while the girl called the second one through. Salma’s grandmother took a man with a broken ankle, then returned him to the call long enough for him to tell the other passengers that there was a chair and she had given him a biscuit.
 
-“Forwarding is the part somebody else can do.”
+That helped more than anything I’d said.
 
-“I know.” Cassia punctured the foil too hard and got juice on her thumb. “I let them.”
+Doors kept coming in. The girl from Recife was on a bus and got off two stops early to bang on the shutters of her uncle’s shop. Priya called from outside the bell chamber in our tower, where she’d gone to oil the pulley before the solstice. There was a lock on the bell chamber door and she had a key. She wanted to know if that counted as being allowed to open it.
 
-This was almost true. She let people forward messages after she had read them, labeled them, checked where they were going, and watched for the reply. If she closed her eyes, the unseen routes felt like a room full of doors. Somebody ought to stand in the middle and hear which one opened.
+“Do you ever open it when somebody wants to come in?” Salma asked.
 
-After what had happened to their own channel, an unanswered voice had edges. Cassia could still remember the copied calmness telling them to transform. She could remember, more strongly, her own voice asking for one unhurried breath and Bryn waiting for both of them before making the cut. Nobody had been left alone with the command.
+“How do you think we get pigeons out?”
 
-So Cassia kept the phone faceup during lunch.
+“Good enough.”
 
-* * *
+Priya unlocked the bell chamber door. She took four people. Bea went there with blankets and the ladder, which happened to be the right height to get them down from the bell chamber without making anybody try the spiral stairs in wet shoes.
 
-The card crossed oceans by ordinary means. A girl carried a copy on a family visit and showed it to someone who showed it to someone else. Numbers lengthened with country codes. Photographs came back with handwriting in scripts Cassia could not read and translations pasted crookedly over the columns. One version replaced **limits** with **things I refuse**. Another removed the offered-help column altogether and said to ask what a person needed before proposing a solution.
+When the line was gone, the deckhand stepped through into a laundromat in Toronto. Just then the ferry tipped. The phone banged against something and I heard a long scraping noise.
 
-There were mornings when a girl's after-school message arrived while Cassia brushed her teeth, and nights when the background of a voice note held breakfast dishes. A joke about a monster's manners crossed two translations and returned as *the disaster is wearing polite shoes*. Cassia laughed so hard she had to sit down. The original sender reacted with a baffled face, then asked to have the broken version back.
+“That’s the bench,” Inés said. “It’s gone through the glass.”
 
-Help looped through the same hands. The girl from the bus stop later kept a dawn check-in for somebody else. A person who had once asked what to eat after transforming became the bridge for a language Cassia did not speak. The new bridge translated *stay warm* as *stay in light*; the girl on the other end sent a photograph of one blanket corner, a third person corrected the phrase, and all three reacted with laughing faces. Cassia had introduced none of them.
+“Can you reach the door?”
 
-The name appeared near the middle of the term.
+“Hang on.”
 
-**MAGICAL GIRL'S HELP NETWORK**, said a clean printed card photographed on a striped blanket. Beneath it, in smaller type: **Local contacts choose local practice. Ask before passing private details.**
+I heard her breathing. Somebody grunted. Then the captain spoke, closer to the phone than he had been before.
 
-“The apostrophe is wrong,” Drita said across the lunch table.
+“She’s got my arm,” he said. “Tell her I can walk.”
 
-“It could be singular possessive,” Bryn said. “A network for a magical girl's help.”
+“He can’t,” Inés said. “This way, Captain. The back one’s still open. Lean on me.”
 
-Drita put her forehead on the table beside her tray. “Bryn.”
+I heard their shoes scuff along the floor. The baker in Kuala Lumpur opened her door a second time and called the captain by name. There was a wet, horrible slide. The baker said she had him and yelled for somebody to put down the mixing bowl and come help.
 
-Cassia enlarged the photograph. Three translated versions of the name ran along the bottom. “It's kind of sweet.”
+I crossed out *1* and wrote *0*.
 
-“It sounds like one magical girl owns all the help,” Drita said.
+Then Inés said, very quietly, “Nell?”
 
-“Maybe she's very generous.”
+I looked at what I’d written. Nineteen passengers and two crew. Inés had counted everyone but herself.
 
-Nobody they asked admitted to naming it. By then the words were already printed on wallet cards, copied into radio introductions, and handwritten at the top of a page whose last column meant **no photographs, even transformed**. The three of them complained about the apostrophe for a week and used the name every day.
+“The front door went under,” Inés said. “I got out on deck behind the captain and it rolled again. The back one’s under now too.” She was hanging onto the railing on the high side. She’d climbed up it as the boat went over. She said she could see the underside of the hull.
 
-Some request headers now said **FORWARD TO THE ASSOCIATION**, though the messages still traveled person by person.
+“Is there another opening?” I asked.
 
-Bryn tried to make a master list. It lasted four days. Two contacts changed their hours without telling her. A cluster elsewhere replaced individual forwarding permission with permission for each request. A voice relay kept no written list at all. Someone marked Bryn's carefully translated safety note with a question, then a correction, then a joke she did not understand.
+“There’s a window. It won’t open. I tried.”
 
-“They are forking the document,” she said in the stairwell, staring at five incompatible versions.
+On the call, someone said to break the glass. Someone else asked with what. Inés didn’t answer either of them. She said, “Does Salma still have Leon?”
 
-“They're using it,” Cassia said.
+“I have him,” Salma said. “He’s having toast.”
 
-“I know.” Bryn scrolled to a sixth version and made a small noise. “I am not upset that they are using it.”
+“He likes the burnt bits. You can tell him they’re for him.”
 
-“Your face thinks you are.”
+Then the girl from Recife came back on. She’d got into the shop. In the background her uncle was arguing with somebody about whether you could make coffee during a rescue.
 
-Bryn sent Cassia a look over the top of her phone. Drita snorted.
+“Inés,” she said, “what are you holding on to?”
 
-Cassia offered to keep the routes instead—not a master list, exactly, only a place where she knew who might know whom. She saved screenshots and remembered time windows. If a message stalled, she nudged it. If two replies crossed, she reconciled them. When someone else answered first, relief came with a small, embarrassing pinch, like arriving at a door with soup and finding the person had already eaten.
+“The rail.”
 
-She never told Drita or Bryn about the pinch.
+“Can you get through it?”
 
-* * *
+Inés took a breath. “Between the bars, maybe.”
 
-Months after the first photograph left the stairwell, Cassia woke to her phone shivering against the wooden floor beside her bed.
+“Then you have an opening. I once got invited through the legs of a stepladder.”
 
-The charging cable worked only when bent beneath a textbook. The phone was at nineteen percent and hot enough to leave a red patch in her palm. On the screen, a request had passed through four relays. Each had removed something before sending it onward.
+“Why?” Bea asked.
 
-> A contact tells me transform on camera to prove I am true.
->
-> I do not trust this contact.
->
-> No name. No place. No system. No proof.
->
-> Need someone remain.
+“I was up a tree. It was the ladder they had.”
 
-Cassia sat up. Her room emerged in pieces: heap of uniform on the chair, glow-in-the-dark stars fading above the window, water glass within reach. She typed before she was fully awake, and her thumb hit send in the middle of a word.
+There was a brief silence while all of us pictured this.
 
-> Are they with you? Can you say if you're indoors? Do they know your civilian—
+“I’m in my kitchen,” I told Inés. “I’m going to open the back door for you.”
 
-Drita's reply appeared in the trio's side channel.
+My mum was standing in the hall in her dressing gown. At some point she’d turned the kitchen light on. She moved the shoes away from the back door with her foot, then put both hands out in front of her.
 
-> Stop.
+“How wide do you need it?” she asked.
 
-Then, almost at once:
+“All the way.”
 
-> Sorry. She said no place.
+I could hear water on Inés’s phone now. She said the gap was wide enough if she took her life jacket off. I started to say something and stopped myself. She was the one who could see the gap.
 
-Cassia unsent the questions. The small seen mark had already appeared under them. In the main thread, the requester wrote:
+“Tell me when you’re ready,” I said.
 
-> No body. No call. Do not ask sky.
+The buckles clicked. She swore, and then, in the same low voice, she said, “Mamá,” as if she’d done it without meaning to.
 
-Someone upstream must have asked for a window photograph. Cassia had just asked the girl whether she was indoors. She pictured the four relays ahead of her, each making the same frightened grab for certainty, and her own question arriving fifth.
+My mum took one step nearer the door.
 
-Bryn came online. Her first message was only **reading**. Her second filled the screen: preserve the original messages, mute the contact if that would not make things worse, do not follow links, consider whether the contact could be copied, consider whether the contact could be real but coerced, consider local emergency services if there was an immediate physical threat—
+“Now,” Inés said.
 
-The requester interrupted her.
+“Inés, I’m opening my door for you.”
 
-> Too many. Slow language.
+I turned the handle. In the porch light I saw a hand wrapped around a white rail. A face came up behind it. She had one shoulder through and her jumper caught on the other side. She pulled so hard the seam gave. Mum caught her under the arms and I grabbed the back of her jeans, and the three of us landed on the kitchen tiles with about a bathful of river.
 
-Bryn's typing indicator vanished.
+Inés lay still for just long enough for me to get frightened again. Then she said, into the floor, “I’m sorry about your kitchen.”
 
-A relay posted a machine translation of an earlier line: **I am not danger.** Someone asked whether that meant the requester was safe or whether she meant she was not a danger to others. Another person answered the other reading. Three dots appeared and disappeared beside the requester's blank icon.
+Mum, who’d been after me for two days to mop it, rubbed a hand down Inés’s wet hair. “Oh, I’ve seen worse.”
 
-Cassia wanted to gather every loose thread before it tightened around the person at the other end. She wanted one fact she could trust. A voice, a landmark, the shape of a focus token—anything. The want frightened her more when she recognized it.
+Six hours later the captain was in hospital with a dislocated shoulder, the ferry was still missing, and we had managed to get Leon and Inés into the same room. I opened the back door for Leon. He came through holding a plastic bag with two slices of burnt toast in it. He’d saved them for his sister. She ate both.
 
-> We are making this worse, she wrote in the side channel.
+I made some more toast, then went to the fridge for milk and saw the pizza menu hanging crooked under its magnet. Along the bottom, in Bea’s handwriting, it said *If you can’t get hold of Nell, ring me*. I’d forgotten that was there.
 
-Drita answered:
+My phone went off on the table. A new call. I reached for it and saw that the girl in Reykjavík had already picked up. In the directory, Salma had added a button for opening a door. There were forty-three people under it. The baker in Kuala Lumpur had put herself down as available again, with a note that the floor was slippery and guests should come in feet first.
 
-> Yes.
+Inés pushed a chair out for me with her foot. There was one piece of toast left on the plate, so she broke it in half.
 
-After a pause, she added:
-
-> We can stop.
-
-The main thread stayed silent. Cassia counted one breath without rushing it. Then another. At the third, the requester sent:
-
-> Remain means do not disappear. Not make plan.
-
-Cassia put both feet on the cold floor.
-
-> Here, she wrote.
-
-Drita sent the same word. Bryn sent a single dot.
-
-For five minutes, nobody asked anything.
-
-The requester returned with a corrected translation chosen from two versions offered by someone in her own relay.
-
-> I am not in danger now. I may be if the contact learns more. I will not transform for them.
-
-Cassia began, *We know exactly—* and erased it. They did not.
-
-> Something like this happened to us, she wrote. A voice we trusted said transform. We didn't.
-
-Drita added:
-
-> You don't owe this thread proof either.
-
-No answer came for long enough that Cassia's screen dimmed. She touched it awake and saw her own face, faintly reflected over the blank thread.
-
-Then:
-
-> This helps. Less words now.
-
-Bryn reacted to that message instead of replying. In the side channel, she wrote and deleted three different plans. At last she sent:
-
-> Ask what remain should look like?
-
-Drita replied:
-
-> Yes. Just that.
-
-Cassia offered choices in the main thread: a dot at agreed intervals, silence with the channel open, or a relay to someone the requester herself selected. The requester chose one dot every five minutes and asked whether a person nearer to her could take over.
-
-> I choose, she added. You carry request only. Do not carry reason.
-
-The regional relay was a girl who kept contacts for the clusters nearest the requester; she had carried the request its first leg. She said she could send the requester a private list of people the requester had already exchanged messages with. Cassia would not see the list. Neither would Bryn or Drita. The requester could pick one, or none, and the chosen person would receive only this: **Can you be present now? No call unless asked.**
-
-In the side channel, Bryn sent half a line.
-
-> We cannot authenticate—
-
-> I know, Cassia wrote. I hate that part too.
-
-> It is still true, Bryn wrote.
-
-Then Bryn's half-message disappeared. The second one stayed.
-
-Before the first mark, Drita wrote in the side channel: **One interval each, then let other people have it. We have school.** Bryn reacted with a thumbs-up. Cassia sent **ok**.
-
-At the next five-minute mark, Cassia sent a dot. Drita sent the next one, and Bryn the one after that. Then a person whose waking hours usually overlapped none of theirs took the fourth. Another helper posted from her lunch break. The dots were not perfectly spaced. Two arrived together; the requester responded with **one only please**, and Cassia put both hands under her thighs to keep from apologizing into the thread.
-
-Near four in the morning, nobody had claimed the next mark. Cassia had already had her interval. She typed a dot anyway and held it there. Before she could send, a dot appeared from the regional relay.
-
-> I've got this one, she wrote.
-
-Cassia did not send her dot and did not delete it either. She had promised to remain. Leaving felt like breaking the promise, even though nobody had asked *her* in particular to make it.
-
-Drita called her privately. Cassia answered without video.
-
-“The relay girl's got that one,” Drita said. Her voice was rough with sleep. “And you're typing. I can see it.”
-
-“I wasn't going to send it.”
-
-“Okay.” Something rustled on Drita's end, a blanket or a pillow.
-
-“What if the handoff goes wrong?”
-
-Drita yawned, swallowed it, and started again. “I don't know.” She was quiet long enough that Cassia checked the call was still connected. “Stay on with me till the next dot?”
-
-Cassia deleted her dot and stayed on.
-
-On the main thread, the requester wrote:
-
-> I picked someone. She knows a bad joke I made before. Enough for me.
-
-The outer thread received no introduction, photograph, or transformed proof from the local person. The next part happened in a private channel beyond Cassia's view.
-
-One last message came back by permission.
-
-> I have company I chose. Stop the outer thread.
-
-Cassia waited for a second sentence until the screen began to dim again.
-
-None came.
-
-On the call, Drita's breathing had gone slow and even. Cassia hung up and closed the thread.
-
-* * *
-
-The next version of the card reached Cassia as a photograph while she sat cross-legged on her bedroom rug. It carried the same disputed name and no list of officers. The offered-help columns differed by cluster. So did the hours, the labels for uncertain information, and the way each group opened a request. Along one edge, in several hands, people had added the same small instruction: **When a request is finished, write CLOSED.**
-
-Bryn sent a proposed central document to the trio, then withdrew it before Cassia opened it.
-
-> Too many local differences, she wrote.
-
-> Your face okay? Cassia asked.
-
-> No.
-
-Drita sent a laughing reaction, followed by a photograph of their first card. The **any** in Cassia's entry was still legible under Drita's line.
-
-Cassia took the old card from her desk drawer and changed her entry again: **evenings, if awake; okay to forward**.
-
-Her phone warmed in her other hand. A new request had entered through a contact she did not recognize. Before she could open it, one reply appeared from someone whose day was beginning and another from someone complaining that she ought to be asleep. One offered to listen. The other asked permission to pass the message closer.
-
-Cassia read both. Her reply box waited. She left it empty.
-
-In the trio's private chat, Drita asked who had eaten the last sesame biscuit.
-
-Cassia photographed the empty wrapper.
-
-> Evidence inconclusive, she wrote.
-
-Bryn replied with the polite-shoes joke, still wrong after all those translations. Drita accused them both. Cassia put the phone beside her on the rug and let it cool.
+I sat down and let the girl in Reykjavík take the call.

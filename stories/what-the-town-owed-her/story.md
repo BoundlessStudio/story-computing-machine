@@ -1,278 +1,137 @@
----
-title: "What the Town Owed Her"
-slug: "what-the-town-owed-her"
-created: 2026-08-07
-canon: false
----
+The first time I saw Miss Vale in anything but mourning clothes, she was wearing a black bathrobe with little white skulls on it. She knocked on my apartment door at six in the morning and asked if I still knew how to drive a stick.
 
-# What the Town Owed Her
+“Yes,” I said.
 
-On the afternoon I came back to empty my grandmother’s apartment, the witch next door refused a jar of honey, examined a coil of copper wire, and sent a boy home for a different key.
+“Good. I’m calling in the ride.”
 
-The three offerings arrived within twenty minutes of one another. Rain followed each visitor up the stairs of Rookglass House and darkened the boards outside number six. The woman with the honey said her mother had kept bees because Evadne Trell once asked it of the family. The electrician carrying the wire said his father had told him never to arrive empty-handed. The boy held out a wardrobe key on a red ribbon and whispered that his grandfather’s promise was older than the building’s electric lights.
+I’d promised her the ride when I was seventeen. Dad had collapsed in the kitchen, and Miss Vale had sat with him while I ran barefoot to the fire station. By the time I got back, she’d coaxed him into telling her where he kept the spare key, what he took in his coffee, and how proud he was of me. He died that afternoon. I’d heard the last part from the hallway.
 
-“That's the wardrobe key,” Evadne told him. “Ask your mother whether I can borrow the long one for the east yard tonight.”
+When I asked what I could do for her, she said, “You can give me a ride someday.”
 
-The boy ran. Evadne returned the wire and told the electrician to keep it dry. She was still holding the honey when she noticed me watching from number five.
+I’d offered to take her to the grocery store the next Saturday. She’d looked down at the fuzzy dice in my truck and said she’d wait.
 
-She looked twenty-six at most. Her black dress had a narrow standing collar and enough old mending at the cuffs to defeat the illusion that it was costume. Black hair curved beneath her jaw. In my grandmother’s hallway hung a photograph of a summer procession taken when the stone angels over the front door still had faces; Evadne stood at its edge in the same dress, looking exactly as she did now.
+Eleven years later, she looked exactly as she had in Dad’s kitchen. Twenty-four, maybe, with glossy black hair and the kind of eyeliner I could only get even by making both sides worse.
 
-“You’re the granddaughter,” she said.
+“Where are we going?” I asked.
 
-“Leonie Sayer.” I glanced at the jar. “Are they paying you?”
+“Uphill. I’d like to be ready by seven.”
 
-“They think they ought to.” She handed the honey back to its owner. “Take it home. If I need help tonight, I'll come and ask.”
+She went back into her apartment. A moment later she called through the open door.
 
-The woman clutched the jar. “My mother said we owed whatever you named.”
+“Put shoes on this time.”
 
-“I remember.” Evadne kept her hand beneath the jar until the woman had it securely. “Go home before the lower road fills.”
+I put my shoes on and went next door. There was water running out from under her pantry door.
 
-The woman went. Evadne watched until the front door shut, then looked at the keys in my hand.
+I’d been in her kitchen plenty of times. She made excellent shortbread and had a way of inviting you for tea just as you were about to eat dinner out of the saucepan. I’d never seen her open that door. Once, when I’d asked what she kept in there, she’d said, “The reason my rent is so low.”
 
-“I saw the surveyor here this morning. You're selling?”
+Now her kitchen smelled like the river in spring. A yellow leaf spun in the water around the leg of her table.
 
-I had spent ten years pricing other people’s renovations. I knew what sellers concealed behind fresh paint and what water did when it found lime mortar. The surveyor had called Rookglass House damp but serviceable. The sale of number five was the one clean piece of work my grandmother’s death had left me: four rooms emptied, one signature, a train away from Mirehaven.
+“In 1936 the mill dam broke,” she said. “The water was coming down Mill Street. There were still people in the houses, so I stopped it in the doorway.”
 
-“As soon as I can.”
+I looked at the pantry.
 
-“If you're putting boxes outside, leave the landing clear. We may have people coming in tonight.”
+“That was my front door then. They built the apartments around my house.”
 
-I moved a box with my foot and closed number five between us.
+“You stopped the flood?”
 
-My grandmother’s apartment smelled of lavender polish and the gas fire she had refused to replace. Boxes waited under the sitting-room window. I packed her chipped bowls, the cardigans she had darned at both elbows, and the brass level she used to set shelves more accurately than any tradesman she hired. The easy objects went first. Her blue teacup remained beside the sink because I could not decide whether keeping it would be sentimental or cheap.
+“I stopped a minute. I was standing in it when I did it, so it stopped for me, too.” She stooped and pulled the leaf out of the water. “Look at that. I remember this tree.”
 
-In the lowest drawer of her tool chest I found an envelope sealed with red wax. My name was on the front. Inside, in her square pencilled hand, she had written:
+I touched the door. On the other side, something heavy rolled against the wood.
 
-*The spare blankets are for Evadne when the lower houses flood. Airing cupboard, bottom shelf. Go and see her before you leave.*
+“How much is back there?”
 
-Even now, an errand. I took the note next door.
+“Enough to fill the old river channel. Where they’ve put the post office and the pharmacy and all those nice houses with the sunken living rooms.”
 
-Number six was darker than the corridor. Candles burned in saucers along a mantel, and bunches of drying leaves hung over black wallpaper. None of that unsettled me as much as the practical things: two storm lanterns fuelled and trimmed, rope coiled by the door, wool blankets stacked on a chair. Evadne had laid a pair of mud-caked boots beneath a copy of the procession photograph.
+“Why did they build there?”
 
-“What did my grandmother promise you?” I asked.
+“I used to go to council meetings and ask that very question. Eventually they moved the meetings.”
 
-Evadne read the note. “She kept the extra blankets. There isn't room here.”
+She set the leaf on a saucer. A hairline crack ran up the plaster from the corner of the doorframe. As I watched, a bead of water swelled out of it.
 
-“I didn't ask what she kept.”
+“How long have you got?”
 
-She sat down at the table and smoothed the paper against her knee. “I pulled her out of a shop fire. She was seventeen. She said she'd help whenever I needed her.”
+“I found the crack last night. An hour ago I could still keep up with a mop.”
 
-“And did she?”
+She picked up her phone. I expected her to call the fire station. She called the woman who ran the school buses.
 
-“Usually before I asked. She'd hear someone crying on the stairs and come out in her slippers.” Evadne glanced at the blankets. “She'd give them her bed and sit up all night in that armchair of hers. I could never persuade her it was bad for her back.”
+“Morning, Bev. Do you remember what you said when I got your twins home in the snow?” She listened. “Either twin will remember. They were both old enough to swear.”
 
-I had argued about that chair myself. Its stuffing was coming through the seat, and my grandmother had refused to let me buy another.
+By the time she hung up, both buses were on their way to the flats. Her next call got the high school gym opened. The one after that got the pharmacist out of bed to bring the refrigerated insulin up the hill.
 
-On Evadne's table lay a thin black notebook and a packet of photographs. She shifted them to make room for the note, exposing a picture of herself knee-deep in floodwater, bracing a sagging wooden stair while three people descended toward a boat. The date on the back was a hundred and fourteen years old. In another, she carried a soot-blackened child from a shop fire. In a third, she stood beside my grandmother, who was young enough to have both front teeth and furious enough to be recognizable.
+“Take your own car, Dennis. Yes, I know the leather is cream. Bring a towel.”
 
-The notebook held brief entries. A rescue, a date, the exact words blurted afterward. *Anything you ask.* *Anything in my power.* *Call, and we will come.* Beside them were addresses, some crossed out and replaced, and the names of children and grandchildren. Nearly every family I remembered was there. I found the same people in photographs taken decades apart, older each time. Some were missing from the most recent pictures.
+The debts had always been a town joke. I’d heard the baker tell his daughter to leave the last custard tart because he still owed Miss Vale for his marriage. I’d assumed he was kidding. Around six twenty, he showed up in a bathrobe of his own and started knocking on doors.
 
-Evadne had not changed.
+I called the fire station and told the dispatcher we needed the flats evacuated. She asked where the water was coming from.
 
-I held my grandmother's photograph beside the notebook. “She got old doing this for you.”
+“The old mill channel,” I said.
 
-Evadne's hands went still on the photographs.
+“Is somebody down there who can confirm that?”
 
-“Is that how it works?” I asked. “You stay like this, and she—”
+“I’m in Miss Vale’s kitchen. She’s right here.” From the other end of the line I heard the fire chief say, “Give me the phone. I owe her for my teeth.”
 
-“No. I haven't taken anyone's years.” She reached for the photograph, then left it in my hand. “It's the promises. They keep me as I am.”
+By six forty-five, both buses had made two trips. The bakery van went up the hill with six people and a ferret. I carried Miss Vale’s suitcase out to the truck. It weighed about as much as my laundry.
 
-“Since when?”
+“You’ve lived here ninety years,” I said when I came back. “You’ve got one suitcase?”
 
-She turned over the flood picture and put her finger on the date. She had been twenty-six when that flood came. Twelve people were trapped upstairs; she had held the stair for them, and afterward they had promised her anything she wanted.
+“I had two until I took out all the things people gave me because they thought I liked bats.”
 
-“I asked for blankets, and they brought them,” she said. “I never told them we were done.”
+She had changed into a black dress and put on boots. She was sitting at the kitchen table with her feet in an inch of water, holding a mug in both hands. On the wall behind her hung a photograph of women on the steps of the old mill. I’d seen it a hundred times. Now I found her in the back row, squinting in the sun. The woman beside her had one hand hooked around her elbow.
 
-“That's all? You just didn't say so?”
+“My sister,” she said when she saw me looking.
 
-“After what I'd done on that stair, it was enough. A promise made to me like that stays open until I release it.”
+I took the picture off its hook. The frame was too big for her suitcase, so I bent the tabs back and slipped the photograph free.
 
-“So why are you still here?”
+“Did she get out?” I asked.
 
-“I tried to leave, the first spring. While they're open, I can't get past the boundary post on the upper road.”
+“She was the first one up the hill. She came back down in her slippers to get me.” Miss Vale took the photograph, looking at it for a moment before she put it in her coat pocket. “She asked me to let the water go that afternoon. Everybody else wanted to get their things out first. Then they wanted a week to find somewhere to live. After a while they quit asking.”
 
-I ran my finger down the notebook, past the old entries to the names of children and grandchildren. “You put them in here too. That boy thought he owed you a key.”
+Her phone rang. The fire chief had finished his sweep. Everybody was out of the flats. The last crew was heading uphill.
 
-“So I know whose door to knock on. I haven't bound them, Leonie. They weren't there to make the promises.” Evadne looked toward the door. “I've told his mother there's no curse for refusing me. If she keeps the key, I find another way into the yard.”
+Miss Vale put her mug in the sink. She turned it so the handle faced out, the way she always did.
 
-“You need to tell him.”
+“When are you going to let it go?” I asked.
 
-“I know.”
+“When I’m ready,” she said. “Then the minute finishes.”
 
-I found my grandmother's entry. “Cross hers out. She's dead.”
+“And you?”
 
-Evadne covered the words with her hand. “It's only a record. If I burned it, I'd still be here. I have to let the promise go myself.”
+She looked down at her hands as if she could tell by looking. “I’ve had a long time to wonder about that.”
 
-I waited. She moved her hand, leaving the page open, and bent to pull on her boots. For a moment I thought she meant to leave me standing there.
+I’d parked by the curb. She sent me back out to bring the truck alongside the porch, passenger side in.
 
-“I know she's dead,” she said. “The first people died too. I was still here, and there was always another fire, another winter. I wanted someone to come when I asked.” She pulled a lace too hard and had to loosen it. “Each spring I think I'll finish with the book. Then I put it away.”
+“Keep the engine running,” she said. “I’ll let it go when I step off the porch. That’s when you drive.”
 
-“My grandmother didn't need to be frightened into helping you.”
+I turned the truck around and stopped facing uphill. I leaned across and opened her door. A red mitten lay in the middle of the street. The fire chief had said everyone was out, but I still had to fight the urge to get out and pick it up.
 
-Evadne stood and stamped her heel down into the boot. She didn't argue.
+Miss Vale came to the edge of the porch. Behind her, down the hall, I could see the pantry door bowing inward. She put one boot out over the running board and stopped.
 
-Outside, a loudhailer crackled. We heard only the repeated words *lower road* through the rain. Evadne went to the window, and I joined her.
+“Dad used to say the clutch catches high,” I said.
 
-A stream ran below the east yard, separating Rookglass House from the lower houses. A short stone footbridge crossed it, broad enough for three people abreast. On our side, the yard rose from the bridge to the upper road; the house stood beside that slope, well above the stream. I had taken that shortcut to school, dragging my bag along the gate's iron bars until someone shouted from a window.
+“It does,” she said. “I drove that thing home from the hospital the day you were born. He was shaking too badly.”
 
-Now a man in a bright coat was knocking on the lower doors. The stream carried branches and brown foam toward the river. Evadne watched a woman emerge with a cat basket and a shopping bag.
+I’d never heard that story. I wanted to ask her another question about him, and then another. I could see how a person might ask for a week.
 
-“They're bringing them up,” she said. “I'd better go.”
+I reached across the seat and held out my hand.
 
-I retrieved my grandmother's note from the table. “I'm trying to pack up her things, and she's still giving me errands.”
+She took it. The instant her foot left the porch, I heard the pantry door burst.
 
-“You owe me nothing, Leonie.” Evadne picked up a lantern. “You can sell the apartment.”
+The truck lurched and almost stalled. Miss Vale grabbed the dash. I got the clutch in, found the gears, and the tires caught just as the water hit them. In my mirror, the porch lifted whole and slid across the road. For a second I could see the chair where I’d sat with my coffee on summer mornings. Then the truck nosed over the crest of the hill, and all I could see behind us was sky.
 
-“I know I can.”
+We pulled into the high school lot. People were standing shoulder to shoulder along the fence, looking down at the flats. A man from Mill Street kept taking his glasses off and wiping them on a shirt that was already wet. Bev had a clipboard and was getting people to write down how many beds they could offer. The baker walked past us holding the ferret. It had climbed into the front of his bathrobe and he’d apparently decided that was where it lived now.
 
-She nodded. I folded the note and put it in my pocket. “I'll bring the blankets down. Then I've got things to finish.”
+Miss Vale lowered her hand from the dashboard. There was a thin red line across her thumb where she’d caught it on my broken glove compartment. She dabbed it with a tissue and watched a fresh drop well up.
 
-“All right.”
+“Would you look at that,” she said.
 
-I fetched the blankets. The old man from the hardware family met us at the foot of the stairs. The long iron key hung from his fist.
+“Does it hurt?”
 
-“My daughter says you can have it,” he told Evadne. “The boy's gone home to her. He had every drawer in the house out looking for a key to bring you.”
+“Yes.” She smiled a little. “I thought it might.”
 
-“Tell him he doesn't owe me anything,” Evadne said.
+I asked if she wanted to go inside. She said she’d like to stay in the truck a while. I left the heater running, and we sat there with the fuzzy dice hanging still between us. After a minute she told me Dad had made her pull over on the way home from the hospital because he thought I’d stopped breathing. I’d been asleep. He made her pull over twice more anyway.
 
-He nodded and opened the yard gate, then hooked it back. A retired carpenter from number four carried out a chair for anyone who needed to stop on the slope. The first evacuees were already crossing the bridge. A woman leaned into a pram with its rain cover pulled tight; two bakers carried a box between them and quarrelled over which end should go first through the gate. The man in the bright coat followed them over and began directing people up the yard.
+In April she turned twenty-five. We had the party in the high school gym because the bakery still had plywood where its front windows used to be. Bev brought candles. Dennis brought folding chairs in his cream-leather car, two at a time, for most of the afternoon.
 
-Evadne asked a woman hurrying along the upper road whether she could stay to help people into the house.
+I drove Miss Vale home afterward. She’d moved into the apartment across from my new one, uphill. In the parking lot she asked if I’d take the long way around next time. She’d seen a road from the bus that went along the ridge, and she wanted to find out where it ended.
 
-“My husband's on his own. He can't manage without me. I'm going home.”
-
-“Go to him.”
-
-The woman stayed a moment. “What about what Gran said? After the fire?”
-
-“I'll release the promise. You're needed at home.”
-
-The woman pulled her collar up and ran. Evadne took the blankets from me and laid them over the chair's back. I could have gone upstairs then. Instead I held the lantern while she separated two blankets that clung together with an old safety pin.
-
-Across the stream, an elderly woman stood outside the last open door, refusing to put her hood up. The electrician was with her. He offered an arm; she took it, then turned back for something. He bent into the doorway and came out holding her walking stick.
-
-They started across. Evadne went down to meet them, and I followed with the light. We stood on the firm gravel at the near end of the bridge. The woman was telling the electrician that her stick had belonged to her sister when I heard roots tearing upstream.
-
-A tree leaned out of the far bank. Its crown caught the rushing water, and the root plate lifted, black earth pouring from it. The trunk swung broadside into the bridge.
-
-The blow threw spray over us. Stone cracked. The far end of the parapet broke away, taking part of the roadway with it, and the elderly woman fell to her knees. The electrician caught her coat and went down beside her. Beneath them the remaining span sagged toward the stream.
-
-Evadne dropped beside the near abutment, both knees on our bank, and pressed her palms against the stone. Light rose under the skin of her wrists and branched through the joints. The sagging stopped. Water thundered through the new gap at the far end, carrying away the woman's stick.
-
-For a moment nobody moved. The electrician had one hand clamped round her upper arm and the other locked against the parapet. They were three paces from us. The broken edge was behind them; between us the stones still touched, held in a shallow dip by Evadne's light.
-
-“Come this way,” I said.
-
-The woman shook her head. The electrician tried to lift her, and she screamed.
-
-“Don't pull!” I shouted.
-
-“I can't get her up.” His face had gone white. “I don't know what I've done.”
-
-Evadne's shoulders shook. I crouched beside her. “Can you lift it back?”
-
-“No. Only hold it.” She swallowed. “I have to keep my hands here.”
-
-The elderly woman was staring at the gap behind her. I set the lantern down on the gravel and stepped onto the stone. I wanted to ask how long Evadne had. Her fingers were already whitening against the abutment. I went the three paces and knelt in front of the woman.
-
-“Where does it hurt?”
-
-“My arm. He's got my arm.”
-
-The electrician loosened his grip. She let out a breath and clutched his sleeve before he could move away.
-
-“Don't leave me.”
-
-“I'm here.” He said it twice, staring at her hand.
-
-“Can you put your arm round my neck?” I asked her.
-
-“Which one?”
-
-“The one that doesn't hurt.”
-
-She reached with her left. Her hand caught in my hair, and I had to bend lower before she could get her arm across my shoulders, still clutching a fistful of it. On her other side the electrician shifted his arm down behind her waist. She was small, but when we tried to stand she seemed impossibly heavy. I nearly let her fall back.
-
-“My knee won't,” she said. “It won't.”
-
-“All right. Keep it bent.” I looked across her at the electrician. “We'll have to take her weight.”
-
-He nodded without looking at me. We got her upright between us, her good foot finding the stone once and then dragging. I walked backward toward the bank. Her wet cheek pressed against my collar. She kept asking where her stick was, and I kept saying we would find her another, though she couldn't seem to hear me.
-
-One pace. The electrician's heel caught on a raised joint. He swore and stopped, hauling us both against him. Below us the fallen tree rolled, striking stone again. A piece of parapet dropped from the broken end; Evadne made a low sound through her teeth.
-
-“Still coming?” she asked.
-
-“Yes.” I couldn't make my voice louder. “We're coming.”
-
-The carpenter reached from the gravel and took the woman's forearm, then let go when she cried out. “Sorry. Sorry.” He caught the back of her coat instead. I felt firm ground under one foot and stumbled onto it with the other. Together we drew her away from the bridge. The electrician kept pace beside her, his arm tight round her waist.
-
-I looked back. Evadne was bowed over her hands, unable to see past her own shoulder.
-
-“All off?” she said.
-
-I counted us because I could not bear to be wrong: the woman against me, the electrician with both boots on gravel, the carpenter already helping us toward the yard. No one remained on the span.
-
-“All off. We're on the bank.”
-
-Evadne lifted her palms. The remaining arch folded into the stream, stone striking stone beneath the roar. She toppled backward onto the gravel. The hardware man caught her before her head hit it.
-
-The carpenter and I got the woman to the chair. Her breath came in quick little cries. She would not release my hair until I told her I needed to stand up; then she apologized, which almost undid me. The electrician crouched beside her and asked if he could look at her knee.
-
-When I turned back, the two bakers were helping Evadne up the slope. One had taken off his coat and put it around her. Her boots dragged. She tried to thank them, but her teeth struck together too hard for the words. We carried her upstairs in one of my grandmother's blankets.
-
-For the rest of the night, the lower houses stood in water. Vans came along the upper road, and people left Rookglass House wrapped in blankets, carrying wet bags. Someone took the elderly woman to have her knee examined. Before she went, she made me look in her coat pocket for a little purse and check that it was fastened. I did it twice because she asked twice.
-
-My train had gone. I unpacked the bowls for people who had missed supper and put my grandmother's blue teacup into Evadne's hands. She drank without remarking on whose it was. Later, when the landing had quieted, she asked whether I had eaten. I hadn't, and found there was still bread.
-
-At dawn she sat on the landing with the black notebook. I was washing mud from my scraped knuckles in a basin beside her. She found my grandmother's entry and stayed on that page for a while.
-
-“She wouldn't stop coming,” Evadne said. “Even when the stairs hurt her.”
-
-I dried my hands. “She didn't tell me that.”
-
-“I don't suppose she did.”
-
-Evadne spoke my grandmother's name and released her promise. I folded the towel in half, and then in half again. After that she found the entries for the families that had helped, and the promise made by the grandmother of the woman who had gone home to her husband. She released that one too.
-
-She closed the notebook with a finger between the pages. Downstairs, someone called a sleepy goodbye. Evadne turned toward the stairs and listened until the front door shut. Then she drew her finger out and rested both hands on the cover.
-
-“I could put it away again.”
-
-She turned one hand palm upward. It was scraped where she had pressed it against the bridge. With her other hand she touched the smooth skin above her wrist.
-
-“I don't want to get old, Leonie.”
-
-I set the basin aside and sat beside her. Across the landing, my grandmother's door stood open on the half-filled boxes.
-
-Evadne opened the book again. She found the words *Call, and we will come* and held the page flat.
-
-“They never came.” She smoothed a folded corner. “I kept thinking they might.”
-
-She read the name above the promise. Then she stopped, her lips still parted.
-
-“I release you,” she said.
-
-She sat for a while before putting a line through it. Then she turned back to the beginning of the book.
-
-It took her some time. She worked through every remaining entry, speaking once for each promise-maker, including those whose families had moved away or never answered her at all.
-
-When she finished, she asked me to walk with her.
-
-We took the upper road to the edge of Mirehaven. The rain had thinned to mist. At the white boundary post, Evadne stopped and pressed two fingers to her throat as if checking a pulse.
-
-“What happens if it still holds you?” I asked.
-
-“I bruise my shoulder on the air.”
-
-She stepped past the post.
-
-Nothing stopped her.
-
-Evadne walked several paces down the wet road, then farther, until a laugh escaped her. When she turned, one silver hair lay against the black at her temple. She touched it with an astonished hand.
-
-I still meant to sell number five. The boxes could wait another day. I was cold, and my grandmother’s tea tin was still above the stove.
-
-“I’m making tea,” I said. “Come back with me if you want some.”
-
-Evadne looked once down the wet road. Then she crossed into Mirehaven beside me, and we went back along the upper road to Rookglass House.
+We still had half a cake on the seat between us. I put the truck back in gear.

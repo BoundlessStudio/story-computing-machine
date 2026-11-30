@@ -1,451 +1,183 @@
----
-title: "The Sister Behind Her Smile"
-slug: "the-sister-behind-her-smile"
-created: 2026-08-20
-created-at: 2026-08-20T08:45:03-04:00
-canon: false
----
+My sister had been kind for six hours before I began to suspect something was wrong.
 
-# The Sister Behind Her Smile
+At breakfast she apologized to the cook for making her do the wedding cake over. At ten she gave the scullery maid a pair of her own boots and sent her home to see her sick father. At noon I found her in the stable, letting my horse eat an apple out of her hand.
 
-My sister smiled at supper, and every spoon at the table went still.
+“Since when do you like that horse?” I asked.
 
-Lady Odrienne Auvray had many smiles. One meant she had forgiven you and would collect payment after you relaxed. One meant she had arranged a surprise at someone else's expense. The smallest, which showed no teeth, meant a servant had better remember every word spoken in the room.
+“Since always,” said Beatrice. “I dislike his opinions.”
 
-This smile was warm. That was new enough to be alarming.
+The horse took a flap of her sleeve into his mouth. Instead of calling for somebody to have him shot, she waited for him to give it back.
 
-Odrienne's maid, Felisane, stood at her shoulder with the sauceboat. She had been on her feet since before sunrise, and the skin beneath her left eye jumped each time the musicians in the western gallery reached the same four-note courtesy phrase.
+Yesterday she had forged my name on a letter to the borough surveyor. The letter said I’d inspected the new bank on our lake and found it sound. In fact I’d told her that two feet of fresh earth piled on a dam in October was a lunatic way of getting enough water for a wedding boat. She’d cried, called me jealous, and waited until I went out. Then she stole my seal.
 
-"My lady," she said, "the laundress has taken sick. May I leave after the second setting? They need another pair of hands downstairs."
+I’d brought the letter with me to the stable. She saw it sticking out of my coat.
 
-Ordinarily, Odrienne would have asked whether the laundress had chosen illness specifically to inconvenience her. Once, when a stable boy had requested an afternoon to bury his father, she had sent a wreath large enough for a duke and charged its cost against the boy's wages. She had wept when I objected, because I had made generosity sound ugly. By the end of that argument I had apologized, the boy had thanked her for the wreath, and no one had mentioned his wages again.
+“I went down to the borough office this morning,” she said. “Mr. Vale has a statement in my own hand. I told him how I got your seal, too.”
 
-Now Odrienne set down her spoon. The gallery violins rose through the first three notes.
+I took out the letter. I’d spent most of the night preparing a speech, including a middle portion where she was supposed to interrupt me so that I could say, very coldly, that I hadn’t finished.
 
-"Of course," she said on the fourth. "Go now, if you are needed."
+“You told him you stole it?”
 
-Felisane did not move. "The second setting will do. This sauce curdles if it sits."
+“Yes.”
 
-"As you prefer."
+“What did he say?”
 
-The phrase began again. Four notes; Odrienne's smile returned exactly on the last.
+“He asked if you’d put me up to saying so. Apparently we’ve given him a very tiring autumn.”
 
-I had wanted this. Every person under Odrienne's roof had wanted some version of it. No tears summoned at inconvenient facts. No silk ordered for cousins who had admired hers and then billed to accounts they could not question. No rivalries coaxed between servants so that each hurried to be the first to report what another had broken. During the past six days, bells had stopped ringing after midnight. Kitchen trays no longer came back because the pears leaned the wrong way. Doors had quit closing softly ahead of her.
+She scratched the horse in the hollow above his eye. He leaned his whole head against her shoulder. I’d been trying to find that spot for eight years.
 
-It should have felt like a house released from weather.
+“Kit,” she said, “if it rains hard this afternoon, the bank will go. I need you to help me open the old relief gate.”
 
-At my first court address, I had forgotten every sentence I meant to say. Odrienne knocked an inkpot over her own gold skirt and gave the room something better to stare at. She charged me for the silk the next morning. I loved her. This did not make her easier.
+The gate emptied into the dry channel that ran through our park. Our father had built the east wing across it, having established to his satisfaction that nobody had opened the gate in eighty years.
 
-"The violas are muddy," Odrienne said.
+“You’d flood the house,” I said.
 
-The nearest player stiffened behind the gallery rail.
+“Yes. I’ve had them carry the flour upstairs. Cook says if we’re saving the flour we may as well save the cook, so she’s supervising.”
 
-Then my sister added, "Not you. The room is swallowing your lower notes. Move the screen two feet left and try again."
+From the stable door we could see down over the wall to the roofs of Low Street. The brook ran right between the two rows of houses. On washing days you could stand on the bridge and hear people telling each other things through their open windows.
 
-The player blinked. "Yes, my lady. Two feet."
+“How do you know the bank will go?”
 
-She had given him a correction he could use. I almost laughed from relief.
+“I saw it go.”
 
-Odrienne turned to me. "Camet, our aunt admired Mother's lap harp last winter, didn't she? Please have it sent with her trunks tomorrow."
+She said it so quietly I almost let it pass.
 
-My hand tightened around my glass. When we were children, Odrienne had bitten me hard enough to bleed because I touched one of the harp's ivory pegs. She did not play it. She kept it under a dust sheet and checked the lock herself.
+She took me upstairs to her room. There was a pale stub of candle burning in the washbasin. I knew it by the silver wire twisted around the bottom. Our mother had made us each a candle when we were born. When I was little I’d asked how much extra birthday I could get by lighting mine, and Mother said it was for when I was very old and there was a day I wanted back.
 
-"You won't lend me the blue guest room for three nights," I said.
+“Forty-one years,” Beatrice said, sitting on the edge of the bed. “It took me forty-one years to light it. I kept thinking of all the things I’d done since, as if they might make up for it.”
 
-"Certainly."
+Downstairs somebody dropped something heavy. Beatrice lifted her feet an inch off the carpet. She’d done that since we were children, whenever there was a loud noise in the house.
 
-"You haven't heard why."
+“How old am I?” I asked.
 
-"I'm sure your reason is good."
+“Nineteen. You were nineteen the whole time.”
 
-The four notes ended. Her answer landed with them, neat as a place card.
+I looked back at the candle. It was burning with a small, tidy flame. There ought to have been more to look at.
 
-I leaned across the table. "I'm housing six petitioners from the glovers' quarter. Two have children. They will bring their boots, their papers, and possibly fleas."
+“The man from the surveyor’s office came in the rain,” she said. “He wanted the gate opened. I’d sent the keeper away for the wedding, and I told you to go tell the man we’d see about it in the morning. You went down to Low Street to knock on doors instead.”
 
-Odrienne's fingers pressed the white cloth. Her smile never shifted.
+“How many?”
 
-"Certainly," she said again.
+“Twenty-three. There was a wall of names in the borough hall.” She rubbed a spot on her finger where there was no ring. “I used to know them in order. This morning I remembered the woman who sold me the boots, but I couldn’t think of her name to tell the girl. It goes as the candle burns.”
 
-In the tall mirror behind her, the silver embroidery on her right cuff darkened from pearl to bruised violet. On her wrist itself, the thread remained white.
+She got up and opened the wardrobe. Above a row of dresses hung the little green coat I’d worn at seven. After our mother died, I slept in it for so long that one cuff frayed to threads. Beatrice had told me she threw it out because it looked like something a beggar had died in.
 
-I looked from cuff to reflection. The color vanished.
+“After I told you I’d thrown it out, I used to put it under my pillow once you were asleep,” she said. “I found it again while I was packing up the house. By then I could keep it there all night.”
 
-"Camet?" she asked.
+She handed it to me. The cuff had been repaired with five enormous black stitches. There was a knot on the outside of every one.
 
-"Nothing."
+“Oh, Bea,” I said. “You could have told me you were sad.”
 
-Her eyes held mine a fraction too long. Then she tapped one fingernail twice against her water glass, paused, and tapped once more.
+“You were seven. You’d have offered me a frog.”
 
-It was the rhythm we had used as children when our tutor planted himself between us in the schoolroom: two quick, one slow. Follow when you can.
+“It would have been a good frog.”
 
-The musicians began their courtesy phrase again.
+“I know,” she said, and sat down again.
 
-Odrienne smiled.
+I wanted to ask her about those forty-one years. I wanted to know where she’d lived after the house and whether she’d married the man she was due to marry on Saturday. I wanted her to tell me she’d been happy on some ordinary Wednesday that now would never happen. Outside, rain began ticking on the sill.
 
-* * *
+“How much will you remember when it goes out?”
 
-Felisane found me beside the warming closet, where I had been pretending to inspect plate covers for nearly a quarter of an hour.
+“Everything up to yesterday,” she said. “Then whatever you tell me.”
 
-"The small ones go on the pudding dishes," she said. "If you are going to hide in service corridors, learn the cupboards."
+We took the candle with us in a lantern.
 
-"I wasn't hiding."
+Mr. Vale was waiting at the gatehouse with two borough men and our steward. Water had begun to come through the new earth in narrow brown threads. I could see them from the path. I’d imagined a dam failing all at once, with a noise like cannon fire. The sight of it quietly leaking was worse.
 
-"Then you were putting fish covers on pudding, which is worse."
+Our steward had the key in his hand. He looked at Beatrice and then at the house.
 
-She balanced a stack of napkins against one hip. Felisane did not sound like Odrienne, even now. My sister's old barbs came wrapped in lace; Felisane used the edge she needed and then returned to work.
+“If we open it now, my lady,” he said, “we’ll lose the east wing. Your father’s library. All that furniture that came from your grandmother.”
 
-"Has she threatened anyone this week?" I asked.
+“Did you get the people out?”
 
-"No."
+“Yes.”
 
-"Bought anyone's loyalty?"
+“Then give Mr. Vale the key.”
 
-"No."
+He held it a moment longer. “I’d like that in writing.”
 
-"Had you followed?"
+I thought she’d skin him. The Beatrice I knew could sustain a quarrel for a week on the strength of a man clearing his throat.
 
-"Not that I caught. Hold those."
+“Of course you would,” she said. “Kit, can you hold the light?”
 
-She loaded the napkins into my arms and checked the warming closet with two fingers. "Too hot. Tell the footman to open the vent."
+Mr. Vale gave her his notebook. The rain blew sideways under the gatehouse roof. I held the lantern close, and she wrote that she had ordered the relief gate opened and would answer for the damage. Underneath she wrote that she’d had the bank raised after being advised against it. The paper went soft where her hand rested on it.
 
-"You tell him."
+She’d got as far as the first letter of her name when the flame went out.
 
-"I'm leaving after second setting. Remember?"
+For a moment she kept the pen on the page. Then she looked up at me.
 
-"Right."
+“Why are you wearing my good coat?” she said.
 
-She shut the door. I followed her down the narrow passage, still carrying the napkins.
+I looked down. In our hurry I’d taken hers off the hook.
 
-"So she has improved."
+“It was nearest.”
 
-Felisane stopped. "She didn't say the collar pin scratched her this morning. I found blood on the lining. She hasn't chosen tea since last Thursday. She agrees to every tray before the lid comes off. Yesterday I asked whether to open the north shutters, and she said yes. Then I asked whether to keep them closed, and she said yes to that too."
+“It’s going to smell of horse.” She glanced at the steward, at Mr. Vale, and down at the notebook. “What is this?”
 
-The kitchen door swung open. A scullion backed through with a bucket, and Felisane pulled me aside before I became part of the washing-up.
+“You wrote it. The bank’s coming apart.”
 
-"Fewer people are frightened," she said when the door had shut.
+She went to the doorway and looked. The brown threads had joined into one broad stain. From down in the park came the squeak of the wheelbarrow as someone made a very late run for the kitchen silver.
 
-"You think she's planning something."
+“I can see the bank,” she said. “Why would I write that I knew?”
 
-"I think she has stopped warning me when I stick her with pins. Planning would be familiar."
+“Because I warned you.”
 
-Six days earlier Odrienne had dismissed a chambermaid for stealing a ribbon. The ribbon had never been stolen. My sister had hidden it in a cousin's sleeve to make another cousin jealous, then let the maid take the blame when the game turned clumsy. Odrienne had confessed only after the carriage carried the girl beyond the gates. She spent that evening snapping at everyone who called the act cruel, then tore up six attempts at an apology and called each one cowardly.
+Her face flushed. I could almost hear the answer she was lining up. I’d spoiled her wedding. I’d always wanted to see her make a fool of herself. There might even have been room in it for something I did when I was eleven.
 
-The next morning, kindness had arrived like a new uniform.
+Instead she said, “If I sign this, he can read it out in open court.”
 
-"Where is she now?" I asked.
+“Yes,” said Mr. Vale.
 
-Felisane took the napkins back. "Dressing room. And if you mean to accuse her of anything, wait until I have taken the good pins out."
+She looked past him at the house. There were lights in the library, and through the rain I could see one small square of gold for every window. Mother used to sit in the one nearest the gate.
 
-* * *
+“Were you going to open it anyway?” Beatrice asked me.
 
-Odrienne stood before three mirrors while another gown lay open across the couch. She had changed out of supper silk into a white morning dress, though dawn was hours away. Silver vines climbed the cuffs and crossed above her heart in a loop so fine it looked painted on.
+“Yes.”
 
-Felisane reached for a sleeve button. Odrienne stepped away.
+“Even if I said no?”
 
-"Leave us," my sister said.
+“Yes.”
 
-The gallery music drifted through two walls. Four soft notes.
+She looked back at the notebook. “Well, at least keep the rain off the page. I can hardly see where to sign.”
 
-"No," Felisane said. "That shoulder seam is open."
+I did. She signed. The steward handed over the key.
 
-"It can wait."
+The water went down the old channel in a great pale rush. It tore up the carriage road, lifted the wedding pavilion clean off its footings, and carried it sideways into the orchard. We watched twenty yards of bunting go by on an apple tree. When the water reached the library, the lights disappeared one window at a time.
 
-Felisane stepped after her and took hold of the sleeve anyway. The seam gaped from shoulder to underarm, with silver threads hanging loose along its edge.
+The bank held. By dark there was mud in every ground-floor room in our house, and people in Low Street were putting their kettles on.
 
-Odrienne went still.
+We slept at the inn. In the morning I found Beatrice at the kitchen table in her wedding shoes, the only dry pair she had. She was reading the statement she’d given Mr. Vale the day before. He’d sent her a copy.
 
-I placed myself where I could see both her sleeve and its reflection. "Is supper over?"
+“I told him I stole your seal,” she said.
 
-"Yes."
+“You did.”
 
-Nothing changed.
+“I could have stopped at one confession.”
 
-"Is the west gallery beyond this wall?"
+“You seemed to be enjoying the novelty.”
 
-"Approximately."
+She folded the paper and tucked it into her sleeve. “Cook says I apologized to her yesterday. She says it was quite a long apology. She won’t tell me what I said, because she’d like to hear me do it again.”
 
-The reflected vine stayed pearl-white.
+“She’s got you there.”
 
-"Do you want Mother's harp sent away?"
+Beatrice picked at one of the pearls on her shoe. “Was I nice to you?”
 
-"It would please our aunt."
+“You were.”
 
-The reflection tightened. Violet gathered at the silver leaves, one knot after another, while the thread on her real sleeve did not move.
+“What did I say?”
 
-Odrienne looked at me in the mirror. Her face was calm. Her breathing was not.
+I told her about the coat. I had it with me, bundled under my arm, and I spread it out on the table. She took one look at the cuff and covered her face.
 
-"Would you rather keep it?" I asked.
+“I was nine,” she said through her fingers. “I only knew how to tie knots.”
 
-"Whatever is most generous."
+We sat there for a while. From the inn yard came the sound of carts starting down toward our house. Half of Low Street had turned up with shovels before breakfast. Cook was out there trying to count them all so she could get soup on.
 
-The knots pulled higher.
+Beatrice pulled her hands away from her face. “Do you think she’ll let me help?”
 
-"Do you dislike the glovers? Do you want the blue room? Did you mean to dismiss that girl? Are you angry with me?"
+“She might make you peel onions.”
 
-Violet crowded into black. Odrienne's mouth opened, but the gallery reached its fourth note and her jaw closed around a smile.
+“There are people who do that.”
 
-Felisane caught my sleeve. "Stop. Look at her jaw."
+I waited.
 
-Odrienne knocked twice on the dressing table, then once. Follow.
-
-She turned toward the couch. The reflected vines flashed a thin, hard blue toward the fallen gown. Whether that came from my questions, from Felisane's hand on me, or from the music changing key, I could not tell.
-
-But the rhythm was ours.
-
-Under the gown lay a workbasket. Its contents had been torn apart: ordinary thread, silver skeins, three blunt needles, a card folded into eighths, and a cuff half-unpicked from its sleeve. Felisane lifted it carefully.
-
-"This is gracework," she said. "Court seamstresses use a few stitches to delay an angry word through a ceremony. Not a whole gown."
-
-"I improved it," Odrienne said.
-
-No one had asked her.
-
-The card named impulses a wearer might choose to pause: interruption, appetite, envy, discourtesy. Odrienne had added her own cramped list in the margin. Refusal. Complaint. Preference. Suspicion. Anger. Ungenerous motion. Disappointing speech. The marks filled both sides and continued along the fold.
-
-Below them, the printed directions ended with a warning. A pattern repeated through seven dawn cadences would set around its living anchor. Before binding, the wearer could revoke it by cutting that stitch. The instruction sounded simple until the last line: any impulse already suspended might also delay revocation.
-
-I set the card down. "You did this to yourself."
-
-The mirrored thread went colorless. A fact, then.
-
-"After the chambermaid," Felisane said.
-
-Odrienne nodded once.
-
-"You could have brought her back," I said. "You could have paid what she's owed. You could have told the house you lied."
-
-"I will do all of that."
-
-It landed on the fourth note and sounded entirely reasonable, and I hated that part of me loosened at the sound.
-
-"When?"
-
-"Tomorrow."
-
-Violet flooded the mirror.
-
-"You were trying to take the gown apart," Felisane said.
-
-Odrienne's fingers twitched toward the open shoulder seam. Her hand stopped halfway.
-
-"Would you like me to tear it off?" I asked.
-
-She looked relieved before I finished. "If you think it best."
-
-I seized the silver crossing at her shoulder.
-
-Odrienne struck my wrist away.
-
-The blow surprised all three of us. Then the grace caught up. She folded both hands at her waist, white-faced and smiling.
-
-Felisane put herself between us. "She said no plainly enough."
-
-"She said if I thought it best."
-
-Felisane didn't answer. She looked at the red mark rising on my wrist and stayed where she was.
-
-I rubbed at the mark.
-
-My sister tapped the table: two quick, one slow. Then four even beats. She pointed toward the gallery wall. Two quick, one slow. Four even beats.
-
-"The gallery," I said. "I think she wants us with the musicians."
-
-Her reflection flashed blue. Felisane glanced at it and said nothing.
-
-Odrienne picked up the instruction card, turned it over, and pressed one nail beneath a line drawn there in her own ink: *mirror chamber, seventh cadence, dawn*. Then she left the room.
-
-We followed.
-
-* * *
-
-Valsor Palace had been built by people who believed music improved when forced through stone. Copper throats in the walls carried the gallery's sound into the state rooms, the chapel, and the old mirror chamber at the eastern end. Odrienne had ordered the dawn courtesy played through all of them for a week. At the time, I thought she was punishing the musicians for laughing during rehearsal. Six of those dawns were behind us.
-
-Now the silver leaves on her cuffs leaned toward every grille we passed.
-
-At the last turn, I reached for her again. She pulled away before I touched her. The black knot that appeared in the mirror opposite us might have meant fear, refusal, or only the effort of moving quickly. I kept my hands to myself.
-
-The gallery held nine musicians among music stands and moved screens. The first violin had a bit of chalk tucked behind one ear. A reed player was tightening a frayed binding with his teeth. Three singers bent over a marked score.
-
-"Stop playing," I said.
-
-The first violin lowered her bow. "We stop at the end of a measure."
-
-"Stop now."
-
-The reed player let the binding fall from his mouth. "He means now."
-
-Silence rushed into the copper grilles.
-
-Odrienne stumbled. Her hand flew to the silver loop above her heart, and the loop drew tight under her fingers. Her smile came and set, with no fourth note to let it go. She straightened and pointed at the score.
-
-"Continue," she said. "The dawn service must be ready."
-
-"Does she want you to play?" I asked.
-
-The youngest singer looked from me to Odrienne. "She just told us to."
-
-"That doesn't answer him," Felisane said.
-
-"Then how am I supposed to tell?"
-
-The first violin tapped the score with her bow. "My lady, the fourth entry is still late. Do you want it corrected or not?"
-
-"Yes."
-
-"That was a poor question," the reed player muttered.
-
-Odrienne tapped the music stand: two quick, one slow. Follow. Then she tapped four even beats, broke the last with her knuckle, and did it again.
-
-"She wants the count broken," I said.
-
-"Or wants a different tempo," said the violinist.
-
-"We don't know," Felisane said. "But she brought us here and marked the broken beat. Can you make the sound miss itself?"
-
-The musicians looked offended in several different ways.
-
-"I can enter late," said the young singer.
-
-"You always enter late," said the violinist. "Tonight it must be on purpose."
-
-"I can split the reed note," the reed player said. "Don't ask me to hold pitch while she drags the strings under it."
-
-"I wasn't going to," said the first violin.
-
-"You were looking at me."
-
-Odrienne had already gone. Felisane lifted the lamp off the first violin's stand, pushed it into my hands, and we went after her.
-
-We found her in the mirror chamber. Moonlight stood in six tall mirrors, each one facing another across a floor inlaid with silver. At the center waited a low chair, a dressing stool, and the seam knife from Odrienne's workbasket.
-
-She had planned this much. The knife lay an arm's length from the chair. She sat, placed both hands on her knees, and watched herself on every side.
-
-The first gray of morning touched the windows.
-
-From the walls came the courtesy cadence. One singer entered early, another late. The reed note cracked like ice under a boot. A violin held stubbornly to the written pulse, then lost it when the others pulled away.
-
-Odrienne's right hand lifted.
-
-The silver vines tightened. Her hand returned to her knee.
-
-"Take the knife," I said.
-
-Violet stormed through all six reflections.
-
-I had done it again.
-
-Felisane crouched beside the chair and studied the gown. "The anchor isn't at the heart. That's a crossing."
-
-"She grabbed there when the music stopped."
-
-"Because it pulls there. The card said living. Look for something against her skin." She squinted at the silver. "Lamp. Lower."
-
-I did. Near Odrienne's inner wrist, beneath the cuff edge, one silver stitch disappeared through a narrow ribbon laid against her skin. It did not pierce her. It moved with her pulse.
-
-"There," I said.
-
-Odrienne's eyes found the stitch in the nearest mirror. She tapped twice with her left hand, once with her thumb. Follow.
-
-I moved the stool closer without putting the knife in her hand. Felisane caught the gown's heavy skirt and eased its weight off Odrienne's arm.
-
-"Not that seam," she said when I reached down. "You'll bind her elbow. Lift from the hem."
-
-"I am lifting."
-
-"You're bunching. Give it here."
-
-The music stumbled. Someone swore through the copper throat. The first violin called, "No, from three. If we lose all the bars, it becomes noise."
-
-"Noise is useful," the reed player shouted back.
-
-"Not if no one knows where to break it. From three."
-
-They began again. Three clean counts. The fourth arrived in pieces.
-
-Odrienne reached. Her fingers stopped above the knife. Her smile appeared in every mirror, gentle and unbearable.
-
-I did not encourage her. Felisane did not ask what she wanted. We held cloth and lamp and waited while the broken cadence came through the walls again.
-
-On the third attempt, Odrienne's fingers closed around the knife.
-
-She missed the stitch. The blade scraped a bright line across the cuff embroidery. She made a sound low in her throat and tried again.
-
-The sun put a thin red edge along the window frame.
-
-The musicians reached three.
-
-On four, the singer went silent, the reed jumped sharp, and every violin chose a different fraction of the beat.
-
-Odrienne hooked the knife beneath the anchor and pulled.
-
-The silver thread snapped.
-
-All six reflections flared violet, blue, and furious red. Then the colors fell out of them. The embroidered leaves sagged into ordinary thread. Somewhere in the wall, a reed squealed and stopped.
-
-Odrienne's smile vanished.
-
-"My wrist hurts," she said.
-
-Felisane let out one breath. "Because you've had a ribbon rubbing it raw for six days."
-
-"Why did no one tell me?"
-
-"I asked to unbutton that cuff. Twice. You thanked me and wouldn't let me near it."
-
-Odrienne looked at the red skin, then at me. Anger arrived openly, uneven and alive.
-
-"You were pleased," she said.
-
-I could have denied it. Instead I put the seam knife on the floor where none of us had to hold it.
-
-"At first."
-
-"At first," she repeated, uglier.
-
-"I didn't know it was hurting you."
-
-"I gave Mother's harp away." Her eyes filled, and she let me watch them do it. "At supper, in front of the violas, and you asked me for the blue room. The blue room, Camet. For six people and their fleas." She pressed her raw wrist flat against her skirt. "I hope they'll be very comfortable."
-
-I sat on the floor beside the stool. Odrienne did not forgive me. Felisane began unfastening the ruined cuff.
-
-* * *
-
-Before breakfast, Odrienne wrote three letters.
-
-The first admitted that the chambermaid had not stolen the ribbon. The second ordered her wages paid through the end of the season whether she returned or not. In the third, Odrienne requested that all dismissals from the past year be brought to the household comptroller for review.
-
-"Two years," Felisane said, sorting the gown's silver thread into a bowl so no strand touched Odrienne again.
-
-Odrienne's pen stopped. "One."
-
-"The pastry cook lost his place fourteen months ago because your sugared violets were damp."
-
-"They were damp."
-
-"He didn't make them."
-
-Odrienne blotted a furious dot onto the page. "Two years."
-
-She offered Felisane a sapphire clasp as thanks. Felisane refused it.
-
-"It is worth more than a year's wages," Odrienne said.
-
-"That's why. Pay the people you owe. The laundress has been waiting on me since supper."
-
-Odrienne winced. Not magically. She pushed the clasp back into its box.
-
-The plain cuff Felisane made for her had one loose red stitch of common cotton where the anchor had been. Odrienne could have thrown the dress away. She chose to wear the damaged sleeve to breakfast.
-
-Our aunt's trunks went down to her carriage without Mother's harp. On her way to the table, Odrienne stopped to check its lock herself.
-
-The servants brought pears, bread, and three kinds of preserve. Odrienne looked at each dish before speaking.
-
-"Tea, please," she told the footman. "Not the spiced one."
-
-He poured. She tasted it and frowned into the cup.
-
-"I hate this." She pushed the pear preserve over to me, glanced up at the footman, and after a moment said, "Thank you."
-
-The footman carried on with the tray. Felisane left for the laundry. Odrienne reached across me for the blackberry jar without asking, knocked my spoon into my lap, and told me the blue guest room could have three petitioners but not six unless I found another chamber pot.
-
-I wiped tea from my knee while she buttered her bread.
+“Oh, give me a knife,” she said, and went out to ask how many.

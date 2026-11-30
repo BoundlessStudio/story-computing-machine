@@ -1,299 +1,121 @@
----
-title: "A Little More Room"
-slug: "a-little-more-room"
-created: 2026-09-03
-created-at: 2026-09-03T13:51:14-04:00
-canon: false
----
+I’d lived next door to Nora for eleven months before she knocked on my door without bringing me something.
 
-# A Little More Room
+“I brought you something,” she said, when I pointed this out.
 
-When the woman next door knocked, I turned my record down before I opened the door, so the first thing I said to her was an apology for a complaint she had not made.
+Her hands were empty. She looked down at them and went pink.
 
-"Sorry. These walls are basically paper."
+“It’s still in the oven. I came over too early.”
 
-"They are composite board," she said. "But they do pass a great deal of sound."
+“You can knock when you haven’t got anything for me.”
 
-She stood with both hands clasped at the buckle of a white cinch belt. Her dress was turquoise, short and square at the shoulders, with orange circles marching down one side. White gloves covered her arms past the elbow. White go-go boots came almost to her knees. Her black hair swept outward in two sharp wings, and her eyes had the huge dark irises and emphatic lashes of someone who had stepped out of a 1990s anime without adjusting herself to our badly lit hallway.
+“Oh,” she said. “Could I come in, then?”
 
-She was also blushing so hard that the pink reached the fine silver seams in front of her ears.
+She was wearing a lemon-yellow dress with a white cinch belt, elbow-length gloves and white go-go boots. She dressed like the girl in a nineties anime who shows up halfway through the series and turns out to have been a robot all along. With Nora you found out pretty quickly, because the first time you offered her a cup of tea she asked if she could plug herself in while the kettle boiled.
 
-On her belt, secured in a black molded holster, she carried a railgun about the size of a large flashlight. A blue lock tab crossed the trigger guard. The charge window was dark. The holster's edges had worn pale from handling.
+She sat at my kitchen table and took the little railgun out of her handbag so she could find her reading glasses. I’d seen her use it once to drive a stake into a rotten sleeper so she could tie up a climbing rose. She’d asked me to tell her if the bang frightened my cat. I didn’t have a cat. She had thought the one that slept on my bins was mine, and for months had been addressing it by my surname.
 
-I lowered my voice as well as the music. "I can move the speakers. Or use headphones. I didn't realize anyone had moved into four-twelve."
+“I’ve got a letter,” she said.
 
-"Yesterday," she said. Her blush deepened, which I would not have thought physically possible. "I wasn't asking you to stop. I wanted to know what record that is."
+The transport authority had finally agreed to remove the rails that ran through her house.
 
-Behind me, a bass guitar worried the same bright phrase over and over at a volume now suitable for a dentist's waiting room.
+“They’ve given me a date and everything. I checked twice.”
 
-"Oh." I looked back as if the sleeve might rescue me. "A blue-label reissue. Lots of brass, no restraint."
+Nora lived in the old tram shed, a wooden building she’d spent six years making into a home. The rails went in through her front wall, under her kitchen floor, and out through her back wall. Behind the house they continued up a steep bank until they vanished into the grass. She’d fitted the kitchen floor herself, cutting each board to sit between the rails. There were two grooves right under her table where you could lose a pea forever.
 
-"Is that the title?"
+“Now you can have a rug,” I said.
 
-"No. Sorry. The title is *Satellites for Beginners*."
+“I already bought one.” She pressed her gloved fingers to her mouth. “I know. Tempting fate.”
 
-She repeated it carefully. Her voice was soft and steady. There was a faint second note beneath it, a resonant mechanical hum that vanished when she stopped speaking. "Do you like it?"
+The letter was signed by a man named Hobbs. For six years he’d been explaining to her that she’d bought the building and the land but the rails still belonged to the transport authority. I’d once suggested she take him the bag of peas she’d swept out of the grooves and tip it into his desk drawer.
 
-I had owned the record for nine years and had played it twice. "Very much."
+“Would he like that?” she’d asked.
 
-"May I borrow it when you're finished?"
+“He’d hate it.”
 
-This was how I met Suzette, who was twenty-eight, two years younger than I was, and who had no complaint about the music. I gave her the record before side one ended.
+She’d gone quiet for a moment. “I keep picturing him making soup.”
 
-For the rest of the evening I listened through the wall as the brass section migrated into her apartment. The walls were composite board, after all. She played the second side first.
+That was how her filters worked. She could understand that someone had done a rotten thing. If she tried to imagine doing one herself, her thoughts took a little detour and arrived someplace she could live with. The other filter did much the same thing. Once, on my second glass of wine, I’d asked what she thought about when she was alone in bed.
 
-Three days later, she brought it back.
+“Whether I’ve locked the back door,” she’d said. Then she’d blushed. “Sometimes I think about you. I hope you’re getting enough sleep.”
 
-This time her dress was lemon yellow with a row of black squares at the hem. The gloves were black, the broad belt yellow, the boots white again. The same compact railgun rode at her hip. So did the blush. I had begun to understand that the blush was weather, not necessarily news.
+I had thought about that answer in bed quite a lot.
 
-"No scratches," she said, presenting the sleeve in both hands. Something clicked delicately beneath the fabric at her knuckles. The gloves hid the mechanical joints but not their movement. "I held it by the edges."
+At my kitchen table, she folded the letter along its original creases. “Would you come over on Saturday when I put the rug down? It’s a two-person job if you want it straight.”
 
-"I trusted you."
+I said I would. Then the tram started ringing its bell.
 
-Pink rose all the way to her temples.
+We were used to the bell. The line came down the hill between our houses and the laundrette, then ran along the river. Drivers rang twice for the crossing. This time it kept ringing.
 
-Or perhaps I had not begun to understand anything.
+Nora was out of her chair before I reached the window.
 
-She had tucked a second record behind mine, in a green paper sleeve softened at the corners. "Your bass comes through the wall more than anything else. I thought you must like it. This one has a good bass part in the second track. I think. It makes the glasses in my cupboard walk toward one another."
+The river had been up all week. That morning it had taken a bite out of the footpath. Now there was brown water where the tracks should have curved along the bank. Up the hill, a tram was coming down past the laundrette with sparks kicking out beneath it. I could see the driver leaning on the brake. The wheels had stopped turning. The tram was still coming.
 
-"That's a recognized critical standard."
+Nora snatched the railgun off the table.
 
-She glanced at the record, then at me. "Is it?"
+“Come help me with the points.”
 
-"It should be."
+The old switch stood between our front gardens. If you threw it, a tram coming down the hill would turn off the river line and go straight through Nora’s front room.
 
-Her smile arrived slowly. It did not reduce the blush. "Will you tell me if you like it?"
+“The bank behind the house will stop it,” she said as we ran. “That’s where we used to leave the cars with bad brakes.”
 
-I put it on while she was still in the hall. The first track was smooth electronic pop, full of glassy notes and a singer who sounded as if he had never spilled anything in his life. I opened the door again before it finished.
+“Through the house?”
 
-"This one seems like you," I said.
+“Through the house.”
 
-Suzette was at her own door with her key out. She turned. "Why?"
+I yanked open the iron cover over the switch lever and pulled. It barely moved.
 
-There were too many possible answers, and several would have made me sound like I had assembled her from the dress outward. "It's neat. Cheerful."
+“Hobbs had it locked,” Nora said. She crouched and put one white boot against the cover to hold it open. “Let go a second.”
 
-She listened for four bars. "I don't like this track."
+She fired into the lock. The sound was small and sharp enough that I felt it in my teeth. A broken piece of iron jumped out of the box.
 
-"Oh."
+I pulled again. The lever came halfway and jammed. Down between the rails, a wedge of gravel and packed dirt held the switch open. Nora dropped to her knees and started clawing it out. One glove caught and tore. Under it I saw the silver joints of her fingers.
 
-"It's too neat." She tucked a black-gloved finger beneath the strap of her holster and settled its weight more comfortably. "The second track drops things."
+The bell was getting louder. I could see people in the tram now. A man in a work shirt had both arms around a little girl. There was a woman wedged between two seats with her shopping in her lap.
 
-Then she went home.
+“Leave the glove,” I said.
 
-The second track dropped a drum kit down a flight of stairs and recovered beautifully. I liked it much better.
+“I know. It’s just my good pair.”
 
-Our third hallway conversation happened on Friday. Suzette wore a black-and-white dress divided into big offset rectangles, a red cinch belt, red gloves, and white boots. Her wardrobe changed every time I saw her without ever changing its mind. The railgun remained part of it, clipped securely at her right hip. So did the blush, present before either of us spoke.
+She stripped it off with her teeth and dug again. A stone the size of an egg came free.
 
-"Did you like the second track?" she asked.
+“I’m clear,” she said.
 
-"Enough to worry your cupboards."
+I hauled on the lever. The points slid over and met with a clack I could hear above the bell.
 
-"Good." She nodded once, visibly gathering herself. "Tomorrow evening I'm going to play some records. Would you like to come over?"
+Nora stood looking along the siding. Through her front window you could see the kitchen table. She’d laid out two plates. There was a jar with three daffodils in it. The oven light was on.
 
-"Sure. I can bring a few."
+“My sewing machine,” she said.
 
-"You may. I was also going to move the little table so there would be room for dancing."
+She took one step toward the house. I grabbed her hand. For a second she held my fingers so hard it hurt. Then she backed up with me into my garden.
 
-"I have felt pads," I said at once. "For the table legs. They keep the floor from getting scratched."
+The tram took the switch.
 
-The hope in her face did not disappear. It became harder to read. "That is useful."
+Her front wall opened around it. I saw the roof lift off its posts and settle crookedly on the tram as it went through. The bell stopped. There was a crash from the back of the house, then the tram emerged with a cupboard door riding on its bumper. It climbed the bank, slower and slower, until the front wheels buried themselves in wet grass.
 
-"Seven?"
+For a few seconds nobody moved. Then the driver got his window open and yelled for everybody to stay put, and a dozen people started telling him they were fine in the same very loud voice.
 
-"Seven."
+Nora let go of my hand. She looked down at the torn glove in the mud, picked it up, and put it in her handbag.
 
-She went inside. I spent Friday night choosing records as if I had been asked to keep a failing radio station on the air.
+“Could you ask them if they’re hurt?” she said. “I think if I open my mouth right now I’ll cry.”
 
-At seven the next evening, I arrived with a milk crate against my hip and a packet of furniture pads balanced on top. Suzette opened her door in a cherry-red mod dress with a narrow white panel from collar to hem. Her gloves and boots were white; her belt was red patent leather. The blush was already there, vivid against her brown skin.
+She did anyway. I went up the bank and asked.
 
-"You brought many," she said, looking down at the crate.
+By evening, two people had gone to hospital with broken bones. The little girl had lost a shoe, which a firefighter retrieved from between the tram and what was left of the sink. The driver came over to thank Nora and got as far as taking off his hat. She put the kettle on in my kitchen and they sat together until he could hold his cup without spilling it.
 
-"I panicked."
+The rug had been in its wrapping behind the front door. We found it the next day, damp at one end and surprisingly clean at the other. We unrolled it over my living-room floor. It was blue, with fat white daisies. Nora took off her boots and walked across it three times in her stocking feet.
 
-"About music?"
+“I’d like to leave it down,” she said.
 
-"That's the safest category of panic."
+“Good.”
 
-She considered this, then stepped aside. "Come in."
+“And my charger is in your spare room.”
 
-Her sitting room had the same dimensions as mine and none of the same surrender. My sofa, shelves, and square coffee table had divided my room into narrow shipping lanes. Suzette owned a low blue settee, one oval rug, a lacquered table no wider than a dinner plate, and a record player on a long cabinet. There was room to cross the floor without turning sideways.
+“I put it there.”
 
-Beside the door, she pressed two fingers to a recessed wall box. Its lid opened. She released the railgun from her belt, checked the dark charge window, and set the weapon into a fitted cradle. The lid shut with a firm double click.
+She straightened the rug with her toes. “You know when you said I could knock without bringing anything?”
 
-"Range day?" I asked.
+“Yeah.”
 
-"Thursday."
+“Does that still count if I’m already inside?”
 
-"It's Saturday."
-
-"Yes." She looked at me, waiting.
-
-I set down the crate. "Where's the dangerous table?"
-
-She pointed to the small lacquered circle. We put a felt pad under each of its three legs and moved it beside the settee. Suzette could have lifted it alone. When I took most of the weight anyway, she let go.
-
-"There," I said. "Maximum floor."
-
-"Better," she said.
-
-She chose the first record. It began with handclaps, a cheerful organ, and a woman singing about rain in a voice that suggested rain had personally apologized. Suzette stood in the cleared space, rocking from one white boot to the other. Her gloved fingers traced small shapes at her sides. The motion was so private and pleased that I looked away, afraid attention itself might interrupt it.
-
-I crouched by my crate and began sorting.
-
-"This one's the same glassy synth pop as the first track on your green record, but the mix is better," I said. "And this one is strange, but in a disciplined way. The percussionist used kitchen pans. Supposedly."
-
-"Do you want to hear it?"
-
-"I thought you might."
-
-"Later, perhaps."
-
-I made a second stack. Suzette kept moving. The silver articulations at her knees made tiny adjustments above the stiff tops of her boots. She knew the beat but did not submit to it; sometimes she caught it, sometimes she let it pass and turned under the next one.
-
-A dull bang came through the ceiling.
-
-I glanced up. "If they keep doing that, we can put on my worst record and aim the speakers upward. Ruin their evening in self-defense."
-
-Suzette stopped moving. Her eyes shifted slightly, as though searching a shelf where nothing had been filed.
-
-"That would not defend us," she said.
-
-"No. It was a joke. Petty revenge."
-
-"Yes, I recognized the structure after you said revenge." She rubbed one thumb across the palm of the opposite glove. "I couldn't supply the wish inside it."
-
-I rose from the records. "I don't follow."
-
-"My cognitive filters prevent malicious intent from forming. I can understand that noise might annoy us, and that more noise might annoy them. I can't want to hurt or punish them." Her voice quieted. "The filter closes that route before it becomes a thought I can hold."
-
-"You can't think anything bad?"
-
-"I can think your tidy record is bad. From the description."
-
-"Right. Fair."
-
-"I can be angry. I can dislike things. I can refuse things." She gave the stacks beside me a concerned glance. "I may refuse several of those."
-
-"Please do."
-
-"The papers from my fitting say I can't think evil thoughts or dirty thoughts. By dirty, they mean sexual thoughts. Not mud." She managed the explanation in one careful run, then went crimson from cheekbones to ear seams.
-
-I kept my eyes on hers. "Okay."
-
-"They are thoughts I don't have. The filters don't stop me from saying the words."
-
-"Okay," I said again. "And I'm done with revenge jokes."
-
-"You didn't know."
-
-"Now I do."
-
-The singer on the record reached the chorus for the third time. Suzette's blush had not faded.
-
-"Does the blush always mean you're embarrassed?" I asked, tapping my own cheek.
-
-"No. I always blush." Her shoulders lowered a fraction. "Sometimes embarrassment contributes. Sometimes temperature. Sometimes speaking. Often I don't know."
-
-"So I've been reading unreliable instruments."
-
-"Very unreliable."
-
-She crossed to the turntable and lifted the needle before the last chorus finished. From my crate she selected the glassy synth-pop record, the neat one I had packed because I still thought it suited her. She held it up between both white gloves.
-
-"Not this one," she said.
-
-"Not this one."
-
-She put on her own green-sleeved record, which I had brought back in the crate, and skipped straight to the second track. The first drum hit came in sideways. The bass followed half a breath late, heavy enough to stir the fine hairs on my wrists.
-
-Suzette stepped back into the open floor.
-
-I began lining the discarded sleeves along the cabinet so none would be bent.
-
-She danced through the first verse alone. Her style had no stable theory. She swung both arms in a clean arc, lost the rhythm during a turn, found a different rhythm, and smiled at that one as if it had waved to her across a station. Once, she tried a sharp little kick. The weight of her boot carried farther than she expected, and she hopped backward to keep her balance. The settee caught her behind the knees.
-
-She laughed. It came out with that low mechanical harmony under it, warm and slightly astonished.
-
-"The table move was wise," I said.
-
-"Yes." She looked at me. "Are you going to dance?"
-
-"I'm handling the records."
-
-"They are not moving."
-
-"Preventive handling."
-
-Suzette's hands went still at her sides. Her face was bright red.
-
-"Robin," she said, barely louder than the music. "I have records."
-
-"Better ones than mine, apparently."
-
-She glanced down. "I wanted another dancer."
-
-The bass knocked gently through the floor. A paper sleeve slid from my tidy line and flopped flat.
-
-"I don't dance," I said.
-
-"You move when music plays. I've seen you through your doorway."
-
-I remembered leaning over my speakers with one shoulder jumping, unaware of an audience. "That was equipment adjustment."
-
-"It was during the handclaps."
-
-"Coincidence."
-
-Suzette did not laugh. When she spoke again, it was quieter. "Do you mean no?"
-
-It would have been easy to let it stand as a no: pack the records, leave with everybody's dignity mostly unopened, and spend the next month being agreeable in the hallway. I took the nearest sleeve off my tidy line and slid it back into the crate, then another. The door was a few steps away, beside the wall box that held her railgun. Suzette stayed on the rug, white boots planted, watching my hands.
-
-"I mean I'll look ridiculous," I said.
-
-"I look ridiculous sometimes."
-
-"You look like animation directors planned you six months in advance."
-
-She looked down at her dress. "They didn't."
-
-"I know. I mean—" My hand made an unhelpful circle. "You look deliberate. I move like I'm trying to get out of a coat."
-
-"I wasn't asking you to look good." She paused, then tried again, more plainly. "Please don't leave. I want you to dance badly with me."
-
-"All right," I said.
-
-I took off my shoes so I could not damage her boots or feet. This left me in gray socks on a blue rug, which did nothing for my dignity and helped with everything else.
-
-Suzette held out one white-gloved hand. I took it. Her palm was warm. Under the fabric, the segmented fingers adjusted around mine one joint at a time until the grip was firm.
-
-"Where does the other hand go?" I asked.
-
-"I don't know. I wasn't planning that kind."
-
-"Good."
-
-We stood side by side instead. She showed me the movement she had been trying: two steps left, one back, arms up on the offbeat. Her explanation and her feet disagreed about which direction was left. I followed the feet. On the second attempt I moved too far and struck the lacquered table with my hip. It spun once on its felt pads and stopped.
-
-"A little more room," Suzette said.
-
-We pushed it all the way against the wall.
-
-The first song ended while we were still arranging ourselves. Suzette hurried to the cabinet, white boots thumping, then stopped with one hand above the record.
-
-"What next?" she asked.
-
-My mouth filled with qualifications. I swallowed them. "The blue one. *Satellites for Beginners*. Side two."
-
-"That is the side I played first."
-
-"I know. It sounded better through the wall."
-
-She smiled and found the record in my crate. A quick bass line sprang from the speakers, loose beneath the brass, and I recognized the phrase that had migrated into her apartment on the night we met.
-
-"This one," I said. "I like the bass after the second handclap."
-
-Suzette returned to the rug and offered me her hand again. Her cheeks were still pink. They might have meant heat, or speaking, or the fact that we were both adults alone in her apartment.
-
-"Then show me where it is," she said.
-
-We missed the first handclap because I was counting too hard. We caught the second. When the bass came in, Suzette hopped around to face me, her white boots landed on either side of my socks, my hand found her gloved one, and the record kept turning while we tried the step again.
+I said it did. She sat down beside me on the rug and laid her bare metal hand in mine. Her cheeks went pink. She left it there.

@@ -1,0 +1,1319 @@
+{
+  "scope": "Partial development only, with a nonrandom completion order.",
+  "planned_prompts": 192,
+  "model": "claude-opus-5-5",
+  "round_counts": {
+    "1": {
+      "batches": 236,
+      "ballots": 2352
+    },
+    "2": {
+      "batches": 272,
+      "ballots": 2668
+    },
+    "3": {
+      "batches": 126,
+      "ballots": 1192
+    },
+    "4": {
+      "batches": 0,
+      "ballots": 0
+    }
+  },
+  "scores": {
+    "judge": {
+      "correct": 45,
+      "n": 127,
+      "rate": 0.3543307086614173,
+      "wilson95": [
+        0.2765379030036808,
+        0.4406774168945778
+      ]
+    },
+    "plain": {
+      "correct": 45,
+      "n": 127,
+      "rate": 0.3543307086614173,
+      "wilson95": [
+        0.2765379030036808,
+        0.4406774168945778
+      ]
+    }
+  },
+  "complete_cases": {
+    "judge": {
+      "s2-038103": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-003379": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-052261": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-024307": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-047384": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-014096": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-014906": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-050480": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-019991": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-025323": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-010003": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-024041": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-042872": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-014005": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-044299": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-004179": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-042390": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-031597": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-046457": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-028827": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-050474": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-037901": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-031998": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-010371": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-013149": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-051636": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-021507": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-032528": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034677": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-011815": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-016362": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-028172": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-003678": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-036344": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-018505": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-049241": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-048338": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-012484": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-015548": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-043706": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-012413": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-048644": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-052906": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-011576": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-039934": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-048890": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-027870": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-051762": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-016462": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-024622": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-043528": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-015203": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-036824": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-000850": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-051740": {
+        "choice": "c006",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-026391": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-042121": {
+        "choice": "c006",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-015486": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-006089": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-030184": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-032286": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-038160": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-011100": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-016272": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-024467": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-016929": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-017075": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-039111": {
+        "choice": "c006",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-042482": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-016946": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-016170": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-001936": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-037828": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-006479": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-009937": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-008902": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-020231": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034743": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-013320": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-023888": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-000825": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-034208": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-042180": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-012262": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-044357": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-037259": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-005363": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-018228": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-048638": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-025604": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-009512": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-023982": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-025997": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-003673": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-043860": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-004037": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-006514": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-031688": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-044661": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-008247": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-029964": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-048020": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-050873": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-008763": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-038004": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034972": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-022684": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-031361": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-031204": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-012928": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-010648": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-026397": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-046052": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-019584": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-038407": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-005547": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-049434": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-030999": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-024312": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-022383": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-017722": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-032383": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-045355": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-011156": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-046769": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-027515": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-005265": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      }
+    },
+    "plain": {
+      "s2-038103": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-003379": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-052261": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-024307": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-047384": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-014096": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-014906": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-050480": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-019991": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-025323": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-010003": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-024041": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-042872": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-014005": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-044299": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-004179": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-042390": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-031597": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-046457": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-028827": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-050474": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-037901": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-031998": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-010371": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-013149": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-051636": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-021507": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-032528": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034677": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-011815": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-016362": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-028172": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-003678": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-036344": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-018505": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-049241": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-048338": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-012484": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-015548": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-043706": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-012413": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-048644": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-052906": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-011576": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-039934": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-048890": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-027870": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-051762": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-016462": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-024622": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-043528": {
+        "choice": "c006",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-015203": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-036824": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-000850": {
+        "choice": "c006",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-051740": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-026391": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-042121": {
+        "choice": "c006",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-015486": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-006089": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-030184": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-032286": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-038160": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-011100": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-016272": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-024467": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-016929": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-017075": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-039111": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-042482": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-016946": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-016170": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-001936": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-037828": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-006479": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-009937": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-008902": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-020231": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034743": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-013320": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-023888": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-000825": {
+        "choice": "c007",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-034208": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-042180": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-012262": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-044357": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-037259": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-005363": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-018228": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-048638": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-025604": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s2-009512": {
+        "choice": "c006",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-023982": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-025997": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-003673": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s1-043860": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-004037": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-006514": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-031688": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-044661": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-008247": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-029964": {
+        "choice": "c001",
+        "correct": true,
+        "confirmed": true
+      },
+      "s2-048020": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-050873": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-008763": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-038004": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-034972": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-022684": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-031361": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-031204": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-012928": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-010648": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-026397": {
+        "choice": "c002",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-046052": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-019584": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-038407": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-005547": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-049434": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": false
+      },
+      "s1-030999": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s0-024312": {
+        "choice": "c003",
+        "correct": true,
+        "confirmed": false
+      },
+      "s0-022383": {
+        "choice": "c002",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-017722": {
+        "choice": "c003",
+        "correct": false,
+        "confirmed": true
+      },
+      "s0-032383": {
+        "choice": "c004",
+        "correct": true,
+        "confirmed": false
+      },
+      "s1-045355": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": true
+      },
+      "s2-011156": {
+        "choice": "c005",
+        "correct": true,
+        "confirmed": true
+      },
+      "s0-046769": {
+        "choice": "c001",
+        "correct": false,
+        "confirmed": false
+      },
+      "s2-027515": {
+        "choice": "c005",
+        "correct": false,
+        "confirmed": true
+      },
+      "s1-005265": {
+        "choice": "c004",
+        "correct": false,
+        "confirmed": false
+      }
+    }
+  }
+}

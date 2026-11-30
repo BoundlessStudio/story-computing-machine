@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The narrator says “the one thing” the ship’s equipment let him do with his phone was “refresh the last page I’d had open,” but while still aboard he says “I made a post” and later “I posted the video.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-6274-72e2-9852-02dab0f0e45a",
+  "duration_ms": 7223,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "200e07fdbe19455d3249805b35a582181b10c16ea9167a57fda83e4354914e3c",
+  "started_utc": "2026-11-27T21:51:57+00:00",
+  "finished_utc": "2026-11-27T21:52:04+00:00"
+}

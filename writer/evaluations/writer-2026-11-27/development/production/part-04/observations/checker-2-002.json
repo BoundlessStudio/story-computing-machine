@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"After the driver stops at the tree, “the call ended” and her next call “went to voicemail” while she was still in her seat. Rory later says Dad told him the end of the goose story over the phone “while you were getting out of your seat.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-39cd-7171-92da-e313cabc1456",
+  "duration_ms": 5981,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "27ce33b57148aa47cc876323e752c62a46232f24e8bffac3746f8570b93c2ca4",
+  "started_utc": "2026-11-27T20:13:28+00:00",
+  "finished_utc": "2026-11-27T20:13:34+00:00"
+}

@@ -1,389 +1,225 @@
----
-title: The Goat of Honor
-created: 2026-10-04
-canon: false
----
+I arrived in another world by falling through the ceiling of a bakery.
 
-# The Goat of Honor
+A woman with a rolling pin stood over me. A boy leaned around her to look into the hole I’d made in the worktable. Flour settled on all three of us.
 
-The last thing I remembered was holding my sister's coat while she went back onto the roller coaster. Then I was in a field, still holding the coat, with a word hanging in front of my face.
+A little gold rectangle appeared in front of my eyes.
 
-**SHENANIGANS**
+**Special ability unlocked**
 
-Underneath, in smaller letters: **Best of luck.**
+**shenanigans**
 
-I knew, with the same certainty that I knew my own name, that this was my special ability. I did not know how I knew. The letters vanished when I reached for them, leaving me with my sister's denim jacket, my own clothes, and a field that smelt of hot grass. Blue leaves shifted in the trees beyond it. Something with six legs was eating a hedge.
+I waited for the rest. The rectangle went away.
 
-“Shenanigans,” I said.
+“Can you move your legs?” the woman asked.
 
-The hedge continued to be eaten.
+I wiggled both feet.
 
-I tried saying it more forcefully, then silently. I held out one hand. I held out both hands. Finally I asked for a sandwich, which seemed a reasonable thing to ask of a power that had removed me from within walking distance of one.
+“Good. What were you doing on my roof?”
 
-Nothing happened.
+“Five seconds ago I was closing a deli in Hamilton.”
 
-There was music beyond the trees. I folded my sister's coat carefully and followed it.
+“Is Hamilton uphill of here?”
 
-The fair had striped tents, a turning wooden wheel, and the reassuring smell of onions frying. Its entrance was a gap between two carts. A man with a spear stood in the gap, collecting coins in a leather cup. He wore a brass helmet and had shaved himself with the sort of thoroughness that leaves a man pink.
+“I don’t think it’s anywhere near here.”
 
-“Three coppers.”
+“Then you can tell me about it upstairs. Kit, get the cashbox.”
 
-“I haven't got any.”
+I could hear rain. I could also hear a bell ringing in an urgent, uneven way, as though whoever was pulling the rope kept looking over their shoulder.
 
-“Then you can look from here.”
+“That’s the millpond bell,” Kit told me. He was about ten and had flour on only one eyebrow. “Mum says if it goes three times and stops, we go up to the watchhouse.”
 
-Looking from there would not get me onions. “Is there work?”
+“How many times has it gone?”
 
-He glanced at my red trainers. “Sell those.”
+“Forty-six.”
 
-Beside him, a little wooden king was hanging above a puppet stall. It had a horsehair moustache, a painted sneer, and a crown that looked much more securely attached than its head.
+His mother put down the rolling pin. “Cashbox, Kit.”
 
-I looked from the king to the guard.
+I got to my feet and knocked the tap off an urn of tea.
 
-Perhaps it was hunger. Perhaps the word in my head had loosened something that normally kept suggestions inside it.
+A brown sheet sped across the countertop toward a stack of paper bread bags. I caught the bags and said what I’d spent eight hours saying to people who thought leaning on the glass would get them served faster.
 
-“Careful,” I said. “Your moustache is coming off.”
+“One at a time, please.”
 
-“I haven't got a—”
+The tea stopped at the edge.
 
-The puppet's moustache crossed the gap between us and landed on his upper lip.
+One drop hung out over the floor. The rest drew itself up behind it in a long, shivering line.
 
-For a moment we both stood still. It was a magnificent moustache, curling nearly to his ears. He seized one end and pulled. The other end curled round his finger.
+Kit came back with the cashbox tucked under his arm. He looked at the tea. Then he put a cup down under the first drop.
 
-“Don't stretch it!” shouted a woman from behind the stall.
+“He was here before me,” he said.
 
-I stepped sideways into the fair while the guard was trying to say several things through horsehair. The woman caught my sleeve. She had dark hair cut square under her ears, a red shirt with the sleeves rolled up, and a short blue coat repaired with patches of orange cloth. Her hands were stained with paint.
+The drop fell into the cup. The next one took its place.
 
-“Did you throw that?” she asked.
+We watched the tea serve itself, drop by drop, for about five seconds. Then my hand slipped on the stack of bags and I said, “Oh, just get in.”
 
-“I don't think so.”
+The rest of the tea went into the cup all at once. Most of it came back out.
 
-“You don't think so.”
+Kit looked down at his trousers.
 
-“I'm having a difficult morning.”
+“I should’ve let you go first,” he said.
 
-She looked at me for another second, then at the guard. “Stop pulling, Gedd. It cost eight coppers. I'll fetch oil.” She pushed the puppet stand into my arms. “Hold this.”
+His mother took the cashbox from him. Then she took two steps to the front door, opened it, and said, “Oh, hell.”
 
-That, at least, I knew how to do.
+The bakery stood at the head of a steep lane. Through the rain I could see people coming up from the low houses, some barefoot, one man carrying a hen under each arm. A woman on the steps beside the bakery was trying to haul a handcart up by herself. There was an old man in the cart. He was holding the brake off with both hands.
 
-By the time the moustache was back on the king, I had told her my name was Nico, that I had been somewhere else a few minutes ago, and that I had apparently been given shenanigans.
+Uphill of the bakery, a moving brown ridge of water poured through a gap in a low stone wall.
 
-“What does it do?”
-
-“I was hoping you might know.”
-
-She wiped oil off the king's lip. “I do now owe Gedd an apology. Hold the stand straight.”
-
-Her name was Tansy. She had a wagon, a shaggy bay pony, a puppet theatre, and a goat called Hobnob. She also had half a loaf of bread and decided that watching me stare at it was making the rest of her work difficult.
-
-I ate sitting on the wagon's lowered tailboard. Hobnob nosed my sister's coat, which I had put beside me. He was a grey goat with a cream beard, a crooked left horn, and a white patch on his side shaped vaguely like an unfinished country.
-
-“He'll eat the buttons,” Tansy said.
-
-I put the jacket inside the wagon.
-
-She gave me a copper and let me try to make it turn into two coppers. It remained one. I announced that the bread was a magnificent banquet. It remained bread, although Hobnob appeared willing to give it the benefit of the doubt.
-
-“Perhaps you need an audience,” she said.
-
-I bowed to the goat and declared myself very rich.
-
-Hobnob chewed.
-
-“Perhaps not,” she said, taking back the copper. “Help me set the stools. Stay for the show and you can have supper. There's a blanket if you need to sleep under the wagon.”
-
-Her second act involved Hobnob, a low three-legged stool, and a pasteboard crown painted gold. In rehearsal I was the king. She rattled a dented tin, and Hobnob bowed, bending his front legs and sticking his rear end into the air.
-
-I applauded. He stayed bent.
-
-“Pay him.” She put a piece of oat cake in my hand.
-
-Once I had paid him, he came up onto the stool, caught the crown between his horns, and removed it from my head. Tansy rattled the tin again. He carried his prize proudly back to her, and she exchanged it for another piece of cake.
-
-“What if he won't take the crown?” I asked.
-
-“He takes the crown.”
-
-“What if I need him to do something else?”
-
-“Then wait till he's taken the crown.”
-
-There were rules here. They just seemed to belong to the goat.
-
-For the afternoon show, she put me behind the puppet theatre to work the painted sun. Every time the king said he was the greatest ruler under the heavens, I lowered it onto his head. I enjoyed this enormously.
-
-Then Lord Parget arrived.
-
-His men cleared two stools for him and his boots. He wore a crimson hat with a white plume, and, beneath it, more glossy brown hair than appeared reasonable on a man of his age.
-
-During Hobnob's act, Tansy asked for a volunteer. Lord Parget raised his hand before anyone else could.
-
-“The crown, my lord,” she said, offering it.
-
-“I've brought my own.”
-
-“Hobnob knows that one.”
-
-“He can learn. That's the point of a trained animal.”
-
-Tansy hesitated. His two guards stood just behind his shoulders. She set the stool in front of him and rattled the tin.
-
-Hobnob bowed. Lord Parget clapped. Hobnob remained bowed.
-
-“The cake,” Tansy said.
-
-“Very good,” said Lord Parget, waving him up.
-
-Hobnob waited.
-
-Eventually Tansy gave Lord Parget the cake. Hobnob ate it, climbed the stool, and hooked a horn under the brim of the crimson hat.
-
-The plume was pinned through the hat into the hair underneath.
-
-Both came away together.
-
-Hobnob trotted back to Tansy wearing the hat sideways, with Lord Parget's hair hanging from his crooked horn.
-
-I made a noise behind the puppet theatre that I tried to turn into a cough. It was unsuccessful. The children in front did not try at all.
-
-Lord Parget stood up.
-
-“That animal comes with me.”
-
-Tansy had already rescued the hat. She smoothed it with both hands. “He's done the act you asked for. Your hat's sound. I'm sorry about the—”
-
-“With me.”
-
-One guard took Hobnob's lead. The other put a hand on Tansy's shoulder when she reached for it.
-
-“Damage to my person,” Lord Parget said. He snatched the hat, glanced at the children, and lowered his voice. “He'll join my collection. Perhaps a competent keeper can train him.”
-
-Tansy stepped forward again. The guard squeezed her shoulder. I came out from behind the theatre with the painted sun still in my hand.
-
-“That's her goat.”
-
-Lord Parget's eyes went no higher than the painted sun. “And that is mine.”
-
-They took Hobnob away. He stopped twice to investigate food on the ground.
-
-For several minutes Tansy packed without speaking. She put the puppet king in his box, wrapped the sun, and folded the theatre's curtains into the wagon. I helped. Once I asked what we were going to do. She pointed at a crate, and I carried it.
-
-When the wagon was packed, she took down a green tabard embroidered with turnips.
-
-“He's tied behind the red tent,” she said. “Outside the west gate of the reviewing ring. They'll put him in Parget's carriage after the procession. The two men watch the gate. If they look somewhere else, I can get his lead and bring him straight back here.”
-
-She put the long tabard over my grey hoodie and pulled up my hood. The tabard had a fringe round the neck and smelt of dust and old apples.
-
-“Who am I?”
-
-“Someone from the city. There's a festival inspector due, and nobody's seen him. You ask the men questions. You ask them over there.” She pointed to the far side of the ring, where viewing stools stood beneath a red awning. “Don't go near Hobnob. Don't make them move him.”
-
-“I could do the moustache again.”
-
-“Or you could make me another banquet out of half a loaf. Ask questions.”
-
-She handed me the pasteboard crown. “Put that in your belt. If he sees it he'll want to finish his act, and I don't need him stopping to perform.”
-
-The ring was only ropes between posts, but I hesitated outside it as though it were a castle. I could see Hobnob through a gap between tents, tethered beyond the west gate. One guard stood in the opening; the other leaned against a post beside him. Tansy had brought the wagon up behind the red tent. The way back to it was six paces long.
-
-I adjusted the tabard.
-
-“I am,” I whispered, “a very important visiting official.”
-
-The fringe rose round my neck and stiffened into a collar so tall I could barely turn my head. Between it and the hood, most of my face was hidden. Each embroidered turnip acquired a little golden crown.
-
-I touched one. It was cloth, stitched tightly into cloth.
-
-“Sir?” said the guard at the gate.
-
-I would have preferred time to think about the turnips, but he was already moving aside.
-
-“The festival,” I said. “I am here concerning it.”
-
-“The inspector! We were told to expect you before noon.”
-
-“Yes,” I said, with all the indignation of a man who had been waiting to expect himself too.
-
-He led me towards the red awning. The second guard followed. Outside the gate, Tansy moved towards Hobnob.
-
-It was working.
-
-Lord Parget stood to greet me. His hat was back on his head and the plume stood at a defiant angle. He offered me a cushioned stool, called for wine, and apologized for the dust.
-
-Nobody had apologized to me for dust before.
-
-I sat. Someone put a cup in my hand. Lord Parget asked whether the spectacle had been satisfactory, and for a moment it seemed perfectly reasonable that I should have an opinion worth hearing about spectacles. The guard who had squeezed Tansy's shoulder stood quietly behind me.
-
-“I've acquired a remarkable animal,” Lord Parget said. “Too good for the woman who had it. You must see him.”
-
-The sensible answer was no. The useful answer was to ask about the procession until Tansy and Hobnob were gone.
-
-Instead, I thought: if he liked me, perhaps I could get the goat back without making her steal him. I could be the person who came back with something, for once, instead of the person waiting with the coats.
-
-“Certainly,” I said. “Bring him here. I'll inspect him.”
-
-The second guard turned at once.
-
-Through the tall collar I caught a glimpse of Tansy stopping beside the red tent.
-
-“There's no need to hurry,” I added.
-
-Lord Parget laughed. “He'd hurry for nobody.”
-
-The guard led Hobnob through the gate and tied him to a post several yards inside the ring. A new length of rope went across the opening. Both guards took their places there again while servants moved the procession's banners past the tents. Tansy's six clear paces had become a rope, two men, and all the width of a moving procession.
-
-Hobnob saw the crown in my belt.
-
-He bowed.
-
-Lord Parget watched from beneath the awning. “Well? Does he answer to you?”
-
-I tried to gesture Hobnob upright. He remained bowed, waiting to be paid.
-
-“He's considering,” I said.
-
-“So am I.”
-
-I got off the cushioned stool. The collar caught my cup and tipped wine down my front. One guard stepped forward, laughing, and took it from me.
-
-Tansy was outside the ropes along the west side, some distance from the guarded gate. I walked past Hobnob to the rail, keeping him between myself and Lord Parget. She crouched to adjust her boot, and I bent down as though something needed inspecting there too.
-
-“What did I tell you?” she whispered.
+“Mum,” Kit said, “the old race.”
 
 “I know.”
 
-“You brought him inside.”
+“What’s the old race?” I asked.
 
-“I thought I could ask for him back.”
+She pointed through the bakery at a pair of tall barn doors behind the ovens. “Dry channel out there. Runs clear to the river below town. My father built over the entrance when the mill moved downstream.” I looked from the front door to the back. The flood would have a way through. It would take the ovens, the floor, and probably the bakery with it.
 
-“Then ask.”
+“It’ll turn down the lane before it gets here,” she said. “Water goes downhill.”
 
-I looked towards the awning. Lord Parget had unfolded a handkerchief and was pressing it carefully against his damp forehead beneath the rim of the hat.
+“It stood in line a minute ago.”
 
-“I liked being important,” I said. “I wanted him to keep thinking I was.”
+She looked at me, then at the cup on the counter.
 
-Her fingers stopped on the lower rope. “Right. Stop it, then.”
+From the steps, the woman with the handcart called for help. One of its wheels had caught between two stones.
 
-Hobnob was still bent double. I could not bear to look at his patient rear end.
+The baker took a breath. “Kit, hold the shop open. You.” She pointed at me. “Get it to the door.”
 
-“Have you got a cake?”
+She set the cashbox down, tucked the rolling pin under her arm, ran to the back of the bakery and started dragging sacks away from the barn doors.
 
-She passed one through the rope. I took it back to Hobnob. When I paid him, he stood up and pushed his nose at my belt. I returned to the rail.
+At the deli we had a sign that said PLEASE WAIT HERE TO BE SERVED. People used to stand in front of it and yell, “Is this where I wait?” I had never once been grateful for that sign.
 
-“I can do the act,” I said. “Over there. They'll have to watch me.”
+I found a slate with bread prices on it, turned it over, and wrote the words in chalk. I propped it against the rain barrel by the front door.
 
-Tansy looked across at the awning. Her three-legged stool had been set aside nearby with the other performers' things.
+Kit came out beside me.
 
-“They'll watch him too.”
+“Does it need to read?” he asked.
 
-“Only till he takes the crown.”
+“I hope it can pick it up from context.”
 
-She considered me, then drew her dented tin from her coat. “I'll loose him. He'll finish the act, then come back to this. Keep them looking at you till I've got him.”
+The first water came around the corner with a fence post in it. It struck the opposite wall, climbed halfway to the windows, and began to swing toward the lane.
 
-I nodded.
+I stood by the sign and raised my voice.
 
-“Don't try to improve it.”
+“I can help whoever’s next.”
 
-I carried the stool to the east side of the ring, just in front of Lord Parget. The collar scraped the underside of my chin. I took out the crown and put it on my head.
+The water kept coming.
 
-“To inspect a performance,” I announced, “one must participate in it.”
+Kit looked at me in panic. Then he stepped in front of the barrel.
 
-“Must one?” said Lord Parget.
+“Two rolls, please,” he said.
 
-“Oh, absolutely.”
+The water hit the curb, curled up like the edge of a rug, and stopped behind him.
 
-I put one foot on the stool and wobbled.
+For a moment nobody in the street moved. A hen made a small, disapproving noise.
 
-The lord leaned forward.
+“Any preference?” I asked Kit.
 
-I put the other foot up. I had watched my sister stand on a surfboard once, while holding her towel. This did not prove useful.
+“Big ones.”
 
-“Behold,” I said, swaying, “the King of Turnips.”
+Behind him the flow thickened. The fence post rose upright, turned slowly, and wedged itself sideways between the buildings. Water stood as high as the shop sign. All along the top, bits of the millpond kept arriving.
 
-The crowned vegetables on my chest brightened. The high collar collapsed under my chin, unravelling into a long golden beard.
+“Could you check in the back?” Kit asked, in a voice that was getting very thin.
 
-It itched. It also reached my knees.
+I leaned inside. “How are we doing with those rolls?”
 
-The lord's mouth opened.
+The baker was at the barn doors with a peel wedged under the iron bar. The damp had swollen the wood around it. She put her shoulder into the peel. I heard it crack.
 
-I tried to bow. A strand of beard caught beneath my shoe. The stool tilted towards Lord Parget, who lunged backwards with a shout. The two guards ran from the gate and caught my arms. One planted his boot against a stool leg. The other shoved me upright, directly in front of their employer.
+“Tell him we’re making them fresh,” she called.
 
-Through the beard I saw Tansy duck under the west rope.
+I turned back. The woman on the steps had got the cart loose. The wheel spun backward and nearly took her with it. The man with the hens looked at her, looked at his hens, and thrust both birds into Kit’s arms.
 
-“Steady, sir,” said the first guard, no longer smiling.
+“Mine are paid for,” he said, and went to help.
 
-“An excellent motto,” I said.
+One hen got a wing out and slapped Kit across the face. He stayed in line.
 
-Tansy freed Hobnob from the tether. He looked straight at my crown, then bowed again. She held out a cake. He stayed bent long enough to make her bring it all the way to his mouth. Then he trotted towards the stool, and she went back to the west gate with her tin.
+I went to the barn doors. The baker had both hands under the bar now. I took the other end. Together we lifted it an inch. My end cleared its bracket. Hers stuck.
 
-“Remarkable,” said Lord Parget. “You haven't said a word to him.”
+“Down,” she said.
 
-I bent to put the crown within reach. Hobnob hooked it. The loose beard slipped over his crooked horn too.
+We lowered the bar back into place. She picked up the rolling pin from where it had fallen in the flour and knocked out the wooden peg that held one of the brackets. The bar came down hard enough to leave a dent in the tiles. The doors opened onto rain and a sheer drop into the old millrace.
 
-The tin rattled at the west gate.
+The baker stood looking at it. Along the inside of one door were pencil marks with dates and Kit’s name. There was a mark for every year he’d been able to stand.
 
-Hobnob turned to carry his prize back. The pasteboard cracked against his horn, and the beard pulled tight. It was still sewn to my collar.
+“Any minute now,” Kit called from the front.
 
-I came off the stool into the nearer guard. The other caught a handful of green cloth to stop me falling, and the neckline began to tear. The stool went over with a crack. I landed on my knees, with Hobnob trying to take my clothes back to Tansy.
+Her hand went to the highest mark. Then she took it away and came with me.
 
-Lord Parget rose so fast that his hat slid over one eye. He caught it with both hands and turned his back to straighten it.
+The man in the cart was almost at the top of the steps. The woman was pushing now, and the man who’d owned the hens was pulling. At the foot of the steps, a thin tongue of water worked its way past the rain barrel.
 
-I gripped the torn neckline and pulled. The seam gave way. The beard came loose, and Hobnob trotted west with it dangling from his horn beneath the crown.
+Kit saw it. “Excuse me,” he told the flood. “I’m still being helped.”
 
-“Inspection complete,” I said.
+The tongue drew back.
 
-The guard tried to haul me upright. I clung to his sleeve and let my knees fold again. He grabbed his companion for help. Across the ring, Tansy took the broken crown and beard from Hobnob and paid him.
+His mother took two rolls from a tray by the door and slipped them into his coat pockets, one on either side of the hens.
 
-“Get up,” said Lord Parget, still straightening his hat.
+“Up you go,” she said.
 
-I waited until Tansy had slipped the gate rope off its post. She let it fall and stepped over it, Hobnob following. Then I released the guard's sleeve and ducked beneath his reaching hand.
+“We haven’t paid.”
 
-My hood had fallen back. I was on all fours, with a ragged green neckline round my shoulders and my red trainers in full view.
+“Kit.”
 
-“That's no inspector,” said Lord Parget.
+He went.
 
-I ran.
+That left me at the front of a bakery, with a millpond waiting to be served. The cart bumped over the last step. The woman bent double over its handles. The old man reached up and put a hand on her back.
 
-The torn tabard flapped against my shoulder. The stool lay broken behind me. Neither politely repaired itself as the guards started after me.
+The baker caught my sleeve. “You can call it from the steps.”
 
-Tansy's wagon was already moving. I caught the tailboard and pulled myself onto it as we jolted along the track behind the tents. The broken crown and its acquired beard lay on a crate. Hobnob stood beside me with his lead tied to a ring, chewing the corner of a sack.
+“It’ll come to the steps.”
 
-“He'll eat that,” I said.
+She looked past me, into the shop. The way between the ovens and out the back was straight and wide. The side window, over the kneading bench, looked out onto the steps about six feet up.
 
-“Take it away, then.”
+“Leave the window open,” I said.
 
-I did. Behind us somebody blew a whistle. Tansy snapped the reins, and the wagon gathered enough speed to make me sit down hard. By the time we reached the trees, the fair's music was louder than the shouting.
+She climbed out first, took a railing with one hand, and reached back through.
 
-We did not stop until the tents were out of sight.
+I went behind the counter. I’d stood behind one six days a week for eleven years. I knew exactly how to look somebody in the eye when they had been waiting too long and we both knew it.
 
-Tansy checked Hobnob's legs, his horns, and the place where the tether had rubbed his neck. Then she checked the torn tabard. I took it off and laid it carefully beside her.
+“Thanks for your patience,” I said. “I can help you down here.”
 
-“I'll pay for it,” I said.
+The fence post ducked under the lintel.
 
-“With the second copper?”
+I got one foot on the kneading bench before the flood hit the counter. The whole thing went over with a sound like a cupboard full of plates. The bench shifted under me. I lunged for the baker’s hand and caught her wrist. She caught mine.
 
-“I'll work.”
+For a second I hung from the window with the water pulling my feet toward the back doors.
 
-She turned the tear over. Her orange patches had neat, close stitches. I had a feeling mine were going to have to be the same.
+Then somebody on the steps took hold of the back of my apron. The fabric ripped all the way down. A second hand got my belt. Between them they hauled me through the window, and I lay on the steps with my head in the baker’s lap while the millpond went where she’d told it to go.
 
-“You can start by mending that. Then you're on stools tomorrow. Keep an eye out for Parget's colours. We've lost a fair, and if he follows us we'll have to lose another.”
+The barn doors went first. Then the ovens. When the roof folded in, an immense white cloud rose out of the race. I thought it was smoke until it started sticking to the rain.
 
-I nodded. “Can I still sleep under the wagon?”
+“Flour,” the baker said.
 
-She looked up. “Yes.”
+She watched for a while. Then she picked a wet lump of it out of my hair and began to laugh. It took her two tries to stop.
 
-I let out a breath I had apparently been saving since the field.
+At the watchhouse, Kit put his hens in an empty coal scuttle. He fetched the rolls out of his pockets. One was flat and the other had a feather stuck to it. His mother picked off the feather and divided both rolls among the four of us nearest the stove.
 
-Inside the wagon, my sister's coat lay where I had folded it, with a small damp mark on one sleeve. I moved it into the puppet box before Hobnob could investigate further.
+“Nessa,” she said to me, while we ate.
 
-Tansy gave me the wooden king to hold while she packed the damaged crown. One end of his horsehair moustache was peeling loose.
+“What?”
 
-“At least,” I said, trying to sound confident, “I know how to wear one of these now.”
+“My name. You were in my shop three minutes before you broke the tea urn. We skipped introductions.”
 
-The moustache landed across my forehead.
+I told her mine.
 
-Tansy looked at it. She looked at me. Then she reached into the wagon for the oil.
+“Do you have anywhere to go, Sam?”
 
-“Hold still.”
+I thought of the deli with the lights half off, my keys still beside the till, and the lunch I’d left in the fridge for tomorrow. I’d been doing fine right up until she asked.
 
-I held still.
+I shook my head.
+
+“Then stay with us tonight,” she said. “Tomorrow you can help me see what’s left.”
+
+What was left was the slate, three bread tins, and the door with the pencil marks. We found the door a quarter mile downstream, caught in the roots of a willow. Kit insisted on helping carry it back. He took the heavy end and complained the entire way, which was how I knew he wanted to keep it.
+
+We laid it across two barrels outside the watchhouse. The woman with the handcart brought flour from her pantry. Someone lent Nessa an oven. By late afternoon we had a tray of rolls cooling on a door that smelled like the river.
+
+I put up the slate. A gust of wind knocked it over.
+
+Kit turned it facedown.
+
+“They know where to wait,” he said.
+
+The old man from the cart was already there. He stood with both hands resting on the door, his thumb beside the mark Kit had made on his fifth birthday.
+
+“Am I first?” he asked.
+
+Kit looked down the hill. The river was back between its banks.
+
+“Yes,” he said. “We had a cancellation.”

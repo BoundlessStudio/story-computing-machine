@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"His mother says “Seventeen years” have passed since his death and says she fixed the tap “Two weeks after you died.” Later in the same conversation she tells him, “You’ve been dead ten minutes.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"When the narrator slips on the ice, “The mitten flew out of my mouth and slid another ten feet.” Later he tells Molly, “I threw the mitten for him,” and she answers, “I saw.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2244b-09e0-7832-a031-5d0f941187ef",
+  "duration_ms": 8670,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "36ed5bc709530ba24bb39885a0df0e3de7fb506ca948fe7ae03bfad2055f33ab",
+  "started_utc": "2026-11-28T22:33:47+00:00",
+  "finished_utc": "2026-11-28T22:33:55+00:00"
+}

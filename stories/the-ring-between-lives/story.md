@@ -1,309 +1,165 @@
----
-title: "The Ring Between Lives"
-slug: "the-ring-between-lives"
-created: 2026-09-10
-created-at: 2026-09-10T23:25:24-04:00
-canon: false
----
+The saint wore her wedding dress to the Demon Queen’s castle because it was the only white garment she owned with pockets deep enough to hold a treaty.
 
-# The Ring Between Lives
+At the gate, a demon with a pike looked her up and down.
 
-The saint had worn a wedding dress to the enemy's castle, and Rhazelle had chosen the wrong trousers for kneeling.
+“Are you expected?”
 
-That was her first thought. Her second was that the woman beneath the pointed arch had come through two armies, carrying her white skirts clear of the mud, and someone ought to take her cloak. Moonlight caught in Sidonie's pale hair. Her mouth was set in the grave, unpromising line Rhazelle remembered from their first truce conference, before six weeks of letters had taught her what that mouth could do when amused.
+“I hope to be a surprise.”
 
-At twenty-nine, Sidonie had been her country's reigning saint for four years. Rhazelle was immortal and had been Demon Queen long enough to remember when the saint's country used a different alphabet. Neither fact had prepared her for the dress.
+“Those are usually expected, too. We’ve had a long war.”
 
-“Your Majesty,” Sidonie began. “I have come to propose—”
+He took her sword and gave her a receipt. She folded it into the little pocket where she’d put a honey cake for the journey home. It seemed optimistic to have packed a cake. Then again, so did keeping the receipt.
 
-Rhazelle knelt, and the moonlight slid down her horns. A seam complained beneath her black velvet coat. She spread her wings for balance, their crimson undersides briefly filling the arch, and opened the little box she had kept for three hundred years.
+She had prepared for threats, mockery, and a cell. She had a speech for each. She had also prepared for the possibility that the queen might laugh so hard she’d have to sit down.
+
+So when the Demon Queen rose from her throne, walked down the steps, and went to one knee, Saint Ada had the brief, confused impression that she ought to help her up.
+
+The queen opened her hand. In it lay a ring of worn gold.
 
 “You always ask first,” the queen whispered. “I wanted to beat you to it this time.”
 
-The ring lay in new silk. All the old linings had worn out around it: three blue, two red, a regrettable green. Gold leaves clasped a dark garnet, no larger than the nail of Sidonie's smallest finger. Rhazelle had once rejected six stones for being too pale, too red, insufficiently red. The jeweler had died of old age without ever meeting the intended bride.
+Ada looked at the ring. She had spent six years studying the queen’s dispatches, looking for lies and threats and, once, for the name of a good dentist. She knew that long, black-clawed hand by its signature. She had never imagined it shaking.
 
-Sidonie took a step backward.
+“How long have you had that?”
 
-Oh.
+“Three hundred years.”
 
-“This time?” she said.
+“I’m thirty-four.”
 
-Rhazelle had imagined surprise, laughter, possibly tears. She had not imagined having to explain reincarnation while looking up somebody's nose.
+“Yes. You’ve been very good at it.”
 
-“We've been married twice.”
+The queen’s name was Mara. Ada tried it aloud. “Mara, what do you mean, *this time*?”
 
-Sidonie stared at her. Behind Rhazelle, a log collapsed in the drawing-room hearth.
+Mara sat on the bottom step. She patted the stone beside her. Ada sat, gathering up the dress, and the queen drew a finger along the crooked hem.
 
-“I have never been married.”
+“The first time, I asked where you’d bought it. You told me you’d sewn it yourself. I thought I could save you some pride by pretending to be surprised.”
 
-“No. You haven't.” Rhazelle closed the box halfway, then opened it again. “Your soul has had other lives. I knew you in two of them. We married. You asked both times, before I could give you this.”
+“I sewed it on a moving cart.”
 
-Sidonie looked from the ring to Rhazelle's face. “Is this something you say to visiting saints?”
+“You tell me that every time. Once, I asked to meet the horse.”
 
-“The last visiting saint threw a chair at me.”
+“Did you?”
 
-“My predecessor. Yes. She mentioned that.” Sidonie pulled off one glove, finger by finger. “She didn't mention you were beautiful. That would have been useful.”
+“She ate my hat. We got on beautifully.”
 
-Rhazelle's wings jerked. Sidonie watched them, and for the first time that evening her solemn mouth betrayed her.
+Ada laughed. It escaped before she could remember that this was the woman whose soldiers had held the eastern bridge through the winter. She’d spent that winter writing names on the insides of boots so she could tell the bodies apart after the fires.
 
-“Could you stand up? I was ready for threats. Or mockery. There is a speech for imprisonment in my cloak pocket. I don't know what to do with this.”
+“What happened the first time?”
 
-Rhazelle rose, keeping the box open. Sidonie surrendered her cloak but retained something folded beneath it: four sheets tied with white ribbon.
+“We married. We sent riders out with the news. The riders were still on the mountain when your generals rang the First Bell.” Mara closed her fingers around the ring. “You ran into the courtyard because you saw my gatekeeper fall. You’d known him for an afternoon. You went out in your bare feet.”
 
-“I came to ask you to marry me,” she said. “As you seem to have guessed.” She addressed the rest to the ribbon, at the even pace of a speech learned on horseback. “Both crowns would then hold the border duchy, and neither country would have to yield its claim. My council has approved the terms.” She looked up. “I thought we might at least discuss it.”
+“The bell calls our dead back to fight,” Ada said. “It can’t kill me.”
 
-She worked the knot loose. The papers were densely written, with additions in a smaller, angrier hand.
+“It was our dead who killed you. I called them up with my crown. I gave them the order to kill anyone wearing white.”
 
-“You brought a marriage compact.”
+Ada looked down at the dress. A loose thread lay across her left shoe.
 
-“Yes.” Sidonie held it out. “There are two clean copies in my saddlebag. This one's got my remarks on it.”
+“Did you know I was out there?”
 
-Rhazelle looked at the papers and then at the white dress. She had let herself imagine Sidonie choosing it for her: standing before a glass, wondering what would please her, rejecting one ribbon in favor of another.
+“No.” Mara let her sit with that for a moment. “I knew someone would be.”
 
-“Of course,” she said, too late. “Come in.”
+From the courtyard came the clank of a bucket and a man whistling through his teeth. Ada recognized the tune. The men who dug graves on her side whistled it, too.
 
-The drawing room smelled of beeswax and the oranges Rhazelle had ordered from the southern slopes. A silver bowl of their candied peels stood beside the fire. She set the ring on the table and laid the compact beside it. Her own ministers had spent weeks securing terms they could recommend to their soldiers. A sovereign marriage was the one old provision both countries recognized by which neither party became the conqueror. Rhazelle had approved it. She had merely hoped to arrive at it by a less administrative route.
+“How did you go back?”
 
-Her preparations had included fifty-four rehearsals before a curtain, during which she had tried to make her wings look imposing without concealing the ring. On the fifty-fifth—
+“The ring catches on the edge of the page.”
 
-“We needn't have that,” Rhazelle said.
+Ada waited. Mara had the air of someone who had answered a question perfectly well and was dreading the next one.
 
-Sidonie stopped unpinning her veil and looked at the compact on the table. “Which part?”
+“What page?”
 
-Rhazelle looked past the fire, toward no point the room contained.
+“This one.” Mara lifted her eyes, and for a moment she looked straight at you. “I used to think if you stopped there, she’d still be alive when I came back. I’m glad you kept reading.”
 
-“You there, reading this. I trust the first fifty-four attempts establish that I took some trouble.”
-
-Sidonie slowly put the veil pin down.
+Ada turned. There was only the dark of the hall.
 
 “Who are you talking to?”
 
-“The person reading about us.”
+“Someone who’s heard both of us. I was hoping you’d bring them.”
 
-“Someone is reading about us?”
+“I brought a treaty and a honey cake.”
 
-“Since you came through the arch. Yes.”
+“That, too. I’ve gone a very long time without the honey cake.”
 
-Sidonie glanced toward the window. Rhazelle wished she could have postponed this until after the wedding. Or at least after wine.
+Ada gave it to her. Mara broke it in half and handed half back. They ate on the step, dropping crumbs on the stone.
 
-“I hear the account while it's happening,” she said. “The description of my extremely private rehearsals, for instance. Sometimes I address whoever is reading it.”
+“How many times have we tried?” Ada said.
 
-“Can you hear them answer?”
+“Enough that I started asking you to stay home. I sent you letters. You wrote back that if I knew the hour you were coming, I could at least have lunch ready.” Mara brushed a crumb off her knee. “You were right. And I was tired of spending every supper with a woman I’d just met, hoping she’d say something I remembered.”
 
-“Never. I can't see them, either.”
+Ada set her half of the cake down on the step. She pulled the treaty from her pocket and smoothed it across both their laps.
 
-“Then you were telling a stranger about rehearsals I hadn't heard about.”
+“I wrote in a wedding because I needed a reason for both armies to stand down on the same day,” she said. “The part that matters is here.”
 
-“Yes,” Rhazelle said to the hearthrug.
+Mara leaned over until their shoulders touched.
 
-Sidonie sat down on the sofa. Her white skirts subsided around her. “Fifty-four?”
+At the beginning of the war, the rulers had sworn their dead into service in front of a ferryman. A single free witness, the oath said, who owed allegiance to neither bank. The dead would march whenever the Bell or the Crown called them. To release them, the keepers of the Bell and the Crown had to give up their claims before a witness as free as the first. By the second year of the war, every house on the river flew one flag or the other. The ferryman had drowned carrying children across.
 
-Rhazelle sat at the other end. “The coat complicated matters.”
+“I left a place on the treaty for the witness,” Ada said. “I thought we might go looking for one together.”
 
-Sidonie looked at the long velvet skirts of it, the slits for the wings, the silver fastenings. “It was worth the trouble.”
+“Did you bring the clapper?”
 
-The fire clicked and settled. Rhazelle wanted to move closer by approximately the width of one cushion.
+Ada touched her throat. A note stirred beneath her fingers. She’d swallowed the First Bell’s clapper when she took her vows. The generals had fitted the bell with a new one, but the oath still held to the iron in her throat. They’d told her it would stop hurting once she was holy enough.
 
-“Does this account tell you what's going to happen?” Sidonie asked.
+Mara reached up and took off her crown. She looked smaller with it in her hands. There were dents in the soft part of her hair where the iron points had rested.
 
-“No. I can't hear beyond the present sentence. Or hear your thoughts unless you speak them. Usually it confines itself to mine, in excruciating detail.”
+“If we do this,” Ada said, “I can’t promise what our generals will do when they find they only have the living to spend.”
 
-“And it's only about you?”
+“My generals will send me a very long letter.”
 
-“Mostly. There are other stories in this world. Other centuries, civilizations built over civilizations. Now and then the account brushes against one of them, something far older than this castle, and I catch the edge of it before it's gone. Enough to know that even the oldest ruins beneath us are comparatively young. I can't follow them. I have this one, whenever it troubles to notice me.”
+“Mine will come in person.”
 
-Sidonie lifted the hem of her dress and examined a splash of mud. “Does it do weddings?”
+“We can give them lunch.”
 
-“I have reason to hope.”
+Ada put her hand over Mara’s on the crown. “I was going to marry you for a ceasefire. If we can have peace without it, you can ask me again when we know each other.”
 
-“Good. I paid an appalling amount for this.”
+Mara ducked her head. Ada thought for a moment that she’d hurt her, and then the queen looked up laughing, with tears standing in her eyes.
 
-She let the skirt fall and studied the ring on the table. At their conference she had studied Rhazelle just as intently, and Rhazelle had hidden her shaking hand beneath her coat.
+“I’m going to be unbearable on our first date,” she said. “I know all your jokes.”
 
-“How did you know it was me?”
+“You can start by laughing at them.”
 
-“At the conference. When you stood up to argue.”
+They stood. Ada spoke the words she’d written at her kitchen table, between visits from officers who wanted her to bless a seventh year of war.
 
-“You recognized an argument?”
+“I release our dead from service. I yield the First Bell and all claim to call them.”
 
-“Your soul. I can see a little of it, when I'm close. I don't know why yours is so clear to me.” Under Sidonie's ribs it moved like a light glimpsed between passing trees, familiar through every interruption. “Your face was new. Your voice. The unrepeatable things you said about my cavalry. But I knew.”
+The clapper rose in her throat. She bent double, gagged, and caught in her hand a piece of iron no bigger than a plum stone. Mara held her elbow until she could breathe again.
 
-“You never said.”
+“I release our dead from service,” Mara said. “I yield the Crown’s claim to call them.”
 
-“We were settling the prisoner exchange. It didn't seem the moment.”
+The points of the crown folded down one by one. Mara put it on the step beside the cake.
 
-Sidonie conceded that with a small tilt of her head. “What were they like? The women you married.”
+Nothing moved in the hall. Ada could hear the gatekeeper whistling again. He’d got to the part where there were supposed to be two people to carry the tune.
 
-Rhazelle reached for the silver bowl. “Have some of these. You used to—”
+Mara looked back at you. “That’s all the ferryman had to do, you know. Hear what we promised. You’ve done it already.”
 
-Sidonie's expression changed.
+The iron in Ada’s palm cracked. Outside, a pike clattered to the ground.
 
-Rhazelle stopped with the bowl between them.
+They ran to the window. Down at the gate, the dead stood in their two ranks, some in scraps of white and some in the red of Mara’s house. Ada recognized a woman she’d taught to read by candlelight on the eastern bridge. She had on the mismatched boots Ada had buried her in.
 
-“I hate candied peel,” Sidonie said.
+The gatekeeper was crying. A boy in a red coat came out of the ranks to him. The gatekeeper put his great hands up, very slowly, and the boy leaned his forehead into them. He stood there long enough for his father to bend and kiss his hair. Then the red coat fell empty onto the stones.
 
-“Oh.” Rhazelle put it down. “The first life I knew. She liked it.”
+All along the gate, armor settled gently into heaps. Somewhere beyond the walls a living soldier called a name. A living soldier answered.
 
-“Was she like me?”
+Mara had her right hand pressed so tightly into her left that Ada could see the claws going white.
 
-“She was a theater carpenter. Brown hair. A dreadful singing voice. She'd eat all the peel out of a cake and leave the naked slice on my plate.” Rhazelle could see the slice: pale crumb, small, picked-over cavities, one bright morsel overlooked. “She proposed while I was helping her shift a stage moon. She was holding the other end. I dropped mine.”
+“The ring?” Ada said.
 
-“Did it break?”
+“It’s how I get back. If this goes badly tomorrow, or ten years from now, I could still go back.” Mara opened her hand. “I’ve never had to live past the worst thing I ever did.”
 
-“Split right across the mountains. She made me hold it while she mended it. I had to ask whether we were engaged.”
+Ada thought of the boy leaning into his father’s hands. “He’d have to do that again.”
 
-Sidonie leaned back, eyes on Rhazelle. “How long were you married?”
+“Yes,” Mara said.
 
-“Forty-three years. She had a crooked finger by the end. Used to tuck it under mine so she could hold a cup.”
+Mara set the ring on the windowsill. For a moment Ada thought she was going to throw it into the courtyard. Instead, the queen held out her hand for the cracked clapper. Ada gave it to her. Mara laid the ring flat and worked the jagged edge against its rim. A thin curl of gold fell onto the stone. Then another. When the ends parted, Ada saw, for just an instant, the edge of a page slip free and turn. Mara showed her the little gap.
 
-Her hand remembered before she could stop it, smallest finger curling to support an absent weight. She left it that way on the velvet of her knee.
+“Think a jeweler can fix that?” Ada asked.
 
-“The second time,” she said, “she was an astronomer. Very quiet until she knew you. She proposed in a letter she left inside my boot, because that was the one place she was sure I'd look before flying off to do something tiresome. We had fifty-seven years. She liked the peel less than I did, but she kept buying it because I'd told her it reminded me of someone.”
+“I hope so. I paid a dreadful amount for it.”
 
-Sidonie glanced at the bowl again.
+“Keep it, then.”
 
-“I put on a great deal of weight,” Rhazelle said.
+They went downstairs to open the gates. Halfway down, Ada took Mara’s hand. Mara nearly missed the next step.
 
-The laugh that escaped Sidonie was brief and startled. Rhazelle was grateful for it. She could have gone on into the last winter: the astronomer's breath clouding the glass while she tried to see a comet, Rhazelle warming her wool stockings between her palms. She had been dead for over a hundred years and Rhazelle still disliked a clear winter sky.
+“Have I never done that before?”
 
-“Did the astronomer remember her first life?” Sidonie asked.
-
-“The astronomer didn't remember the carpenter. You don't remember either. Both went into the country of the dead before they were born again. I couldn't go with them, or bring them back.”
-
-“But you knew I'd return?”
-
-“I hoped.”
-
-Sidonie was silent. She rubbed a crease in her discarded glove with her thumb. Outside, a guard called the hour, and another voice answered from the gate.
-
-“I don't know how to be jealous of a carpenter,” Sidonie said at last.
-
-Rhazelle turned fully toward her. “Jealous?”
-
-“She's had forty-three years with you. I've had eleven letters.”
-
-“Fourteen.”
-
-“I'm not counting the three about the prisoners.”
-
-“I am. You wrote a postscript on one of them. About my handwriting.”
-
-“You thought that was romantic?”
-
-“You offered to teach me.”
-
-Sidonie covered her mouth, but her laugh came out around her hand. Then she moved across the empty cushion. Her skirts pressed against Rhazelle's knee.
-
-“I didn't ask for stories about your gardens in order to study their military value,” she said.
-
-“Your letter said you were interested in the uses of poisonous plants.”
-
-“Yes, well. I couldn't think how to ask what you did in the afternoons.”
-
-Rhazelle had spent nearly all those afternoons composing replies. In one, she had included a drawing of a moth with its wings folded so Sidonie could distinguish it from the poisonous plant's flower. Sidonie had sent it back wearing a tiny crown.
-
-“I liked your moth,” Rhazelle said.
-
-“After the battle in the orchard you sent me a letter without a single joke in it. I sat with it for two days. When I answered, I didn't put any jokes in mine either.” Sidonie looked down at their knees. “I was afraid you'd decide I was only worth writing to when I was amusing.”
-
-Rhazelle remembered Sidonie's answer. It had named a young captain killed in the orchard; Rhazelle had known him only as the officer who always brought his own teacup to negotiations. Sidonie had written that his mother wanted the cup. Rhazelle had found it among the effects collected by her soldiers and sent it home.
-
-“I never thought that.”
-
-“I know. You wrote again.”
-
-The treaty rustled in the draft from the hearth. Rhazelle reached across and put the bowl on one corner. The peace she had known with her second wife had outlasted her by generations. Then a childless duke had died, and two courts had found competing promises in his papers. Rhazelle had survived every generation involved. She had still failed to prevent the armies marching.
-
-“The compact is good,” she said. “I want it signed tonight. Whatever else happens.”
-
-“So do I.” Sidonie placed her bare hand beside Rhazelle's on the sofa. “But I'd like you to notice that I came in a wedding dress.”
-
-“I noticed.”
-
-“You looked at those papers as though I'd offered to marry you in exchange for a herd of cattle.”
-
-“I was rather afraid you had. Metaphorically.”
-
-“I could have sent the compact by courier and asked you to negotiate a date. Instead I rode here in this thing. It's got thirty-seven buttons. I had to stand while two women argued about the back of it.” Her fingers found Rhazelle's. “And I still didn't know whether you wanted me.”
-
-Rhazelle took her hand. At the conference Sidonie had drawn a rough map with bread crumbs, pretending outrage when Rhazelle ate a disputed village. In her first letter the saint had confessed to putting the most troublesome settlement within reach. Rhazelle had kept that letter inside her coat for so long that the paper was soft at the folds.
-
-“I've wanted you since you accused me of consuming your tax base,” she said. “I wanted to kiss you while you were laughing at me. In front of everyone.”
-
-“Oh.” Sidonie looked up quickly. “You might have said something.”
-
-“I thought the flowers—”
-
-“You sent those to my entire council.”
-
-“To you. With sufficient flowers for it to look diplomatic.”
-
-Sidonie shut her eyes. “My treasurer dried his.”
-
-Rhazelle began to laugh. It hurt a little, coming out of the tightness in her chest; then Sidonie was laughing too, holding her hand against the absurd expanse of white silk between them.
-
-“I'm fond of him,” Sidonie said, when she could breathe. “But I don't want him included in the next attempt.”
-
-“He won't be.” Rhazelle picked up the box and spread her wings as she had rehearsed, wide enough to be imposing, not so wide that they hid the ring. “Sidonie. Will you marry me?”
-
-Sidonie looked at the ring, then at Rhazelle's extended wings. She let go of her hand.
-
-“Wait.”
-
-She stood and turned away. Rhazelle had time to consider six calamities before Sidonie reached beneath her veil and untied the cord at the nape of her neck. A second ring slid into her palm.
-
-“I had to carry it somewhere I wouldn't lose it. The dressmaker wouldn't put in pockets.” She held out a silver band set with a small, square emerald. “I don't know whether it fits. I tried to remember the size of your hands. Then I thought you could wear it on a chain, except you might not like chains, so I bought a ribbon as well.”
-
-Rhazelle set the box down before she dropped it.
-
-“You brought me a ring.”
-
-“I'm having trouble reaching the question.” Sidonie took a breath. “Rhazelle, will you marry me? And come away with me for a little while afterward? Somewhere your gardeners aren't watching you be impressive. I'd like to find out what you're like when you haven't rehearsed.”
-
-“Yes.”
-
-Sidonie blinked. “Both?”
-
-“Both. Where shall we go?”
-
-“I don't know yet.”
-
-Three hundred years with the box. Three centuries in which she had chosen gardens, balconies, moonrises, the correct hour for dinner, and failed each time to produce the perfect beginning. Rhazelle held out her hand to a woman who had come with a treaty and no honeymoon destination, and the silver ring went easily over her knuckle.
-
-“It fits,” Sidonie said, with such relief that Rhazelle loved her a little more.
-
-She put the garnet on Sidonie's finger. It was too loose. Sidonie curled her hand to hold it safe, then caught Rhazelle's face between her palms and kissed her.
-
-There were pins in the veil, and one of them caught on a horn. Neither noticed until Sidonie tried to draw away. She laughed against Rhazelle's mouth and kissed her again while Rhazelle blindly searched for the pin. The old ring pressed cool against her cheek.
-
-By the time they separated, the veil was hanging from Rhazelle's left horn.
-
-Sidonie looked at it. “You can keep that.”
-
-“I shall wear it to council.”
-
-Sidonie adjusted the lace around her horn, looking pleased with herself.
-
-***
-
-They signed the compact before midnight. Both commanders witnessed it, standing at the table where the candied peel had been. Hostilities were to cease on receipt of their joint order; the competing garrisons would withdraw from the duchy together, and prisoners would go home before either army was dismissed. The duchy would answer to both crowns, with the same provision binding their successors. The commanders read, asked questions, and set their seals beneath those of the two women.
-
-Riders left from both gates. By dawn the nearest fronts had sent acknowledgments; farther detachments would receive the order as the couriers reached them. Sidonie read each report in her wedding dress, with a length of thread wound beneath the garnet to keep it on her finger. Rhazelle had been made to promise a jeweler after breakfast.
-
-They married in the castle's east gallery as the sun reached the long windows. Some of the soldiers attending still wore mourning bands. There was no cheering until the vows were finished, and then one of Sidonie's escorts began so suddenly that Rhazelle startled and knocked the celebrant's book shut with a wing.
-
-Sidonie bent to kiss her ringed hand in front of their commanders.
-
-Rhazelle had held two dying wives. This one's lips were warm on her knuckles. She could feel Sidonie smiling there, taking longer than ceremonial courtesy required, while the soldiers cheered and somebody laughed.
-
-“Well,” Rhazelle said, turning toward the place beyond the room, “I suppose you've—”
-
-“Rhazelle.”
-
-Sidonie was still holding her hand. She tugged, once.
-
-Rhazelle turned back to her wife.
-
-“I want that kiss you were going to give me in front of everyone.”
-
-This time Rhazelle folded her wings first, and let them all watch.
+“You have,” Mara said. “I’ve never been this far down the stairs.”

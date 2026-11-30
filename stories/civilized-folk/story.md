@@ -1,255 +1,143 @@
----
-title: Room Enough
-created: 2026-10-26
-canon: false
----
+The river came to the town hall in my father's good boots. He'd lost them six years ago trying to pull a cow out of a flood. The cow made it. She died the following spring after eating a tea towel, which my father always said showed a want of gratitude.
 
-The sky in Lord Haverel's hall was seven feet from the floor. Breska was eleven feet tall.
+“You can have these back,” the river told him. “I wore them because I remembered you.”
 
-She came through the stone doorway sideways, with her chin tucked down, and caught a painted star in her braid. It swung on its wire. Somewhere above the blue boards, a mouse ran away.
+My father looked down at the boots. Then he looked at the water standing in the street behind her, level with the windowsills.
 
-Haverel watched from the far end of a long oak table. He had put on a steel breastplate over his blue velvet, but no helmet. His hair lay neat against his temples. Breska had expected that. A man who won as many duels as Haverel liked people to see his face.
+“What do you want?”
 
-The painted boards covered the main floor right up to the musicians' gallery. Its platform stood three feet above the flagstones, with no wooden ceiling over it, only the high stone vault. Behind its tall railing, nine people sat with their wrist irons threaded on a chain.
+“My son.” She set a wet hand on the back of a chair. “We can handle this like civilized folk, or uncivilized. Your choice, but I’d prefer if you picked the former.”
 
-All nine looked up.
+The constable, who had fetched his gun, looked at my father. My father looked at me. I'd been keeping the town minutes since I was fourteen, so I opened the book.
 
-Her sergeant had lost his red cap. The woman beside him was holding one boot against her chest. A strip of linen hid the lowest part of the youngest man's face. Breska could see his breathing move it.
+“Will you sit?” I asked.
 
-She put her long sword beside the door, beneath the eyes of four spearmen, and came forward bent beneath the boards. Six crossbowmen crouched low at the gallery rail, sighting beneath the lip of the painted ceiling. Two more men waited at each of its narrow stairs. She counted them without appearing to count.
+“If you sit with me. I can keep the water in this street from rising any higher for as long as we're both in our chairs.”
 
-“Captain,” said Haverel. “Will you sit?”
+My father pulled out the chair opposite hers.
 
-There was a chair waiting for her. Someone had taken the trouble to polish it.
+“Her,” said the river. “You and I have talked before.”
 
-“Keep your chair.”
+My father put the chair back. I sat.
 
-She lowered herself to one knee and set a leather sack on the table. The coins settled with a dense, unlovely noise.
+Through the window I could see a cabbage floating above the step of the butcher's shop. It stopped halfway through a turn.
 
-“The sum you asked for.”
+“Where is your son?” I asked.
 
-Haverel did not reach for it.
+“In your millpond.”
 
-“You understand that my victory was costly.”
+I knew which part of the pond she meant. There was a stone above the mill wheel where I ate my lunch. If I tapped my heel twice against it, something tapped back. At eight I'd decided it was a fish. At twelve I'd started telling it things I couldn't tell anybody at home. By twenty I knew exactly how foolish it was to sit on a stone and tell a fish you were thinking of leaving town. I'd done it the previous Thursday.
 
-“You should have asked for more.”
+“His name is Beck,” the river said. “He tapped for you this morning.”
 
-“I am asking now.”
+“I was here doing the rates.”
 
-Her sergeant stopped moving on the gallery. Breska looked at the sack. She had sold two horses, a winter of wages not yet earned, and the gold clasp she had worn at her throat since her first command. She could feel the pale place where it had rested.
+“I know. I came here next.”
 
-“How much?”
+My father sat down hard on the bench along the wall.
 
-“Not how much. Who.”
+“When we built the dam,” he said, “there was a little stream that ran out of the north end. It went dry.”
 
-He came around the table. There was a narrow sword at his hip and a dagger on the other side, both with black grips. He wore them as comfortably as other men wore shoes.
+“You put a gate across it,” said the river.
 
-“I have three towns to take before winter. One holds a gate for which I have no suitable engine. You would be suitable.”
+“The south channel was deep enough to take both.”
 
-“No.”
+“It was deep enough to take the water.”
 
-“Your people go free. You remain.”
+Outside, a woman called up to someone to throw down a rope. I held my pen over the page until I heard the shutters open above her.
 
-Above him, the woman with the boot shook her head once. Breska was grateful that she did not speak.
+“Can we lift the north gate?” I asked.
 
-She shifted her knee off a knot in the flagstone. The painted sky brushed her grey-threaded braid.
+“It's under the mill,” said my father. “We built over it when we put in the second wheel.”
 
-“We can handle this like civilized folk, or uncivilized. Your choice, but I’d prefer if you picked the former.”
+I knew it then. It was the wall behind the flour bins, with the little iron ring we hung the broom on. I'd swept around it every evening for eleven years.
 
-Haverel glanced at the sword she had left by the door.
+“If we open it,” he went on, “the pond comes through the mill. Comes through the kitchen, too.”
 
-“Would you?”
+“Our beds are upstairs,” I said, because for a moment I'd been seven years old in my head and trying to find a way he could tell me everything would be all right.
 
-“Single combat. You and me. To submission. I win, my people leave with me. You win, they still leave, and you have my service for one year.”
+“The upstairs goes with the downstairs, Nell.”
 
-He looked up at the gallery, then back at her. She could almost see him adding the months.
+Across the table the river rubbed a thumb over a scorch mark in the wood. We'd made it last winter heating cider for the carol singers.
 
-“A year from today?”
+“If we leave the gate shut?” I asked her.
 
-“From today.”
+“I go over the dam. I'll find him in what's left.”
 
-“Without ransom?”
+“Can you?”
 
-She drew the sack back across the table.
+She lifted her thumb. “I don't know.”
 
-“You've chosen what you want.”
+My father got up and went to the window. From there he could see the roof of the mill. We'd laid the slates together, him passing them up to me one at a time because he trusted my feet more than his. For the first month after we opened, whenever we went into town he'd find some excuse to come home by the long road so he could see both wheels turning.
 
-Haverel smiled. He was younger than she had thought, or he became younger when he wanted something badly enough.
+“He used to knock when I was down there alone,” he said.
 
-“And if I decline?”
+I looked at him.
 
-“Then I try to take them out. Your men try to stop me. People get frightened, and someone does something he can't undo.”
+“I hung the broom on the ring so I wouldn't have to look at it.”
 
-“You speak as though you wouldn't be frightened.”
+The constable cleared his throat. “If we're pulling a gate, I've got the fire rope. Where do you want it?”
 
-“I didn't say that.”
+My father kept looking out the window. Then he said, “Through the ring to the big ash on the far bank. Get all the hands you can. You pull from across the stream or you'll be in its way.”
 
-For a moment he considered her without smiling. Then he drew his sword and turned its point toward the floor.
+The constable left the gun on the table and went out.
 
-“No interference. The fight ends when one of us yields.”
+“Oh,” said my father. “Tell them about the oven.”
 
-“And he isn't struck again.”
+But the constable was gone.
 
-“Or she.”
+“What about the oven?”
 
-“Or she,” Breska agreed.
+“There's bread in it.”
 
-He called the terms up to the gallery. Her sergeant repeated them, slowly, so that no one could later pretend to have heard something else.
+He said it with such unmistakable annoyance that I laughed. Then he laughed, once, with his hand over his eyes.
 
-Breska got to her feet as far as the ceiling allowed. She had to bend at both knees and lower one shoulder. The knife she drew was short in her hand, though its blade was longer than Haverel's forearm.
+“Leave the bloody bread,” he said, and went after the constable.
 
-He gave it a professional glance.
+The river and I sat while the light faded. She asked what Beck and I talked about. I told her I'd mostly done the talking. He had a knock for yes and a knock for again, and I'd suspected for years that he used them interchangeably to humor me.
 
-“You may fetch your sword.”
+“Did he ever knock three times very fast?”
 
-“I know where it is.”
+“When I told him I might move away.”
 
-He struck before the last word had quite left her mouth.
+She smiled. I waited for her to tell me what it meant, and when she didn't, I was glad. I wanted him to tell me himself.
 
-She caught his blade on hers. He let the contact turn him and cut at her thigh. Breska pulled back, knocking her head against a ceiling board. A silver cloud trembled overhead.
+The bell on the north bank rang once.
 
-Haverel had already moved away.
+Nothing happened.
 
-She followed him around the end of the table. He gave ground exactly as fast as she came, keeping her knife point outside his shoulder. When she advanced her left foot, he changed direction. She had to haul herself after him without straightening. The muscles above her knees began to burn.
+The bell rang again. From somewhere in the dusk came a shout for more hands. I put both of mine flat on the table.
 
-He had chosen this room well.
+“Can you hold it a little longer?”
 
-They met again beside the wall. His blade glanced off her knife and found the seam above her left boot. Pain opened sharply along her calf. She shifted her weight before the leg could fold and heard someone on the gallery draw breath.
+The river looked down. The leather across the toes of my father's boots had gone white. Water was working its way up between the floorboards around her feet.
 
-“You can yield,” Haverel said.
+“I can hold this street,” she said. “The pond is going over the top.”
 
-She could. That was the bargain. Nine people would get up from the gallery and walk out, and she would spend the next year coming whenever this man lifted a finger.
+I could hear it now, a low continuous sound out of sight behind the houses. I knew the south channel by every footbridge. I knew where the butcher's girl would be standing on a kitchen chair, trying to see out.
 
-At the first town, she would be the thing the people on the gate saw approaching. Haverel would stand somewhere safe behind her. By spring there would be other gates. There were always other gates once a man discovered how cheaply they could be opened.
+“Come on, Dad,” I said.
 
-A year was long. She had lived enough of them to know.
+There was a sound like somebody dropping a wardrobe down a flight of stairs. It went on much longer than it ought to have. The hall shook. The river caught the minute book as it slid off the table and put it back in front of me.
 
-“Not yet.”
+Then a millstone came through the gap between the houses, rolling on its edge down the old north bed. Behind it went the kitchen door, blue side up. The cabbage outside the butcher's shop turned the rest of the way around and drifted down past the sill.
 
-She drove him back. Twice his sword slid past hers; twice she turned it before it could bite. Her right shoulder scraped the painted boards. He watched her injured leg, waiting for the moment when she would put too much weight on it.
+The river stayed in her chair. She had her head tipped back a little, listening.
 
-She watched his feet.
+From the north came three quick knocks, quite loud and perfectly distinct.
 
-He would not retreat between the table and the wall. Too narrow. He preferred to circle its free end, turning so she had to struggle after him. On each turn, he passed with his back close to the tabletop.
+“Oh,” she said, and took my hand.
 
-She let her left knee sag.
+We sat there until there was mud showing in the street.
 
-He came in.
+By morning there was a stream where our kitchen had been. My father came back with flour dried white up to his elbows and the little blue kettle tucked inside his coat. He'd grabbed it off the stove on his way to thread the rope. I asked him what he'd been thinking.
 
-Breska caught his sword on the thick back of her knife and pushed, making him retreat around that corner again. As he turned, her free hand closed around the table's end. She dragged it a foot toward him.
+“That we'd want tea,” he said.
 
-The oak struck the backs of his legs.
+We borrowed a fire and made some on the bank. The river had gone downstream by then, leaving the boots under her chair. My father put them on. The left one still had the buckle he'd mended with copper wire.
 
-He recovered well. She would remember that later. He turned the stumble into a lunge that almost reached her throat, but now she knew where he had to go. She stepped into him, trapped his sword arm against the tabletop, and put the edge of her knife under his chin.
+I carried my cup down to the water. There was a stone sticking out just far enough for me to reach it with my heel, so I sat and tapped twice.
 
-The hall became quiet enough for her to hear the mouse again.
+Two knocks came back from farther down. Then two from farther down still.
 
-“Yield,” she said.
-
-He tried his arm. She tightened her grip.
-
-“I yield.”
-
-“Loudly.”
-
-“I yield.”
-
-Her sergeant laughed once, a broken sound that he quickly swallowed.
-
-Breska took Haverel's sword from his hand and laid it on the floor behind her. Then she removed the knife from his throat and let him go.
-
-He stood rubbing his wrist. There was a red line beneath his jaw, no deeper than a shaving cut.
-
-“The keys,” she said.
-
-Haverel looked at the gallery.
-
-“Use the bows.”
-
-One of the men up there hesitated. Another did not.
-
-Breska dragged the table up between herself and the rail. The first bolt struck the oak with a crack. Others followed, each impact jolting through the oak into her hands. Her knife fell somewhere under the table as she took its weight with both arms.
-
-She drove forward.
-
-The men at the nearest stair had time to lower their spears. The table hit the shafts and swept them backward. One man fell under the stair; the other let go and ran. Breska's wounded leg slipped. She caught herself against the wall, taking the blow through her shoulder. For an instant she was folded between stone and oak while the crossbowmen wound their weapons above her.
-
-Haverel was shouting. She could not make out the words. The ceiling pressed against the back of her neck.
-
-Breska put the table down on its edge. She set both hands beneath the timber frame overhead and pushed.
-
-The blue boards bowed. Dust sifted into her hair. She heard the fast little pops of nails drawing, and then the frame tore away from its hangers.
-
-She stood up through Haverel's sky.
-
-Boards fell across the empty middle of the hall. A silver cloud spun past her face and shattered on the stones. Above her was cold air and the great old vault, much farther away than anything she had felt over her head since entering.
-
-She caught the falling frame with one hand and flung it down behind her. It struck the floor between her and Haverel. His next order ended in a cough.
-
-A crossbowman leaned over the gallery rail, trying to see past the dust.
-
-She reached down over the rail, seized the bow before he fired and pulled it out of his hands. She struck the railing with it. The bow broke. So did the rail. The man dropped flat, covering his head, and she left him there.
-
-Another guard was turning his weapon toward the prisoners.
-
-Her sergeant threw the loose part of the wrist chain around its stock and hauled. The shot went into the stone vault. The man with the bandaged jaw brought both bound hands down on the guard's fingers.
-
-Breska took hold of the front of the guard's coat. She lifted him over the broken rail and set him on the floor with enough force to make his teeth meet.
-
-“Stay.”
-
-He stayed.
-
-The keys were hanging from his belt. She tore them free and tossed them up. Her sergeant caught them against his chest.
-
-The four remaining bowmen dropped their bows and drew swords. Three laid their blades down almost at once. The fourth backed through the musicians' little door and vanished.
-
-The bandaged young man swayed as he stood. Breska looked from him to the narrow stairs, then dropped the broken bow and lifted the oak table. Bolts bristled from its underside. With the ceiling gone she could turn it upright, lower its far end through the broken rail, and let the near end settle on the flagstones.
-
-“Down,” she told her people.
-
-Her sergeant was already unlocking the last wrist. He picked up a surrendered sword and went first. The woman put her boot back on. The youngest man came down with an arm across a companion's shoulders. On the broad oak they could walk side by side.
-
-Both guards at the farther stair lowered their spears to the floor as the armed prisoners passed.
-
-Breska waited for the ninth person. Only when the gallery was empty did she turn back toward Haverel.
-
-He had reached the entrance. The four spearmen closed before him, fresh men with their weapons level. Breska was bleeding into her boot. The table lay behind her. Haverel pointed at her empty hands.
-
-“Together.”
-
-She picked up the fallen ceiling frame and shook the broken boards from its crosspiece. With room to stand, she had room to step. Her injured calf sagged as she met the advancing points, but she drove the timber across them and into the wall. Two shafts snapped. Her people came up on either side of her; the other two spearmen let go before their weapons could be wrenched away.
-
-Haverel slipped between them while she was still braced against the timber. A quick little motion, as good as any he had made in the duel: the dagger coming toward her injured leg.
-
-Breska dropped the crosspiece, caught his wrist and lifted him by the front of his breastplate.
-
-His boots left the floor.
-
-She took the dagger away. Then she held him while her company passed on either side of her, collected the fallen weapons and opened the doors. Rain blew in across the flagstones and broken stars.
-
-Nobody was between her people and the road.
-
-Haverel looked over her shoulder, toward the gallery. He looked down at his own men. One was nursing a hand. Another stared fixedly at the dagger Breska had taken.
-
-“May I yield?” he asked.
-
-Her calf throbbed. The wounded young man had stopped in the doorway, watching her. She could feel Haverel's breathing against the palm that held his breastplate. It would take very little to stop it.
-
-She set him on his feet.
-
-“Yes.”
-
-He swayed, caught his balance and looked at her as if he had misunderstood.
-
-“Put your hands where I can see them,” she said.
-
-He did.
-
-Her sergeant fetched the ransom sack from among the broken boards. He tied it to his belt, then brought Breska her knife. She looked at its edge before sliding it into the sheath.
-
-Haverel stood beside his shattered spears. Above him, what remained of the painted sky hung in strips. He seemed about to say something. Breska waited, and he decided against it.
-
-She backed to the door, keeping him in sight until the last of her company was outside. Then she picked up her long sword and stooped beneath the stone arch.
-
-There was rain on her face before she had finished straightening.
+I took my tea and followed.

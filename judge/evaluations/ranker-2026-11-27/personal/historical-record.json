@@ -1,0 +1,29 @@
+{
+  "feedback_reference": "evaluations/top1-2026-11-27/personal/feedback.json",
+  "feedback_sha256": "a28c5993c21458de4e319d8c3d1a85facb182c2724f58f3a4c03925b60c792a0",
+  "historical": {
+    "machines": {
+      "human": "A",
+      "liked_both": true,
+      "scope": "Previously seen blind choice",
+      "choice": "B",
+      "qualified": null
+    },
+    "body": {
+      "rejected": "A",
+      "scope": "Jamie rejected All My Hands and approved specific parts of Grand Theft Me. No direct pair vote.",
+      "choice": "A",
+      "qualified": null
+    },
+    "town": {
+      "restoration_requested": "A",
+      "rejected": "B",
+      "scope": "Historical restoration request and rejection of the confusing final.",
+      "choice": "B",
+      "qualified": null
+    },
+    "weight": {
+      "scope": "Jamie disliked an earlier version and liked the later ending with a reservation about the levitation peer. The exact reviewed versions could not both be recovered."
+    }
+  }
+}

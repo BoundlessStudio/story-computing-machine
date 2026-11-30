@@ -1,309 +1,163 @@
----
-title: "A Lock on the Inside"
-slug: "a-lock-on-the-inside"
-created: 2026-08-24
-created-at: 2026-08-24T22:14:43-04:00
-canon: false
----
+Archmage Fen asked me to break a cup.
 
-# A Lock on the Inside
+I asked what kind of cup.
 
-Kethra put the key in my palm before she asked me to prove anything.
+“One you don’t like.”
 
-It was a small iron key with a square bow, warm from her pocket. I turned it over twice, looking for a mark that would tell me which work it bought. Kethra waited. Her eyebrows rose.
+There were six on the shelf. I chose the one with the little painted feet.
 
-I knew enough of the college hand to understand blunt nouns and warnings. Her quick grammar still escaped me, so she took up the slate that hung from her belt and wrote, in narrow white strokes: *Your room. Second stair, last door. The bolt is on the inside.*
+“Oh, good,” she said. “I’ve been waiting years for somebody to have the nerve.”
 
-"For the trial?" I asked.
+She set it on the workbench and showed me how to draw a holding spell over it. Then she handed me a spoon.
 
-She nodded.
+“Now push it.”
 
-"How long is the trial, Archmage?"
+The spoon slipped off the rim. The cup stayed where it was. A piece of roof tile at the far end of the bench snapped in two.
 
-She wiped the slate with the side of her fist. *Seven days. Then we decide about the next seven.*
+“Where did the push go?” she asked.
 
-I had spent three mornings outside her workroom with my petition folded to a strip and tied with cord, the paper soft at every crease. It listed the forms I could copy, the warding inks I knew how to grind, the hours I was accustomed to keeping, and the meals I did not require when work ran late. I had rehearsed the part that mattered most.
+I looked at the tile and then at her. “You can use a tile?”
 
-"I can repay lodging through service until my voice is fully restored. I don't expect a stipend, and if my first week is unsatisfactory, I will leave without dispute. My former master said I was quick once I understood the cost of mistakes. I can also scrub floors, tend fires, carry coal, and sleep in a workroom if the college has no proper bed to spare."
+“Yes. They’re two a penny, if you tell the roofer what you want them for. Four a penny if you let him go on thinking you have a very small roof.”
 
-Kethra heard me out. She was mute, not deaf, though I had made that mistake during our first interview and earned a look sharp enough to pare bark. Now she lifted one hand and signed, slowly for me, *Enough.*
+I tried to think of a way to ask my next question without sounding like somebody who’d spent five years learning absolutely nothing.
 
-Then she pointed down the passage.
+“Can you use a tile for the river gate?”
 
-"Workroom?"
+“You’d need a fair bit more stone. That’s the same sort of spell, though. When water hits the gate, the spell sends the shove somewhere that can bear it.” She picked up the two halves of the tile. “What did Master Orrel use?”
 
-She shook her head and wrote, *Food.*
+“Me,” I said.
 
-That was the first item in the account: one key, one week's lodging, one midday meal, not yet earned.
+She stood very still. I had taken her for a fidgety woman. In the three days since she’d agreed to take me on, I’d seen her darn a sock while eating an apple and take the kettle off the hob with the foot that wasn’t standing on a chair.
 
-The college kitchen had no ceremony in it. A pot of onion stew sat near the banked fire. Kethra ladled two bowls, saw me watching how deeply she filled mine, and added another spoonful. On the table were a green jar of pickles and a red jar of something hotter.
+“How did he do that?” she asked.
 
-She pointed to both and signed, *Choose.*
+“He put my name on the gate. I was supposed to stand with my knees bent. Sometimes that helped.”
 
-"Whichever is already open."
+She set the tile down carefully. “When you came here, you said he threw you out for dropping a spell.”
 
-Both were open.
+“Yes. I sat down.”
 
-I chose green. Kethra pushed the red jar beside it anyway, a small crease at one corner of her mouth. I could not tell if this was humor or an examination of decisiveness, so I ate one of each. The red one made my eyes water. Kethra passed me the water jug and did not pretend not to notice.
+“Could you have stayed standing?”
 
-Afterward she walked me to the foot of the second stair and wrote, *Lesson at second bell. Until then: room, walk, sleep. Do not polish the stair rail.*
+I’d thought about that while asking at the baker’s for work, and while eating the bread the baker gave me instead. I’d thought about it on Fen’s doorstep, where I’d told her I could copy diagrams, mend stockings, and go without meat.
 
-I took my hand off the rail. I had only rubbed one thumb over a patch of tarnish.
+“I could have tried harder,” I said.
 
-Her crease deepened.
+Fen pulled up a chair and sat down across from me.
 
-The room was larger than the workroom floor I had proposed and smaller than anything so costly had a right to be. It held a narrow bed, a washstand, a peg, a table, and a window overlooking a roof crowded with rain-dark chimneys. The door had a keyhole on the corridor side and a plain iron bolt on mine. I shut myself in, slid the bolt, slid it back, and tested the handle. Then I opened the door and checked the passage. No outer bar. No staple for one.
+“May I see your hands?”
 
-There would be other means, of course. An archmage did not need a piece of iron to keep me where she wanted me. Still, I put the key in the inner pocket of my coat rather than my bundle. The distinction seemed worth recording.
+I gave them to her palms down, so she wouldn’t see the split in the web of my right thumb. She turned them over. It was the gentlest thing anyone had done to my hands in years, and I had to look at the ceiling for a while.
 
-I did not sleep. I folded my spare shirt into a tighter square, washed the road grit from my cuffs, and arrived at the workroom before the first stroke of the second bell had finished.
+“Did he take your name off the gate?” she asked.
 
-Kethra's workroom was low-ceilinged and bright. Shelves held coils of speaking rail, chalk wrapped in paper, copper dishes, waxed thread, and brass nodes in fitted wooden boxes. Nothing matched the ornate apparatus I had imagined from an archmage's rooms. On the central bench, she had set out one lamp with a clean wick, one palm-sized node, and a slate ruled into three boxes.
+I’d been thinking about his last words to me. *Come back when you’re ready to stand up.* At the time I’d taken them for a figure of speech.
 
-She touched two fingers to her throat, then pointed at me. In the first box she had written *Voice today?*
+“I don’t think so.”
 
-"Usable."
+Fen went out into the passage and pulled the bell rope three times. I’d assumed the rope was for calling someone to answer the door. Across the river, another bell picked up the call. Then another, farther down, where the houses on Tallow Street had their kitchens two steps below the pavement.
 
-In the second: *Call limit?*
+“Those are the flood bells,” I said.
 
-"As many as required."
+“Yes. Put your coat on.”
 
-She turned the slate toward herself, considered my answer, and drew a throat with a row of tally marks above it, running off the edge of the slate. Then she struck through the tallies so hard the chalk squeaked.
+I got one arm into it before the gate took the first hit.
 
-"I have no set limit," I said. "My former training did not use one."
+My shoulder struck the workbench. The cup with the painted feet fell on the floor and broke. I remember being glad we’d picked that one.
 
-Kethra wrote *One* in the third box.
+Fen crouched beside me. “Can I get you up?”
 
-I understood. A modest first test, with more available if I did well.
+I said yes. She waited until I put my arm around her neck.
 
-She taught the field signs next. A flat hand turning upward meant yes. One finger held across the wrist meant wait. Crossed hands meant stop. I knew the shapes, but Kethra made me repeat them until I stopped ornamenting yes with the little deferential dip my former master had required.
+We could see the gate from her front step. The river had gone brown overnight, and whole trees were coming down sideways. The iron gate stood across the mouth of the channel, with a white line of spellwork running down its middle. Upstream, a length of fence rolled over in the current. I had time to count the posts before it hit.
 
-For stop, she crossed her hands once, cleanly. I straightened without meaning to, then copied it.
+When I could see again, Fen was still holding me up.
 
-She pointed at my elbows and shook her head. I had made it too small. On my second attempt I held the cross at chest height.
+“Your name is doing the work wherever you stand,” she said. “We can go to the gate and take it off. The gate will give as soon as we do.”
 
-She nodded, then tapped the lamp.
+There were people coming up from Tallow Street in their aprons, carrying children and bundles. An old man had his canary cage tucked under his arm. I recognized him. He always stopped on the bridge after feeding the birds to tell Orrel what a comfort it was to see him at his post.
 
-The exercise was no grander than the room. Kethra chalked a short geometry around the wick, laid two fingers beside the brass node, and set the registered name where I could read it: *Practice Wick, Take Light.* I was to touch the same node, authorize the cell with yes, and speak the whole name on one breath after her ready sign. Her shaping would supply everything but the living call. If I used wait, she would hold. If I used stop, she would end the cell.
+“Can you put something else on it first?” I asked.
 
-She was still drawing the last of this on the slate when I laid my fingers on the node beside hers. It warmed beneath my fingertips. I gave yes at once.
+Fen looked back at her house.
 
-Kethra pulled her hand away.
+It had been a mill once. The wheel was gone, but the axle hole made a big round window in the room where she’d given me a bed. The river ran under the kitchen. In the mornings you could hear it through the floor while you ate.
 
-The warmth vanished. I snatched my own hand back and said, "I'm sorry."
+“The mill is bolted into the rock,” she said. “I can give the spell the foundations. It’ll keep taking stone until the river drops.”
 
-She signed too quickly. I caught *before* and *finished* and nothing between. Seeing my confusion, she wrote, *You agreed before I finished explaining.*
+“How much stone?”
 
-"I understood the task."
+“I expect I’ll find out.”
 
-*Did you know the name?*
+Her house had a long table set for two, because I’d told her on the first night that I generally ate in the passage and she’d said she got lonely when people did that. All four of her good coats were hanging behind the front door. I could see them from where we stood.
 
-"Not yet."
+“I can take a few more hits,” I told her.
 
-She waited.
+She looked down at my hand. I’d caught hold of the railing and opened the split in my thumb.
 
-"But I knew I would agree."
+“I believe you,” she said. “Will you come show me where he wrote your name?”
 
-Kethra stared at me, then erased the entire cell with a felt block. Chalk dust clouded over the unlit wick. She redrew the geometry from the beginning.
+Orrel was at the gate in his red river coat. He had a length of chalk in one hand and was kneeling over the brass plate set into the walkway. My name was there in his small, handsome writing. He’d taken the trouble to put the dot over the *i*. I’d always liked that about him. Even in a hurry, he made things legible.
 
-That unsettled me more than a reprimand would have. The wasted work went nowhere in the account. She neither charged it to me nor named a way to repay it.
+He saw me and let out a breath.
 
-When the cell was ready again, she had me say the registered name without a link. The first two words came easily. On *Take*, something rough caught low in my throat.
+“Good,” he said. “Get your knees under you.”
 
-Kethra's hand rose: wait.
+Fen knelt opposite him. “I’m giving it the mill.”
 
-"Dust," I said. "It has been like that since the road."
+“That’s your house.”
 
-She pointed to the water cup.
+“Yes. Move your hand, please.”
 
-I drank. The water was cool enough to hurt. "Ready, Archmage."
+He did. Fen began to write around the edge of the plate. I knew enough of the spell to recognize the shape of the site as it appeared under her chalk. She drew the deep part of the foundation first.
 
-She touched her throat and gave me a questioning look.
+“The contractor wanted money for a proper ground,” Orrel said to me. His voice was pitched for a conversation we might have had in his study. “I showed the council what it was costing to keep the gate up. They saw the accounts.”
 
-"One call is well within my capacity."
+“Was I in the accounts?”
 
-Kethra did not move for several breaths. Then she placed her fingers at the node again. I joined her. She marked the cell, and this time waited until I had read the name, looked at the lamp, and met her eyes.
+He looked at me then. The river struck the gate and I folded over the rail. Orrel reached out. His hand stopped short of touching my back.
 
-I gave yes.
+Fen finished the mill and laid her chalk down. “When I cross out your name, the spell will look for the next place to put the load. Give it a moment between waves and it should find the mill. Can you see when we’ll have a moment?”
 
-The call-link closed with a pressure like a second pulse under the brass. Pale lines gathered around Kethra's fingers and ran through the chalked geometry. She was not making fire. She was holding power, direction, pattern, and that single harmless wick, all of it unfinished because I had not yet supplied the name.
+I looked through the rail. From where Fen was kneeling she could see the water rise against the gate, but the iron hid the way it drew back a little before the next strike. I’d watched it for five years. Orrel had thought I was hanging my head.
 
-She raised two fingers.
+“There,” I said, too late.
 
-Twelve heartbeats was a generous window. I began on the first.
+Fen picked up her chalk.
 
-"Practice Wick, Take Li—"
+“I’ll tell you when the next one passes,” I said.
 
-My voice tore down the middle of the last word.
+“All right.”
 
-There was still air in me. I forced it upward. The sound that came out was thin and shapeless, not the registered name at all. The chalk lines flashed white and collapsed.
+Orrel moved up beside me. He looked down at the water. “You can stand now,” he said. “You’re straightening too early. That’s why it hurts your back.”
 
-The wick stayed dark.
+I almost bent my knees. It was a very small movement I’d made a thousand times. Instead I sat on the walkway, where I could see under the lowest bar. The next wave came up carrying the yellow door of somebody’s shed.
 
-Kethra lurched against the bench. One hand caught the edge; the other closed around nothing. The lines under her skin faded, but a tremor remained in her fingers.
+The yellow door went under. I watched the water draw back.
 
-"Again," I said. Each part of the word scraped. I reached for the node.
+“Now,” I said.
 
-Her crossed hands struck the air between us.
+Fen drew one line through my name.
 
-Stop.
+The pain went out of my shoulders so quickly that for a moment I thought the gate had gone. Then the yellow door came up out of the water on the same side it had gone in. Across the narrow channel, a corner of Fen’s roof settled against the kitchen chimney. The chimney leaned, held for a breath, and went down into the river in a rush of bricks. I heard the kitchen window break.
 
-I froze.
+Fen sat back on her heels. She stared at the house. I’d thought she might say something funny because I wanted very badly for her to say something funny. She didn’t. I slid my good hand across the walkway until it touched hers.
 
-She pointed at a stool. When I did not sit, she shoved it with her foot until its legs rasped against mine. Her face was pale with effort and irritated besides. I sat. She sat on the floor, which I had never seen a master do, braced her back against the cupboard, and breathed until the trembling eased.
+We stayed there until the river dropped below the white line. By then the old man with the canary had come back down with a blanket for us. He sat with Fen under it and told her he had a spare room. She asked how early the bird got up. He said that depended on how quietly she could make toast.
 
-I calculated the failure while we waited. The lamp was intact. The node had not cracked. The cell had released nothing, though its collapse had cost Kethra strength. My own voice had worsened, but that was not her loss. A week of coal carrying might balance the fatigue if she priced it kindly.
+Orrel was still by the plate. When the spell went dark, he took a wet handkerchief from his pocket and rubbed my name away. He kept rubbing after it was gone, and I left him to it.
 
-Kethra got up, wrote *Lesson ended*, and underlined it.
+The mill stood just long enough for the stonemasons to fetch Fen’s things out. They found four good coats, the long table split down the middle, and all five cups on their shelf. Fen let me choose which two to take to the old man’s house.
 
-I bowed. There was no useful defense to make in the workroom.
+I picked the plain blue one for her and the one with the crooked handle for me. I had always liked that handle. My thumb fit right into it.
 
-By the time she followed me upstairs, my shirt and washing cloth were rolled inside my blanket, and the key lay on the table where she could see I had not taken it. I was tying the bundle with the cord from my petition.
+We sat at the old man’s kitchen table the next morning. It was past nine. I had a fresh bandage that made it difficult to hold the cup, and the canary was furious about the toast.
 
-Kethra stopped in the doorway. Her hands moved.
+“Do we still have a lesson today?” I asked.
 
-"I can be out before supper," I said. It came out as a rasp, and I had to swallow before the rest. "I will owe for the room. I can split wood for the kitchen first."
+“If you feel up to it,” Fen said. “I thought we’d try warming your tea.”
 
-She took out her slate. *Why are you leaving?*
+I put my cup down on its saucer. “Can we drink it first?”
 
-"You ended the lesson."
-
-*The lesson.* She underlined the word twice.
-
-"Yes, Archmage. I understand."
-
-Her mouth went flat. She pointed at the bed, then at the bundle, then spread both hands in a question.
-
-"I failed the call."
-
-*Cells fail.*
-
-"My former master said callers fail cells."
-
-She scowled and wrote, *Why did you force the word?*
-
-"You had given the ready sign."
-
-*You could stop.*
-
-"Not after," I began, and the rest would not come. I swallowed and tried again. "Not after you had begun spending strength."
-
-Kethra held the chalk out to me, stub first. I shook my head. Writing would be slower, and she would have longer to decide. She took it back.
-
-Then she made the sign for stop again, large and exact.
-
-"I know the sign."
-
-She pointed to me, then made it once more.
-
-"I could make it," I said. "I did not need to. I nearly had the name."
-
-She scrubbed the slate clean with her palm and wrote more slowly. *Did the call hurt when you practiced it?*
-
-"Only the usual amount."
-
-The chalk stopped.
-
-*Usual?*
-
-I had found the useful part at last. "My voice has failed before. The first time it took nine days. The second took twelve, but I had a fever. This time I was put out before I had finished recovering. With shelter I expect to be serviceable sooner."
-
-Kethra did not blink.
-
-"I am not asking you to overlook a permanent defect."
-
-She set the slate down on the washstand with care. Her hands began to sign, then stopped. She picked it up again. *Put out?*
-
-"Of the practice room, once he unlocked it. Of the house, afterward."
-
-*Locked?*
-
-"Only when a set was unfinished."
-
-*Locked from which side?*
-
-"The corridor side."
-
-Kethra went still. Her free hand closed around nothing, as it had in the workroom when the cell collapsed. For one foolish instant I thought the failed cell had injured her more seriously than she had shown.
-
-"It was not a punishment every time," I said. "If I spoiled a line near supper, it was sensible to finish the copy before eating." My voice had sunk almost to a whisper. I pushed the rest out anyway. "If it took until morning, then breakfast was near enough."
-
-Kethra's mouth opened. Her hands, usually quicker than any answer, hung at her sides. She backed into the washstand hard enough to rattle the basin.
-
-I pressed on because I had persuaded Kethra once. If I kept speaking, perhaps I could do it again. "I worked three weeks with two fingers bound and did not spoil another holding line." I held up my left hand and bent the two fingers to show her how well they worked. "When I asked to stop, the set went longer. I learned not to ask. I thought you valued readiness."
-
-Kethra's grip tightened on the slate. The chalk broke between her fingers. She flung the piece aside, took another, pointed at my hand, and wrote, *He did this? Your master?*
-
-"It was a correction. The fingers healed straight."
-
-Her signs came so fast that I lost most of the nouns. *Master* flashed once. *Wrong.* Something fierce about a door. Her hands cut the space between us, and her expression had become terrible.
-
-I stepped back until the bed frame touched my calves. "I did not accuse him."
-
-Kethra stopped.
-
-"I only explained the training. He threw me out when my voice made the exercises unprofitable. I should have told you about the nine days before the lesson. I thought it would sound like an excuse. I can take correction."
-
-The slate slipped from Kethra's hand and struck the floor flat. She looked at me, at the key on the table, at the open doorway behind her. Then she looked at her own hands.
-
-She backed into the passage.
-
-For several breaths she stood beyond the threshold, leaving the whole width of the doorway clear. When she came in again, it was only one step. She crouched, drew the fallen slate into the space between us, and wrote where I could read without approaching her.
-
-*My anger was at him.*
-
-She rubbed that out.
-
-*I frightened you.*
-
-"No, Archmage."
-
-Her stare made me correct myself.
-
-"Not greatly."
-
-Kethra closed her eyes. When she opened them, she wrote, *I should have stopped at “no limit.”*
-
-"I said I was able."
-
-*Did you want to make the call?*
-
-The proper answer was yes. It waited behind my teeth, polished by years of use.
-
-Kethra waited too.
-
-"I wanted to stay," I said.
-
-Something in her face changed, not softened exactly. She sat down in the doorway and took the new archmage seal from her pocket. On a clean slip of paper she wrote my room number and seven days of board, then pressed the seal into the paper, hard, until the college device stood up in relief. She put the sealed slip beside the key.
-
-The account would not balance. I checked it twice anyway.
-
-She pointed to the workroom below, then crossed her hands.
-
-"No more magic today, unless you require it," I said.
-
-Her eyebrows rose, asking rather than praising.
-
-"No more magic today," I repeated. This time I did not add a condition.
-
-Kethra nodded once. Then she pointed at the bed, at me, and held up one questioning finger.
-
-"One night," I said.
-
-She held up one finger in return.
-
-I expected her to explain tomorrow's rules. Instead she wiped the slate, drew a rough picture of the green pickle jar beside a furious little flame, and pointed toward the kitchen.
-
-Despite myself, I made a sound that would have been a laugh if my throat had permitted it. It hurt. Kethra's smile vanished at once, and she signed wait before reaching for the water jug.
-
-I almost apologized. I drank instead.
-
-At dusk she knocked on my open doorframe with a supper tray balanced on one hand. I had left the door open because closing it before I had decided to stay felt dishonest. Kethra pointed into the room and raised her brows.
-
-"Just inside the door, please," I said.
-
-She set the tray just inside, where I could reach it, and stepped away. No offense, no revised price. She signed good night from the passage and went down the stair.
-
-The bolt was plain iron. Its screws were newer than the door, their slots still bright. I closed the door and pushed the bolt home. It made one small sound.
-
-Later, footsteps passed twice in the corridor. Neither set stopped. I lay awake with the key under my hand and the bolt where I had left it, on my side of the door.
+She pushed the butter toward me. “Certainly.”

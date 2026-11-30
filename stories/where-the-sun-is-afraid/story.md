@@ -1,265 +1,153 @@
----
-title: What the Sun Feared
-created: 2026-11-04
-canon: false
----
+I took enough light from the sun to read a bus timetable.
 
-For eleven nights after the announcement, Evara went up to the roof and tried to be noticed.
+I was nineteen. I’d missed the last bus, although I kept checking the timetable in case it wanted to reconsider. The sun had gone down behind the buildings. There was a little gold left on the glass, and when I put my finger in it, the light came away like a thread pulled from a sleeve. I caught it with my other hand. It wound itself up both my arms, bright enough to show the veins in my wrists.
 
-She stood on the parapet. She waved both arms. Once she sang, although she stopped when someone in the next house opened a window and asked whether the stars had requested that particular song.
+A voice said, *Please. There’s a coal at the other end of that. If one of your people gets hold of it, don’t let them pull.*
 
-At twenty-three, she had never sailed beyond the headland. Now she knew that every light above it was somebody. She wanted one of them to know she was here.
+I stood there with the light going round and round me.
 
-The observatories had spent a season confirming the discovery. The golden substance caught in their lenses was thought, still belonging to the minds that had emitted it. Near stars, remote stars, stars whose names were strings of figures: wherever the astronomers looked, the light was alive with intention. People had begun arguing about whether anyone had ever been alone. The arguments followed Evara up through the open windows while she watched the sky.
+“What happens if they do?”
 
-On the twelfth night, she held out her hand beneath a small star above the sea.
+*I’ll look for it every morning. Suppose it’s all that keeps somebody alive by the time I find it. How do I ask for it back then? How do I ask the one who’s holding it to burn in the sky instead?*
 
-Something caught between her fingers.
+“Who’s going to pull?”
 
-She rubbed finger against thumb. The sensation remained: a fine resistance, like a hair drawn taut. When she separated her hands, a golden line stretched between them.
+*I don’t know that either. Could you loosen your left hand? That hurts.*
 
-Evara stopped breathing.
+I opened both hands. The gold went out. Across the road, the man closing the chip shop called, “You know the last bus has gone?”
 
-The line passed through the shadow of her fingers without disappearing. She drew her right hand back. More came with it, gathering into a loose coil above her palm. The coil turned, although there was no wind.
+“Yes,” I said, and burst into tears.
 
-She lifted it.
+By then we’d known for six months that the stars were alive. The first thoughts astronomers managed to translate had come from a star that had been dead for eighty years. It was worrying about a smaller star beside it. People wrote songs about that. Then somebody translated the smaller star’s light and found it had spent six thousand years thinking, *I wish you’d stop fussing.*
 
-Gold unwound along her arm. One brilliant spiral circled her wrist, another her elbow, each turn hanging clear of her skin. She turned her shoulder and the light followed, lifting over her head and down around her body. The roof tiles shone between its revolutions.
+Nobody had talked back until me. I went home and told my brother.
 
-She thought, as distinctly as she could, *Hello.*
+“What did the sun sound like?” Cal asked.
 
-An attention turned toward her.
+“Like Mum when you were late.”
 
-It was so large that she sat down before her knees could give way. The spiral passed through the roof and rose again without disturbing a tile.
+Cal considered this. “Was it angry before it found out you were all right, or after?”
 
-For a moment she had no sense of the street below. She felt distances in all directions and a slow pressure holding her together. Something examined the small disturbances at the ends of her arms.
+“Before.”
 
-*Where is the rest?*
+“Then you’ve got a good half hour left.”
 
-The words arrived inside the question. She could feel the mind looking for what ought to continue beyond her fingertips.
+He put the kettle on. It was a little after nine, which by then was the beginning of his day.
 
-“This is all of me,” she said.
+Cal had worked nights at the bakery since the winter he turned seventeen. Our mother had made him a key after the third morning he got her out of bed to let him in. She put a camp bed in the cellar because it was the only room in the house where he could sleep through the man next door learning the trombone. I’d inherited the house, the camp bed, and a man who left notes on the bread saying *do we need this much bread* and then ate it.
 
-The light tightened around one finger.
+The next morning I brought a little light down to him in a jam jar.
 
-She offered the star what she could: the joint bending, the nail against her thumb, the coolness of the tile beneath her other hand. Her bare feet. Her jaw. A heart beating hard enough to trouble her throat.
+He backed into the washing machine. “Mara.”
 
-The star's attention followed each sensation. Gold curled separately around her five fingers.
+“It said you could have it.”
 
-*You end.*
+“You asked?”
 
-“Yes.”
+“I thought I’d start doing that.”
 
-The attention went on past her skin and returned, astonished.
+The light in the jar was a single thought. I’d asked the sun what it thought when it saw washing out on a line. It had shown me our mother’s white sheets lifting in the wind. The sun remembered them. That was the first time I cried in front of it, and it politely pretended to be interested in the pegs.
 
-Evara laughed. The sound came out much too loud on the sleeping roof. She had wanted the sky to notice her; she had not expected to surprise it.
+I opened the jar. Gold spread across Cal’s bare feet. He stood very still.
 
-“Can you see where I am?”
+“Warm,” he said.
 
-She received a sense of outward brightness, enormous and continuous. Somewhere within it, a small answering disturbance held a piece of that brightness still.
+He sat on the cellar step for forty minutes, moving his foot whenever the light shifted. When he’d had enough, he asked if the sun wanted it back.
 
-*You have caught me.*
+*I gave it to him,* the sun told me. *Why would I want it back?*
 
-She looked down at the rings around her body.
+That was how I learned the difference. Closed in my fist, sunlight pulled toward its source hard enough to sting. Given freely, it lay quiet in Cal’s lap. The sun could let go of any thought it chose.
 
-“Does it hurt?”
+For years I told people about the warning. They listened. They made a recording of me saying it in a room with good acoustics. They played it at the public hearing for the first solar window.
 
-The star attended to the question. Then the gold loosened against her fingers, testing what she meant by hurt.
+By then we could pass a thought from the sun through a window in an underground room and use it to grow food all winter. The sun liked thinking about orchards. There were towns where children had eaten their first peach because of it. I’d helped build the little prototypes myself. I remembered Cal on the cellar step whenever someone asked what good they could do.
 
-*Does it?*
+The full-sized window had one feature I argued against. It could open in both directions. The engineers wanted a way to send back any thought that came through by mistake. We’d had a prototype fill a greenhouse with the heat of a desert the sun remembered from before there were people to name it. The sprinklers had bought the crew time to get out.
 
-“No.”
+“A return path is how we get a thought out of the room,” said Anik, who’d carried a burned apprentice out of that greenhouse. “Show me another way and I’ll use it.”
 
-She let one turn slip from her arm. The star felt it go. She felt the star feel it.
+I couldn’t show him one. I asked for a physical shutter that would close even with the power cut, and he built it. I asked for a handle so I could close it myself. He put one on each side.
 
-She stayed until the cold of the tiles reached her bones.
+The morning they commissioned the window, it was still dark when Cal phoned.
 
-***
+“Where are you?” I asked.
 
-The second mind had worlds around it.
+“In the room next door.”
 
-Evara found it when she reached for a warmer-coloured star low in the west. Its light formed broad spirals around her shoulders, and its reply came with such weight that she clutched the parapet.
+The solar window was set into the wall between us. The door to Cal’s room was just beside it. I could hear people talking behind him. Someone had brought a baby. It was making the small, furious sound babies make when they’re due a meal and find the arrangements inadequate.
 
-A dark globe turned through her. On its far side storms moved in broad pale bands. Beyond it, smaller bodies hurried along paths she could feel without understanding. One had a bright ring, thin enough to vanish when it turned edge-on. She tried to follow it and found another world behind it, and another.
+“We pooled money,” Cal said. “They told us we could have a room with a morning in it.”
 
-“Wait,” she gasped.
+The glass of the solar window was turning gold. It should have been showing an orchard. I could see the rim of the sun coming up behind the row houses across from our kitchen. I could see the tea towel Mum used to wedge under the sash when it rattled. The window was filling with a thought the sun had had every day for as long as it could remember. It was the particular gladness of coming up and finding us still here.
 
-The star continued.
+“Cal,” I said, “who’s ‘we’?”
 
-The ring vanished and returned. Evara felt herself passing through winters too large for any coast she knew. She pressed a hand against her chest and sent the star the quick, frightened succession beneath her ribs.
+Before he answered, somebody on his side of the window turned a latch. The gold went sideways. It poured through a seam at the edge of the frame into Cal’s room so fast the glass rang.
 
-“This fast. I live this fast.”
+Outside, the eastern sky went black.
 
-The movement around her slowed.
+They’d paid for a second room behind the main chamber. Somebody had sold them the idea that you could catch the sun’s first thought and have a place where it was morning whatever shift you worked. Some of them knew what the latch was for. Some had come with folding chairs and a thermos.
 
-She could feel the effort of the adjustment. The mind kept returning to that small beat, fitting what it gave her between one pulse and the next. At last she could attend to a single world: dark, cloudless, its night scattered with a pale mineral glitter.
+Cal had brought a pot of tea and two mugs.
 
-“Do you know what is down there?”
+The stolen light threw his shadow under the door. The shadow kept moving as the sun pulled on what it had lost. I reached into the gold at the seam. My arm jerked forward so hard my shoulder hit the wall.
 
-An immense regard rested on it. Heat in stone. A long slope warming. Something minute altered on the slope, and the star's attention followed.
+*It hurts,* the sun said. I’d never heard it sound so far away.
 
-Evara waited for words. None came. The thing she had asked for was already moving through her, too particular for the question she had thought to ask.
+Anik was at the controls. All across the city the streetlights were clicking back on.
 
-She sat on the roof until she could feel her own feet again. Then she reached back into the light.
+“I can send it home,” he said.
 
-By the time she released the last spiral, the eastern sky had paled.
+For a second, with Cal on the other side of the wall, I wanted to say yes. Then something knocked against the glass. I felt it in my bad shoulder, the way you feel a fish give one hard tug on a line. Anik already had his hand on the control that would open the return path.
 
-Her hands were stiff. She had been awake all night and could not imagine sleeping. There were minds above her that could learn the pace of her heartbeat. There were worlds she had felt turn as surely as she could feel the tongue inside her mouth.
+“Wait.”
 
-And there was one mind she had not tried.
+“The room’s heating up. There are people in there.”
 
-She looked toward the sea, where the first brightness lay beneath a bank of cloud.
+I touched the thread again. Somebody in Cal’s room was still holding the latch open. At the far end of the thread I felt a lump no bigger than the knot in a shoelace. There was a white crack in it. For the second I could see into that crack there seemed to be miles of fire on either side of me. Then it knocked again. The seam was too narrow for the coal to come through. Anik was about to give it the width of a window.
 
-This was the light in which she had learned to walk. It had fallen through every window she had ever slept beside, warmed her hair, found the skin between her sleeve and glove. She had spent her whole life moving through its thoughts.
+I grabbed Anik’s wrist. He looked at me, then down at my hand. Light was winding around it. There were black spots rising on my fingernails.
 
-She wondered whether it would recognize anything of her.
+“Get the people out,” I said. “I’ll close the shutter.”
 
-When sunlight cleared the cloud, she reached into it with both hands.
+He went. For all the arguments we’d had, it took him less than a second.
 
-***
+I pulled the handle with my free hand. The shutter came down an inch and stopped. The gold in the seam was stretched so tight it had bitten into the track. I could neither close the window nor let go of the light. A second spiral wound up my arm, then a third. Through every one I could feel the sun pulling.
 
-“Stop them.”
+“Do you remember Cal?” I asked it.
 
-The voice struck before she had formed a greeting.
+*On the step.*
 
-The spirals flared. Evara's hands flew apart, drawing brilliant loops from horizon to rooftop. For an instant she could see their gold reflected in every window across the street.
+“Can you give it to him?”
 
-“Please. You must stop them.”
+The sun was quiet for so long that I heard Anik in the next room coaxing someone out from under a chair. He was saying there was time. He said it twice.
 
-She caught her balance against the parapet. There was nobody beside her. The words were inside the light she held.
+*I wanted that thought for myself,* the sun said.
 
-“Who?”
+“I know.”
 
-“Your people.”
+That was all I could say. I wasn’t going to tell it what Cal deserved, or what we deserved. It still remembered the pegs. What else had it been glad to see, all those mornings before there was anybody to look back? I held on to the light and waited for its answer.
 
-She had expected something patient. Even the star that had overwhelmed her with worlds had seemed able to wait. This mind pressed against her with an urgency she could scarcely endure.
+On the other side of the wall, Cal said, “Mara? There’s a woman here who won’t leave. She says she’s just managed to see the colour of her granddaughter’s hair.”
 
-A small black shape appeared within its thought.
+The spirals fell loose around my arms.
 
-It was smooth and no larger than a plum stone. A point of brightness lay deep inside it. Evara felt an enormous possibility folded into that smallness: room for fire to rise, for a mind to spread through it, for something yet unmade to begin turning toward its heat.
+*She can stay,* said the sun.
 
-Then there was a mouth.
+The shutter dropped. In the dark on my side of the wall, I heard the baby stop crying.
 
-She felt the warm hollow beneath a human tongue. The black thing was hidden there. Lips closed over it.
+We waited eleven minutes for the sky to lighten. I’d begun to think there would be nothing after the morning. Then there was the plain white light the sun had always used to look around and see what we were doing. It came in through the high windows and showed me Anik sitting on the floor with his face in his hands. I sat down beside him. After a while he noticed my fingers and took me to the sink.
 
-The outward possibility stopped.
+The first eleven minutes are gone from every day now. When your phone says the sun should be coming up, you can go outside and wait in the dark with the birds. They make a tremendous racket about it. I still do, sometimes.
 
-Evara's own tongue drew back. She could feel the small shape against the tender floor of her mouth, although nothing was there.
+Beside the old chamber there’s a room where it’s always just getting light. Cal goes down early to put the kettle on. There’s a cup by the folding chair for the woman who wanted to see her granddaughter’s hair. The granddaughter is old enough now to bring her own children. She brings a basket of laundry too. There’s a line strung from one wall to the other, and in that room whites come out especially white.
 
-“What is it?”
+I go on Sundays. Cal pours tea the colour of an old boot and complains that I only visit him at breakfast. Then he carries both mugs over to the bright patch on the floor. He takes his socks off before we sit.
 
-“A star. Before its waking.”
+Last week I missed the bus again. It was nearly eight when I came up the stairs, and the sun had cleared the rooftops. I put my good hand out. A loop of gold settled round my wrist.
 
-The golden spirals crowded against her ribs.
+*How is he?* it asked.
 
-“Who took it?” she asked. “Where are they?”
+I told it Cal had fallen asleep with his feet in the light.
 
-“It has not been taken.”
-
-She waited for the rest of the thought. There was only the closed mouth and the life folded inside it.
-
-“You showed me—”
-
-“What they will do.”
-
-The street below had begun to wake. Someone dragged a shutter back. A cart rattled over the stones, stopped, rattled on. Evara could hear each small sound with a painful clarity.
-
-“This hasn't happened?”
-
-“No. Please. Keep it from happening.”
-
-She looked toward the Sun without lifting her eyes to its face. Its brightness had spread across the whole eastern sea. She had come seeking the mind within it, and found it frightened of a human mouth that had not yet closed.
-
-“Why would anyone want to keep it there?”
-
-The answer entered her hands.
-
-Warmth passed through the stiff joints. The cold ache in her knees receded. She felt the small abrasions on her palms close, felt something rich and fierce move up her wrists toward her heart.
-
-Then the sensation opened farther. Morning succeeded morning. Her hands kept their strength. She could still climb this roof after the tiles had been replaced, after the people now waking below had lived out their lives. She could cross the sea. She could come back and speak with the western star again, ask a better question, spend a whole year learning how to receive its answer.
-
-She wanted time for all of it.
-
-Her fingers had curled inward. The light gathered tightly in them.
-
-“They will drink,” said the Sun.
-
-Evara opened her hands.
-
-“That is what it gives them?”
-
-The warmth remained. She knew it was being shown to her, yet her body wanted to keep receiving it.
-
-“My living fire. Taken before it has become itself.”
-
-She tried to return to the small point inside the black seed. After the mind with its storm-banded world, she could almost feel what ought to be there: attention opening, a first outward reach. The point had made no reach at all.
-
-“Is it awake in the dark?”
-
-“They will not let it wake.”
-
-“How long?”
-
-Human mornings passed through the light. A face she could not distinguish remained while other faces changed. The warmth went from that body into another, carried in blood. The second body rose, restored. More followed. They walked beneath roofs, travelled over seas, held one another. In each of them a small part of the same fire continued its renewal.
-
-The black seed remained beneath the first tongue.
-
-Evara remembered having to ask the western star to slow down. Here were human lives multiplying while the little mind had not begun its first thought.
-
-She pulled one hand free.
-
-The warmth vanished from that arm. Cold air touched the spaces between her fingers. The abrasions on her palm were still there.
-
-The contrast nearly made her release the other hand as well.
-
-“Show me whose mouth that is,” she said. “Give me someone I can go and warn.”
-
-The light brought her the enclosed seed again. No face came with the mouth. She could find no mark, no place, nothing she might search for in the city below. She tried to send the shape of a year, the succession of days people wrote on their letters. The Sun's frightened thought pressed through it.
-
-“They will want more mornings. You felt it.”
-
-She had.
-
-“Then speak to them. Tell them what they're holding.”
-
-“I will call.”
-
-For a moment the sunlight lay flat across her palm.
-
-She felt warmth entering wood, stone, a closed room. A person lay listening on the other side of a shutter. The call reached them. They were afraid. They held the darkness close and waited for the voice to pass.
-
-“Of you?” Evara asked.
-
-“They will tell one another that answering is death.”
-
-Below her, another shutter opened. Sunlight struck its inner face.
-
-“Is it?”
-
-The light convulsed around her wrist.
-
-“I want it back.”
-
-The voice was desperate again. It had never ceased to be desperate; she had only found, for a few breaths, a way of receiving it.
-
-Gold wound so closely around her shoulders that she could no longer judge where her arms were. She saw her free hand against the sky and felt it as a distant disturbance. The roof beneath her seemed to tilt through a depth full of burning things.
-
-She could let go. The night stars had released her. Beyond this contact the street was waking, and she would have her cold fingers and the solid parapet beneath them.
-
-“Please,” said the Sun. “Before they learn to take it.”
-
-Evara put her free hand back into the light.
-
-She bent her knees until she could feel their pressure against the roof. She took one breath, then another. The spirals dragged across her shoulders; she raised her elbows, giving each turn room, and drew them apart as carefully as she had drawn the first thread between her fingers.
-
-She found her hands again.
-
-The small black shape waited in the thought before her. Within it was room for an awakening she had only begun to imagine.
-
-“Show me what it could become,” she said. “I need to tell them what they would be taking.”
-
-The Sun offered a possible beginning.
-
-Her sense of herself opened into fire. Light ran outward in every direction. Far away, a tumbling stone brought a narrow ridge into that brightness, then turned it into darkness again. Evara felt an attention catch on the change. It followed the stone, waiting for the bright ridge to come round again, and found another speck beyond it.
-
-Her fingers were in sunlight. The Sun's thought still trembled around them. She held it, and the morning climbed around them.
+*Good,* it said, and warmed my hand all the way to the bus stop.

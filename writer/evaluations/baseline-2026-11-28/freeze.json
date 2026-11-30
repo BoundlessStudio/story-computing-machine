@@ -1,0 +1,84 @@
+{
+  "recorded_utc": "2026-11-28T22:18:36+00:00",
+  "recipe": {
+    "writer_model": "gpt-6.2-sol",
+    "writer_effort": "high",
+    "reader_provider": "astra",
+    "initial_drafts": 3,
+    "max_drafts": 5,
+    "mode": "causal-repair",
+    "brief": "premise-stakes"
+  },
+  "models": {
+    "writer": {
+      "provider": "astra",
+      "model": "gpt-6.2-sol",
+      "argv": [
+        "exec",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "-s",
+        "read-only",
+        "-m",
+        "gpt-6.2-sol",
+        "-c",
+        "model_reasoning_effort=\"high\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--json"
+      ],
+      "cli_version": "codex-cli 0.171.0-alpha.13.2",
+      "identity_evidence": "Pinned CLI model argument. The event stream does not attest the serving model.",
+      "wire_format": "system_prompt + two LF + request text, encoded as UTF-8 on stdin"
+    },
+    "reader": {
+      "provider": "astra",
+      "model": "gpt-6.2-astra",
+      "argv": [
+        "exec",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "-s",
+        "read-only",
+        "-m",
+        "gpt-6.2-astra",
+        "-c",
+        "model_reasoning_effort=\"low\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--json"
+      ],
+      "cli_version": "codex-cli 0.171.0-alpha.13.2",
+      "identity_evidence": "Pinned CLI model argument. The event stream does not attest the serving model.",
+      "wire_format": "system_prompt + two LF + request text, encoded as UTF-8 on stdin"
+    }
+  },
+  "brief": "The reader these stories are for has said what he wants from one. He wants to be able to read it and make sense of it and follow along. He wants it to have heart. He wants it to make him laugh. He wants what people say to each other to make sense. He wants something consequential. Let the danger, wonder, or cost grow out of what makes this prompt distinctive and the choices its characters make. He wants it to build to a payoff. And he wants what the prompt promises.",
+  "size": 96,
+  "personal_prompts": 3,
+  "files": {
+    "writer/brief.md": "0bcf3597ba7e7254b563a6179d007a795bc3488172f6167a10f009d8f25fa9d2",
+    "writer/premise-stakes.md": "55e553c3e87133ac05461cb5ce817c034cc7386420b0729fab6a56b8b37d2afd",
+    "writer/causal-repair.md": "ea365ddd971b1ea775e7f392ac83578c09ee5abaeba58a6d4fcd632d328d5e2f",
+    "judge/repair-lost.md": "22f3201c476cc03549427372f473ab7181237b731d4df1bb3bd83a65d1f7da59",
+    "judge/reader-notes.md": "93120b6d3f6d8fdaa3e8149c970149feb3649cebe001688e2887734a558da230",
+    "judge/check-figures.md": "a797eab868633fbd5d719d56dce3db83ab40468716e7c25e6eb2da5ad5e8ecc8",
+    "judge/judge-0.md": "ede4eefa5250b0709d9e6ed47fc540ff4433a8fabc19b2bfe347589b578f0f77",
+    "judge/judge-8.md": "4b37e8b05b89c8e531d4646ada521860dca8d288728931d97e90183b4f220550",
+    "writer/baseline_trial.py": "2703b4a4f78daa2f7b2fba9c1f7d1b61d38c8c3dd5e383d86ac4fa7dd148d7e5",
+    "writer/engine.py": "22f373a40c149699cd03986b06a3c720e34e90b73e0478da0ce8470eddecb554",
+    "writer/flow.py": "44bfca3fb978c2b4983027d3825a04530f19141ec3ebe005e61583ac3d1db8f5",
+    "writer/brief_writer.py": "f51048e00a80dd35b0c9ab3e91ed38259eb307102ee4c6518438064fa3e70bec",
+    "writer/compare.py": "e97b59aacdc14f8ef30ceaf36ebf6b7cbe3675f7a9fa6b224212385926edcb02",
+    "judge/paired_reader.py": "55d3a5a8e02eefa202e4b4ed82a16bc04844df83fe1d4d9ba85e88366e1d5fd1",
+    "judge/top1.py": "ff5744cec222c8d64cfcf79fac6bc54df7cc5ddd2d3cf03533358a7390f0b10c",
+    "judge/reader_backend.py": "3df1469076667019e48bb81b2abf3ca4a58fc7e4a5f45a1740a7b11dd53f6677",
+    "judge/writer_tuning.py": "e42d44fffb5953335b129215bae925e6487bb6f1e173e6fa4949795be47d9bc8",
+    "writer/evaluations/premise-stakes-full-2026-11-27/release.json": "df9f59dc8004242fccfd2071a1e0ffd97513b2fdf0eb6408c521742814c27dc0",
+    "writer/recipe.json": "d7ed3dc78e6bd1ede24cd1a396432330f36bc072288ef4779a5c2935d175b07f",
+    "writer/evaluations/baseline-2026-11-28/PROTOCOL.md": "9d16ed2152ec59e26d29606ef74cca1e61a0dc160746b4a0dbaf3d138930ffca",
+    "writer/evaluations/baseline-2026-11-28/prompts.json": "69c082783a0a16001010869cdc6416ac7e3c2596babba99b2e16dea34c396ab5"
+  }
+}

@@ -1,533 +1,193 @@
----
-title: The First Shadow of Aetherveil
-created: 2026-10-28
-canon: false
----
+Princess Iona set out to steal five minutes of darkness for her brother’s birthday. He was six and wanted to see a star. He’d asked their mother for one and been given a diamond with five points, which struck Iona as the sort of answer you got when you asked a queen for something she couldn’t buy.
 
-On the six-hundredth anniversary of the night that did not end, Princess Orienne stole a map of the morning.
+The moon hung above the highest tower in Aetherveil, close enough that the old kings had built a stair up to it. From the street it looked as smooth as a pearl. Up close it had seams.
 
-It was considerably older than the maps she was allowed to study. Those were round, with Aetherveil at the center and seven royal towers at the edge. Roads beyond the towers curved back into the city, as roads always did. This map had corners. One was marked EAST, and beneath that, in small, unembarrassed letters, sunrise.
+Iona had brought two screwdrivers, a coil of rope, and a black velvet curtain she intended to throw over whatever part of the moon was responsible for the light. She was still trying to identify that part when someone inside said, “Could you scratch my nose?”
 
-She folded it into her sleeve before her mother came to fetch her.
+She dropped a screwdriver. It struck three steps on its way down, giving her plenty of time to think of a reply.
 
-“Your hood,” said the queen.
+“Where is it?”
 
-Orienne put it up. The white fur made an excellent hiding place for several lockpicks, a pencil, and the blue ribbon that ought to have been holding her hair away from her face.
+“Little to your left.”
 
-Her mother removed the ribbon from the fur and held it out.
+Her fingers found a slot in the silver. She pushed one through and touched warm skin. Something inside sighed with a pleasure so ordinary, so much like her brother having his hair washed, that she nearly pulled away.
 
-“The Council will be watching.”
+“Thank you,” said the voice.
 
-“They've watched me do my hair before.”
+Iona put her eye to the slot. A man sat inside with his knees drawn up. At first she took the marks on his arms for veins. Then one of them moved, a thin line of red and gold that widened and faded, like the horizon in a painting of sunrise.
 
-“They will be listening.”
+“Who put you here?”
 
-That was worse. This year, for the first time, Orienne was to stand beside the crown and say the words her mother said every anniversary: *As it was freely given, so shall it remain.*
+“The first king. You asked me that last time.”
 
-She knew them. Everyone knew them. Children sang them while they skipped between the pale squares of the streets.
+“I’m Princess Iona.”
 
-From the balcony, Aetherveil rose around them in snowy tiers. Blue roofs pierced the glittering sky; bridges hung on braids of light between towers whose carved beasts wore soft white caps. Far below, a pastry seller was sending little hot parcels up to the windows in baskets. Every balcony had its blue-and-gold banner. Even the snow falling beneath the immense, motionless moon seemed dressed for the occasion.
+“Which one?”
 
-Nothing in the city had a dark side. Light entered under doors, gathered beneath tables, made a silver seam inside a closed fist. The queen had once demonstrated this to Orienne when she asked why the horses in an old picture had black shapes beneath their feet.
+“How many have there been?”
 
-“Shadows,” her mother had said. “A thing the moon keeps from us.”
+“Four. You’re the first to bring tools.”
 
-She had sounded exactly as she did when she spoke of fever.
+His name was Leth. Before the tower and the palace and the white avenues, when Aetherveil was a collection of houses at a bend in the river, it had been his work to carry its sun down into the west each evening and back up in the east. Within the cage she could see the little gold coal he held against his chest. Its light passed through him and struck the silver walls and came out over Aetherveil as the light she had known all her life.
 
-Now a shout rose from the square. A little boy had climbed a banner pole and lost his hold. The queen lifted two fingers. A ribbon of light uncoiled from the nearest spire, caught him around the middle, and lowered him into his father's arms. Applause traveled up the streets.
+One evening something had followed him down into the dark. He called it the Hound. It had swallowed the lamps in three villages as it learned to hunt him. The founder of Iona’s house had offered him a silver refuge and the use of a sally port in the eastern wall at dawn.
 
-Her mother gave the boy a small, private wave. Orienne loved her so much in that moment that she nearly put the map back.
+“He shut the door behind you,” Iona said.
 
-The bells fell quiet enough for her to hear the moon-song, that low, beautiful note which had been sounding before her grandmother was born. Soon the choirs would take it up, and the queen would put her hands on the seven-pointed crown, and Orienne would swear that nothing must change.
+“He did. I was grateful for the first minute or so.”
 
-“I'll meet you in the hall,” she said.
+Iona ran her hands down the seam. The keyhole had been polished by use.
 
-Her mother looked at her boots.
+“You can open it,” Leth said. “If you do, I’ll need to get this to the eastern wall. That’s where I always set it on its way. From there it can find the horizon itself.”
 
-“Use the stairs.”
+“And the Hound?”
 
-“Of course.”
+“It’s still below us. Sometimes I hear it licking the bottom step.”
 
-She did use the stairs. After the first window, she had to make them herself.
+Iona looked down. Even the gutter at the foot of the tower shone white.
+
+“Will it come for you?”
+
+“It follows the brightest thing it can see. While the sun’s small enough to hold, it’s small enough to swallow.”
+
+For a moment Iona could hear only the wind tugging at the curtain she’d brought.
+
+“Did my mother ever come up here?”
+
+“Yes,” said Leth. “She used to read to me.”
 
 ***
 
-Royal light was easy to persuade into steps. Orienne had learned that at eleven, after the third attempt to keep her out of the roof gardens. Usually she needed only six or seven.
+Queen Sera was having breakfast. It was the middle of the night, which in Aetherveil was as good a time for breakfast as any. Iona laid the curtain across the other place setting.
 
-This time the stair went up until the city became a jeweled clasp beneath her.
+“What happened to the books?” she asked.
 
-The old chart showed a narrow line between the observatory and a mark on the moon. She had thought it might be a surveyor's measurement. At the observatory's map table, beside a little brass globe on an iron spike, she had unfolded it beneath stone arches lashed together with royal light. There she had seen that the line was labeled *door*.
+Her mother set down her toast.
 
-The light had answered her hand.
+“You got up the tower.”
 
-She climbed with her white cloak pulled tight and her eyes on her boots. The steps were translucent. Somewhere beneath them, seven towers shone through a great thickness of air. Snow swept sideways past her; higher up there was no snow and no wind, only the enormous moon-song entering through the soles of her feet.
+“The door has a lock. The window has a latch. You’ve spent a lot of money on the wrong one.”
 
-The moon had a seam.
+“I was twelve when I found him,” Sera said. “I read him every book I had. He liked the one about the pig who became an admiral.”
 
-She could see it now: a fine gold join running around its white surface. Beside it was an indentation the shape of a hand. She put hers against it.
+“It was a very good book.”
 
-The note stopped.
+“It was appalling. The pig could swim. It solved every problem.”
 
-In the silence, a section of the moon swung inward.
+Iona sat down. “Why did you stop?”
 
-Orienne stepped through and saw a hand bigger than the palace gate.
+“Because I turned sixteen and my father took me down to see the Hound.”
 
-Its palm lay upward on the floor. Beyond it, knees rose into the white brilliance. There was a chest, a throat, a face bowed between vast shoulders. Stars moved slowly beneath deep-blue skin. The being's hair flowed upward in pale strands, though there was no wind here either.
+Her mother took a key from a chain around her neck. They went together to a cellar under the tower, where a grate opened onto the lowest flight of steps. The moonlight reached all the way down. On the last tread, a little pool of it rippled. Something underneath had put its tongue through.
 
-Seven bands of gold held him. One crossed his throat. Orienne followed it with her eyes until it passed through the wall, and understood that she had climbed beside it all the way from the city.
+Iona backed into a shelf. Jars rattled.
 
-The being opened his eyes.
+“Your grandfather used to tell me I’d get accustomed to it,” Sera said. Her fist had gone white around the key.
 
-They were the color at the heart of the queen's brightest light, too fierce to look at directly.
+Iona watched the tongue come up again. It scraped the stone clean of light. A second later the moon filled the spot back in.
 
-“How long?” he asked.
+“It can’t eat the moon from down there,” she said.
 
-Orienne had to swallow before she could answer.
+“The silver holds.”
 
-“Since what?”
+“Would it hold from the inside?”
 
-He lifted one finger. The gold band tightened. Far below, through the white curve of the wall, a bell rang once and faltered.
+Her mother turned to look at her.
 
-“Since they closed it.”
+Every year on Founder’s Day, the queen stood on the palace steps and opened her crown. It was hinged like a walnut. Inside lay a piece of the first evening, which the founder had pinched off Leth’s sun before he shut the door. For the length of a hymn, the queen held it up and the city turned gold. As a child, Iona had thought everybody cried on Founder’s Day because the hymn was so long.
 
-“Six hundred years.”
+“That piece is brighter than anything in the city,” she said. “We could put it in the cage. The Hound would stay at the slot as long as it could see the gold. Once Leth gets to the wall, we open the door and let it go in after the crown.”
 
-His finger came down.
+“And if it sees a light in somebody’s window while we’re getting the crown into place?”
 
-She had never heard the moon draw breath before.
+Iona had been thinking about the street. She knew how many children slept on the flat roofs in summer. She knew which bakery would already have its ovens going.
 
-“Who are you?”
+“Then tell them before we open the door,” she said.
 
-“The Dayfarer.” His gaze went to her sleeve. “That was my sky.”
+Sera looked back through the grate. “I can still make a case for leaving him there.”
 
-The edge of the chart had slipped out. She drew it free, unfolded it, and held it up with both hands. His face changed at the sight of it. Not toward her; he scarcely seemed to see her now. He was looking at a little ink sun.
+“For how long?”
 
-“You know this place?” she asked.
+The tongue came up. Neither of them moved.
 
-“I've carried the moon through it.”
+“At twelve,” her mother said at last, “I promised him I’d come back with the key when I was queen.”
 
-“But the moon doesn't move.”
+She opened her hand.
 
-“It did.”
+***
 
-She looked around the white chamber. The moon-song was beginning again, a thin sound behind his closed teeth.
+It took until the following evening to get every ward captain into the palace and send them home with instructions. One came back to ask whether a lit pipe counted as a flame. Another wanted it entered in the minutes that he had asked for the eastern stair to be repaired eleven years ago and could hardly be blamed for its condition now. The bakers wanted to know how long their oven doors would have to stay shut. Iona said she hoped about an hour. They told her with some feeling that they hoped so too.
 
-“They say you gave us your light.”
+At the appointed bell, the bakers shut their ovens. Lamps were snuffed in the boats along the river. In a house just below the eastern wall, Iona put her brother to bed with his diamond on the windowsill.
 
-“I gave your king light to fight by.”
-
-“And then?”
-
-He turned his wrist. The band bit into the stars beneath his skin. In the city, one of the towers brightened.
-
-Orienne's face grew hot inside the fur.
-
-“What were you fighting?”
-
-“Something hungry. It followed me here.”
-
-“Is it gone?”
-
-“Listen.”
-
-She heard the great held note, and beneath it her own quick breathing.
-
-“The sky is still,” he said. “So is the thing inside it. Your king stopped our pursuit in the middle of a stride.”
-
-Beyond the opened door, the moon was fixed above Aetherveil. Of course it was. She had never questioned that. She had questioned tutors, locked doors, the tedious lists of suitable visitors. She had thought herself very good at it.
-
-The Dayfarer moved his hand again. He placed it edgewise between her and the white wall.
-
-Something dark crossed her glove.
-
-Orienne jerked back. The shape moved with his finger. It had a clean edge, and through it she could still see the stitching on her glove.
-
-“A shadow,” she whispered.
+“If I see one first, can I name it?” he asked.
 
 “Yes.”
 
-She slipped off her glove and put her bare hand into it. There was no pain. The skin cooled a little. Then he lowered his finger, and it was gone.
+“I’m going to call it Horse.”
 
-“Can I open this?” she asked.
+Up at the moon, Sera set the open crown on the top step. Its light made the silver look thin as paper. Iona spread her curtain over it. Then she put the key in the lock.
 
-For the first time he looked fully at her.
+Leth came out on his hands and knees. He straightened by degrees, stopped halfway, and turned to look back at the space he had just left.
 
-“The crown closes the circle. Open it and the sky can move.”
+“I thought I’d have something to say,” he said.
 
-“And the hungry thing?”
+Iona handed him the clay pot they’d brought to carry the coal. He tipped it in and put on the lid. The moon went out.
 
-“The Hollow Star will wake.”
+A finger of gold escaped between the curtain and the stair. It caught the toe of Iona’s shoe and threw its shadow halfway up the silver door.
 
-“You would bring it down on us.”
+Far below, claws clicked once on stone.
 
-“I would take it toward the sun. It has burned there before.”
+Iona wrapped the crown in the curtain and carried it into the moon. Leth took the stairs, slow at first and then faster as his legs remembered what to do. When his footfalls reached the bottom, Iona pulled the velvet away.
 
-He looked at the little ink sun again. She followed his gaze. The map gave her no idea of how large it was, or how hot, or how far a wounded being might have to carry a star.
+Iona stepped out and Sera pulled the door shut behind her. Gold poured from the slot down the far wall of the tower. It fell across the rooftops, caught in weather vanes and window glass, and ran down the river in a sheet. Claws scraped up the far wall. Iona took three steps down before she heard them again. This time they were above her.
 
-“Would we be safe?”
+The Hound was coming down the side of the tower toward the slot. She saw it first as four places where the stone disappeared. Then its shoulder slid across the slot, cutting off the gold, and its head swung around the stair. She saw the mouth, with whole lamps still burning deep inside it.
 
-He was silent long enough that she knew he could have lied.
+Across the city a square of orange appeared.
 
-“I have been burning for six hundred years,” he said. “I don't know what I can still do.”
+Someone had opened an oven. Iona could see a woman in her nightdress standing in the bakery doorway with a pan in her hands. The Hound turned its head. The pan hit the pavement. Someone inside slammed the oven shut, but a coal had rolled out into the street, and the Hound was already on the parapet looking down.
 
-Orienne refolded the chart. Her fingers would not make the old creases lie flat.
+Light flashed from the top of the stair.
 
-“Then why should I let you out?”
+Sera had opened the door and fetched the crown out of the cage. She was holding it above her head. The Hound swung toward her. It came so fast Iona saw the iron rail bow before she heard it break.
 
-“Because I want to go.”
+Her mother hurled the crown through the open door. The Hound went after it. Its flank struck Sera and sent her over the side.
 
-She looked up sharply.
+Iona caught her by the wrist. Her knees hit the stair. In the cage, the crown skittered over the floor, spilling gold in all directions. The Hound put one paw on it and lowered its head.
 
-He was waiting, his vast hand open on the floor.
+“Key,” Sera said.
+
+Iona hauled until her mother got an elbow on the stair, then a knee. The light inside the moon narrowed to a wedge. The Hound had the crown in its jaws. Iona threw herself at the door. It caught on something soft that moved. She braced one heel against the lip of the top step and leaned into it. From inside came the sound of the crown folding shut.
+
+The door gave. Iona turned the key as the last gold went out.
+
+Darkness covered the city. Below her, her mother was breathing in little hard gasps. Iona found her hand on the step.
+
+“Can you see him?” Sera asked.
+
+Iona looked east. For a long moment there was only the knocking from inside the moon. Then she saw a pale seam low between the mountains. It widened. Far off, the eastern wall came into view, and there was Leth standing on it with the empty pot between his feet.
+
+For six hundred years the towers of Aetherveil had shone white. Now their eastern faces went pink, one after the other, all the way down to the river. People came out into their streets. On a roof, someone had left a blue blanket out to dry. Iona had passed it a dozen times that week and would have sworn it was gray.
+
+Sera touched her bare head. Then she began to laugh, so quietly Iona felt it through their joined hands before she heard it.
+
+“What?” Iona said.
+
+“I have to tell the council I fed the crown to a dog.”
+
+Iona sat down beside her. Together they watched Leth climb off the wall and disappear among the people coming out to meet him.
 
 ***
 
-Her mother was waiting in the Gallery of Gifts.
+That evening Leth went down to the river to fetch the sun. He had acquired a coat, a hat, and three separate parcels from the bakers. As the light went down with him, people began setting lamps in their windows. The moon stayed dark above the tower. Iona had gone up at noon to listen at the slot. She’d heard the Hound turn three times on the silver floor and settle.
 
-All the portraits were lit. Here was the first king, whose lifted palm supported a painted moon; here the great-grandmother who had taught the light to mend a broken bone; here Orienne's grandmother with a golden bird on her wrist.
+She took her brother out onto the roof. He moved carefully at first, holding her hand with both of his. When the first star came out he had his mouth open for so long she thought he’d forgotten what he meant to call it.
 
-The queen stood beneath that last portrait.
+“Horse,” he said finally.
 
-“The song stopped,” she said.
+A second star appeared a little to the left.
 
-Orienne shut the door behind her.
+“Also Horse,” he said.
 
-“You knew.”
-
-“Yes.”
-
-She had rehearsed questions on the descent. The simplicity of that answer took them all away.
-
-“Grandmother?”
-
-“She taught me how to hold him.”
-
-Orienne looked at the golden bird. She remembered it flying out of the old woman's hands at dinner, landing on the rim of her cup, dipping its tiny, shining head.
-
-“All of you?”
-
-“All of us who wore the crown.”
-
-“And you were going to make me say it was freely given.”
-
-The queen crossed to a cabinet Orienne had never seen opened. Its lock was ordinary iron. Her mother wore the key against her skin.
-
-She brought out a book with a warped leather cover and put it beneath the portrait of the first king.
-
-“Read it.”
-
-“I have read his account.”
-
-“You have read the account we give the city.”
-
-The pages smelled of dust and something sharp, like the inside of an old silver box. Orienne bent over a drawing. Seven unfinished towers. Houses she recognized beneath them. Above the houses a shape had been scratched into the paper so fiercely that the pen had torn through.
-
-In the margin: *It took the northern stair and all who were upon it. No bodies. No fall. There is no place now where the stair was.*
-
-She turned the page.
-
-The Dayfarer had told the king that sunlight could destroy his pursuer. In an earlier passage, a strip of its darkness had been caught by the sun and burned away. He meant to drag the whole thing into it. The king had watched him falter above the roofs. He had watched the shadow reach for another street.
-
-*He held out his hand to cover us,* the king had written. *I took the light he offered, made a circle of it, and closed the circle on his wrist. At once the devouring stopped.*
-
-The next lines were darker, written with a newly dipped pen.
-
-*He says there could have been a dawn. I have three daughters. I could not spend them on could.*
-
-Orienne sat down.
-
-Her mother let her read the rest. The sleeping horror. The towers completed around the seven bindings. The roads that began to return travelers to their own gates as the enchanted sky closed over the city. The first king's instructions to his heir.
-
-And, several pages later, in a careful ornamental hand, the account for the city.
-
-“He saved them,” Orienne said.
-
-“Yes.”
-
-“The Dayfarer saved them.”
-
-The queen drew the book closer, but did not shut it.
-
-“He was stronger then. You saw what remains.”
-
-Orienne remembered the stars paling around the golden bands. A tower flaring as he tried to lift his hand.
-
-“We could give him back the light.”
-
-“What remains of it. He cannot have back what we have spent.”
-
-Below them the celebration continued. The choirs had recovered the note. People were singing the little song about the moon's generosity. Her mother had sung it when Orienne was small and ill, holding a cool cloth to her forehead.
-
-She bent over the book again, looking for something the queen had missed. A different way out. A later entry that said the danger had died. The king's pen scratches remained what they were.
-
-“Why didn't you tell me?”
-
-“Because for twenty-one years you have looked up at the moon without fear. I wanted you to have that.”
-
-“What did you think would happen when I wore the crown?”
-
-Her mother lifted the crown from her head.
-
-Without it, her hair sprang loose above one ear. Orienne had a foolish urge to smooth it down.
-
-The queen set the crown on the open book. Seven golden points surrounded a clear blue stone. A fine join ran through the gold beneath it. On the stolen chart, beside the moon's door, Orienne had seen a drawing of that circle standing open.
-
-“I thought you would look at the people you loved,” her mother said, “and know why we do it.”
-
-Orienne looked through the windows at a thousand light-filled rooms. She could see the pastry seller now, perched on his stool with a cup between his knees. His empty baskets bobbed above him.
-
-She remembered the little dark shape on her glove.
-
-“Did you ever open the book hoping you'd find a way?” she asked.
-
-“Every year.”
-
-That hurt more than an excuse would have.
-
-Her mother reached to close it. Orienne caught the crown before the covers met.
-
-“Orienne.”
-
-She backed toward the window. Her mother's face changed.
-
-“Give it to me.”
-
-The queen reached out. Light rose around her wrists.
-
-Orienne jumped.
-
-The crown was hot against her chest. Steps flared beneath her boots, answering before she could shape them properly. She landed hard on one knee, slid, caught the next step with her heel, and ran toward the observatory.
-
-Behind her, her mother called her name again.
-
-***
-
-There were children on the observatory terrace, waiting to sing the moon's blessing. When Orienne came over the parapet, their choirmaster made the pinched face of a man who had been presented with a princess at an inconvenient angle.
-
-“Your Highness, we were told—”
-
-“Take them down. All the way to the square.”
-
-He glanced at the crown in her hands.
-
-“Now,” she said.
-
-He gathered the smaller children first. An older girl stayed to collect the sheet music that was blowing from the benches.
-
-“Leave it,” Orienne said, more sharply than she intended.
-
-The girl let it go. White pages skated across the terrace.
-
-She crossed a short eastern roof walk to the bell tower. Inside, a ringer had his hand on the festival rope. Orienne pointed at the other one, unused so long that a spider had joined it to the wall.
-
-“The warning bell. Tell them to get off the bridges. Under stone, away from the towers.”
-
-“What is coming?”
-
-She gripped the crown until its points hurt her palms.
-
-“The moon is going to set.”
-
-He stared at her. Through the doorway, she could see the last choir children hurrying under a stone arch. The people on the northern stair had been standing on stone, too. She had told them where to go as if she knew a safe place.
-
-“Ring it, then get down,” she said. “Don't wait for me.”
-
-After a moment he took the rope.
-
-The bell's first stroke made people stop dancing. By the third, the square was emptying. Old instructions outlived their reasons; mothers hauled children toward doorways, and the pastry seller dropped his cup and ran.
-
-Orienne crossed back to the observatory and climbed to the open platform above the great telescope. Her map table stood where she had left it, its iron spike piercing a small brass globe. She laid the chart beneath the spike. Snow had melted across the western corner.
-
-The crown's join was almost invisible. She put her thumbnail into it.
-
-Light ran over her fingers.
-
-The voice of the Dayfarer came through the metal, a note too low for words.
-
-“I have the crown,” she said, though she did not know whether he could hear her.
-
-She opened the clasp.
-
-For a moment nothing happened.
-
-Then the moon moved a finger's breadth toward the western towers.
-
-Across the terrace, the telescope cast a black bar on the snow.
-
-Orienne had expected fear. She had prepared herself to stand still through it. Instead she bent down, laughing once in astonishment, and touched the edge of the shape. It lay so precisely beside the brass instrument, copying every wheel and little handle. Snowflakes crossed it, each with a dark companion of its own.
-
-Below, someone screamed. A man was running from the shape attached to his boots.
-
-The moon moved again. Shadows spread from the spires in great blue blades. For the first time the carved beasts on the roofs had eyes full of darkness. Light slid off a thousand windows. Behind their glass, rooms grew deep.
-
-Orienne straightened.
-
-A piece of sky above the eastern roofs had lost its stars.
-
-The blankness widened. Its edge folded outward, and something like an immense head turned toward the sinking moon.
-
-The warning bell stopped halfway through a stroke.
-
-Its tower was gone.
-
-Orienne could still see the shape it had left in the snow on the adjoining roof. There was no falling stone, no rolling bell. Between two familiar buildings, a patch of stars showed all the way down to the street.
-
-Then a gold thread flashed across the gap. The bell-ringer swung at its end, clinging with both arms. It lowered him onto a balcony.
-
-The queen landed on the observatory platform.
-
-She was breathing hard. One foot was bare.
-
-“Close it.”
-
-Above the western towers the moon split along its golden seam. A vast hand came through. Fingers pushed against the white shell, and the Dayfarer's bowed head rose into the sky.
-
-The Hollow Star unfolded toward him.
-
-He struck it. Light passed through its darkness and came out scattered, like sparks blown from a fire. He struck again. This time the darkness closed around his hand.
-
-The golden bands stretched taut between his body and the seven towers. His face turned toward the observatory.
-
-The queen seized the crown.
-
-Orienne held on.
-
-“Look at him,” her mother said. “He can't.”
-
-She pressed the two ends of the circlet toward each other.
-
-The Dayfarer cried out. Light rushed from his shoulders down the bands. A blue-white roof spread above the city, forcing the Hollow Star upward. Its reaching edge slowed. Fold by fold, it began to close.
-
-Orienne saw it happening. The gap where the bell tower had stood would remain, but the rest could still be saved. The moon was drawing itself around the prisoner. His shoulders sank backward into the torn shell.
-
-Her mother was crying silently with the effort of holding the crown.
-
-“Help me,” she said.
-
-Orienne put her hands over hers.
-
-For an instant they held it together. The blue stone burned between their fingers. Under their feet she could feel the held note finding its pitch again.
-
-She could close it. Her mother would take the crown. They would go down into the frightened city together.
-
-The Dayfarer's free hand moved across the roofs. He turned it palm upward beneath the darkness, trying to lift the thing away from the people below. The band at his throat tightened. His hand fell.
-
-The clasp had opened the sky, but the bands still held him. The gold was drawing his light down into the blue stone. She would break the circle itself.
-
-Orienne pulled the crown sideways.
-
-“No,” her mother said.
-
-Orienne brought the crown down over the iron spike of the map table.
-
-The first blow cracked the blue stone. Her mother caught her wrist. Orienne put all her weight against the circlet, driving it down the spike until the circlet tore in two. A piece of the clasp snapped free and hooked in her cuff.
-
-The crown came apart.
-
-***
-
-Every light in Aetherveil went out.
-
-For one heartbeat Orienne could see nothing. Her mother's fingers were still on her wrist. There was a small, animal sound, and she realized she had made it.
-
-Then the light rose.
-
-It streamed out of the broken crown, out of the seven towers, out of the golden birds and jeweled windows and doorway lamps. The bands tore free of the spires and whipped upward. Light poured into the Dayfarer's skin. The stars along his arms flared, but many of the faded points in his chest stayed gray.
-
-He pulled his trapped hand out of the Hollow Star.
-
-This time the darkness tore.
-
-The roof beneath Orienne lurched. Without its bands of royal light, the observatory's high arches were falling apart.
-
-“The stair,” she said.
-
-Her mother lifted a hand. A few sparks died against her fingertips.
-
-Orienne caught her elbow and pulled her toward the ordinary stone steps. The map table tipped behind them. Paper, brass globe, broken crown slid out into the sky.
-
-They stumbled down beneath the great telescope. Through its open shutters, Orienne saw the Dayfarer turn toward a clear path above the western mountains. The Hollow Star was between him and the east.
-
-He could have gone west. For a breath his whole body leaned that way.
-
-Then the darkness bent toward the roofs again, and he turned back.
-
-He passed low over Aetherveil. His hair streamed through the spires; his open hand swept the remaining white shell of the moon aside. The Hollow Star followed him, lifting its reaching folds out of the streets. He drew it upward, away from the houses, and east toward a narrow, unfamiliar line along the mountains.
-
-Orienne stopped at the lower terrace door. Her mother struck her shoulder from behind, unable to stop quickly enough.
-
-“Move.”
-
-“Look.”
-
-The line was red.
-
-She had seen red lanterns, rubies, blood on her skinned knees. This was a color spread along the very edge of the world. It stained the snow on the highest roofs. Above it the stars were growing pale.
-
-The Dayfarer seized two folds of the Hollow Star and pulled them around himself.
-
-Orienne lost sight of his face. Only his arms remained outside it, bright as the old moon, holding the darkness tight. He dragged it toward the red line. The sky went with him. Stars slid above the mountains in long, slow arcs.
-
-The terrace split.
-
-Her mother shoved her through the doorway. They fell together onto a landing as the outer stones broke away. For a while there was only the crash of the telescope overhead, and the queen's weight across Orienne's legs, and dust that tasted of old plaster.
-
-They crawled toward the next flight. Through the place where the terrace had been, an enormous brightness was rising.
-
-The Hollow Star's outer edge touched it and burned.
-
-The Dayfarer held on.
-
-Darkness writhed around his shoulders. A long strip came loose and reached backward across the sky. He caught it in one hand, reeled it in, and carried it forward with the rest. Orienne could see the whole terrible shape now, outlined against a round blaze climbing free of the mountains. It was larger than the city. It closed around the Dayfarer, swallowed his light, and for an instant made a black wound in the rising sun.
-
-Her mother held her so tightly she could hardly breathe.
-
-The black shape shrank.
-
-Its edges burned inward. Something bright moved inside it. The last trailing fold lashed once above the mountain and was pulled into the blaze.
-
-There was no darkness left there.
-
-Orienne waited for a hand, a face, any sign of him.
-
-The sun rose another fraction. Gold filled the shattered doorway. Warmth touched her cheek.
-
-“There,” her mother said.
-
-High above the new light, a figure was climbing. One arm shone. Where the other had been, a few stars followed him like scattered beads. He turned slowly as though testing the freedom of the air.
-
-For a moment Orienne thought he was looking back.
-
-Then he went on.
-
-***
-
-It took them a long time to get down.
-
-The stairs ended two floors above the courtyard. Orienne gave her boots to her mother before they climbed out through a window and crossed a sloping roof. She went in her stockings. A cook and two guards had made a bridge of a fallen door. They pulled them through the last gap without bowing.
-
-Below, people were calling names. Some called Orienne's. She could not tell, in the confusion, what they wanted of her.
-
-The crown's blue stone lay in three pieces beside a drift of sheet music. She recognized the older choir girl's careful handwriting. The page was pinned beneath a roof tile; the song ended halfway down it.
-
-Beyond the ruined observatory, the city blazed.
-
-It had been bright all her life. She had never seen it like this. Every blue spire stood beside its own dark twin. Gold windows threw fire across the snow. The gap where the bell tower had stood was plain and terrible in the sunlight, and people were gathering at either side of it, staring across.
-
-Over the western mountains, the moon was setting: a small, pale curve, moving while she watched.
-
-Her mother stood beside her, one hand holding her torn sleeve closed.
-
-“It will be dark again,” she said.
-
-Orienne looked from the retreating moon to the sun. Between them lay a sky too large to fit on the maps she had been given.
-
-“Yes.”
-
-The queen said nothing more. She eased the broken clasp out of Orienne's cuff and held it in her palm.
-
-On the snow at their feet, two shadows reached across the courtyard.
-
-Orienne lifted her hand.
-
-A long dark hand opened.
+Through the open window below them came their mother’s voice. She had found the book about the pig. Leth was due back at breakfast, and she was practicing the admiral’s speeches. She had got his voice all wrong. Iona stayed on the roof with her brother until it was too dark to see his face and she could tell he was smiling by the way he said the names.

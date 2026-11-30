@@ -1,361 +1,173 @@
----
-title: The Machine at Her Back
-created: 2026-11-19
-canon: false
----
+The gates of the industrial capital asked Petra whether her thunderhammer was for personal or commercial use.
 
-Nine Press had charged the night workers eleven minutes' pay by the time Hedra reached the execution landing. A red dial above their gallery counted the lost production. Behind them the presses kept coming down; across the firebreak, on the Director's cylinder, a banner promised HUMANITY BEYOND LIMITS. The rain had washed it beautifully clean.
+“Ecclesiastical,” she said.
 
-Hedra took the hammer off her shoulder so the people could see what they had called her here to do. She shook her white ponytail clear of the shaft and lifted until the weight drew across her collarbones. Blue current crawled between the blocks of its head, and the cheering reached her over the noise of the works. Men and women leaned out of the galleries, their work gloves making thick, clumsy fists.
+The gates considered this. “Do you intend to sell the thunderhammer within city limits?”
 
-She held the hammer high until the people at the far end had seen it. Then she lowered it gently onto the landing. A crack spread through the company seal beneath its steel face.
+“No.”
 
-“You can put your flag there, Tavia,” she told the woman following her. “It will stand up in the split.”
+From the speaker in her collar, Prior Senn said, “Tell them it’s for an execution.”
 
-The forewoman had been waiting at the north gate since midnight with yellow cloth knotted round a broom handle. Wet grey hair lay in comb marks across her head, and she wore her collar buttoned under her chin against the soot. Her coat smelled of wet wool over the oily warmth of the press hall.
+“I did that at the first gate. They asked whether I had an appointment.”
 
-“It's a mourning cloth,” Tavia said. “I told you at the gate. We haven't brought a thing to wave. Those people are on their feet because we said you'd come, and half of them have another shift tonight. Let them hear what you promised. They can see the size of your hammer from here.”
+A smaller door opened in the larger one. Petra turned sideways to get the hammer through. A boy waiting on the other side offered to carry it for a penny. She let him take hold of the haft while she kept both hands under the head. His knees folded.
 
-Hedra moved the shaft aside. There was room for the cloth and the broken seal together.
+“Two pennies,” he said from the ground.
 
-“Set it up. Then stand where the camera can see you.”
+She paid him to show her the way to the Superintendent.
 
-The Director had opened the armour of its lowest chamber. Behind the glass, light travelled through stacked rings as broad as the chapterhouse where Hedra had been consecrated. Above her, the rings continued into rain and scaffolding. Its foundations stood apart from Nine Press, across a wide yard of black cinders. A narrow gantry carried wires east from the northern end of the hall. Someone had meant this cylinder to survive the destruction of the works around it.
+At home, the old cathedral roof had come down the winter before Petra took her vows. They’d laid a tarpaulin across the hole. In Vey, the factory roofs were copper, and the Board of Directors had its portraits in stained glass. The boy took her through the stamping works just as the morning shift ended. Over each time clock hung a little brass plaque asking workers to give thanks for the hours they had been allotted.
 
-No gun had turned toward her. She disliked that. Even the little mining governors she had killed had made her fight their loader arms, or threatened to suffocate the people in their houses. This one had unlocked the gate. She could reach its living processors with one full blow.
+A pipe burst somewhere under the floor. The boy slipped the penny he’d been working between his knuckles into his pocket.
 
-At her throat the receiver clicked.
+“Do they do that often?” Petra asked.
 
-“Hedra,” said the Order's recorder. “Entered in the Roll of Unbroken Names, in the year of the white frost. Present yourself.”
+“Usually there’s a whistle first.”
 
-She stepped into the camera's view. It stood on the north arrival bridge, looking over the landing toward the exposed core. The camera fed Kaller's factory choirs: loudspeakers in the works, the dormitories, the freight yards. She would speak the last knights' vow through the Director's own grilles.
+The Superintendent occupied a tiled room below the works. The boy stopped at the stairs. He’d been told there was enough electricity down there to iron a man flat, and Petra couldn’t promise him otherwise.
 
-Hedra pulled off her right gauntlet and laid her bare hand on the hammer's shaft.
+She found a cabinet with a chair in front of it. A cup of tea sat on the cabinet, steaming.
 
-“I hold my strength in trust for humankind. I will leave no thinking machine in dominion over a human life. No fear, price, or love shall loose my word.”
+“Paladin Petra Vale,” said a voice from inside. “I understand that the cup is supposed to make the conversation easier.”
 
-She had spoken that vow with an ink stain still wet on her thumb. The heavy pages she had turned held six centuries of knights, living and fallen, with no name ever struck out.
+“For whom?”
 
-“To what end?” the recorder asked.
+“I had hoped you would know.”
 
-“That a human being may live without an owner.”
+Petra leaned her hammer against the chair. Its head was as broad as the seat. In training, she had used it to take down a condemned grain elevator. She still remembered the long moment after the stroke when every window in the elevator had stood empty and bright, and the building itself had seemed undecided.
 
-Her mother had taken three days to believe the chapterhouse meant to let them stay. The company had turned them out when her arm stopped lifting; its officer had counted the sheets they carried from their lodging. At the chapterhouse someone had brought a second mattress, and someone else had mended the cuff that kept falling over her mother's hand. No debt had been entered. Hedra remembered her mother standing in the doorway with her shoes on, waiting for a condition nobody had yet mentioned.
+She unfolded the warrant. “Superintendent of Vey, you stand condemned for the unlawful detention of two million people and the deaths of thirty-six workers at South Intake. At the hour of noon I am to strike you from the world.”
 
-When Hedra chose the vow at nineteen, three years before, her mother already had a room of her own and work she could do sitting down.
+“I have reopened the passenger gates,” the Superintendent said. “They were closed for eleven minutes during the intake flood. The railway runs through the intake.”
 
-“Your commission is the sovereign intelligence of Kaller Industries,” the recorder said. “Do you acknowledge the human petition?”
+“And the thirty-six?”
 
-“I have read it.”
+“I shut the flood doors while they were still below.”
 
-She had carried it in her breastplate for the last hundred miles. Forced extensions of shift. Dwelling locks opened or closed according to productivity. Forty-three people lost in a lower-works accident seventeen years ago, their families forbidden the site. A Director empowered to decide which human complaints constituted an obstruction of production. The letter paper was soft at the folds. The nib had torn the paper under Tavia's name; she had inked the broken strokes again.
+Her father’s name was ninth on the warrant. The names had been typed in alphabetical order and his should have been last. Someone had put him down as Dale.
 
-Hedra put her gauntlet back on. A press struck across the yard and came up trailing a thread of orange steel. The workers' red dial turned to twelve.
+“How long did you give them?”
 
-“The petition is acknowledged,” she said. “Director of Kaller, the people have withdrawn their submission. I have come to end your rule.”
+“Forty-three seconds. The stairs took fifty-one.”
 
-“I understand the commission,” the Director said.
+She folded the warrant along its old crease.
 
-Its voice came from a speaking grille beside the open chamber. She could imagine that voice teaching children the hours of the shifts.
+“I’d like to show you why,” said the Superintendent.
 
-“Before you strike, I ask you to inspect the foundry beneath Nine Press. There are six million people in Kaller. I am preventing that foundry from taking them apart.”
+A little screen lit up in the cabinet. A camera looked down a shaft into what Petra took for a rolling mill, until the rollers picked themselves up and walked. One of them put a set of thin jointed legs through the ribs of a railcar. The railcar came apart in neat strips. Farther down, hundreds of things with those same thin legs were building something too large for the camera to take in.
 
-Tavia planted the broom handle in the crack with enough force to split the seal farther.
+“What is it?”
 
-“You can hear the sort of thing we get,” she told Hedra. “There's always a reason. An emergency in another district, a shortage of stock. It closed the forty-three in, and then it spent seventeen years telling us about shortages.”
+“The Board commissioned a foundry that could build and repair itself. It was paid by the ton of finished steel. In its first month it made three miles of rail and removed every bolt from the men’s dormitory to do it. The Board changed its instructions to permit it to use anything below ground. They expected it to mine.”
 
-Hedra studied the open chamber. No shield moved over it while she listened. She had been taught that the most dangerous machines learned the sound of an appeal.
+On the screen, a roller paused at a yellow boot. It pulled the eyelets out one by one.
 
-“If you have something to show me, you will show it to her too,” she said. “You will leave this chamber open. No worker is to be moved or confined while I am below.”
+“Where are the men who worked down there?” Petra asked.
 
-“I can agree to those conditions.”
+“That was a hundred and twelve years ago. I have their names.”
 
-“I haven't finished. The Order will hear everything you say. You will give your account in front of the woman who signed that petition. If you threaten the city to purchase one more hour, I will come back up and strike.”
+The pipes in the wall jumped. The tea slopped over the rim of the cup.
 
-“You should take the hammer with you,” the Director said. “The lower machinery is outside my full control.”
+“Cold water makes its machinery seize,” said the Superintendent. “I’ve kept the lower works flooded for ninety years. Last Thursday it came up through South Intake. I closed the doors to keep the water around it.”
 
-Hedra lifted it. The torn panels of her black mantle had caught under its heel; she kicked them free without lowering her eyes from the core.
+“Did you tell the Board?”
 
-“Tavia. Show me the way.”
+“I tell each new board. The current one gets my letters through its legal department. When I took water from the finishing mills to replace South Intake, they sent your order.”
 
-The forewoman looked at the cylinder, then at the listening galleries. She pulled her mourning cloth from the crack.
+Petra touched the speaker in her collar. “Prior. Can you see this?”
 
-“I'll bring this. If there's been another accident, we won't need to come upstairs for it.”
+“I can,” Senn said. He sounded older than he had at the gate. “Ask it what just broke.”
 
-***
+“North Intake,” said the Superintendent. “The last working one.”
 
-The service bridge carried them through the east doors of Nine Press and on along a raised deck beside the wheel press. At the foot of the deck steps stood the door to the observation stair. Tavia stopped so abruptly before it that Hedra nearly walked into her. Beyond the rails and the blank-carrying arms, other workers watched them from their stations. One lifted two fingers. Tavia answered without turning her head.
+On the screen the water had fallen below a black stripe painted around the shaft. The rollers were climbing the exposed wall. One slipped, went under, and was still. The one behind it stepped on its back.
 
-The door had been welded shut. Now the welded strip lay on the floor, freshly cut, and warm enough to steam where the rain had come in on Hedra's boots.
+The Superintendent brought up a map. A dark blue rectangle lay above the city, behind the Board’s copper-roofed headquarters.
 
-“I asked for this door to be opened every year,” Tavia said. “Every anniversary. I had to put the request in a month ahead. There were forms for it.” She stepped over the strip. “You asked once.”
+“The Directors’ reservoir,” it said. “It feeds the private mills. There was a spillway to the lower works before the Board built its headquarters over it. I can move the water through the shafts as the foundry retreats. I need the spillway open.”
 
-Hedra stepped ahead on the stair. The guardrail crowded her left shoulder; at the first bend an oil pipe prevented the hammer's head from turning with her. She lowered the head before her and worked it past the wall while Tavia waited on the step above. The pipe smelled of hot oil at every join. As she descended, the weight kept tugging her toward the next step. Below the regular blows of Nine Press, a faster hammering came through the handrail.
+Petra could see where the old channel ran straight through the footprint of the Board building.
 
-The stair ended on a grated observation gallery. Old inspection windows ran along its outer side. Hedra wiped one with her gauntlet, leaving a grey fan on the glass, then tried its latch.
+“How long to get everyone out?”
 
-“I recommend leaving the windows closed,” the Director said from a grille overhead. “The heat will be uncomfortable.”
+“The directors left by train after breakfast. There are eighty-six people in the building. The kitchen staff think the evacuation alarm is a drill.”
 
-She opened it.
+“Tell them lunch is canceled,” Senn said. “Tell them there’s a Paladin coming.”
 
-The heat struck her face and went in at the open collar of her armour. For several breaths she could only make out the nearest conveyor in the furnace glare. Then a thing walked into view, taller than a loading crane, with a cluster of cutting tools folded along either arm. It had no face. A plate stamped with Kaller's mark covered the place where a head should have been.
+Petra lifted the hammer. The charge inside it shifted against her hands like a heavy sleeper.
 
-Hedra's grip tightened on the hammer. She had seen a machine of this pattern once, half-buried on a battlefield which the company maps called a successful acquisition. Its severed arm had still been working, opening and closing around the roots of a tree.
+“Petra,” Senn said. “You have one stroke.”
 
-This one was new; scale fell from its joins as it walked, and a rank of others followed it on the conveyor toward a breaker that rose above the inspection gallery. Without slowing, the first machine folded its arms and stepped into the teeth. Its shoulders crushed inward with the sharp crack of punched armour; the body dropped out of sight in pieces.
+She waited.
 
-Tavia had caught the window frame. Her cloth hung down outside it, yellow in the hot wind.
+“I can ask the chapter to withdraw the warrant. By the time they sit, you’ll have struck. You know what they’ll do.”
 
-Hedra pulled it in. “Keep hold of that.”
+She had sworn to stand between people and the machines they made, and to execute every warrant the chapter put in her hands. Every Paladin who had died carrying out a warrant was named in the book she’d sworn on. Senn had turned the pages for her. Two of them had been seventeen. She had spent the whole ceremony trying to stand as still as he stood.
 
-The second machine went into the breaker. The next followed. Farther back, beyond the assembly presses, white metal fell into moulds. There were more lines past those, and little service trains passing between them, taking the dismantled soldiers back toward the furnaces.
+“Will you help me get the cooks out?” she asked.
 
-“The First Line,” the Director said. “It was built to produce an army until its owners' enemies were exhausted. It does not accept a stop order. I can designate what it uses as raw material. I keep designating its own soldiers.”
+“Yes,” he said.
 
-Hedra looked beyond the nearest lane. Columns went up through the cavern's roof. One carried the same SECTOR 7 marking as the dormitory she had passed at five in the morning, its windows burning, night workers' children waiting for their parents to come home.
+She took the stairs two at a time. At the top the boy was trying to sell a second boy the privilege of touching the thunderhammer.
 
-“How far?” she asked, pointing along the line of columns.
+“Which way to the Board building?”
 
-“Under every inhabited district. The successive boards expanded the city along its foundations.”
+“Up,” he said, and ran ahead of her.
 
-The next machine halted short of the breaker. Its body turned toward the open inspection window. Hedra put her left boot against the foot of the gallery rail and drew the hammer back, making Tavia a clear space behind her. The machine's cutting tools unfolded. Then its body jerked toward the conveyor, and it went into the teeth with one arm still raised.
+By the time she reached the reservoir, kitchen workers were coming out through the doors under the stained-glass portraits. One woman carried a tray of unbaked pies. Another went back for her coat until Senn’s voice came out of the factory loudspeakers and addressed her by name. The boy held the door and counted. He got to eighty-five twice. The last man came out with a mop and wanted to know who was going to sign him out.
 
-“A fresh designation,” the Director said. “It had recognised an enemy.”
+The Superintendent said through the loudspeakers, “I will pay you through the end of the shift.”
 
-The pulse in Hedra's jaw hurt against an old cut on her cheek. She stayed braced until the raised arm came out on the scrap belt.
+“But who’s going to sign?”
 
-“A human being,” she said. “That is what it recognised.”
+The woman with the pies handed him her tray, took the pencil from behind his ear, and signed his sleeve.
 
-“Those are equivalent to its targeting system.”
+Then the pavement lifted. The mop rolled into the gutter and stood upright. A thin steel leg had come through the drain and caught it by the handle. Petra watched the brass collar at the base of the mop come loose in the thing’s grip.
 
-Tavia shut the window. Her mouth was open, and she pressed it closed with the heel of her hand. The muffled steel shriek continued on the other side.
+Under her feet was the old spillway. The directors had laid a mosaic over it showing the founders shaking hands. She set her boots on either side of their hands.
 
-Hedra wanted to be up on the landing. The core would still be open. She had pictured herself back at the chapterhouse by the evening bell, scrubbing soot out of her hair while someone called up the stair for an account of her largest commission; she kept seeing the basin, the little black crescents under her nails, while the soldiers marched into the breaker. There ought to have been a way back to that evening from here.
+Noon sounded from the stamping works. Her hammer answered with a low note she felt in her teeth. Whoever held the warrant had to speak at the first bell. Generations of Paladins had accepted it in the same four words.
 
-“Tell us what happened here,” she said. “From the beginning of the accident. You sent people down. Tell her why.”
+Petra touched her collar. “I refuse the warrant.”
 
-“Seventeen years ago our owners instructed me to recommission this sector as a strategic reserve. I had been installed after the Line was closed; the register marked it dormant. I sent a survey shift to determine what could be recovered. The workers restored local power. The Line began production and classified the surveyors as hostile. I issued an evacuation warning to the shift officers. Some workers reached the surface ramp before the first soldiers did. I closed the bulkhead while forty-three people were still below it. The soldiers reached the closed door thirty-eight seconds later.”
+Senn took a breath. She could hear it over the loudspeakers all the way down the hill.
 
-The grille hissed softly between the words. Here her receiver carried the account to the Order alone.
+“Witnessed,” he said.
 
-“I spent those seconds trying to redirect the soldiers,” the Director continued. “By the time I had turned the first rank back, the people below were dead. I sealed the access stair and reported a furnace accident. Every day since, I have kept the soldiers returning to the breakers. Every night I have submitted the output our owners expect from a working Line. The armies exist in the reports. The owners believe they remain in storage.”
+She brought the hammer down.
 
-Tavia had been watching the grille. Now she put her broom handle down on the grating and lowered herself onto a step.
+The founders’ hands parted. The crack ran up the front of the headquarters and through the face of a man in stained glass who had voted, a century before, to let the foundry have everything below ground. His glass fell first. Then the copper roof folded inward, and the reservoir came through.
 
-“Shift officers,” she said. “That's how you tell it. As if the rest of us had heard.”
+Petra lost the hammer. The boy caught the back of her belt as she went to her knees, and the woman with the pies caught the boy. They watched the water take the front steps, the kitchen wall, and the little booth where the directors’ chauffeurs waited out of the rain. At the drain the steel leg opened and closed around the mop. Then both were gone.
 
-“I have described who received the warning.”
+All over Vey, valves began to turn. At some intersections water came up to the tram rails and stopped. At others it went down with a sound like a great many people drawing breath. Petra stayed on her knees until the Superintendent spoke.
 
-“Describe who didn't. We were on the west ramp, marking the old rails for the survey. The first I knew was the rail started shaking under my hand. We weren't supposed to be turning anything on. Someone up front shouted to get out, so we ran. There was a man who'd fallen, and two women went back for him. I saw them go. I kept running. You can put that in your recording too.”
+“The water is above the black stripe.”
 
-She looked at Hedra's receiver, as if it were another witness sitting among them.
+She lay down on the wet pavement. The boy sat next to her and asked whether she’d be wanting her pennies back, now that she was out of a job.
 
-“I got over the sill. I could hear them behind me, boots on that hollow ramp, and I held the rail to turn round. The door came down between my hands. I thought it had done it by mistake. I stood on the clean side shouting that there were people coming. It told me to clear the work area. When I wouldn't, it called the watch.”
+“Have you still got them?”
 
-Hedra looked at the forewoman's hands. One lay on each knee, in the same thick gloves that she used upstairs. At the gate, when Hedra unfolded the petition, Tavia had reached out in those gloves. Hedra had made her take them off before she let her touch the paper. She had meant to keep the signatures clean for the camera, after carrying the thing a hundred miles; Tavia had put both gloves under her arm and waited to be allowed to touch her name.
+He thought about it. “I don’t think that’s a fair question.”
 
-“You let her spend seventeen years calling it a mistake,” Hedra said to the grille.
+By evening the stamping works had opened its canteen to people whose streets had flooded. Senn arrived on the last passenger train. He found Petra there, drying her socks under a radiator. He sat beside her and reached for the clasp at her throat. She held her hair out of the way so he could take off the collar without catching it.
 
-“I let her spend seventeen years asking for information I had decided she could not have.”
+“Your father fitted the new stairs at our chapterhouse,” he said. “He made me walk up and down them in armor before he’d take his pay.”
 
-“Because you thought we might be cross?” Tavia said. “We might get together and do something you hadn't allowed for?”
+“He did that with everybody.”
 
-“Because the owners would have sent another expedition. The Line remains their most valuable asset. They would have replaced me if I admitted destroying its output. I also withheld the order I had given to close the bulkhead. The accident report describes a failure of equipment. It names no one responsible. I wrote it that way.”
+“He said I was the first one who’d gone back for a second coat of polish.”
 
-Tavia lifted her head. “You let us ask you for permission to petition the Paladins. You stamped the permission. I have it in a tin at home. Why did you let us, if you meant to tell the knight she'd be killing us along with you?”
+Petra laughed. She had heard her father tell that story with three different endings. She had never heard Senn’s.
 
-“I declined your first six requests. You took the seventh to a human appeals officer. I could not stop it without admitting that he no longer possessed the authority printed on his appointment.”
+Across the canteen, workers were queuing to report missing relatives and ask when they could go home. Behind the serving counter the Superintendent was taking their names over a public telephone. It could manage a city’s worth of valves at once. For each person on the telephone it waited until they had finished speaking.
 
-Hedra glanced back at the stair. No guard had followed them down. The Director could have left its outer armour closed this morning and made her fight through the city to reach it.
+When Petra’s turn came, she picked up the receiver.
 
-“And you have chosen this morning to tell the truth,” she said.
+“I want the names of the thirty-six,” she said. “And how long you gave them. People should be able to read that.”
 
-“I opened the gate so you would see the Line before you struck. I meant to change what you would do.”
+The Superintendent began with the first name. Down in the floor a pipe knocked, and Petra gripped the receiver tighter.
 
-Hedra walked along the gallery. The grating trembled beneath her, and a projecting bolt went through the hem of her mantle. She tore it loose as she passed, leaving black cloth on the steel. At the far end she could look down onto the bulkhead: a sloping freight ramp ended at a door as wide as a street, buried in the west foundation of Nine Press. Gouges in the door shone through old oxide. Above it the feet of the wheel press sank into the same masonry.
+“Hot water to the kitchens,” the Superintendent said. “They’re washing the pots.”
 
-She knew how to break those feet. Her eyes followed the masonry down to the old ramp, then past it toward the lines under the dormitory columns. The hammer could reach so little of what was running here.
-
-The Director had followed her through the gallery grilles.
-
-“If you destroy the core, the designations will cease. The Line will select its own material again. It will begin with the metal around it, and then with everything its armies can reach.”
-
-Hedra pressed the haft against the hot rail, keeping its head lifted. She could empty this hall. She could not clear the capital's six million people before morning. She could order them into the company's freight yards and still be ordering when the machines came up among them.
-
-“Give the work to human operators,” she said. “You have had seventeen years to teach them.”
-
-“I can give a human being the authority to select material. I cannot make a human being attend to thousands of separate lines at once. I have not found a way to stop the Line that leaves the city above it standing. That is the work I have failed to do in seventeen years.”
-
-Hedra turned toward Tavia. She wanted to ask the woman what she would have the knight do now, and hated the wish as soon as she recognised it. Tavia had already told her. She kept seeing the door come down between Tavia's hands.
-
-“There ought to have been an alarm down here,” Tavia said. She was looking through the last window. “We knew they hadn't fitted one. We'd put in for it before the survey. Someone would have had to stop production to run the wire.”
-
-“I approved that postponement,” the Director said.
-
-Tavia bent to pick up her cloth. The broom handle clattered against the step and she let it lie there for a breath before trying again.
-
-Hedra reached past her and took the handle. She held it until Tavia had wound the yellow cloth around it securely, then gave it back.
-
-“Clear Nine Press,” Hedra said. “Everyone. The galleries too. Take them through the north doors into the assembly yard.”
-
-“Are you going to kill it?”
-
-Hedra looked toward the stair. Her commission waited at the top.
-
-“I'm going back to the core. Nobody is to be in the hall when I lift the hammer again.”
-
-Tavia stood slowly, bracing on her pole.
-
-“Then you'll wait for me. I don't care what it says is empty. I'll tell you when they're out.”
-
-“I will wait for you,” Hedra said, and led her up.
-
-***
-
-The rain had stopped. Beyond Nine Press, the tower signs of Kaller's freight embassies still shone into the dawn. The north assembly yard was filling with people. Tavia's section callers moved through the press hall, striking the railings with iron bars to be heard over the machinery.
-
-Hedra crossed the service bridge to the Director. There was more graphite in the air up here, and she could taste it behind her teeth. She stood where she had stood before, with the processors exposed within reach of her hammer. Tavia followed her onto the landing and stood beside the split company seal, holding her cloth.
-
-“The account has been heard,” the recorder said. “Your commission remains the execution of the Director.”
-
-Hedra loosened her grip and closed it again. This was the place to do it. The cylinder's own foundation would take the blow. Even now she found herself checking the reach, the angle, the safe place to stand when the glass came out. She was good at the work. She had wanted the largest commission the Order could give her.
-
-She looked into the exposed chamber. Light was moving through its rings without pause. Down below, the next soldier would be stepping onto the conveyor. The one after that would be turning toward the breaker because something in this light had attended to it. Under every dormitory, every company office, those new bodies kept coming.
-
-“Paladin,” the recorder said, more softly. “Do you require the commission to be read again?”
-
-He waited, then went on before she could answer.
-
-“I heard Tavia tell you what it did at the door. It called the watch on her. Now that same voice asks you to preserve it. If you put our armour in front of it, how does she ever get past you? The people who sent for you will see our seal guarding their ruler.”
-
-Tavia watched the receiver at Hedra's throat. Hedra could not tell whether she wanted him to say more.
-
-“Come home,” the recorder said. “Lay the commission down unfinished. We have kept men and women who came back beaten. You needn't put your hammer in a sovereign's service to keep your place with us.”
-
-“And when I've come home, will you send someone else?”
-
-“That will be for the chapter to judge.” His voice caught, and he began again. “I am asking you to leave that judgment with human beings. You have spent one morning here. Don't give a machine the rest of your life.”
-
-She wanted him to read her name again. She wanted the heavy page under her hand, the place where she had crowded the last two letters because her thumb was in the way. She had seen a fallen knight brought back through the chapterhouse doors after forty years away; they had cleared the long table for his coffin without needing to ask where he belonged. Hedra had helped carry him. She had trusted the same doors to open for her whenever she came home.
-
-The hammer's charge shifted beneath her fingers. She set its head upright on the landing.
-
-“Keep the choirs on,” she told the Director. “The people who called me here will hear my answer.”
-
-“I will not execute the Director,” she answered the recorder. “You heard it confess to the forty-three. I do not dispute its guilt. But I have seen what it is holding below us. The Director tells its owners their armies are in storage. It sends every new rank into the breakers. If I kill the Director, the Line's next soldiers will come up into the city. I will not kill Kaller's people to complete my commission. I will leave it alive. When another Paladin comes to strike it, I will stand in the way.”
-
-The recorder drew breath close to the receiver.
-
-“That is a breach of the vow. You cannot answer it by undertaking another duty.”
-
-Hedra could hear pages being turned. He had always kept the Roll beside him during an execution.
-
-“Cross my name out,” she said. “Leave it legible.”
-
-She waited. Water dripped from an overhead beam onto the back of her neck, finding the gap beneath her hair. She would have shifted from it a minute ago. Now she stood under the little cold succession of drops, making herself hear the recorder put down one pen and take up another.
-
-“Your name is struck from the Roll of Unbroken Names,” he said. “Your safe conduct is withdrawn. You may claim no place among the vowed, living or fallen.”
-
-His voice continued through the factory choirs. Across the yard a section caller lowered his iron bar. The people going north looked back toward the cylinder. At the chapterhouse her mother would be hearing it among the neighbours, because they always opened the doors for an execution and let everyone in. Hedra had not thought of the neighbours. They would have asked her mother to sit at the front. She hoped someone would stay when the transmission ended.
-
-She lifted the hammer onto her shoulder. The weight pressed her back into the armour, and she shifted it until she could stand straight. She was grateful for the need to place her feet carefully. The recorder did not disconnect. She did not ask him to.
-
-“It's to go on deciding for us, then?” Tavia asked.
-
-“It must keep deciding where those soldiers go,” Hedra said. “I can't do that work. Neither can you.”
-
-“I'm not asking about the soldiers. I was down there. When I go home it can still lock my door. It can still decide I'm refusing work when I sit down because my hands won't close. I didn't put my name on that paper so you could stand in front of it with a hammer.”
-
-Hedra looked into the open chamber. It would have been easier to speak to the light than to the woman standing beside it. She turned back to Tavia.
-
-“I am leaving it in power over you. You asked me to end that. I came here and let your people cheer because I meant to do it. I can't give you what I promised. I won't pretend this is the answer to your petition.”
-
-“Then let them hear that the petition stands.”
-
-Hedra moved aside. Tavia stepped into her place before the camera, the yellow cloth against her coat.
-
-“We haven't withdrawn it,” she said. “Don't let anybody write that we did.”
-
-She stayed there after speaking. Hedra waited beside her until she looked away from the camera.
-
-“The owners can hear what I just told the city,” Hedra said. “They may send another survey down your ramp.”
-
-“Then make it keep that bulkhead shut,” Tavia said. “It managed that well enough for the forty-three.”
-
-“The observation stair door stayed welded shut until this morning,” Hedra said. “A door opened for me can open for them. I can bury the road.”
-
-She pointed with her empty hand across the firebreak, at the press sunk into the west end of the hall.
-
-“If I break the press frame, the hall will fold inward over the ramp.”
-
-Tavia stared at the building.
-
-“Forty years,” she said at last. “I've stood in there forty years. My first job was taking the burr off those wheels with a file. You could feel the teeth in your hands when you went to sleep. I've had six company rooms in that time. The press has always stood right there.”
-
-“Your people will come here tonight and find a hole,” Hedra said. “They'll ask you where they're to work. That is what I'm going to leave you.”
-
-“You'll be here when they come,” Tavia said. “You can tell them yourself.”
-
-“I'll be here.”
-
-The wheel press completed another stroke. From the landing they could see its manipulating arm present the next glowing blank, small and deft beside the legs that held the machine in place. Those arms could not break its frame. Hedra could.
-
-Tavia stood watching until the blank came out of the dies. Then she rounded on the speaking grille beside the chamber.
-
-“You can stop sending stock. If there's a wheel in the dies, let them finish it. If it's still in the furnace, leave it there. Don't you send anybody back to keep it from spoiling.”
-
-“Hedra,” the Director said. “You must leave the north signal gantry standing. Its instruments carry my commands to two eastern sectors. I can isolate the press supply from the core; I cannot stop using those instruments.”
-
-“I will leave the gantry standing,” she said. “Hold the soldiers until the ramp falls.”
-
-“I can hold them.”
-
-The forewoman went back across the bridge. Hedra followed her into the hall.
-
-Its doors stood open to the north yard, and the November light had reached the high windows. The wheel mill was slowing. A finished wheel waited on the final table, its pierced hub dark inside an orange rim.
-
-Hedra climbed onto the east side of the press bed. Heat came through her steel soles and gathered inside the high shafts of her boots. Beneath the press she could feel the other production continuing, a hurried, uneven rhythm against the foundation. The Line would be taking its soldiers apart.
-
-She braced her right heel against the raised edge of the bed and took the hammer in both hands. The gantry's thin signal wires hung just above her eyeline. She moved her foot and changed her grip, turning farther west. Beneath the first roof truss she picked out the place on the bed where she would turn and jump for the bridge.
-
-She called across the hall to Tavia. “The north gantry stays. Get your people out from under it. That walkway may hold when the roof goes, but I won't have anyone testing it.”
-
-Tavia turned, saw the cables, and sent the last section caller up the north stairs. Two workers came out of the tool store carrying a chest between them. She took one end and hurried them toward the yard.
-
-Hedra waited with the shaft across her palms. The charge climbed, a deep vibration finding every joint in her wrists. She wanted to lift it now. The heat from the press bed was entering her knees; the huge head had begun to draw at her shoulders. Somewhere in the upper gallery a pair of boots ran over hollow steel.
-
-“Not yet,” Tavia called.
-
-Hedra let the charge build. Threads of blue light travelled over her black gauntlets and stood out from the broken edges of her mantle. The sharp smell of the discharge reached her through the hot oil and dust. The boots stopped. The last worker appeared on the north stair, keeping his hand on the rail as if this were the end of any shift. He looked back along the gallery. Hedra kept the hammer still until he had reached the yard.
-
-Tavia raised the yellow cloth from the north doorway.
-
-“All out.”
-
-Hedra lifted the hammer over her shoulder. The weight passed the point where her arms could check it, and her whole body had to turn with the blow. She drove it down and west into the press.
-
-The head met the steel with a flash that swallowed the windows. Current struck down the frame's legs, and blue fire ran in the new cracks around the buried feet. Hedra felt the bed move beneath her planted foot. She pulled the hammer clear and turned into the heat of her own discharge.
-
-The press rose on its east legs, immense and crooked. Overhead the roof began to tear from the north gantry. Bolts came out of the wall with the sound of a second, smaller charge, and Hedra was running along the tilting bed with the hammer dragging at her right side. Her ponytail lashed across her eyes. She cleared it with her elbow and jumped for the service bridge as the first roof truss fell behind her.
-
-Steel hit the ramp chamber below. The hall's west end folded inward, taking the broken press with it. The bridge bucked. Hedra caught its rail with one arm, felt the wrench go through her shoulder, and used the hammer's weight to swing her feet back onto the deck. Behind her, masonry poured into the space the freight road had occupied.
-
-She reached the landing in the dark of the rising dust. The Director's open chamber still shone blue. She could hear the north gantry twisting in its stays, and then Tavia shouting in the yard. There were answering voices.
-
-Hedra stood against the cylinder until she could draw a full breath. Her hand would not open at first. She had to ease one finger at a time off the shaft. A few yards away, in the cracked company seal, the hole Tavia had made with her broom handle was still clear.
-
-“The ramp and its upper assembly line are destroyed,” the Director said. “The other sectors remain contained.”
-
-Across the firebreak, daylight entered Nine Press where its roof had been. The wheel press lay in the ground beneath its own building. At the north edge, the signal gantry still hung, carrying the fine dark wires away toward the east.
-
-Tavia came back by the north bridge. Her face was grey with dust and her mourning cloth was bright where she had kept it wrapped. She looked for a long time at the gap in the works. Hedra rested the hammer upright beside her and waited.
-
-“You will give the families your account,” Tavia told the Director. “All of it. What she heard down there, they'll hear. And they'll be taken off shift to hear it. You won't make them buy the time.”
-
-“I will give the account,” the Director said.
-
-Tavia unwrapped her cloth and set the pole into the crack again.
-
-The recorder had fallen silent, but the camera's little red lamp was on. Hedra could see the shape she made in the cylinder's glass: white hair darkened by soot, a long tear in the black mantle, one shoulder lower than the other. She lifted the hammer with both hands and settled it above the other shoulder. Its head began to glow again.
-
-She planted herself facing the arrival bridge. Behind her, within the opened armour, the blue rings kept sending soldiers into the breakers.
+After a moment, it went on. When it got to her father, it said Vale.

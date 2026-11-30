@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": [\n      \"When Anthony first came in, “twenty-two years earlier,” DeLuca had already “been fixing the same dryer for eleven years.” That makes 33 years by the time of the flood, but DeLuca says, “Twenty-nine now.”\"\n    ]\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee0-39fb-7023-8502-2e03ed63d81b",
+  "duration_ms": 7238,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "84047110cbe19e727f52363524792eb93e956c627ea606cb05692825c24a79e1",
+  "started_utc": "2026-11-27T21:19:00+00:00",
+  "finished_utc": "2026-11-27T21:19:08+00:00"
+}

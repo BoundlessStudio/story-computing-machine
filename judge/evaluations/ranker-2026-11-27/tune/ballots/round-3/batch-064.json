@@ -1,0 +1,56 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s2-050652",
+      "slot": 1,
+      "order": 2,
+      "sides": [
+        "c010",
+        "c004"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-051740",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c006",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-051762",
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c004"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-052125",
+      "slot": 7,
+      "order": 2,
+      "sides": [
+        "c009",
+        "c012"
+      ]
+    }
+  ],
+  "request_sha256": "9c02755032d90e0399cb40e6c707cd7990a12dcad41195f506fedd1e260bc38c",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T17:40:44+00:00",
+  "finished_utc": "2026-11-27T17:40:50+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=two heart=two laugh=two talk=two size=one payoff=one prompt=two\nCMP p002 follow=one heart=one laugh=one talk=one size=same payoff=one prompt=one\nCMP p003 follow=one heart=two laugh=same talk=same size=two payoff=two prompt=two\nCMP p004 follow=one heart=one laugh=two talk=same size=two payoff=two prompt=two\nPAIR p001 two fairly\nPAIR p002 one fairly\nPAIR p003 two fairly\nPAIR p004 two toss",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "request_id": "0973baaf-3a38-43bf-8ac4-1637c3a4ed35",
+  "duration_ms": 3130,
+  "stop_reason": "end_turn"
+}

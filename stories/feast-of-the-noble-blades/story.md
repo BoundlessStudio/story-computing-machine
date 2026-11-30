@@ -1,399 +1,153 @@
----
-title: "A Change of Hand"
-created: 2026-10-07
-canon: false
----
+On the cover of the program, Lark pointed in both directions. The printer had used both drawings I’d sent him, one over the other. Somehow he’d made the handle look worse.
 
-# A Change of Hand
+“I look like a weather vane,” Lark said.
 
-“Try not to call the thumb the customer's remaining hopes,” Elska said.
+“You can’t see the program.”
 
-“That was one rehearsal.”
+“You’ve been picturing it for twenty minutes. Try thinking about a pear.”
 
-“That was a catalogue.”
+I thought about a pear. I’d been doing that for her since I was nine, whenever I had something private to think about. By now she disliked pears more than any person I knew.
 
-“Then we educated several customers.”
+We were backstage at the Feast of the Noble Blades, waiting for a halberd to finish his talk on the emotional benefits of a long reach. Beyond the curtain I could see the exhibitors packing up their sample oils and the dinner stewards setting out little felt pads beside the plates. The first time I’d laid a place for Lark at my own table, I’d used a folded napkin. She’d been so touched she hadn’t mentioned that she could feel every grain of salt through it.
 
-Elska loosened the little brass screw beneath Scathe's grip. Her third finger would not straighten this afternoon. She worked with the other two, the rapier laid across her knees, while a war hammer on the adjoining chair explained to its carrier that it had never agreed to the fringe.
-
-The fringe was bright yellow. It quivered with each objection.
-
-Beyond the dressing-room curtain, the Feast of the Noble Blades was getting louder. A vendor had opened a flask of the expensive mountain oil; half the weapons in the west gallery were accusing him of dilution. Someone was demonstrating a quick-release scabbard by dropping a sword every few breaths. The sword's language suggested that the release worked very well.
-
-Elska had come every year since Scathe's living root first took in her forge. In that first year the blade could manage three words through the reed in her guard: *hot*, *again*, and *Elska*. Now she gave unsolicited opinions on haircuts. The root was still a warm, narrow braid inside the tang, fed through a wick beneath the pommel cap. It let her speak through the reed and see through the little glass bead above it. It had never enabled her to lift her own weight.
-
-“The chair has been reading our abstract,” Scathe said. “I heard him practicing ‘metacarpal.’”
-
-“He can say ‘hand.’”
-
-“He won't. He's a ceremonial mace.”
-
-Elska smiled and lifted the rapier. The new support settled against the heel of her palm. Its thumb rest was broad enough to spread the pressure that, with the old grip, had gathered cruelly beneath one joint. She did not have to squeeze so hard. After nine months of cutting models, moving screws, and being told to rest, she could hold Scathe upright again without calculating how long it would be before she had to put her down.
-
-Their half-hour panel was followed by a bench examination that ran until quarter past four. Elska had brought order slips as well as measurement paper.
-
-The three-o'clock bell sounded. On the other side of the curtain, the mace struck the floor for quiet.
-
-“She'll introduce us as ‘Master Elska and her demonstration weapon,’” Scathe said.
-
-“He.”
-
-“I'm speaking of the woman carrying him. He only likes to think he runs things.”
-
-The woman announced Elska and Scathe by name. They looked at each other as well as a woman and a sword could.
-
-“You owe me a sweet oil,” Elska said, and carried her out.
-
-***
-
-Their diagram was already hanging behind the demonstration table. Elska had drawn it herself, a hand in black ink around a red cross-section of the grip. Beneath it she had lettered Scathe's contribution, in a much smaller script: *Hand shown for purposes of illustration. Yours may vary.*
-
-The hall was full. Human listeners occupied chairs. Blades without bodies rested in padded racks among them; polearms rose from the back rows like a winter wood. A buckler had insisted on facing the speakers from the breast of a particularly tall woman. To Elska's left, an elderly crossbow was making its carrier take notes.
-
-Above the platform hung the convention's great banner: THE FEAST OF THE NOBLE BLADES. Only THE was gilded. A previous committee had tried giving equal prominence to FEAST and had failed to secure reelection.
-
-Elska put Scathe on the table.
-
-“Twenty years ago,” she began, “I stood here with a sword who knew three words.”
-
-“It was a more economical presentation.”
-
-“We have since learned to distribute our costs.”
-
-The people who knew their act laughed first. Elska could pick them out without looking up. The man with the blue beard had sat in the same corner for six years. Last time, Scathe had told him his beard resembled a polishing accident. This year it was blue again.
-
-Elska held up the old oval grip, dark walnut worn pale where her thumb had rested.
-
-“An excellent shape for a hand that closes easily. My hand has recently become less enthusiastic.”
-
-“We issued a formal complaint.”
-
-“It has not replied. So.”
-
-She indicated the drawing. Two brass rails ran beside the ordinary grip. One carried a thumb rest; the other supported a curved shelf beneath the heel of the palm. Each could be moved and fixed independently. Neither wrapped behind the hand.
-
-She lifted Scathe again and slowly opened her fingers. With her thumb and palm still bearing against the supports, the blade remained level.
-
-“You are transferring more of the load here, and here. You still need a hand. You need less of a fist.”
-
-“Can it be locked?” called the buckler.
+“Are you going to ask me again?” she said.
 
 “No.”
 
-“My bearer drops me.”
+“Pity. I’ve worked up a very moving answer.”
 
-“Your bearer should be able to drop you.”
+“Go on, then.”
 
-“She should be able to catch me afterward.”
+“Yes, Tom. Still yes.”
 
-Elska lowered her thumb and let Scathe fall onto the padded table. The buckler conceded, reluctantly, that the release was good.
+The halberd got a standing ovation, which took a little while because two suits of armor had been sharing a chair. Then Mistress Venn came out to introduce us. She’d fitted Lark’s first hilt, back when my mother was young enough to get thrown out of the Feast for fencing in the pastry tent.
 
-Next came the old exercise. Scathe wore a cork button over her point. The assistant from the convention held out a padded rod; Elska turned a small thrust aside, recovered, and met the second. For sixteen years the rod had come high, low, high, low. At the fourth exchange Scathe said, “If he's still doing this after supper, leave him.”
+“Thomas has asked that we move the drawing for the door prizes until after his presentation,” she said. “I mention this so that if he runs over, you know who to blame.”
 
-The assistant grinned. The audience laughed. Elska had time to take a breath before the return.
+I carried Lark out and set her on the felt. A hundred people or so looked up at us. The weapons in the audience went still first. They were generally better at being an audience. It helped that they had very little to do with their feet.
 
-They did it again. Her hand ached, but the ache stayed small. She could feel the sword's weight against the palm shelf and the familiar readiness of her living root. She had missed this. In winter she had begun rehearsing seated, with Scathe propped in a clamp. The clamp had held her perfectly and had been no company at all.
+I held up the old hilt. My mother had worn a shallow place in the leather with her thumb. I’d worn it deeper.
 
-“The attachments can come off,” she said. “You keep your old grip. They can also be fitted to plain steel.”
+“When I was nine,” I said, “I called for Lark from the bottom of a well. She came straight through the kitchen window.”
 
-A knife in the second row made an indignant sound.
+“It was open,” said Lark.
 
-“Some people have plain steel,” Scathe told it. “They still have hands.”
+“It was open by the time you got to the well.”
 
-“Is the thumb angle fixed?” asked a woman in copper silk.
+A few blades rattled appreciatively against their rests.
 
-Three copper feathers stood above her dark hair. She sat beside a long, pale green scabbard tooled with leaves, rather than wearing it. As she raised her hand, Elska saw the fine joint at the wrist beneath her glove.
+“Any of you who carry an oath-bound sword know how to call it. You close your hand and say ‘Come.’ The sword comes. Has anyone here ever wondered what happens if it was in the middle of something?”
 
-“Within a range,” Elska said.
+A butter knife near the front said, “Thank you.”
 
-“My right thumb doesn't bend at all. Solid ash. I wondered whether I could brace it against that rest without breaking it.”
+“My mother passed Lark to me eighteen years ago. We did it in this room. Mother held her until my hand was around the hilt, and then she let go. Mistress Venn watched the whole time.”
 
-The sword in the green scabbard was Ildesse; Elska remembered the name from the delegates' list. Ildesse's living thread let her move and speak through the wooden woman in copper silk. She could send that body six paces from her steel and had taken two chairs to seat both of herself comfortably.
+“You had jam on your fingers,” Venn said.
 
-“I'd need to examine the thumb,” Elska said. “And how much movement you get here.” She touched her own wrist. “I can't promise from across the room.”
+“I was nine.”
 
-“An encouraging answer. The last man promised me a new elbow before I'd taken my glove off.”
+“You had jam on your fingers this morning.”
 
-“Did you buy it?” Scathe asked.
+I put down the old hilt.
 
-“No. He wouldn't let me try it in a sleeve.”
+“Once my mother offered me the oath, one of us had to hold it. If she’d opened her hand before I closed mine, the oath would have broken. When that happens, everything the blade has learned since it first woke up goes with it. It might wake again. It might even like you again. You’d have to introduce yourself.”
 
-Elska put down her pointer. “Which brings us to fitting. I'd like a different hand. Broader than mine, if possible. Someone who fences.”
+The room had quieted. In the second row Tess Vale reached toward the guard of the sword that sat in the slot behind her mother’s tongue. The dragon tipped her jaw up to meet Tess’s finger.
 
-A woman near the aisle stood. She wore a blue teaching jacket with one sleeve repaired at the elbow; her right hand was broad and her nails were cut almost to the quick.
+“For eighteen years I’ve been able to summon Lark from anywhere she can hear me. Last winter she asked if she could spend an afternoon at the river. She wanted to hear the ice go out. I promised I wouldn’t call her. Then I dropped a pot.”
 
-“Rusha,” Scathe said, with a brightness Elska had not heard in the rehearsal.
+“You thought you were back in the well,” Lark said.
 
-“We found one another,” Rusha said. She climbed the platform steps and offered Elska her hand.
+“I called before it hit the floor. She came through another window.”
 
-Elska knew her name too. Rusha taught on the western circuit, gave public bouts, and traveled with two enormous bags of masks. Scathe had read three notices about her aloud over breakfast. Elska had been trying to get a screw out of a flawed casting and had listened with half an ear.
+“That one was shut.”
 
-She loosened the thumb rest and moved it out. Rusha's palm was wider, her thumb shorter. The first setting made her cock her wrist; the second let the shelf take some pressure without turning the point inward.
+I’d found a chip of blue paint on her edge that evening. She’d been lying on the kitchen floor while I swept around her. I’d asked whether she’d heard the ice go out. She said it probably had.
 
-“Try a change from the high guard,” Elska said.
+I turned her over so the audience could see the new handle. Beside the leather grip, a strip of steel bent out and curved back to meet the guard, making a loop. The printer had been right to have trouble.
 
-Rusha did. The extra brass checked against the base of her thumb. She tried again, more slowly.
+“There’s room for a second grip here,” I said. I wrapped my fingers around the leather, leaving the loop clear beside my thumb. “It’s the inside of the bend. The loop’s too small to get a hand through.”
 
-“There,” Elska said. “You lose that little turn. For the quickest changes I'd take the support off. For an hour of the same work, you may prefer to keep it.”
+Venn leaned closer. “Who’s the second grip for?”
 
-“An hour?” Rusha smiled. “I teach nine-year-olds. Some days the same work lasts forever.”
+“Me,” said Lark.
 
-“Do they know that?” Scathe asked.
+I’d watched her move herself in little ways since I was a boy. She could lift her point to follow a bird going over. She could turn her edge away from somebody reaching for her in the dark. The night I put a place for her at supper, she’d nudged her spoon till it lined up with mine. I’d spent most of the winter making a thing she could move *against*. Lark had done the patient work, telling me where she could brace against the inside of the loop and turn the hilt in my hand, and where all she felt was me tightening my grip.
 
-“They are determined to prove it.”
+Venn laid the program flat on the lectern.
 
-Rusha turned Scathe over to look at the screws.
+“How will you know she’s got it?”
 
-“How long to put her back on the oval? I have from half past three to quarter to four to try her. Then I'm booked with Helvek, before I choose for tomorrow's bout.”
+“We practiced with the new hilt all summer,” I said. “There’s a little turn she makes. You can feel it.”
 
-Elska's fingers stayed on the brass rail.
+Venn looked at Lark. “And once you hold the oath yourself, you can answer him if you want?”
 
-“Tomorrow's bout?”
+“That’s the idea,” Lark said.
 
-“At the South Yard.” Rusha glanced at Scathe. “Your letter said we'd have you fitted after the talk.”
+Venn pulled her chair up to the table. “I’ll witness.”
 
-The crossbow's carrier went on writing. Somewhere at the back, a lance asked its neighbor which way round the little shelf went.
+I had planned a bit here about the hinges on the kitchen windows. I couldn’t remember any of it. I lifted Lark just clear of the felt and offered her the oath. Through it I could feel her picturing the river, a river she’d only ever seen with me standing on its bank. She was putting the sun in the wrong place. I nearly moved it for her.
 
-“My letter,” Scathe said.
+“Ready?” I said.
 
-“What did you say?” Elska asked.
+She turned in my hand. I’d felt that turn a hundred times. I opened my fingers.
 
-“I asked if she'd try me.”
+Lark slipped.
 
-“For a bout.”
+The leather slid across my palm. I pinned it to the table with the heel of my hand before it could slide any farther. Several people gasped. I could feel her mind through the oath, bright and close and startled.
 
-“For the circuit. If we suited.”
+“But I felt you take it.”
 
-Rusha looked at Elska's hand, still touching the grip. “I thought you knew.”
+“I had it,” she said. “Then you shifted your thumb.”
 
-“She didn't,” Scathe said. “I said ‘we.’ I hadn't asked.”
+I looked down. The tip of my thumb had crept off the leather and into the loop, right where she needed to push.
 
-Elska could hear the reed now, the small effort behind the fine carrying voice. The diagram at her back showed the supports fitted to her own hand, knuckles enlarged with an accuracy she regretted. She had thought Scathe would be proud of it. Scathe had been proud of it. Both could be true, apparently, while Elska stood in front of a hall of people and learned what else had been happening in her workshop.
+I put it back where it belonged. My hand had started to shake.
 
-She could say, certainly, of course, take her. She knew precisely how to make it sound like an excellent advertisement.
+When I couldn’t sleep, Lark sometimes showed me my mother from the years before I could remember her. Once they’d gone out to clear a fallen tree from the road. There was no adventure in it. They’d gotten wet, and a man with a mule had brought them a cup of something hot, and my mother had held Lark under her coat while they waited for the rain to ease. I’d asked for that one so many times I knew how the mule’s ears went flat when the man sneezed.
 
-“We have the bench examination after this,” Scathe said. “Elska, talk to me afterward. I shouldn't have made this part of the presentation.”
+“Will you tell me about her sometimes?” I asked.
 
-Rusha began taking her hand out of the grip.
+“I was hoping you’d tell me about her, too,” said Lark. “I mostly saw her when she needed a sword.”
 
-“Stay for the fitting,” Scathe said. “If you will. That's what you came up for.”
+I thought of my mother sitting on the kitchen floor with her stockings off, teaching me how to peel an orange in one piece. I’d never thought to give Lark that one.
 
-“The trial can't wait until after the examination. I've promised Helvek an answer at four, and we rehearse then.”
+“Ready,” she said.
 
-“I know. I'm staying for the bench.”
+I lifted her again. She turned. I felt the weight leave my fingers while they were still curved around the hilt. I lowered her to the felt and took my hand away.
 
-“I haven't promised you the bout.”
+For a moment I could hear the serving spoons knocking against their bowls in the corridor. I could hear somebody in the front row breathing through a stuffy nose. I pictured a pear, out of habit. The pear stayed entirely with me.
 
-“I know that too.”
+Venn looked from Lark to my empty hand. We needed to test it. We’d agreed on that.
 
-The reed went quiet.
+I held my hand a foot from the table and closed my fingers. “Come.”
 
-Elska tightened the screw. “Try the high guard once more. This setting may still be a little wide.”
+Lark lay very still.
 
-***
+A spear at the back said, “Oh.”
 
-After Rusha's fitting, a large man in a padded fencing coat held up his left hand. His sword spoke first.
+Then Lark said, “I’d like to finish my presentation first.”
 
-“He won't volunteer. He's afraid he'll be asked to fight somebody.”
+I sat down so quickly I nearly missed the chair.
 
-“I am not,” said the man.
+“I’ve got two things,” she told the room. “The first is that Tom’s drawn the bend the wrong way round in the program. If you’re taking it home to make one, come see me after dinner. The second is that if anyone wants to come down to the river in spring, I’d appreciate the company. Apparently it can take all day.”
 
-“He's a registrar. He has come for the finishing oils.”
+“How close can you get to the water?” asked the butter knife.
 
-“I fence on Thursdays.”
+“I expect we can find out.”
 
-Elska invited him up.
+People started talking all at once. Venn stayed beside me, looking at the two Larks on the cover. Then she borrowed my pencil, turned the program over and started a drawing of her own.
 
-His palm was broad, but his thumb reached farther than Rusha's. He held his own sword so tightly that the tip trembled. Elska reversed the supports on their rails and placed Scathe in his left hand. Scathe was lighter, and after Elska moved the shelf he was able to loosen his fingers. He seemed surprised that she stayed in his hand.
+The stewards opened the doors for supper. I got up and walked halfway to our table before I realized I’d left Lark on the felt. For eighteen years I’d been able to reach for her from wherever I stood. I went back.
 
-Rusha had remained at the end of the table. Elska gave her the padded rod.
+“Would you like a lift?” I asked.
 
-“Can you put him through the exercise?”
+“Yes, please.” She tipped her hilt toward me. “Did she really teach you to peel an orange?”
 
-“Which exercise?”
+“You saw that?”
 
-“A simple one.”
+“Just before you let go. You were terrible at it.”
 
-Rusha looked at the registrar. “Do you know a low parry?”
+“I got better.”
 
-“Yes.”
-
-“Show me.”
-
-He showed her. She sent the rod down toward his thigh; he turned it aside, bringing Scathe too far across his body to recover easily.
-
-“A shorter turn,” Rusha said. “Again.”
-
-At the third try, Scathe said, “That's enough hand. You needn't push the rest of him through it.”
-
-The registrar laughed, lost his guard, and received a soft tap on the padded thigh of his fencing coat.
-
-“That's my fault,” Scathe said. “I'll save it until afterward.”
-
-Elska watched Rusha vary the attack. Once she began high and changed her mind. Once she paused until the registrar made an impatient little movement, then sent the rod in. He missed it. Scathe missed it with him. At the next attempt he made a smaller turn; the support took the load, and he brought the point back to line.
-
-“There,” Scathe said, quietly this time.
-
-He did it again. The sword said nothing. The man looked up, waiting for confirmation.
-
-“You felt it,” Scathe said.
-
-Rusha glanced toward Elska. Elska held out her hand for the rod and asked the registrar what ached. He showed her the side of his thumb. She moved the rest a little farther out.
-
-From the front row, the blue-bearded man called, “Can I order one for a saber?”
-
-“Bring it to the bench.”
-
-“You'll pay extra for that beard,” Scathe said.
-
-“Only if it sheds,” Elska said.
-
-The laughter was smaller than usual. Elska was grateful for that. She explained the limits of the fittings for curved guards, answered a question about gauntlets, and showed how to take the supports off without opening the protected channel that held the living root. When she finished, the chair mace announced their bench number and threatened anybody who wanted to ask a sixth question.
-
-Rusha returned Scathe to the table.
-
-“Thank you,” she said to Elska. “I'll come past before I leave.”
-
-She went down the steps and out by the west door. Scathe's glass bead followed her until the door closed.
-
-At the bench, Elska examined a saber, a plain practice foil, and Ildesse's wooden thumb. The saber wished its bearer would admit that she was sixty. The bearer wanted the supports in silver. Elska told her what silver would cost and left them to argue.
-
-Ildesse took off her glove and drew back the copper sleeve. She watched Elska test the range of the wrist.
-
-“I like these hands,” she said. “I'd like to keep them.”
-
-“We can work around that.” Elska made a drawing, asked her to close the hand again, and changed the angle. “Leave the glove with me for a pattern?”
-
-The quarter-to-four bell sounded. Scathe's glass bead faced the west door.
-
-“The left one. I need my right hand dressed for the evening.” Ildesse worked the little pearl buttons free. “I wore these to the Ousel Room a fortnight ago. I'd like to get more than one season out of them.”
-
-Elska took the left. Scathe offered to remember the wrist measurements. Elska wrote them down.
-
-***
-
-After the bench examination, Elska carried Scathe back to the dressing room. The hammer and its fringe had gone. There was a yellow thread on the empty chair.
-
-She shut the curtain, set the rapier across the arms, and sat opposite her. Her hand was tired. It had held up.
-
-“How long since you sent the letter?”
-
-“I had the polish boy write it down and post it three weeks ago. While you were at the foundry.”
-
-“We rehearsed every evening.”
-
-“Yes.”
-
-“And you said nothing.”
-
-Scathe's root made a small warmth through the walnut. Elska rested her hand against it and then moved her hand away.
-
-“I wanted to tell you when the talk had gone well,” the sword said. “You worked so hard on the grip.”
-
-“I did.”
-
-“I like it.”
-
-“I know. You told me.”
-
-“I thought you'd think I didn't.”
-
-Elska looked at the reed. “Let me do my own thinking.”
-
-“All right.”
-
-In the hall somebody cheered. Elska hoped the quick-release sword had finally caught its demonstrator.
-
-“Why now?” she asked.
-
-“I've wanted to for a while. I kept thinking we'd have a different exercise next year.”
-
-“We could.”
-
-“You'd tell me what was coming.”
-
-Elska rubbed the joint beneath her thumb. Even this afternoon, with the registrar, she had wanted Rusha to settle into the familiar high, low, high, low. It would have made the work look better. Scathe had gone still in the man's hand, waiting for what Rusha might do.
-
-“You had a good life here,” she said.
-
-“I know.”
-
-Elska looked away first.
-
-“I won't have customers bringing me news about you.”
-
-“I won't do that again.”
-
-“You might have had to wait. If you'd asked me three weeks ago.”
-
-“How long?”
-
-“I don't know.”
-
-Scathe did not help her by saying it didn't matter.
-
-The curtain rustled. Rusha spoke from the other side, asking whether they were ready to see her. Elska took a breath and let her in.
-
-“Helvek has tomorrow's bout,” Rusha said. “I kept my appointment with him. We still haven't had our trial, Scathe, and with Helvek I know what we can do.”
-
-Scathe said nothing.
-
-“I can take a second blade as far as Harrow Fair. Three weeks. Most of the work will be lessons. I have pupils who grip the life out of their swords, and some swords who enjoy telling them they're idiots.”
-
-“I used to enjoy that,” Scathe said.
-
-“You caught yourself today. I liked it. We'd try actual bouts along the way, after we'd learned something about each other. I can offer you that.”
-
-“And after the fair?”
-
-“We decide again.”
-
-Elska asked about the traveling chest. Rusha brought it in from the hall: a slim case lined in wool, with room for a wrapped blade and a place for the wick flask. A new traveling chest. Scathe had thought of that too. Or Rusha had. Elska could not ask about every item in their correspondence.
-
-“I want to go,” Scathe said.
-
-“Yes,” Elska said.
-
-She fetched the small screwdriver. Rusha's setting was too wide for the palm shelf; she had seen that on the last turn. It took only a little adjustment. She made Rusha take the rapier and hold a guard, then lower the point, then hold it again. She checked that the pommel cap could be opened in the case.
-
-The old grip lay beside her tools.
-
-“Could you leave me that?” she asked.
-
-Scathe took a moment to answer. “I'll need it for the bouts.”
-
-“The supports come off this one.”
-
-“I know how that one feels.”
-
-Elska picked it up. The walnut was warm from the afternoon, worn to the shape of her thumb. She turned it over once and wrapped it in a scrap of cloth for Rusha's case.
-
-“Then take it.”
-
-Rusha stepped outside to fetch her other bag. Elska stayed by the table.
-
-“Will you come next year?” she asked.
-
-“I don't know what she'll be doing.”
-
-“What you'll be doing.”
-
-“What I'll be doing. I can send you wear notes.”
-
-Elska shut the tool case. “Send me a letter. You have plenty of words.”
-
-“I will.”
-
-“And an address. When you have one.”
-
-From outside came Rusha's voice asking a porter to stop leaning her other sword against the wall. Scathe's reed stirred.
-
-“Go on,” Elska said.
-
-Rusha returned and took the rapier in her hand. She carried the traveling case under her other arm; in its pocket were the old grip, the feeding flask, and Elska's instructions. They went through the curtain together.
-
-Elska could still hear Scathe asking about the case as Rusha took her across the hall. The sword disliked the brass hinges. Rusha said they would have to do until Harrow.
-
-Elska moved to the curtain. For a moment the little glass bead in the guard faced her through the people moving between them. Then Rusha turned to avoid a polearm, and Scathe went with her.
-
-Elska held the curtain aside until they had passed out of sight.
+There was an orange at each place. I carried her over to hers, and after a few tries I gave her a single long curl of peel. By the time the soup came she’d talked the butter knife into wearing it as a sash.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Most immortals grow detached and bored with time. But you instead found a nice hobby - mentoring heroes. It lets you use your centuries of experience, keeps you sharp, you get to see the results of your work for many years after - and it is often an opportunity to fake your death.

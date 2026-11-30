@@ -1,369 +1,137 @@
----
-title: "The Gentleman with the Golden Lion"
-slug: "golden-lion"
-created: 2026-08-24
-created-at: 2026-08-24T23:42:05-04:00
-canon: false
----
+At the annual gathering, a gentleman gave his wet coat to the porter and kept his cane. The porter had once tried taking both from Lord Heron, who had shouted, “Do you know who I am?” The porter had held up the silver bird and said, “I do now, sir.”
 
-# The Gentleman with the Golden Lion
+This year the porter came to fetch me before the soup.
 
-By the time House Badger had been counted, Aldous Torven knew which fortunes had risen, which sons had disappointed, and which gentleman had borrowed a cane for the evening.
+“There’s a gentleman at the door with a lion,” he said.
 
-Menagerie Hall encouraged this sort of reading. Its gas branches threw a respectful shine upon the long tables and a less respectful one upon worn cuffs. Each gentleman rested his cane where it might be seen. Stags thrust antlers over chair backs. Boars crouched among empty glasses. The foxes had been polished until their wooden eyes looked wet. A gentleman might replace a cracked shaft or commission a finer carving, but the animal remained. It announced the House that answered for his debts, received his vote, buried him, and called him a gentleman at all.
+“We haven’t got a lion.”
 
-Aldous's heron had gone smooth beneath the pad of his thumb. He had carried it for fifty-three years.
+“That was more or less his answer, sir.”
 
-At the lectern, the master of the roll called each House in the same grave tone, as if summoning beasts out of scripture. Canes lifted; numbers were entered; small failures of attendance acquired the dignity of ink. Aldous liked the roll better than he admitted. It made belonging sound like arithmetic.
+The stranger had already found his way to the head of the table. He was a young man in a borrowed evening coat, with raw red creases across his fingers from hauling rope. He rested his cane beside my bear. The lion on it was gold, with one ear worn almost smooth.
 
-The doors opened during House Otter.
+My father used to rub that ear when he argued with Lord Lion. I remembered the two of them leaning over this very table, laughing at something I’d been too young to hear.
 
-The latecomer did not pause to apologize. He walked down the center aisle in a worn tall black top hat and dark formal layers too various to have been purchased together. Brown hair, wavy and shoulder-length, pressed untidily against his collar. A broad moustache hid any uncertainty in his mouth, while round blue-tinted lenses hid nearly everything else. He wore gloves despite the warmth.
+Lord Heron rose. “Where did you get that?”
 
-In his right hand he carried a wooden cane topped by a lion covered in bright gold leaf.
+“My mother.”
 
-The master stopped with his finger on the roll. One gentleman laughed, alone and high. Elsewhere a chair leg struck the floor. The silence that followed had less room in it than astonishment. It was the sound of two hundred men discovering that they had all remembered the same forbidden thing.
+“Where did she get it?”
 
-The stranger reached the empty space before the lectern.
+“Lord Lion gave it to her on a roof.”
 
-"House Lion," he said.
+It was the roof that did it. There were a dozen men at that table who could have called him a liar, and every one of them looked down at his soup.
 
-He gave *Lion* the old household shape, a sound Aldous had not heard in decades, and pushed it too far: he leaned on the first part until the second nearly vanished.
+From the river came the first bell.
 
-"You have swallowed the end of it," Aldous said, louder than he had meant to.
+The annual gathering was held in the old sluice house on the night the winter flood was expected to crest. In a good year we ate dinner, tallied the cost of dredging, and went home. In a bad year we opened a spillway. The river had risen past the iron mark that afternoon. We had voted before dinner to open the Low Ward spillway at the second bell.
 
-The stranger turned at once.
+“How many boats did you send?” the stranger asked.
 
-So did the master of the roll.
+“Six,” said Heron.
 
-"There is no House Lion," the master said. His courtesy was flawless again. "You have been misdirected, sir."
+“I sent those. How many did you send?”
 
-"Not by the porter. He saw the cane and couldn't decide whether to bar me before asking my House or after."
+Heron sat down.
 
-That produced three scattered laughs and an angry demand from the boar table. The stranger glanced neither way. Up close, the gold had plainly been rubbed darker around the lion's nostrils in an attempt at age. A theatrical object. A dangerous one.
+The young man took a folded sheet from his coat. Rain had worked its way into the folds. He spread it out between two bowls and held the corners flat with the salt cellars.
 
-"House Lion was extinguished," the master said.
+“This is what we got out before the current took the landing. The ticks are people. The circles are people we could hear. There are six streets we couldn’t reach.”
 
-"Then someone has used too much ink."
+I could see where he’d made a tick over a circle and torn the paper.
 
-The room stirred. Several canes came upright, not as weapons—no gentleman would have confessed to such a thing—but in readiness for whatever name propriety might give the next few minutes.
+“The other spillway is under the Meadows,” I said.
 
-The master descended from the lectern. "You will accompany me."
+“Yes. I’ve had a look at your house. Lovely big windows. The water ought to go through them quite easily.”
 
-"Will I be put on the roll?"
+Someone at the far end of the table laughed. I knew the man. He rented.
 
-"You will accompany me. Mr. Torven, I should value your assistance."
+Heron reached for the lion, and the young man put his hand over its head.
 
-Aldous kept his face still. "I cannot imagine why."
+“If he bears a House cane, he has the floor,” I said.
 
-The master did not explain. He offered the side door with an open palm. The stranger went first. As Aldous followed, he heard the master order the clerk to proceed with House Otter. The clerk tried. Not one response came at the proper place.
+“The House is extinct.”
 
-The side room was intended for disagreements too expensive to be heard. Its green baize door shut tightly; its decanters were full; its chairs were narrow enough to discourage settlement. Aldous remained standing. The stranger did likewise, though the master pointedly took the chair nearest the bellpull.
+“Lord Lion swore my mother in on the roof of the watchhouse,” the young man said. “She swore me in at our kitchen table. We’ve kept the gauge since she could walk again. Your office gets a reading every morning.”
 
-"Your cane," Aldous said.
+I knew those slips. They arrived before breakfast, with the river height in a heavy pencil hand. Forty years of flood records took up a whole cabinet in my office. I had never asked who got up in the dark to read the gauge.
 
-The stranger shifted it behind his leg. "I haven't offered it."
+“What’s your name?” I said.
 
-"Then hold it nearer the lamp. If I meant to seize it, I should not first improve the light."
+“Daniel.”
 
-After a moment, the lion came forward.
+“Your family name.”
 
-The carving was competent but overworked. Little crescents from a new gouge remained inside the mane. The gold leaf had settled into the cuts but not yet acquired the soft dirt of handling. Where the glove gripped the shaft, fresh varnish released a faint resinous sweetness.
+“Pike. We had a fish shop. That’s one of the circles.”
 
-"Eleven weeks," Aldous said.
+Under the dining room, there were two wheels. My father had taken me down to see them when I was small enough to fit between the spokes. Bear could open either spillway. To open the Meadows, Lion had to turn a second lock. My father made me point out which way the lion had to face. He said that when the charter was written, the two Houses had agreed to keep the Meadows empty for the river. He told me this while showing me the plans for our new house there.
 
-The stranger's brows moved behind the blue glass. "That's uncomfortably close."
+The last time the river reached the iron mark, Lord Lion went to the Low Ward himself to get people out. My father asked me to take the watchman’s flag down to the landing and raise it when the ward was clear.
 
-"The distressing of the nose cost you credibility."
+I came back with it rolled under my arm. He sent me out again. He said that if we waited any longer the river would come over the wall and choose its own streets. I was nineteen. I went down to the landing and saw lanterns still moving in the watchhouse windows. I raised the flag.
 
-"I told the carver it would."
+In the morning my father told the city that House Lion had drowned to the last man in the effort to save the ward. They put up a handsome stone. As far as I knew, nobody had thought to ask the women.
 
-Aldous turned the lion toward the lamp. Its left ear was too long, with a small notch cut across the tip. The grain beneath ran straight and sound; the defect was deliberate.
+“My mother said you’d remember her,” Daniel said.
 
-"And this ear?"
+I looked at him properly then. There had been a girl at the landing, carrying a pair of shoes by the laces. She’d asked me to wait for her brother. I’d told her to go fetch him, which had seemed at the time like a kindness.
 
-The stranger's gloved hand closed more firmly around the shaft. "He copied the drawing."
+“The shoes were his,” I said.
 
-"Then he copied an error."
+Daniel nodded. “She wants to know if you saw him come out.”
 
-"So he said."
+I shook my head. He folded his list along the wet creases, taking care over the little tear.
 
-The master extended his hand. "Then you concede it is counterfeit."
+Above us the bell rope scraped in its guide. Heron heard it too. He stepped close enough to speak to me without the table hearing.
 
-"I concede it's new. I never called it a relic."
+“Your wife is in the Meadows.”
 
-"You entered the gathering under a dead device."
+“She’s staying with her sister this week.”
 
-"A carving isn't a birth record," the stranger said.
+“Mine is in the Meadows,” he said.
 
-Aldous disliked the pleasure the man took in this. It was a tired pleasure, the look of someone whose plan, whatever it was, had gone one step further than he had expected.
+That stopped me. He had been talking about property all evening, down to the price of a particular hedge.
 
-"Your name," Aldous said.
+“How long to get her upstairs?” I asked.
 
-"Rafe Irlow."
+“She can’t climb the stairs.”
 
-"And the name of the person who made this?"
+I pulled the bell cord for the porter. “Daniel and I are opening the Meadows,” I told the table. “You know your own streets. Take a carriage and wake your neighbours.” When the porter came, Heron told him where to find his wife and how to lift her without hurting her hip. Two of the younger gentlemen went with him. One came back for his coat and took three others off the pegs with it. Outside, the porter started shouting for the carriage drivers.
 
-"No."
+The second bell rang while Daniel and I were on the cellar steps.
 
-"The address at which you are staying?"
+Water was already seeping in under the river door. I put my bear into the lock on the Meadows wheel. Beside me Daniel tried his cane, pulled it out, and tried again.
 
-"Also no."
+“Ear toward the river,” I said. I could see my father’s thumb on the lion’s head as clearly as I could see Daniel’s wet sleeve.
 
-"Mr. Irlow," the master said, "you are not in a position to refuse ordinary questions."
+The lock clicked. The wheel gave us half a turn and stuck. We put our backs into it. It moved an inch, and through the brick came a low sound I felt in my teeth.
 
-Rafe glanced toward the baize door. Beyond it, the roll had resumed in a murmur, broken now and then by a voice too loud. "I came so every House would see the lion. I didn't come so every House could find my lodging."
+“Again,” Daniel said.
 
-"There are penalties for false representation."
+We got it around together. The wheel took off so fast it skinned both my palms. The floor shook. Above us the dining room windows rattled in their frames. Then an enormous quantity of water went where it had been meant to go all along.
 
-"There were penalties last time too, I hear."
+By daylight you could see the roofs of the Meadows houses in a gray lake. At my house the water was up to the second storey. Something came out through the drawing room window and turned slowly in the current. It was the piano my wife had been trying to get me to move for eleven years.
 
-The master rose. "I will give you five minutes to reconsider surrendering the cane. Mr. Torven, discover what he wants."
+Heron found us on the steps. His wife was safe in the upper dining room and had sent him down to ask whether the kitchen was still serving. He looked at the lake with us for a while, then went to see about breakfast.
 
-"You presume I can."
+The Low Ward landing came back into view just after seven. Daniel borrowed a boat and I went with him. He called out names from his list while I rowed. At the fish shop a woman opened the upstairs window and shouted that if we’d come to buy haddock we could get in line. A child’s face appeared beside hers, then another.
 
-"You corrected his pronunciation."
+I held the boat against the wall while the woman handed the children down to Daniel and climbed in after them. Daniel made three ticks and gave me the pencil. His mother was at the next window, wrapped in a blanket. She had evidently been waiting for us. She pointed one finger at me and I laid the oars down.
 
-The door closed behind him.
+“I saw you raise it,” she said.
 
-For a while Rafe and Aldous listened to the muffled call of animals through the wall. Aldous had long ago learned the Houses by their responses rather than their names. Foxes always answered separately. Hounds struck their cane tips once upon the floor. Herons, when their turn came, waited half a beat, an affectation old enough to pass for tradition.
+“I know. The ward was still full. I raised it anyway.”
 
-Rafe removed his hat and spectacles. His hair sprang outward where the brim had held it. "My grandmother says the second part was hardly sounded."
+For a little while there was only the sound of water running out of the shop below her.
 
-"Your grandmother is wrong."
+“You’ll say that up at the sluice house?”
 
-"There. She said her brother would do that. Correct first, wonder later."
+“Yes.”
 
-The word *brother* entered the room and made everything in it badly placed. Aldous set both hands on his heron. The old carving fitted them. He had been ill for most of his first winter with the Herons, and the gentleman who became his father had slept in a chair beside him, night after night, waking at every cough.
+“Where people can hear you?”
 
-"How old is your grandmother?"
+“Yes.”
 
-"She told me not to start with arithmetic."
+She drew her head back inside. I thought she was done with me. Then the window opened wider and she put a foot out onto the sill.
 
-"A sensible precaution for a weak invention."
-
-Rafe let that pass and reached inside his coat. Aldous's grip tightened, absurdly, on a bird made of ash wood. What emerged was a folded sheet, handled so often its corners had gone soft. Rafe sat down on the nearest of the narrow chairs without being asked, and after a moment Aldous took the one opposite.
-
-"She remembers a younger brother," Rafe said. The rehearsal had left his voice. He spoke faster now and looked down too much. "He was taken out through the scullery because the front steps were full. He had one glove. He'd hidden the other one somewhere and wouldn't say. He used to sit under the dining table when guests came, but only at the end nearest the windows, because—"
-
-"There were no windows at that end."
-
-Rafe stopped.
-
-"The windows were at the street end, behind the head of the table. No child hid down there among the boots."
-
-Rafe ran a gloved finger down the page, lost his place, and found it again. "Garden end. It says garden end. I had it right on the way here."
-
-Aldous looked away. On the sideboard, three clean glasses stood beneath an engraving of Menagerie Hall. He had attended forty-six gatherings beneath this roof. There had once been a gap in the roll after House Lark and before House Mole. The clerk no longer paused there.
-
-"Suppose I knew such a child," he said. "What does your grandmother expect?"
-
-"To know whether he lived."
-
-"Nothing else?"
-
-"Plenty else. She didn't trust me to ask it all tonight."
-
-"She trusted you to invade this gathering in a gilded costume."
-
-Rafe looked down at his black coat. "Only the cane is gilded. This costume has debts."
-
-The laugh escaped Aldous before he could stop it, no more than breath catching at the wrong edge. Rafe heard. His shoulders lowered a fraction.
-
-Aldous recovered himself. "If a surviving relation can be traced, I can arrange assistance. Quietly. A house, if needed. An annuity. There are districts where the old matter would mean nothing."
-
-"You haven't asked what she needs."
-
-"One begins with practical security."
-
-"She has a house."
-
-"Then money without conditions."
-
-"Money for what?"
-
-"For silence," Aldous said, because he was suddenly too tired to disguise the answer as protection.
-
-Rafe folded the sheet along the wrong crease.
-
-From the hall came a burst of applause, excessive and brief. Aldous pictured the clerk pretending that the evening had recovered.
-
-"If the Houses learn where she is," Aldous said, "they will examine her. They will send lawyers, antiquarians, physicians. They will measure every scar against a docket. If she fails to remember one date correctly, they will say she invented all the rest for money, or for a title that no longer exists. I am trying to prevent that."
-
-"So am I. That's why you don't get her name yet."
-
-"Yet?"
-
-Rafe opened the paper again. "Which of the children broke the blue washbasin?"
-
-"There was no blue washbasin."
-
-"I knew this one." Rafe searched the page with a gloved finger. "It was white. The soap left a blue ring."
-
-"The soap was violet. Your grandmother broke it by climbing onto the stand for sugared almonds. She told everyone I had done it."
-
-"She says you pushed her."
-
-"I was five. She was eleven and built like a cupboard."
-
-Rafe stared. Then he looked at the paper. "She isn't built like a cupboard now."
-
-Aldous saw a girl with one thick plait lifting him bodily away from a pantry shelf. He saw the washstand list beneath her bare foot, the white basin descending with majestic slowness, and the violet seam of soap along the broken china. He had not remembered her face. The strength in her arms came back entire.
-
-Rafe was watching him, but suspicion had not left his mouth. "That story might have traveled."
-
-"To whom?"
-
-"I don't know. That's the trouble." He tapped the sheet. "You've got an answer for every bit of it. You don't even stop to think."
-
-"I am contradicting every bit of it. There was no blue basin, the soap was not blue, and I did not push her."
-
-Rafe made an annoyed sound and tipped the golden lion toward him. "Then tell me why the ear is wrong."
-
-"I already have. Your drawing was poor."
-
-"Hers," Rafe said. "The carver copied my grandmother's drawing. She said her brother would know what it copied."
-
-He opened the folded sheet all the way. On the inner face, among Rafe's cramped notes and cross-outs, an uncertain pencil lion stretched across one crease. Its left ear was long and nicked. Its tail ended abruptly above the rear paw.
-
-The old dining table had possessed a thick cross brace beneath the garden end. His sister had lain beside him there during a tiresome winter dinner and scratched a lion into the wood with a stolen fruit knife. A knot had dragged the blade upward, lengthening one ear. The nick was her failed attempt to shorten it. Aldous had called it a rabbit until she stuffed his mouth with sugared almonds to stop him laughing. The tail remained unfinished because footsteps had crossed the carpet overhead.
-
-"The tail should stop before the paw," Aldous said.
-
-Rafe rotated the cane. Beneath the gilt mane and theatrical shine, the carved tail stopped at precisely that place. Then he went back to the sheet, to the washbasin lines, and read them as though they might have changed. "She wasn't sure about the almonds. On the stand. She thought they might have been plum stones."
-
-"Plum stones were hidden in the blue vase."
-
-The lion was not an old object. It was an old mistake, remade and carried through the front doors for him. His sister had lived long enough to draw it for her grandson. Aldous knew then who sat across from him, though he still did not know what to do with him.
-
-The master returned before Aldous found a sentence he could bear to use. He closed the door with greater care than before.
-
-"The official abstract is unequivocal," he said. "The adult Lion gentlemen were condemned, most sentences were carried out, the House properties were forfeited, and the recognized line was extinguished. This person's cane must be surrendered. If he refuses, I shall identify him publicly as an impostor and have him removed."
-
-"What happened to the children?" Rafe asked.
-
-"The abstract concerns the House." The master's gaze remained on Aldous.
-
-Aldous knew the rest of the language. It had been used around him until it became the clean interior wall of his life. Male minors had been placed under the sponsorship of sound Houses. Their names had been regularized. Women and girls, having no standing in the roll, had been dispersed among relations, institutions, and approved households. Later clerks recorded no Lion gentlemen. Therefore House Lion was extinct.
-
-Therefore a sister could live while every document declared her family dead.
-
-"The cane is newly made," Aldous said.
-
-The master inclined his head, relieved.
-
-"So that is not evidence of fraud."
-
-The relief vanished.
-
-Rafe rose too quickly and knocked his chair against the wall. "You believe me?"
-
-"I believe your grandmother remembers a disagreeable little boy."
-
-"That isn't what I asked."
-
-"It is as much as I presently know."
-
-The master laid one hand on the bellpull. "Mr. Torven."
-
-Aldous looked at the heron between his hands. At seven, he had awakened from fever with a new surname being spoken tenderly beside the bed. No one had put a weapon to him. No one had needed to. His former name had disappeared by ink, patience, gifts, correction, and the terrible good fortune of being loved by those who benefited from its loss.
-
-"My name is Aldous Torven," he said. His voice was steady until the next word. "Before that, my sister called me Tuppy."
-
-Rafe sat down again without finding the chair properly. One gloved hand caught its back.
-
-The master released the cord. "This is not the place for distress to become testimony."
-
-"No," Aldous said. "This room was selected precisely because no one outside it need hear."
-
-"Consider House Heron."
-
-"I have considered House Heron every day of my life."
-
-Rafe looked between them. "Did House Heron know?"
-
-"The gentleman who raised me knew what name I arrived with. He also kept me alive. I will not make him a monster for your convenience."
-
-"I didn't ask you to."
-
-"You were about to."
-
-"I was about to ask why you never looked for her."
-
-Aldous had an answer ready: he had been told there was no one left. It was true for the first years and useless for all the years after.
-
-"Later," he said, "I was occupied with being grateful."
-
-Rafe's mouth tightened under the moustache. "She will dislike that answer."
-
-"So do I."
-
-Aldous rose and turned toward the hall door. The master's eyes went with him. Formula had served the master all evening, but formula required the participants to remain in their assigned categories. "If you leave now, Mr. Torven, you will be absent when House Heron is called for the vote."
-
-"Count me absent."
-
-"That isn't the question she sent," Rafe said.
-
-Aldous turned on him. "Your grandmother appears to have sent a hamper of questions."
-
-"One, really. The others were to make sure it was you answering." Rafe lifted the lion between them. "She said if you knew her lion, I was to ask whether you'd answer the roll."
-
-"House Lion has no roll."
-
-"Not as Lion. As yourself. Where they can hear."
-
-The master reached for the bellpull again. "No personal declaration will be permitted in the gathering."
-
-The gold ear was foolishly long in the lamplight. Aldous's sister had made a public scandal carry a message no House could read for her. An annuity offered in this room would answer it with silence.
-
-"Do not count me absent," Aldous said.
-
-Rafe's grip shifted on the cane. "Is that a yes?"
-
-"That is me answering badly. You may report it as such."
-
-"And him?" the master said.
-
-Aldous turned to Rafe. He could not authenticate the lion. He could not summon a dead House with a word. "Mr. Irlow is not an impostor. His cane is a recent advertisement, in deplorable taste. His descent is his own affair, and mine."
-
-"Mine first," Rafe said.
-
-Aldous did not argue. He opened the baize door.
-
-Rafe gathered the folded sheet and his spectacles, put on his hat, and followed.
-
-The gathering had ceased pretending to continue. Gentlemen stood behind chairs or crowded the aisles, animal heads showing between black coats like a second, less disciplined audience. The clerk waited with his pen lifted. No one cheered when Aldous entered. A few men turned away. One called for the lion to be broken; another demanded to hear the claim. Most watched with the careful hunger of people preparing to say later that they had seen very little.
-
-Aldous took his hat from the attendant but did not put it on. He walked instead to the lectern, his heron cane striking its familiar measure on the floor. Rafe stopped near the side door, the golden lion held close against his leg.
-
-"Rafe Irlow's cane is eleven weeks old," Aldous said. His public voice arrived out of habit, elegant and almost useless. He made himself continue. "His grandmother is my elder sister. I was seven when I was removed from House Lion and given the name Torven. House Lion remains extinct. We did not all die."
-
-The first demand was for the woman's name. The second was for papers. Someone at the boar table called Aldous senile; a Heron answered with an oath and then looked embarrassed to have done it. No agreement gathered beneath the noise.
-
-"You will have neither name nor address," Aldous said. "You wished to know whether this gentleman's claim was fraudulent. It is not."
-
-The master stepped beside him. "The roll has no provision for such a declaration."
-
-"Then it need not provide for it. I have said it. Proceed."
-
-Rafe had moved nearer during the uproar. Aldous looked at the long-eared lion. "Tell her the egg was soft."
-
-Rafe lost his quick answer. "What egg?"
-
-Wet wool and sulphur returned to Aldous with the smell of the lamp gas. His sister's large hand had squeezed his shoulder while her other pushed food into his coat because he had refused breakfast.
-
-"The one she put in my pocket when they took me through the scullery. It broke before the gate. She put a twist of salt in the other pocket, as though that improved matters."
-
-Rafe searched the unfolded sheet. His moustache shifted. "She says it was hard-boiled."
-
-"Your grandmother has never admitted fault while a witness remained alive."
-
-Rafe laughed, short and startled. He put on his blue spectacles. "I'll tell her you answered the roll and complained about breakfast."
-
-He tucked the paper inside his coat and crossed the hall alone. The gentlemen in his path withdrew just far enough to let the golden lion pass. No one asked him to surrender it again.
-
-Aldous went to the Heron table. The gentleman on his right moved the decanter out of reach. The gentleman on his left stared fixedly at his own cuffs. Aldous set his hat beneath his chair and rested both hands on the smooth neck of his heron.
-
-The master returned to the lectern and called the vote. "House Heron."
-
-After its customary half beat, the Heron canes rose. Aldous's old cane rose with them. The clerk counted it there and proceeded to House Hound.
+“Come closer, then,” she said. “I’m coming with you.”

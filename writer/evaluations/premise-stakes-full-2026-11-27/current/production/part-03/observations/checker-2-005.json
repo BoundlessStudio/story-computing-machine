@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"On Nora’s “first Mother’s Day after her mother died,” she was fourteen. Yet after her first driving test, she was afraid to “go inside and tell her mother she’d failed.”\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"The arm peels off a warehouse roof and “the roof went into a bright opening in the hull.” When the arm pulls clear of the hospital, it has “the roof of a warehouse still clutched in two of its joints.”\",\n      \"After showing the ferry’s route, the narrator says, “Then I lowered my hand and pointed at the gate again.” During the ensuing crossing, the narrator says, “I kept my hand up until the smaller one cleared the gate,” then lowers it again.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee2-8b12-7732-a082-d862d6dbb836",
+  "duration_ms": 8797,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "561880b751af200edd993e35cbdfecb7b0267f760becae12c7e3c466896dfc5c",
+  "started_utc": "2026-11-27T21:21:32+00:00",
+  "finished_utc": "2026-11-27T21:21:41+00:00"
+}

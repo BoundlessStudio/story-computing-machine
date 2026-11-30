@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] [TT] You wake up, make yourself a nice cup of coffee and enjoy the view of the morning sun rising from the sea. Then you remember that your house isn't supposed to be anywhere near a sea...

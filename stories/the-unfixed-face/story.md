@@ -1,363 +1,141 @@
----
-title: "The Unfixed Face"
-slug: "the-unfixed-face"
-created: 2026-08-20
-created-at: 2026-08-20T08:44:16-04:00
-canon: false
----
+The Friday before the adoption hearing, June came home with my birthmark.
 
-# The Unfixed Face
+It started beside her left ear and spread down her cheek in a dark red patch that my brother used to say looked like Ohio after a hard winter. The little bit that reached her jaw was new. She’d added a peninsula.
 
-The door knew Erisel's pulse but not her face.
+“Did you pay for that?” I asked.
 
-She held two fingers beneath the lintel while Mirrorglass House searched the capillaries in her hand. A rose-colored beat moved from wrist to knuckle, paused, then repeated faster. The same cadence had opened the studio when she was nine and too short to reach the brass plate. Back then she had stood on Lucian's boot while he steadied her elbow.
+“Three dollars.”
 
-Now the plate was gone. Everyone altered something. A neighbor might sharpen night vision before a winter shift, smooth an old joint on the way home, or borrow a different jaw for a wedding and return it on Monday. Faces made poor keys.
+“I’d have given you mine for two.”
 
-The lock answered with a green seam. Erisel pushed inside and caught the door before it crushed the cardboard carrier against her hip.
+She set her backpack down and turned her head so we could see ourselves side by side in the hall mirror.
 
-"Your food," she called. "And the settling salts you forgot to order."
+“See?” she said.
 
-"I didn't forget. I declined."
+I saw. We had the same cheek now. She still had her mother’s pointed chin and one front tooth that overlapped the other. She’d been offered a free edit for the tooth at school and had come home outraged that the dentist had called it a defect in front of the entire eighth grade.
 
-Korrin came through the beaded curtain wearing their father's face.
+She caught me looking. “The tooth stays.”
 
-It was not an exact restoration. Lucian had been seventy-three when the lung fever took him, and the mourning preset had been stored years earlier: square cheeks, dense silver brows, the shallow cleft in his chin. Korrin had kept her own height. The shoulders beneath her work apron were hers, as were the quick, planted steps. Then she frowned at the cardboard carrier, and Lucian's left eyebrow climbed before the right.
+“I like the tooth.”
 
-Erisel nearly dropped the food.
+“I know. You have to. You signed something.”
 
-Korrin took the carrier from her. "You changed again."
+“I sign it Monday.”
 
-"Temporary face. The northbound carriage runs dry and high-pressure. Narrow sinuses bleed."
+She laughed. We stood in front of the mirror a few seconds longer. I’d never seen my birthmark move around somebody else’s smile.
 
-"You could have changed your sinuses."
+Then she went to hang up her coat and found the appointment card under the magnet by the door.
 
-Erisel touched the bridge of the unfamiliar nose. "They came bundled."
+“Monday morning,” she read. “What are you getting done?”
 
-"Of course they did."
+I could have picked anything. The gray at my temples. The hair on my back, which had been spreading at about the rate of the suburbs. Instead I put my hand on my cheek.
 
-Lucian's mouth had always pulled inward on the last word. Korrin's did it now, without her seeming to notice.
+“Oh,” she said.
 
-Erisel hung her coat on the peg marked VISITORS, because the peg marked ERI still held a child-sized oilskin. "How much is left?"
+“I made that appointment in August. It took me a while to work up to it.”
 
-"Seven cabinets and the private shelf. The public presets sterilized at noon."
+“Okay.”
 
-"You did that without me."
+“I didn’t know you were going to do this.”
 
-"They expired without you. I pressed the confirmation."
+“Obviously, Dad.”
 
-Korrin set the carrier beside three unopened tins and went back through the curtain. Erisel followed into the revision room.
+She had started calling me Dad in June, halfway through a sentence about whose turn it was to clean the toaster. Neither of us had mentioned it. Now she took the appointment card off the wall, squared it against the edge of the magnet, and put it back.
 
-Mirrorglass House had never contained many mirrors. Lucian said clients watched surfaces when they should have watched balance and breath. The long room held a padded bench, a washbasin, and ranks of seedglass cells in cooling shelves. Most were already clear. A few still carried smoky whorls: anonymous body plans waiting for their permissions to lapse. At sunset the house would heat every remaining cell to white, leaving no living pattern that could be used without its owner.
+At the grocery store the next day, the woman at the bakery counter asked whether we were twins.
 
-On the central table, Korrin's tablet showed a column of glyphs beside each cabinet. Green for released. White for sterilized. Amber for disputed.
+“Ma’am,” I said, “I’m forty-three.”
 
-There were too many amber marks.
+She leaned over the counter to get a better look at June. “I meant she’s your twin. Same exact spot. My son went and got my toes. Poor kid could’ve had anything.”
 
-"Family presets," Korrin said before Erisel could ask. "Mine. Yours. His."
+June grinned all the way to the frozen peas.
 
-"Mine can go."
+“People say that to my mother,” she said.
 
-"The one with the winter lungs?"
+“About the tooth?”
 
-"I have a copy at home."
+“About everything. My grandma used to say it about the way I eat corn.”
 
-"The copy you said you hadn't checked since you moved?"
+She took a bag of peas out and held it against the glass until the fog cleared in a little green rectangle.
 
-Erisel picked up the tablet. "I'll check it tonight. Let this one expire."
+“Remember when you picked me up for my eye appointment?”
 
-Korrin opened her mouth. Lucian's face prepared an argument with a familiar tightening around the eyes, and Erisel turned away before the words arrived.
+I remembered. June had lived with me for eleven months by then. The school secretary had asked June in front of a crowded office whether she knew the man who’d come to collect her. I’d been in my work clothes, with caulk on my sleeves and a dead phone. June had said, “He makes my lunch every day,” which settled it for her and did very little for the secretary.
 
-A harsh triple pulse ran through the ceiling conduits.
+“I wanted somebody to look at us and figure it out for once,” she said. “Before I had to tell them.”
 
-Emergency access.
+I put the peas in the cart. There was a whole answer I could have given her about how the secretary was doing her job, and how it had been sorted out, and how our faces would have made exactly zero difference to the forms. I’d given her that answer in the car that day. She’d turned to the window and eaten the sandwich I’d made her.
 
-Korrin was moving before the third pulse ended. She swept the tins from the bench and tapped the door glyph. "Name?"
+“I liked it when the bakery lady said that,” I told her.
 
-The answer from the vestibule was a scrape, a breath, and something that might once have been a word.
+June looked over at me. “You did?”
 
-Erisel reached the door first.
+“Yeah. Even though she thinks you look forty-three.”
 
-The person leaning against the outer frame had the elongated arms and dark sail membranes of a gliding form. One membrane hung folded cleanly along his left side. The other dragged at the floor, its outer edge thickening into skin where the return had begun and stopped. His pupils had spread across nearly the whole eye. Black heat-patches stood out on his throat and ribs. Under the skin of his temples, capillary light flickered too quickly to parse.
+June pushed the cart away from me and made me catch up.
 
-He thrust his wrist toward them. His device drew a single glyph in red: MEKRAN FOYLE.
+That night I found her in the kitchen with the family album open. She was trying to get a photograph out from under one of the sticky plastic sheets. It was the two of us on the day she moved in, eating pizza on the front steps because I’d ordered it without checking that I owned plates. Six years had passed since then. I remembered how straight she’d sat because she was wearing a backpack and had refused to take it off.
 
-Korrin caught his elbow. "Mekran. It's Korrin. Bench is four steps."
+“Can I send this to my mom?” she asked. “She wanted to see when I first got here.”
 
-He looked at Lucian's face, and some of the strain left his grip.
+“Sure. Want me to lift the plastic?”
 
-That was worse than Erisel expected.
+She slid the album over. I got a thumbnail under the corner.
 
-They guided him inside. His right foot had widened for landing, while the left was already narrowing toward an ordinary arch. Neither matched the balance his hips attempted. He stumbled at the threshold and struck the side of the bench hard enough to rattle the cells.
+“Why Monday?” she asked.
 
-"Don't lie flat," Erisel said. "Your rear membranes will trap heat. Sit forward. Korrin, wet cloth, not cold. Mekran, I'm Erisel Malk. Pattern specialist. Can you hear me?"
+I kept working at the plastic. “I thought there’d be pictures at the courthouse.”
 
-His temple lights gave one long band, then shattered into little flashes.
+“There will be.”
 
-"That isn't a standard yes," Korrin said.
+“I know. I wanted to look forward to being in them.”
 
-"I know."
+The photo came free. In it I was holding my pizza at an improbable height. You could see my eyes and the tip of my nose over the crust.
 
-Mekran's device drew an ear, crossed it out, then drew it again with one side dimmer.
+June studied it. “I remember thinking you ate pizza like a squirrel.”
 
-"Uneven hearing," Erisel said. She moved to his left. "This side?"
+“I was hiding my cheek.”
 
-He pressed thumb to forefinger twice.
+“I know that now.”
 
-Korrin brought the cloth. He jerked from its touch, light flaring bright along his jaw.
+She took a photo of the picture with her phone. Then she took another because her thumb was in the first one.
 
-"Too cold?" she asked.
+“Do you want me to take mine off?” she asked.
 
-He gave no hand sign. The device showed a spiral, then went blank.
+I looked at her. The little peninsula dipped when she tucked her chin.
 
-Erisel touched the cloth herself. Tepid. "Could be skin pain. Ask before contact."
+“You get to decide,” I said. “I’d like a picture first, if you’re up for it.”
 
-Korrin's borrowed brows drew together. She held up the cloth where Mekran could see it and waited.
+She glanced at the clock. “Your brother’s still awake.”
 
-His fingers opened once. Korrin laid the cloth over the heat-patch on his ribs, slowly enough for him to stop her. His breath eased.
+My brother lived eight minutes away and answered the door in socks, holding a bowl of cereal.
 
-Erisel checked the wrist device. Its local history held a revision receipt from Mirrorglass House and a promised personal return sequence, but the return file itself was absent. Lucian's compact seal sat on the receipt, a plain stamp. He had taught them to keep records bounded: what had been ordered, what had been consented to, which body carried the cost, and never a person's habits or a simulated voice.
+“Can you take our picture?” June asked.
 
-"When did you start the return?" Erisel asked.
+He looked at her and then at me. “Oh, Jesus. There’s two of you.”
 
-Mekran tried to speak. Air grated behind his tongue.
+June held out her phone, still laughing. He handed me his cereal and took the picture right there in the doorway. We were standing just outside the reach of the porch light. In the photo you could barely see either of our birthmarks. I asked him to take another one inside.
 
-The device wrote: TRAIN. Then: 3 BELLS. Then it added a small wing glyph and crossed it through.
+On Monday, June came to the clinic with me. In the waiting room a woman was showing the receptionist a photo of the blue hair she’d had at seventeen. She wanted it to grow in that shade this time. When I came out of the treatment room, the woman had moved on to explaining which of her sister’s eyebrows she wanted.
 
-"Three bells ago, on the train," Korrin said. "You triggered the home preset and the sequence failed."
+June stood up.
 
-Mekran pressed thumb and forefinger twice.
+“How is it?” I asked.
 
-"Can I search the private archive for the return pattern attached to this receipt?" Erisel asked. "Only that pattern. No previews beyond what's necessary to identify it."
+She came close enough to see the pale line from the elastic of my mask.
 
-His temple lights slowed: three brief pulses, a pause, three more. The cadence on his receipt.
+“Dad,” she said, with some urgency. “You have a shaving cut.”
 
-Korrin touched the same rhythm against the bench. "Consent registered."
+I went to the little mirror by the reception desk. There it was. Of all the mornings to take a chunk out of my cheek, I’d picked this one.
 
-Mekran's gaze fixed on her face. He mouthed something without sound.
+June fished a tissue out of her coat pocket and handed it to me.
 
-"Lucian is dead," Korrin said. "I'm his daughter. I handled your settling appointments."
+At the courthouse the judge asked her whether she understood what we were doing there that morning.
 
-He closed his eyes and turned his face a little away from hers.
+“Yes,” she said. Then, after a moment, “Can my mom have one of the pictures?”
 
-Erisel did not add that there were two daughters. "We'll tell you before each step."
+The judge said she could. My brother, who had brought an actual camera for the occasion, asked everybody to bunch together. I caught myself angling my left cheek away from him. Then June slipped her arm around my waist and I turned toward her.
 
-She drew a thread of active seedglass from the diagnostic spool and set it beneath her lower lids. The change itched for six breaths. The room's ordinary colors thinned, and living revision patterns surfaced as quiet geometries: the dense green scaffolds of the archive, Korrin's mourning preset braided gold beneath her skin, Mekran's failed return stuttering red across muscles and vessels.
+My brother sent us the pictures that evening. June picked one from the courthouse to send her mother, along with the pizza picture and the one from my brother’s living room where we matched.
 
-"Cabinet order?" Erisel asked.
-
-Korrin pointed. "Recent work on the west side. He came every half-year, but his last visit was during the roof leak. Lucian moved active files away from the wall."
-
-"To which shelf?"
-
-"If he'd told me, we wouldn't be searching."
-
-They began with the west cabinets anyway.
-
-Each anonymous cell answered only a consented cadence that matched its owner. Erisel placed cells one at a time in the shallow reader. Mekran watched the neutral previews cross the tablet: a change in night color, a shoulder joint's range, a heat-shedding lattice. He rejected the first with a closed fist. The second made him touch two fingers to his sternum, uncertain.
-
-"Not enough," Erisel said. "Do you recognize it, or does it hurt?"
-
-Mekran shook his head, then stopped, dizzy. His device drew an eye and a question mark.
-
-"Recognize?" Korrin asked.
-
-One finger opened.
-
-"He says yes."
-
-"One finger isn't his yes." Erisel removed the cell from the reader. "Give him something to point at."
-
-Korrin turned her tablet so Mekran could see and placed two glyphs on it: KNOWN and WRONG. He tapped KNOWN, then ran a fingertip down the dark membrane folded at his side.
-
-"From the glide form," Korrin said. "The one you're wearing."
-
-He tapped the bench twice and pointed at the next cabinet.
-
-They changed the procedure: one preview and one question at a time, with each answer repeated through two available channels whenever possible, device and hand, light and posture, speech and touch. It was slower. Outside, the western windows reddened toward sterilization time.
-
-The cells offered lives no one in the room had lived. The reader cast each preview as light onto whoever stood nearest. Amber irises flickered over Korrin's borrowed face. A breathing lattice feathered across Erisel's ribs. Mekran watched climbing pads drawn in light across his own hand, then knocked the reader aside before the image could climb past his wrist.
-
-"Wrong," Korrin said, and cleared it.
-
-Mekran's temple lights pulsed approval.
-
-"Current capacity," Erisel said. "Can you still make those pulses on purpose?"
-
-He held up three fingers, folded one, then frowned at his hand as if it had betrayed him. His index finger had begun webbing to the next. Erisel could not tell whether the fold was a count or a spasm.
-
-"Light, device, gross pressure," she said. "Fine gesture is unreliable."
-
-"And speech is gone," Korrin added.
-
-Erisel looked at her. "Don't inventory losses over him."
-
-Korrin turned to him. "Mekran, pressure means you squeeze one of our hands. Once is stop. Twice is yes. Hold means wait. Is that usable?"
-
-He reached for Korrin. Twice.
-
-They continued.
-
-At the fifth cabinet, Mekran's device went dark. He struck its edge with the heel of his hand.
-
-Korrin sat beside him. The silver brows lifted, the mouth softened, and she spoke in the low, measured tone Lucian had used with frightened clients. "Let the body be unfinished for a minute. We don't have to chase it while it changes."
-
-Mekran stopped hitting the device.
-
-Erisel remembered those words from her own first revision, when she had tried to take back the height she had asked for before her bones finished settling. She remembered Lucian's hand, broad and dry, over the control.
-
-Korrin went on. "We know the safe order. Eyes after heat, feet after balance. You did this route here before."
-
-Mekran looked up at Lucian's face. His hand found Korrin's wrist and rested there.
-
-Erisel had come halfway around the table without deciding to. Korrin did not turn her head, but light moved beneath her temples: the old sister-code, three quick beats and one dragging beat, used since childhood for don't make this worse.
-
-Mekran saw it. His grip snapped tight around Korrin's wrist. Once.
-
-Stop.
-
-Korrin fell silent. He pushed her hand away and pointed at the borrowed face, then at Erisel. The heat-patches on his throat darkened. His device stayed dead.
-
-Erisel held out her hand to him. He squeezed it once, the same stop, and she let the hand fall.
-
-Korrin rose and returned to the cabinets. She did not apologize. She pulled each remaining cell, checked its date against her tablet, and put it back when the mark did not match. Her work grew faster and rougher. Lucian's face stayed on her, but its borrowed expressions went still.
-
-At the private shelf, Erisel found six family presets and no client file.
-
-"Nothing," she said. "Receipt says he left with a complete return. If the archive copy isn't here, it must be linked under a carrier permission. Did Lucian ever split emergency fragments?"
-
-Korrin kept her eyes on the cells. "During the leak. He put two into his own active preset so they wouldn't sterilize with the wet shelf."
-
-"Two. Whose?"
-
-"I don't know. The record stayed anonymous."
-
-Erisel lifted the cell tagged only with Lucian's private cadence. Its gold pattern matched the braid beneath Korrin's skin.
-
-"You're wearing it."
-
-Korrin looked toward Mekran. "I know."
-
-The words were hers.
-
-Erisel looked at the gold braid along Korrin's throat. "He's been on that bench since the west cabinets. You told me yourself his last visit was during the leak."
-
-"I put Dad's face on for the closing." Korrin slid a cell back into its slot without checking its date. "It was his seal. I wasn't breaking it on a guess."
-
-Erisel wanted to tell her precisely how much sentiment she had mistaken for safeguards. Then Mekran's hand knocked once against the bench.
-
-Stop.
-
-Erisel set the cell in the bounded reader. It showed no anatomy until Mekran pressed his cadence against the bench and Korrin supplied Lucian's private sequence from memory. The two permissions met. A thin branch lit inside the mourning preset, red threaded through gold.
-
-The record contained four glyphs and nothing else: Mekran's return receipt, a consent seal dated before the roof leak, the carrier transfer, and the consequence of release. Lucian had left no message in his own voice.
-
-"It's yours," Erisel told Mekran. "Releasing it will remove this preset from Korrin. The return pattern will enter the reader. We can start with heat regulation and breath. Do you consent to release?"
-
-Korrin held out her hand. Mekran squeezed twice.
-
-His temple light gave three pulses, a pause, and three more.
-
-"Two channels," Erisel said. "Confirmed."
-
-Korrin looked at the release glyph. "Do it."
-
-The seedglass woke with a damp crackle.
-
-Gold drained from Korrin's pattern into the reader. Her borrowed face loosened by degrees: cheeks narrowing, brows paling, chin smoothing as dormant instructions gave way. At the same time the red branch reached Mekran. Erisel guided the sequence through the diagnostic spool.
-
-"Heat first," she said. "Mekran, cloth on your ribs?"
-
-Two squeezes.
-
-Korrin applied it. The black patches faded to brown. Mekran's breaths came deeper, but the right membrane seized along his spine.
-
-"Next is vascular release. It may brighten your signal before it stabilizes. Proceed?"
-
-His temples burst bright. Erisel touched the next glyph.
-
-Mekran crushed Korrin's hand once.
-
-Stop.
-
-Erisel froze before the seedglass opened the stage. The flare ran wild beneath his cheeks, steady brightness with no cadence in it at all: pain.
-
-"Stopped," she said. Her own voice had gone thin and technical. "No stage entered."
-
-Mekran kept hold of Korrin's hand without squeezing, a steady hold: wait.
-
-Korrin's face settled unevenly. One brow remained silver; her cheeks no longer belonged to Lucian, but the throat still carried his deepened resonance. She pressed fingers to it, coughed, and changed the voice setting down until the next words emerged rough and light.
-
-"I won't use his voice again," she said. "Not for this."
-
-Mekran looked at her. His grip eased, but he did not release her.
-
-"We need a signal that pain can't imitate," Erisel said. "Light is unavailable. Fine gesture is unavailable. One squeeze may occur under spasm. We can use direction. Korrin, place his hand flat. Mekran, press left to stop, right to proceed, neither to wait. We'll state each choice, then you answer, then Korrin repeats the direction aloud. If you can't choose, we hold the stage."
-
-Korrin adjusted her palm beneath his. "Left stops. Right goes."
-
-Mekran pressed right.
-
-"Right," Korrin said.
-
-Erisel opened the vascular stage.
-
-The next four stages took eleven minutes. At each one Erisel named only the immediate bodily change. Korrin reported Mekran's pressure without interpretation. When his hand drifted center, they waited. The stalled wing membrane softened from his spine. His pupils contracted enough to follow the reader's glyphs. Balance returned before his feet finished choosing a shape, so Korrin braced his ankles with folded towels instead of asking him to stand.
-
-At the last stage his jaw shortened a little; the dark membrane along his right arm receded to the elbow and paused. The return pattern found stable breath, ordinary heat, even hearing, and stopped there.
-
-Mekran sat forward, exhausted. New capillary light gathered beneath his temple in a slow amber arc. Korrin kept her hand under his and waited.
-
-He pressed right against her palm.
-
-"Proceed," she said, though there was nothing left to open.
-
-Erisel disconnected the reader. Behind them the house chimed sunset, and every shelf glyph on Korrin's tablet began to blink white, waiting on the family cadences. The cell in the reader still held gold.
-
-Korrin's face had settled into broad dark brows, a high crooked bridge, and a mouth Erisel remembered only from a summer when Korrin had been twenty. The throat resonance continued to shift between breaths. No expression landed where Erisel expected it. Yet Korrin crossed to the archive controls in the same quick, planted steps, laid two fingers on the lower confirmation pad, and waited for Erisel at the upper one.
-
-"Your preset too?" Korrin asked.
-
-"The winter lungs stay. Everything else with my permission expires."
-
-Korrin glanced at the reader. "And Dad's?"
-
-Erisel looked at the gold cell, then at her sister. "Do you want it?"
-
-Korrin kept her fingers on the pad.
-
-They entered their separate cadences, Erisel a moment after her sister. The house sterilized the unclaimed patterns shelf by shelf, a soft rain of ticks behind the glass, and last of all the cell in the reader went from gold to white.
-
-Mekran's wrist device revived while they packed the diagnostic spool. It drew a cup, a question mark, then an impatient arrow toward the door.
-
-"Water's by the door," Korrin said. "You can take the blue bottle. The clear one has settling salts and tastes awful."
-
-He took the clear one.
-
-Korrin made a face Erisel had never seen and understood perfectly.
-
-Outside, evening had turned the street windows reflective. People passed in dinner faces, work lungs, rain-adapted skin. Mekran stood beneath the awning until his feet agreed with the pavement. He tested his balance, adjusted the strap beneath the remnant membrane at his elbow, and set his temple light to three quiet pulses.
-
-Korrin lifted a hand. Mekran answered with the cup glyph on his device, then walked toward the tram stop.
-
-The sisters remained under the awning.
-
-"We should eat," Korrin said. Her voice had risen half a register since the procedure.
-
-"The food's cold."
-
-"It was cold when you bought it."
-
-"It was room temperature."
-
-"That room was a train station."
-
-Along the street the shop lights were going down one by one, and the pavement between them had gone dark. Without discussion, they opened the pocket revision kit. Korrin selected low-light retinas; Erisel checked the settling order and applied the same change to herself. A minor revision. Six breaths of itch, a watery blink, then the street emerged in softer detail.
-
-"The studio," Erisel began.
-
-Korrin gave three quick pulses at her temple and one slow.
-
-Don't make this worse.
-
-Erisel answered with the rhythm they had used as children for not tonight. Korrin's unfamiliar face turned toward hers. After a moment, the light beneath Korrin's new skin repeated it back.
+She printed the courthouse picture for me. I put it up under the magnet where the appointment card had been. While I was getting it straight, she came back from the kitchen with the pizza photo and tucked it under the same magnet, a little to the left. In one picture I had a birthmark. In one she did. In both of them she was leaning into me, though it took me until then to see that she’d done it the first time.

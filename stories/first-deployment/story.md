@@ -1,341 +1,103 @@
----
-title: Room on the Train
-created: 2026-11-01
-canon: false
----
-
-The photograph had been printed large enough to show the dents in my shoulder and cropped too closely to include the train.
-
-“Arrival of the first combat machines at Bellwether,” Renn read from the back.
-
-“Departure,” I said.
-
-She turned it over again. There I was, coming out of smoke, left hand spread against my chest, right-arm cannon angled down beside my leg. Someone had made the sky very dark. I did not remember it being dark.
-
-“You were leaving?”
-
-“The train was.”
-
-Renn put the photograph beside her recorder. She was collecting interviews for the twentieth anniversary of the war’s end. Most of the soldiers she had spoken to were old now. I was old in a somewhat different way: the museum had had to check the floor loading before inviting me upstairs.
-
-We were on the ground floor instead. My cooling fan made the corner of her question sheet tremble until she moved it.
-
-“That was your first deployment?”
-
-“Yes. Thirty-two years ago.”
-
-“What should the caption say?”
-
-I looked at my younger self. All that polished armour underneath the dust. I had been certain the dust would come off.
-
-“May I tell you what happened first?”
-
-Renn checked the recorder’s red light, then pushed the question sheet aside.
-
-“Please.”
-
-***
-
-My deployment crate opened to rain and applause.
-
-There were four of us on the transporter. We had travelled upright in our restraints, weapons safed, looking at the painted insides of our doors. Beyond mine stood a railway station with no glass in its windows and soldiers clapping with their rifles slung.
-
-One of them shouted, “About time!”
-
-I took this to refer to the transporter’s delay. We had lost forty-seven minutes getting past an overturned bus. I began to explain, but the soldier was already helping another man down from a sandbag wall.
-
-I stepped onto the loading ramp. Rain sounded different on my own armour than it had in the factory’s weather chamber. Beyond the station, something kept striking metal in uneven groups of three. I was identifying it as a loose shutter when Sergeant Dace said, “That’s our north post. Move.”
-
-Her helmet was too large. She had stuffed a strip of cloth under the rim to keep it out of her eyes.
-
-“Forty-Two and Forty-Three, south points. There’s a lorry across them. Shift it. Forty-Four, with the platform section. You.” She slapped my chest plate. “Gate.”
-
-I was BR-41 then. Nobody had yet worn the letters off.
-
-Our task was to reopen the railway. The last passenger train stood at the platform, steam lifting from rain on its diesel exhaust. A wrecked lorry had jammed the points beyond its engine. The men who had tried to move it had been driven back. People were still coming through the station’s north entrance, and other things were coming behind them.
-
-“Keep your knees moving,” Dace told me.
-
-“My joints are in working order.”
-
-“Good. Keep using them.”
-
-I was taller than she was by most of a metre. I had armour, independent targeting, and a cannon in place of my right forearm. I could remain functional after damage that would have killed every soldier on the transporter.
-
-I followed her through the booking hall feeling that somebody had finally arranged a war properly.
-
-The first infected I saw was a woman in a red coat. She came around a ticket barrier at a run. A soldier stood between her and the stairs, trying to fit a magazine into his rifle. She passed close enough to touch my leg and did not look at me.
-
-I stopped her before she reached him.
-
-The cannon’s first report struck the roof and came back from it. I had fired under cover before, but never under a roof with a town listening on the other side.
-
-In the street beyond the broken doors, heads turned.
-
-Dace caught the soldier by his pack and pulled him toward the stairs.
-
-“Well,” she said, “they know we’re here.”
-
-I fired again. Two infected fell in the doorway. Others stepped over them. I could distinguish the living behind me by their heat, bright through smoke and gaps in the partitions. The infected were duller moving shapes. That distinction was useful. It did nothing to make the doorway wider or my ammunition last longer.
-
-We fell back to the platform gate.
-
-It was an old iron gate, intended to stop people boarding without tickets. I put my left hand against it while Dace and the soldiers brought the remaining evacuees down the passage beside me.
-
-A boy went through clutching a saucepan against his chest. A woman followed with one bare foot. A man tried to take two steps backward for a dropped bag, saw what was coming through the booking hall, and went on without it.
-
-“Look at it,” someone said. “They can’t catch it. We’re all right.”
-
-I had been thinking much the same thing.
-
-The first bodies struck the gate. I braced it and fired over the top. The sound made the people passing under my arm duck, so I raised the muzzle farther. A soldier began lifting children across the gap rather than letting them stop to climb through.
-
-An infected man in railway overalls pushed his face between the bars. His hand went past my wrist toward the woman with the bare foot. He did not want the gate or me. He kept reaching while I held him a finger’s length away from her coat.
-
-Then the hinge bolts came out of the wall.
-
-The gate twisted. I locked my elbow to keep it upright. My left foot slid across wet tiles, and for an instant I was holding the weight of everyone pressing on the other side with one arm at a bad angle.
-
-Something inside the elbow broke.
-
-The gate struck my shoulder and forced me down onto one knee.
-
-Dace had been right about the knees.
-
-I put the cannon through the bars and fired until I had room. Then I stood, catching the gate against my shoulder, and drove it back into the booking hall. It took several infected with it. While they struggled under the ironwork, the last evacuees reached the platform.
-
-Dace pulled me through the opening.
-
-“Can you straighten that arm?”
-
-I tried. The elbow had jammed at a right angle. My shoulder still lifted it; my fingers still worked. Trying to straighten it produced a noise I had never heard from an elbow before.
-
-“No.”
-
-“Then stop trying.”
-
-She ran toward the train.
-
-***
-
-Renn glanced at my left arm.
-
-“The same one?”
-
-“Third replacement. The shoulder collar is original.”
-
-She leaned forward to see the weld below it, then sat back without asking me to lift anything.
-
-“You hadn’t known they could hurt you?”
-
-“I knew my specifications.”
-
-“That isn’t quite what I asked.”
-
-“No,” I said. “I hadn’t.”
-
-***
-
-On the platform, the loudspeakers were still working.
-
-A recorded voice asked passengers to proceed in an orderly manner to the nearest available carriage. It waited three seconds, then asked again. There was no orderly manner left. Every doorway was full. People stood sideways in the aisles. The engine driver leaned out to look toward the points, where Forty-Two and Forty-Three were levering the lorry’s axle free.
-
-Forty-Four held the north end of the platform with six soldiers. More infected were coming down the tracks from the street crossing. I could see them through the rain. Not running yet. Turning toward the announcements, finding the direction, gathering speed.
-
-There were too many to hold at the broken gate.
-
-Across the train's track, a row of freight sheds screened a loading lane from the platform. Its north end opened toward the street crossing; a service gap at the south end led around the sheds to the road. Halfway down it stood a leaning gantry, one leg crooked on a foundation torn by earlier shelling. I had marked it as an obstacle when we arrived.
-
-“Sergeant,” I said, “I can take the ones at the crossing away from you.”
-
-Dace was helping a soldier into the rear carriage. She looked out at them, then at me.
-
-“Where?”
-
-“Freight lane. Keep your people out of it.”
-
-“And how do you get out?”
-
-“Through the south service gap.” I sent her the route.
-
-She looked along the sheds. “We’ll be on the south road. Come out when you can.”
-
-I went to the small booth beside the platform stairs. Its door was gone. Inside, the station amplifier sat on a shelf under a row of switches. I shut it off.
-
-For the first time since we had arrived, the woman stopped asking people to board.
-
-There was a portable horn on the wall for use if the station system failed. I lifted it down with my left hand, pulled its dead battery out, and connected it to my auxiliary supply.
-
-I did not use the voice setting.
-
-I passed behind the last carriage and stepped across its track into the freight yard. The warning siren was already sounding.
-
-Even with my hearing turned down, I felt it through the horn’s casing and my damaged elbow. I held it high, facing the street crossing, and walked toward the loading lane.
-
-The infected nearest the train kept coming for the soldiers. Forty-Four met them.
-
-Farther north, the approaching crowd changed shape.
-
-The first few turned. Others followed, shouldering into one another as they passed the corner of the shed. The gunfire at the platform came in brief bursts, farther away and behind brick. My siren did not stop. I took it down the lane, and the crowd came with me.
-
-For perhaps twenty paces, I thought this would be easy.
-
-Then the leading infected began to run.
-
-I could walk faster than a human. I could not run backward for long on loose ballast, holding a horn in one damaged arm and firing with the other. They reached me at the first loading door. One caught the horn’s handle. I swung it free and struck him with its casing. Another went down under my foot. I nearly fell over him.
-
-The siren continued. I had broken something in its housing, and now the note rattled.
-
-“Points clear,” Forty-Two reported.
-
-The driver answered with two short blasts.
-
-A few heads turned back toward the sound. I raised my horn toward them, and they came on again.
-
-The points were clear, but Dace’s last soldiers were still boarding. Forty-Four walked backward along the platform, firing, keeping them behind its armour.
-
-I needed the crowd farther into the lane. I kept going.
-
-I had begun with enough ammunition to make the soldiers cheer. I had very little left, and my cannon barrel was too hot for another sustained burst. A warning occupied part of my vision. I moved it aside so that I could see my footing.
-
-Then I went under the gantry.
-
-Its crossbeam carried a chain hoist, black against the sky. The hoist rolled a short distance as the structure shifted in the wind. One of its hooks touched the shed roof. I heard that small knock distinctly through the siren.
-
-No living heat showed in the open loading bays or beneath the freight wagons at the lane's mouth. I checked once more, then turned.
-
-The closest infected were nearly under the beam.
-
-I fired at the damaged support.
-
-The first shot opened the old break. The second moved the whole leg. The hoist slid overhead with a long metallic rumble, and the crowd hesitated at the new sound.
-
-The gantry stayed up.
-
-I had expected it to fall. I had allowed for it to fall. All my remaining distance was measured from the place where it should already have been lying.
-
-I switched off the horn and dropped it.
-
-In the sudden quiet I heard the train’s engine taking the load.
-
-I went back toward the support.
-
-***
-
-“Back?” Renn said.
-
-“It was in the way.”
-
-She waited. I had given her a literal answer to the wrong part of her question.
-
-“Yes,” I said. “Back toward them.”
-
-“Were you afraid?”
-
-“Very.”
-
-***
-
-An infected woman caught the lip of my chest plate. I pushed her aside with the cannon and put my right shoulder against the gantry’s leg.
-
-There was no good footing. My feet dug through the ballast until they found the buried sleepers. I pushed. The leg scraped across its broken base, a sound so large I could feel it in the lens mounts.
-
-Something struck the back of my head. Someone was climbing me.
-
-I pushed again.
-
-The leg came off the foundation.
-
-I let myself drop away from it and scrambled south on my feet and right elbow. The chain hoist struck first. Then the crossbeam hit the lane behind me, with roof sheets and a mass of brick dragged down from the shed. Something caught the rear edge of my left shoulder. I pulled free and kept moving.
-
-The lane was blocked. Not permanently. Shapes were already climbing into the wreckage. But they had lost their continuous signal, and the last loud thing had fallen behind me.
-
-I went through the service gap without firing again.
-
-On the far side of the sheds, Forty-Two and Forty-Three were moving toward the south road. The train was gathering speed beside them. They had cleared the lorry off the points and left it upside down in the weeds.
-
-Forty-Two called my number.
-
-I answered. I was still answering when the rear carriage came level with me.
-
-Its door was open.
-
-A man stood on the lowest step. He wore a brown jacket with the collar turned up. There were other people behind him, and something large jammed across the doorway at his knees.
-
-He saw me and began pulling at it.
-
-I was moving beside the train because the road opened beyond the next signal post. My left arm hung across my chest. I could hear damaged metal dragging inside the shoulder collar at every step.
-
-The man shouted something. Between the engine and the wheels, I could not separate it.
-
-He hauled the thing higher. It was a suitcase, striped, with a belt around its middle. A woman behind him caught his jacket. He shook her off and heaved again.
-
-The case came out through the doorway. He swung it clear of the steps and let go.
-
-It struck the ballast, bounced, and split. I saw a white shirt unroll across the stones.
-
-“In here!” he shouted.
-
-I heard him that time.
-
-He stepped back, pulling people out of the doorway, making a space where the suitcase had been.
-
-My shoulders were wider than the opening. Even undamaged, I could not have climbed those steps while the carriage moved. He kept pushing the people back.
-
-“Come on!”
-
-For a moment I continued beside him.
-
-That was when somebody took the photograph.
-
-I could no longer raise my left elbow. I spread the fingers against my chest, trying to show him that I had heard. The cannon hung down beside my right leg.
-
-“I’m all right,” I called.
-
-He leaned farther out. The woman got both arms around his waist and pulled him back inside.
-
-The train went on without me. I watched its last window pass, then turned toward the road and the others.
-
-Dace was waiting on the running board of our transporter. She had lost the cloth from under her helmet and was holding the rim up with one hand.
-
-“Get on,” she said.
-
-I told her I could walk.
-
-“You’ve had enough practice. Get on.”
-
-Forty-Four was already aboard, watching the north approach. They lowered the ramp. Forty-Two moved across to give me room, and I put the damaged arm against its side so it would not swing on the journey out.
-
-***
-
-Renn looked at the photograph again.
-
-“Did you ever find him?”
-
-“No.”
-
-“Do you know if he got through?”
-
-“The train reached Halden. There’s a reception list. Nine hundred and six people. I don’t know which name was his.”
-
-She turned the print in her hands. Without the train, with the sky darkened, I did look like an army advancing. I remembered the engine carrying its load, and the shirts scattered beside the track, and Forty-Two shifting its weight to take mine.
-
-“I can have the caption changed,” Renn said. “Your section withdrew after the evacuation.”
+The war had been over about twenty years when the woman from the library set her recorder on the table and asked if I remembered my first deployment.
 
 “Yes.”
 
-She wrote that down. Her recorder still showed its small red light. Outside the room a group of schoolchildren went past, arguing about which bus was theirs.
+She waited. I had been interviewed by the army before. In the army, if you answered the question you were asked, they gave you another one.
 
-“Have you got the whole photograph?” I asked.
+“What do you remember about it?” she said.
 
-Renn opened the archive on her tablet. There were several versions. She found the widest one and turned it toward me.
+“I remember Ada Bell asking if I could swim.”
 
-The sky was lighter. Behind me was the train, its windows crowded. At the far edge of the frame the man stood in the open door. Below him, the suitcase lay open beside the track.
+“And could you?”
 
-Renn spread her fingers on the screen, enlarging me.
+“The manual said I could ford forty inches of standing water. Ada said that was a long way to spell no.”
 
-“A little smaller,” I said.
+The woman laughed. Ada hadn't, at the time.
 
-She drew them together again until the man and his suitcase came back into view.
+We were at the bottom of the hill in Bracken, where the fish plant backed onto the river. Forty-six people had locked themselves in the packing shed. The army sent Ada to get them onto the mail ferry and sent me to shoot anything that tried to stop her.
 
-“There,” I said. “Use that one.”
+The first infected I saw was sitting on an overturned bucket outside the shed. He wore a yellow apron and one rubber glove. I asked Ada how she knew he was infected.
+
+“He's been trying to put that glove on for six hours,” she said.
+
+He'd hooked the fingers of his bare hand inside the cuff of the glove on his other hand. He kept pulling the cuff toward his bare wrist. Then somebody coughed inside the shed, and he was up so fast he kicked the bucket through a window.
+
+I shot him twice. In training, a hit made the target fall backward. He fell toward me and got his gloved hand around my ankle. I stood there for a while after he stopped moving.
+
+Ada came back and pried his fingers loose. She knew him. He'd taught her how to sharpen a knife on the bottom of a coffee mug. She told me that while she worked, in the same low voice she'd used to tell me where the ferry would come in.
+
+We got the shed door open. Inside, one of the fish packers had wrapped everybody's shoes in strips of apron so they could walk quietly. A little boy had two blue fish printed on the cloth around his feet. He held them up for me to admire.
+
+“Can you make yours quiet?” he whispered.
+
+I weighed eleven hundred pounds. I told him I'd do my best.
+
+The first families were halfway down the ferry ramp when one of the deckhands dropped a steel hook. The noise brought heads up along the quay, but it was the deckhand saying *shit* that brought them running. I'd heard the dead would follow a voice. I hadn't seen one run straight through a plate-glass window to get to it.
+
+I fired into the first ones out of the plant. The people on the ramp heard me and pressed forward. A woman fell. The people behind her couldn't see why the line had stopped.
+
+The next berth over held an empty gravel barge. Its gangway was still down, and one thick mooring line held it against the current. I could reach the gangway before the infected reached the ferry. I had a loudspeaker in my chest for giving evacuation instructions.
+
+I switched it on. “Please proceed to the designated assembly area.”
+
+That got about six of them.
+
+Ada's voice came over my radio. “Can you make that thing any louder?”
+
+“Yes.”
+
+“Can you put me through it?”
+
+I sent her radio channel to the speaker. From the stern of the ferry, with her hand cupped over her mouth, Ada Bell made my chest yell, “Nicky, get your ass out of the road!”
+
+The infected turned. So did a man on the ferry.
+
+“Force of habit,” Ada told me later. Nicky was her brother.
+
+I ran onto the barge with Ada shouting out of me. She named streets and people and then, for want of anything else to say, started reading the instructions off a life jacket. The dead came down the gangway after me. Behind them, I saw the boy with the fish on his feet. He'd already made it aboard, but there he was going back up the ramp. The woman got up holding his hand.
+
+My plan was to cast off, let the current swing the barge away from the quay, and step back onto the wharf while the gap was still narrow. At the mooring post, a man caught me by the leg. He had a cut in his palm that opened and closed each time his hand slipped on the steel. I could get him off with both hands. I knew that because Ada had shown me how.
+
+Then I saw the back of the crowd. The last ones were still on the quay. Ada paused for breath and one of them turned toward the woman and the boy on the ramp. When Ada started in again, he turned back to me. I needed her to keep talking, and I needed that voice going out on the current.
+
+I used both hands to lift the rope off the post.
+
+The barge swung. The gangway went into the river with a splash I felt through the deck. Two of the infected stepped straight after it. The man on my leg went down when I moved and took my knee joint with him.
+
+I told Ada to cut the speaker. The ferry ramp came up. I could see the boy through the railings, looking down at his feet as if he'd only just noticed one of his fish was gone.
+
+“Did you know how you were getting off?” the woman from the library asked.
+
+“No. I knew how they were.”
+
+The barge grounded on a mudbank about a mile downstream. By then the infected had torn the grille off my speaker and lost interest in me. I lay still among them. Every so often one would step on my hand.
+
+After dark, Ada called on the radio. She said she'd found a crane operator who wanted to know where on the barge I was lying.
+
+I told her. Then I asked what the army wanted with me.
+
+“Oh, the army says you're a loss,” she said. “The crane operator's the woman you got off the ramp.”
+
+I heard the crane before I saw it. The infected went to the side of the barge nearest the engine and stood there for a while, looking over the rail. Then the hook came down on the other side, close enough for me to reach. Ada was on the bank with a torch. She kept it pointed at the hook so I could see what I was doing.
+
+I dropped it twice. I asked her how long the woman could hold it there.
+
+Ada asked her. The answer came back over the radio.
+
+“All night if he needs.”
+
+The woman from the library reached for her recorder, then left it running.
+
+“Did you ever thank her?”
+
+“I tried. She billed the army for an hour and a half. They told her the recovery hadn't been authorized, so she sent me the bill.”
+
+“Did you pay it?”
+
+“I went to her house every Thursday for twenty years and took her bins out. She said we'd call it even when I learned to put the lids back on.”
+
+Outside the library, the wind blew a lid across the pavement. The woman looked toward the window. I knew the sound well enough to keep looking at her.
+
+“Can we get her name for the recording?” she asked.
+
+“June Vickers,” I said. “She's at home till four. If you've got room on there, she can tell you how she got forty-six people out of a fish shed.”

@@ -1,403 +1,127 @@
----
-title: "Late for Dinner"
-slug: "late-for-dinner"
-created: 2026-08-28
-created-at: 2026-08-28T09:31:13-04:00
-canon: false
----
+The prince gave me until the sixth bell to surrender the people on my bridge. My wife had given me until the sixth bell to come home for dinner.
 
-# Late for Dinner
+I asked the prince for an extension. Of the two, he seemed more likely to grant one.
 
-The first warning that dinner would be late was a man in enemy colors stepping out of the ditch and saying, with surprising courtesy, “Please stop the mule.”
+“You’re the tollkeeper,” he said.
 
-The carter hauled the reins. The mule, who had no opinion about border wars but strong opinions about men appearing from ditches, stopped somewhat later. By then the wagon had slewed across Plover’s Cut, the crock of cream had tipped into the onions, and three spears had risen from the thorn scrub on the western bank.
+“Yes, Your Highness.”
 
-Rellan looked back. More soldiers had closed the road behind him. Ahead, where the sunken track climbed toward the barley fields and Juniper House, a mounted pair waited beneath a dun-colored banner.
+“Then what are you doing with a sword?”
 
-His household guard reached for his sword.
+“Charging a very high toll.”
 
-“Don’t,” Rellan said.
+Behind me, somebody laughed. It was a small, startled sound. The people from Rill had been silent since the prince rode up, even the children. Through the smoke over the river they could still see their village burning.
 
-The guard did.
+I had opened the gate when I saw them coming. There were eighty-three of them. I knew because counting people was my trade, and because I had counted them again when I realized where they were running. The spring flood had carried away the far end of the bridge. I had let them into a stone box with one door.
 
-Everything after that happened with the graceless speed of a cupboard collapsing. A crossbow snapped. The bolt struck the wagon rail rather than the guard, but the mule lunged, the carter lost the reins, and the left wheel climbed the chalk bank. Rellan caught one glorious glimpse of the pears he had spent half the morning choosing as they rose around him like green stars.
+Prince Edric held up a strip of parchment.
 
-Then the wagon overturned.
+“By order of the Crown, the punishment for harboring rebels is death.”
 
-He landed among sacks of flour and something sharp enough to be either a buckle or the expensive cheese. The guard struck the road hard and lay with one leg pinned beneath the wagon shaft. The carter rolled free, swearing after her mule as it tore north through the startled soldiers, trailing half a harness and all hope of arriving home with dignity.
+“The smallest rebel in there is cutting a tooth.”
 
-Steel rang twice. Somebody cried out. Then a different voice, furious and frightened, shouted, “Alive, you fools. He is worth nothing dead.”
+“Then his mother should have paid her taxes.”
 
-The fighting stopped.
+For a moment I forgot to be frightened. I put my sword through the bars at him. It fell a good foot short, and he watched me draw it back with the expression of a man whose tailor has just stuck him with a pin.
 
-Rellan lay in the white dust and considered that sentence. His left ear rang. Rosemary crushed beneath his palm made the air smell clean and domestic, which felt insulting.
+“Sixth bell,” he said, and went back to his soldiers.
 
-A narrow man in a battered officer’s coat came down the road. Blood darkened one sleeve, though he did not seem to notice it. The silver braid at his collar had been cut away in places, perhaps sold, perhaps used for bandages. He glanced at the guard, the carter, the broken wagon, and finally Rellan’s iron wedding ring, engraved with the broken spear that marked Nerava’s dispatches.
+In the tollhouse, a woman was tearing the hem off her wedding dress to bind her father’s foot. She had been married that morning. Her husband’s wrist was broken, but he had gone back for the old man and carried him two miles. He was sitting on the floor trying to work out how to take his wedding ring off before his hand swelled around it.
 
-“Rellan of Juniper House?”
+I gave him the grease I used on the gate.
 
-Rellan pushed himself upright. “At present, Rellan of the ditch.”
+“Will your wife come?” he asked.
 
-The officer stared at him. His soldiers did not. They watched the banks, the mouths of the road, the evening sky. Their boots were caked with two colors of mud, and several wore cloaks with the badges ripped off. An ambush, then, but a hungry, improvised one, laid by a force that had run until it found a hole and mistaken that for safety.
+He had seen the miniature on my desk. In it, General Anja Vale had her hair down and was trying very hard to keep a straight face. The painter had told her to think of something she loved. She had looked at me, and I had crossed my eyes.
 
-“Captain Cadren,” the man said. “You will come with me.”
+“She’s making dinner,” I said.
 
-The guard strained against the shaft. Rellan heard the breath whistle between his teeth.
+It was our tenth anniversary. In ten years we had spent three anniversaries together. On the first, she had been called away between the soup and the fish. On the second, I had fallen asleep with my head on her shoulder before the soup. Tonight she had been quite firm about starting with the fish.
 
-“I will not,” Rellan said. “But if your people lift this wagon, we can discuss the matter while my guard keeps his leg.”
+She had also asked me to bring mustard. It was still in my coat pocket.
 
-Cadren’s mouth tightened. His eyes went to the guard’s leg and came back.
+The sixth bell rang. Across the gate, the prince’s men lifted a beam they had taken from a cart.
 
-“You are in no position to bargain.”
+The first blow knocked mortar out of the wall. The second knocked one end of the iron bar from its socket.
 
-“That is a man under a wagon, Captain.”
+I had time to think that I should have kissed Anja goodbye that morning. I had been saving it for when I came home with the mustard, as though I had ever been good at saving anything.
 
-For a moment Cadren seemed likely to refuse merely because Rellan had made agreement difficult. Then one of the enemy soldiers said, “Sir, the south watch saw riders.”
+Then a woman shouted from the road.
 
-Cadren looked toward the hidden southern mouth. “How many?”
+“Tom!”
 
-“Couldn’t tell.”
+The men with the beam looked around. I got the bar back in the socket.
 
-“Then why are you telling me?”
+My wife was standing in the middle of the road in her good blue dress and her campaigning boots. She had a sword at her hip. A little way behind her, in the orchard on both sides of the road, stood the Ninth Legion. The nearest rank had their shields up. I could see more shields all the way back between the trees.
 
-The soldier had no answer. Cadren rubbed dust across his forehead and ordered four soldiers forward.
-
-They raised the wagon enough for the carter to drag the guard clear. Rellan crawled after him and tore a strip from his dinner linen to bind the swelling leg. The cloth had been white when he packed it. Now cream, onion skins, and road dust had made a map of it. He hung the remaining linen from the wagon shaft.
-
-Cadren waited until the knot was tied.
-
-“General Nerava is encamped three miles east of here,” he said.
-
-“Four and a half.”
-
-“You will write to her. My company requires unhindered passage to the western road, with our arms and wounded. Once we are clear, you will be released.”
-
-Rellan sat back on his heels. “No.”
-
-Several spear points shifted closer.
-
-“You mistake your circumstances,” Cadren said.
-
-“Captain, I cannot order Nerava to move a legion. I could not even order her to stay home.”
-
-“You can ask your wife to spare your life.”
-
-“I can ask. She can say no.”
-
-The carter made a small sound that might have been a laugh if she had not immediately pretended to cough.
-
-Cadren’s face reddened. “Write.”
-
-“My paper is under the wagon. My ink is in the cream. And the messenger you send will be taken by the first patrol outside this cut.” Rellan looked at the sun balanced above the bank. “You would do better to leave now. I am expected home for dinner.”
-
-Silence spread outward from Cadren. Even the guard opened his eyes.
-
-“Dinner,” Cadren repeated.
-
-“My wife has been away for five months.”
-
-“My soldiers have not had bread in two days. And you sit in the dirt and talk to me about dinner.”
-
-“Then we are both having poor afternoons.”
-
-That was the wrong thing to say. Rellan knew it before Cadren’s expression changed, but knowing it at once did not unsay it.
-
-Cadren ordered the ring of soldiers pulled tighter.
-
-His soldiers dragged a splintered handcart from the ditch across the southward track and built a rough breastwork of baskets, wheels, and Rellan’s winter kindling. The household party was left inside a narrowing oval around the overturned wagon. The enemy did not rush them. Cadren wanted Rellan standing and recognizable, and every one of his exhausted soldiers knew it.
-
-Rellan wanted, with increasing pettiness, his pears back.
-
-He had planned this evening too carefully. Nerava had eaten campaign food for five months: hard biscuit, salt meat, whatever could survive both a saddlebag and an officer’s conscience. He had promised no officers, no petitions, no maps on the table. Just roast onions with thyme, soft cheese, pears warmed in honey, and the two of them in a room where nobody called her General.
-
-For once, nobody was meant to obtain anything by saying his wife’s name.
-
-Now Captain Cadren had built a fort out of dinner.
-
-The bank behind the wagon was steep but not impossible. Rellan waited until Cadren had gone to berate the south watch, then pushed through the thorn scrub on hands and knees. Chalk crumbled beneath his boots. He made six feet, caught hold of a root, and discovered too late that it belonged to a dead thistle.
-
-He slid back into the road in a shower of dirt and landed on a basket of onions.
-
-An enemy soldier laughed. Another joined him before remembering he was under orders. Cadren turned. The laughter stopped badly, one man choking on the last of it.
-
-“Again,” Cadren said to Rellan, “and I bind you.”
-
-“You could have said the bank was loose.”
-
-“I will bind you,” Cadren said again, louder, and walked off before Rellan had finished drawing breath.
-
-The guard caught Rellan’s sleeve before he could call after him. Pain had blanched his face. “Sir. Perhaps less talking.”
-
-It was sound advice. Rellan ignored it for another quarter hour.
-
-He tried offering the enemy food, which Cadren took for an insult until one of his own soldiers snatched a dirt-coated onion and ate it raw. That broke something. Hungry people came forward from both ends of the ring. The carter cursed them for thieves, then began throwing bruised pears hard enough that they had to catch them. For a little while the battle reduced itself to complaints about rot, stones in the bread, and who had taken the cheese.
-
-Rellan watched the light creep up the eastern bank. The cut would fall into shadow before the fields above it. Nerava would reach Juniper House at sunset. She would find the table laid, the kitchen hot, and his chair empty.
-
-She would wait perhaps three minutes before asking where he was.
-
-Perhaps two.
-
-At the last crossroads, his guard had offered to run ahead when smoke first showed above the western road. Pride had kept Rellan from sending him. He had wanted to solve one ordinary delay without summoning the kingdom’s most feared general like a household remedy for mud. Now, listening to Cadren repeat the same orders to soldiers who had begun pretending not to hear, Rellan’s worry shifted.
-
-It was no longer that Nerava might fail to come.
-
-It was that she would.
-
-Cadren returned to find him sitting on the wagon bed beside the wounded guard.
-
-“I will give you quarter,” Rellan said.
-
-Cadren stopped. “You.”
-
-“Yes, unfortunately. Lay down your weapons before my wife arrives. I will stand before her and the crown’s officers and say you surrendered to me. Your wounded will be treated. No one here will take revenge.”
-
-“You have just explained that you command nothing.”
-
-“I can tell her what I promised. She will hear it.”
-
-“Can you open the western road?”
+“I sent Corporal Henn to fetch you,” Anja called. “He saw the prince’s men coming up the road. Are you hurt?”
 
 “No.”
 
-“Can you keep my soldiers out of prison?”
+“How many in there?”
 
-“I don’t know.”
+“Eighty-three.”
 
-Cadren gave a short, ugly laugh. “The western road. That is all I asked you for. The western road.”
+She closed her eyes for a moment. I thought she was doing the sums on the fish.
 
-His company had crossed the border expecting an easy march behind two larger columns. The larger columns had broken. Cadren said this in pieces, as if each piece had been forced from him by the inconvenience of Rellan not understanding. Farms had shut their gates. Bridges had been burned behind them. Three men sent to bargain at a village had not returned.
+Prince Edric pushed through his men. “General. This is Crown business.”
 
-“My soldiers know what waits if they put down steel,” he said. “Your people call your wife the Ash General.”
+“I can see your father’s flag,” she said. “Have your men put the beam down.”
 
-Rellan had heard the name. Nerava disliked it. Not because it frightened anyone, but because the battle that earned it had been fought in spring rain and there had been very little ash.
+“You are on leave.”
 
-“My people call her a dozen foolish things. She keeps terms.”
+“Yes, and I had just got the skin crisp.”
 
-“Because her husband says so?”
+He stared at her. His men still had the beam on their shoulders. It was heavy enough that one of them had begun to shake.
 
-“Because she does.” Rellan stood. The movement made the world tilt briefly; he caught the wagon rail. “But she also knows this ground. If she comes, she will take the heights before you see a boot. She will close both mouths. She will leave you nowhere to retreat and nothing useful to threaten except me. And when she sees you threatening me, Captain, your afternoon will become worse.”
+Anja drew her sword.
 
-Cadren glanced upward despite himself.
+“I’m taking my husband home,” she said. “I’ll take the people he’s sheltering with me. Move your men to one side of the road.”
 
-Above the western bank, a flock of plovers burst from the barley. They wheeled once, flashing pale undersides, and fled east. Nobody spoke.
+The prince looked along the orchard. Then he looked at the little gold crown pinned to her dress, the one his father had given her after she took the fortress at Merrow. She had worn it to every wedding and funeral we had been to since. She said it saved her choosing jewelry.
 
-Far beyond the cut, a horn sounded one low note.
+“The moment you raise that sword against my men,” he said, “every soldier who follows you hangs beside you.”
 
-The enemy soldiers knew an army horn. They did not know that one. Rellan did. He had heard it outside six towns, from balconies and muddy fields, each time before Nerava came home only long enough to leave again.
+Anja unpinned the crown. She set it on the low orchard wall.
 
-Cadren seized Rellan by the front of his coat. “Tell her you are alive.”
+Her sergeant stepped out from between the trees and put his own crown beside hers. His was tin. It made a little click against the stone.
 
-“She cannot hear me.”
+The man beneath the beam lowered his end. For a second I thought they would all do the sensible thing.
 
-“Then climb the bank.”
+Then the prince’s captain drew his sword and charged her.
 
-“I’ve already fallen off that bank once.” Rellan heard his voice go high and could not stop it. “And if I reach the top, her archers see a man climbing out of your ring before they see my face.”
+I had seen Anja gut a trout that morning. There had been the same economy to it. She stepped aside, opened the captain from hip to ribs, and caught him by the shoulder as he fell so he would miss her feet.
 
-The horn sounded again, farther north than before.
+The Ninth came out of the orchard. Some of the prince’s men managed to turn and face them. Those who dropped their swords were allowed to run.
 
-Cadren released him and began shouting. Half his company rushed to the south barricade. The other half rushed north. A horse screamed from somewhere above, then came sliding riderless down the chalk, its reins cut and its eyes white. Men scattered. One fell. Another lost his shield and crawled after it until Cadren kicked it back to him.
+Edric had chosen to stand at the front, where every man could see him. When the fighting reached him, he backed up against the bars and stayed there while his line broke. I could hear him breathing. There was a gap between the bars wide enough for my sword.
 
-Dust rose beyond both banks. Then soldiers appeared along the western rim.
+I took my hand off the hilt.
 
-They did not cheer. They did not wave weapons or announce who they were. One moment the ridge held thorns and yellow grass; the next it held a line of dark shields, each overlapping the next. Bowstrings drew together with a soft, enormous creak.
+“Your Highness,” I said. “Would you mind stepping away from the gate?”
 
-On the eastern rim, mounted troops rose against the pale sky. At the north mouth, legionaries advanced behind rectangular shields. The southward track vanished behind another rank. Cadren’s company, which had spent an hour making Rellan’s world smaller, discovered that theirs had shrunk to the width of Plover’s Cut.
+He did. I lifted the bar.
 
-The first flight of arrows struck the road beyond Cadren’s outer ring. Dirt jumped in a perfect line. His soldiers recoiled from it into one another.
+Anja had blood up one sleeve. She looked down at it as I came through and tried to wipe it on the skirt of her dress. I caught her hand and kissed her. Behind us, eighty-three people began to file back through the gate.
 
-The second flight did not warn.
+“Did you get the mustard?” she said against my cheek.
 
-Rellan pulled the carter down behind the wagon. Arrows hammered shields, split spear shafts, and drove men from the banks. At the northern barricade, Cadren’s soldiers charged because standing still had become worse. They met the legion with a crash that shook kindling from the cart. Figures pressed, stumbled, disappeared behind shields. A man rolled into the ditch clutching his arm. Another lay very still beneath the dun banner.
+I took it out of my pocket. The jar had cracked. Mustard was working its way down my cuff.
 
-The legion kept coming.
+“I’ll take that as a yes,” she said.
 
-This was what fear of Nerava misunderstood. People imagined fury because fury made comforting sense. Fury wasted itself. Nerava’s battles moved with the dreadful economy of a hand clearing a table: this removed, that contained, the necessary space made empty.
+She sent the prince home with his wounded and told him to give his father a count of the people he’d come to kill. Then she sent riders to every farm between the bridge and our house. By the time we got home, a neighbor had brought two pots of beans, somebody from the Ninth had found a sack of onions, and the woman in the torn wedding dress was at our stove arguing with Anja’s sergeant about how to make enough broth. Her husband sat beside the fire with his wrist wrapped and his ring in his breast pocket.
 
-Rellan saw her at last on the eastern bank.
+The fish fed six children, who ate it with their fingers on the kitchen step. Anja and I sat down there when they were done. She had saved us each a strip of crisp skin.
 
-She sat a gray horse without a plume or bright armor. Five months had sharpened her face and put new silver at one temple. While officers shouted around her, she looked down into the cut until she found the overturned wagon.
+From the road came the sound of one of her riders leaving. There were other bridges between us and the king. Her soldiers would have to reach them before morning.
 
-Until she found him. Everything in her went quiet.
+I moved to get up. Anja put her hand on my knee.
 
-Cadren saw it too. He dragged Rellan upright and set a sword beneath his jaw.
+“He knows where he’s going,” she said.
 
-The pressure was light. Cadren’s hand was shaking.
+So I stayed. We ate the fish skin, and when I was done she took my hand and picked a little piece of broken mustard jar out of my cuff. She held it up to the light from the kitchen window.
 
-“General!” he shouted. His voice cracked on the second syllable. “Western passage, or your husband dies.”
+“I’ll buy you another jar tomorrow,” I said.
 
-Nerava raised two fingers.
-
-The legion stopped so quickly that the sudden absence of impact seemed louder than the fighting. Shields remained locked. Bows stayed drawn. Somewhere in the cut, a wounded man begged somebody he could not see for water.
-
-Nerava looked at Cadren. “No passage.”
-
-“I will kill him.”
-
-“Then you will still have no passage.”
-
-Cadren’s fingers clenched in Rellan’s coat. Around them, his soldiers had begun lowering their weapons without permission. One man flung down his spear and shouted, “I take the quarter!” A sword followed. Then another. The legion’s ranks did not open, and the bows above remained drawn.
-
-Cadren shouted, “Hold!”
-
-No one did.
-
-Rellan saw his stained dinner linen hanging from the wagon shaft. He reached for it.
-
-Cadren jerked him back. The blade nicked skin this time, a bright small sting. Nerava’s bow line adjusted. Rellan knew that movement too. It meant the next decision would be very fast and would not belong to Cadren.
-
-“Captain,” Rellan said. His mouth had gone dry. “Let me raise the cloth.”
-
-“She’ll loose.”
-
-“She might. You have not given her much to work with.”
-
-Cadren stared at the ranks closing both ends of the cut. His command had come apart one dropped weapon at a time, and he did not seem to know what to do with the sword that was left.
-
-Rellan wanted to go home.
-
-“It’s quarter. That’s all it is. Your people live through tonight. Please take it.”
-
-Cadren’s sword lowered half an inch.
-
-Rellan pulled free, snatched the linen, and climbed onto the overturned wagon. The wounded guard swore at him. The carter told him to get down. Someone on the bank shouted his name as if volume could make him less exposed.
-
-He raised the dirty cloth.
-
-Nerava’s gaze moved from it to his face. “Is that your offer?”
-
-“Yes.”
-
-“Terms?”
-
-“They put down weapons. They live. Treat the wounded. Hold them for the crown if you must, but no revenge here.” Rellan heard himself beginning to rush and forced the rest out plainly. “I gave my word.”
-
-Cadren said behind him, “He said my soldiers would not see a prison.”
-
-“I said I didn’t know,” Rellan said, without turning round.
-
-Nerava kept her eyes on Rellan. “Do you stand by it?”
-
-“I do.”
-
-She lowered her hand.
-
-“Quarter stands,” she said.
-
-The words moved through the legion faster than a horn call. Bows eased. Shield ranks opened narrow lanes. Officers repeated the terms. Cadren’s soldiers dropped what remained in their hands and stumbled toward custody.
-
-Cadren stayed where he was.
-
-Rellan climbed down from the wagon. His knees nearly folded when his boots touched the road. He held the stained linen out to the captain.
-
-“Hold it up,” he said. “They need to see it in your hand.”
-
-Cadren looked past him at General Nerava, who had dismounted and was coming down into the cut. Then he took the linen and raised it to his shoulder, no higher.
-
-The sword fell from his other hand.
-
-Nerava passed Cadren without a glance. She stopped before Rellan and touched one finger to the cut beneath his jaw.
-
-“You’re bleeding.”
-
-“A very little.”
-
-“You are standing on one foot.”
-
-Rellan looked down. This was true. “The other has an onion in the boot.”
-
-Her eyes closed. For one dangerous instant he thought she might either embrace him or demand an accounting before he could breathe. Instead she took his face between both hands and pressed her forehead to his.
-
-Around them, the feared legion stripped weapons from prisoners, carried the injured to level ground, and cut panicked horses free of tangled harness. Nobody looked at their general.
-
-“You brought the legion,” Rellan said.
-
-“I was with the legion.”
-
-“All of it?”
-
-“The rear cohorts are at Juniper House.”
-
-“That is not better.”
-
-Her thumbs moved once against his cheeks. “You were late.”
-
-“I noticed.”
-
-“There was smoke on the western road. Your wagon had not passed the east post. A patrol found the mule.”
-
-Behind Rellan, the carter cried, “You found him?”
-
-Nerava turned her head. “He is eating barley in my command tent.”
-
-“That animal has no respect for rank.”
-
-“So I gathered.”
-
-Satisfied about the mule, the carter went back to the guard, whose leg was still bound in dinner linen.
-
-Rellan looked at Cadren’s company kneeling in small, exhausted groups. “Thank you for stopping.”
-
-Nerava’s attention came back to him. “You asked me to.”
-
-“I was not certain that would be enough.”
-
-“Neither was I.” She glanced toward the still figure beneath the dun banner, then to the legion surgeons already moving among both uniforms.
-
-She assigned Cadren’s prisoners to three separate watches, ordered every wounded person treated before questioning, and refused an officer who wanted the legion drawn up along the road to salute her out of the cut.
-
-By the time Rellan and Nerava reached Juniper House, night had settled over the barley. Campfires covered the eastern fields in orderly rows. Soldiers had watered their horses in the orchard trough, stacked shields beside the kitchen garden, and left a respectful empty circle around the house itself.
-
-Inside, the dining room candles had burned down by half. The roast onions were black at the edges. The cheese had gone to Cadren’s company, and nobody had admitted to it. Of twelve pears, four had returned in a legion supply cart, and only one had escaped bruising.
-
-Nerava unbuckled her sword belt at the door. For a moment she looked around for somewhere proper to set it. Rellan pointed to the peg beneath his market cloak.
-
-She hung it there.
-
-They sat at the kitchen table instead of the dining table. Rellan could not bear the sight of all the unused plates. Nerava ate cold bread, one roasted onion, and two damaged pears with the concentration she gave any meal after campaign. Without the officer’s coat and sword, she seemed at once more familiar and more tired. The silver at her temple was not dust. He wanted to ask when it had appeared. He wanted to complain about the cheese.
-
-For a while they listened to each other eat.
-
-Then Nerava said, “Did you know I would come?”
-
-Rellan turned the one perfect pear in his hands. “I knew you would notice.”
-
-“That is not what I asked.”
-
-“Yes.” He looked at her. “I knew.”
-
-“Did you want me to?”
-
-The honest answer had changed during the afternoon. “By the second horn.”
-
-Nerava leaned back. Something in her shoulders loosened—not much, but enough that he could see how tightly she had held herself since the cut.
-
-“I wanted one evening,” he said, “when nobody used me to reach you.”
-
-“Cadren did,” Nerava said. When he did not answer, she added, “And you offered him quarter.”
-
-“He was afraid of you.”
-
-“He had cause.”
-
-“I know.” Rellan set the pear on his plate. “Sometimes I hate how much cause everyone has.”
-
-She did not defend herself. Her hand stayed beside his on the table, and she waited.
-
-Rellan picked at the split in the tabletop.
-
-She reached across the table and turned his wedding ring once around his finger. “Next time, send someone. I do not want to hear it from the mule again.”
-
-He covered her hand with his. “There will not be a next time.”
-
-Outside, three thousand soldiers answered the first-watch horn with one vast shift of armor and canvas.
-
-They both listened.
-
-“There had better not,” Nerava said.
-
-Rellan glanced toward the window. It was only a moment. When he looked back, the unbruised pear was gone from his plate.
-
-Nerava bit into it without shame.
-
-Rellan began, at last, to laugh.
+“Come with me,” she said. “We’ll get one together.”

@@ -1,0 +1,118 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "s1-025565",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c030",
+        "c055"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-030974",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c047",
+        "c027"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-042900",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c006",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-045194",
+      "slot": 3,
+      "order": 1,
+      "sides": [
+        "c049",
+        "c045"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-047399",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c025",
+        "c009"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s1-048371",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c003",
+        "c023"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-000044",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c017",
+        "c031"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-005766",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c010"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-015922",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c015",
+        "c010"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "s2-027960",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c008",
+        "c018"
+      ]
+    }
+  ],
+  "request_sha256": "a6c3eb89cc5ca647bf0ff5f8255ca6861e73e9f912c1d86ab534cf28141dc10f",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-27T18:13:05+00:00",
+  "finished_utc": "2026-11-27T18:13:20+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=two heart=one laugh=two talk=same size=one payoff=one prompt=one\nCMP p002 follow=one heart=one laugh=one talk=one size=one payoff=one prompt=one\nCMP p003 follow=two heart=one laugh=two talk=two size=one payoff=one prompt=one\nCMP p004 follow=one heart=two laugh=same talk=two size=one payoff=one prompt=one\nCMP p005 follow=one heart=two laugh=one talk=same size=two payoff=one prompt=one\nCMP p006 follow=one heart=two laugh=one talk=one size=one payoff=one prompt=one\nCMP p007 follow=one heart=two laugh=two talk=one size=one payoff=two prompt=one\nCMP p008 follow=one heart=two laugh=one talk=same size=one payoff=two prompt=two\nCMP p009 follow=one heart=two laugh=two talk=two size=two payoff=two prompt=one\nCMP p010 follow=two heart=two laugh=two talk=two size=one payoff=two prompt=one\n\nPAIR p001 one sure\nPAIR p002 one sure\nPAIR p003 one fairly\nPAIR p004 one sure\nPAIR p005 one fairly\nPAIR p006 one fairly\nPAIR p007 two fairly\nPAIR p008 two fairly\nPAIR p009 two sure\nPAIR p010 two fairly",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e36-03d0-7770-a8f5-3ccf92e2267d",
+  "duration_ms": 15380,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

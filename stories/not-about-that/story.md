@@ -1,389 +1,111 @@
----
-title: "Not About That"
-slug: "not-about-that"
-created: 2026-08-28
-created-at: 2026-08-28T09:29:57-04:00
-canon: false
----
+My father found out I was a magical girl when the city sent him my skirt to be let out. He was the city tailor. In six months of keeping my secret, I had remembered this fact every time except when I filled in the alterations form.
 
-# Not About That
+This was years before the Solstice Evening Bell, when there were still enough magical girls for every tram line in the city to have one. Mine was the Number Four. I could sew anything to anything, provided I could get my needle through it. So far I’d managed canvas, cast iron, and a crack in the air through which somebody else’s weather kept blowing.
 
-Lowen discovered the first problem with stealing a magical focus when his feet stopped fitting the roof.
+Dad set my spare skirt on the counter between us. He’d added pockets.
 
-He had known about the rest. The label tied to the copper clasp had been blunt enough: LIFT-STEP, SINGLE FIGURE, FEMININE, GROUND COMPLETELY BEFORE RELEASE. The clasp had lain for years in the family practice box between a cracked rain-calling comb and six spools of ribbon that only worked for their aunt. It had no mind with which to want him, no mouth with which to call him anything. Sarena had explained that part until he could repeat it while half asleep. A focus shaped what a living person supplied.
-
-Lowen had supplied his power deliberately. Three breaths, both thumbs against the blue glass inset, and yes.
-
-Then the roof seemed to drop six inches.
-
-His sneakers drew tight, flashed white, and became soft boots fitted to feet a little shorter than his own. Dark tights smoothed up unfamiliar legs. A blue pleated overskirt snapped around his hips beneath a short copper-buttoned coat with a copper belt at the waist, all of it as neat as if somebody had ironed lightning. His balance went wandering and came home somewhere lower. His hair, usually an argument with gravity, slid in a heavy black rope between his shoulder blades.
-
-Lowen grabbed the chimney cap before the new weight of it pulled his head back. His hand was narrower. His voice, when he said, “Oh,” came out bright and unmistakably a girl’s.
-
-That was not the problem.
-
-The problem was that the body felt wonderful in motion.
-
-He pushed away from the chimney, wobbled once, and stepped where there was nothing. A pane of blue light rang beneath his boot. The next step lifted him above the clotheslines. On the third, wind poured cold along his tights and under the copper coat, and the whole block opened below him: tar roofs, aerials hung with practice ribbons, laundry courtyards, tram wires, a bakery chimney smoking sugar into the late-afternoon air.
-
-The sky was busy. It was always busy. Two magical girls in red delivery capes skimmed west with insulated supper boxes hanging between them. A little practice circle on the school roof burst into applause when one of its members managed a somersault, then into jeers when she came out backward and dropped her wand. High above, a woman in yellow oilskins towed a string of rain clouds out over the river, where they could burst without ruining anybody’s wash. Somebody trailing pink sparks had written WAIT FOR ME across half a city block.
-
-Lowen laughed. The sound startled him, and then the startling made him laugh harder.
-
-The chalk circle Sarena had drawn for tomorrow waited beside the chimney. She had promised him a supervised trial after school, provided he did not touch anything alone, improvise, show off, or listen to their cousin about “unlocking his instincts.” At fifteen, Lowen was old enough to know that “three out of four” would not impress her. He had obeyed three anyway. Mostly.
-
-He stepped higher. Each blue pane appeared only after he committed his weight, which was alarming for exactly one attempt. After that it was the best thing anybody had ever invented. His new center of balance turned a clumsy hop into a clean, buoyant sweep. He could feel the focus answering through the clasp at his chest, taking the lift he gave it and laying the next foothold into the air.
-
-Across the alley, a coral-clad girl banked around an aerial and kicked both heels together. Her path flared into a gorgeous hook.
-
-Lowen could do that.
-
-He could not, in fact, do that.
-
-His heels struck. The blue pane tipped nearly vertical. He shot past Sarena’s chalk circle, past the chimney, and straight over the parapet with enough speed to make every rooftop in the city wheel sideways.
-
-He flung out a foot. Light cracked under it and redirected him upward instead of back. The laundry courtyard fell away. His stomach stayed behind.
-
-“No, no, no—”
-
-A gray shape rose over the opposite wing of the building. Sarena had one arm through a paper grocery sack and three silver wind-knots streaming from the other. Her transformed coat was longer than his, slit for movement, with faded red lining that flashed when she turned. She saw Lowen, saw the stolen clasp, and dropped the sack.
-
-Oranges rained into the courtyard.
-
-Sarena snapped two fingers. A wind-knot unreeled beneath Lowen, caught him behind the knees, and flipped him onto a laundry canopy. He landed in somebody’s sheets. The metal frame groaned, sprang him up again, and returned him to open air wearing a damp pillowcase like a veil.
-
-Sarena caught the back of his coat. “Lowen, stop kicking!”
-
-For three breathless seconds they hung beside the fifth-floor balconies: Sarena braced on two trembling wind-knots, Lowen bicycling his shorter legs with the pillowcase still over his head.
-
-From an open kitchen window, the fifth-floor auntie shouted, “Sarena, why is your brother in my clean wash?”
-
-“Research,” Sarena shouted back.
-
-Lowen yanked the pillowcase free. “You dropped the oranges.”
-
-“I’m going to drop you.”
-
-“You won’t.”
-
-“Today has been surprising.”
-
-She hauled him onto the opposite roof and let go only after both his boots touched tar. Blue light pooled under his soles. Instead of draining away, it pushed him into an undignified half crouch.
-
-Sarena stared at the clasp pinned beneath his chin.
-
-Lowen tried to tuck his long hair behind one ear. The wind put it back in his mouth.
-
-“Tomorrow,” she said.
-
-“Technically it is tomorrow somewhere.”
-
-“Not even cousin-level reasoning. That was pantry-moth reasoning.” She pointed at his feet. “Don’t bounce.”
-
-He immediately bounced.
-
-Sarena caught his sleeve before he floated over a vent. “How much lift did you stack?”
-
-“I took maybe nine steps.”
-
-“Lowen.”
-
-“Fourteen? The last one was complicated.”
-
-“You can’t revert till you’ve grounded all of it. Controlled landing.”
-
-“I read the label.”
-
-“Did you read it while hurtling past the place I told you to land?”
-
-He looked across the courtyard at the chalk circle, small and reproachful beside their chimney. “I was coming around.”
-
-Sarena bent to inspect one of his boots, then his knees and wrists. She did not ask permission in words; she held out her hands and waited for his nod before touching. That was how she did injury checks with everybody, even someone she had just pulled out of a neighbor’s wash. Lowen resented the courtesy more than he would have resented being grabbed.
-
-“Nothing twisted?” she asked.
-
-“No.”
-
-“Head clear?”
-
-“Clear enough to notice you’re crushing a tomato.”
-
-One of the fallen groceries had landed behind her heel. Sarena moved her boot. Red pulp clung to the sole.
-
-“That,” she said, “was for dinner.”
-
-Lowen smiled despite himself. The unfamiliar cheeks shaped it differently, narrower at the chin. Sarena’s gaze caught on his face, moved to the blue panes still guttering beneath his boots, then returned.
-
-“You like—”
-
-The fear had been waiting inside the delight, thin as a trip wire. It pulled tight before she finished.
+“Should I call you Thimble at home?” he asked.
 
 “J-Just because I have to turn into a girl to use my magical powers doesn’t mean I’m trans! Being a magical girl isn’t about that!”
 
-His voice carried beautifully. It crossed the courtyard, struck brick, and came back smaller.
+“All right, Kit.” He thought for a moment. “What’s it about?”
 
-Sarena’s hand dropped from his wrist.
+The answer I’d given the city was public service. The answer I’d given my friend Nell was that I could do a backflip in this body and had been living off that fact for weeks. Standing in front of Dad, I found I wanted to tell him about the morning I sewed a sparrow’s egg back together. I’d held it in my palm afterward and felt the chick pecking from inside.
 
-He had shouted it at his sister. Three winters ago she had told the family at the kitchen table, and he had practiced her name out loud for a week so he would stop tripping on it. Now he had yelled the word across a courtyard like a charge he was denying.
+“I’m good at it,” I said.
 
-For a moment the only sound between them was a delivery cape flapping overhead.
+He looked down at the skirt. “I figured. You’ve worn through both knees.”
 
-“I was going to say flying,” she said.
+“It’s a skirt, Dad.”
 
-Lowen’s face burned. “Well, you looked—”
+“I was hoping you could explain that.”
 
-“I looked at you.”
+Before I could, the emergency buzzer on my clasp went off. Dad had heard it before. I’d been telling him it was the oven timer, and for half a second we both looked toward the kitchen.
 
-“You know what I mean.”
+Then the dispatcher’s voice came through. “Four car. East bridge. Bring everything you’ve got.”
 
-“No.” Sarena wiped tomato from her boot on the roof gravel. Her movements had gone careful and plain. “I don’t think I do.”
+The Number Four was almost across the river when the east end of the bridge tore away from its stone footing. By the time Dad and I got there, the whole deck had tilted toward the water. The tram had slid forward until its rear wheels caught on a rail that had peeled up through the planks. Its front doors hung open a few yards from shore. People crowded behind them, looking down at the gap.
 
-“I’m just saying you shouldn’t— people see the skirt and they decide stuff, that’s all, and then it’s this whole thing, and I wasn’t saying you were. Deciding. I meant people. In general. You don’t have to make that face.”
+A woman jumped while I watched. She struck the stone with her hip, and a man on the bank caught her by the coat. Behind her, a little boy took one look and sat down hard on the tram floor.
 
-She tugged one silver knot loose from her wrist. The wind holding it went slack. Lowen watched the strand fade and told himself she was only conserving magic. She gathered the surviving groceries without offering him a hand.
+“Everybody away from the doors,” I shouted. If another person jumped and missed, there was nobody below to catch them. The river was running brown and fast.
 
-“Where are you going?” he asked.
+I pinned the clasp at my throat. My heels lifted, my hair whipped into my mouth, and the clothes under my coat turned into my uniform. I hitched up my skirt to take the long step down onto the ledge below the bridge.
 
-“To put the groceries inside.”
+“Thimble,” the dispatcher said. “Nell’s coming from the north lock. Four minutes.”
 
-“I’m still stuck.”
+One of the tram’s back windows broke. The car slid six inches and stopped.
 
-“Then stay on the roof.”
+I pulled the blue ribbon from my clasp and threaded my needle. The ribbon grew back overnight as long as there was a little left in the clasp. Pull it all through and you’d get one last stitch. Then the clasp was brass, the needle was steel, and you went home in whatever you’d put on that morning.
 
-“I can ground it myself.”
+I had a yard and a bit. I’d used the rest that afternoon on a sewer pipe. I could still smell it on my cuffs.
 
-Sarena glanced at him, and there it was, plain on her face: anger.
+My first stitch went through the hole where an iron bolt had torn loose. I put the needle through the stone behind it and hauled. The ribbon drew the bridge close enough for the tram driver to see me over the side.
 
-“Of course you can,” she said. “You’ve been doing excellent research.”
+“Can I get them off?” she called.
 
-She disappeared into the stairwell.
+“Give me a second.”
 
-Lowen lasted until the door banged shut before trying to cross the courtyard.
+The bolt hole stretched. I put my thumb over it as if that could help, and the stitch ripped straight through the iron. The bridge dropped far enough to knock me to one knee. From inside the tram came the sound of everyone drawing breath at once.
 
-The sensible method would have been to wait. The humiliating method would have been to call Sarena back and apologize. The available method was to study the coral girl, who had circled back and was now hovering above a florist’s roof while arguing with her friend about whose turn it was to carry a bucket.
+“Kit,” Dad said from above me. “You’re sewing into the tear.”
 
-She bent one knee, swept her arms, and descended in a spiral.
+“It’s iron.”
 
-Lowen bent one knee.
+“I can see that.”
 
-From the stairwell doorway, Sarena said, “Her power is ribbons.”
+I looked where he was pointing. Beyond the torn bolt holes, the beam was still sound. A few steps along the ledge, a shoulder of bedrock stuck out past the facing stones. I could make a wide stitch and pull the beam sideways against the rock. The tram wouldn’t have to move. People could walk along the front of the deck and step right off.
 
-He startled. His boot hit a blue pane at the wrong angle. He pinwheeled off the roof.
+I measured what I had left against my arm. Then I measured it again, as though my arm might have got shorter.
 
-Sarena swore and dove after him.
+Dad crouched at the edge. “What do you need?”
 
-This descent was slower, if no more dignified. Lowen slapped footholds into the air whenever he neared a balcony, which kept him from hitting brick and also kept him from going down. He bounced from the fourth-floor laundry rail to a striped awning, from the awning to a blue pane, and from the pane into Sarena’s shoulder. She shoved him away, missed her own wind-knot, and both of them landed in a balcony planter.
+“Hold the needle when I pass it up. Keep it out of the mud.”
 
-The planter belonged to no magical tradition. It responded to their arrival by breaking.
+He took off his good coat, set it down in a puddle, and lay on his belly so he could reach me.
 
-Soil poured through the railing. Lowen and Sarena clung to it while a rain of basil struck the courtyard below.
+The needle went through the beam with a squeal I felt in my teeth. I had to stretch flat against the ledge to get it back out. Dad took it when I held it up. I followed the ledge around the shoulder of rock, and Dad crawled along the bank above me. He leaned over the edge until I could catch the needle between two fingers. His shirt cuff had come unbuttoned. It kept brushing my forehead.
 
-“That was basil,” Lowen said.
+From the tram, the little boy asked the driver if somebody could get his library book. It had slid all the way to the back. The driver said she’d explain it to the library herself.
 
-Sarena’s mouth twitched.
+I pushed the needle into the bedrock. The tip came out just above Dad’s wrist.
 
-Lowen glared at her over the railing. “Don’t laugh.”
+“Pull when I tell you,” I said.
 
-That finished her. She made one strangled sound, then buried her face against her sleeve.
+He looked at my clasp. There was less than a handspan of blue left in it.
 
-“I almost died.”
+“That’ll take the lot,” he said.
 
-“You almost got seasoned.”
+“I know. Even if they give me a new clasp, I need a bit of this ribbon to start it.”
 
-Lowen started laughing too. His grip loosened. A leftover pulse of lift peeled him off the balcony and sent him drifting backward.
+He held the needle very still. For an instant I wanted him to say we could wait for Nell. I wanted my four minutes. I wanted to go back out tomorrow and find out if I could sew the smell out of my cuffs. I’d just got pockets.
 
-Sarena’s laughter stopped. “Lowen. Left foot down. Flat.”
+Then the bent rail at the back of the tram began to straighten.
 
-He kicked left harder than he needed to. The pane flashed. Instead of lowering him toward the courtyard, it shot him across it.
+“Pull, Dad.”
 
-He crashed through three lines of laundry and emerged in a white shirt, two aprons, and a pair of enormous bloomers. The fifth-floor auntie leaned from her window with a wooden spoon.
+He pulled. I caught the ribbon against the beam and tied it as it ran out. The last inch slipped warm through my fingers. The bridge drew against the bank so hard I heard the stone grind.
 
-“Boy,” she called, “if you stretch those, you buy them.”
+My shoes changed back on the ledge. One of them had an untied lace. I remember being furious about that. There ought to have been some small courtesy in the way it ended.
 
-“Sorry!”
+Dad got an arm around me and helped me up. We stood at the edge and took people by the hand as they stepped off the bridge. The boy was the last passenger. The driver came behind him with his library book tucked under her arm.
 
-He tore free and struck another foothold. Behind him, Sarena said, “Lowen, stop making steps.”
+He took my hand and looked up at me. “Where’s the girl?”
 
-“Then I fall.”
+“Right here,” Dad said, and kept his arm around my shoulders.
 
-“You float. The lift runs down on its own. Let it.”
+At home he put the kettle on. I sat at the counter with the clasp in front of me. I’d tried it twice on the walk home, once where Dad could see and once with my hand in my coat. I tried it again while he was looking for the tea.
 
-“You said left foot.”
+The skirt was still on the counter where I’d left it.
 
-“I made a bad call.”
+“What are you supposed to do with that?” I asked.
 
-He glanced back. Sarena hung three yards away, one boot planted on a wind-knot that shook under her. Dirt streaked her cheek. Her transformed coat had ripped at the elbow, and a turnip she had somehow saved from the groceries bulged from its pocket.
+“Invoice says return it to Thimble.”
 
-“You never say that,” Lowen said.
+He folded it along the seams and slid it across to me. I put my hand into one of the pockets. It went in all the way to the wrist.
 
-“You never listen long enough.”
+“What were you planning for me to carry in here?”
 
-He pulled the white shirt off his head. “You laughed.”
+Dad set a mug beside my elbow. “I’ve seen city pockets,” he said. “I got a little carried away.”
 
-“Also bad.”
-
-Lowen held still.
-
-The stored lift carried him upward by inches, gentler now. Sarena drifted beside him without touching. Across the open side of the courtyard, the city shone in fragments between buildings. Magical girls crossed every strip of sky: one seated sideways on a crescent of green glass, one pumping a broom like a scooter, four holding hands around a wobbling globe of rain. None of them looked over. A boy in a girl’s body hanging among laundry was not the strangest part of anyone’s afternoon.
-
-The blue light around Lowen’s boots thinned.
-
-“There,” Sarena said. “You feel the sag?”
-
-“No.”
-
-“Your right hip dropped.”
-
-“Maybe this body has a lower right hip.”
-
-“It doesn’t.”
-
-“How would you know?”
-
-Sarena’s face closed again.
-
-The words left the same silence as his outburst.
-
-Below, the courtyard chalk marks waited where Sarena had practiced landings with him in sneakers all summer. Heel, bend, hold. She had drawn ridiculous little faces beside his worst attempts and a crown over the one good one. She had spent three weeks talking their mother into letting him try a focus at all. Lowen knew that. He had known it when he opened the practice box early.
-
-“I’m going down,” he said.
-
-“Good.”
-
-“Alone.”
-
-“Less good.”
-
-He let himself sink. Sarena followed at a distance.
-
-At the third floor, a warm gust rolled through the courtyard carrying sugar smoke from the bakery chimney. Lowen’s long hair lifted before the rest of him. He liked the tug at his scalp. He liked the coat tails fluttering around his legs and the easy, buoyant alignment of this body. Liking it did not feel like a verdict until he imagined saying it aloud.
-
-The gust slid under the remaining lift and carried him away from the courtyard chalk marks. He reached for a foothold by reflex.
-
-“Don’t,” Sarena said.
-
-He made one anyway.
-
-The pane caught the wind like a sail.
-
-Lowen rose through the courtyard faster than Sarena could follow. Balconies blurred by. He cleared the roofline, hit the colder current above it, and kept going. The building shrank beneath him. His next foothold appeared faint as breath on glass.
-
-“Lowen!”
-
-Sarena came over the parapet with only one wind-knot left. She stretched it until the silver line shivered. She could reach him or brace a landing, not both.
-
-The city had changed color while they argued. Windows burned amber. Streetlamps pricked on below. The girls who had filled the afternoon sky were heading home in twos and threes, their trails crossing violet dusk. Lowen saw no one near enough to reach him before his last pane failed.
-
-Sarena held up her remaining wind-knot. With her other hand she pointed at the copper belt fastened over Lowen’s coat.
-
-He understood. The knot could turn his fall, but not carry him. Sarena would have to anchor it, and he would have to take it.
-
-Lowen shook his head. The silver strand was the only thing under her boot.
-
-Sarena bared her teeth at him. Then she stepped off it.
-
-She dropped past the parapet, let the knot unspool just long enough to turn her toward the roof, and landed beside the chimney. Her knees buckled. Before Lowen could decide whether that was part of the plan, she wrapped the strand once around the chimney stack and threw its loop back into the air.
-
-It rose toward him and stopped a foot short.
-
-The final blue pane bent under Lowen’s boots. Sarena waited below, one palm pressed to the chimney, her hair loose in the wind.
-
-“Sarena!”
-
-She looked up.
-
-“I said it like being you was awful.”
-
-Her hand tightened on the silver line. “You did.”
-
-“I’m sorry.”
-
-She did not forgive him. She snapped her wrist, and the loop jumped another six inches.
-
-Lowen stepped off the pane to meet it.
-
-For one plunging second he had neither light nor line. Then he caught the loop in both hands. His long hair tangled around his wrists. He dragged the knot over his head and worked it beneath the copper belt, trusting the magical coat to hold where his grip might not.
-
-The blue pane shattered above him.
-
-Falling was nothing like flying. His stomach climbed into his throat; the wind packed his overskirt with cold. The knot went taut at his waist and swung him toward the building in a wide, ugly arc. On the roof Sarena slid a yard across the tar before her shoulder struck the chimney. She held on.
-
-Lowen kept his hands off the magic. The chalk circle rushed up beneath him. He turned his hips the way Sarena had shown him all summer, found the roof with both soles, and let his knees fold.
-
-His heels held for one beat. Then his momentum pitched him sideways and rolled him out of the circle in a storm of hair and blue pleats.
-
-Light washed over the chalk. The roof gave a deep satisfied thump, and all the stored lift vanished.
-
-Lowen lay on his back, abruptly and wonderfully heavy. The silver knot loosened from his belt. Several feet away, Sarena sat against the chimney with one hand clamped over her torn elbow.
-
-Neither of them spoke until their breathing slowed.
-
-“I did like it,” Lowen said.
-
-“You laughed for half an hour.”
-
-“Seventeen minutes.”
-
-Sarena gave him a look and waited.
-
-“I wasn’t scared of being you,” he said. The sentence came apart after that. “I mean, I was scared, but not of— It sounded like—”
-
-“Lowen.”
-
-He stopped.
-
-Sarena looked at the dusk instead of him. “Don’t make me the thing you have to not be.”
-
-Lowen looked at the dusk too. “Okay.”
-
-“And don’t steal my practice box.”
-
-“Our practice box.”
-
-Sarena stared at him until he looked away.
-
-Lowen sat up. His long hair had wound itself through the wind-knot and around two copper buttons. Sarena came over and crouched in front of him. She worked the silver strand loose without yanking.
-
-When the knot was free, Lowen put his thumb on the blue glass. Then he stopped.
-
-“Do you have your phone?” he asked.
-
-Sarena narrowed her eyes. “Why?”
-
-He nearly said it did not mean anything.
-
-“I want a picture,” he said. “Of me like this.”
-
-Sarena studied him, the long hair and the blue pleats and the face he had enjoyed wearing. “For you?”
-
-“Yes.”
-
-She drew her phone from an inside pocket and held it upright. Lowen stood in the chalk circle. He tried arranging the overskirt, then his hair, then both at once. Every position looked like somebody else’s idea of a magical girl.
-
-Sarena’s phone clicked while his hair was still caught in his mouth.
-
-“Not that one.”
-
-Sarena took the battered turnip from her coat pocket and aimed it at him like a wand.
-
-Lowen laughed. Her phone clicked.
-
-“I’m still mad,” she said.
-
-“I know.”
-
-He pressed the blue glass and deliberately let go.
-
-The copper coat loosened into his old sweatshirt. The pleats snapped back into jeans. His feet lengthened inside battered sneakers; his balance climbed; his hair sprang short and stubborn around his ears. Lowen missed the wind along its vanished length immediately.
-
-The focus came loose in his palm. He handed it to Sarena, and she put it away without promising him anything.
-
-“Do you believe me?” he asked. “That I’m not—”
-
-“You’re my brother.” She looked down at her phone. “You’re also blurry.”
-
-Lowen leaned over her shoulder. In the photograph, his long hair crossed his mouth, his copper coat shone in the last daylight, and one hand was still trying to rescue the crooked overskirt. The ridiculous turnip floated at the edge of the frame. He was laughing too hard to pose.
-
-“Send me that one,” he said.
-
-Sarena did. She kept the terrible first one too.
+I laughed, and then I cried hard enough that he had to move the tea. He stayed beside me, picking little bits of river grit out of my hair, until I could tell him about the sparrow.

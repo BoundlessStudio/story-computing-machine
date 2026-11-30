@@ -1,0 +1,20 @@
+{
+  "tasks": [
+    {
+      "pid": "s4-053022",
+      "stage": 2,
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c004",
+        "c006",
+        "c005"
+      ]
+    }
+  ],
+  "request_sha256": "3c67cbf5506c169218e2216fa5c90a9b345690a8f5601ffc32c4beb3a01e13a1",
+  "reason": "Voided a Codex reading that invoked a tool",
+  "started_utc": "2026-11-27T19:12:02+00:00",
+  "finished_utc": "2026-11-27T19:12:19+00:00"
+}

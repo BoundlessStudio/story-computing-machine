@@ -1,451 +1,153 @@
----
-title: "A Question for the Sky"
-slug: "kite-letters-below"
-created: 2026-08-09
-created-at: 2026-08-09T11:47:16-04:00
-canon: false
----
+The kite was wet. Sella took her glove off to make sure, and a drop ran down her finger and into her sleeve.
 
-# A Question for the Sky
+It was made of yellow cloth, with a crooked seam down the middle and one blue pocket still sewn to it. Whoever had made it had cut the crosspiece from green wood. When Sella freed it from the radiator vane, it left a smear of sap on her thumb.
 
-The dead world blinked at Sairu while she had both arms inside radiator bank seven.
+“Give me a minute,” she said into her headset.
 
-Her helmet display had painted a false hot seam along the bank's shielded edge, and she was halfway through proving it false when a second line appeared far below: green-white, straight for twenty kilometers, then broken into three blocks. The blocks held their proportions while the station rolled and the earth slid beneath her boots.
+“You said that a minute ago,” said Oren.
 
-Sairu braced one knee against the service rail and magnified the radiator sight. The false seam vanished under proper focus. The ground lights did not.
+“I've found a pair of trousers outside the station.”
 
-They lay across dark terraces at the edge of a cloud mass, too regular for any lesson she had been given about the surface. Eight hundred and twelve years ago, the last ground habitats had failed. Since then: poisonous air, sterile soil, weather wearing down empty works. Every child aboard learned the sequence before they learned the station's pressure alarms.
+“Are they yours?”
 
-Three luminous bars faded. Another set brightened.
+The kite's tail was tied to the handle of a supply capsule. Its line went down between the vanes into the fold, where the station sent its heat. Look straight over the rail and Earth was a blue coin. Look through the fold between the vanes and the clouds were right below your boots, going by at the speed of a person walking.
 
-Sairu knew the shapes because she spent her shifts obeying them. The old service script survived on isolation collars, pressure doors, and the undersides of panels nobody had thought worth replacing. The first block meant ABOVE. The second meant WORKER.
+Sella pulled the pocket open. Inside was a square of paper, folded four times. The letters were the blocky kind she knew from valves and access panels. She read them slowly. In eight centuries, as far as she knew, nobody had needed the old language to ask a question.
 
-The third was the question mark stamped beside manual overrides.
+*Please, can we have night?*
 
-"Control, bank seven," she said. "Hold roll compensation on my visor."
+She knew *night* from the caps on the inspection lamps. She knew *please* from a little brass plate on the hatch over her head.
 
-"For the hinge test?" the duty operator asked.
+*Please leave this open until everyone is out.*
 
-"For my eyes. Ten seconds."
+***
 
-"That's not a test category."
+At school, Sella had drawn Earth with a gray crayon. The teacher had given her a blue one and explained that a planet could have water and still be dead. Sella had colored carefully around the little house she'd already drawn. She'd liked its chimney.
 
-"Then call it glare."
+She went down to Stores and pulled two empty supply capsules off the discard rack. When they came up full from the station's warehouses, their cameras checked the loading bay for obstructions. The cameras faced out through the blunt ends, beside the landing lamps. Sella put a pad of clean paper, a grease pencil, and a sheet of questions in the first capsule. The questions took most of her lunch break. There were eight different words for *shut* on the radiator and she would have traded six of them for *hello*.
 
-The stars steadied. Below, the lights went out in strips from west to east. Darkness remained for six breaths. Then the whole message returned, except that the middle block had changed. Not WORKER now. LIVING WORKER: the little diagonal that distinguished a warm hand from a powered tool.
+In the end she drew a picture of a person holding the kite. She gave the person her own big front teeth.
 
-ABOVE LIVING WORKER?
+She released the capsule into the fold. It dropped out of sight, then showed up on her handheld as a picture of tumbling white clouds. Twenty minutes later a child in one yellow trouser leg and one brown one peered into the camera.
 
-Sairu's free hand found the tether clip on the service rail and checked it, though it was already closed.
+The child vanished. The picture swung up to show a white sky. It was bright enough to make the camera darken everything else. Sella made out the roofs of a village and, beyond them, rows of plants roofed with bedsheets. The bedsheets sagged into the rows.
 
-At the southern edge of the terraces, several tiny heat traces moved between the bright strips. The sight could have manufactured one bad pixel, not warm bodies crossing separate rows. Magnification broke each bar into terraced reed beds, thousands of pale tips kindling like a field of stars only after a person reached them. Star-reeds, for lack of a name. A touch at the head of a row lit its whole length, and a second touch put it out, so a handful of people could write across kilometers. The trace cooled; the reeds shone. A mechanism could store and shape living work, never begin it. One trace was smaller than the others and darted twice back to a patch that had failed to shine.
+The child came back with a woman in a straw hat. The woman leaned one hand on the girl's shoulder and held a sheet of paper up to the lens.
 
-More glyphs opened around it, awkwardly spaced.
+*My name is Bo. Gran says I can answer. She says you have had the kite since yesterday so stop pulling the string.*
 
-PIRU. CHILD. ASK.
+Sella laughed and took her hand off the line.
 
-The name had been made from service-script sound signs, each one kilometers long.
+They learned to use the landing lamp. Sella could flash it from her handheld. One flash for yes, two for no. If Sella had more to say, she'd have to send it down in the second capsule. She untied the kite from the old capsule, tipped the capsule down the fold as usual, and let Bo reel the kite home. It came back with a drawing of how Bo had found the fold, with six earlier kites stuck in a plum tree. She drew each failure in detail, including the one that had caught on her grandfather.
 
-"Bank seven?" the duty operator said. "Your ten seconds are gone."
+She also sent up a dead moth wrapped tenderly in paper. Sella took the drawing and the little parcel out of the pocket and paid out the line again.
 
-Sairu saved the raw frames without classifying them. A contact classification would dispatch the station's survey routines. She knew that. Her thumb still hovered over the tag until the small heat trace crossed a blazing row and vanished into the cooler dark beyond it.
+*There used to be lots. They came when we put a candle out.*
 
-"Glare cleared," she said. "Continuing inspection."
+Toward the end of Sella's shift, Bo propped the camera on a stone wall. Behind her, people carried buckets past a line of old supply capsules cut in half to make troughs. Sella could see a date stamped on one of them. She had thrown it down herself last spring.
 
-The ground fell behind the horizon. Bank seven waited with its ordinary fault: hinge twelve had taken four-tenths of a second too long to turn.
+Bo held up a new sheet.
 
-Mechanisms answered when touched. That was why Sairu liked them. A stuck hinge gave resistance, heat, a measurable delay. You found the cause and worked it until the answer changed.
+*Gran says ask about the hot rain on Thursday.*
 
-For the rest of the inspection, the old question stayed at the bottom of her visor.
+Sella looked at the radiator schedule. On Thursday they'd opened the purge valve for six seconds to test the actuator.
 
-ABOVE LIVING WORKER?
+Tomorrow they were opening it for four minutes.
 
-* * *
+***
 
-Lassan watched the frames three times before saying anything. The maintenance archive occupied a narrow compartment between the machine shops, where cabinets built for physical labels stood beside newer storage columns. He kept a bowl of sour yellow berries on his desk. He pushed it toward Sairu without looking away from the ground.
+Oren came out to the vanes in his shirtsleeves. He watched the video of Bo's village twice. The second time through, he put two fingers on the screen and enlarged the picture of the bedsheets. Sella had thought they were sagging. Up close, she could see that some had burned through.
 
-"No, thanks."
+“We'll cancel the purge,” he said.
 
-"They're going soft."
+He called the control room. Sella could hear the other end through his headset. There was a suggestion about a draft schedule, the sound of keys, then a stretch of silence long enough for Oren to take a step away from her.
 
-"Soft won't make them sweeter."
+“Read me that pressure again,” he said.
 
-"It improves the urgency."
+They'd been bringing the new pumps on one at a time all spring. Since lunch all of them had been running together to bring the whole loop up to temperature. The purge was on tomorrow's schedule because people had arranged their shifts around it. The pressure in the pipes had its own schedule.
 
-On the wall, Piru's name burned across a continent of darkness.
+Oren hung up. “We have twelve minutes. Maybe thirteen.”
 
-Sairu pointed. "You read it."
+“Turn the pumps off.”
 
-"I recognize four signs and a question marker."
+“They have. The heat's already in the loop.”
 
-"You read more than that."
+Sella looked between the vanes. Far down in the white, she could see the black threads of rivers. She used to need a lamp to read the labels here. Each time they'd brought another pump on, the clouds between the vanes had shone a little brighter through the gaps in the lettering where the paint had flaked away. The fold had carried every degree of heat the station had wanted rid of for as long as anyone could remember. On the piping diagrams its destination was an arrowhead. She'd drawn dozens of them herself.
 
-"ABOVE is secure. The distinction between worker and living worker is secure. This could be CHILD, or junior, or restricted access by minors." Lassan enlarged the first and second displays until the terrace boundaries showed. "The change is important. Someone revised a category."
+“Where'd they put the heat before they built the fold?” she said.
 
-"Piru."
+Oren turned his head toward the orchard.
 
-"Likely a name. It could identify a crew, a district, a tool series—"
+Its water tank had been built as an emergency heat sink. The tank was nearly as old as the station, and its cast-iron lid still had bolt holes for a steam exhaust. There were pear trees growing over the bolt holes now. Sella knew the trees. Her father's ashes were under the one that produced five hard pears with the irregularity of a man remembering birthdays.
 
-"A tool series didn't run back to fix a dark row."
+“How much can it take?” she asked.
 
-Lassan looked at the moving heat traces. He rubbed one thumbnail over the edge of his desk. "No."
+“Full tank? All of it.” Oren rubbed his mouth. “We'd have to open the roof.”
 
-"Then why are we talking about tool series?"
+From where they stood, they could see people moving behind the orchard glass. There was a woman pushing an empty stroller while her child stopped at every tree.
 
-"Because the frames can support living operators and an intended question. They do not support a surface census, a history, or the age of the smallest operator. Not yet."
+Oren brought his headset up. “Clear the orchard. I need someone at both doors counting people out.”
 
-He brought up a service label used on coolant junctions two decks below. Its letter forms had rounded over centuries of recutting, but ABOVE and the living-hand diagonal were there. Beside it he placed a label scan from the station's founding hull. Piru's grammar resembled the older one.
+Sella let herself look for her father's tree once. From the vanes, all the pears were the same.
 
-"They preserved it," Sairu said.
+***
 
-"Or inherited something that shares its source. The oldest forms are closest."
+She drew a house, a cellar, and an arrow pointing down the stairs. She had the drawing in the second capsule and her hand on the hatch before she remembered those twenty minutes of tumbling clouds.
 
-"Eight centuries of empty-world instruction, and you want to correct my verb."
+She brought up the camera on the first capsule. Bo was sitting on the wall, eating something out of a bowl with her fingers. Sella flashed the landing lamp until she looked up.
 
-Lassan didn't look up. He tapped the founding-hull scan, then the ground frame beside it. "Look at the diagonal. That little hook on the end. Nobody up here has cut it that way since the founding hull. I've only ever seen it in rubbings." His finger stayed on the hook.
+The girl came over to the camera and raised her eyebrows. Sella had never heard her voice. The old loading cameras hadn't needed microphones. She found herself saying Bo's name anyway.
 
-The compartment door opened behind her.
+Bo reached into her pocket and pulled out a folded piece of paper. She smoothed it against the wall.
 
-Orvek did not ask why a radiator mechanic had put a private optical hold on ground-facing frames. Her wrist slate already showed the access trail.
+*Tonight?*
 
-"You used glare authority," she said.
+Her handwriting was always worse on the last word, as if she got impatient to send it.
 
-"There was glare."
+Sella put her thumb on the lamp button and flashed it once.
 
-"On the night side. Looking down."
+The old diversion wheel was down a ladder behind the orchard tank. Through its inspection window she could see water and the white ends of roots. Oren took the bypass off its catches. The radio said they had twenty-seven people out and one still inside.
 
-Lassan quietly moved the berry bowl away from the edge of the desk.
+“Where?” Oren said.
 
-Sairu showed Orvek the changing message. She watched the supervisor's eyes pause on the heat traces, then return to the time code.
+The answer took so long that Sella could hear the automatic purge begin to lift. It made a little sound like a kettle lid.
 
-"Next useful night pass?" Orvek asked.
+“East door,” the radio said. “He's coming. He went back for his shoes.”
 
-"Fourteen hours, fifty-one minutes. The terraces will be within bank seven's surface angle for ninety-four seconds."
+Sella had been barefoot when her father died. She'd carried her shoes down the corridor and into the room. For years afterward she could remember the feel of the cold floor better than she could remember a single thing anyone had said to her.
 
-"And you want?"
+“Tell him he can carry them,” she said.
 
-"To answer."
+Oren relayed it. The kettle sound grew louder. Through the pipe under Sella's hand she felt a series of small knocks.
 
-"That isn't a radiator function."
+“Twenty-eight,” said the radio. “East door sealed.”
 
-"It was written to a worker," Sairu said. "Bank seven is mine."
+Oren opened the roof. Sella turned the wheel.
 
-"How?"
+For the first second, nothing happened inside the tank. Then all the little white roots stood straight up.
 
-Sairu heard herself speed up. "We can give them one packet. Shielded face for dark, emissive face for bright. Their pattern tracks the station. They must have a heat sight. Four vane groups are enough for low-resolution blocks. We confirm we're alive, confirm Piru was seen, ask for receipt."
+She kept her hand on the wheel while the tank boiled. Above them the orchard filled with steam. It rolled against the glass and found the open roof in one great rush. For a moment Sella could see a row of trees bent under it, their silver leaves turned up the way they did when the fans came on before rain.
 
-"Closing four groups stores heat in the spine."
+The pressure needle dropped. Oren sat on the ladder with his head against the rung above him. Sella looked down at her handheld.
 
-"For less than a minute."
+Bo was gone. The camera showed the stone wall and the empty bowl. As Sella watched, the camera tried to correct for the changing light. It washed the wall gray, then white, then gray again. Beyond it a house gained a window she hadn't known was there. Someone lit a lamp inside.
 
-"At current load?"
+Bo came running back into the picture, with her grandmother going as fast as she could behind her. The girl grabbed the capsule in both hands and tipped it back.
 
-"Thirty-eight seconds below the conservative limit. Forty-seven below mandatory abort."
+There was a star. Then another, much fainter, appeared near the first. The camera could only find those two. Bo kept moving it, trying to show Sella all the rest.
 
-Orvek turned to Lassan. "Do we know they'll read it?"
+***
 
-"We can't. The old script gives us a defensible order: ABOVE, LIVING, RECEIVE. Their display suggests the same reading direction."
+The fold cooled enough that it took Bo three tries to get the kite back to the station. Sella found it caught by the blue pocket. The cloth smelled like somebody's kitchen.
 
-"Do we know Piru is a name?"
+Inside were two plum stones. Bo had wrapped them in a fresh piece of paper.
 
-"No," he said. "A name is the best fit."
+*Gran says put them somewhere with a winter. She says you have to wait.*
 
-Sairu pointed again at the small trace. "They asked whether a worker lives up here. We do."
+Underneath, in smaller writing, she'd added:
 
-Orvek didn't look at the trace. "The contact tag. Did you apply it?"
+*We put the candle out. One came.*
 
-"No."
+Sella sat on the rail with the paper on her knee. The orchard crew had asked everyone to bring a cup of water when they came to see what had survived. She had filled hers before coming out onto the vanes. She took a sip and held the two stones in her mouth to get the last of the fruit off them.
 
-"Did you nearly?"
-
-Sairu rubbed her thumb along the side of her finger and did not answer.
-
-Orvek pulled the thermal record from bank seven. "One packet. No contact tag, no locator request, no networked optics. Local heat-eye only. Thirty-five seconds, because your hinge twelve is already late. If spine temperature crosses yellow, all groups open."
-
-"We can do it in thirty-eight."
-
-"Then remove three seconds of message."
-
-"Which three?"
-
-"You pick them. Put the optical excursion in the maintenance log."
-
-"That will expose it."
-
-"I know." Orvek signed with one thumb. "It goes under my authorization."
-
-Sairu took the slate. On a hinge report the authority field stayed blank; now Orvek's print sat in it, above the thirty-five seconds and the yellow abort. Sairu had been ready to argue for the other three seconds. She let them go.
-
-"Fix twelve first," Orvek said.
-
-* * *
-
-Fourteen hours later, hinge twelve still lagged.
-
-Sairu had replaced its drive braid, cleaned the bearing track, and run it through a hundred turns. Unloaded, it matched the rest. Under radiator heat, it came late by two-tenths of a second—better, not good.
-
-"Two minutes to surface angle," Orvek said from the supervisor's board across the radiator hub. "Bank spine at sixty-one."
-
-Sairu floated beside the manual console. Lassan had strapped himself at the script display behind her, a paper copy of the packet tucked beneath one hand as though electrons might become careless.
-
-"Sixty-one is cold," Sairu said. She ran twelve through one more unloaded turn. It landed with the others. It always did unloaded.
-
-Orvek said nothing for a minute, then read the number out again. "Sixty-one."
-
-Lassan pressed the paper copy flatter against the display frame. "The RECEIVE block stays RECEIVE. Not SEE."
-
-"You changed that twice," Sairu said.
-
-"Because SEE implies an eye. RECEIVE allows a sensor, a reader, or a—"
-
-"We have thirty-five seconds."
-
-"Surface angle," Orvek said. "Talk later."
-
-The world's night opened on the hub display. The terraces were dark, a faint ribbed geometry in infrared. The heat-eye's reticle jumped onto the grid without her touching it and locked there, and a coordinate line blinked into temporary memory at the corner of the display. Sairu had no hand free to clear it. She selected four vane groups. Their emissive faces glowed on the station's outer cameras; their shielded backs disappeared against space. From below, through a powerful enough heat-eye, the whole radiator would become a label board crossing the stars.
-
-"Packet one," she said. "Mark."
-
-She closed two groups and left two open: ABOVE.
-
-"Hold three," Orvek said. "Turn."
-
-Sairu moved the next combination through LIVING. The four indicators changed together except twelve, which hung amber and snapped over late.
-
-"Hinge lag point three," she said.
-
-"Spine sixty-seven. Continue."
-
-WORKER took six turns. RECEIVE took eight. Piru's sound signs were worse: the old service script had never been designed to name children, only couplings and hands assigned to them.
-
-"Seventy-four," Orvek said. "Twenty seconds to yellow."
-
-"Piru marker beginning."
-
-"Order error," Lassan said. "Second sound first."
-
-"That's what I have."
-
-"Your lower pair is inverted."
-
-Sairu looked. Hinge twelve had left a bright corner where the block required dark.
-
-"Resetting."
-
-"No reset," Orvek said. "Thirteen seconds. Shorten."
-
-Sairu abandoned the name. She turned the groups through RECEIVE once more and then the service glyph for RETURN SIGNAL. Twelve struck its stop hard enough to send a tremor through the console.
-
-"Yellow," Orvek said. "Open all."
-
-"One confirmation mark."
-
-"Open all."
-
-Sairu's hand stayed on the controls for one hot, stupid beat. Then she obeyed. Emissive faces swung toward space. Heat poured out of the spine in a rising red wash.
-
-Cloud had already reached the western terraces. A pale bank crossed the signal field, swallowing row after row. Nothing lit beneath it.
-
-"Did they receive?" Sairu asked.
-
-Lassan scrubbed through the ground frames. "No display visible."
-
-"That isn't what I asked."
-
-Lassan ran the same forty seconds of cloud back again. "I don't know."
-
-"Bank spine declining," Orvek said. "Hold full emission. Sairu, hinge twelve is now point six late."
-
-Below, the last clear terrace vanished under cloud.
-
-They had said they were alive. They had failed to say to whom.
-
-* * *
-
-The station made them wait fifteen hours and nine minutes for another usable angle.
-
-Sairu spent the first three repairing hinge twelve. A hairline distortion in its hot-side stop had escaped every unloaded test. She replaced the stop, ran the group hot, and watched four green indicators turn together. That answer should have satisfied her. It did not.
-
-She found Orvek in the small galley beside radiator control, eating lentils from a pouch while reading the excursion log.
-
-"Any change?" Orvek asked.
-
-"Twelve is clean to point zero four."
-
-"Good," Orvek said. "On the ground."
-
-"Cloud."
-
-Sairu hooked a foot under the opposite restraint. "They repeated before. If they saw us, they'll repeat."
-
-"Probably."
-
-"They will."
-
-Orvek squeezed the pouch flat from the bottom and didn't argue.
-
-"You filed it under radiator maintenance," Sairu said. "Like it's a sticky hinge."
-
-"I put an unplanned thermal excursion under radiator maintenance because it was one. I put the unexplained optical pattern under a safety hold because that keeps the raw frames local until review."
-
-"Review by whom?"
-
-"Someone who isn't running on half a sleep cycle. Have you eaten?"
-
-"Yes."
-
-Orvek waited.
-
-"A roll," Sairu said.
-
-"Get another."
-
-She caught Lassan outside the archive. He carried two label rubbings and had yellow berry juice drying on one cuff.
-
-"The packet was readable," she told him.
-
-"Parts of it."
-
-"We answered."
-
-"We emitted a syntactically plausible sequence toward the observed grid."
-
-"Do you practice making everything sound dead?"
-
-He didn't answer. He pinned the rubbings against his chest and held out his slate. The heat-eye's locked coordinates had filled a standard contact form: the terrace grid centered in a red square. Eight observing systems were listed beneath it, ready to acquire the same coordinates on approval.
-
-"Approval starts the search," he said. "Whoever works those rows never asked to be looked for."
-
-"They made a question twenty kilometers wide."
-
-He left the slate in her hand.
-
-Sairu enlarged the image. Even after the cloud, faint cooling scars marked the rows used twice. The living-hand diagonal was paler than the terraces around it. At several points, the infrared record showed sudden drops where bodies had knelt to the reeds. The lights had not come free. Whoever tended those rows had spent stored sun from the plants and warmth from their own skin.
-
-"I didn't apply the tag," she said.
-
-"I know."
-
-"I knew what it did."
-
-Lassan tucked the rubbings under his arm. "Before or after your thumb stopped?"
-
-She pushed away from the wall too hard and had to catch the next rail.
-
-* * *
-
-On the third pass, the cloud broke into long gray islands. Between them, the terraces shone.
-
-This time the blocks came tight and quick, one after another at the grid's northern edge.
-
-ABOVE. LIVING. RECEIVE.
-
-Then Piru's name, its lower pair of sound signs in the order Lassan had drafted, not the one hinge twelve had sent. The child had received enough of their damaged packet to identify its intended recipient and correct their spelling.
-
-"Receipt confirmed," Sairu said.
-
-"Piru attribution strongly supported," Lassan said.
-
-"Bank spine fifty-nine," Orvek said. "Keep watching."
-
-The grid changed. One small mark brightened beside Piru's name. Six marks opened beside LIVING HANDS. The heat-eye showed bodies moving with them: the small trace and several taller ones, one person working two rows when a bleached strip failed.
-
-"Seven operators," Sairu said.
-
-"Seven markers," Lassan said. "Several operators visible."
-
-The marks faded. A new sequence began, using warning terms Sairu had seen on survey mounts.
-
-NO EYE.
-
-Her hands tightened around the console grips.
-
-"They want us to stop looking," Orvek said.
-
-"Then why send again?"
-
-"Wait," Lassan said.
-
-On the surface, two people crossed the lit rows. The first warning vanished. It returned with an extra block, but cloud shadow cut its lower half away.
-
-NO EYE—CENTER.
-
-"No centering," Sairu said. The contact form's red square seemed to float in her memory.
-
-The terraces went dark long enough that Orvek called, "Thirty seconds to our reply angle."
-
-Light returned in a longer, rougher order.
-
-POSITION MARK: NO.
-
-EYE MOVE: BELOW CALL FIRST.
-
-The last terms were not elegant. CALL was the old label beside a manual service summons. FIRST had been inserted after the sequence, forcing three adjacent rows to bleach almost white. The small heat trace—Piru, likely Piru, only Piru if the evidence held—moved out of one cold patch and into another worker's arms.
-
-Sairu took her hand off the reply controls and read the sequence again.
-
-"The heat-eye jumped onto them by itself last pass," she said. "If they had anything looking back, maybe they saw it swing."
-
-"Or they know what centered observation means," Lassan replied. "No coordinate record. No search unless they summon it. That reading fits all three revisions."
-
-"Reply window," Orvek said. "Thirty-four seconds authorized. Same abort. What are you sending?"
-
-Sairu had built six possible messages during the wait. Explanations. Assurances. Questions about the reeds, the language, the people beyond the grid. Every one now felt like reaching past the thing Piru had actually said.
-
-"Manual status," she said. "Position not stored. Eye waits. Next dark pass, surface begins."
-
-Lassan scanned the blocks. "Use READY, not WAITS. We don't know whether their grammar carries duration."
-
-"Fine."
-
-"And omit surface. BELOW is attested."
-
-"Fine. Orvek?"
-
-The supervisor studied the thermal forecast. "Twenty-nine seconds. We come out of shadow earlier this pass."
-
-Sairu loaded the packet.
-
-The vanes began to turn.
-
-"Mark," Orvek said.
-
-POSITION. NOT STORED.
-
-Hinge twelve landed with the others.
-
-"Spine sixty-six."
-
-EYE. MANUAL.
-
-"Seventy-one."
-
-NEXT DARK. EYE READY.
-
-"Fifteen seconds."
-
-BELOW CALL FIRST.
-
-Lassan leaned toward the display. "Third block—"
-
-"I see it." She had thrown the lower pair a beat early. She reversed it without resetting the message. "Mark."
-
-"Seventy-eight," Orvek said. "Open."
-
-This time Sairu opened every group on the word. The radiator brightened into its ordinary uninterrupted sheet. Heat left the station. On the surface, the terrace grid held dark.
-
-For four seconds, Sairu thought that was the answer.
-
-Then a single receipt mark appeared at the northern edge. It shone green-white, dwindled to infrared, and went out. The moving traces withdrew between the rows.
-
-Orvek released her restraint. "I'm extending the safety hold. I'll take the audit when the deferred contact record surfaces." She looked at Sairu. "Disable automatic centering on this optical set. Local manual acquisition only. Put the change in my maintenance entry."
-
-Sairu opened the configuration. The grid's coordinates waited in temporary memory, not yet written to the survey ledger. She cleared them, then removed the acquisition set from automatic ground search. A warning asked whether she meant to reduce observational coverage.
-
-She confirmed.
-
-Lassan began his record beside her. He entered the attested glyphs, the moving heat sources, the number of visible tenders as a range, and the restriction in its three corrected forms. He did not write child after Piru without marking the translation uncertain.
-
-Outside, hinge twelve and all its neighbors turned emissive faces toward the black. Sairu watched their temperatures fall into alignment, one clean gradient across the bank.
-
-The next return window sat fourteen hours away. Until the ground chose to shine, there was nothing more for her hands to do.
+They were sweet.

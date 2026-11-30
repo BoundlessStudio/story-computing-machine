@@ -1,305 +1,149 @@
----
-title: "The Address of Here"
-slug: "postcard-garden"
-created: 2026-09-14
-created-at: 2026-09-14T14:14:00-04:00
-canon: false
----
+Mina found the postcard under the short leg of the tomato judging table. She pulled it out just as the judges leaned in to smell Entry Seven, and all three got a little closer to it than they had planned.
 
-# The Address of Here
+“Good aroma,” said the judge who had caught it against his chest.
 
-Zinnet's tomato had grown through the back of a chair and across the seat, leaving her nowhere to sit. Ovolo wanted her to move the chair for a photograph. Three gardeners from the floor below wanted her to remove the side shoots. Zinnet wanted everyone to look at the tomatoes.
+On the front of the card was a photograph of a woman standing in a garden. On the back, in blue ink, someone had written *Wish you were here.*
 
-There were twenty-seven, some striped green and yellow, some turning the red of her favorite tiles. The lowest hung beneath the seat. She lifted a leaf to show them.
+Mina turned it over again. The woman had one hand on a tomato vine and the other raised against the light. Behind her were rows of vegetables, a wheelbarrow, and the corner of what looked like a kitchen window.
 
-"That one's touching the wood," said a gardener.
+The wheelbarrow bothered Mina all through the judging. She carried the card to her stall, where she was supposed to explain the benefits of mulching to anyone who made eye contact, and set it against a pot.
 
-"I know. It has a little square bottom."
+When the afternoon breeze took it, she caught it upside down.
 
-Ovolo knelt, tilted his camera, and caught the square bottom against the city beyond: rooftop beans, apricot trees along the elevated walk, the broad black petals of the solar collectors turning above them. He made postcards for the neighborhood festival. His best-selling view omitted the factory where everyone got their spare knees, although the factory had a magnificent wisteria.
+“Oh,” she said.
 
-"You'll have to put the chair in the harvest exhibition," he said.
+The wheelbarrow was on the ceiling, directly over the woman’s head. So were half the vegetables. The kitchen window was one of dozens arranged around the inside of a great cylinder. Far up the curve, a person in a yellow shirt was walking a dog.
 
-"Will you help me carry it?"
+Mina put the card in her apron and went to find Orr.
 
-"After I've finished these."
+The repair café had set up under the solar canopy, between the dancing and the stall selling replacement knees. Orr was showing a customer the dead moth he had extracted from her wrist.
 
-He had said that about carrying something at the last festival. She gave him the chair's dimensions anyway.
+“You can keep it,” he told her. “I have others.”
 
-Downstairs, the repair café had spread into the street. Someone was trying out a repaired accordion while its owner argued that it hadn't sounded like that before. Children with unfinished faceplates sorted screws into cake tins. A planting cabinet recovered from a boarded storeroom stood among the tables, its drawers labeled in human handwriting. Zinnet had offered to clean it for the seed exchange.
+He wiped his hands when he saw what Mina had brought. For a long moment he held the photograph with his thumb over the woman’s raised hand, as though they were touching through the paper.
 
-In the bottom drawer she found a small tin with a lid that still held fast. Its paper seal broke under her thumb. Inside, beneath a packet of hard brown seeds and a sachet of drying crystals, lay a postcard.
+“Did you know her?” Mina asked.
 
-She washed the soil from her hands before lifting it out. The picture had yellowed at the edges, but its dark storage had preserved a garden: a path between low beds, a flowering tree, a pale curved window divided by three unequal ribs. Beyond the window was blank blue sky. A sleeve at one edge suggested someone had stepped out of the photograph too slowly.
+“No. I knew someone who bought six of these. She mailed five and gave me this one to put under the table.”
 
-On the back, in faded ink, someone had written:
+“Why?”
 
-*Wish you were here.*
+“It wobbled.”
 
-There was no address, no signature, no stamp. Whoever had put it in the tin had left Zinnet nothing else to go on.
+Mina waited.
 
-She took it upstairs. Ovolo was still photographing tomatoes.
+“I was a kitchen assistant,” Orr said. “In those days, when somebody asked me to fix a wobble, I had a very good afternoon.”
 
-"Where is this?"
+He had been built in time to see the last humans go. For years, he told Mina, there had been fewer places to lay at breakfast. Then one winter there was one woman in a building with forty apartments. She ate standing up, turned her cup upside down on the drying rack, and took a suitcase downstairs. Orr kept the hot water running for eleven more years.
 
-He leaned close enough to shade the card. "Oh, lovely. Is it yours? Can I scan it?"
+“Where did she go?”
 
-"After you tell me where it is."
+“The address she gave me was Departures.”
 
-"The white-blossomed tree looks like the ones in the southern terraces. I have a picture somewhere."
+“You never looked?”
 
-She knew those trees from a seed catalogue. They made a dry rattling fruit and needed more room than her roof could offer. She had wanted one for three summers. In the photograph there was space for the branches to spread, space to walk beneath them without turning sideways past a chair.
+“I went to Departures. There was a shoe on the platform. I brought it home in case she came back for it.”
 
-"A human took this in the terraces?"
+Mina looked down at the card. “Did she write this to you?”
 
-"Humans were everywhere. Before the ships."
+“I think she wrote it and decided against sending it. I was very good at reading addresses. I had less practice with ‘you.’”
 
-Zinnet had learned about the ships when she was little. Humans left, androids remained, cities changed. There were departure dates in the lessons, arrows crossing star maps. She remembered drawing flowers around the arrows. Until that morning, she had never particularly wanted to follow one.
+He handed it back, and Mina saw that he had put a slight bend in it.
 
-Now there was this path, wide enough for two people. Someone had stood at one end of it and wanted someone else beside them.
+Mina went to the tram depot and asked for the drawings for Departures. Rolled up with the platform plans was the garden. The wheelbarrow was there in the margin, sketched in by somebody who had apparently been asked to illustrate how ordinary life would feel in a cylinder three kilometres long. The plans gave a name, *Orchard*, and a destination, Proxima Centauri. Mina put the postcard beside the drawing. Somebody had stood in that garden and taken a photograph, and somebody on Earth had bought six copies.
 
-"I'll go and look," she said.
+Mina took the drawing to Orr. He ran a finger down the list of equipment the colony had intended to use to keep in contact with Earth.
 
-Ovolo glanced toward the exhibition bunting. "You'll miss the festival."
+“We have one of those,” he said.
 
-She had never missed one. She had been alive for nine of them.
+“Where?”
 
-"You can take the chair."
+He looked out the café window. Mina followed his gaze to the apple orchard.
 
-He began to protest, then looked at the card again. "Send me pictures. Proper ones, with space for lettering."
+Every autumn the neighborhood ate lunch under those trees. School groups came to learn to graft. When an android’s hands started trembling too badly for fine work, somebody usually found them a stool and a basket and took them up there to help with the picking. Mina’s first job had been thinning the fruit on the lowest branches. For three weeks she had smuggled the little green apples home under her apron because she couldn’t bear to throw them out.
 
-She let him scan the card, then slid it back into its tin. For once she couldn't tell him what she hoped to bring home.
+From the tram bridge she could see the entire orchard. It was shaped exactly like a dish.
 
-***
+The neighborhood meeting took two evenings. On the first, everyone learned that there was a receiver under the trees, and that it could send a signal too. On the second, everyone learned how much a hundred years of soil weighed.
 
-The southern terraces lay two days away by the stopping tram. Zinnet took the tram for one morning, got off to inspect a wall of peaches, and missed the afternoon connection. She walked until evening instead.
+“The bowl has to tip almost onto its side to see the star,” Orr said. “We’d have to clear it down to the metal. The trees have rooted through the drainage holes.”
 
-She had packed her solar blanket under everything else. At a roadside sun court she unpacked socks for protecting fruit, a hand lens, three seed envelopes, a broad hat that shaded her shoulder panels when she wore it, and the tin. Two travelers watched politely until she tried to unfold the blanket with the empty bag still on it.
+“Can we move them?” asked a picker in the third row.
 
-"Do you want a hand?" one asked.
+“The small ones.”
 
-She did. By sunset they had exchanged the names of six gardens and one lodging house to avoid because its resident geese had learned to pull charging leads free. Zinnet slept under a fig tree with her luggage repacked, then caught the next tram in the morning.
+There were a hundred and fourteen trees. Nine were small.
 
-She reached the terraces the following noon. Their gardeners grew pears flat against warm walls and let nasturtiums trail from the balconies of houses painted pink. Metal leaves along the balcony rails angled little solar cells toward the sun. Even the ugly buildings had something flowering on them.
+A woman who kept hives under the western row asked Mina what she expected to hear.
 
-Zinnet found three white trees beside a long greenhouse. She took out the postcard and walked backward and forward, trying to make the tree trunks align with the window ribs.
+“I don’t know,” Mina said.
 
-An android carrying a basket of pear cuttings stopped to watch.
+“Do you think they’re waiting for us to call?”
 
-"The greenhouse used to be curved?" Zinnet asked.
+“I don’t know that either.”
 
-"No. The roof was lower, before we raised it for the figs."
+The woman folded her hands over her stomach. Mina could hear a tiny bearing ticking in one thumb.
 
-"Could there have been another one? Four hundred years ago?"
+“I thought you’d have better answers,” the woman said.
 
-The gardener set the basket down. "There could. I don't go back that far. What are you looking at?"
+“So did I.”
 
-Zinnet showed her. The gardener held the card by its corners, then tipped it to escape the glare.
+Orr got up from his chair. “If we hear from them, they may ask for something.”
 
-"We have that tree," she said. "Most cities do. The old nurseries sold it by the thousand."
+Mina had been imagining that all week. Every time she tried to put herself in the photograph, she ended up behind the woman, bringing her a tool.
 
-The three trees, which a moment earlier had seemed so unmistakable, now looked distressingly repeatable. Zinnet studied the card's branches through her lens. In Ovolo's picture she'd found a white tree and a bit of pale roof. That was all she had compared.
+“They can ask,” Mina said. “We can decide.”
 
-"I came because of the blossoms."
+Orr sat down. A moment later he raised his hand to vote.
 
-"They're very good this week."
+The orchard came down after the harvest. The neighborhood took cuttings from all hundred and fourteen trees. That first day, Mina worked beside the beekeeper, who had voted to keep them. They tied labels to twigs until it got too dark to tell one white strip of cloth from the next.
 
-"Yes."
+“Mine are going on the library roof,” the beekeeper said. “You can come water them on Thursdays.”
 
-The gardener let her be disappointed. Then she pointed to the ribs. "I've seen one of these windows at the old departure ground. In the hall with the climbing roses. My partner made me look at it while we waited for a lecture."
+Mina knew what it cost the woman to say it. “I’ll come.”
 
-"A whole window?"
+The first tree they cut had a bench built around it. They had to take the bench apart to get the saw in. At lunch, four people came up the path and stood looking at the hole where they usually sat. Then they carried the pieces of the bench down to the tram stop and put it back together there.
 
-"Just a section. Much bigger than I expected. We argued about whether it would fit in our house."
+It took until spring to clear the dish. Then it took another month to fix the motor. On the night they turned it, people gathered behind the fence with mugs and blankets. All the rooftop pumps in the district went quiet as the dish drew power. It tilted so slowly that the first cheer went up when a loose rake slid out of it and landed in the road.
 
-She gave Zinnet directions and a pear cutting. Zinnet had meant to decline anything she couldn't fit in her bag, but this pear had a red interior. She stayed to learn how they grafted it and spent the rest of the afternoon holding branches for someone who had three different ideas about the best angle of a cut.
+Orr had brought two chairs into the control room. Mina sat in one. Orr stood behind the other with his hands on the back.
 
-That evening she sent Ovolo a picture of blossoms.
+There was a signal. It took most of the night to get enough of it to read. Whole lines arrived as rows of squares. Orr kept a pencil against the screen, following the letters as they appeared, until Mina reached over and took his hand.
 
-*Wrong garden. Lovely trees. Your photograph could have been anywhere.*
+The message was a shipping bulletin.
 
-He replied with a festival image: her chair on a trolley, two helpers at its handles, Ovolo pointing to the tomato beneath the seat. Someone had tied an honorable-mention ribbon to a chair leg.
+A lift on *Orchard* would be out until Friday. Two other settlements were exchanging schoolteachers. A cargo ship named *Tern* had reached a star Mina had never heard of and had asked for another cargo ship. There was a list of addresses long enough that Mina had to scroll.
 
-*The judges couldn't agree what it was entered for. Did you get a wider shot of the terraces?*
+At the end, under Births, someone named Isobel had had twins.
 
-She looked at the message for a while, then sent him the same blossoms, cropped closer.
+Mina read that line again. She had known humans once came that small. It was different to read their weights.
 
-***
+“Where did they go?” Orr said, looking at the addresses.
 
-In the morning Ovolo sent a different picture. It was a visitor's photograph from the departure ground, with a reflection of the visitor obscuring half a display. A curved window stood behind the glass. Its three ribs spread from an off-center joint, just as they did on the card.
+“All over,” Mina said. She moved her chair so he could sit beside her.
 
-*I checked properly this time. The caption says Farleaf. A garden ship. Sorry about the terraces.*
+They spent the summer listening. They heard about a wedding postponed because half the guests were stuck aboard a ferry. They heard an old argument about the name of a mountain, and a little girl reading numbers for a radio test, missing seventeen every time. They learned that *Orchard* had kept broadcasting to Earth through seven generations of radio operators. There was a line for Earth in every address list, even the ones where its entry was blank.
 
-Zinnet enlarged the photograph until she could read the small type. The window was a construction spare. The one in her postcard had left with the ship.
+Choosing what to send took longer. Orr wrote three pages about the woman who had turned her cup over on the drying rack. He cut it down to her name and asked Mina to put it in. The beekeeper wanted a picture of the library roof. Several people asked to include the totals from the tomato contest. Several others said they would vote to bury the dish again if they did.
 
-She lowered her hand to the bench. A bee inspected the flowers in her gathered dark hair, found them dry, and moved on.
+The photograph they chose was one Orr had taken from the repair café just as the table tipped. Three judges were lunging for a tomato and Mina was kneeling beside them, holding a little rectangle of paper. In the background, a couple had gone on dancing. In the space for a title, Mina put the name of the woman who had given Orr the card.
 
-So the next garden wouldn't be it either.
+Beneath the photograph, Mina typed *Wish you were here.*
 
-She had imagined coming through a gate, perhaps asking permission, perhaps discovering that the tree had died and been replaced. There had always been a place for her feet in the imagining. Now she tried to picture the whole garden lifting away: its paths, its soil, a person picking up a forgotten tool while the ground receded outside that window.
+“Do you?” Orr asked.
 
-*Do you still want to go?* Ovolo asked.
+She thought of the woman on the card, and of how badly she wanted to walk all the way round that garden and see what was on the other side of the kitchen window. She thought about taking that woman up to the library roof, where the grafts were putting out their first leaves. She would have to ask her to mind the hives on the way past.
 
-She sent, *Yes. I want to know where it landed.*
+“Yes,” Mina said. “Do you?”
 
-His answer arrived while she was securing the pear cutting across the top of her bag.
+Orr considered it. “I’d put the kettle on.”
 
-*All right. I've sent you the display address. The card photograph is in their collection too.*
+Nine tomato festivals later, Mina was on the library roof picking the first decent crop of apples when Orr came up the stairs two at a time. He had printed the reply. By the time he reached her he was holding it out with both hands.
 
-Then, a minute later: *Did I make you spend two days going the wrong way?*
+It was a photograph of two children standing in a garden, with the ground curling up behind them. They wore the same yellow boots. Between them they held a dish containing one small, cracked tomato.
 
-*One day. I spent the other on pears.*
+On the back, in handwriting so large the last word had to turn a corner, someone had written *Mum says you know how to grow these.*
 
-She attached a photograph of the red flesh of a stored fruit, cut open for her at breakfast. He sent back six exclamation marks. It was the first picture she had taken entirely for him.
+Mina went to the railing. Below her, the entries for the tomato contest were already laid out. Two growers were arguing about whether Entry Four had been watered that morning. One of them looked up, saw her waving the picture, and nudged the other.
 
-***
-
-The departure ground's old embarkation hall had a roof shaped like an open fan. Solar flowers filled the apron where passengers had once queued. Beyond them, between low hills, stood an enormous empty assembly cradle, its steel hoops full of swallows. On the nearer hill a radio dish tilted slowly among grasses.
-
-Zinnet arrived on the fifth afternoon with dust in her gold ankle joints. A fern sale occupied the entrance. She bought nothing, because of the pear, and went directly to the roses.
-
-The spare window was taller than her house. From a distance its ribs had seemed delicate. Close up, they were thick enough to contain a passageway. She put her hand on the glass, then withdrew it when she saw the mark she had left.
-
-Beside it hung a new print of the garden. The tree's white flowers were clear, the sleeve at the edge a dusty blue. The untrimmed image showed a row of overhead lamps that the postcard printer had cropped away.
-
-*Farleaf, forward garden, before departure. Photograph by passenger Agata.*
-
-A second image showed Agata beside the tree, grinning with her eyes almost shut. Someone else must have taken that one. She was young, with a dark fringe that divided above one eyebrow, a broad nose, a small metal hoop through her left ear. She had tied her green overshirt around her waist.
-
-Zinnet looked from the portrait to the empty path. That was who had stood behind the camera. She had probably smelled the blossoms. Zinnet moved closer to inspect the bare strip of soil beside the path, looking for something she had missed while she still thought she could go there.
-
-At the information table a broad-backed android was trying to coax a fern from its pot without breaking the pot.
-
-"Were the cards written by Agata?" Zinnet asked.
-
-"Which cards?"
-
-She showed the tin, the postcard, the message.
-
-"Ah. We sell reproductions of that view." He reached for a thin wooden stick and worked it around the fern's roots. "They sold the originals to visitors before launch. Passengers had them too. I don't know who wrote yours."
-
-"I hoped it was her."
-
-"It might have been."
-
-She held up the card and brought the portrait up beside it in her vision. The handwriting gave her no reason to choose Agata over any other person. She kept the two images together anyway.
-
-"Where did the ship go?"
-
-"There's a destination map in the next room. Or the full voyage collection, if you want that."
-
-"The full one."
-
-He showed her a reading alcove, brought the still-potted fern to its shaded sill, and returned to the sale.
-
-At first she chose the general departure record. Ships spread outward on its map in a slow scattering. The surviving manifests covered seventy-three years at this ground alone. Some passengers joined relatives already traveling; some spoke of land, of research, of wanting another sky. One recorded interview featured a human who planned to leave after her dog died. A later list contained her name.
-
-There was no final photograph of everyone, no last human closing a city door. In the records from this region the departures thinned, and the notices advertising return passages eventually stopped. Elsewhere the record grew patchy. Zinnet could see why the lessons had used arrows.
-
-She selected Farleaf.
-
-Its launch was four hundred and twelve years in the past. The destination entry identified the fourth planet of a small star eleven light-years away, with navigational numbers precise enough to draw a point on the map. Beside the outward track was a second line, labeled *arrival transmission*.
-
-Zinnet touched it before reading anything else.
-
-A room opened around her on the alcove screens. A human child passed close to a camera, leaving a smear across its view. Someone wiped it. Beyond a roughly built doorway lay a slope of dark gravel beneath a copper-colored sky.
-
-"Go on," said a voice out of sight.
-
-A woman stepped into view carrying a shallow tray of seedlings. Grey hair, a lined face, a green shirt faded almost yellow. She set the tray down with a small jolt, muttered something at a bent stem, and looked up.
-
-The grin narrowed her eyes.
-
-Zinnet paused the recording. Below the picture the passenger index identified Agata. She brought up the old portrait beside it. Agata had survived the crossing. The woman had the same broad nose, the same uneven division of hair above her eyebrow, and now a face full of creases that moved when she smiled.
-
-Zinnet let her move.
-
-"I'm supposed to give you a tour. We haven't finished the roof over the main house, so I'm showing you this room first. It has a roof."
-
-The unseen person laughed. Agata glanced that way and smiled harder.
-
-"And look, these came up. These are from the little striped ones we used to get at the Saturday market. I didn't think any of that batch would germinate."
-
-She lifted the tray toward the lens. Zinnet leaned forward. Tomatoes, with their first true leaves. One of them was decidedly stretched.
-
-"We planted out twice too early," Agata said. "Don't say anything. We've had all the advice already."
-
-She carried the camera through the doorway. People were putting up a long table outside. A child sat in its middle, holding a dish out of reach of the adults. On the far side of the slope, pale sections of Farleaf's hull sheltered beds covered with netting. Agata's breathing grew louder as she climbed. The camera dipped to her shoes, then swung up toward the hills.
-
-"There. That's what I wanted to show you. The red ridge. You can't see it from the houses, but if you come up just this far..."
-
-She held the view unsteadily. Wind worried the microphone. At last she said, quieter, "I still turn around sometimes to tell you things."
-
-Someone called her to eat. She called back that she was coming, kept filming the ridge for several seconds, and then the recording ended.
-
-***
-
-Zinnet watched it twice more. On the third viewing she noticed a white-flowering tree growing inside a sheltered section of hull. She couldn't tell whether it was the same tree. She wanted it to be, with an intensity she found embarrassing even alone.
-
-Then she opened the dates.
-
-Forty-eight years between departure and landfall. Eleven more before the packet reached the world it had left. The archive had received it three hundred and fifty-three years ago. Other files followed in the voyage collection, fragments of measurements and pictures of later construction, but this was its last complete personal recording. There was no present-day settlement report.
-
-She had found people arriving. For the first time the end of a departure arrow contained a garden, a table, a woman cross about her seedlings. She wanted the next recording, and the next, until the years between that slope and this afternoon were filled. The collection wouldn't give her that.
-
-Outside, the fern sellers were packing up. Zinnet called Ovolo and shared the recording. He answered from her roof, where he had apparently brought the chair back. The tomato vine filled most of his picture.
-
-He watched in silence until the tray of seedlings appeared.
-
-"They're a bit leggy."
-
-"I know."
-
-Agata carried the camera out to the ridge. Ovolo didn't speak again until the file ended.
-
-"She went all that way."
-
-"Forty-eight years."
-
-"Oh."
-
-Zinnet tried to imagine forty-eight festivals. She had kept thinking of Agata as a traveler like herself, packing badly, stopping to look at something. For most of Agata's journey there had been nowhere to get off.
-
-"Do you think anyone still lives there?" Ovolo asked.
-
-"I don't know. The recording is very old."
-
-He moved the camera. For a moment she saw only his fingers; then the city appeared, terraces rising behind terraces, the solar petals black against the late sun. Festival streamers had caught in an almond tree. Somebody below was practicing the accordion again.
-
-"She might have liked this," he said.
-
-Zinnet listened to the clumsy tune beneath the hiss of the connection. "Can you hold the camera there? I want that picture. With the sound."
-
-"The streamers are a mess."
-
-"Keep them."
-
-He held the view for her. A breeze lifted the paper strips. On the nearest roof a gardener climbed onto a stool to reach a peach, thought better of it, and fetched a taller stool.
-
-Zinnet saved it all.
-
-***
-
-In the morning she climbed the nearer hill to the ground's communications garden. Among beds of tall grasses, the dish listened to the sky; contemporary astronomers shared its schedule with visitors using the old departure addresses. The booking screen offered her a short outgoing slot that night.
-
-She selected Farleaf's destination. A line of small text placed delivery eleven years ahead. Even an immediate answer could not return until twenty-two years had passed.
-
-There were requests from earlier visitors in the public queue history: pictures, questions, recordings of music. Sending would not make her the first person to wonder. She could add her return address to theirs.
-
-She spent the afternoon assembling her message under a solar flower. Ovolo sent an edited city view with the streamers removed. She used the first one. She added the pear terraces, her chair tomato, and a picture of herself taken by the fern seller: ivory cheeks, amber eyes, gold fingers spread awkwardly around the tin. Her pear cutting protruded behind her head.
-
-She recorded her voice six times. In one version she gave too many details about the tin. In another she sounded as if she expected Agata to be waiting beside a receiver. At last she began with her name and the date, explained where she had found the card, and named the old arrival packet she had watched. She addressed whoever might be living where Farleaf had landed.
-
-"I wanted to visit the garden in the picture," she said. "I've only managed the departure ground so far. I'm attaching some photographs of where I live. The tomatoes are mine."
-
-She stopped, considered, and added, "I'd like to see what you grow now."
-
-At her allotted time she watched the dish turn. Its motors made a low sound that she could feel through the bench. The transmission lasted less than a minute. When it ended, the dish moved on to another observer's star.
-
-Zinnet stayed outside. The tin lay open on her knees, the old card visible in the reading light. She could find the destination's region of sky now, although its star was too faint for her unaided eyes. She magnified it in her vision until a point separated from the dark.
-
-Eleven years. She would be twenty. If the graft took, she could be growing those red pears by then.
-
-She imagined the signal passing through the space ahead of her, carrying the accordion, the streamers, herself with a branch sticking up behind her head. Beyond it was a world she had only seen in old pictures: those gravel slopes, that red ridge, the house without its roof. It would have changed. She tried to make the changes in her mind, found she was only planting familiar trees, and let the ridge stand bare.
-
-For a while she looked at the star. Then she played Agata's recording again, starting where the woman picked up the camera and went outside.
+By the time Mina came down the stairs, they had found her a chair, cleared a space on the table, and begun to disagree about what the children should do first.

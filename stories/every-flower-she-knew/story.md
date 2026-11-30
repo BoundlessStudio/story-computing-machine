@@ -1,177 +1,115 @@
----
-title: "Every Flower She Knew"
-slug: "every-flower-she-knew"
-created: 2026-08-09
-created-at: 2026-08-09T19:39:41-04:00
-canon: false
----
+Mara brought her sister a sleep flower from the valley. Nell put it under her husband’s pillow and came round the following morning to ask whether there was a flower that could make a man snore more quietly.
 
-# Every Flower She Knew
+“There’s one that can make him stop altogether,” Mara said.
 
-Safra pressed the last waxed divider into the first basket while the village was still dark. It seated with a soft complaint against the willow ribs. She ran one finger along the joint, found no gap, and set a blank tag in each compartment.
+Nell considered it. “We’ve only been married a week. I ought to give him a chance.”
 
-Across the herb room, the healer lifted the folded cloth from the forehead of the old man on the fever cot. His breathing came fast but even. A cup of water stood ready by his bed, untouched.
+Twenty-three years later, Nell’s husband still snored, and Mara still went to the valley alone. She carried two baskets. Into one went the flowers people had asked for. Into the other went whatever was in season, because people seldom knew on a Tuesday what they were going to need on a Wednesday.
 
-“No ambercup since yesterday,” the healer said. She turned the cloth to its cool side and laid it back across his forehead. “He’s hot and his mouth is dry. But he knew me when I woke him, and his chest is clear.” She bent closer. “You knew me, didn’t you?”
+There were red spurs for strength, which the haymakers swore by and which Mara had measured out herself ever since the summer three of them had tried to move a barn. There were blue stars for fevers and little silver flowers that could bring back a name from the far side of sixty years. Once, after taking a silver flower, Old Osric had walked straight to the house of a woman he’d courted as a boy and asked for his good spoon back. She’d had it waiting on the mantel for him.
 
-The old man’s lips moved. The healer seemed content with that.
+And there were goldcups. Mara had seen a man hold the two sides of his own throat together while she fed him one. She’d seen him swallow it.
 
-“One petal for tonight.” Safra wrote *fever cot—one* on a tag and pressed the point into the wax tablet beside it.
+She was sorting the last of her silver flowers at the kitchen table when the mill came down.
 
-The healer nodded and held still a moment, listening to him breathe. “The millwright came in last night asking after you. She remembers doing the winter repair, all of it except the order the teeth went back in, and she’s so cross with herself she couldn’t sit down.” She looked at the empty stool at the foot of the cot. “And the woman who sits up with him has slept perhaps an hour since yesterday morning, and less the night before. I sent her home to wash. She’ll be back before you are.”
+The noise brought her to the door. A whole section of the mill roof was floating down the river. Somebody on the bank was shouting for blankets.
 
-Two more marks in the wax. Clearblue before midnight. Duskbell, dried.
+By the time Mara got there, they’d laid the injured on sacks in the cooper’s yard. Nell was sitting against the wall with a hand pressed to her side. She’d been mending flour sacks upstairs when the river took the ground out from under the mill.
 
-The channel forewoman came in trailing the smell of wet clay. She put both palms on the worktable and left ten brown crescents there. “North cut is holding. For now. I’ve eight on the crew, two still lifting well, six spent. It’ll take four bodies two hours to clear the choke, maybe five if the bank slips. No, four. The passage is too narrow for five.”
+“How many goldcups have you got?” Nell asked.
 
-“How long before it reaches the houses?” Safra asked.
+“Two.”
 
-“Ridge rain’s due by evening. If it comes, the water’s into the lower lane by midnight.” The forewoman glanced at the shutter, where no light yet showed, and began counting on her clay-dark fingers. “Earlier if the high country gets it as well. An hour earlier. Three. I can’t tell you. And it’s two hours’ work once they start, four people, so—” She lost the count and closed her hand.
+“Start with the little boy by the gate. Then Edie. She’s gone quiet and she’s never been quiet in her life.”
 
-Safra wrote *four halves* on the redspur tag. “Before dark. By the ford.”
+Mara gave the flowers. When she came back, Nell had borrowed a pencil and was writing on the back of a flour bill. Her letters grew larger as they went down the page.
 
-“And enough for tomorrow?” the forewoman asked.
+“Eight more,” she said. “I put them in order.”
 
-“If weight allows.” Safra tapped the divided outer pocket where the redspur would ride.
+Mara looked at the last name.
 
-The healer looked from the two baskets, each broad enough to cover Safra from hip to knee, to Safra herself. “If the ridge rain comes early, the stream comes up with it. You’ll have both of those on your back.”
+“You can put yourself higher.”
 
-“I cross while the ford stone shows.” Safra tied the wax tablet inside her coat. “After that, the ridge.”
+“I could,” said Nell. “Would you like to go down the line and tell them?”
 
-The healer took a heel of bread from the shelf, wrapped it in a cloth, and pushed it into Safra’s coat pocket.
+Mara folded the bill and put it in her pocket. Nell caught the cuff of her coat.
 
-No one told her to be careful. For eleven flowering seasons she had gone into the valley alone. The healer helped her settle the shoulder straps. The forewoman lifted each basket once, testing the empty balance with hands that judged loads more readily than faces. They checked covers, knots, and wax seams, and Safra went out before the sun.
+“Bring the baskets back, too. One of them’s mine.”
 
-The path entered the valley between two dark shoulders of stone. Dawn showed first on the western wall, a pale band above spruce and scree, while the floor below remained blue with night. Safra stopped where the path narrowed.
+The path into the valley usually took an hour. That afternoon, in the mud, it took an hour and a half. Mara knew the valley’s dangerous flowers well enough to name them by their leaves in winter. She knew the pink trumpets that lay flat on a stone until the sun warmed it, and the purple buttons that bloomed low enough to brush a bare ankle. She’d found a fox dead beside those once, its hindquarters still in the mouth of its den.
 
-She knew every bloom along the route, including the ones she never touched. Nothing dangerous here was unnamed to her.
+The flood had laid stems across the paths where she’d never had to look for them before. She went slowly. At a place where a tangle of pink trumpets hung over the trail, she passed the baskets, one at a time, through a gap under a fallen tree. Then she took off her coat and wriggled after them, dragging it behind her. The mud was cold enough to make her gasp. On the other side she put her coat back on.
 
-On the downslope side, the leaves of the glass-nettle showed their mirrored undersides to the breeze. Their surfaces gave back scraps of sky with a hard, silver light. Dew sat perfectly still on them although every grass blade nearby trembled. When Safra drew breath through her nose, the air tasted metal-sour.
+Beyond the tree she came out on the bank where the goldcups grew.
 
-The shortcut lay three steps beyond the verge. It would have saved half an hour.
+The river had taken it. She stood at the edge and looked down into brown water. She could see half a fence post she’d used for twenty years to mark the beginning of the patch. As she watched, it tipped and went under.
 
-She backed away without letting her coat brush even the grass leaning toward the nettles. A living leaf killed by touch. A broken one left death in the wet around it, and a basket need only drink that wet through one strand of its weave to ruin everything inside. She climbed by the dry ledge above it.
+She set the baskets down. After a while she picked them up and made herself walk upstream.
 
-She climbed until gravel slid under her heels and the first light reached the clearblue shelf.
+The goldcups liked a narrow stretch of the valley where water seeped out of the rock. Every summer she found a few growing on a shelf above the main patch. She usually left those for seed. Where the river bent she could see the shelf across the water, and when she cupped her hands against the rain, she saw gold.
 
-The flowers grew close to the rock, each one a shallow blue star with a white filament at its center. Their opening lasted only from first sun until the stone warmed. Safra crouched on a folded square of hide. Frost had silvered the shelf two nights earlier. She could see its work in the outer petals: the blue had faded toward gray, which meant the filament inside would lose its edge within forty minutes.
+She also saw white. The rock above the shelf was thick with widow’s lace. Its flowers hung down on stems as fine as hair. Her mother had shown her what they could do by reaching out with a stick and touching a bloom to a beetle’s back. Its legs had folded before it hit the ground.
 
-She passed those by.
+Mara stood there running her thumb over a broken handle on one of the baskets. Nell had broken it years ago fetching the basket down from the loft. There’d been a ladder right beside her. She had used the kitchen table, a chair, and the back of her husband.
 
-Farther along, where the cliff had held the night’s warmth, six flowers were fully blue. She checked each filament for the fine hooked tip that marked maturity, cut one with her narrow scissors, and laid it between sheets of black paper. The millwright needed one. The other five would dull at midnight whether cut or rooted, but Safra did not strip a shelf for an unnamed possibility.
+There had been a way to that shelf before the path was cut. Their mother had shown it to them. Mara could remember Nell getting her skirt wet, and their mother saying she’d told her to take it off. She couldn’t remember where they’d crossed.
 
-She sealed the packet, wrote the hour on its tag, and placed it flat in the upper compartment.
+She took a silver flower from the corner of the basket. It tasted of pennies. For a moment all it seemed to do was give her the exact words of an argument she’d had with Nell over a borrowed pair of stockings. Then she remembered her mother’s boots standing empty next to a split boulder, and the way her mother had walked out barefoot along an alder that grew almost level over the water.
 
-Below the shelf the valley widened, taking the sun. Ambercup scattered gold over the lower meadow. Redspur stood among it in thin crimson fans. Farther downslope, a stream flashed between alders, still low enough that Safra could see the black back of the ford stone.
+The boulder was still there. So was the alder. The river was high enough now to wash over its lowest branches.
 
-She left the path at a patch she had harvested for years. The ambercups there were wide enough to show their clear rims, and the veins inside each petal burned bright orange when she shaded them with her hand. Active. She counted three suitable petals on three separate crowns: one for the fever cot, two against another need before the next harvest if weight allowed. Ambercup bruised quickly after cutting, so she would take them when the warm redspur was secured.
+Mara tied the smaller basket to her belt and crawled out. Halfway across, the alder shifted under her. She put her cheek against the wet bark and stayed there until she could tell the movement of the tree from the shaking in her arms.
 
-Redspur required less blade and more patience. Its stamens heated as soon as they were cut. Safra used bone tweezers, cut two stamens, and set them on a fired-clay strip in the basket’s outer pocket. Each could be divided once at the herb table: four half-stamens, four workers, two hours of borrowed strength. The strength would not mend a strained back or spare anyone the weariness afterward. That was the forewoman’s judgment to make among bodies Safra had not seen.
+There were three red spurs in the basket. She took one between her teeth and chewed. Strength came back into her hands first. Suddenly she could feel exactly how hard she was gripping the branch. She loosened her fingers a little and went on.
 
-She took a third stamen for the next three days, then considered a fourth. The baskets pulled lightly on her shoulders now, an invitation that would become a fact on the climb home. Duskbell petals were not heavy, but their drying frames were. Ambercup could not be squeezed. Clearblue could not bend. And anything stored beside redspur’s heat spoiled into brown uselessness.
+At the far end, she lowered herself into the water. The current took her feet out from under her. She hung by one arm and felt along the rock with a boot until she found the shelf.
 
-The fourth stamen stayed flowering.
+Then she let go.
 
-The rain began with three cool spots on the back of her hand.
+The water ran to her waist. The goldcups grew in a seam inches above it. Overhead the widow’s lace stirred in the rain. Mara kept her head down and worked by looking sideways, her face close enough to the stone to smell it.
 
-Safra looked north. A gray seam had opened above the ridge hours earlier than the forewoman’s estimate, too thin to darken the sky but thick enough to spill. She closed both basket lids, fixed the oiled covers over them, and moved uphill from the stream. Rain clicked on ambercup petals. The redspurs shivered, making the meadow seem briefly full of small red wings.
+There were eight goldcups.
 
-The shower ended before she reached the upper path. Water continued to gather. It ran from leaf to leaf, found old runnels in the soil, and braided through the meadow toward the stream.
+She counted again. One had a ragged petal where something had fed on it. She counted that one twice, then found her mistake.
 
-At the upper edge of the ambercup bed she was about to harvest, a thread of runoff crossed the path. It looked clear. She smelled it before she knelt: the metal-sour edge beneath wet earth.
+A goldcup made one seed. It took all summer. Each year she’d left enough standing to sow the next crop, and the whole wide bank below her had grown from the seed that washed down off this shelf. She could leave one now. It might take years for the patch to come back, but she knew where she would look for the first little leaves.
 
-Ten paces uphill, glass-nettle leaned over a seep. Rain had passed across its mirrored leaves. The drops on them remained strangely motionless, held like beads of quicksilver, but water below the roots had already carried sap into the ambercups.
+The flour bill had gone soft in her pocket. She didn’t need to take it out to see Nell’s name at the bottom, the two upward strokes of the l’s climbing into the line above.
 
-The bed was beautiful. Clear rims, bright veins, dozens of petals at perfect strength. The runoff had touched the lowest flowers and wicked sideways through their crowded stems. Safra could not see how far. She did not need to pretend she could.
+Mara picked seven. She had to move her feet to get to the eighth. A strand of white flowers hung in front of it, nearly touching the water. She went down on one knee and put her arm in up to the elbow. She brought her hand up on the other side of the lace and closed it round the stem.
 
-She stepped back onto dry stone. She had not cut the three marked petals. Had the scissors rested on wet grass? No. Had a basket foot stood below the seep? No. Had her boot crossed the runoff and then touched a strap? No.
+On the way back across the alder, she heard a crack. She lunged for a branch and caught it with both hands. The basket swung into the water. She held on, watching its little lid knock against the current. Nell had put a wooden toggle on it after Mara lost a whole morning’s gathering scrambling away from a badger.
 
-The baskets were clean. The bed was not.
+The toggle held.
 
-At the dry edge, she set the three-stone warning for glass-nettle runoff. The glass-nettle was where it had always been; the rain had moved its sap. On the bed’s tag she marked three dry days before anyone could harvest there again.
+Mara got a leg over the branch. She came off the tree on her belly, dragging the basket up the bank after her. She lay there until her fingers would unbend. Then she fetched the other basket and filled it on the way out. There were blue stars on the high ground and sleep flowers under the birches. By then she knew how many people would be awake that night.
 
-The fever compartment remained empty.
+In the cooper’s yard someone had lit lamps. Mara took out the goldcups and went down the line in the order Nell had written.
 
-The next clean ambercups grew on a shelf above the duskbell hollow. Reaching them meant a steep ascent now and a worse descent under full baskets. Safra retied the covers, checked the black-paper packet with two fingers, and started up.
+The man sixth in line had to be coaxed to let go of his daughter’s hand long enough to take the flower. The seventh was a girl Mara knew from the baker’s. She swallowed the goldcup and, after a little while, took a deep breath and asked if anyone had fed her dog.
 
-The valley changed with height. Gold meadow gave way to scrub birch, then flat shelves where the wind pressed every plant close to stone. Water ticked in cracks. A hawk called once from somewhere beyond the wall; the echo returned thin from the stone.
+Nell was lying flat by the wall. Her husband knelt beside her. When Mara came over, he moved aside so fast he knocked his head on the wall, and Nell opened one eye.
 
-Safra knew each shelf before she saw it. The first held ambercups thick as coins, all closed tight in the cold. She shaded one and found no glow in its veins. Pretty, inactive, nothing for a fever. The second shelf caught more sun but had taken the frost directly. Its petals opened ragged and opaque.
+“He’ll want a flower for that,” she whispered.
 
-On the third, a lip of stone had turned the cold. Seven ambercups grew behind it. Four showed the bright inner veins and clear rim she needed.
+“He can have a lump,” said Mara.
 
-She harvested two petals from two separate crowns. The fever cot required one; one clean reserve was as much as the shelf and the basket could afford. She folded them into a fresh paper, sealed it, tagged source and hour, then ran the sequence again. Dry tweezers. Dry paper. Dry hands. Clean shelf.
+She put the last goldcup in Nell’s mouth. For quite a while Nell only lay there. Then her fingers, which had been twisted in the cloth at her side, relaxed. She swallowed and took another breath, deeper than the first.
 
-The repetition steadied her, though the climb had put a pulse behind her eyes.
+Mara sat down beside her in the mud.
 
-From the shelf she could see the stream swelling over the black ford stone. Rain had struck the high country after all. The afternoon light lay yellow on the far wall, but the water below was already brown.
+“Both baskets?” Nell asked.
 
-Safra weighed the baskets by their handles. The left carried clearblue and ambercup in the protected upper cells. The right carried redspur outside the waxed wall. She pictured the duskbell frames, the long ridge, and the drag of a basket that pulled harder on one shoulder than the other.
+“Both.”
 
-Duskbell grew in a hollow that held evening before the rest of the valley. Safra reached it as the petals began to curl inward. Open, they were pale and almost transparent. Closing, they took on the color of smoke. Before the edges touched, the petals held too much valley damp; afterward they folded too tightly to spread on a frame. The useful interval was marked by a dry whisper, and Safra heard it as she came down the last slope.
+Nell reached over and laid a hand on Mara’s knee. It was a little while before either of them felt like getting up.
 
-She set the baskets on two stones above the wet ground. From the bottom compartment she took a folding frame strung with horsehair. She clipped six closing petals, spread them so none overlapped, and held the frame in the hollow’s steady draft until their skins paled and stiffened. Damp duskbell molded. Warm duskbell spoiled. Her harvest notes carried both timings from season to season.
+In the spring, Mara went looking for goldcups. She searched the wet seams all the way to the head of the valley and found none. She came home with fever flowers and red spurs and told Nell where she’d looked. Nell spread a flour sack on the kitchen table and began to draw the river on it. There was a whole branch of it, Nell said, on the far side of the ridge. Their mother used to make them wash their feet in it before they came home.
 
-While the petals dried, she shifted the clay strip of redspur to the basket’s far outer side and inserted a second waxed panel. She tested the wax seam, waited, then put the frame into the opposite basket. Cool air could move around it. No redspur heat reached it.
+“You can show me,” Mara said.
 
-By then the ford stone had vanished. The direct path home crossed where the stream divided around it. Safra stood on the bank and watched a branch spin once, strike the hidden stone, and disappear into brown water. The ford might still be passable with empty hands. With two baskets whose wax dividers had to stay upright, and glass-nettle runoff somewhere in that brown water, it was not.
+Nell looked up. “You always go alone.”
 
-She turned away. The ridge path added three hours and climbed before it descended; darkness would catch her there. The clearblue clock would keep running, and the forewoman’s water would keep rising toward the lower lane. None of that made the ford lower.
+“Yes,” said Mara. “It’s been a terrible way to carry two baskets.”
 
-Safra tightened the straps until the baskets rode high and began the long way home.
-
-On the ridge, daylight withdrew in strips. First the valley floor went dim; then the shelves; at last the western wall lost its fire. The baskets gained weight without gaining a single flower. Each step shook that weight into her hips. She stopped twice to check the covers and once when the smell of metal rose sharply from a wet patch of fern. No mirrored leaves showed there, only red stone under water. She knew the difference. The ferns were slick enough to overturn a basket, so she stepped around them.
-
-Near the ridge’s end, fatigue shortened her checks. Left: paper flat, ambercup dry. Right: clay strip firm, redspur apart. Frame: cool, duskbell dry. Covers tied. Weave dry.
-
-At the last halt she began again because she had said *dry* without touching the underside of the frame.
-
-Left. Right. Frame. Covers. Weave.
-
-The village lamps appeared below after full dark. Safra took the descending turns slowly, leaning away from the baskets when loose stones rolled. At the first wall, somebody saw her and rang the small handbell kept for late returns. Doors opened. No one came running up the path; they knew better than to jostle a harvest whose dangers were invisible once mixed.
-
-The healer and the channel forewoman met her in the herb room. Safra set both baskets on the clean table. Her shoulders, freed of them, seemed to float.
-
-The healer did not reach for a lid. She looked at the mud on Safra’s boots, dark to the knee, then at the dry basket feet. “Start at the water.”
-
-“Early shower. North runoff crossed the lower ambercup bed.” Safra untied the left cover. Her fingers missed the knot once. “Rejected every crown below the seep. Took two clean petals at the high shelf. Dry tools, dry paper. No wet on the weave.”
-
-The healer waited.
-
-“No wet on the weave. Not at the ford, not on the ridge. Ford was over the stone. I came by the ridge.”
-
-Only then did the healer open the basket. She read each tag before moving its packet. “He’s hotter than he was this morning. He still knows me, and his chest is still clear.” She laid one petal on a white saucer and left the second sealed. “We’ll give him this one now and keep the other.”
-
-“One now,” Safra repeated. “No second today.”
-
-“I heard.” The healer touched the old man’s wrist, counted, then crushed the single petal into his cup.
-
-At the other end of the table, the forewoman had already pulled the redspur tag from the outer pocket. “Before dark, you said.” She held the tag to the lamp. “The water’s at the bottom step of the lower lane now. I’ve had the two good ones carrying for everybody since noon, and I sent one home at dusk who couldn’t close her hand, so it’s seven. Two can still lift without it. Just. One has the bad shoulder and gets none. That leaves—” Her hand made a quick division over the clay strip, then stopped. “Four. Four at the choke, two changing loads, and the shoulder watches the bank.”
-
-“Not the third one,” Safra said. “That’s tomorrow’s.”
-
-The forewoman broke the other two stamens into four exact halves with the marked bone knife and folded each into its own square. “At the choke by half past nine,” she said, already at the door. “It’ll do, if it holds off.” She went out calling for the crew.
-
-The millwright arrived in her work apron with grease dried black at the hem. Safra checked the wall clock: two hours and forty-eight minutes before midnight. She gave the woman one clearblue filament and turned the sandglass.
-
-“It won’t find a fact you never had,” Safra said. “And it won’t tell you which memory is true.”
-
-“I knew the order,” the millwright said. She was already reaching for paper. “I stood inside that wheel all winter with the pins in my mouth. I can tell you what I ate that week, and I can’t tell you which tooth went in first. It’s in there.”
-
-For the next forty minutes she wrote without looking up: tooth counts, the side from which she had driven each pin, the order in which the old axle rings had come free. Twice she crossed out a line and placed it lower. Once she wrote *uncertain* beside a number rather than polish it into confidence. When the sand ran out, her pencil slowed. The memory did not vanish; access to it narrowed to its ordinary width. She had a sequence for the morning repair and three marked places to verify against the wheel itself.
-
-The duskbell went to the night watcher, back from home and gray with tiredness, only after the petals had been checked dry. The healer settled her on the spare cot, laid one petal on her tongue, and wrote the hour on the bedside slate. Two neighbors took the next watch in three-hour turns. The woman had been asleep less than ten minutes when the healer’s cup clicked against the basin. Her eyes opened at once.
-
-“Only me,” the healer said.
-
-The watcher looked toward the fever cot, saw someone seated there, and let her eyes close again. The petal would give her about six peaceful hours if nothing woke her, and release her readily if something did. Tonight the stool at the foot of the cot belonged to the neighbors.
-
-Before midnight, boots and shovels sounded on the lane. The crew returned bent with the fatigue redspur had postponed. Mud streaked their sleeves to the elbow, but the forewoman raised one hand through the herb-room door: the choke was clear. The workers who had taken the half-stamens went to food, dry clothes, and bed.
-
-On the fever cot, the old man’s breathing had eased. Sweat darkened his hair. The healer changed the cloth under his neck and left the clean reserve petal sealed for another day if another day required it.
-
-Safra sat at the worktable with the wax tablet under her hand. Her letters started square and grew cramped as she recorded the failed bed: lower ambercup patch, glass-nettle runoff after early rain, every bloom below the seep rejected. She checked the calendar, counted forward, and wrote the earliest safe return after three full dry days. Beside it she noted the high shelf’s remaining crowns, the clearblue filament taken and used before midnight, four redspur halves spent, one dry stamen viable for three days, five duskbell petals left.
-
-The healer read the first line and pushed the candle closer. Safra warmed the stylus, deepened the date, and drew a box around it. Then she added the watcher’s coverage: first neighbor until the middle bell, second until dawn.
-
-Outside, rain began again on the roof.
+They set out the next morning. At the entrance to the valley, Mara stopped to show Nell a pair of small green leaves pressed against a stone. The pink flowers hadn’t come up yet. Nell bent close, studied the leaves, and set a pebble beside them so she’d know the place on the way home. Then she picked up her basket and followed her sister in.

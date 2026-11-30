@@ -1,221 +1,131 @@
----
-title: A Fire for a Stranger
-created: 2026-10-28
-canon: false
----
+The woman who answered the door wore a silver gown and carried a candlestick with no candle in it. She looked at the candlestick, then at the rain coming off my hat.
 
-By the time he reached the gate, Cale had stopped feeling the water inside his boots.
+“I knew I’d forgotten something,” she said.
 
-The man who had shown him the hill road had said four miles to the village. Cale had asked whether there was an inn, whether the morning coach stopped there, and what he should expect to pay. He had not asked about shelter between the crossroads and the village. It had been a fine afternoon.
+Whenever the lightning came, I could see her pale face and the black-and-white floor of the hall behind her.
 
-Now the road was disappearing beneath his feet. Each flash showed him a little more of it, white stones running into a blackness that swung sideways with the rain. He had walked for some time with one hand against the wall, feeling his way. When the wall gave way to iron bars, his hand slipped between them, and he stumbled.
+“Is there somewhere I might wait out the storm?”
 
-There was a light above him.
+“Of course. How many are you?”
 
-He waited for the next flash. Beyond the gate, a drive climbed between overgrown shrubs to an old manor. Most of the house was hidden by trees, but he could see a steep roof and a single high window with a light in it. He pushed at the gate. Its lower edge scraped the stones.
+“Just me.”
 
-At the door he found a bell-pull that would not move. He struck the wood with the side of his fist, then took off his glove to knock properly.
+She looked past me down the drive. Then she offered me her hand.
 
-The door opened before he could raise his hand again.
+“Mind the third stair. I keep meaning to have it seen to.”
 
-“Come in,” the woman said.
+Her hand was cold enough to make mine ache. I thought she must have been standing at the door a long time.
 
-He stepped across the threshold with so little ceremony that he was ashamed of it afterward. She had to reach past him to close the door. For a moment the wind held it against her; then the latch fell, and the rain became a distant, steady noise.
+Upstairs she showed me into a room where a fire had just caught. The kindling was still snapping beneath the logs. On the hearth stood a pair of slippers, both for the left foot.
 
-“Forgive me. I lost the road. I was trying to get to the village.”
+“My husband used to throw them at the dog,” she said when she saw me looking. “The dog was very good about bringing one back.”
 
-“You are shaking.”
+I put them on. By then I’d have worn the dog.
 
-“If I might stand here a little. Until it eases.”
+She drew a chair up to the fire. A fold of her gown was caught between her hand and the chair back, the silver pulled almost white across her knuckles.
 
-She looked at the water running from his coat onto the floor.
+“If anyone else comes,” she said, “I’ll bring them up. You may have to shift a little.”
 
-“There is a fire upstairs.”
+“There’s room for twenty.”
 
-He could see her better now. She was a young woman, or at least not an old one, though her loose hair was white. Her gown was silver, its folds catching a dim light he could not trace to any lamp in the hall. The bare skin of her shoulders and arms had the pallor of someone who spent much of her life indoors.
+She looked around as if she’d been waiting all evening for somebody to say that.
 
-He began to draw his wet glove on again. She held out her hand.
+“Yes,” she said. “I counted twenty-four.”
 
-It was not a gesture of greeting. Her palm was uppermost, the fingers slightly curled, as though there were a gap between them over which he must step.
+In the morning she was gone. I left the slippers side by side and went down to the village in my wet boots.
 
-The staircase rose behind her. Its rail was within reach. Cale looked from it to the waiting hand, then tucked the glove into his pocket and put his hand in hers.
+At the inn I ordered eggs and asked the innkeeper the name of the woman in silver who’d put me up at the manor. He had been bringing my tea. He set the pot down so precisely in the middle of the table that I knew something was wrong.
 
-Her fingers were colder than his own. He felt each one distinctly, a separate pressure. The grip was firmer than he had expected.
+“What did she give you to wear?” he asked.
 
-“This way.”
+“Two left slippers.”
 
-She went a step ahead of him, holding his hand behind her. He tried to keep his boots on the edge of the stair carpet. Water fell from his coat in little taps. Above them, something loose at a window rattled whenever the wind struck the house.
+He closed his eyes.
 
-On the upper landing she stopped.
+“I hid the right ones. I thought if my father couldn’t find his slippers, he’d have to stay in his room.”
 
-He thought she was waiting for him to catch his breath. He was preparing an assurance that he was quite all right when her fingers tightened. She was looking down the stairs.
+He sat down. He was a small man, about seventy, with a burn scar that pulled one corner of his mouth down. I’d mistaken it for disapproval when I came in.
 
-He looked too. The hall below was dark. He could see the front door by the narrow pale line beneath it, and his wet footprints fading into shadow.
+“The house has been empty sixty-two years,” he said. “My mother was murdered in the front hall.”
 
-Then she drew him on.
+The eggs arrived. Neither of us touched them.
 
-The room stood open at the far end of the landing. He felt its warmth before he entered. On the hearth a fire was only just taking hold: slender sticks glowed under two pale logs, and a curl of smoke rose from a splintered edge. The smell of newly split wood filled the room.
+The river had come up in the night, he told me. People from the mill cottages had climbed to the manor because its foundations sat on rock. His mother had lit a fire in the big room upstairs. His father had sent him down for the door bar.
 
-“Oh,” he said, and could not immediately think of anything else to say.
+“He said they’d break the windows and help themselves to the silver. I could hear a woman on the step asking if she could pass her baby through a window. She said she’d stay outside if he liked.” He rested a finger on the teapot lid. It rattled under his hand. “My mother went to open the door. He shot her.”
 
-There was a bed with a high wooden footboard, a chair beside the hearth, and a tall window whose small panes shivered under the rain. An ornate mirror hung above a narrow chest. Much of its silvering had darkened around the edges. In its clear centre, he saw the open door and the landing beyond.
+“What did you do?”
 
-“Put your coat by the fire,” she said.
+“I put the bar where he told me.”
 
-He peeled it off. The relief of losing its weight made him laugh, briefly and foolishly.
+He looked down at his hand. There was a long silence in which I could hear the inn kitchen clock and the rain starting again.
 
-“I shall ruin your chair.”
+“I was eight,” he said. “I’ve been eight every time I’ve thought about it since.”
 
-“It will dry.”
+Someone shouted in the street. Through the window I saw a girl wading past with a loaf held over her head. While I watched, the water rose over the tops of her boots.
 
-He spread the coat over the chair back, put down his bag, and knelt on the hearthrug. As the heat reached his hands, the fingers began to hurt. He held them farther from the flames and worked them slowly.
+The innkeeper stood so quickly he knocked his chair back. “The mill wall.”
 
-The woman had remained beside the door. In the mirror he could see her face turned toward the landing.
+He went out into the street without his coat.
 
-“Are you expecting someone?” he asked.
+By the time I caught up with him, the river had cut the road to the bridge. We went from door to door and brought people out through their back gardens. The girl with the loaf had climbed onto a wall. I lifted her down, and she asked me to take the bread as well. It was her breakfast. I put it inside my coat.
 
-Her eyes met his in the glass.
+The lane to the manor climbed between two stone walls. Water poured down it, carrying sticks and a kitchen drawer that still had spoons in it. The innkeeper took the girl’s hand. Ahead of us a woman was carrying a birdcage under one arm and helping her husband along with the other.
 
-“People sometimes arrive in this weather.”
+The manor steps were crowded when we reached them. Someone had tried the front door. It gave half an inch and stopped with a solid knock.
 
-“They're fortunate you answer the door.”
+“There’s a bar across it,” a man said.
 
-She looked at him for a moment. Then she came to the fire and moved a log with the iron poker. A tongue of flame ran along its underside.
+The innkeeper let go of the girl’s hand.
 
-He stood, fumbling for his purse.
+I thought he was going to turn back. He squeezed past the people on the step and put his palm flat against the door.
 
-“I must pay you for the room, at least.”
+“Mam,” he said.
 
-He offered a shilling on his palm. There was a small split in its rim beside the king's head; it had caught his thumbnail as he drew it out.
+No one spoke. The woman with the birdcage shifted it to her other arm. From somewhere down the lane came the long, grinding sound of a wall giving way.
 
-She put the poker down and laid her hand beneath his. With the other she folded his fingers over the coin.
+The door opened half an inch again. Through the gap I saw a strip of silver.
 
-“There is no charge.”
+“How many are you?” she asked.
 
-“But the fire—”
+The innkeeper looked back down the steps.
 
-“You were very cold.”
+“I haven’t counted yet,” he said. “Keep it open and I’ll count.”
 
-She released him. For a little while he held the closed hand awkwardly between them. Then he put the coin away.
+We heard the bar scrape up out of its brackets. She got one end free, then the other dropped. The innkeeper caught it as the door swung inward. It was a length of black oak nearly as tall as he was. He laid it on the floor and came back out onto the step.
 
-“Thank you,” he said. “I will be gone early. I have a coach to catch.”
+The woman in silver held out her hand to the first person through. The girl took it. I went back down the lane with two others to help the man who’d shouted about the bar. His mother was still coming, picking her way along with a walking stick she kept losing in the water. He finally asked her if he could carry her. She said she’d been wondering when it would occur to him.
 
-She had turned toward the door.
+When we got back, the innkeeper was standing in the doorway, counting under his breath. Water was running over the bottom step. He watched the man carry his mother past him, then looked down the lane once more before he came inside.
 
-“You can sleep now.”
+I found him at the foot of the stairs. His mother was waiting on the landing.
 
-He watched her cross the landing and pass out of sight. He listened for the sound of her going downstairs, thinking he ought to offer once more to pay. The window rattled. A stick settled in the grate. He heard nothing else.
+“Twenty-six,” he called up.
 
-After a time he took off his boots and set them near the hearth. He sat on the edge of the bed while the fire worked on his stockinged feet. There was no bell beside the bed, and he did not know his hostess's name. He should have asked it. He should also have asked at what hour the household rose, rather than announcing that he would be gone before it did.
+“Then we’ll have to move the chairs.”
 
-He lay down meaning only to rest his back. The blanket was heavy across his legs. With his eyes shut he could still see her in the mirror, listening toward the stairs.
+He put his foot on the first stair and stopped.
 
-When he woke, a little grey light was showing between the curtains.
+“I put the bar up,” he said.
 
-The fire had sunk to a red hollow under the logs. His boots were dry enough to put on without shrinking from them. He felt the lining of his coat with the back of his hand, found it dry too, and dressed as quietly as he could.
+“I know, love. I was there.”
 
-There was no movement in the house.
+His face worked. He was still looking up at her.
 
-He opened his door and waited on the landing. He could see the patch where they had stopped together, close to the turn of the stairs.
+“Did you think I’d leave you out on the step?” she asked.
 
-“Madam?” he called, softly.
+He gripped the banister. “I thought you might.”
 
-No answer came.
+She came down and offered him her hand. He took it with both of his.
 
-He did not wish to knock at doors. Back in the room, he took out his purse and found the split shilling. She had refused it, but he could not bring himself to leave a stranger to bear the cost of his bed and fuel.
+“Mind the third stair, Kit,” she said.
 
-He laid it face upward on the hearth, just outside the fender, where she would see it when she came to tend the fire. He drew his purse shut and put it in his inner pocket.
+“I know about the stair, Mam.”
 
-At the foot of the stairs he called his thanks again. Then he lifted the latch and went out.
+“Well, I haven’t seen you use it in a while.”
 
-The air had the washed, metallic smell that follows a night of rain. From the drive he could see the village in the valley, a church tower and a few roofs under low smoke. He looked back once. The manor's windows held the colourless sky. He could not distinguish the one that had been lit.
+She took him up. I followed with the girl’s loaf, which had got wet on one side and was perfectly good on the other.
 
-An hour later he was eating eggs at the village inn.
+There was one chair left by the fire. Kit gave it to the woman with the walking stick and sat on the hearth in his stockings. His mother fetched the slippers. He put both of them on, and when the girl pointed out that he had two left feet, he said, quite seriously, that this was why he’d never married.
 
-He had been given a table beside a window. Carts were passing outside, the wheels dark with mud, and somewhere at the back of the building a woman was calling instructions to a boy who seemed determined to carry them out in the wrong order. Cale had a second cup of tea. His boots were beginning to pinch pleasantly as his feet grew warm.
-
-When the landlady brought more toast, he asked the name of the house above the hill road.
-
-“The manor? Aderley.”
-
-“And the lady is Mrs. Aderley?”
-
-“It belonged to her.”
-
-“I must write and thank her. She took me in last night.”
-
-The landlady kept hold of the toast plate.
-
-“Where did you say you went?”
-
-He described the gate, the drive, the window that had shown a light through the rain.
-
-“That is Aderley,” she said.
-
-“I knocked rather late. I hope I didn't frighten her.”
-
-“Who opened the door?”
-
-“The mistress, I supposed. A pale woman. White hair, though she wasn't old. She wore a silver gown.”
-
-The landlady put the plate on the table, missing the clear space beside his cup so that its edge rested on his knife.
-
-“Nobody lives there, sir. The house has stood empty since Mrs. Aderley was murdered.”
-
-He was looking at the plate. It rocked a little when she took her hand away.
-
-“When?”
-
-“Thirty-six years ago.”
-
-His right hand had drawn itself closed on the table. He opened it against the cloth.
-
-“There must be someone else there now.”
-
-“There isn't.” She pulled out the chair opposite him, but did not sit. “My mother was her maid. I used to go up with the bread. She had white hair from a girl. And a silver dress that was all little lights when she moved.”
-
-Cale could see the gown in the hall, where there had been no lamp.
-
-“It may have been a relation,” he said.
-
-“What room did she put you in?”
-
-He described it: the high window, the chest and its mirror, the fire still catching when he entered.
-
-“A fire?”
-
-“It had just been lit. I could smell the wood.”
-
-The landlady sat down.
-
-“My mother saw her let a man in that night,” she said. “He'd come out of the rain. Mrs. Aderley took him upstairs herself. Mother found her on the upper landing in the morning.”
-
-Cale felt again the sudden pressure of the cold fingers. He saw the front door far below, the narrow line under it. His hostess had been looking down the stairs.
-
-“Do they know it was him?” he asked.
-
-“I don't know what they proved. That was what Mother saw. She never went back to the house.”
-
-His neck was stiff from sleeping in one position. Under the eggs and tea he could still taste the smoke of the newly lit fire.
-
-The landlady watched him without offering another explanation.
-
-Beyond her shoulder, the boy came through with a basket of bread. He caught his sleeve on the door handle, pulled free, and went on. Cale found himself attending to each small noise: the latch, a wheel outside, his own breathing.
-
-“I ought to pay you,” he said.
-
-He took out his purse. The cord was drawn tight; he had to pick it loose with his nail. He tipped the money into his right palm.
-
-The coppers were cold. One coin was too hot to hold.
-
-He let the coins fall. They struck the cloth, the edge of his plate, the saucer. A shilling spun against his teaspoon and lay still, its split rim beside the king's head.
-
-He had left it on the hearth. He could see it there, face upward, just outside the fender.
-
-The landlady reached for it.
-
-“Don't,” he said.
-
-She stopped with her hand above the table.
-
-He rubbed his palm against his trousers. The coin had left a small red place. Around it he could still feel her fingers, cool and careful, closing.
+I handed the girl her loaf. Still laughing, she tore off a piece for Kit before she took a bite herself. His mother sat down beside him, close enough for their shoulders to touch, and stayed there while he ate his breakfast.

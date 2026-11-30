@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"At the shop, Maya says, “My fingers are cold, John,” and John gives the towel instruction: “‘Get a towel,’ I told Bounce.” Later John remembers “Maya asking me for a towel.”\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a2244b-79a3-79f2-b077-091422bb031c",
+  "duration_ms": 6117,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "25511c1bf2c219f1dd047d4463ae3addb68adf26c2822669d41c90d5b6f056b8",
+  "started_utc": "2026-11-28T22:34:15+00:00",
+  "finished_utc": "2026-11-28T22:34:21+00:00"
+}

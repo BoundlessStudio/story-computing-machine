@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A wizard finds an artifact of ancient times. "Robot", he thinks they called it. It has a humanoid shape, so he decides to turn it into a golem servant. It works...a little *too* well.

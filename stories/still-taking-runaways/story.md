@@ -1,371 +1,175 @@
----
-title: "Still Taking Runaways"
-slug: "still-taking-runaways"
-created: 2026-09-12
-created-at: 2026-09-12T23:13:07-04:00
-canon: false
----
+The girl came to the ticket booth during supper, when there was nobody about to pretend my bear was a man in a suit.
 
-# Still Taking Runaways
+“Are you still taking runaways?” she asked.
 
-Idrella had one foot on the ticket wagon's step when her skirt stopped her. A loop of gold braid had caught on a nail. She pulled, remembered what the costume woman had said about pulling, and stood with her knee bent while Rumbit finished serving a customer.
+Walter put down his spoon. “How far have you run?”
 
-“Two for tonight.” He pushed the end of the roll across the sill with both paws, and the customer gathered up the lot. “No, you've got the whole roll. Just those two. Tear at the red line.”
+She pointed through the booth window to the row of houses across the field.
 
-The customer detached his tickets and departed. Rumbit looked down from the box that raised him to window height.
+“Ah,” he said. “Local.”
 
-“Stuck again?”
+She was eight or nine, in slippers, with a wooden dragon under one arm. Somebody had carved it out of a single piece of pine. Its wings were folded along its sides, and the hand that had painted its teeth had badly overestimated how many teeth a dragon needed.
 
-“Temporarily detained.”
+She looked at me. I still had my red coat on over my shirtsleeves. “Are you the one from the poster?”
 
-He came out with the ticket scissors. She took them away before he could cut anything and eased the braid off the nail herself. Between performances, with the lamps unlit and a man asleep beneath the drum wagon, it took some effort to remain the mistress of marvels.
+“I am.”
 
-“Are you still taking runaways?”
+“It says you ran away with your best friend.”
 
-The girl stood on the other side of the wagon step, so close that the wooden dragon in her arms could have bitten Idrella's knee. It was longer than Rumbit, nose to tail, with green paint rubbed away from its back and wings folded along its sides. One yellow glass eye looked up at the ringmaster. The other was pointed at the ticket scissors.
+Walter turned the little sign on the booth window from OPEN to BACK IN FIVE MINUTES. Some days he turned it back.
 
-Idrella put the scissors behind her.
+“Twenty years ago,” I said, “I told Walter we were running away to join the circus. I put him in my schoolbag with six custard creams. We got as far as the end of our road before I ate his share.”
 
-“We certainly are.” Her voice came out with the fullness she used to announce the first act. “You have found exactly the right circus.”
+“I was there,” said Walter.
 
-The girl relaxed her grip on the dragon's neck. Beneath one arm she had a bundle tied in a dishcloth. A stocking protruded from its knot.
+“You were in the bag.”
 
-“Both of us?”
+“I could hear you chewing.”
 
-“Both of you.”
+The girl hugged the dragon closer. “Did they let you stay?”
 
-Rumbit climbed down from the wagon and came to look. His waistcoat was crooked, exposing the patch Idrella had sewn over his chest when she was twelve. He bent to examine a wing.
+“The ringmaster let me help take the tent down. Then my mum came for me. I came back the next morning.”
 
-“Does that open?”
+“Did you run away again?”
 
-“Carefully,” said the girl. “His name's Matchstick.”
+“She drove me. She wanted to see him talk.”
 
-“Mine's Rumbit. Have you got a saddle?”
+Walter had spent that first afternoon propped on a folding chair while I tried to teach him to bow. The old ringmaster had watched me push his head down about twelve times before she came over and asked if he’d like to hold her place in the supper queue. I’d seen a brown paw reach up and take her plate. He’d been doing jobs of his own choosing ever since.
 
-“He doesn't need one. I hold his horns.”
+“What’s your name?” I asked.
 
-“Excellent.”
+“Nell.” She considered it. “Am I in trouble?”
 
-Idrella cleared her throat. Neither of them looked at her.
+“Does somebody know where you are?”
 
-“And your name?”
+“I left a note.”
 
-“Velzie. I can turn a cartwheel, but not with him, so you'd have to let me put him down.”
+Walter and I waited.
 
-Idrella knelt, spreading her burgundy skirt on the sawdust. Close up, Velzie's face was sticky near the mouth. She had come from somewhere with jam. That proved very little; Idrella had once packed a whole pot for an escape and forgotten a spoon.
+“It says I’ve gone to the circus,” she added. “I put it in the shed. Dad never goes in there.”
 
-“You don't have to perform for us. Are you hungry?”
+“Why’d you put it there, then?” asked Walter.
 
-“No.”
+“So he’d have to look.”
 
-“Is somebody looking for you?”
+She said it with the fierce patience of a child explaining something she’s already spent all afternoon getting right.
 
-Velzie considered this with more attention than Idrella liked.
+Beyond the booth, the crew had left their supper plates on the grass. We’d finished rehearsing an hour ago. The net under the outdoor practice rig was still up, and two of the acrobats had kicked their shoes off beneath it. Nell looked over at them as though this were a place people might go on living between shows.
 
-“Not yet.”
+“We’re moving on Friday,” she said. “Dad says there’s no room for a shed at the flat. The people buying the house are going to pull it down.”
 
-“Who will be?”
+“Who made your dragon?”
 
-“Mother. If I'm late.”
+“Mum. She made him in the shed.” Nell ran her thumb across his painted teeth. “His name’s Pocket.”
 
-At Velzie's elbow, Rumbit opened the dragon's left wing. Three thin panels of wood spread on little pegs. He whistled.
+I went and got the spare chair out of the booth for her. She sat down. After a while she gave me her dad’s number, reciting it fast enough that I had to ask her to say it twice. I called and got his voicemail. I told him she was safe and where to find us.
 
-“Late for what?” Idrella asked.
+When I hung up, Walter had offered Nell the last of his bread. She was breaking it into crumbs on Pocket’s back.
 
-“Supper. But I shan't be there.” Velzie lifted her chin. “We're leaving.”
+“What does he do?” I asked her.
 
-There it was: the chin, the bundle, the certainty that a striped tent meant a place entirely outside the world. Idrella had been eight when she told her teddy bear they would run away and join the circus together. She had promised it into his flattened ear, beneath bedclothes hot with her own breath. Twenty years ago. She could still find the place on that ear with her thumb.
+“He carries things. Anything you want, even if it’s huge.”
 
-“Well,” she said, softer now. “You can stay here while we work out what you need.”
+“We could use somebody like that.” I crouched until I was eye to eye with the dragon. “Pocket, would you like a job carrying things at the circus?”
 
-“I'll need a cape. And does he get big all at once?”
+One painted eyelid opened.
 
-Rumbit stopped admiring the wing.
+Nell went so still that a crumb rolled off her knee and she let it go. Pocket stretched his wings. The wood opened along the grain, spreading thin as the skin on a drum. He caught the crumb before it hit the ground.
 
-“Who does?”
+“Oh,” Nell whispered. Then she bent her head so her mouth was right beside his ear. “You remember what we said?”
 
-“Matchstick. When you make him alive.”
+Pocket scrambled up her shoulder and launched himself into the evening.
 
-Velzie looked from one of them to the other. Idrella recognized the moment an audience discovered that the hat was empty.
+He got bigger with every beat of his wings. By the time he crossed the field, his shadow covered three back gardens. The wire fence rattled in the wind of him.
 
-“I saw your bear yesterday,” the girl said. “He was eating an apple. My brother said there was a person inside, but nobody's that small, and I saw him swallow.”
+“What did you say?” I asked.
 
-Rumbit put a paw over his stomach, evidently pleased that someone had paid attention.
+Nell was on her feet, watching him. “That if I ever had to go, he’d bring the shed.”
 
-“Very good apple.”
+My phone rang. I answered it just as Pocket folded his wings and dropped out of sight behind the houses.
 
-“So you can do it.”
+“I’m her dad,” a man said. He was out of breath. “Is she with you? I found her note. I’m in the shed.”
 
-“I don't know how,” Idrella said.
+I heard it first through the phone, then across the field. Nails tearing out of boards. Then the man said, in quite a different voice, “What’s happening?”
 
-Velzie's eyes went to the great tent, then back to the woman in the gold-trimmed coat. Idrella wished she had answered the first question less splendidly.
+The shed rose above the hedge. Pocket had it by the roof, his claws punched through the felt. One corner trailed a length of ivy. The door swung open, and in the yellow square of the doorway I saw a man on his knees.
 
-“But you did him.”
+“Get back from the door,” I said into the phone.
 
-“The performers did. I was only helping with the horses then.”
+He put one hand down to crawl. The floor tipped the other way and a red toolbox slid out past him. It landed in the field with a crash, scattering silver tools through the grass.
 
-She had finally left home at sixteen, with permission obtained through so much argument that she generally omitted it from the story. Rumbit came in her bag. By the end of that first season, the tumblers' living magic followed their hands in threads of light; the singer could hold a note warm in her palm. One wet evening they had passed the bedraggled bear among them, making him bow, giving him their small, impossible gifts. Heat remained in him after their hands withdrew. Then he sneezed on the singer.
+Pocket was bringing the shed straight to Nell. He flew slowly, with terrible care. Even so, every time his wings came down, the walls pulled a little farther away from the roof.
 
-Idrella had barely slept for three nights, waking him whenever he stopped moving. On the fourth, he told her to leave him alone. She had been much happier after that.
+The crew had seen him by then. I shouted for them to clear the practice rig. The two acrobats sprinted back in their socks to check the net. Walter put a paw on Nell’s arm just as she started across the grass.
 
-“He woke up,” she told Velzie. “We were astonished too. We tried with a cloth rabbit afterward, and it stayed a cloth rabbit.”
+“He’s coming to you,” he said. “Pick where you want him.”
 
-“I bit it,” Rumbit said. “Nothing.”
+We ran to the rig. The shed was high enough now that I could see its floorboards from underneath. Nell waved both arms. Pocket turned towards her, and the wall with the window tore loose at the top. For a moment it swung outward like another wing.
 
-Idrella gave him the look she kept for tumblers who came late to parade.
+“Can he put it down?” Nell said.
 
-“I was checking.”
+The roof was coming away in Pocket’s claws. It might hold long enough for him to lower the shed, if he kept it level. Then I saw her dad over the edge of the floor. He had one arm around the doorframe. The doorframe was going with the wall.
 
-Velzie lowered Matchstick until his claws hung against her skirt. “Could you try anyway?”
+“Bring your dad to the net,” I said. “Ask Pocket to carry him.”
 
-Idrella glanced toward the tent. The performers were eating or asleep. Calling them together, setting the dragon in the ring, watching this child's face while nothing happened: no. Yet the little pegs had been mended with such care. Somebody had shaved one replacement to fit, and wrapped thread around the end to hold it.
+Nell looked up at the shed. Through the gap at the top of the wall I could see a little row of glass jars hanging from the shelf above the workbench, their lids screwed to its underside. Someone had painted the back wall blue and stopped halfway down.
 
-“May I?” Rumbit asked.
+“He’ll have to let go,” she said.
 
-Velzie passed him over. The bear sat on the wagon step with Matchstick across his knees, his paws hardly reaching around the dragon's middle.
+“Yes.”
 
-“Where have you come from?” Idrella asked her.
+She pressed the heels of her hands to her eyes for a second. Then she climbed the rig ladder, three rungs up, where Pocket could see her over the net.
 
-“Past the green gate. The house with the pear tree.”
+“Let the shed go, Pocket!” Her voice cracked. She tried again. “I want Dad. Please bring Dad.”
 
-“In town?”
+The dragon turned his head. In the fading light I could see each separate brushstroke of his absurd white teeth.
 
-“It's only a little way. But my brother won't find us if we go with you tonight.”
+He dipped one wing and let go. As the shed rolled, Nell’s dad let go of the doorframe and reached for him. Pocket caught him between his forelegs. The shed hit the field roof-first. The noise was so big it seemed to push all the air away.
 
-“Has he hurt you?”
+Pocket came down over the net, wings beating crookedly. He lowered his forelegs as far as he could and opened them. Nell’s dad dropped the last few feet and bounced twice. One of the acrobats scrambled in after him. From where I stood I could hear her asking his name, and I heard him answer, “Paul,” in the slightly offended tone of a man who’d had enough surprises and would appreciate an ordinary evening.
 
-“He took Matchstick and held him where I couldn't reach.” She spoke fast now. “He said I was too old to carry him, and then he said I could ride him to the circus if he was a real dragon, and he made Mother laugh.”
+Nell was off the ladder before I reached it. Her dad rolled onto his side, and she put her arms around his head because it was the bit of him she could reach.
 
-Idrella kept her face still. Rumbit rubbed a paw along the wooden back.
+“I left you a note,” she said into his hair.
 
-“Mother told him to give him back,” Velzie added. “But she laughed first.”
+“I know. I went out there to sit for a minute and there it was.”
 
-“That was unkind,” Rumbit said.
+“You go in there?”
 
-“I'm going to fly over the house. When he sees, he'll have to say he was wrong.”
+“After you’re asleep sometimes.” He got one arm free of the net and put it around her. “I sit on that awful stool your mum made.”
 
-There was a cape in this plan, and a flight, and a particular person required to stand below and feel sorry. Idrella could supply half a dozen capes. The rest was receding rapidly beyond her abilities.
+“It wobbles because you lean.”
 
-“I can't promise you that.”
+“She used to say that.”
 
-“You said you took runaways.”
+They stayed there until the acrobat offered to help them down. When Paul got his feet on the grass, he held on to the side of the rig for a while. Then he asked Nell if she’d come with him to see what was left.
 
-“I know I did. I meant—”
+We went out with torches. Walter found the stool thirty feet from the wreckage, upside down and missing the short leg. Nell and her dad knelt in the grass and picked up tools. Every now and then one of them held something up for the other to see. A brass hinge. A paintbrush stiff with blue. A jam jar that had somehow come down whole, full of screws.
 
-Rumbit made a small sound. Matchstick's tail had curled around his ankle.
+Pocket landed close by. By then he was the size of a cat. He dragged a piece of wood over to Nell and set it on her slipper. It was part of the doorframe. There were pencil marks up one side, with dates.
 
-Idrella stopped.
+Paul picked it up. “We could put this by the kitchen door.”
 
-A thin gold light spread from beneath the bear's paw, following the grain through the dragon's ribs. Rumbit held him closer in surprise, and the light brightened where wood touched the warm patch on his chest. Beneath the sound of the bear's breathing came a second, rasping breath.
+“Can we put another mark on it on my birthday?”
 
-“Oh,” said Rumbit.
+“We can put one on tonight if you like.” He looked down at her feet. “You might have to stand on a towel.”
 
-Matchstick opened his jaw. He worked it sideways, spat a flake of old sawdust onto Rumbit's waistcoat, and blinked both glass eyes.
+By the time we got back to the booth, Pocket was small enough to ride on Nell’s shoulder again. Paul sat in the spare chair and called somebody to come and pick them up. Walter had my sewing tin out. A nail had left a nick in Pocket’s wing, and Walter was letting him sniff the spool of thread before he went near it with a needle.
 
-Velzie dropped her bundle.
+“Did you really mean it about the job?” Nell asked me.
 
-“Matchstick?”
+“If he still wants it. We could start him on bread rolls.”
 
-The dragon turned his head toward her. His nostrils were only two drilled holes, but Idrella saw them widen. He sniffed the girl's fingers, licked one, and made a noise like a drawer that needed wax.
+She thought about that. “Can I come with him?”
 
-Rumbit had gone very quiet. Idrella put two fingers on his shoulder.
+I looked at Paul. He had his eyes closed and the bit of doorframe across his knees.
 
-“Are you all right?”
+“Saturday,” he said. “I’ll drive you.”
 
-“I think so. He's warm.” He loosened his hold. “I didn't know I could do that.”
+Walter pulled two tickets from his roll and tore them off. He gave one to Nell and held the other out to Pocket, who took it delicately between his teeth.
 
-The glow had faded. Matchstick stood on the bear's knees, dragging a claw along the ticket wagon as he stretched. His wings unfolded farther than the pegs ought to have allowed. Still wood, still the size of a large loaf, with a cracked green ridge along his spine. Alive. Idrella pressed her fingers harder into Rumbit's shoulder and felt him press back.
+“Keep that somewhere safe,” Walter said.
 
-Velzie laughed, a breathless gulp of a laugh that made Idrella want to take off her hat and throw it. Instead she picked up the fallen dishcloth bundle.
+Pocket swallowed.
 
-“Hello,” Velzie said, bending almost nose to nose with him. “It's me. Look what we did!”
-
-He licked her sticky cheek. She squealed and hugged him, then put him on the ground and stepped back expectantly.
-
-Nothing happened to his size.
-
-“Perhaps it takes a minute,” she said.
-
-Matchstick investigated a discarded ticket. He bit off the corner, chewed, and spat it out. He walked beneath Idrella's skirt, bumped his head on her boot and backed out with an indignant creak. Then he looked toward the road.
-
-“Perhaps this is how big he is,” Idrella said.
-
-Velzie crouched beside him. “You can do bigger, can't you?”
-
-He stretched his neck and scratched beneath his jaw with one hind foot.
-
-Rumbit hopped down from the step. He fitted one leg on either side of the dragon's back and left his feet on the ground.
-
-“Plenty of room for me.”
-
-“Rumbit, get off him.”
-
-“I'm hardly putting any weight on.”
-
-“He has only just learned to stand.”
-
-“And I'm riding him first,” Velzie said. “I hold his horns.”
-
-Matchstick took a step. Rumbit shuffled with him, delighted. The dragon extended both wings, caught the air once, and rose high enough that the bear's feet left the sawdust.
-
-“There!” Rumbit cried.
-
-Idrella reached for him. Matchstick beat his wings again; the bear grabbed both horns, and they lurched over her hand. One wing struck the wagon, sending them crookedly toward the gap between two tents.
-
-“Put your feet down!” she shouted.
-
-He was already too high. His toes bicycled above her head.
-
-The drummer woke as they passed him. Idrella thrust Velzie's bundle into his lap.
-
-“Watch the tickets.”
-
-“Where are you—”
-
-“After the bear!”
-
-Velzie was running ahead of her. Idrella gathered her skirts in both fists, caught up, and steered the girl around a stack of benches. Above them, Matchstick climbed laboriously past the striped canvas. Rumbit's ears streamed backward. For three absurd seconds Idrella envied him so fiercely she could hardly breathe.
-
-Then the dragon dropped a yard.
-
-“Rumbit!”
-
-“Still here!”
-
-She could see that. She needed him to be somewhere else.
-
-Matchstick recovered, bobbed through the gap beside the cook wagon, and headed down the town road. The crowd from the matinee had gone; only a woman carrying a basket stood between the circus and the first houses. The woman ducked. Rumbit waved to her, then clutched the horn again as they tilted.
-
-“Bring him back!” Velzie called. “He's meant to take me!”
-
-Idrella's boots were built for making an entrance down a short flight of steps, and a curl had shaken loose across her mouth. She spat it away.
-
-At the first bend, Matchstick turned late. His wingtip scraped the hedge. Rumbit yelped, and Idrella lunged beneath him, arms out. The dragon's tail slapped her hat sideways; she had a glimpse of the bear's pale soles before another clumsy wingbeat carried him out of reach.
-
-“Catch me on the next one!” he called.
-
-“I can't reach! Tell him to land!”
-
-“I've told him!”
-
-The road forked beyond a low spreading tree. Matchstick flew under its branches and disappeared to the left.
-
-Idrella stopped long enough to shove her hat straight. Velzie had stopped too. Her face was blotched, and without the dragon or the bundle she looked much smaller.
-
-“Where does that lane go?” Idrella said.
-
-“That's our lane.”
-
-A triumphant creak came from behind the hedge, followed by Rumbit shouting, “Not there! Not in those!”
-
-Velzie took Idrella's hand and dragged her through an open gate. They crossed a patch of cabbages, went through a second gate, and emerged among shirts hanging on a line. Rumbit dangled beneath the dragon, his head stuck in a white sleeve and one leg still hooked over Matchstick's back.
-
-Idrella let go of the girl, lifted the shirt with one hand and caught Rumbit's free hind paw with the other. Matchstick's wings beat the hanging sleeves around her head.
-
-“Let go of him,” she said.
-
-“I can't get my foot—”
-
-The dragon tugged forward. Idrella released Rumbit's paw before she could pull him apart. The shirt slipped off his head and slapped her in the face. By the time she fought clear, bear and dragon were departing over the garden wall.
-
-“Velzie!”
-
-“This way. There's a door.”
-
-The girl knew which latch lifted and which gate had to be kicked. Idrella followed her through, and they came out into a narrow yard beneath a pear tree. There was the green gate beyond it. Through the tree's lower branches, Matchstick was approaching an open kitchen window at a determined slant.
-
-“Mother!” Velzie yelled. “Move the things!”
-
-A woman looked up from the table inside. She had time to snatch a jug away before Matchstick came through the window, hit the sill with his back feet and skidded across the table. Rumbit continued without him. A bowl jumped, a white cloud rose, and the bear vanished inside it.
-
-Idrella reached the window. Flour hung on the air. On the far side of the table, Rumbit's head emerged from the bowl. He sneezed, gripped the rim and stood up.
-
-“Excellent,” he said faintly.
-
-Velzie ran into the kitchen through the yard door. Her mother caught her by both shoulders.
-
-“Are you hurt?”
-
-“No. Matchstick's alive.”
-
-Her mother's eyes went past her to the table, where the dragon was shaking flour off his wings. Her hands tightened on Velzie's shoulders. “Where have you been?”
-
-“The circus.”
-
-Her mother did not let go. Velzie looked at the floor, and then, with evident effort, up again.
-
-“I went to run away. But he came back.”
-
-Idrella took off her hat and hooked it over her wrist. She was leaning through a stranger's kitchen window, red-faced, with half a laundry peg caught in her curls. Inside, her bear was trying to climb out of the flour without leaving any footprints. She ought to explain. For once she let the girl finish.
-
-“I wanted to fly over the house. So he'd see. My brother.”
-
-“On that?” Her mother looked at the little dragon.
-
-“I thought he'd get bigger.”
-
-The woman shut her eyes for a moment. Then she drew Velzie against her apron and held her there. The girl stayed, though her cheek acquired a broad streak of flour.
-
-Matchstick stepped around the flour bowl, testing the table with his claws. He stretched his neck toward a blue dish and squeaked.
-
-“What's he doing?” Velzie asked into the apron.
-
-The dragon opened and shut his mouth. His jaw clicked twice.
-
-“Butter,” he said.
-
-Nobody moved. He reached farther.
-
-“Please butter.”
-
-Velzie pulled free and lifted the lid off the blue dish. Matchstick bit into the yellow corner beneath. He closed his eyes as he chewed.
-
-“He sits here when Mother bakes,” she said. “I always put him here.”
-
-Idrella looked down the lane they had run, then back at the small wooden creature eating butter. Rumbit had climbed out of the bowl and was sitting with his legs spread, breathing hard. She went around to the door.
-
-“I'm sorry about your kitchen,” she said when she came in.
-
-“Is that one yours?” The woman pointed at Rumbit.
-
-“We came together.”
-
-Rumbit held his paws up to Idrella. She lifted him into the crook of her arm, her thumb finding the worn place on his ear. His heart was hammering beneath the patch. She had never felt it go so fast.
-
-“I couldn't get off,” he whispered.
-
-“I know.”
-
-“I wanted to at the tree.”
-
-She rubbed flour from his nose with her thumb. “I was trying.”
-
-He pushed his face against her coat, leaving a dusty oval on the burgundy. She kept her hand over his back until his breathing slowed. Velzie was telling her mother about the light beneath his paws. Idrella listened to her get it right: who had held whom, what had happened first, how nobody had known.
-
-Then Rumbit lifted his head.
-
-“You should have seen the tents from up there,” he said.
-
-Idrella laughed. It shook him in her arm, and he put a paw against her chin to steady himself.
-
-“Oh, Rumbit.”
-
-“I could see right into the cook's wagon.”
-
-“You'd better tell me the whole thing.”
-
-“I shall. I had a very good view until the shirts.”
-
-Velzie drew up a chair, blocking Idrella's path to the door. “I saw that bit.”
-
-Rumbit glanced at her, then at Idrella. The ringmaster set her hat on the table and sat down with him on her knee.
-
-“You went in headfirst,” Velzie began.
-
-“I was trying to duck.”
-
-“You ducked into it.”
-
-“Well, it was coming at me.” He considered the girl for a moment. “Was it a very large shirt?”
-
-Velzie held her hands apart. Rumbit took one paw off Idrella's sleeve and nudged the nearer hand a little farther out.
+Walter opened his ledger. “One season ticket,” he said, and wrote it down.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You are widely regarded as one of the best healers in the kingdom, but what no one knows is that your magic doesn't exactly get rid of the damage-It just moves it somewhere else.

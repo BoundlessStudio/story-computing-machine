@@ -1,381 +1,155 @@
----
-title: Knight Shift
-created: 2026-10-04
-canon: false
----
+At six in the morning, Kit drank his tea black. At two in the afternoon, he took it with milk. At ten at night, he told me he couldn’t drink tea because it made him hear his own heartbeat.
 
-# Knight Shift
+I started keeping receipts.
 
-By her sixth visit to Knight Shift, Marnie had begun to wonder when the manager slept.
+The Keep was a twenty-four-hour bookstore with a café in the back and a knight painted on the front window. The knight had three feathers in his helmet, red, green, and blue. The store’s account, @rgbknights, posted staff picks, pictures of burnt scones, and the occasional video of Kit trying to get a pigeon out of the biography section with a pool noodle.
 
-She had seen him at noon, at a quarter to midnight, and at six in the morning, always in the same black apron. A white knight's helmet occupied its front, with red, green, and blue outlines showing where the three helmets didn't quite meet. He had dark curls cut close at the sides, a long nose, and the useful ability to remember a tea order without making its owner feel obliged to improve it.
+My father went there for chess. He was good enough to play both sides and petty enough to accuse himself of cheating.
 
-Other customers seemed used to him. A man in a bakery fleece collected a coffee and said, "Still here?"
+“Did you see that?” he asked me once, after taking his own bishop.
 
-"For my sins."
+“I did.”
 
-"See you tomorrow."
+“Man’s got no shame.”
 
-"I'll pencil you in."
+Dad had been diagnosed the previous spring. He could still get to the Keep on his own, seven minutes down the same street he’d lived on for forty years. Sometimes he got there and couldn’t remember what he’d meant to do. Kit had taken to putting a chipped red knight on the windowsill when Dad’s table was free. Dad would see it from the pavement and know he was expected.
 
-Outside, the sign said BOOKS, COFFEE, 24 HOURS. Online, the shop was rgbknights. Its little helmet leaned over recommendations posted at hours when even Marnie wasn't working. She had found the place through a review that called a six-hundred-page fantasy novel "a hostage situation with a map." She had bought the novel anyway.
+One afternoon, Dad picked up the knight and turned it over in his hand.
 
-This morning she had brought a different book back to complain about.
+“What if I get here and I can’t remember your name?”
 
-"Two pages," she said. "Her mother asks whether she's staying, and it takes her two pages to say, 'For tea.'"
+“Ask me about the horse,” Kit said. “We’ll sit down and call Nia.”
 
-The manager was shaking powdered sugar over a tray of rolls. A strip of tape covered the edge of his left thumbnail. "That sounds like an answer."
+“You’ll be here?”
 
-"It's a dodge."
+“Always,” Kit said.
 
-"You can dodge with an answer."
+Dad gave him a skeptical look. “You ought to get a hobby.”
 
-Marnie opened *A Room in February* to the scene. Vera had been home for less than an hour. Her mother had already measured her against the doorframe, remarked on her hair, and moved her suitcase from beside the chair to beside the stairs. Then came the question. Then the maddening tour of the room: a chipped bowl, a lamp, the wool of her mother's coat sleeve. Marnie liked the book so much that she resented this bit of it.
+I worked rotating shifts at the hospital, so I saw more of Kit than most people did. Most people arrived at eight fifteen, bought the same thing they’d bought yesterday, and went away. If Kit had been replaced by a reasonably tall coat rack, they’d have asked it for oat milk.
 
-"She knows what she means," Marnie said. "Everyone has to stand there while she enjoys not saying it."
+I noticed that morning Kit wore green socks when his trousers rode up. Afternoon Kit had red stitching around the pocket of his apron. Late Kit used a blue pencil to mark his place in whatever he was reading. For four days I marked the back of each receipt with whether Kit had a plaster on his thumb. Every yes was an afternoon. I asked morning Kit how his dentist appointment had gone. He said fine. That night, Kit told me he was putting it off until the tooth was old enough to vote.
 
-"Her mother doesn't get to decide how long it takes her to answer."
+Then I stayed through a shift change. Kit went through the stockroom door carrying a mug and came back eleven seconds later without it. I’d spent the previous hour watching him grow a little shadow along his jaw. He came out clean-shaven.
 
-He said it while wiping sugar off the counter, which made it harder to dismiss as a line he had prepared for people who read novels too seriously.
+“Close shave,” I said.
 
-Marnie made subtitles. She spent her working days persuading what people had actually said to fit the space available for it. Lately she had been working on a film in which a woman kept beginning sentences and abandoning them. Her editor kept asking whether something was missing.
+His hand went to his chin.
 
-"Two pages, though."
+I was so pleased with myself that I let him see me laugh. He laughed too, a beat late.
 
-"You're in a bookshop. I'm obliged to defend pages."
+I meant to ask him outright the next time I saw him. I spent a surprising amount of time on the wording. “How many of you are there?” sounded as though I’d found mice in the scones.
 
-"Even wasted ones?"
+Before I got the chance, there was a Thursday in February when it began to sleet before lunch. I’d arranged to meet Dad at his house after work. When I got there, his front hall was dark and there was a note on the telephone table in his block capitals.
 
-"Especially. Terrible business otherwise."
+GONE TO SHOW KIT. BACK IN TEN.
 
-She laughed. He put a roll beside her tea, then took a book out from under the till. It was the shop's copy of *A Room in February*, with a split in the blue paper jacket and a receipt marking Vera's homecoming.
+Beside it lay a little curl of red paint. The week before, Dad had brought the knight home to fix its chipped ear. He’d been a cabinetmaker. He’d spent two evenings trying to persuade a scrap of wood the size of a lentil to take a clamp.
 
-"I'll have another look," he said.
+I went down to the Keep. The window table was empty.
 
-Marnie sat down at the small table behind the travel shelves, meaning to drink her tea and go home. She stayed to fix one subtitle, then another. At half past three the manager put a fresh pot beside her laptop without disturbing the book she had weighted open with her glasses case.
+“Have you seen my dad?”
 
-"You can charge it to my next visit," she said.
+Kit set the milk jug down. Under the counter, one green sock was showing.
 
-"That could be any minute."
+“About an hour ago,” he said. “He asked if I’d found his horse. I asked if he’d left something here.”
 
-His watch had a red strap. He looked at it, glanced towards the back door, and went to fetch more milk.
+“What did he say?”
 
-A few minutes later the oven timer sounded. He came out carrying another tray, lowered it beside the till, and pulled a roll apart to check the middle. He used his left hand to turn the tray. His thumbnail looked clean.
+“Nothing for a bit. Then he said he’d wait at the station.”
 
-Marnie glanced at her screen. She had been staring into a close-up for forty minutes; it was possible that she was getting the wrong things into focus.
+Dad hadn’t taken a train in years. The new station was half a mile away, across a road that was already shining with ice.
 
-The manager set down the roll and picked up the shop's book.
+“Why didn’t you call me?”
 
-"I think her mother spends most of it telling people what Vera means," he said. "What she meant to say. What she really wants. Maybe the silence is the first thing her mother hasn't already said for her."
+Kit looked down at his apron as though his phone might have the answer.
 
-Marnie took her hands off the keyboard.
+“You told him you’d call me,” I said.
 
-"That's quite good."
+The stockroom door opened. Kit stepped out, fastening an apron with red stitching around the pocket.
 
-"Sorry."
+For weeks I’d wanted to see both of them in the same room. I’d imagined a joke ready for the occasion, something about the dentist. When it happened, all I could think was that my father had stood right where I was standing and tried to work out why a man he trusted was looking at him like a stranger.
 
-"You've been thinking about it."
+The two of them looked at each other.
 
-"A bit."
+“I promised,” said the one in red. “I’m Kit. This is Jude.”
 
-He was holding a green pencil. A small green question mark had appeared beside the passage. Marnie reread it, this time without hurrying Vera towards her next line.
+Jude picked up his phone. “He had his hat on. He said it like he knew exactly where he was going.”
 
-When she went home, she watched the unfinished sentences in her film again. She put back one little beginning she had cut. The editor asked about it; Marnie answered him, and for once she didn't rewrite the answer four times before sending it.
+“That’s how he says it when he doesn’t,” I said.
 
-She told Knight about that on her next visit. She had never properly asked his name. A regular called him Knight, his own messages were signed with the helmet, and eventually that was what she called him too.
+Kit’s face changed. He turned to Jude. “I should’ve told you about the horse.”
 
-"The book's winning," he said.
+From the stockroom, a third voice said, “What about the horse?”
 
-"The book isn't a person."
+The third brother had pillow creases down his cheek and a blue pencil tucked behind his ear. He was buttoning a cardigan wrong. Nobody introduced him.
 
-"Then you're in real trouble."
+“Alan’s walked to the station,” Jude said.
 
-He remembered her tea, found a book she'd asked him to hold, and correctly warned her away from a lemon slice that looked much nicer than it was. He was tired enough to put his own cup on a saucer full of used teaspoons. The cup was blue, with a chip out of the base.
+“Which station?” he asked.
 
-Marnie liked him better for the teaspoons.
+We all stared at him.
 
-Over the next week, she began to notice things she had previously let pass.
+“The old bus station. When you were on nights last month, Nia, he came in just before I finished. He told me that’s where your mum used to wait when he was late picking her up. He called it the station.”
 
-He wrote the price of a book left-handed one afternoon. At dawn he wrote a customer's name with his right. One handwriting had a little hook on the *g*. The other didn't. His watch disappeared and returned. The taped thumbnail was still sore when she saw him in daylight, but he had taken a hot tray out of the oven without favouring it the night before.
+It had closed fifteen years ago. The building was a gym now, and the old bus bays ran along the back, where nobody had any reason to go.
 
-These were all things a person could do. People changed watches. Injuries were inconsistent. Marnie herself had gone to collect a prescription with one lens missing from her glasses and noticed only when the pharmacist asked her about it.
+I was already at the door when I heard Kit tell the woman with the laptop that they were closing for a few minutes.
 
-The shop was more consistent than its manager. Her tea was always right. The bakery man never had to say which coffee he wanted. An older woman who came after evening classes found a chair waiting close to the heater. Once, just before midnight, Knight carried a new stack of books into the stockroom. Marnie heard a trolley wheel squeal. He came back without the books, passed her table, and picked up her cup exactly where he had left it.
+“You don’t close,” she said.
 
-Then he asked, "Did you finish the film?"
+“I know. Could you hold the door while I find the key?”
 
-"You asked me that when you went in."
+They kept it in the till under the pennies. Jude had to pry it out with a spoon.
 
-"And?"
+The sleet ticked against our coats as we crossed the street. At the gym, Jude went in to ask at the desk while the rest of us went around back. The old timetable cases were still there, their glass white with scratches. Two of the shelters had been torn out. At the third I saw the heel of Dad’s good shoe sticking out past the bench.
 
-"I haven't finished it since."
+He’d sat down on the pavement with his back against the shelter wall. His trousers were soaked. One hand was tucked inside his coat.
 
-"Worth checking."
+“There you are,” he said to me. “I couldn’t think where I was meant to wait.”
 
-She laughed, but the question stayed with her.
+I crouched beside him. “Are you hurt?”
 
-At home she went to rgbknights to see whether a name lived somewhere in the profile. It didn't. There was a photograph of Knight holding a stack of books up to his chin, and another in which he had flour on his nose. In a short video he tried to open a parcel while talking about a novel and finally tore the tape with his teeth. The account recommended a detective story she knew he'd disliked.
+“Only if you’re going to make me get up.”
 
-People changed their minds too.
+He had slid off the bench trying to stand. The man with the blue pencil went to fetch help from the gym. Kit took off his own coat and tucked it around Dad’s knees.
 
-She didn't ask yet. The next time she came in, she wanted to enjoy a coffee before trying to account for its maker.
+Dad looked at him for a long time. Then he drew his hand out of his coat. The little knight lay in his palm, its new ear a slightly brighter red than the rest of it.
 
-It was twenty to eight on a Sunday morning. Marnie had finished a job at seven and sent it off before she could find another reason to keep it. Knight Shift was nearly empty. A student slept upright beside the cookbooks, and a delivery rider was drinking an espresso at the window.
+“I did tell you about the horse,” he said.
 
-Knight was washing the blue cup.
+“You did,” Kit said. “I’m sorry I made it so hard to find me.”
 
-"Is it still terrible?" he asked as she put *A Room in February* on the counter.
+Dad closed his fingers around the knight. “I thought I’d got your face wrong.”
 
-"No. I'm revising my list of who's terrible."
+Kit sat beside him on the wet pavement. “You had my face right.”
 
-"That's reading for you."
+By the time we got Dad warm and checked over, he was hungry enough to complain that the Keep charged too much for toast. We went back for toast. A delivery driver and the woman with the laptop were sitting under the awning, sharing an umbrella and eating crisps. She’d stuck a note on the door that said BACK SOON, and underneath it the driver had written PROBABLY. Jude let them in and put the kettle on.
 
-"I still think Vera could just say no."
+“Triplets,” Kit told Dad while he ate. “I should’ve said.” The brothers told him their names. Kit was the one he played chess with. Jude was the one who opened the bakery boxes. Sam, the one with the pencil, had been posting the burnt scones. He’d also been burning them.
 
-He turned the cup over on a cloth. "I do too, actually. She's waiting for her mother to ask her not to leave. Then she can be angry about being asked."
+Kit wrote my number beside the phone by the till. “If Alan asks about the horse,” he told his brothers, “sit with him and give Nia a ring.”
 
-Marnie looked at him.
+“Did you think we’d be cross?” I asked.
 
-"You think so?"
+Kit rubbed a thumb over the new ear of the knight. “At first it was just funny. Then people started saying how nice it was to come in at any hour and see somebody they knew. I liked being that somebody.”
 
-"Well, yes. Look at how she behaves when her brother calls. She's already decided."
+Jude set down a fresh cup in front of Dad. “I’d quite like to be somebody you know, too.”
 
-That was a real objection. Marnie had forgotten the brother's phone call. She opened the book to find it, pleased for a moment to have recovered an ally.
+Dad tasted the tea. “Give it another minute in the pot next time, Jude.”
 
-Then she glanced up at the manager's clean thumbnail.
+Jude grinned. “All right.”
 
-"What happened to her having something her mother hadn't already said for her?"
+The next morning, @rgbknights posted a picture of the three of them in front of the painted knight. Kit wore red, Jude green, Sam blue. The first comment was from the woman with the laptop.
 
-He reached for the tea tin, then stopped.
+*Which one of you have I been telling about my divorce?*
 
-"I don't know that she does," he said. "I think she knows exactly what she's doing."
+*All three,* Sam wrote back. *We’re delighted about the patio furniture.*
 
-"But you said—"
+They put a chalkboard by the door with the name of whoever was in. Dad still checked for the horse first. One evening I watched him see it in the window, read the board, and go inside.
 
-"That wasn't me."
+“Sam,” he said, taking off his hat, “has anybody taught you to play chess?”
 
-The espresso machine gave a little sigh. At the window, the rider zipped his jacket and stood up.
+“Kit tried.”
 
-Knight took her teapot down from the shelf. "Could you wait until eight?"
-
-"Why?"
-
-"Rafa needs to be here."
-
-"Who's Rafa?"
-
-He looked down at the book between them. "He's the one who argued with you about the two pages."
-
-Marnie had her finger under the line. She could point to it. She could point to his hands, ask about the watch, get all the questions out before he had time to choose better answers.
-
-"And you're not Rafa?"
-
-"No."
-
-She closed the book.
-
-"All right," she said. "I'll wait."
-
-He made the tea. The rider left. Knight set a glass of water beside the sleeping student and gently rescued an open cookbook from under his elbow. Marnie took her usual table, but didn't open her laptop.
-
-At three minutes to eight Marnie heard the back door. She looked round the end of the bookcase. The manager with the blue cup was still beside the till.
-
-Another man came through carrying a carton of milk, in the same black apron. He had the same face.
-
-For a moment Marnie's eyes insisted that one of them was a mirror doing the wrong thing. The arriving man set the carton down. His watch strap was red. His left thumbnail was taped.
-
-"Morning, Marnie."
-
-The man with the blue cup looked at him.
-
-"I've asked her to wait."
-
-The arriving man moved towards the till, the red strap showing below his black cuff. He smiled. "For the next thrilling instalment of whether Vera should be allowed to have a cup of tea?"
-
-"Raf."
-
-"What?"
-
-"Don't just carry on."
-
-Rafa's smile went away. He looked from the book on her table to the cup in the other man's hand. "Right."
-
-They both came over. Marnie had chosen a two-person table. Rafa fetched another chair and the shop's copy of the book; the other man turned one backwards and sat with his arms along its top.
-
-"Rafa," the one with the tape said. "Raf, mostly."
-
-"Bram."
-
-Marnie tried out the names silently. Neither face attached itself to a single visit. She looked at Raf when she meant to look at Bram, then looked down, annoyed with herself.
-
-"There are two of you."
-
-Raf rubbed his forehead.
-
-"Three," Bram said. "Triplets."
-
-"Oh, come on."
-
-"Yes," Raf said. "We get that a lot."
-
-"Or we used to," said Bram.
-
-From somewhere above them came the thump of a footfall. Raf took out his phone, hesitated, then put it on the table.
-
-"I said her mother didn't get to decide how long she took," he told Marnie. "The other bit was Gil."
-
-"The silence?"
-
-"Yes. He'd read it when he took over from me. I wrote something in the margin. He wrote something back."
-
-"We argued about it over breakfast," Bram said. "I still think she's being a pain."
-
-Raf opened the shop's copy. There were two small marks beside the passage, one in ordinary pencil, one green. Marnie had seen both of them before.
-
-"You said you'd been thinking about it," she said.
-
-"He had," said Raf.
-
-It was a perfectly good answer. It didn't tell her where to look.
-
-"Could I meet him?"
-
-Raf glanced at Bram, who lifted one shoulder.
-
-"If he's awake," Marnie added.
-
-Raf picked up the phone. A minute later Gil came downstairs with a green pencil tucked behind his ear and his sweatshirt on inside out. The neck label sat beneath his chin. He was carrying a banana.
-
-"What's happened?"
-
-He saw his brothers sitting at Marnie's table and stopped chewing.
-
-"Oh."
-
-"Sorry," Raf said.
-
-Gil pulled the pencil out from behind his ear. "Did you tell her there were three of us?"
-
-"Yes."
-
-"Good. Last time you said 'a few' and made us sound like mice."
-
-He brought over a fourth chair, picked up the shop's book, and looked at the two marks beside Vera's silence.
-
-Marnie sat very still while the table became crowded. She recognized Gil's particular way of putting a book down with his finger holding its place. She hadn't known it was particular until now.
-
-"Do you really do this all the time?"
-
-"Most customers come at the same time every day," Raf said. "They don't need an explanation."
-
-"You come at all hours," Bram told her.
-
-"I do," Marnie said.
-
-"It used to be everyone asking to get all three of us out," Gil said. "Then a photo. Then which one was the clever one."
-
-"It wasn't you," Bram told Gil.
-
-Gil nudged his chair with his foot.
-
-"We didn't plan it at first," Raf said. "Someone mistook Gil for me. He sold them the book I'd recommended. They came back and said thanks."
-
-"I liked it better than he did," Gil said. "He told me to read it so he could complain properly."
-
-Raf turned the shop's copy of *A Room in February* between his hands. "It was nice to be asked about a book."
-
-The student woke and looked towards the counter. Raf got up to make his coffee. As he passed Gil, he took the green pencil from him; Gil handed it over without looking. The student asked Raf how long he'd been awake.
-
-"Long enough to know you want two shots."
-
-Marnie almost laughed. She stopped herself only because she wanted to hear what else Gil might say.
-
-"The knights were before the shop," Gil said, touching the helmet on Bram's apron. "Three cardboard helmets. Red, green, blue. We used to film things."
-
-"Bad things," said Bram.
-
-"You were in them."
-
-"I know how bad they were."
-
-They had kept the name for the account. Kept the face too, Marnie thought, watching Raf pass a coffee over the counter. She remembered the video of the parcel being opened with teeth.
-
-"Which of you does that?"
-
-"What?"
-
-She described it.
-
-"Me," Bram said.
-
-"He's banned from opening stock," Gil said.
-
-Raf came back with the student's money still in his hand. He looked at it, swore softly, and went to the till.
-
-Marnie waited for him to sit down, then drew her book closer. Some visits were beginning to separate: the green pencil, the hot tray, the cup full of teaspoons. Others wouldn't. She had wanted to ask Knight what he'd meant, and now all three of them were here, with none of them quite containing the conversation she'd brought back.
-
-"I'd thought I was coming back to the same person," she said.
-
-"We let you," Raf said. He put Gil's pencil on the table.
-
-"Next time, will you tell me which one you are?"
-
-"Yes," Raf said.
-
-"I can do that," said Gil.
-
-Bram nodded. "Me too."
-
-"Gil, does it matter if Vera already knows her answer?" Marnie asked, looking at Bram.
-
-"Gil's there," Bram said quietly, nodding towards his brother.
-
-She turned and had to begin the question again. Gil waited until she'd finished.
-
-"I don't know," he said. "I was sure yesterday."
-
-"Oh," Marnie said. She took a sip of her tea.
-
-"Do you write the reviews together?" she asked.
-
-"Sometimes," Gil said.
-
-"The hostage situation with a map?"
-
-"The hostage situation was mine," Raf said. "Gil kept trying to make me admire the map."
-
-"It was a good map," Gil said.
-
-"I put those together," said Bram. "They cut my best jokes."
-
-"Sometimes they're not good jokes, Bram."
-
-Marnie smiled at him before she remembered to look for his name. It was the same smile she'd had for Knight. This time Bram was the one who received it.
-
-Raf opened the shop's book and laid it beside hers.
-
-"I still think she gets to take her time," he said.
-
-"She does," Bram said. "That doesn't mean she's using it well."
-
-Gil found the brother's phone call and read it again. Marnie leaned across to see. Raf shifted the teapot away from her sleeve.
-
-"He's not asking her to stay either," Gil said. "He's asking when she's leaving."
-
-"Exactly," said Bram.
-
-"That doesn't make you right."
-
-"It makes me a bit right."
-
-Marnie turned back to the mother's question. The blue mug stood against Bram's elbow. He had brought it with him when he left the counter.
-
-"Why that one?" she asked.
-
-"Chip in the bottom. Nobody ever puts it out for customers."
-
-He pushed it out of her way and bent over the page. There was so much pencil in the shop's copy that the brothers had begun to write in the gap between two paragraphs.
-
-Bram tapped a line with his finger.
-
-"Hang on," he said. "Why's her mother still got her coat on?"
+“Well,” Dad said, pulling out the other chair. “You’ve got time.”

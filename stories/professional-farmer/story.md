@@ -1,453 +1,149 @@
----
-title: A Fair Price for Peas
-created: 2026-10-13
-canon: false
----
+The night Mara told her family she wanted to farm for a living, her father went out to the garage and brought back a hoe.
 
-# A Fair Price for Peas
+“I’ve already got a hoe,” she said.
 
-Her family had been very pleased when Romy became a farmer. The trouble began when she mentioned getting paid.
+“This one’s yours too. I borrowed it in April.”
 
-"Paid for what?" her father asked.
+He laid it on the dinner table. Her mother moved the butter.
 
-"The farming."
+“What part are we confused about?” Mara asked.
 
-He turned a pea over on his fork. "We've been eating the evidence. Should we have kept receipts?"
+“The living,” said her mother.
 
-"I don't mean you. I mean professionally."
+They all understood farming. Her mother grew pears espaliered in the shapes of letters and had got as far as spelling PEAR along the back wall. Her brother belonged to a club that made its own bricks. Her father had spent most of October carving a spoon and was now looking for a piece of wood from which to carve the same spoon slightly better.
 
-Across the table, her mother stopped picking a fleck of dried clay from her wrist.
+The meal they were eating had been grown, milled, baked, and delivered by municipal machines. In the morning a machine would collect the dishes. It had been five generations since anybody in the family had needed to do anything about dinner except decide how much mustard they wanted.
 
-Romy had chosen dinner because the peas were hers. So were the mint and the little potatoes with their skins rubbed loose. The fish, the butter, the bread, and the strawberries had arrived that afternoon in the quiet white delivery cart, grown or made by machines that were better at their tasks than she was at hers. She had no quarrel with any of them. She especially liked the strawberries.
+“I want somebody to buy what I grow,” Mara said. “I want enough customers that I can pay for the land and live on what’s left.”
 
-"A professional farmer," Lise repeated.
+“Are you unhappy with your allowance?” her mother asked.
 
-"When I finish school. I could start now."
+“I run out of land before I run out of allowance.”
 
-"You can start another bed now," her father said. "I'll help you lift the boards."
+That, at least, they understood. Mara had spent three years on a garden plot the size of a parking space, and last spring her father had found her growing beans in the gutters.
 
-"Not another bed. Well, yes, another bed. But I want it to be what I do."
+Her grandmother put down her fork. “Who’s buying?”
 
-Outside the kitchen window, the settlement stepped down the sunny hillside in terraces of pale houses and green roofs. People had been making things all afternoon. Someone was trying to persuade a wooden wheel to become round. From the next terrace came the uneven thumping of a loom. Down among the communal vegetable plots, a gardening robot waited beside a man who preferred to dig his own holes and have someone else fill them.
+“Mrs. Vale. At the public kitchen.”
 
-Lise had spent the day making bowls. The one holding the strawberries was hers, yellow glaze freckled along the rim. Romy had admired it that morning and her mother had said, as she always did, *Take it, then.*
+Her father looked relieved. “Oh, the bean lady.”
 
-"People pay you," Romy said.
+“She runs a kitchen that feeds a hundred and eighty people a day. You call her the bean lady because you once asked for seconds and she gave you a ladle.”
 
-"Sometimes. When I have a piece I want to exchange."
+“It was a very intimate moment.”
 
-"And you get credits. And you buy things other people make."
+Mrs. Vale used the municipal menu for most lunches and cooked one meal a week herself. She used whatever the hobby gardeners brought in. In August she had to put up a sign asking people to stop leaving marrows in her bicycle basket. In February she made a great deal of toast.
 
-"Yes."
+Mara had brought her a jar of small brown beans the previous winter. Mrs. Vale had cooked them with an onion and let Mara taste the broth straight from the ladle. Then she’d asked if Mara could bring her twenty kilos every month through winter.
 
-"I want to do that with vegetables. Only regularly. I want people to order them."
+“I said yes,” Mara told her family.
 
-Her father put down his fork. "I think that's a job."
+“Can you?” her grandmother asked.
 
-There it was. The word made their familiar kitchen briefly strange.
+“If I get the old nursery field.”
 
-Nobody in the family had had a job for five generations. Her father had once researched his ancestors and found a woman who had stood at a till for nine hours a day. He had spent the rest of the afternoon unable to settle to anything. The woman had needed to do it to keep her children in a house.
+Her grandmother picked up her fork again. “I’d start there.”
 
-"We'd still get the same deliveries," Romy said quickly. "Even if I stopped. I know that."
+The municipal office sent Mara to Land Use, which sent her to Public Purchasing, which sent her to a woman named Irene who normally settled disputes over kiln smoke.
 
-"Then what would you be earning a living *for*?" asked Lise.
+“I looked for a form,” Irene told Mara. “We have a form for keeping a goat in an elevator. I thought surely we would have one for this.”
 
-"I don't know what the right word is."
+“And?”
 
-This was going worse than the conversation she had rehearsed among the pea vines. In that one she had explained the difference between a profession and a hobby, and her parents had understood it on the first attempt.
+“Page two asks whether the goat can operate the elevator.”
 
-"I want to sell somebody peas who doesn't have to say they're lovely."
+Mara waited.
 
-Her mother looked down at her plate.
+“I’m saying I got distracted,” Irene said. “Sit down.”
 
-"They are lovely," she said, which was no help at all.
+Over the next two weeks, Irene found that the council could lease the nursery field, and the kitchen could buy beans. What nobody could agree on was whether the kitchen could buy a promise from a person. The old law that ended compulsory work had survived several revisions of the municipal charter. In its current form it said that access to food, housing, utilities, and public services must be independent of a citizen’s willingness to perform labor. Somebody at Public Purchasing had highlighted the whole sentence.
 
-***
+At the hearing, Mara sat between her father and Mrs. Vale. Her father had brought the new spoon. He held it in his lap and rubbed his thumb back and forth over the bowl.
 
-On Monday, the civic advice system offered Romy a list of gardening societies, a history of agricultural labor, and support for feelings of purposelessness.
+A councillor asked Mrs. Vale what she would do if the beans failed.
 
-She closed the third window particularly hard.
+“Order lentils from the depot,” Mrs. Vale said.
 
-The human adviser who joined the call had a pencil tucked into her hair. Romy liked this until the woman used it to write down her age.
+“And you would still feed everyone?”
 
-"Seventeen. And you want to employ yourself."
+“Yes. I feed everyone now.”
 
-"If that's what it's called."
+The councillor turned to Mara. “And if you decide in November you’d like to go do something else?”
 
-"I'm finding out."
+“I’d return the advance on whatever I hadn’t delivered. She’d order her lentils.”
 
-The woman read for a while. Behind Romy, her father carried a timber frame past the open door, stopped, looked at the frame, and carried it back the other way.
+“Would you be able to return the advance?”
 
-"You can sell things you've made or grown," the adviser said. "But you asked about receiving regular pay in return for undertaking future agricultural labor. That wording reaches a part of the law we haven't had much reason to use."
+Mara had worked out the price down to the seed and the water meter. She had worked out how much she could put aside for a place of her own. She had put a little sun in the margin beside that figure. The advance would cover the deposit on the field. She could get the deposit back if she gave up the lease. The machinery of the city would keep her fed, and the next spring she could go back to her parking space.
 
-"Is it illegal?"
+“Yes,” she said. “It would cost me the field.”
 
-"I don't know yet."
+Beside her, the spoon stopped moving.
 
-Romy had expected the government to know its own rules.
+“Is that what you’re worried about?” she asked her father quietly.
 
-"The old prohibitions protect people from having their access to necessities depend on their work," the woman said. "Some of the wording is broader than that. I can look at a specific, limited arrangement. Has someone offered you one?"
+He looked down at his hands. “I’m worried about the day the field costs you something and I say, ‘Well, you can always come home,’ and you hear that as me hoping you will.”
 
-"Not exactly."
+For a moment Mara could hear the ventilation in the room and somebody down the hall trying a door handle.
 
-"Then let's start there."
+“You can say it,” she told him. “I might need to hear it.”
 
-The adviser sent her a reference number. Under *proposed occupation*, it said *Awaiting clarification*.
+The council asked Irene to read the highlighted sentence aloud. Then they asked her to read it again with the preceding paragraph. The whole thing turned out to be addressed to the city. It described what the city owed people, even people who broke contracts or grew terrible beans. By the end of the afternoon the council had approved a one-season lease and a purchase agreement, subject to a parent’s signature because Mara was still seventeen.
 
-Romy copied it into her notebook beneath *Farmer*.
+Her father read every line. Then he signed and handed her the pen.
 
-***
+In spring she planted six long rows. In summer she discovered which end of the field the rain sat in, which birds would walk underneath string, and how much a water meter could charge while a person was inside eating a sandwich. She did her figures again. The sun in the margin got smaller.
 
-Beni Oru held supper at his house every Thursday for twelve people who enjoyed arguing about food. He cooked because he liked feeding them. He had recently spent three evenings shaping a loaf that a kitchen machine could have made in eight minutes, then used the machine to make a second loaf because he had invited thirteen.
+By late September the pods had dried to the color of grocery bags. She split one with her thumbnail and shook six hard beans into her hand. On Friday she would cut the vines. On Saturday she would thresh. She had promised Mrs. Vale her first delivery on Wednesday.
 
-He lived two terraces below Romy. For weeks he had been leaning over her fence to ask about the peas.
+On Thursday evening the city forecast four days of rain.
 
-On Tuesday she took him a basket, a set of figures, and the notebook.
+Mara went down to the field and stood in the last of the light. It had taken her forty minutes to cut a quarter of one row that afternoon. Once the vines soaked through, she had no covered space to spread them out. They could sit in the field and take their chances. She had opened enough damp pods in her little garden to know what some of those chances smelled like.
 
-"I thought four Thursdays," she said. "I've got three plantings. They won't all come at once. Then beans."
+The public equipment depot had an all-crop harvester available. It had a padded drum and could take the whole field before midnight. The rush rental cost almost exactly what she’d planned to pay herself for the first month.
 
-"I haven't agreed to peas yet."
+She called her father.
 
-"Right."
+“How many people can you get here in an hour?” she asked.
 
-He pulled a stool out from under his kitchen counter. "Sit."
+“How many do you need?”
 
-His knife lay on a board beside six onions, each a different size. Through his open doors she could see the tables folded against the courtyard wall, waiting for Thursday. He took a pod from her basket and ran his thumb along its seam.
+She looked down the rows. “More than you’re about to say.”
 
-"How much?"
+“I can get your mother. Your brother’s firing bricks. I can call some people.”
 
-She showed him the figures. They included her hours turning the bed, setting the supports, tying the stems, picking off beetles, and harvesting. She had left out the time she spent just looking.
+Across the lane, the lights came on in the houses. Six months ago she’d had no trouble getting a dozen people to come over and plant. It had been a lovely day. Her mother had made a cake in the shape of the field, with chocolate crumbs for the dirt. Mara could call every one of those people now. They might come. They would ask what to bring, and whether to eat first, and where to put their bicycles.
 
-Beni put a pea in his mouth. His expression changed so slightly that she nearly missed it.
+“Come by yourself,” she told her father. “I’m hiring the harvester. I need somebody to hold the bags while I tie them.”
 
-He ate another.
+The harvester arrived on its own trailer and asked Mara what she was growing. She told it the name of the variety. It asked her to put three pods in a little drawer. Then it went down the first row with a sound like somebody very patiently clearing popcorn from under a sofa.
 
-"These have gone floury."
+Her father held the bags. She tied them. At one point he tried to lift a full one and she told him to wait for her to take the other end. He waited.
 
-"They're the biggest ones."
+They got the last bag under cover while the rain was still making individual dark spots on the concrete. Mara weighed the harvest twice. Then she paid the depot and wrote her own pay in the ledger. There was enough for a sandwich, if she walked home.
 
-"Yes."
+On Wednesday, Mrs. Vale weighed the first delivery on the kitchen scale. Mara waited for her to say something about the beans. Mrs. Vale was reading the invoice.
 
-"There's plenty in each pod."
+“You’ve billed me for nineteen point eight kilos.”
 
-"I can see that."
+“That’s what’s there.”
 
-He tipped the peas into his palm. She could hear each one strike his skin.
+“I ordered twenty.”
 
-"I wouldn't buy these, Romy."
+Mara reached into her coat pocket and brought out a paper twist of beans. “Those were for my dad.”
 
-She looked at the onions. One had a patch of papery skin twisted into a curl. She concentrated on it until her face stopped feeling so hot.
+Mrs. Vale set the twist on the scale. It came to a little over two hundred grams. She took a pinch out and put it back in Mara’s hand. Mara changed the invoice to twenty kilos. Mrs. Vale approved it.
 
-"They took eleven hours," she said.
+Mara’s wrist chimed. There had been a few chimes over the summer, all for money going out. She stood very still for this one.
 
-Beni looked at her figures again. "Do they taste different if I know that?"
+“Are you staying for lunch?” Mrs. Vale asked.
 
-He wasn't smiling. That made it worse.
+At noon her father came in carrying the spoon. He took it right up to the counter and offered it to Mrs. Vale, who examined the handle and said it would fit her stockpot if the stockpot were a good deal smaller. She gave him a bowl and sent him over to Mara.
 
-"You don't have to be nasty."
+They ate for a while. The beans had thickened the broth the way Mara remembered. Her father scraped the bottom of his bowl with his beautiful, impractical spoon.
 
-"No," he said. "I don't. I'm sorry. But I won't buy them."
+“Do we get any more of these?” he asked.
 
-At home, someone would have said they were good in soup. Her father would have fetched more butter. Lise would have praised the basket, which Romy had woven badly but with determination. Here the basket sat between them with its handle listing to one side, and nobody tried to rescue it.
+Mara opened her hand on the table. There were nine beans left from the pinch Mrs. Vale had given her.
 
-Romy closed the notebook.
-
-"I don't suppose there's any reason to buy them anyway. You can get perfect ones free."
-
-"I can. I usually do."
-
-She stood up.
-
-"But I watched you put those sticks up in the wind," Beni said. "I've been asking about the flowers. I'd like to cook what comes out of that patch. Four Thursdays following your crop would be interesting. I'd change the supper as it changed."
-
-She kept her hand on the basket.
-
-"It can't be a basket on my doorstep whenever you're tired of eating peas," he went on. "I'd need to know what was coming. And I'd need you to tell me when it wasn't good enough."
-
-"What if you don't like it?"
-
-"Then we have this conversation again. Preferably without me being nasty."
-
-She managed to look at him.
-
-"Can I bring you some smaller ones?"
-
-"Please."
-
-***
-
-That afternoon Romy sat between the two oldest rows and ate peas.
-
-The big ones did taste floury. Now that she was paying attention, she couldn't mistake it. She tried to imagine asking someone to pay the number she had written down for a mouthful of them.
-
-Higher on the vines, the pods were smaller. A few were barely filled out. Those peas were sweet, and she wanted another as soon as she had swallowed the first.
-
-She picked six pods, then made herself stop. She was eating the next sample she ought to take him.
-
-When Lise came out, Romy was counting through the next row, writing numbers on the back of her figures.
-
-"How did it go?"
-
-"He said no."
-
-Lise sat on the grass beside her. "Oh, love."
-
-Romy pulled a pod in half and gave her the peas.
-
-Her mother ate them.
-
-"Those are lovely."
-
-"I know. These weren't the ones I took."
-
-Lise waited. Romy counted three more stems before she could say, "I thought bigger was better. And I thought the hours would mean something."
-
-"They do mean something."
-
-"Not to his supper."
-
-Her mother leaned back on her hands. Above them a delivery drone passed toward the towers beyond the hills, a violin case slung beneath it.
-
-"I put a whole week into a jug once," Lise said. "It would not pour."
-
-"What did you do?"
-
-"Put flowers in it."
-
-Romy laughed, unwillingly.
-
-"I still liked making it," her mother said.
-
-"I know."
-
-"You don't have to do this to make the time count."
-
-Romy laid another pod across her knee. She could take the peas to Beni when she happened to have good ones. She could share the rest with her family. Nothing was wrong with that picture except that it wasn't quite the one she wanted.
-
-"I want to see what he'd make with them next week."
-
-***
-
-She took Beni twelve small pods on Wednesday. He ate three peas, then fetched a sprig of mint. He tore a leaf in half and handed it to her with another pea.
-
-The mint swallowed the sweetness.
-
-"Less," she said.
-
-He gave her a smaller piece. This time she could taste both.
-
-"I think so, too," he said, and asked how much she could supply.
-
-This time she checked her notebook before answering.
-
-She wrote *Peas grown and hand-picked by Romy Talas* at the top of a clean page.
-
-They settled on enough shelled peas for twelve small bowls of soup, at eight credits per delivery, beginning Thursday of the following week. He would put mint and lemon in it, and serve a loaf he thought he had finally got right. After that they would see what her next planting was doing. If the crop looked poor, she would tell him by Tuesday so he could change his plans.
-
-Romy crossed out *eleven hours*.
-
-The civic adviser called her back that afternoon while she was washing the returned basket.
-
-"What happens if you want to go away?" the woman asked.
-
-"I tell him. He buys something else."
-
-"And if he's paid in advance?"
-
-"He gets it back."
-
-"Even if you've spent it?"
-
-Romy looked at the eight-credit deposit Beni had sent for the first Thursday. She had already looked up some things it could buy.
-
-"I'll leave it there until he takes the peas."
-
-They added that to the agreement. They added that Beni could refuse a delivery and stop ordering, and that Romy could stop supplying him. Her common provision would remain hers whatever either of them did. Nobody would owe anybody hours of labor.
-
-"I can authorize these four deliveries provisionally as a continuing sale of produce," the adviser said at last. "I've referred the occupation question for a wider ruling. I'm afraid the government isn't ready to tell you whether you're a professional farmer."
-
-"Can I tell Beni I am?"
-
-"You can tell Beni what you like. I'd show him the terms as well."
-
-Romy read the short document through. The last Thursday was four weeks away. It seemed much farther than that.
-
-***
-
-Lise found her in the garden on Friday, marking the pods she thought would be ready for the first delivery the following Thursday.
-
-She had Romy's windproof jacket over her arm.
-
-"Try this on. I mended the cuff."
-
-Romy put down the pencil.
-
-Every spring they took the little family boat along the coast for two nights. It was her father's boat because he had built it, her mother's boat because she had made the cups that fitted into its absurdly narrow shelves, and Romy's boat because she usually got to steer. This year she and Lise were going to swim out to the flat rock in the sheltered bay. They had been discussing how cold it would be since winter.
-
-They were leaving on Wednesday. Romy had known that when she spoke to Beni. She had kept knowing it, in a part of her mind she hadn't consulted while counting peas.
-
-"I don't think I'm coming," she said.
-
-Lise held the jacket against herself.
-
-"Why?"
-
-"The first supper's Thursday."
-
-"You could ask him to start a week later."
-
-"I could."
-
-"You've got time to ask."
-
-"I know. But these will be floury by the Thursday after. We'd have to start with the next bed."
-
-The next bed was still flowering. She could leave the robot to pick this crop and take it to the communal kitchen. It would be eaten. Beni would get peas from the later planting, and they could begin with those.
-
-A small white robot came along the path with a tray of replacement tool handles. It stopped at the gate, awaiting a place to put them.
-
-"Could that pick them?" Lise asked.
-
-"Yes. But I told him I would. That's part of what he's buying. I'd have to ask about changing it."
-
-"Then ask."
-
-Romy rubbed the mark she had made on her wrist while testing the pencil. She wanted to be on the boat. She wanted to feel it turn under her hands, to hear her mother make the small startled noise she always made when she first went into cold water.
-
-She also wanted to open these pods on Thursday morning and take them to Beni. When she had said "Less," he had put the rest of the mint leaf aside. She wanted to taste the soup they had begun figuring out together.
-
-"I don't want to move it."
-
-Lise folded the jacket over her arm again.
-
-"Why make something you love into something you have to do?"
-
-Romy started an answer. It sounded like something from the gardening society's page on purposeful activity, and she stopped.
-
-Her mother bent to lift a loose corner of the netting away from a vine. Romy moved to help her. For a moment they worked together without speaking.
-
-"I'll miss the rock," Romy said.
-
-"I'll miss you on it."
-
-On Wednesday, Lise put the jacket on Romy's bed anyway. In its pocket was the packet of ginger biscuits they always ate on the first night aboard.
-
-Romy ran down the path with them before the luggage cart left.
-
-"Half," she said, breaking the packet open. "You have to take half."
-
-Her mother held out her hands.
-
-***
-
-At six on Thursday morning, Romy did not feel especially professional.
-
-She felt cold at the knees, where the dew had soaked through her trousers. The first pod she opened contained one pea and a fat green caterpillar. She put the caterpillar on the far side of the fence and tried the next pod.
-
-The gardening robot waited at the end of the row.
-
-"You can bring the empty crates over," she told it. "And take the pods to the compost when I'm done."
-
-It went briskly to work. Romy wished she had its knees.
-
-She had marked too many pods. Some were not filled out enough; others she had left a day too long. She put those in a separate bowl. Twelve servings had sounded modest when she and Beni made the agreement. By eight she had begun opening the last of the suitable pods one at a time, hoping each would hold an extra pea.
-
-The separate bowl was much fuller.
-
-She weighed the good ones again. Then she called Beni.
-
-"I've only got enough for ten. Small bowls. Like we said."
-
-He was still in his dressing gown. Behind him, a kitchen machine was kneading dough.
-
-"Are the ten good?"
-
-"Yes."
-
-"Bring them. I'll make something else for the first course. We can have the pea soup in cups."
-
-"I could put some of the others in. They'd blend."
-
-Beni looked at her. She looked down at the larger bowl.
-
-"No," she said. "I'll bring the ten."
-
-He agreed to pay her six credits instead of eight. She moved two back to his account before she could think of anything she wanted to spend them on.
-
-When he accepted the peas, he ate one and gave her another. It was sweeter than the sample had been.
-
-"Next Thursday?" he asked.
-
-"I'll tell you on Tuesday."
-
-***
-
-At the supper, Beni said where the peas had come from. Romy had thought she wanted this, but she wanted to hide under the table when the other guests turned to look at her.
-
-One woman asked what she did to keep the beetles off.
-
-"Pick them up," she said.
-
-The woman nodded gravely. "I was afraid you'd say that."
-
-Afterward Beni let Romy taste the last spoonful left in the pot. He had used less mint than her father did. She could taste the peas under it, then the lemon. She wanted to ask how he had decided the amounts, but he was trying to carry a stack of plates through the doorway.
-
-She took half the stack. "When do you put the mint in?"
-
-"After the peas are cooked," he told her on the way to the kitchen. "Then I can taste how much it needs."
-
-"Not half a leaf each, then."
-
-He laughed and held the kitchen door open with his hip.
-
-***
-
-Her family came home on Friday evening with salt in the jacket cuffs and photographs of two seals that had followed the boat.
-
-"They came right up," Lise said, showing her the pictures on a tablet. "Your father thought they were inspecting his paintwork."
-
-In one photograph, the seals were two wet heads in a great deal of shining water. In another, Lise stood on the flat rock with her arms wrapped around herself, laughing.
-
-Romy enlarged that one.
-
-"Was it terribly cold?"
-
-"Worse."
-
-Her mother sat beside her, their shoulders touching.
-
-"I'm sorry I missed it," Romy said.
-
-"So am I."
-
-Lise let her keep looking. Then she asked about the supper, and Romy told her about the ten bowls, which had become twelve cups, and the beetle woman, and how she had sent two credits back.
-
-"Six," Lise said. "Then you made six."
-
-Romy nodded.
-
-Three finished bowls stood on the kitchen shelf, ready for Lise to take to the exchange. Romy had kept turning the blue-and-brown one so she could see the brown sweep along its rim.
-
-"You hadn't taken that to the exchange yet, had you?"
-
-"No. Why?"
-
-"I want to buy it."
-
-Lise looked from her to the shelf. "Love, take it."
-
-"I would have chosen it there. What were you going to put on the label?"
-
-Her mother reached for the bowl and set it between them. She brushed her thumb over the place where the glaze changed color.
-
-"Five credits," she said.
-
-Romy opened her account. Her occupation was still awaiting clarification. She sent five credits to Lise, who watched them arrive without sending them back.
-
-Her father came in carrying the remaining ginger biscuits. He put them on the table, then went to fetch dinner from the delivery cart.
-
-Lise slid the bowl nearer to Romy and tipped the biscuits into it. There were three whole ones and a lot of broken pieces.
-
-"There's another picture," she said, reaching for the tablet. "Of your father trying to swim."
-
-Romy moved closer to see.
+“Put those in your pocket,” she told him. “I’ll show you where they go in April.”

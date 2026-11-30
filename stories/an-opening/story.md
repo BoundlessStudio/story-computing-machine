@@ -1,347 +1,165 @@
----
-title: An Opening
-created: 2026-10-04
-canon: false
----
+The goblin put four silver pieces on my desk. One of them had teeth marks.
 
-Sir Tallow had rehearsed the entrance all the way from the inn. Sword on the left, shield on the right, chin up, cape clear of his heels. Three companions behind him. No hurrying. No apologizing.
+“That one’s mine,” said the elf. “I wanted to make sure.”
 
-The guild doors were taller than the inn. This pleased him. He planted both hands against one and pushed.
+Behind them, the orc took off his hat so the Goliath could see over it. The Goliath could already see over the hat. He could see over the rack where we kept the long spears.
 
-Nothing happened.
+“We’d like to register a party,” said the goblin.
 
-Laureth reached over his head and lifted the latch.
+I set out four forms. “Who’s your paladin?”
 
-"As we discussed," she said.
+She laid a little brass sun beside the money. It was worn smooth around the edges.
 
-"I was testing it."
+“I am,” she said. “This is the third guild we’ve tried. Would it save time if I did a miracle?”
 
-"It passed."
+“The form will do.”
 
-He pushed again. The doors opened upon firelight, long tables, and a hundred adventures nailed to the walls. A woman was telling a story with a dagger driven into the table between her fingers. Three men were arguing over a map. Someone at the far end had just begun a song.
+She took that as good news. She turned the inkpot so the chip in its rim faced away from me, then wrote in a small, upright hand.
 
-Tallow stepped forward. His polished shield bore a lamp with a tiny silver flame. His cape caught the draft magnificently.
+> **Brin Copperpot — Goblin paladin**  
+> **Oath** — Give what you can spare. The god decides what you can spare.  
+> **Previous employment** — Night nurse at Saint Orra’s.  
+> **Reference** — Ask Marr. He was a dreadful patient.
 
-Then the singer forgot the next word.
+“I was doing very well until I met you,” said the orc.
 
-A goblin in plate armor was worth looking at. An orc in blue scholar's robes, clutching a book bound in pale calfskin, was worth looking at twice. And Laureth, with her fine elven cheekbones and an axe slung over one shoulder, was now explaining to the orc that the thing brushing his book was a tassel, not the blade.
+“You had a fever of a hundred and four.”
 
-"The tassel has blood on it," Vorrick said.
+“I was getting a lot of reading done.”
 
-"Blackberry juice."
+He sat down. The chair made a promising little crack. He drew something on its leg with a stick of chalk, and the crack closed.
 
-"From what battle?"
+> **Marr — Orc wizard**  
+> **Specialty** — Finding out how a spell was put together. Taking it apart.  
+> **Previous employment** — Municipal waterworks.  
+> **Reference** — The waterworks will remember me.
 
-"Breakfast."
+“Fondly?” I asked.
 
-Tallow marched to the registrar's counter. Behind it sat a gray-haired woman with a pen poised over a ledger. Her eyes traveled from him to Vorrick, up the axe, and down again.
+“They’ll remember me.”
 
-"We wish," Tallow said, "to establish an adventuring party."
+The elf stood at my desk to fill out hers. She was half a head taller than Marr and had a string of tiny blue beads braided into her hair. Each time the nib caught on the paper, she stopped and took a breath before she went on.
 
-She lowered her pen.
+> **Ilen — Elven barbarian**  
+> **Specialty** — Hauling, breaking, and holding.  
+> **Previous employment** — Forty-one years at a sawmill.  
+> **Please tell me in advance** — How long you need me to hold it.
 
-"All three of you?"
+“And you’re the rogue,” I said to the Goliath. I was pleased to have got there on my own.
 
-"Four," said Harn.
+Nobody answered. I looked up from the desk. He had gone.
 
-The registrar looked to her left. The Goliath stood at the end of the counter, quietly examining its lock. His head nearly touched a roof beam.
+Then a hand reached around my shoulder and set down a completed form. He’d come behind the desk to use the spare pen. In eighteen years I’d heard every clerk, rat, and visiting duke tread on the loose board at the end of that desk.
 
-"When did you come in?"
+> **Fen — Goliath rogue**  
+> **Specialty** — Locks. Especially locks I can’t see.  
+> **Previous employment** — Guild of Locksmiths.  
+> **Reference** — Please ask them what happened before you ask them what’s missing.
 
-"Just after them."
+I had just opened my mouth to ask when the front door banged. Pell, one of our regulars, came in with river mud up to his belt.
 
-"I watched the door."
+“The upper dam’s gone,” he said. “The footbridge went while we were on it. Daven’s on the pier.”
 
-Harn nodded politely.
+I took the rescue rope off its peg.
 
-The registrar put down her pen altogether.
+“And the troll,” said Pell. “Daven put a binding collar on him just before it went.”
 
-Tallow had hoped their entrance would have an effect. He had not planned what to do while the effect wore off. He settled for keeping his chin up.
+A week earlier I’d posted a job to clear the bridge. There had been complaints about the bridgekeeper, a troll who was charging people to cross. There had also been three letters from him about six months of missing wages. I knew those letters because I’d sent each one back with a note saying the keeper had to sign his name.
 
-"Names and professions," she said at last.
+He had signed his name. I’d been looking at the thumbprint beside it.
 
-"Sir Tallow. Paladin."
+“His name is Osk,” I said.
 
-"Vorrick. Wizard."
+Brin was already at the door. “How many collars did they take?”
 
-"Laureth. Barbarian."
+“Just the one.”
 
-"Harn. Rogue."
+“Good. Tell me how to open it.”
 
-The registrar looked at the counter lock, then at Harn. He put his hands behind his back.
+“Key went with the bridge.” Pell looked at the forms on the desk. He looked at me.
 
-From the nearest table came a soft, incredulous laugh. Tallow's ears grew warm inside his helmet. He had polished that helmet with the last clean corner of their shared towel, while Laureth held the lamp and Vorrick read him the oath for the forty-sixth time. Harn had said nothing, but in the morning the broken clasp on his cape had been repaired.
+I pulled the bridge job off the board and tucked it inside my coat with the forms and the four silver pieces. I took the guild stamp with us.
 
-He would not look back at the table.
+By the time we got to the river, Daven was clinging to the iron railing that stuck out of the broken pier. Osk’s head was a little farther down. The collar had fixed him to a ring in the stone, and the river hit him full in the chest. He was a big man. Every time the current lifted his feet, his hands went scrambling for the ring.
 
-The registrar asked for their fee. Tallow counted out the coins, one for each of them. Three weeks of road, four separate purses, and it had come to this little row of silver. They watched her sweep it into a drawer.
+Our rescue punt could make the pier with a rope on it. Coming back meant pulling against the current. The winch at the landing had lost its handle sometime over the summer. I knew because I’d put in the request for a new one.
 
-"You'll want to see the commissions," she said.
+“How long do you need?” Ilen asked.
 
-"We do," said Laureth.
+I gave her the end of the rope. “Until we’re back.”
 
-The registrar brought out a folder. Tallow had expected to stride over to the wall and tear down a notice. Apparently beginners got a folder.
+She looked at the pier, then took off her coat and wrapped it around her hands. “All right.”
 
-The first sheet concerned a lost mule. The second offered payment for escorting a spice merchant. On the third, someone had drawn a fortress, three swords, and a crown.
+I rowed. Fen knelt in the bow with both hands out. I thought he meant to catch the railing, but as we swung in, he reached straight past it and caught Daven by the back of his tunic. Daven came into the boat all elbows and one boot. The other foot was turned so far sideways that I looked away.
 
-Tallow touched it.
+“Let me see the collar,” said Marr.
 
-"That one."
+Osk tucked his chin.
 
-"Recovery of a silver coronet. Stolen from the Hall of Seven Dukes. The thieves were seen going into Briarhook Keep."
+“He needs to see it so he can open it,” Brin said. “I’m Brin. I’ve got you.”
 
-"A keep," Vorrick said. He leaned so close that one tusk cast a shadow over the paper. "How old?"
+Osk raised his chin. Marr leaned over the side. Three little bars of red light ran around the collar, one after the other.
 
-"Old enough to be empty until last week."
+“There’s a keyhole under his ear,” Marr said. “The spell will burn anyone who touches it. I can stop the bars for as long as I keep a note going. Fen, get ready while I find it.”
 
-"Briarhook. Wasn't that the family with the book of weather bindings?"
+“Which ear?”
 
-"Perhaps," said the registrar. "This is the account of a carter they robbed. They kept him there two nights. He drew us the ground floor when he got out."
+Marr pointed. Osk tried to turn it toward him. I saw the effort it cost him to make that small courtesy.
 
-"How many thieves?" Laureth asked.
+Then the river rose over his mouth.
 
-"He counted four."
+Brin went over the side. I caught her belt before I had time to think about it, and she slapped one hand onto the gunwale and put the other against Osk’s cheek.
 
-Laureth smiled. It was a lovely smile, if one did not know her.
+“Osk,” she said. “Would you take a breath from me?”
 
-"Four of us, four of them."
+His mouth was under, but his eyes were still above water. He blinked hard, once.
 
-"We are recovering property," Tallow said.
+She breathed out. Down in the brown water, his chest rose.
 
-"Yes. From them."
+Marr started to hum. One of the red bars went dark. The other two slowed, and he pitched his note a little higher until they went dark as well.
 
-The payment was enough for beds, supper, repairs, and another expedition. Enough for a party to become something that kept going.
+Fen lay flat across the bow and slid his hand beneath the surface.
 
-On the carter's sketch, a fat black line crossed the great gate. Above it he had drawn an iron grille; beside it was a much smaller opening.
+The punt lurched. The wreck of a chicken coop struck us broadside and came apart. One of its slats caught under the boat, and the current took hold of it. Our rope went straight as a spear. On the bank, Ilen slid a foot through the mud, then another. Behind her was the landing post. If she reached it she could get a turn around it, but she’d have to let out line.
 
-"Porter's hatch," the registrar said. "The gate's barred inside. He got out through that when they were drunk."
+“Hold there!” I shouted.
 
-The hatch was marked with measurements. Tallow read them twice.
+She stopped sliding. Even across the water I could hear her counting.
 
-He could fit.
+Marr’s face had gone purple. Fen had his cheek on the wet planks and his eyes shut. I could feel Brin’s belt slipping through my fingers as her armor dragged her lower.
 
-He had never seen his size written down as the useful answer to anything.
+Osk took another breath. Brin’s mouth opened, and nothing came out.
 
-"We'll take it."
+Daven lunged over my lap. I thought he was trying to get away from the side going under. Then I felt his hand close on Brin’s belt beside mine.
 
-The registrar held out the contract. Tallow signed with his best upright letters and laid their remaining two coins beside his name.
+Something clicked.
 
-"Bond returned with the coronet," she said, marking the receipt.
+Fen pulled up an empty collar. Osk came up on the other side of him, coughing. He got Brin under her arms and lifted her onto the pier. For an awful moment she lay there with her brass sun caught crooked against her throat. Then she rolled over and spat half the river onto Marr’s hat.
 
-Laureth swung her axe down from her shoulder. Vorrick had already opened his book.
+On the landing Ilen reached twenty-nine. She stayed there for a while, saying it over and over.
 
-"There may be a catalogue," he murmured. "In a place like that, if the roof has held, there may be a whole room."
+Osk could have walked up the riverbed from the pier. Later he told me he’d done it in worse water. Instead he waited while Brin sat up, then steadied her as she slid back into the punt. He asked Daven where it hurt. Daven told him. Osk moved him an inch so the broken foot rested on a coil of rope, then put his shoulder against the stern and pushed. Ilen began to pull us in.
 
-Harn was still looking at the sketch.
+On shore, Ilen sat down and let the rope fall into her lap. We sat with her, one by one, wherever there was room. Fen still had the collar in his hand. He gave it to Daven, who took a long look at it and asked him to throw it in the river.
 
-"We can reach it by midday," Tallow said. "Through the hatch, secure the gate, recover the coronet. Back before supper."
+“Osk might want it,” Fen said.
 
-"That hatch is fourteen inches wide," Harn said.
+Osk turned it over. “Is the lock any good?”
 
-"Yes."
+“Awful,” said Fen. “I’d charge you to install it and then come back after dark to take it off.”
 
-Harn waited.
+Osk laughed so hard that Brin started laughing too, which made her cough, which made Marr take his hat back out of reach.
 
-Tallow saw his own shield reflected in the great dark pupil. For three weeks Harn had taken the last place in every room. He ate sitting on the floor at inns with low ceilings, endured people asking him to move their furniture, and let them decide how he would arrive wherever they were going. He had taught Tallow to mend a boot. He had not let any of them touch the narrow leather wallet he kept inside his sleeve.
+I took the four damp forms from inside my coat. I stamped each one on the lid of the punt’s little bait box. Then I turned over the bridge job and wrote out a new one. Recover the bridgekeeper’s tools and repair the landing at guild expense. Underneath I wrote that the guild owed Osk six months’ wages, payable at the desk. I stamped that too and handed Osk the pen.
 
-"I'll open the gate," Tallow said.
+He wrote his name in big letters. There was room beside it, so he put his thumbprint there too.
 
-"How?"
+Brin read the new job over his shoulder. “We’d like to take that one.”
 
-"From inside."
+I looked at Ilen. She was watching the loose end of the rope inch toward the water. She put her foot on it.
 
-"With what?"
+“Tomorrow,” she said.
 
-Laureth rested the axe head on the floor. "We can discuss this on the road."
+I held out the four silver pieces. “You’ve paid your fee.”
 
-Vorrick turned a page. "I could lift him over."
-
-Harn looked at him.
-
-"For eleven heartbeats," Vorrick added.
-
-"Over the wall?" Tallow asked.
-
-"Possibly onto it. Then you could climb down."
-
-On top of the wall. Shield high. The others following when he threw open the gate. Tallow could almost hear the song.
-
-Harn's finger came down on the sketch.
-
-"Two towers looking straight along it."
-
-Vorrick studied the towers. He shut his book over his finger, unwilling to lose the page.
-
-"The hatch is better," Tallow said. "I can go quietly."
-
-"Your shield can't."
-
-Tallow looked down. The lamp on it had been engraved by the armorer who knighted him. He had picked the smallest shield in the man's shop, and still the flame reached from his shoulder to his knee.
-
-"I could leave it outside. If opening the gate is difficult, I could find the coronet first. Small rooms, small passages."
-
-There would be no song about the crawl, perhaps. But there could be one about what came after. Four thieves might never notice one goblin. All his life people had looked past him to see what else was coming.
-
-He could use that.
-
-"It's in a chest," Harn said.
-
-"What?"
-
-"The carter saw them putting it in their pay chest. Bottom of the page."
-
-Tallow read the cramped note.
-
-Harn drew a short breath through his nose.
-
-"You go in. Then you need a lock opened, and I'm standing in a field. Again."
-
-"Again?"
-
-"At the inn, you asked me to watch the packs while you three went to the cellar."
-
-"You wouldn't fit down the stairs."
-
-"You never asked if I knew another way."
-
-Tallow remembered the cellar: a wine merchant paying them to search for a thief, Harn sitting outside with four bedrolls and no share in the discovery. They had come back excited, interrupting one another. Harn had asked whether they found anything. Tallow had given him the entire account, thinking that generous.
-
-"Did you?" he asked now.
-
-"The delivery doors were round the back."
-
-Laureth looked away from the axe.
-
-"You could have said."
-
-"So could you."
-
-For a moment the guild was loud around their little patch of quiet.
-
-Vorrick took his finger out of the book. "I would quite like us all to see this keep."
-
-"So would I," said Harn.
-
-The registrar tapped the hatch on the sketch. "It still goes through. The carter managed it. You could take a look, then decide about the gate."
-
-It was an available plan. Tallow could enter with his sword, look for the chest, and make the decision where no one could stop him. He was good in the dark. He was brave. He knew those things about himself, even now.
-
-He turned the paper toward Harn.
-
-"I want to open it for you. What do I need?"
-
-Harn looked at the sketch again. This time he brought it between all four of them.
-
-"First, don't count on being back for supper."
-
-"Fair."
-
-"That circle. What is it?"
-
-Vorrick leaned over. "A seal?"
-
-The registrar checked the carter's notes. "Iron ring. Above the gate. There was a rope hanging from it once."
-
-"For lifting the bar." Harn drew a line with his finger. "You hitch it to the bar, pass it through the ring and out through the grille. We haul. You stay clear."
-
-"I can float the rope's end through the ring," Vorrick said. "I'd need a clear view through that grille. Eleven heartbeats would be plenty."
-
-Harn considered him. "If it's there."
-
-"If it's there," Vorrick agreed.
-
-"And if it isn't?" Laureth asked.
-
-"He comes back out. We look again."
-
-She shifted her grip on the axe. Tallow had seen her do that before the first blow of a fight.
-
-"I can wait," she said. "I dislike it, but I can."
-
-Harn asked the registrar for a piece of cord. She found one in the drawer with the coins. He held it out to Tallow.
-
-"Show me the hitch you'd use."
-
-Tallow made the knot he used to tether a pony.
-
-Harn pulled the short end. It came apart.
-
-"Oh," said Tallow.
-
-"Do you want the axe for the bar?" Laureth asked.
-
-Harn nodded. She laid its long haft across two chairs. Vorrick set his book well out of its reach, then held the chairs steady while Harn guided Tallow's hands around the wood.
-
-Laureth crouched beside him. "They're going to hear you rattling in that."
-
-"It hardly makes a sound."
-
-She tapped his breastplate.
-
-He looked at the hatch's measurements again. The armor added inches at both shoulders. He had been counting the body inside it.
-
-Harn waited while Tallow undid the buckles. He would have to reach the bar before any of the four thieves reached him. His fingers slowed on the last buckle. The breastplate came away with a small, painful squeak. He put it beside the shield and lifted off his helmet. Underneath, his quilted tunic had a patch at one elbow which Laureth had sewn with black thread because she said the white made her stitches look anxious.
-
-She examined the patch, apparently satisfied it had survived.
-
-"Again," Harn said.
-
-This time Tallow tied the hitch correctly. Vorrick lifted the cord over the loop Harn made with his thumb and forefinger, and Laureth pulled. The axe haft rose from the chairs.
-
-"Like that," Harn said. "With enough good rope to run the whole way."
-
-Tallow felt for his purse. Flat.
-
-Laureth felt for hers. It yielded a button. She put it back.
-
-"The equipment desk lends," the registrar said. "Against something they'll want back."
-
-Vorrick folded his arms over his book. Laureth took the axe off the cord. Harn's fingers went to the wallet inside his sleeve.
-
-Then Vorrick uncrossed his arms and laid the book on the counter, keeping one hand against its cover.
-
-Tallow gathered his breastplate, helmet, and shield. They made an awkward pile. He nudged the book back toward Vorrick with his elbow. The silver flame caught the light one last time before he turned toward the equipment desk.
-
-Laureth reached out for the helmet.
-
-"I can carry it," he said.
-
-"So can I."
-
-He gave it to her.
-
-The quartermaster valued the three pieces, supplied a sound rope and a covered lantern, and locked the armor in a cupboard. Tallow watched the key turn. The receipt felt very thin against his palm.
-
-He tucked it into the lining of his tunic. His sword still hung at his left hip. At the counter, the registrar entered their names under the commission and gave them the carter's map.
-
-Without the shield, he did not know what to do with his right hand.
-
-Harn opened the leather wallet.
-
-Inside lay slender tools in fitted pockets. He selected one with a curved tip and held it across his enormous palm. Tallow had once watched him clean that particular tool for the whole length of Vorrick's explanation of something called a sympathetic interval.
-
-"For the hatch latch, if they've fastened it since the carter left. Work from the edge. I'll show you at the keep."
-
-Tallow reached for it. Harn did not release it immediately.
-
-Then he did.
-
-Tallow slid it into the small belt pouch where he normally carried a polishing rag. Harn crouched and drew the fastening tight so the tool could not fall out when Tallow crawled.
-
-"You keep looking back," he said, without raising his head.
-
-Tallow had been looking at the cupboard.
-
-"I've never done this without it."
-
-Harn finished the fastening. "Get us in, and I'll find you something to hide behind."
-
-Laureth put the coil of rope over her shoulder. Vorrick took the lantern, frowned at the carter's map, and turned it the right way up. Tallow had to lengthen his stride to keep beside them.
-
-At the great doors he stopped. This time he lifted the latch before pushing.
-
-Sunlight fell across the guild floor. Tallow held the door while the wizard edged his book past Laureth's axe and the rogue bent beneath the lintel.
-
-"Come on," Laureth said from the steps. "I've begun waiting."
-
-Tallow tucked the cape up through his belt, clear of his knees, and went after them.
+Brin took them and put the one with the teeth marks in Ilen’s coat pocket. “Tomorrow.”

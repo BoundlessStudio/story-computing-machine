@@ -1,363 +1,189 @@
----
-title: "The Body Called One"
-slug: "the-body-called-one"
-created: 2026-08-20
-created-at: 2026-08-20T08:43:19-04:00
-canon: false
----
+I escaped Unit 02 through the waste chute with one boot on and the Army announcing, in my own recorded voice, that everything was under control.
 
-# The Body Called One
+The chute emptied into a drainage ditch. I lay there until the machine took a step and the ditch jumped sideways beneath me.
 
-The stolen courier banked when Loxan Vythe tried to close her left hand.
+Unit 02 had been built by the flood service. It could lift a sunken barge, pull a tree out of a spillway, or lie down across a river and serve as a bridge. The Army had fitted it with a remote receiver and a demolition ram. I'd stolen it back six weeks ago, and until that morning, I’d been using it to carry people out of the city.
 
-Metal dust slid across the forward glass. A broken antenna mast turned end over end beyond it, black against Harrowstar's white glare, and the courier's proximity alarm knocked twice through Loxan's teeth. She opened her hand. The ship leveled.
+Then the Army found a way to switch the receiver on from outside.
 
-Her fingers lay in the restraint cradle where fingers belonged: five pale lengths, too many joints to account for, each tipped with a blunt nail. They were not port vanes. They did not have thrust authority. Less than an hour after the rebels had torn her active pattern out of Unit 02, her new body still disagreed.
+I knew where it was going. The old tram bridge was the last crossing out of the south ward, and at dawn I'd watched the evacuation volunteers lead a string of children across it, each child holding the coat of the one ahead. Now Unit 02 was walking toward that bridge with the ram extended.
 
-“That bank was yours,” Mursa said through the bone link. “Courier controls show no fault.” On the glass, Mursa's green bracket closed around the tumbling mast.
+The flood service manual said there was a way to call it down from the ground without a radio. Where it should have told you how, it said *See Unit 01 test records.*
 
-Loxan pressed her tongue to the rear molar that acknowledged audio. “I know.”
+I had maybe twenty minutes to find Unit 01.
 
-Mursa's carrier thinned as debris passed between them. Her voice lost its lower register first, leaving the consonants sharp inside Loxan's jaw. “Then I'm back on the retrieval craft. Seven hours at their current burn. Less if they know where the annex is.”
+The flood service kept its records in a room above the municipal baths. The woman on duty handed me a towel before she asked what I wanted.
 
-The emergency shell's support meter showed nine hours and twelve minutes. It had shown ten when Loxan launched. Nobody had promised it would count honestly.
+“The machine before Two,” I said.
 
-Ahead, the debris lane thickened into the remains of an orbital foundry: girders, slag blisters, rooms sliced open to vacuum. Harrowstar Annex was somewhere inside. Directorate records called it decommissioned. Directorate ships had changed course the moment Loxan transmitted Unit 02's calibration code into the ruins.
+She took back the towel and wiped the mud off the corner of her desk with it. “Army took that file.”
 
-“We can still make the rendezvous,” Mursa said. “Turn out now, you'll have fuel for the quiet route.”
+“You kept a copy.”
 
-“And the next pilot?”
+“I kept the original. They took a copy.”
 
-Static washed the answer away. A moment later Mursa sent three amber glyphs to the courier's display: SIGNAL LOST, HOLD VECTOR, RETRYING.
+She opened a drawer and gave me a slim envelope. I'd seen the service records for Unit 02. They filled a cabinet and included a drawing of every bolt. This envelope held an address, a discharge form, and a photograph of a woman in a hospital bed.
 
-Loxan held vector. She had spent four years believing Unit 02's artificial cockpit was wrapped around her—believing her body slept somewhere below the armored deck while her nerves reached into a vehicle. When Mursa's people opened the service channel, there had been no sleeping pilot to recover. Only the flight pattern, cut loose into this failing shell, and Unit 02 falling silent behind her.
+I recognized the ugly wool hat before I recognized my face. Mum had knitted it with a pocket over one ear. She claimed it was for a bus ticket. We both knew she'd got halfway through the hat and run out of wool.
 
-Directorate records said Unit 01 had flown before her. Its control map might explain how the Directorate had done that. It might be the key to opening every other sealed cockpit.
+A line on the discharge form said that Unit 01 could walk unassisted. In the margin someone had written, *Patient insists on walking home. Provided shoes.*
 
-Mursa returned as a buzz behind Loxan's right ear. “I said the next pilot needs a command seed, not your wreckage.”
+I looked down at my bare foot.
 
-“Find me one without going in.”
+“Tell me the address is close.”
 
-Mursa breathed once over the link. Paper rustled on her end; she still kept sums on paper when she did not trust a system. “Six hours, forty-one minutes until they can acquire us. I want that number acknowledged.”
+The records clerk looked out at the street. “Take my bicycle.”
 
-Loxan touched the molar. Then an obsolete guidance light winked among the wreckage.
+The address was a ferry repair shop. I coasted in through the open doors and fell off the bicycle.
 
-Blue. Dark. Blue-blue.
+A woman under a boat said, “Leave it wherever. Everybody else does.”
 
-Her right shoulder pulled back before the second pulse. She drove the courier down and through a gap that had looked too narrow. The broken foundry rolled above her. A beam passed so close that its frost streaked the glass.
+She rolled out on a mechanic's board. She had my face with more lines around the mouth, and her left thumb bent backwards when she braced it against the floor. I'd lost that trick after the operation. The doctors had told me it was swelling.
 
-“Loxan.”
+I held out the photograph.
 
-“Clear.”
+“Oh,” she said. She sat up. “I wondered if they'd told you I died.”
 
-“You moved before I marked the route.”
+“They told me they fixed my spine.”
 
-She had. The turn had arrived as a flinch along a limb she no longer possessed, a long rigid span hinging from somewhere behind her ribs. Port control surface, she would have called it yesterday. Now her small shoulder throbbed where the impulse had ended.
+“They did fix a spine.” She looked at my foot. “Have you eaten?”
 
-“Inherited calibration,” Mursa said. “Next light, I'm timing you.”
+It was such a familiar way to put off a conversation that I almost answered.
 
-The lights led them deeper. Mursa timed the next four and did not read the numbers out.
+“Unit 02 is headed for the tram bridge,” I said. “Can you stop it?”
 
-Harrowstar Annex did not have a hangar. It had a slit in the foundry wall just wide enough for the courier, followed by a docking throat that tightened around the hull like a measuring ring. When Loxan laid her hand on the neural plate, faded words appeared across the forward glass.
+Her thumb slid off the edge of the board.
 
-UNIT 02 CALIBRATION SIGNATURE.
+“How many people?”
 
-RETURN ACCEPTED.
+“Last I saw, hundreds.”
 
-The clamps caught.
+She got up and fetched two pairs of boots. She tossed one pair to me. Mine fit exactly.
 
-Loxan unstrapped. Standing remained a sequence she had to perform consciously: feet under hips, weight forward, knees released but not too far. Unit 02 had never needed knees. The shell was adult-sized but spare, grown quickly around bone that had not thickened under gravity. A clear support line entered beneath her lowest rib and trailed to a pack at her waist. It tugged when she moved.
+While she tied hers, she told me that the flood service had needed a human nervous system to teach its machine to balance. She'd volunteered after the accident because it came with surgery. She'd spent months in the test rig before they had a second body ready. That was the one with the sound spine. They'd put her to sleep for the transfer.
 
-“Seal reads clean,” Mursa said. “Your pack?”
+“I woke up in recovery,” she said. “From the look on their faces, somebody else had already woken up.”
 
-Loxan showed the status icon to the link and read it out anyway. “Eight fifty-six. It's counting worse.”
+I remembered a nurse holding a cup with a bent straw. I remembered asking her to call Mum. Across the workbench, the woman rubbed the yellow bruise on the back of her hand where a wrench had slipped. There were whole years in that hand I'd never lived.
 
-“Noted.”
+“What do people call you?” I asked.
 
-She crossed the lock. On the annex side, the door had a hand-shaped contact sunk into its center. Human-sized. The walls beyond were too close for aircraft and too wide for ducts, with grab rails at shoulder height and colored maintenance bands worn smooth by palms.
+“Kit.”
 
-Loxan fitted her hand to the contact.
+“That's my name.”
 
-The annex struck a chord through her skeleton.
+“I know. I was here when we got it.”
 
-It was not music. The low tone settled behind her eyes while a higher one traveled along the right side of her jaw and vanished. Red flooded her vision. Then violet. Then a white horizon tipped six degrees to the left.
+Outside, a warning horn gave three low blasts. We both turned toward the river. We'd both been taught what three meant. Stand clear of moving machinery.
 
-She corrected against it. Her heel left the deck.
+“There's an emergency pickup,” Kit said. “I can call it from the ground.”
 
-“What did it send?” Mursa asked.
+“I tried the radio. They locked me out.”
 
-“Balance test.”
+“I was the test pilot. They put the pickup in before they built the radio. We had a whole yard full of people try the signal. It only ever came for me.”
 
-“I got an airframe diagnostic.”
+She showed me. Arms above the head, wrists crossed. I knew it as the signal for a crane operator to stop. Of course the flood service had used it. Everybody on a wet job knew that one.
 
-Lines assembled in Loxan's sight: a central chamber, paired structures extending laterally, a round sensor housing above. The archive colored the left extension yellow. It looked enough like a craft if she held still.
+“It'll open the cockpit and pick me up,” she said. “You can get in with me. Can you take the controls back from inside?”
 
-Her eyes were open when the recorded field pinched downward beneath a fringe of black curves. For a fraction of a second the diagram's horizon went dark, then cleared. Loxan had not blinked.
+“With the receiver out. I found the panel before I went down the chute. Have you got a wrench?”
 
-“Airframes don't interrupt telemetry to wet their sensors,” she said.
+She nodded and reached for a toolbox.
 
-“Send it.”
+On our way out I saw the hat hanging by the door, the little pocket stretched out from use. I wanted to ask whether Mum had known. I wanted to ask how many times she'd been to the shop. Kit saw me looking and took the hat off its hook.
 
-Loxan pressed two fingers harder into the contact. Mursa received what the annex allowed through: a compressed visual trace, a frequency sweep, vectors labeled as pitch and roll.
+“She brought soup every Thursday,” she said. “She told me you liked it better with pepper. She always brought pepper after that.”
 
-“Could be pilot capture,” Mursa said. She spoke faster when assembling a signal theory, each condition slotted before the next. “They may have used someone's inputs as a reference set. Unit 01 could still be hardware built from that set.”
+Mum used to turn up at my flat on Thursdays with a jar wrapped in a tea towel. I'd assumed she'd made too much again.
 
-The white horizon rolled. Loxan's stomach tightened a moment after her eyes had already told her she was falling.
+Kit put the hat on. “Come on.”
 
-“Six-degree correction,” Mursa continued. “Same bias Unit 02 carried.”
+We reached the river as Unit 02 planted a foot on the tram approach. People ran. A volunteer in a yellow vest stood at the head of the bridge, waving them onto it, until the shadow of the ram passed over him. He looked up and finally ran too.
 
-Loxan let go. The corridor returned, level and gray. Her body did not believe it.
+Kit climbed the parapet.
 
-“I carried,” she said.
+“Here,” I said. “It can see you here.”
 
-Mursa went quiet.
+She kept going until both boots were on the stone. The river fell away behind her. She raised her arms and crossed her wrists.
 
-They moved inward. Loxan's boots woke strips of service light one at a time. Every third strip failed, and Mursa filled the dark spaces with a thin arrow in Loxan's visual field. LEFT. TWELVE METERS. DOWN ONE LEVEL. The glyphs were steadier than Mursa's voice. Harrowstar's bulk absorbed more of the carrier with every partition.
+Unit 02 lowered its head. I'd spent enough time in its cockpit to know the little pause while it judged a distance. Then the ram passed over us. The machine pressed its free hand to the parapet and opened its fingers, palm up.
 
-The first maintenance room held six vertical frames. They were narrow at the shoulders, broad at the hips, and fitted with cups for heels. Bundles of mineral-stiff tubing hung where heads would rest.
+“Get in,” Kit said.
 
-Not aircraft racks. Cradles.
+I climbed onto the hand. She stayed on the wall.
 
-On the nearest frame, a painted legend remained under layers of cleaning abrasion.
+The machine waited.
 
-EMBODIMENT SERVICE.
+“Kit.”
 
-Loxan touched the next panel with the back of her hand. She had learned not to trust her fingertips; the shell reported pressure there a quarter second late. A column of colored blocks appeared, then resolved under Mursa's decoding into service categories.
+She was staring into the open cockpit. They had left the old test restraints bolted to the back of the pilot seat. I'd hung my lunch from one.
 
-OPTIC: RIGHT RETINAL INTERRUPTION.
+“I sat in those for eleven months,” she said.
 
-A bright thread crossed Loxan's sight. She turned instinctively from a light that was not there. Unit 02's starboard camera had always flared along that exact angle. Maintenance had called it a harmless manufacturing seam.
+I reached my hand down. There was time for her to see I meant to wait.
 
-The archive sounded another frequency sweep through the frame. Loxan heard the tones descend until one vanished on the right, returned, vanished again. Unit 02's internal alarms had a dead band there. The Directorate had boosted them rather than repair the receiver.
+She took it.
 
-Mursa sent a request for the raw table. “The notches match.”
+Unit 02 lifted us to its chest. The instant we were inside, the cockpit shut and its march resumed. Kit threw me a wrench. I opened the receiver panel while she leaned over the seat and watched the river come up to meet us.
 
-Loxan leaned her forearm into a restraint cup. The frame sampled her posture. A muscle plot drew itself in orange: left shoulder rotation shortened after pain response; right hip compensated; head tipped against an unreliable horizon.
+“You have about one step,” she said.
 
-She knew the sequence before the plot finished. She had used it to bring Unit 02 out of a spin over the salt planet, dragging thrust on the right because the left side would not answer quickly enough. The maneuver had earned her a medal she never touched.
+The bolts were welded. I could see the silver beads the Army fitter had left around each head. I put the wrench behind the receiver and pulled. It moved just enough to show me the socket and the plug.
 
-“Three matches,” Mursa said. “Visual, audio, control.”
+“Give me a hand.”
 
-“I flew that,” Loxan said. “Salt planet. I felt the left side lagging before the gauges showed it.”
+We pulled together. The receiver came off the wall so suddenly we fell over each other. The cockpit went quiet. Through the glass I saw the distant bank and a row of people turning back to look.
 
-“Could be the reference set again,” Mursa said, quicker now. “Somebody's spin recovery gets recorded, an airframe is built to reproduce it, and whoever flies that airframe feels the same lag. You'd have learned it from Unit 02.”
+Then the step Unit 02 had already started came down on the bridge.
 
-Loxan pushed away from the frame. Her left shoulder caught, a small hot refusal. The plot's orange line stopped at the same angle.
+The far span dropped. There was a soft, astonishing sound as the tram wires drew tight and snapped. A section of railing stood straight up out of the water for a second before it disappeared.
 
-The room changed around them.
+People crowded back toward the south bank. One woman stood at the broken end shouting a name, and from the other side a child shouted it back.
 
-Partitions dropped over both exits. The service lights turned red. Text stepped across every frame, identical and unhurried.
+I got into the seat.
 
-LOOSE PROGRAM MATERIAL DETECTED.
+“Can you reach?” Kit asked.
 
-UNIT 02 ACTIVE PATTERN.
+I looked at the bank across the gap. The flood service had put a diagram of the bridge posture on the back of the sun visor, where it had survived three coats of Army paint. Feet against one bank. Hands over the other. Head tucked to clear the road.
 
-RE-INTEGRATION ROUTE PREPARING.
+“With the ram,” I said. “If I lay it flat.”
 
-The support pack at Loxan's waist clicked. Its timer lost eleven minutes at once.
+I brought the machine down to its knees. The current took one leg and I let it swing downstream until the foot caught against a bridge pier. Then I turned the ram sideways, laid it on the far bank, and leaned my weight onto it.
 
-Mursa's reply broke into scraps. “—not answer—move. Loxan, east panel—”
+“Tell me when they start coming,” I said.
 
-Loxan hit the nearest partition with her palm. No seam. Above it, a pressure diagram pulsed red. Mursa caught the pattern even when her voice could not cross. She stripped the alarm down to timing and returned it as two white arrows: ventilation intake opening, maintenance relief cycling.
+Kit crawled up to the window.
 
-Loxan climbed the frame. Her knees shook under twice their expected load. At the top, she forced her hand into the intake before its cover could close, tore skin across two knuckles, and pulled herself into a shaft barely wide enough for her shoulders.
+For a while the only sound was the river striking the hull. Then she said, “There's a man with that bicycle you fell off.”
 
-The archive tipped the white horizon through her shell's neural receiver. It wanted her to roll right.
+“That's the clerk's.”
 
-She shut her eyes. The shaft pressed along her back and elbows; those were facts. Air brushed her injured hand; that was direction. She crawled toward it while the false horizon revolved.
+“He's carrying it over his head.”
 
-At the first junction the shaft split. A blue glyph from Mursa pointed right, stamped LEVEL. Harrowstar drew horizontal reference bars across both branches; against them the right branch ran flat and the left one climbed. Loxan stopped.
+“Then he can keep it.”
 
-The old muscle plot returned in her mind: right hip compensating, head tipped. Unit 01's recorded horizon had run six degrees left, and the archive was still drawing its bars from that frame. Mursa had asked it for the level route. Loxan reached into the right branch and felt the floor rise under her palm.
+People's shoes rang on the hull above us. I felt each change in the load through the controls. The river kept pushing at the knee, and I kept enough pressure on it to hold the crossing steady.
 
-Loxan went left.
+Water started to come in around the pedals. Kit jammed the wool hat into the gap. It swelled, held for a few seconds, and shot past my ear.
 
-Mursa's arrow flashed amber, then changed to left. “Found the construction plane,” she said, her voice briefly clear. “You were right.”
+“Always was a terrible hat,” she said, and shoved it back in.
 
-Loxan had no breath for an answer.
+By the time she told me the last volunteer was across, the water had reached my seat. I set the machine down the final inch onto the pier and let go of the controls. The emergency hatch was above Kit's head. She got it open, climbed out, and turned back for me.
 
-The shaft opened above a descending ladder. She hooked her legs through and nearly kicked free when her feet touched nothing. For one sick instant she expected a thruster to catch her. Then a rung struck her shin. She held on.
+I missed the rung with my wet boot. She caught me by the wrist, braced her other hand against the hatch, and hauled. Her thumb bent far enough to make me wince.
 
-“Retrieval burn changed,” Mursa said. The paper was back; Loxan could hear the pencil scratch between bursts. “Four hours, maybe three twenty. Your support gives eight sixteen if the loss stays linear, which it won't. Archive core is two levels down. Command-seed volume is small enough to transmit.”
+“Does that hurt?” I asked when we were both lying on the hull.
 
-Loxan descended. “And Unit 01?”
+“Only when someone asks.”
 
-“No location yet.”
+On the far bank, a little girl in a yellow vest too big for her was counting people off the crossing. She lost her place when she got to us.
 
-“Find one.”
+“Name?” she asked me.
 
-“I'm finding the thing we came for.”
+“Kit.”
 
-Loxan's boot slipped. She caught the ladder against her forearm and waited for the shell to report whether anything had broken. Pain arrived late, blunt and purple at the edge of her vision.
+She looked at the woman beside me.
 
-“Find the cradle,” she said.
+“Kit,” said Kit.
 
-Mursa did not answer for eleven rungs. Then a new arrow appeared, pointing away from the archive core.
-
-The preservation vault lay behind a round door with no hand plate. Loxan pressed her bleeding knuckles to a narrow black strip. Harrowstar sampled warmth, pulse, retinal motion, then played the missing high tone directly into her right jaw.
-
-The door opened.
-
-One cradle remained lit.
-
-It lay horizontal under a clear cover, surrounded by coolant pipes and old manual gauges. Inside was a woman. Her dark hair floated in the preservation fluid, cropped raggedly around contact scars. Adhesive rings marked her ribs. One knee had been opened and closed with a pale surgical line. Her left shoulder rested a little forward, as if even suspension could not persuade it farther back.
-
-Loxan walked to the glass.
-
-The face did not unlock a memory. No lost childhood arrived. She saw a broad nose compressed by a breathing seal, a crease across the brow, lashes drifting over closed eyes. The archive's green diagnostic line traveled from the woman's chest to a display.
-
-EMBODIMENT 01.
-
-BIOLOGICAL ROOT: LOXAN VYTHE.
-
-RETENTION PURPOSE: CALIBRATION / CHALLENGE RESPONSE.
-
-By then the name did not surprise her. She read the purpose twice.
-
-Mursa's carrier clicked in and out. “I have the production table.” A pencil scored through something on her end. “I had Unit 01 filed under hardware.”
-
-Loxan laid her palm on the cover. The archive accepted the contact and began a challenge.
-
-A sharp tone traveled through the cradle's headrest. The woman's right eyelid tightened. Light crossed the eye beneath it; the diagnostic registered a retinal interruption. A platform under the cradle tilted. The woman's fingers flexed against the fluid as her balance trace rose six degrees late.
-
-Loxan jerked her hand away.
-
-The challenge stopped.
-
-“What happened?” Mursa asked.
-
-“It tested her.”
-
-“Response quality?”
-
-Loxan watched the fingers loosen. She did not answer.
-
-“Voluntary?”
-
-“Her right eye went first. Same side as mine. Then her fingers when the floor tipped, six degrees late, the way mine—” Her own hand had closed. She opened it. “I don't know if she meant it.”
-
-The answer sat between bursts of carrier noise. Mursa did not offer a theory.
-
-Loxan opened the record index instead. She scrolled with a wheel beside the cradle, each turn producing a dry mechanical tick. The entries were short: acquisition passes, tissue damage, pattern comparisons. Unit 02's neural lattice had been grown from mappings taken here. The extraction field was listed as destructive to active continuity. A later note called the preserved responses inconsistent above the reflex threshold.
-
-Nothing in the table said what had awakened in Unit 02. Nothing recorded whether the higher responses in the cradle belonged to reflex or awareness. After that, the records offered only comparison percentages and maintenance instructions.
-
-“Seed located,” Mursa said. “It's coupled to the challenge-response table. Forty seconds to copy.”
-
-Loxan looked at the woman under the cover. “Can you copy it without making her do it again?”
-
-Mursa pulled a page across her desk hard enough for the microphone to catch it. “Run one challenge and I can trace—”
-
-The woman's hand twitched again. No tone this time. Perhaps the muscles were settling. Perhaps not.
-
-“Wait.” Loxan's own hands were at her sides, nowhere near the cover. “Her hand just moved. There wasn't any tone.”
-
-The link went quiet except for its hiss. Then Mursa said, “Don't run it.”
-
-An impact trembled through the annex. Fine rust lifted from the door rim.
-
-“Retrieval probe,” Mursa said. “They launched it ahead of the craft. That cuts three hours. We have nineteen minutes before a boarding path, less if Harrowstar helps them.”
-
-Four options lit on the cradle controls. Full archive extraction required twenty-seven minutes. Seed copy required forty seconds and another challenge. Emergency cradle release required one minute, fifty. The record index—the locations of other calibration vaults, without their keys—needed thirty-eight seconds.
-
-Loxan selected index.
-
-“Confirm,” Mursa said.
-
-Loxan touched the molar.
-
-Paper tore on Mursa's end, one long pull. “Addresses, no key,” she said. “The next pilot waits.”
-
-Loxan braced both hands on the manual release. “Two minutes.”
-
-A second impact shook the vault. Mursa exhaled. “Index first. Release on my mark.”
-
-The archive poured its address list into Loxan's visual field. She could have acknowledged each block through the neural contact, but the contact also offered re-integration, bright and immediate. Instead she read the blocks aloud in groups while Mursa caught them through the failing audio. Halfway through, the carrier dropped.
-
-Loxan kept reading. Her voice sounded small against the vault walls. On the twenty-third group, a white square flashed at the edge of her vision: Mursa had restored the visual channel but not sound. Loxan changed to glyph acknowledgment, closing her left fist each time a block cleared. The old reflex tried to bank the absent wings. Her feet shifted against the deck.
-
-Thirty-eight seconds.
-
-The last block turned green. Mursa sent one word.
-
-PULL.
-
-Loxan hauled the manual release. Nothing happened. She changed her grip, leaned from the right hip, and felt the left shoulder stop where the archive's orange muscle line had stopped. The lever wanted the range that first body had never possessed.
-
-Beneath the housing, the paint had worn through to bare metal around a second, lower grip. Loxan took it, planted her heel, and pulled. The cradle seals opened with a long wet sigh. Fluid drained into the base. A transfer shroud folded around the woman, keeping the lines at her throat and ribs connected to a compact pump.
-
-The shell's support timer dropped below seven hours.
-
-Loxan unlocked the cradle wheels. The first refused to turn until she kicked its brake. The late pain in her forearm sharpened. She pushed anyway.
-
-Mursa gave her the route in light: white arrows for open passages, amber bars for pressure changes, red crosses where the annex had sealed itself. No voice softened the work. At the shaft junction, the white arrow pointed toward a service lift Loxan had missed on the way down. At the lift, an amber bar flashed twice before the floor lurched upward. Loxan caught the shroud with her hip, one hand on the woman's shoulder through the fabric, the other locked around the rail.
-
-The shoulder beneath her hand was warm.
-
-Harsh white flooded the lift. The retrieval probe had opened the outer maintenance ring and was forcing Harrowstar to cycle its lights. Text covered the wall.
-
-UNIT 02 ACTIVE PATTERN.
-
-BIOLOGICAL ROOT PRESENT.
-
-AWAIT RE-INTEGRATION.
-
-Loxan looked away before the archive could place a horizon in her sight.
-
-The lift stopped one level short. Mursa's arrow broke into scattered pixels. Loxan pushed the cradle into the corridor as a partition began to fall. Its lower edge struck the shroud's metal frame. The archive held it there, neither open nor closed.
-
-Loxan crouched and put both hands under the frame. The shell's muscles trembled. Unit 02 could have torn the partition from its track. This body had blood leaking across two knuckles and a pulse that sprinted whenever she stood too quickly.
-
-She lifted. The cradle wheels cleared by a finger's width, then another. The woman's head rolled gently inside the shroud. The green line on the pump continued.
-
-Loxan shoved. The cradle went through. She followed as the partition struck the floor behind her.
-
-Audio returned in the docking throat.
-
-“—see you. Loxan, I can see you.” Mursa's words overlapped themselves as delayed packets arrived together. “Courier is pressurized. Probe has the outer clamp. You get one launch.”
-
-Loxan rolled the cradle into the passenger bay and fixed all four wheel locks. Unit 02's false cockpit had never given her a passenger bay. It had shown her mission weight and center of mass. Now she pulled a restraint across a human chest, checked the pump with sore fingers, and tightened the second strap because the first sat too near the breathing line.
-
-“Ready,” she said.
-
-“Not quite. Your support pack is still in local mode.”
-
-Loxan found the switch under her ribs. “Now.”
-
-The courier launched while Harrowstar still held one clamp. Metal screamed through the hull. The ship yawed left. Her hand clenched; this time the courier ignored it because Mursa had locked neural assist out of the controls.
-
-Good.
-
-Loxan took the physical stick. Guidance lights pulsed through the debris—blue, dark, blue-blue—but the annex had changed their sequence for the incoming retrieval craft. Mursa marked them false with red crosses and laid a thin white route between the girders.
-
-“Three seconds to roll,” Mursa said. “Not yet. Not—now.”
-
-Loxan rolled. Her inner ear reported the turn late. Unit 02's old correction rose in her shoulder; the emergency shell's hand wanted to close. She left it open on the stick and flew by the debris moving across the glass.
-
-The retrieval probe fired a tether. It passed under the courier and caught a slag blister, snapping it into their wake. Mursa's voice vanished under the impact alarm. She replaced herself with two glyphs: DROP, BURN.
-
-Loxan dropped beneath a broken furnace drum and burned until the support pump at her waist stuttered. The white route narrowed. Girders flashed past, close enough to turn Harrowstar's glare into alternating day and dark.
-
-Then the debris lane opened.
-
-The probe did not follow. Its tether had wrapped the furnace drum, and it spun among the wreckage with its thrusters fighting the wrong mass.
-
-Loxan eased the courier onto the quiet route. Her right arm would not stop shaking. Behind her, the transfer pump kept a steady green line.
-
-Mursa came back at low volume. “Rendezvous wants a medical count.”
-
-Loxan checked the shroud. Nothing moved inside it now except fluid in the clear throat line.
-
-“Two bodies,” she said.
-
-Mursa waited through a carrier skip. “Responsive?”
-
-“One speaking.”
-
-“Support for both?”
-
-“Yes.”
-
-Keys tapped on Mursa's end. “Sent.”
-
-Loxan adjusted the aft restraint by one notch, returned to the controls, and trimmed the courier left until both support lines hung clear.
+The girl considered this, then made two marks on her sheet. Behind us, the river poured through the open hatch. We took a few more steps up the bank before we sat down, close enough that our shoulders touched.

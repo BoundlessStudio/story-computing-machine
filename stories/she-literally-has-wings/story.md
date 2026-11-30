@@ -1,349 +1,137 @@
----
-title: "She Literally Has Wings"
-slug: "she-literally-has-wings"
-created: 2026-08-07
-created-at: 2026-08-07T11:09:02-04:00
-canon: false
----
+“Bro,” said my brother, “how did you not know your wife is an angel? She literally has wings.”
 
-# She Literally Has Wings
+“Well, to be honest, I thought she was some bird demihuman. Or a hybrid or something.”
 
-By the time the last tray of roasted carrots reached the serving counter, Coralie had folded her wings as tightly as they would go and still clipped the back of a chair.
+“She literally makes everyone smile when she walks into a room.”
 
-The chair skidded half a handspan. Its occupant, a woman fastening a green coat, caught her water before it spilled.
+“To be fair, she has an amazing personality. That’s why we’re married.”
 
-“Sorry,” Coralie said.
+In the diner kitchen, my wife had one boot braced against the ice machine and was trying to pry open the back door with a spatula.
 
-“That chair has been trying to kill me all evening.” The woman rose and leaned close. “Did you save me any of the lentils?”
+“Get me a bigger spatula,” she said.
 
-“No cream, extra lemon.” Coralie lifted a paper carton from beneath the counter. She had drawn a small green leaf on its lid so nobody would give it to the wrong person. “I hid them from Julian.”
+“See?” I told my brother. “Very down to earth.”
 
-The woman’s tired face opened into a grin. “You are an angel.”
+Then the river picked up his truck and laid it gently on its side against the window.
 
-“Accurate,” Coralie said, and passed her the carton.
+We’d spent the afternoon moving boxes up from the cellar. People had come off the road when the bridge closed, and Ada had put on coffee while they waited for a county bus. There were thirteen of us by the time the water came under the front door. The bus was still on the other side of the bridge.
 
-At the other end of the hall, Julian stopped wiping a table.
+The back door moved an inch. Brown water came through the gap hard enough to knock the spatula out of Ada’s hand.
 
-Coralie saw that much and thought no more of it. She had four warm serving pans to cool, a roll of foil that insisted on sticking to itself, and thirty-six chairs waiting to be lifted upside down. The hall smelled of onions, floor soap, and the damp wool of departing coats. Every time the rear door opened, cold air combed the loose feathers at the edges of her wings the wrong way.
+She let the door slam and came out of the kitchen. Every person in the diner smiled.
 
-Tomas had already started on the chairs. He worked from the walls inward, leaving a broad path between the serving counter and the coat hooks. He did it without looking at her. Ten years ago he had learned her clearance by getting a primary feather caught between his elbow and a doorframe; since then, he measured rooms with some private part of his mind that apparently had her width marked on it.
+I’d seen it at our wedding, at the dentist, and once at the DMV when a man who had been waiting two hours stood up to offer her his chair. I’d always smiled too. It felt like hearing a key in the lock when you’d been eating dinner alone and thought you’d be eating dinner alone tomorrow.
 
-Coralie loved him for many reasons. That one had survived more difficult weeks than some of the grander ones.
+That feeling lasted about a second. Then a little boy on the counter asked, “Dad, why are you still crying?”
 
-Julian abandoned his cloth on the table and came toward her.
+Ada looked at my brother. “How did you know?”
 
-“Wait,” he said. “Accurate how?”
+“You came for Mom,” he said. “At the hospital. I thought I dreamed it.”
 
-The woman in the green coat was attempting to put on one glove while holding her carton, purse, and umbrella. Coralie tucked the carton into the purse’s open top.
+I looked down at my hands. The night Mom died, I’d gone down to the hospital parking lot to try to get a vending machine to take a dollar.
 
-“Thanks, dear.”
+“She asked me to wait until you got back,” Ada told me. “So I waited.”
 
-“Your bus is in six minutes.”
+I remembered coming back to her room. How the nurse had come in and looked at the monitor twice. How I’d had time to tell Mom the machine ate my money, which was a stupid last thing to say, except that the corner of her mouth had moved.
 
-“Five if the driver’s feeling cruel.” The woman hurried out, smiling still.
+One of the windows cracked. Ada turned to the blank wall behind the row of booths.
 
-Julian watched the door close. “Coralie.”
+“I can make a door,” she said. “Get somebody on the phone. Somebody with a front door above the water who’ll let us in.”
 
-She pinched the foil loose. “I call myself an angel.”
+I called Mrs. Bell, who lived uphill from us and kept our spare key. She picked up on the sixth ring. I put her on speaker.
 
-“You call yourself—”
+“If this is about your trash cans,” she said, “they’re in Quebec by now.”
 
-“Julian, take the carrots.” Tomas had come across from the far wall with two chairs braced against his chest. “She can’t reach the cooling rack while you’re standing there.”
+“We need you to open your front door.”
 
-Julian took the pan automatically. He carried it three steps before turning. “Did you know?”
+“At this hour?”
 
-“Know what?”
+“Mrs. Bell. We’re in the diner. The river’s inside.”
 
-“That your wife is an angel.”
+I heard her put down the phone. Then the scrape of the chain she kept on even when she was out watering her geraniums.
 
-Tomas shifted the chairs higher. “She isn’t.”
+“I’ve got it open,” she said. “Tell me what to do.”
 
-Coralie stopped fighting the foil.
+“Ask us in,” Ada said.
 
-Julian pointed at her with the corner of the pan. “She just said she is.”
+“Well, come in, then. All of you. Shoes and everything.”
 
-“You probably heard her wrong.” Tomas nodded toward the counter. “She’s winged. That doesn’t make her an angel.”
+Ada spread her wings. The diner had a stippled ceiling that caught the tips of her feathers. Some mornings at home I’d wake to the sound of those same feathers brushing the gutter as she took off from the roof. She liked to get above the fog while the rest of the street was still in it. Once she’d come back with frost on her eyelashes and put her cold nose straight into my neck.
 
-“I was standing right here. She said, ‘I call myself an angel.’”
+“Give me your phone,” she said.
 
-Tomas set the chairs onto a table and glanced at Coralie at last. It was a quick glance, seeking confirmation of some small, ordinary misunderstanding. She could have rescued him then. She could have smiled, made a joke about the woman’s choice of compliment, and given him the few minutes he needed to discover his mistake privately.
+I handed it over. She put it to her ear and asked Mrs. Bell to say it again.
 
-Instead, Coralie pulled out another length of foil. It tore straight across.
+Warm light drew a line down the wall between the booths. I could smell the onions Mrs. Bell fried for her pierogi.
 
-Tomas’s expression changed.
+Ada handed me back the phone. I saw the first feather fall. It was white when it left her wing and ash by the time it hit the water.
 
-“Oh,” Julian said. He set the carrots down, and they gave a soft hiss against the metal rack. “You genuinely don’t know.”
+“What’s happening to your wings?”
 
-The rear door swung open before Tomas could answer. A man leaned in, letting a blade of cold cut across the floor.
+“The dead go through easy,” she said. “The living cost more.”
 
-“Sorry. Dark wool cap? I was at the corner table.”
+She’d folded them into my hatchback on our first date. She’d slept with one over me the night we lost power. She’d once used both to keep a birthday cake dry in the rain, then come into the house soaked from the eyebrows down.
 
-“Coat hooks,” Coralie said. “Bottom basket, under the silver scarf.”
+“How much more?” I asked.
 
-The man found it and lifted it in triumph. “Knew you’d have it.”
+Ada watched another feather fall.
 
-“Close the door, please.” Her left wing had begun to shiver.
+“All of them, I think.”
 
-He did. He thanked her twice on his way out.
+Across the room, the boy’s father stood on a booth seat with his son in his arms. The seat was coming loose from the wall.
 
-Julian waited until the latch caught. “Tomas. She has wings.”
+“Bring him here,” Ada said.
 
-“Lots of people have wings.” Tomas’s hands had gone still on the back of a chair. “Some grow them, some inherit them, some build a pair for work and never take them off. Her feathers don’t come with a certificate.”
+My brother waded over and took the boy. He went through first, stepping off the diner’s tiled floor onto Mrs. Bell’s braided rug. She had a dish towel over one shoulder. She held out her hands for the kid like she’d been expecting him all evening.
 
-“She called herself an angel.”
+I counted people through. There was a woman who went back for her purse until her wife said, very calmly, “I swear to God, Denise.” There was a man who had insisted all afternoon that he could swim it. He went through on his hands and knees and pulled the next person in after him.
 
-“Yes, Julian. I heard you the first time.”
+As each of them passed, the doorway got hotter. Ada stood with her palms flat against the wall. The bare bones of her wings showed through the light.
 
-The polish in Tomas’s voice was a warning. He used it when he had assembled an argument too quickly and intended to live inside it until everyone else went home.
+When I got to twelve, counting myself, I turned around. Ada was still on the diner side.
 
-Coralie stacked two shallow pans, metal ringing against metal. The first batch she had washed was still dripping off the rack beside the kitchen sink. “The drying towels are still in the kitchen.”
+“Come on,” I said.
 
-Both men looked at her.
+She took one hand off the wall. The opening shrank so fast it caught the edge of Mrs. Bell’s rug. Ada put her hand back.
 
-“Do you want the floor wet all night?” she asked.
+“I have to hold it until everybody’s through,” she said.
 
-Julian went to get the towels.
+I looked at her across what was left of the threshold. “You’re number thirteen, Ada.”
 
-Tomas moved toward the counter. “Coralie.”
+For a second she just stared at me. Behind her, the counter stools were going under, one round red seat at a time.
 
-“The chairs first.”
+Then she said, “Take my wrist.”
 
-“Can we just—”
+I did. My brother hooked both hands through the back of my belt. Ada let go of the wall and I pulled. The door closed on a rush of cold air that scattered ash the length of the hall.
 
-“Not with nine people still here.”
+For a while Ada lay on Mrs. Bell’s rug with her eyes shut. I could hear her breathing. I kept my hand on her wrist until she opened her eyes and asked if the boy was all right.
 
-He looked around as if the nine had concealed themselves for spite. Two regulars were dividing the last bread into a cloth bag. A family was searching beneath tables for a missing mitten. Near the coat hooks, a broad-shouldered diner stood motionless with a paper receipt in hand, waiting to ask a question and pretending not to listen.
+He was in the kitchen eating dry cereal out of a measuring cup. We could hear him asking if there was a bigger cup.
 
-Tomas lowered his voice. “All right.”
+Mrs. Bell brought Ada a cardigan. Ada sat up slowly and put it on. There was extra fabric across the back. She reached over one shoulder to gather it, then let her hand drop into her lap. I sat beside her while she cried.
 
-He returned to the chairs.
+After a while she asked, “Did you really think I was a bird?”
 
-Coralie carried the empty pans into the kitchen. Her wings made turning sideways through the swinging door easier than walking straight. She had designed that trick during the first month of suppers, along with a hundred other accommodations nobody called miraculous: hook the door with one heel, fold the right wing first, hold the hot edge away from the covert feathers, never trust a child who said they only wanted to touch one.
+“I thought it would be rude to ask which one.”
 
-In the kitchen, Julian was kneeling beside the laundry basket. “How long has he thought you were—what does he think you are?”
+“What were you leaning toward?”
 
-“Ask him.”
+“Goose,” I said. “You were pretty aggressive about the breadsticks on our first date.”
 
-“I’m asking you whether you knew.”
+“You said you didn’t want any.”
 
-Coralie set the pans beside the sink. “I knew he didn’t use the word.”
+“I was trying to make a good impression.”
 
-“That’s not the same thing.”
+“How’d that go?”
 
-“No.”
+“You married me.”
 
-He waited. Julian had always treated silence like a broken appliance: stand beside it long enough and someone would come and fix it.
+She leaned against me. A minute later she went into the kitchen to see about the boy. Everybody looked up when she walked in. They looked tired and wet and scared. My brother pushed a chair out for her with his foot.
 
-Coralie pointed to the basket. “Blue towels. The white ones leave lint.”
+The boy held up his measuring cup. “Do you want some?”
 
-He rose with the blue towels gathered against his chest. “You’re both impossible.”
+Ada took one piece of cereal.
 
-“Those go under the drying rack.”
+“You can have more,” he said. She reached for the cup. He drew it back. “I was just being polite.”
 
-“I know where towels go.”
-
-He did not. Two minutes later she found them draped over the serving counter, nowhere near the drip. She moved them without comment.
-
-At the bread table, one of the regulars was struggling to close her cloth bag. Coralie retied it with a loop loose enough for stiff fingers. At the next table, Tomas crouched and found the missing mitten jammed between a chair leg and the wall. He held it up. The child’s parent laughed with relief; the child seized it and immediately dropped the other one.
-
-Tomas picked that one up too.
-
-Of course he did. He caught cupboard doors before Coralie walked into them and took the laundry off the line when the air changed. Tomas noticed the second thing while everyone else was still pleased about the first.
-
-The broad-shouldered diner finally approached the counter. “Could I take a plate to my upstairs neighbor? The stairs are bad for him tonight.”
-
-“There’s rice, carrots, and half a portion of chicken,” Coralie said. “Does he still hate pepper?”
-
-“With devotion.”
-
-She reached under the counter for another marked carton. “No pepper.”
-
-His whole posture eased. “You remembered.”
-
-“You mention it every Thursday.”
-
-He left looking pleased enough to prove Julian’s case, if a person ignored the carton in his hands and the neighbor waiting upstairs.
-
-Julian did ignore it. The moment the door shut, he came back from the cooling rack and pointed after the diner.
-
-“There. That. Everybody does that when you talk to them.”
-
-“Takes leftovers?” Coralie asked.
-
-“Lights up.”
-
-“The ceiling lights are terrible.”
-
-“You know what I mean.” Julian turned to Tomas. “How did you never put this together? The wings, the whole room changing when she walks in—”
-
-“Because the room doesn’t change.” Tomas lifted a chair. “She does things for people.”
-
-“That man looked ready to cry over chicken.”
-
-“His neighbor came home from the hospital on Tuesday.” Tomas set the chair down more sharply than he needed to. “The woman with the lentils works a late shift and usually finds everything with cream gone by the time she arrives. The kid lost a mitten last week too. Coralie bought a basket so people would stop throwing lost things in the trash.”
-
-Julian opened his mouth.
-
-Tomas kept going. “She notices when you pretend decaf doesn’t give you a headache because you don’t want to inconvenience anyone. She notices when I leave drawers open and shuts them hard enough that I can hear her opinion from the other room. She hates pears unless they’re cooked. She needs the soft brush for new feathers and the wooden comb for the long ones, and if you put either back with the handle pointing in, she’ll knock everything off the shelf trying to turn it around.”
-
-Coralie pressed her palms against the cool counter.
-
-It was an excellent inventory. It was love in Tomas’s native form: a crowded workbench, every fact in its place and all the labels facing out.
-
-Julian rubbed the back of his neck. “Fine. You know your wife. But did you think she was a bird person?”
-
-Tomas’s chin lifted. “Something like that.”
-
-“Something like what?” Coralie asked.
-
-The hall quieted around the question. Even the family with the mittens had gone. Only the two bread regulars remained, slowly putting on their coats.
-
-Tomas faced her. “Bird. Avian, I mean. Some kind of demi-human, I thought, at first.” He rubbed his thumb along the chair back. “Then you said one of your parents didn’t have wings, so maybe a hybrid. Or something.”
-
-“Or something,” Julian repeated.
-
-Coralie raised one finger. Julian shut his mouth.
-
-One of the bread regulars approached with the tied bag. “Same time next week?”
-
-“Same time,” Coralie said.
-
-“Do you need help with the tables?”
-
-“We’ve got them.”
-
-The regular looked from Coralie to Tomas to Julian, registered enough to know she wanted no part of it, and buttoned her coat. “Good night, then.”
-
-Her companion was already holding the door. They left together without smiling at anyone.
-
-Tomas waited until they were outside. “I didn’t want to make you explain yourself.”
-
-Coralie tore off a last sheet of foil. “So you picked a guess and kept it.”
-
-“The whole marriage?” Julian said.
-
-“Julian.” Coralie didn’t look at him. “Sweep under the bread table.”
-
-“You want me to—”
-
-She handed him the broom.
-
-He took it.
-
-The bristles scratched across the floor. Tomas moved a chair out of Julian’s path, then another. His need to keep doing useful things was so familiar that Coralie could have followed it through a dark house.
-
-She finished covering the carrots. She labeled them with the date. She wiped a bead of sauce from the edge of the counter. Only then did she say, “I am an angel. That part’s true.”
-
-Tomas nodded once.
-
-“It doesn’t prove whatever Julian thinks he has proved. I don’t make people happy. And I’m not going to answer questions about heaven while the rice pans are soaking.”
-
-Julian swept faster.
-
-“I wouldn’t ask you that,” Tomas said.
-
-“You didn’t ask me anything.”
-
-He looked down at his hands. A damp crescent darkened one cuff where he had leaned against the sink. “I thought that was respect.”
-
-Coralie let her wings loosen. The relief was immediate and edged with pain. Feathers brushed a chair on one side and the counter on the other. Tomas moved the chair away, then stopped with his hand still on its back, as if even that small competence might now be evidence against him.
-
-“Moving the drying rack lower was respect,” she said. “Telling your aunt not to touch my wings was respect. You could still have asked what I call myself.”
-
-“Would you have answered?”
-
-Coralie picked up the date marker and set it down again. She considered lying to make the balance cleaner. “I don’t know. When we met, maybe not.”
-
-“And after?”
-
-“After, I kept waiting for a way to say it that wouldn’t turn me into a lesson. Then I liked that you didn’t care about the impressive parts.” She flexed her aching left wing and heard one of the coverts tick against a chair rung. “Then it got embarrassing that I’d waited. So I waited more.”
-
-Tomas let go of the chair and then seemed not to know where to put his hands.
-
-Julian paused with the broom. “For what it’s worth, I didn’t ask either. I heard angel and started pointing at things.”
-
-“You did,” Coralie said.
-
-He nodded, took the dustpan from its hook, and went back to work.
-
-Tomas pulled out a chair but did not sit. “What do I do now? Tonight, I mean.”
-
-“Ask me about one of your guesses. On the walk home, not in here.”
-
-His fingers tightened around the chair back. “All right.”
-
-“And don’t say it doesn’t matter.”
-
-“I wasn’t going to.”
-
-“You were.”
-
-“I was going to say it doesn’t change why we’re married.”
-
-Julian made a small sound and became extremely interested in crumbs beneath the table.
-
-Coralie looked at Tomas. “Why are we married?”
-
-He answered too quickly. “Because I love you.”
-
-She waited.
-
-Tomas exhaled. “Because you came back after our first dinner, even though I burned the rice and blamed the pot. Because you ask for what you want until I stop pretending I can’t hear it.” His gaze dropped to the badly folded foil at the counter. “You remember the lemon and the pepper, and you still lose your keys twice a week. I wanted all of it. I still do.”
-
-Coralie’s throat tightened, which was inconvenient but not persuasive by itself.
-
-“Those are reasons,” she said. “They don’t answer what you thought I was.”
-
-“No.” Tomas sat at last. “They don’t.”
-
-Julian finished sweeping and carried the dustpan to the bin. On his return, he lifted the last two chairs onto the bread table. He kept his eyes on the chair legs.
-
-“I can lock the rear door,” he said.
-
-“Please,” Coralie said.
-
-He checked the door, turned off the kitchen light, and collected his coat. At the front entrance he hesitated, visibly searching for something that might release them all from the evening.
-
-Nothing arrived.
-
-“I’ll bring the good coffee next week,” he said.
-
-“Not the dark roast,” Tomas said.
-
-Julian looked at Coralie.
-
-“Not the dark roast,” she agreed.
-
-He left.
-
-The hall felt larger without him, though he had never occupied much space. Tomas checked the stove. Coralie counted the leftover cartons. They worked separately, not performing anger and not pretending it had passed. When Tomas reached for her coat, he held it open low enough that she could guide her wings through the split back herself.
-
-Outside, rain had thinned to a cold mist. Their building stood one block away. On clear nights Coralie sometimes flew that block for the pleasure of landing on their roof, but wet feathers doubled the work, and her left wing had been trembling since the man came back for his cap.
-
-Tomas walked on her right, the side where the pavement narrowed around three overfilled bins. He did not take her elbow. He only moved outward so she had room.
-
-At the corner he said, “Were any of my guesses close?”
-
-Coralie watched rain bead on the barbs of her outer feathers. “Close in appearance.”
-
-He waited.
-
-“Not in flight.” She tucked the wing in before it struck a signpost. “The wings do the work, but they aren’t all of it. If I’m emptied out, muscle won’t get me off the ground.”
-
-“Emptied out how?”
-
-“I don’t have a way to say that yet.”
-
-“All right.” After half a block he asked, “Does anything help?”
-
-“Quiet first. Then hot tea.”
-
-He nodded.
-
-In their entryway, Tomas turned on the lamp and went past the kettle without touching it. Coralie hung her coat, took the wooden comb from the shelf, and held it out to him.
-
-He accepted it by the handle. “Long feathers?”
-
-She opened her left wing across the room, leaving him just enough space to kneel beside it.
-
-“Start at the outside,” she said.
+She laughed, and I felt myself smile. It came a little late this time. I had to hear the joke first.

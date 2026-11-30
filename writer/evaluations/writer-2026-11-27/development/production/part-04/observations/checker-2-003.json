@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": []\n  },\n  \"s002\": {\n    \"clash\": []\n  },\n  \"s003\": {\n    \"clash\": [\n      \"At the first killing, the narrator waits on “his porch” for Frank to undo the chain before killing him “in his kitchen.” At the final killing, the narrator is upstairs in Frank’s house but sees that same porch “across the street.”\"\n    ]\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea4-3da8-7180-b459-110c90e1f33c",
+  "duration_ms": 7195,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "2bfc15a4f11eabf85678f9d12eefe3af4d2fe7a5237480172db1cf910f1f0074",
+  "started_utc": "2026-11-27T20:13:29+00:00",
+  "finished_utc": "2026-11-27T20:13:36+00:00"
+}

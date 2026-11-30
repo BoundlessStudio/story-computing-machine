@@ -1,391 +1,123 @@
----
-title: "Sakura-Hearted"
-slug: "sakura-hearted"
-created: 2026-09-07
-created-at: 2026-09-07T18:29:52-04:00
-canon: false
----
+My wife shot my coffee cup before it hit the kitchen floor.
 
-# Sakura-Hearted
+There was a pink flash. The cup reappeared on the counter, and its twin dropped neatly into the wastebasket beneath my elbow.
 
-A small ringed planet was in the coat cupboard, occupying the hook I used for my jacket.
+“Were you waiting for me to do that?”
 
-I stood in our doorway with the anniversary flowers. The planet turned slowly, its cardboard rings almost brushing my chin. Beyond it, somebody had draped a sheet across the entrance to the sitting room.
+“Yes,” said Nell.
 
-“Celestine?”
+“How long?”
 
-“Just a moment, darling.”
+“Since Tuesday.”
 
-Her voice came from behind the sheet. There was a click, followed by a noise like a teaspoon striking a cup, and then my wife appeared with something pink in her hand.
+It was Friday. She took my cup to the sink and warmed it again under the tap. She always did that before she poured my coffee. By her calculations it bought us another two minutes at the kitchen table before I had to put my uniform on.
 
-She took one look at the cupboard. “Oh. That's where you went.”
+The raygun was sakura pink, with a little round sight and a grip small enough to disappear in Nell’s gloved hand. She wore her white opera gloves clear to the elbow, even at breakfast. Nell showed me how it worked while I buttered the toast. There was a little blue crown on the side of each cup. She’d hit the crown on the spare while it sat on the counter. When she hit the matching crown on my falling cup, the two traded places. They traded whatever motion they had, too. Mine took the spare’s place and sat still. The spare took over where mine had left off and fell the rest of the way into the wastebasket.
 
-The thing in her hand was a raygun, sakura pink, with a little silver muzzle and a dial beneath her thumb. It rested easily in one white-gloved hand. She aimed at a disc underneath the planet; a thread of pink light connected them, and the planet backed out of my way. With a small, careful turn of her wrist she guided it along the ceiling toward the kitchen.
+“Does it have to be absolutely identical?”
 
-“That's new,” I said.
+“Same factory pattern. The chip in yours makes no difference.”
 
-“Yes.” She let go of the trigger. The planet stayed overhead. “Hello.”
+“Could you do my uniform and something with a less embarrassing hat?”
 
-She came close enough to kiss me, then stayed there for a second kiss while I tried to put my free arm around her without crushing the flowers. She smelled faintly of the orange soap we kept by the workshop sink.
+“You’d have to find a second hat like that.”
 
-“You're early,” she said against my cheek.
+We looked at the hat.
 
-“I left early.”
+“Let’s have breakfast,” I said.
 
-“For me?”
+Our house had once been a cable ferry. The city sold the old cabins as it retired them, and we’d bought Number Fourteen and settled it in a cradle at the end of the west pier. Nell put in a kitchen and a workshop. I put in a shelf that fell down on our first anniversary, precisely as she took the cake out of the oven. For our second anniversary she made me a level with a little brass plaque that said *I believe in you*.
 
-“Entirely for you. I nearly left these on the tram in the hurry.”
+We were still at the table when the ferry alarm went off.
 
-I held out the flowers. She brought them to her face, paper crackling against the white circle of her belt buckle. For a moment all I could see above them was her brown hair pinned up behind a white headband. Then she lowered them, smiling.
+I knew the sound. I worked dispatch. Three short bells meant a cabin had lost its main hanger and was riding on the safety strap. In training they’d shown us a photograph of a strap that had held for eleven minutes. Nobody had asked to see a photograph of the shortest.
 
-“I love that you always choose the untidy ones.”
+Through our kitchen window I could see the morning ferry hanging over the bay. It was tilted toward us, its windows full of coats and faces. A man in a yellow scarf had both palms pressed against the glass.
 
-“They looked cheerful.”
+I got the radio off its charger.
 
-“They are.” She passed me the raygun so she could loosen the paper. “Will you hang up your coat? Dinner can wait, but I can't.”
+“West pier to Nine. How many aboard?”
 
-I hung up my coat. I also looked at her. She wore a pink dress with a white front panel and a high collar, shaped like the clothes in old advertisements for holidays on the moon. Her white opera gloves reached her elbows; the broad white cinch belt drew in the dress, and below its short hem her white go-go boots rose to her knees. She had several dresses in that hopeful old style. This one was new, with a little circular opening at the throat that made me want to put my mouth there.
+“Twenty-two,” the steward said. Then she said, very quietly, “Oh, it’s making a noise.”
 
-She caught me looking and ran a gloved finger down the front of the skirt.
+Nell came to the window beside me. She’d dressed for breakfast in a blue dress with a stiff, flared skirt, and the white belt she liked with the big round buckle. She was still carrying the raygun.
 
-“I finished it yesterday.”
+“Can they get a rescue carriage to it?” she asked.
 
-“You made the whole outfit?”
+I watched the cable jump. “They’d have to send it down the same line.”
 
-“The dress. The boots I bought.”
+Nell looked at the ferry. Then she looked down at our kitchen floor.
 
-I leaned in to kiss her just above the collar. She tilted her head to make room.
+I understood a second after she did.
 
-“Happy anniversary,” I said.
+“Nine and Fourteen came off the same production run,” I said.
 
-“Happy anniversary, sweetheart.”
+She nodded. Her eyes went to the workshop door. On the frame were the pencil marks her father had made while he helped us fit it, including one at the very top that said *Nell, in those boots*. She touched the frame as she went past it.
 
-Behind her, the planet gently bumped the kitchen doorframe.
+“Get outside, Eddie.”
 
-She took back the raygun, tipped the planet to clear the doorway, and lowered it onto the kitchen counter.
+I followed her onto the pier. She turned and fired once at the brass plate on the bottom lip of the cabin, just below our front door. A pink ring lit up around the number fourteen.
 
-“I tested that path without the rings,” she said. She glanced back at me. “You'd think I'd remember. I only put them on this afternoon.”
+“Will their door fit the landing?” I asked.
 
-She laid the flowers beside it and took my hand.
+“You drew me that landing.”
 
-***
+“I wanted to know if you remembered.”
 
-Celestine pulled the sheet aside. Beyond it stood the moon ride.
+“I remember you drawing it on the back of our marriage certificate.”
 
-For a few seconds I had no words at all. The pointed nose, the cloudy bubble windscreen, the two red seats: I knew every one of them. A blue comet curled along its side, worn almost to silver beneath the boarding step. On the left seat, a repair ran diagonally across the upholstery. I had caught a trouser button on that seam ten years ago.
+“It was the only paper in the house big enough.”
 
-I put my hand on it.
+She gave me a quick, startled laugh. Then she took my hand.
 
-“You found it.”
+“I’m going to trade it,” she said.
 
-Celestine stood beside me with the folded sheet over her arm.
+I squeezed her fingers. “I know.”
 
-“The amusement hall sold its equipment. I saw a photograph in the listings.”
+We went along the pier until we could see the ferry’s underside. The wind lifted the hem of Nell’s skirt. Her white knee-high boots slipped on the wet boards, and she let go of my hand to catch the rail. She raised the gun. From where we stood, the safety strap ran right across Nine’s brass plate.
 
-“But that was months ago.”
+“When it breaks, I can see the number,” she said. “How far before the cabin goes below the pier?”
 
-“Yes.”
+“About twelve feet.”
 
-I looked at her. She pressed her lips together, containing a smile, and nodded.
+She rested her wrist on the rail. I’d watched her thread a needle on a moving tram. I’d seen her take a watch apart in a dark cinema because the ticking was bothering the woman in the next seat. Her hand shook now.
 
-For months I had accepted that the closed-off end of her workshop contained a drying cabinet. We shared the apartment, and I knew the sounds of her work: the whir of a lathe, the little descending note she hummed while looking for a tool. Apparently I did not know the sounds of a moon ride being rebuilt in sections.
+From the radio came a thin, furious voice. “I want my dad.”
 
-“You said there were trays drying in there.”
+I pressed the button. “This is Eddie at the west pier. Can everybody sit on the floor for me?”
 
-“There were. I put the small parts on trays.”
+The thin voice said, “It’s dirty.”
 
-I laughed, and she leaned against my arm, pleased with herself.
+“I know. I’ve been telling them for years.”
 
-The machine sat on a broad rubber mat between our round window and the bookcase. Its motor housing had been polished; a power lead ran neatly along the skirting board. Above it hung a pale paper moon and several smaller planets, each with a receiver disc tucked underneath. Our orange egg chair had moved into the far corner. The dining table was set for two, though I could barely see it past a green globe.
+There was a little snort over the radio. Then the steward said, “All right, down we go,” and I could hear her moving along the cabin, asking people to make room.
 
-“Does it still do the voice?” I asked.
+Nell shifted her hand on the rail until her little finger hooked around mine. I held it as still as I could.
 
-“Oh, yes.”
+The strap broke with a sound like a spade hitting stone.
 
-“And the terrible landing?”
+For a fraction of a second I could read the number on the belly of the ferry. Pink light caught on the brass. Behind us the cradle creaked under the weight of a cabin and twenty-two people. In the quiet that followed I heard the cabin door slide open and an umbrella clatter down our landing steps.
 
-“A gentler version. I replaced the worn cam.”
+Out past the rail, our kitchen window went by. I saw the toast hanging an inch above the breakfast table and the yellow curtains Nell had hemmed by hand. Then Fourteen struck the bay, and the water came up white.
 
-I crouched to look through a grille. Inside, everything was clean brass and neat wiring. As I stood, I noticed the chrome bands around her little raygun. Rings like those, no bigger than shirt buttons, had been scattered across her bench that morning.
+Nell kept her wrist on the rail until I said her name.
 
-I pointed to them. “Were these the rings on your bench?”
+We went back together. The steward stood in the open doorway. A little girl in green tights came out first, walking stiff-legged because she’d skinned both knees on the floor. Nell knelt on the wet boards in her good dress and let the girl put both arms around her neck. The man in the yellow scarf came after her. He stepped around us and sat down on the pier and started to cry.
 
-She followed my finger. “Yes. They make the beam now. The old emitter was the size of a toaster.”
+By the time the last passenger was off, the neighbors had come down with blankets and coats. Someone put a blanket over Nell’s shoulders. She pulled half of it across mine.
 
-She turned the pink body in her palm. A charge needle rested just short of full.
+“I left your anniversary level on the shelf,” I said.
 
-“How much can it lift?”
+She leaned her forehead against my cheek. “You put the shelf back up?”
 
-“Three kilos on one disc. It reaches about as far as our kitchen.”
+“Last Sunday.”
 
-I put a hand on the ride's nose. “So this is beyond it.”
+“I saw.”
 
-“Very much.” She tapped the motor housing with her boot. “We stay on the floor.”
+“It held all week.”
 
-I was thirty-eight, she was thirty-six, and it had been eight years since we had promised to grow old together. I had expected flowers, dinner, and a long evening with her feet in my lap. Instead I was looking for the coin slot on a machine I remembered being embarrassingly excited to board at twenty-eight.
+“I know, darling.”
 
-Celestine lifted a saucer from the table. It held a heap of old square coins.
+That evening our neighbor lent us her kitchen. There were two mugs on the draining board, one with violets and one with a cartoon duck. Nell picked up the duck and ran it under the hot tap.
 
-“I've been saving these too.”
-
-***
-
-Getting in required a preliminary discussion about whose knee went where.
-
-The seats had been designed for two adults who were better at sitting upright than we were. I climbed in first and promptly discovered that the steering wheel left room for my legs only if I kept both feet together. Celestine stepped onto the running board, one gloved hand on my shoulder, and settled beside me. The skirt of her dress fanned across the red vinyl. I could feel the edge of her belt against my elbow.
-
-“Comfortable?” she asked.
-
-“Extremely.”
-
-She looked down at my knees.
-
-“Mostly,” I said.
-
-She laid her hand over mine and squeezed it. Then she turned the raygun's dial to a little clock symbol.
-
-“That lets the coin timer start the scenery,” she said. “Ready?”
-
-I nodded, and she put a coin in the slot.
-
-A bell rang. Somewhere under us a relay clacked, and the room lights dimmed. The nose rose a little; the ride began to turn slowly on its base. We were still a few inches above the rug, but the familiar forward tilt sent an absurd little thrill through my stomach.
-
-“WELCOME, TRAVELLERS,” said the old recording. “THE MOON AWAITS!”
-
-“Oh, that's him.”
-
-“I thought you'd like to hear him again.”
-
-“You've even kept the crackle.”
-
-“I tried cleaning the sound. It didn't seem right.”
-
-The receiver discs flashed, and the suspended models started along their programmed paths. A blue planet drifted across the window. Pinpoints of light shone through its painted shell onto her glove.
-
-“You're going to miss something,” she said.
-
-“What?”
-
-“On your left.”
-
-I turned too late. Whatever it was had passed behind my seat, and there was now a large green sphere where my view of the bookcase ought to have been.
-
-“Was that the moon?”
-
-“No. The moon comes last.”
-
-“Last time I didn't see it either.”
-
-“Last time you were trying to get your sleeve out of my drink.”
-
-I remembered fizzy orange soaking into my cuff. I also remembered explaining that I never normally spilled things, while attempting to retrieve a straw from under her boot.
-
-“You put the cup in the seat.”
-
-“There wasn't a holder.”
-
-“I'd offered to hold it.”
-
-“You were holding the other one.” She began to laugh. “And trying to steer.”
-
-“The wheel turned. I felt that implied a responsibility.”
-
-Her laughter came in quiet breaths against my shoulder. The ride dipped and I put an arm around her, which was much easier now than it had been ten years earlier, even in the cramped seat. Back then I'd asked whether she was having a good time every few minutes. She had always said yes. I had needed at least six confirmations before beginning to believe her.
-
-“PREPARE FOR THE WONDERS OF THE LUNAR SURFACE!”
-
-She raised her head. “Oh, look, here it—”
-
-The mechanism clicked off. The nose settled and the room lights brightened. A small moon coasted to a stop beside the window, showing us its plain back.
-
-We sat still.
-
-“How long was that?” I asked.
-
-“Ninety seconds.”
-
-“It can't have been.”
-
-“It was ninety seconds then, too.”
-
-I looked at the coin saucer on the table, well beyond my reach.
-
-“May we go again?”
-
-Her smile spread slowly. “As often as you like.”
-
-***
-
-We climbed out to fetch more coins and look at what we'd missed. Celestine used the raygun to turn the nearest globe. It was a small planet whose surface had been divided into eight irregular coloured regions. Beside a silver lake stood a green tent, scarcely taller than my thumbnail.
-
-I bent closer.
-
-“The tent leaked on the other side.”
-
-“I know. I put the good side facing out.”
-
-There were two boots standing upside down on twigs outside it. Behind the tent, beneath an overhang of painted rock, was a tiny red enamel pan.
-
-“You made the pan.”
-
-“It took three tries to get the handle right.”
-
-I wanted to touch it, but my fingertip was nearly as large as the whole campsite. She brought the planet lower and steadied it with her free hand so I could examine it.
-
-On our second anniversary we'd gone camping in a valley advertised as sheltered. The wind had flattened the tent before we'd finished arguing amiably about which way its door should face. We had eaten hot peaches from that pan beneath a rock ledge while our socks dried on our knees. Celestine had fallen asleep with her head in my lap. I remembered being unwilling to move even when my foot went numb.
-
-She had painted the lake the colour it had been after the rain. That was what undid me: the green just beneath the silver.
-
-I bent to kiss the top of her head. Then I kissed her temple, and she set the planet hovering so she could turn toward me.
-
-“Good?” she asked softly.
-
-“Yes. Very good.”
-
-I held her for a while. The raygun rested cool against my back in her hand.
-
-When I let her go, she straightened my collar, though I hadn't noticed anything wrong with it.
-
-“There's one place for each year,” she said. “I couldn't fit the whole hotel on the yellow part, so it has just our balcony.”
-
-“Our enormous balcony.”
-
-“The chair is half over the edge.”
-
-I found it. The chair had three blue legs and one bare silver one, exactly as I remembered. A towel hung from its back, folded into a miniature band of white.
-
-I asked how she had done the towel. It was a sliver of fabric stiffened over a bent wire, she told me, and then she turned the globe toward the next region. I caught her hand. I wanted the long version: the first failed pan, the bad shade of green, the evenings she had sat beneath her work lamp thinking about a wet holiday I had loved.
-
-She grew pink when I said so.
-
-“I liked making it,” she told me. “Sometimes I had to stop because I wanted to come and tell you what I'd remembered.”
-
-“You could have.”
-
-“And spoil it?”
-
-“Possibly worth it. You could have told me about the tent without mentioning the planet.”
-
-“I did. You were brushing your teeth. You said you wanted peaches.”
-
-“I did want peaches.”
-
-“I bought some for tonight.”
-
-She took my hand and led me around the nose of the ride to the kitchen. The ringed planet still sat on the counter where she had left it, squarely in front of the cupboard where we kept the glasses. While she considered the planet, I fetched a bottle from the fridge.
-
-“We could drink straight from this,” I said.
-
-She laughed, put the raygun down, and lifted the planet aside with both hands, holding it by the body so the rings wouldn't bend.
-
-We found two glasses, poured something cold and sparkling, and stood close enough that I had to raise my elbow for her to open a drawer. She found a pair of scissors and trimmed the flowers. I filled their vase, and she stood them in it one at a time. When I went to pick it up, she put her hand over mine.
-
-“Leave it a moment.”
-
-She took a spare receiver disc from beside the sink and clipped it beneath the vase. When she picked up the raygun and squeezed the trigger, the vase rose from the counter, water trembling against the glass. The flowers followed her wrist across the room. She set their path above the little table beside the orange chair, well away from our turning seats.
-
-“Will they stay up?”
-
-“For twenty minutes. Then the disc brings them down, so they need something to land on.”
-
-She moved a book off the table to leave room for the vase.
-
-My flowers hovered in the lamplight, untidier than ever. Beyond our round window, evening traffic slid between the towers, the airliners turning on their landing lights. I kept looking back at the tiny campsite.
-
-Celestine watched me looking around.
-
-“I was going to do it in order,” she admitted. “I had a list.”
-
-“Have I muddled it?”
-
-“A little.” She slipped her fingers into mine. “I like seeing which bits you find.”
-
-***
-
-For the second ride I brought the saucer of coins within reach and put our glasses firmly on the table.
-
-Celestine checked the gun's charge, brought the models back to their starting positions, and returned the dial to the clock symbol. She sat down beside me. This time I made room for her arm before we began.
-
-The bell rang. The recording welcomed us again. Our sitting room darkened, and the blue planet shone above the bookcase.
-
-“There,” she said. “Look now.”
-
-On my left, behind a crescent of white cloud, was a tiny model of our first kitchen. The table had been made too large for the room, just as the real table had been. Our old kettle stood on it. Two little cups, yellow and blue, hung from hooks over the sink.
-
-I turned to her. She was already watching me, and her expression made me forget what I had been about to say. I leaned in.
-
-A green planet passed between our faces.
-
-I kissed painted cardboard.
-
-For an instant I stayed where I was, nose against a mountain. From the other side came a small strangled sound. I sat back to let the planet pass, and Celestine folded against my shoulder, laughing.
-
-“I thought I'd left enough room,” she said.
-
-“Apparently my approach was unanticipated.”
-
-“I planned it while sitting here alone.”
-
-She lifted the raygun and diverted the planet over the back of our seats. Then she put her free hand on my cheek and kissed me properly. Her thumb was soft at the corner of my mouth; the machine carried us slowly around toward the window.
-
-I heard the lunar announcement begin somewhere behind my ear. I did not turn to look.
-
-When the ride stopped, Celestine stayed close, her hand now resting on my chest.
-
-“I wanted that on the first ride,” she said.
-
-“A planet in the face?”
-
-“No.” She rubbed her cheek against mine. “A kiss. Ten years ago, before we got out.”
-
-“You kissed me at the tram stop.”
-
-“I got tired of waiting.”
-
-I drew back enough to see her. “I thought you were being polite all evening.”
-
-“Even when I asked you to come and sit beside me?”
-
-“You said there was room.”
-
-“There was room.”
-
-She looked down at our knees pressed together and began laughing again. I remembered the younger version of myself squeezing into that seat as though any accidental contact would have to be explained in writing. There had been orange fizz all over my sleeve and this lovely quiet woman beside me, and she'd said there was room.
-
-“I was trying very hard,” I said.
-
-“I know, darling.” She smoothed the front of my shirt. “I liked you so much.”
-
-“And then you asked me out again.”
-
-“You were already saying goodnight. I thought you might take a week to ask.”
-
-I remembered that too: her holding the tram door with one elbow to ask whether I was free the next evening, and my nodding from the platform because, after several hours of unnecessary talking, I had briefly lost the ability.
-
-I kissed her forehead.
-
-“What would you like this time?”
-
-“Your arm around me. And another go.”
-
-***
-
-She reset the scenery with a touch of the dial, turned it back to the clock symbol, and set the raygun in the little tray beside her seat. I reached for another coin.
-
-“We still haven't seen the front of the moon,” I said.
-
-“We might.”
-
-“Is there something on it?”
-
-“Yes.”
-
-She tucked herself against me, carefully at first, shifting until her shoulder fitted beneath my arm. I could smell the flowers as they passed above the little table. Her belt buckle caught the light, a brief white circle against the pink of her dress.
-
-“Will you tell me?”
-
-“Later.” She took my hand and drew it a little farther around her. “This is nice.”
-
-I dropped the coin into the slot. The bell sounded; the nose lifted. She rested her head on my shoulder, and I bent mine to touch her hair.
-
-The blue planet passed. So did the little kitchen, and the campsite with its upside-down boots. She settled still closer as the ride turned us toward the window. The paper moon came into view, softly lit, travelling across the dark glass. I saw the beginning of something painted on its face, and then Celestine raised her mouth to mine.
+I picked up the violets and held them under the tap beside hers. We stood there in our socks while the water got hot. There was nowhere either of us had to be, and when I reached over to turn it off, Nell moved her mug aside and put her hand in mine.

@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Ilda’s grandfather says she “lost a front tooth yesterday,” but Ilda remembers that after she swallowed that same tooth, “He made me check every piece of bread we ate for a week.” He could not have spent a week checking with her before his death if she lost it only the day before.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ea9-34bb-7933-a7a2-5948a8f11ffe",
+  "duration_ms": 9171,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8354db3e921348e0c2deb2291228c1cf5fc85d46e49371aa5ba8305ad37320cd",
+  "started_utc": "2026-11-27T20:18:55+00:00",
+  "finished_utc": "2026-11-27T20:19:04+00:00"
+}

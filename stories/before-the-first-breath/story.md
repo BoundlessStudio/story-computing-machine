@@ -1,393 +1,161 @@
----
-title: The World Before Us
-created: 2026-10-24
-canon: false
----
+On her first morning, Iva threw a pebble into the lake. It bounced twice and lay on the surface.
 
-She knew the word for tree. It stood over her, with one branch reaching across the water and another broken short against the sky. She knew that the small hard things among its leaves were fruit. She had never seen either before.
+“Go get it,” said the man beside her.
 
-All around her, people drew breath.
+“You go get it.”
 
-Some sat up. One rolled onto his side and coughed. A woman with silver in her hair began to laugh, stopped to listen to herself, and laughed again.
+He considered this. They had both been alive for about an hour, which was enough time to know that neither of them wanted to go first.
 
-The young woman beneath the tree lay still a little longer. Her body was full of instructions. Her chest rose, her eyelids closed when the light hurt them, her fingers caught the branch she reached for. But when she tried to remember reaching before, there was nothing. No darkness, no journey, no place from which she had come. The attempt stopped at a smooth edge.
+They had woken under a pear tree with twenty-two other people. Some had gray hair. One was small enough to fit in the crook of an arm. Iva knew the words for pear and arm and lake, though she had no memory of hearing anybody say them. She had chosen her name. The man beside her had chosen Sol after losing an argument with the small girl, who had got to Pear first.
 
-She was lying in a shallow hollow lined with grey cloth. Beyond its rim grew grass, flattened in an oval around her body. Similar hollows lay scattered beneath the tree and down the island's gentle slope. People were climbing out of them, pulling on the loose grey garments which had been folded against their sides.
+By noon they had eaten most of the fruit they could reach. Sol put one foot on the lake.
 
-She put hers on. Her hands knew how to find the armholes.
+“Oh,” he said.
 
-A man nearby stood too quickly and went over backwards into the grass. He lay looking at the sky, then raised one hand with its fingers spread.
+“What?”
 
-“That,” he said, “was farther than I expected.”
+“I thought I’d have something better to say if it held.”
 
-She went to help him. His palm was warm.
+It held. Iva followed him.
 
-“Where were you?” she asked.
+Beneath their bare feet stood a city. The lake was so clear that when they crossed the edge of a roof, Iva’s stomach lurched. There were towers down there, and bridges between the towers, and a staircase wide enough to hold everyone she knew side by side. A great arch framed a street that ran all the way up out of the water and became a path into the hills.
 
-“Just there.” He pointed at the hollow.
+On the shore she found a footprint baked into an old clay paving tile. Four long toes pointed outward like the petals of a flower. She put her hand in it. The heel came almost to her elbow.
 
-“Before.”
+“Imagine trying to get one of those out of your mouth,” Sol said.
 
-His smile went away. He sat up carefully this time.
+She looked up at him.
 
-By the time they had all asked one another, the sun stood clear of the eastern ridge. Twenty-nine people occupied the island. They counted twice, because nobody had done it before. There were tall people and short people, pale faces and dark faces, tightly curled hair, hair straight and black, a broad-shouldered man whose beard came in white at the chin. All wore grey. All knew how to speak. None could remember hearing a voice before that morning.
+“Your foot,” he said. “When you say something stupid.”
 
-Their names came when they were asked for them. Nothing followed the names.
+“You’ve been waiting to use that.”
 
-She was Neral. The man who had fallen was Orr. The silver-haired woman was Sivven, and she had counted them.
+“Since breakfast.”
 
-The island was small enough that they could hear one another from opposite shores. A narrow fringe of reeds grew on its southern side. Everywhere else, grass and bare stone met water so still that the tree appeared to stand upon its own branches.
+They followed the path uphill. Green valleys opened on either side of the ridge, with mountains beyond them and white birds turning in the air. Tall stones stood at every bend. Some had words cut into them. Others showed people with broad, petaled feet and arms that forked at the wrist. In one carving two of them were carrying a third between them. The one being carried had its hands up in what Iva could only read as indignation.
 
-Beyond the lake rose green slopes, long valleys opening between them, and mountains with pale snow caught beneath their summits. Neral could see a bird going from one end of the world to the other. It took a long time to reach the nearest ridge.
+At the top of the ridge they found a stone house with a single room. A bronze hand stuck out of the wall, palm up. Iva was getting close enough to see how the fingers joined when the hand said, “Oh, good. How many of you woke?”
 
-“Someone else will be here,” Orr said.
+Sol ducked behind her. He was half a head taller.
 
-“Where?”
+“Twenty-four,” Iva said.
 
-He turned slowly, searching the hills. “I don't know.”
+The fingers curled a little. “All of you, then.”
 
-Neral walked to the water. She crouched to look at her face. A dark crescent marked the skin beneath her left eye. She leaned closer to see its edge and found something below her reflection.
+“Did you make us?”
 
-At first she thought the lake had another shore below its surface. A long pale line ran out from the island, crossed by darker lines at regular intervals. Farther down stood two upright forms, with an opening between them large enough to swallow the tree. Behind those, blue with depth, rose a succession of enormous terraces.
+“I helped. I wanted you to have tails. I lost that vote.”
 
-She put a finger in the water. Her face broke into widening rings. The terraces remained.
+Iva had spent the morning learning how to get down from a pear tree. “By how much?”
 
-Orr knelt beside her. He dropped a pebble and watched it fall past the pale line, smaller and smaller, until it settled somewhere they could not see.
+“Everyone else.”
 
-“Who did that?” he asked.
+“Shame,” she said.
 
-He meant the structures. Neral understood him perfectly, although his question had come out in a frightened whisper.
+The hand belonged to someone called Uru. She asked them to put their heads out the window and look below the ridge. In one direction the lake narrowed between two hills. Far down the valley, threads of smoke rose from the soil.
 
-They followed the pale line around the island. On the northern side it rose beneath the water until Neral could touch it with her foot. It was the top of a wall, broad enough to walk along, running towards the nearest shore. Below its outer edge, steps descended into the clear blue. Each step was higher than her waist.
+“Those are springs,” Uru said. “The valley can look after you. It has been getting ready a long time.”
 
-They crossed in single file, the lake first at their knees, then their ankles. Some carried the loose linings of their hollows folded over their arms. The last person took Sivven's hand to climb onto dry land. Behind them, ripples travelled out across the drowned avenue.
+In the other direction a deep stone channel ran from the lake to a gorge. It was dry as a bone. At the foot of the ridge a gate barred the lake end. A shaft ran up the slope from the gate to a wheel beside the house.
 
-No one on the island had made it. No one could remember making anything.
+“Open it before sunset,” Uru said. “Bring everyone to the ridge first.”
 
-***
+“Why before sunset?”
 
-The path began on the shore.
+“Because at sunset the lake will let go. If you open the gate, it will go down the channel. Otherwise it will go down the valley.”
 
-Grass had grown over much of it, but here and there the same pale stone showed through. It curved between low bushes, climbed a hill, vanished behind a spur of rock, and appeared again far above them. Neral looked for footprints in a patch of soft earth. Their own were the only ones.
+Iva looked out at the lake. In the middle, the little island cast a perfect reflection. It was strange to think she had ever been afraid to put her foot on the water.
 
-They found fruit in the bushes. They found cold shade under an overhang, and a shell with a hole through it. Orr held the shell to his eye until Sivven asked whether he could see more that way.
+“What’s holding it still?”
 
-“Less,” he admitted.
+“We are,” Uru said. “Would you like to meet my daughter?”
 
-Their voices travelled strangely in the open country. Sometimes they all spoke at once. Sometimes a silence fell, and every one of them turned at the scrape of a foot.
+She asked Iva to touch the palm. It was warmer than the rest of the room. Through the window, far below, lights came on beneath the water.
 
-By midday they had reached the first difficult stretch. The path ended against a steep face of rock. Above it, six hollows surrounded a shallow depression, then another six, then another. They climbed diagonally towards a ledge.
+They came on in kitchens and on bridges. Gold squares climbed the sides of the towers. In a high room above the wide staircase, someone with petaled feet stood at a table, trying to persuade a very small someone to eat. The small one picked up a piece of food with each of her four hands. Then she dropped all four pieces over the side of her chair, watching the grown one’s face the whole time.
 
-Orr put his feet in the lowest two and stretched for the next.
+Iva laughed. The bronze fingers tightened around hers.
 
-“Too far.”
+“She’s been doing that for nine hundred years,” Uru said. “She still thinks I’m going to catch the fourth one.”
 
-Neral stood back. Some of the hollows faced sideways. Others opened downwards, where a foot would have fallen out of them.
+Across the city, someone opened a door to let rain in. At the foot of the stairs two people made room under a coat for a third. The rain fell and the lights burned, all of it under glass.
 
-“They aren't steps.”
+“We were ill by then,” Uru said. “We had enough time to keep one day. We chose a day when most people were home.”
 
-“Then what are they?”
+“And you?”
 
-She could not answer. They went around, pushing through bushes and helping one another up a short, muddy slope. From the ledge they could see that the hollows continued all the way to the ridge. They had been cut to a pattern. Whatever had used them must have been able to hold on in several places at once.
+“I volunteered to answer questions. I thought there’d be a queue.”
 
-The first monument stood against the sky.
+Sol came to the window. The little girl in the chair had started gathering food again.
 
-It had looked like a crooked pillar from the lake. Up close it was a figure, worn so deeply that only one side remained legible. A broad body hung among six jointed limbs. The ends of the limbs opened into clusters of digits. Its small head was tucked between two high plates which swept backwards over its body.
+“What happens to you when we open the gate?” he asked.
 
-One of its hands rested on a square block. Rain had collected in the hand's central hollow. Neral set her own hand beside it. Hers would have fitted between two of its fingers.
+Uru’s hand lay still in Iva’s.
 
-There were others along the ridge. One had fallen and broken, its stone face turned up among the roots of a bush. Another held something round against its body. A small version of the same many-limbed form clung to the round thing's edge.
+“I was hoping you would spend longer on the tails.”
 
-Orr walked around that one twice.
+Outside, the sun touched the first mountain.
 
-“Could people have made these?”
+Sol ran back for the others. Iva stayed by the window until she saw him reach the island. He slipped on his way up the bank and caught himself on his elbows. Pear came down to meet him, holding something in the skirt she had made out of leaves.
 
-“We could make a shape that wasn't us,” said Sivven.
+“Could we keep some of the water?” Iva asked.
 
-“Then they could have been like us.”
+“We tried bowls,” said Uru. “We tried a pond. The whole city took the whole lake.”
 
-Neral looked down the cliff. Six hollows, six more, six again, fitted the reach of the stone creature's limbs.
+A sound came up through the floor. It was low enough that Iva felt it in the soles of her feet first. Outside, a line scored the lake along the foot of the bank, just where the old street came out of the water.
 
-“They used the path.”
+“Will it hold until they get here?”
 
-Orr followed her gaze. He was quiet after that.
+“It was meant to.”
 
-The route over the mountain was worse. It rose beyond the last monument in a great sweep of sheer stone, with the familiar six-part clusters set widely apart. A low shelf ran beneath an overhang at its base, disappearing under a curtain of trailing stems. Neral crouched on it. There were little dents beneath the growth, filled with soil; above her, the deep six-part holds climbed out of reach. Even Orr did not try them. He threw a stone upwards. It struck far short of the first useful handhold and came rattling down.
+Iva heard the care Uru took with the words.
 
-They made their resting place in a hollow below the ridge. A few people explored towards the next valley. Others went back for more fruit. Someone discovered that the grey cloth from the island could be pulled apart into long, strong strips. Neral sat beside the fallen figure and picked soil from a crease in its hand.
+She ran down to the shore. People were coming across, carrying pears, sticks, the baby, whatever they had decided belonged to them. Sol was at the back with Pear on his hip. The girl still had her skirt gathered in both hands. When Sol was halfway across, the surface of the lake drew a finger’s breadth away from the edge of the paving, then held.
 
-The roots around it were thicker than her arms. A dead root passed through a split in the wrist; a younger one had grown through that root's rotted centre. Under both, the stone had weathered smooth.
+“Keep coming,” Iva called.
 
-She had no memory of yesterday, but there had been enough yesterdays for this.
+One of the gray-haired women stepped across and turned to take the baby. The others passed their things forward. By the time Sol reached the break it was wide enough that he stopped.
 
-Towards evening the mountains darkened. Light gathered along the undersides of the clouds until the whole western sky seemed to be opening over a fire. People stopped what they were doing. Orr came to sit beside her.
+“Put me down,” Pear said.
 
-“Look,” he said, too late. Everyone was looking.
+He set her on her feet. Iva knelt and held out both hands. Pear tipped a pile of flat stones into them, each small enough to fit inside her fist. Iva put them on the paving beside her.
 
-The sun reached a notch in the distant ridge. A bright line flashed across the hand Neral was cleaning.
+“For throwing,” Pear said, and jumped.
 
-It came from the standing monument above them. There was an opening through its square block. Along the opening's upper edge, a narrow polished facet shone clear of the dirt. A chain of pale reflections ran down the cliff towards a dark cleft close to the lake.
+Iva caught her hard against her chest. Behind them came a splash. Sol had jumped short. His fingers hooked the edge and slipped. Iva set Pear down and caught one wrist. Another woman got the other. For a moment his weight pulled both of them forward. Then his knee hit stone and he was scrambling toward them, coughing.
 
-Neral stood. The bright marks were showing a second path.
+“I got your pebble,” he said to Iva.
 
-She could see three turns before the cliff hid the rest.
+His hands were empty. She laughed so hard she had to sit down.
 
-“Tomorrow,” Sivven said.
+They went up the ridge together. The lake gave another low groan, and a flock of birds lifted out of the grass below them. At the stone house Iva counted everyone twice. Then she put her hand back in Uru’s.
 
-Orr had already taken a step towards it. He looked at the descending sun, then at the distance below them, and stepped back.
+“Can I see her again?”
 
-That night, Neral woke at every unfamiliar sound. They were all unfamiliar. Once she heard someone whispering the twenty-nine names, trying to keep them.
+The lights came on in the high room. The little girl looked straight at her mother and opened all four hands. This time Iva watched Uru. She caught the first three pieces against her chest. The fourth went straight down and the child tipped back in her chair, overcome with delight. Uru was laughing too. Iva had missed that the first time.
 
-***
+“Her name was Issa,” Uru said.
 
-In the morning, six of them helped Neral and Orr down the first part of the cliff. Where the holds stretched beyond a human reach, they used the cloth strips. Where the old route passed around an overhang, they found a narrow shelf below it and shuffled along with their backs against the rock.
+Below the city lights a dark seam was spreading toward the dam. Iva could see the green valley through the far window of the house. Some of the people who had just learned to walk were standing there looking down into it. Sol was holding the baby. He had tucked its cold feet against his belly.
 
-They had agreed that two would go into the passage. The others would wait above until afternoon, then return to the ridge. Sivven made Orr repeat that part.
+“I’ll tell them about Issa,” Iva said.
 
-“I heard you.”
+“Tell them I caught three.”
 
-“You were looking over the edge.”
+Iva went out to the wheel. Sol passed the baby to the gray-haired woman and set his shoulder beside hers. It stuck at first. Then something dropped inside the wall with a clank, and the spokes rolled smoothly through their hands.
 
-“I can do both.”
+The gate rose.
 
-“Repeat it.”
+From all the way up on the ridge, Iva could hear the first rush of water through it. A wave went out across the lake. It reached the city and the gold windows broke into long trembling lines. For a moment the window of the high room burned brightest. Then it went dark.
 
-He did.
+Water thundered down the channel. Everyone crowded onto the ridge to watch it fill the gorge. The setting sun caught the spray and for a little while they could see every color they had words for.
 
-The entrance lay well above the lake. Inside, the passage descended in a long curve. Daylight followed them through a series of slanting shafts, changing from white to green as they went lower. Water trembled somewhere overhead. Eventually Neral looked up through a broad, cloudy pane and saw fish passing across the sky.
+By dusk the tops of the towers stood out of the water. The pear tree was still there on its hill, its roots going down into the roof of a building with blue tiles. In the valley below, where they would sleep, the springs ran clear.
 
-She stopped so abruptly that Orr bumped into her.
+Pear found Iva on the bank and gave her one of the flat stones. Iva showed her how she had thrown the first one that morning. It hit the lake and sank. Rings spread out from the place it had gone in.
 
-They were under the lake.
+“Did you see?” Pear said.
 
-Beyond the pane lay the avenue they had seen from the island. Its enormous steps went down between buildings with open arches high in their walls. Roofs had fallen in. Long plants drifted through the empty rooms. A tree trunk, silver and stripped of branches, lay against a tower.
+“Yes,” said Iva.
 
-The passage continued into a building whose lower chambers remained dry. Here the holds ran across walls and around doorways. Broad resting surfaces projected at different heights. Some had been polished into shallow curves by bodies settling on them again and again.
-
-Nothing was at the right height. Nothing offered a place for two feet and two hands.
-
-Orr climbed onto a low shelf. He had to haul the rest of himself up after his shoulders. Above him a smaller shelf projected from the wall, with six shallow depressions surrounding its centre. A little object lay in one of them.
-
-He brought it down.
-
-It was a ring of dark metal, with six flexible spokes joined to a bright bead. When he turned it, the bead ran around the ring. Neral took one spoke, Orr another. The bead darted between them and made a clear, ridiculous chirping sound.
-
-Both of them startled. Orr let go.
-
-The bead stopped.
-
-He looked at the shelf again. There were more little objects on it, within easy reach of something much smaller than the figures outside.
-
-Neral turned the ring once more, gently.
-
-They left it where they had found it.
-
-Farther in, the walls changed. The great climbing holds continued overhead, but below them stood rows of narrow platforms. Twenty-nine, arranged around a central shaft.
-
-Each platform had a shallow hollow, rounded at one end, widening below it, then narrowing to two long channels.
-
-Orr lay down in one before Neral could stop him.
-
-His head fitted the round end. His shoulders settled into the wider space. His legs filled the channels.
-
-He sat up at once.
-
-The grey lining had come away from the platform with him. It was the same cloth as his garment.
-
-For a while neither spoke.
-
-Near the foot of each hollow stood a cluster of delicate tubes. Most had broken. One remained attached to a soft cap, with branching threads inside it, and Neral found herself touching the back of her head. There was a little ridge beneath her hair, no longer than the tip of her finger.
-
-Orr had one too.
-
-“Beds,” he said.
-
-“Perhaps.”
-
-“What else would fit like that?”
-
-Neral looked at the tubes.
-
-Orr got off the platform.
-
-At the room's centre they found a model of the lake. Buildings rose around an open basin. Where their island should have been stood a low, round roof. Twenty-nine shapes lay beneath it in a circle. A narrow shaft joined the roof to the room in which they stood.
-
-The real shaft above them was closed. Roots had found their way through its upper seams; several had been pulled apart, showing wet white ends.
-
-Neral imagined the hollow she had woken in travelling upwards through the dark. She could not make that imagined journey turn into a memory.
-
-“They put us here,” Orr said.
-
-She looked at the great climbing holds above the beds. “Or they found us.”
-
-“What would they want with us?”
-
-She had no answer for that either.
-
-Beside the model lay several short cylinders in a fitted rack. Some had cracked. One remained whole, translucent, wound through with lines finer than hair. Neral lifted it carefully. Six grooves circled its base.
-
-In the weak green light, something seemed to move inside it. She held it up to a shaft of daylight. Fragments crossed her palm: part of a limb, a black curve, a scatter of white. She turned the cylinder. They slid across one another, all their separate pieces superimposed.
-
-“Broken?” Orr asked.
-
-On the model, at the edge of the basin, stood a little version of the ridge monument. Its square block held a socket surrounded by six channels.
-
-Neral set the cylinder beside it. The shapes matched.
-
-“I think it needs the thing above.”
-
-They wrapped it in a strip of grey cloth. Orr carried it against his chest on the way out. At the difficult places he passed it up to Neral, and she passed it back when his feet were secure.
-
-Their companions were still on the ledge when they emerged.
-
-Sivven had come down to wait with them. Her face changed at the sight of the bundle.
-
-“What is it?”
-
-“Something we can't see yet,” Neral said.
-
-***
-
-They told the others about the rooms, the ring that chirped, the narrow hollows beneath the island. People asked them to describe the hollows again. Several touched the small ridges beneath their hair.
-
-The man with the white beard wanted to know whether anyone had been in the city.
-
-“No one we saw.”
-
-“Could they still be there?”
-
-Neral looked at the figures along the ridge. For the first time she wished she had looked behind more doors.
-
-They brought the cylinder to the standing monument. Orr climbed onto its square block and cleared the earth from the socket. Beneath the dirt was a ring of dark metal. The cylinder fitted it.
-
-Nothing happened.
-
-“It fits,” Orr said, defending it.
-
-Sivven looked through the opening towards the western mountains. “It isn't evening.”
-
-Waiting was harder than the climb. Neral went back to the mountain route, then returned. She ate without tasting much. Clouds gathered beyond the peaks and she watched their edges, afraid that the light would fail them.
-
-At last the sun came beneath the clouds.
-
-Gold spread over the slopes. The aperture in the stone brightened, and the cylinder inside it began to turn. Neral heard a series of small, dry clicks.
-
-A red limb reached across the valley.
-
-People cried out and stumbled backwards. Orr dropped from the block. The limb passed through a standing figure and disappeared. Another appeared beside it, then a broad body, then the small head sheltered beneath a fan of golden plates.
-
-The creature stood upon the opposite slope, taller than the trees.
-
-It moved one of its lower hands, shifting its weight. Two other hands held a smooth slab on which a smaller creature lay kicking all six limbs. Another small one clambered onto the adult's back, caught a plate, slipped, and was caught without the adult turning its head.
-
-Sivven gave a short, startled laugh.
-
-The little creature on the slab was holding a ring. A bright bead ran around its edge.
-
-Neral felt the sound of it again in her fingers.
-
-The scene changed. Light ran over the grass in broad, broken sheets. The great avenue appeared dry beneath a sky streaked with unfamiliar pale bands. Hundreds of the six-limbed people climbed its terraces. They moved easily along walls which had seemed sheer to Neral. They carried folded materials, bowls, young ones. One stopped above a doorway and bent down to touch another's face.
-
-For a few moments, the lake and the drowned city occupied the same place. The water shone through bodies going about their day.
-
-Then there were fewer of them.
-
-The pictures came in fragments. A hall full of empty resting places. People wearing rigid shells over their small heads. One reached for a climbing hold, but its fingers slid open again. Another came down the wall to brace its body from below. A tree with bare black branches. Rows of plants beneath glass, tended by figures whose movements grew slower as the images changed.
-
-Something had happened to their world. Neral could see its effects without understanding its cause. She wanted the cylinder to stop, to return to the crowded avenue. It kept turning.
-
-Now a room appeared which she knew.
-
-The platforms around the central shaft were new. Their surfaces gleamed. A six-handed figure lowered a vessel towards one hollow. Inside the vessel floated a small curved body, pale against its red hands.
-
-The body had two arms. Two legs.
-
-Orr made a sound beside her.
-
-Another image: the body larger, still curled, its closed face turning slowly in clear fluid. Fine threads branched around its head. On a surface above it, pictures succeeded one another. A tree. A stone. A hand. Marks beneath each, which Neral found she could read.
-
-Then a fully grown woman lay in the hollow, eyes shut. Tubes joined her to the platform. The figure above her drew one enormous finger along her palm, opening the little fingers one by one, examining them with care.
-
-The woman had a dark crescent beneath her left eye.
-
-Neral touched her own face.
-
-She had seen that mark in the lake.
-
-Around her, people began to move closer to the monument. The white-bearded man came until his shoulder touched hers. Nobody tried to speak over the images.
-
-The figures in the room changed. One had a cracked plate, another a white band around its middle. Their great hands fitted tubes, adjusted the narrow platforms, held the sleeping heads. One carried a second towards the door. Later the one with the cracked plate worked alone.
-
-It stopped beside Neral's hollow. Four hands held the platform. A fifth rested over her chest, broad enough to cover her from shoulder to shoulder.
-
-The sixth reached towards something outside the image.
-
-For an instant the creature's small face turned towards them. Neral saw two dark eyes beneath the plates. Then the room was empty.
-
-Only the sleeping humans remained.
-
-The picture held long enough for her to count the hollows.
-
-Twenty-nine.
-
-Above the real lake the clouds burned orange and rose. Wind passed over the ridge, lifting the loose edges of their clothes. Neral looked down at the water. A whole city lay there, under the rippled gold. Its doorways had led into homes. Its high shelves had held toys.
-
-Orr's hand found hers. He gripped it hard, watching the empty room.
-
-The sun went into the ridge. The image of the room thinned, its platforms filled with distant grass, and it was gone.
-
-The cylinder clicked once and stopped.
-
-They stood together in the afterlight. Far below, a bird skimmed the lake, cutting a line across the last bright water.
-
-Neral let go of Orr's hand and put her own against the stone hand beside her. Her fingers fitted between two of its fingers.
-
-She looked towards the mountain. The dirt-filled marks beneath the low overhang had seemed like little scars in the stone. She had been looking upwards, measuring the enormous reach they could never make. The little dents had been much closer together than the old holds.
-
-“They made the beds to fit us,” she said. She pointed to the low overhang. “What if there's a path for us under there?”
-
-“We can look,” Sivven said.
-
-They stayed until the first stars appeared. Before they went down to their resting place, Orr lifted the cylinder from its socket and wrapped it again in the grey cloth. When Neral woke in the night, he was asleep with the bundle held in the crook of one arm.
-
-***
-
-In the morning they went to the mountain.
-
-Orr carried the cylinder back to the monument before they left. He put it in its socket and stayed there a moment, his hand resting on the stone. The rest waited for him.
-
-At the cliff, Neral knelt beneath the overhang. Sivven held her by the waist while she leaned out and pushed aside a curtain of trailing stems.
-
-Her fingers found a hollow.
-
-She cleared the soil from it. It was worn by weather, a little rough along one edge, and just large enough for her hand. No ring of six surrounded it.
-
-The next lay within easy reach.
-
-She set her foot, lifted herself onto the low shelf, and turned beneath the great climbing holds. Her heart began to beat harder. The lake opened below her. For a moment she could see the island, its single tree, the small pale hollows among the grass.
-
-Around the turn, the shelf widened. An opening broke the rock behind a tangle of leaves. Light showed through at the far end. She stepped inside and pushed her way forward until the leaves parted against her face.
-
-On the other side, the mountain fell away into green country.
-
-A valley opened, then another beyond it, vast slopes blue with distance. Snow shone above the clouds. Down on a far ridge stood a line of crooked stone figures, so small from here that she would once have mistaken them for broken rock.
-
-Sivven came through behind her, then Orr. One by one, the others emerged into the morning. The man with the white beard stood with both hands on his head, looking out.
-
-After a while he turned to look back through the passage.
-
-“We'll be able to go back?”
-
-“Yes,” Neral said.
-
-“I keep thinking of the doors under the lake.”
-
-“So do I.”
-
-The path descended from the passage. Grass grew across its centre. Where it met a steep patch of rock, the great six-part clusters continued upwards, and beneath them, close together, ran the smaller holds.
-
-Neral waited until all twenty-nine had crossed. Behind them the lake lay hidden by the mountain, but she could still feel its shape: the island above the sleeping chambers, the empty homes, the little ring left on its shelf.
-
-Orr went ahead a few paces. He turned to see whether she was coming.
-
-She followed him. Before them the ancient path curved out of sight, keeping, wherever the rock rose steeply, the measure of a human hand.
+They watched the rings until they reached the shore. Then Pear went to fetch everybody, and while they were coming down through the grass, Iva began to think how she would tell it. She would have to show them four hands with two. Sol could help. She would give him the fourth piece and tell him to wait until everybody was looking.

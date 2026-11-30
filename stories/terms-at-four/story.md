@@ -1,401 +1,155 @@
----
-title: "Terms at Four"
-slug: "terms-at-four"
-created: 2026-08-14
-created-at: 2026-08-14T07:42:00-04:00
-canon: false
----
+Nell had baked a pear pie because I’d told her once, in February, that pear was my favorite. I’d spent most of the tea party trying to decide whether this meant she liked me. Meanwhile I’d finished two slices of lemon cake, three ginger cookies, and enough tea to make my hands shake even before the Prime Minister called.
 
-# Terms at Four
+Her phone was on the table. She tapped the speaker with one floury knuckle.
 
-At four precisely, she opened the door with a tea towel over one shoulder and said, “You’re early.”
+“Miss Finch,” said a voice I’d last heard opening a children’s hospital. “The government will meet your demands if you disarm the satellite and release the hostages.”
 
-Your watch said four precisely too, but arguing about clocks had once consumed eleven minutes of a design review, so you stepped inside.
+Nell covered the microphone.
 
-“I brought nothing,” you said.
+“Would you mind pouring me some more tea?”
 
-“That was the instruction.” She took your coat. “Shoes may stay on. The kitchen tile is cold.”
+I poured it into the sugar bowl.
 
-At thirty-four, your former colleague had made herself cute with the same deliberation she once brought to fault trees: a soft green cardigan, a silver barrette shaped like two leaves, and round spectacles that kept slipping a little down her nose. Nothing about her suggested a child. She was a grown woman with a mortgage, a doctorate, and, until seven months ago, senior authority over an orbital defense platform. The effect was charming. It was also, because you knew her, a warning that she had planned the afternoon down to the teaspoons.
+She looked down. “That’s all right. I take sugar.”
 
-The table confirmed it. A white pot wore a quilted cozy. Beside it waited a smaller pot of jasmine green tea, a squat pot of smoked tea, a three-layer cake glazed pale pink, two plates of cookies, and a deep pie dish under a folded cloth. The room smelled of butter, baked apples, and warm dust from an overworked electronics rack.
+Then she said into the phone, “Put both ferries on the launch schedule and give me the flight numbers.”
 
-“You made too much.”
+“We’ll issue the order as soon as we have confirmation.”
 
-“You always say that before eating enough for three.”
+“I’ve got an order on my fridge that says my brother was evacuated at noon.”
 
-“I said it once.”
+There was a silence. Nell ended the call.
 
-“At the winter calibration.” She indicated your old chair, facing the window. “Black tea first?”
+Through the tracking station’s kitchen window I could see the white dishes, all tilted toward the same patch of sky. Nell had grown up on Kestrel, the old orbital shipyard. Whenever I asked about it, she told me things like how you could make a little kid laugh for twenty minutes by letting go of an orange. I knew her brother still lived there with their aunt. I knew there had been a fire that morning. The radio in my van had said the evacuation was complete.
 
-That was how she had done the tea round in the control room: not *tea?* but *black tea first?*, as if the only uncertainty concerned sequence. You sat. Between the sugar bowl and a vase of small white flowers, a pane of dark glass showed a blue curve, three lines of figures, and a pulsing amber square.
+“How many people are still up there?”
 
-You did not touch the cup she poured.
+“One hundred and twelve.”
 
-“Is that live?”
+I set down the teapot.
 
-She settled opposite you. “Have a cookie.”
+“And how many hostages?”
 
-“Is it live?”
+“Three.”
 
-“Yes.”
+“Are there any other numbers I should know?”
 
-The amber square pulsed at the old command cadence. Five seconds lit, two seconds dark. You had watched it through tests, budget hearings, and the all-night argument that ended with your resignation. The figures beside it reported an armed control lattice in orbit and a valid targeting key.
+“Eleven minutes left to launch,” she said. “Then the ferries have to wait another orbit. Kestrel’s got maybe forty minutes of air.”
 
-She nudged the nearer plate toward you. The cookies were little rounds, their edges browned evenly, each pressed with the back of a fork.
+I looked at the pie. She’d cut little pears out of the leftover pastry and laid them around the crust.
 
-“Those are the salt ones,” she said. “The sugared ones are by your elbow.”
+“When did you do all this?”
 
-“You armed it.”
+“The pie was this morning. The hostages were at two.”
 
-“They armed it. I retained the session.”
+A thump came from below us. Nell shut her eyes.
 
-“It’s armed. Whoever did it, it’s up there armed, and you’re pouring milk.”
+“That’ll be Mr. Vale. I told him I’d bring him some cake.”
 
-For the first time she missed a serving cue. The milk jug remained in her hand after your cup was the right color.
+Flight Director Vale was sitting on a stack of copier paper in the records room with the transport minister and a woman from the station’s legal office. They had a jug of water, three mugs, and a bucket that all four of us made an effort to look past. Vale got up when I came in with the cake.
 
-“Six members of the security detail are in the lower training suite at the operations annex,” she said. “The locks answer to the same session. They have water, ventilation, and a toilet. No one has been injured.”
+“Has she done it?”
 
-The tea touched your tongue before you understood you had picked it up. Hot, strong, exactly enough milk. You put it down.
+“Done what?”
 
-“Show me.”
+He searched my face for a second. “She’s aimed a debris-clearing satellite at Parliament.”
 
-She woke a second pane. A wide room appeared under flat ceiling lights. Six adults sat or paced within its white boundary lines. Two wore jackets over formal clothes; four wore the dark uniform of state security. No restraints. One person struck the sealed door with the heel of a hand, stopped, and looked directly into the ceiling camera.
+I’d seen pictures of a satellite like that slicing a dead freighter into pieces small enough to burn up in the atmosphere. The freighter had been the size of my street.
 
-The absurdity did not soften anything. She had baked a cake and taken six hostages. Above weather and traffic, a machine the two of you had helped design held an armed key.
+“She says you need two ferries,” I said.
 
-“Live challenge,” you said.
+“We do.”
 
-She pushed the pane across the table.
+“Then why haven’t you sent them?”
 
-You opened the verifier and chose a random phrase from its list. “Ask the person nearest the camera to repeat *violet cup, nineteen*, then hold up both hands.”
+Vale looked at the minister. The minister looked at the cake.
 
-She pressed the intercom. Her hosting voice disappeared. “For verification: nearest the camera, repeat violet cup, nineteen. Both hands visible.”
+“The evacuation list had forty-seven names,” Vale said. “I signed it. It was drawn up from station payroll. I knew there were families, and I assumed somebody else had done a list for them.”
 
-The nearest captive stared upward. “Violet cup, nineteen.” Both hands rose. “Now let us out.”
+The minister kept his eyes on the cake. “When he asked to send the ferries back, I asked him for the names.”
 
-“Confirmed,” you said. “Why them?”
+“Did you know any of them?”
 
-“They came to take the maintenance crew. They put the crew in a van, came back down for the duty logs, and I sealed the suite behind them.”
+Vale rubbed a thumb across the edge of his paper plate. “I taught Nell’s brother to swim. We had to put a strap across the bottom of the tank so he’d stop floating out of reach.”
 
-“They were following orders.”
+The phone started ringing upstairs. I put my hand on the doorknob, and Vale said, “Tell her the flight crews are strapped in. I got that much done before she locked me in here.” I locked the door behind me with the key Nell had given me.
 
-“The crew had orders too.” She folded the tea towel once and laid it beside her plate. “They refused the final arming sequence. They were detained without counsel. The written orders were removed from the case record this morning.”
+Upstairs, Nell was standing over her phone.
 
-“So you locked six people in a room.”
+“The House is empty,” the Prime Minister was saying. “The people in the street are taking longer to move. There’s a care home behind the west gate. They’re bringing residents out in beds.”
 
-“I needed something they would answer the phone for.”
+Nell looked toward the window. Parliament was thirty miles away. From where we stood there was only an orchard, and beyond it the dishes.
 
-On the feed, one of the uniformed captives sat down too quickly. An older person beside them knelt, listened, then looked at the camera.
+“They’ve had an hour,” she said.
 
-“Intercom,” you said.
+“I know. I’m watching them.”
 
-“We have a schedule.”
+She pressed her palms flat against the table. I told her what Vale had said about the crews.
 
-“Intercom.”
+“They’ll need him on the ground loop,” she said.
 
-She pressed it.
+I put the records-room key beside her hand. She curled her fingers over it and went downstairs.
 
-“What do you need?” you asked.
+She came back with all three of them. The minister went straight outside and stood in the orchard, making a phone call with one hand braced against a tree. The lawyer asked where the bathroom was. Vale pulled the chair next to Nell’s over to the station console. She moved her cup to give him room.
 
-The kneeling captive answered, one hand still on the other’s shoulder. “Their pills. Heart pills. In the jacket, it’s out in the corridor. They missed one already.”
+He called the launch crews. Then he called Kestrel. A woman up there answered so softly that we all leaned toward the speaker.
 
-You looked across the cake at her.
+“Flight, we’ve moved everybody into the canteen. The little ones are under the tables. We’re telling them there’s more air down there.”
 
-She had already turned to another control. “The corridor cart can bring the jacket to the transfer drawer.”
+Vale picked up a pencil. “How many little ones?”
 
-“Then open the drawer. They’re sick.”
+“Twenty-six.”
 
-“When the outer corridor is clear.” Her eyes moved over three status marks. Her mouth tightened. “Outer corridor clear. Transfer drawer opening.”
+He wrote it down. “How many who’ll need help getting to a ferry?”
 
-On the screen, a narrow panel clicked ajar near the floor. Ninety seconds later, a dark jacket dropped through it from the cart on the corridor side. The kneeling captive pulled it in, found a packet, and passed over two tablets with a paper cup of water. The sick person swallowed.
+“Six. Seven if my mum keeps pretending she can walk.”
 
-“Anything else?” you asked through the intercom.
+Someone behind her said, faintly, “I can hear you, Karen.”
 
-“The door,” the captive said.
+Nell made a sound I thought was a laugh until I saw her face.
 
-You closed the channel before your former colleague could answer.
+Vale held out his hand for Nell’s phone. “Prime Minister, I’m putting you on with the crews.” He held the phone up to the microphone and pressed the switch. “I need authority to bring down everyone aboard Kestrel. A head count from Karen will do for the manifest.”
 
-She poured herself smoked tea. Her hand was steady again. “The government delivers all five maintenance workers to independent counsel, in view of the south camera. The detention record and the original arming orders are filed with the high court. I destroy the targeting key and eject the armed lattice. Then I release the locks.”
+The Prime Minister asked how long we had.
 
-“And if they don’t?”
+“Four minutes,” Vale said.
 
-“I keep control.”
+I could hear papers moving on the far end. Then the Prime Minister said, “You have authority. Both crews are cleared for launch as soon as the satellite is disarmed.”
 
-You looked at the amber pulse. “Of that.”
+Nell took a small black key out of her apron pocket. She fitted it into the console and held it there.
 
-“Of their weapon.”
+“If I turn this, it’s finished,” she said to me. “They can still stop the launch.”
 
-You reached for a salt cookie because your stomach had mistaken dread for emptiness. It broke cleanly, scattering crumbs onto a tablecloth embroidered with strawberries.
+From the speaker came the scrape of furniture. Somewhere above us people were moving tables to make a path for stretchers.
 
-“No,” you said. “It isn’t theirs right now. You’re the one holding it.”
+“Can you see the pad from here?” I asked Vale.
 
-She watched you brush the crumbs into your palm. “You still do that.”
+“Past the last dish.”
 
-“What?”
+I took Nell’s free hand. She turned the key.
 
-“Clean the table while telling someone their system is morally indefensible.”
+A light on the console went out. Vale bent to his microphone and told the crews they were clear. Nell and I went out onto the back step. Neither of us had remembered our shoes. The step was cold and there was a dead bee between my toes, and for what felt like the longest stretch of the afternoon I thought I would spend the rest of my life remembering exactly how it felt to stand there waiting.
 
-“I used to eat at this table.”
+Then a thin white line rose past the last dish. A second followed.
 
-She looked toward the amber pulse.
+Nell squeezed my hand hard enough that I felt it the next day.
 
-You had left the platform project when its defensive mandate became a drafting convenience, a phrase broad enough to cover anything the cabinet wanted after midnight. She had stayed, saying somebody had to protect the safe-mode architecture from the inside. For seven months you had wondered whether that had been courage, vanity, or simply her inability to leave a machine unfinished. Now the machine was finished. Now this.
+The police let her stay at the station until the ferries docked. I cut the pie while we listened to Karen count people through the hatch. At a hundred and eleven she stopped. Nell stood up so fast her chair went over.
 
-“Give me the full telemetry,” you said.
+“Hang on,” Karen said. “Somebody’s come back for an orange.”
 
-“After cake.”
+Nell sat on the floor. One of the police officers picked up her chair. The other ate a slice of pie standing up, with his hat tucked under his elbow. He asked if he could have a piece for the officer in the car.
 
-“Now.”
+The first time I visited Nell in prison, her brother came with me. He was eleven and had brought a school photo to show her. He had acquired a tie and a haircut on Earth and looked deeply aggrieved about both.
 
-“You won’t think better hungry.”
+When he went to the vending machine, I asked Nell if the tea party had been a date.
 
-She stood and lifted the cake knife. You nearly shouted at her. Then the display chimed with a government handshake request, and the knife paused above the pink glaze.
+“I baked you three things,” she said. “What did you think it was?”
 
-“Not yet,” she said. “That’s the liaison channel. The Prime Minister’s office has another seven minutes.”
+“I thought it might be a date. Then for a bit I thought I might be a hostage.”
 
-“You scheduled the head of government between cake and pie?”
+She laughed, and her brother looked back from the vending machine to see what he’d missed.
 
-“I estimated response times.”
+Our hour was almost up. I told her I’d booked another visit for Thursday. She reached across the table and turned my empty paper cup by its rim.
 
-“Of course you did.”
-
-She cut two narrow slices, placing yours on the plate with the painted bird because that had been yours in the control room cupboard. The cake was vanilla and lemon, its layers straight as ruled lines. You hated that it was excellent.
-
-While she ate three careful bites, you opened the telemetry tree. She had granted you read-only access but left the branches uncollapsed. The armed lattice showed one active path. You checked the time stamps against two ground beacons and a civilian tracking clock. No loop. You challenged the orbital unit; its return arrived with the correct light-delay wobble. You searched for shadow keys and dormant targeting branches, then checked the safe-mode design you had written years ago and she had later hardened: a burn fuse to destroy the key store, an ejector to throw the armed lattice clear as a cold module.
-
-“You kept the dual break,” you said.
-
-“I told you I would.”
-
-“You told me many things in that room.”
-
-She put down her fork. “I gave the fuse its own power. It shares nothing with the targeting side now. Ground control can’t rebuild the key or the lattice before retrieval, and retrieval takes months.”
-
-“If the ejector fires.”
-
-“We test it every orbit.”
-
-“You test a signal. Show me the physical interlock.”
-
-She opened the hardware channel without argument; she had known you would ask. The pressure seal reported intact. The ejector capacitors were charged. Two independent observers had access to the same public-safe telemetry you did.
-
-There remained an ugly twelve-second interval in which a blackout could resemble an abort. You marked it.
-
-“Who else can stop safe mode?” you asked.
-
-“No one once I commit. Before that, only me. Ground control can request delay but not cancel.” She topped up your cup, though you had barely touched it. “The recovery teams are waiting beyond the outer line. They’re the Prime Minister’s. They’ve been there twenty-two minutes.”
-
-You found the lock branch in the tree, one command for every inner door in the suite, and looked at the six people on the feed. One was helping the medicated captive sit upright. Another had taken off a jacket and folded it into a cushion. Every few seconds one of them looked at the door.
-
-The encrypted phone rang at four forty-three. Its plain double trill was the same sound the old control room phones had made for cafeteria calls.
-
-She wiped cake crumbs from her fingertips and answered on speaker. “Good afternoon, Prime Minister.”
-
-The voice that came through was lower than broadcasts made it, roughened by distance or fatigue. “Is your witness present?”
-
-“I’m here,” you said.
-
-“Have you seen the six?”
-
-“Live feed and challenge confirmed. One needed medication. They have it now. They are still confined.”
-
-A pause. Faintly, on the far end, paper moved and someone whispered too far from the microphone to make out.
-
-“Have you confirmed control of the platform?” the Prime Minister asked.
-
-“Yes. Armed state is real. So is the proposed safe mode, subject to execution.”
-
-“Thank you.” Then, to your host: “The government will meet your demands if you disarm the satellite and release all six hostages.”
-
-Your former colleague adjusted the pie cloth though it was already centered. “That repeats your message from twenty minutes ago. It does not establish sequence.”
-
-“I have six families being told nothing, and a cabinet in the next room asking why I’m on this phone at all.” Paper moved on the far end. “Let them out. We can argue about the rest afterward.”
-
-“No.” She drew the smoked tea closer without drinking.
-
-“Then give me something I can carry into that room. Start disarming.”
-
-“The crew first reaches counsel. The filings must be accepted by the court registry.”
-
-“I don’t run the registry. I can’t make a clerk hurry by phoning, and neither can you from your house.”
-
-“I am naming the observable conditions.”
-
-“And I am responsible for six people in a locked room and everyone beneath that satellite.” The Prime Minister stopped. Someone close to the microphone said a few words, and the voice came back lower. “All right. Here’s what I can do. Your crew is in a van now. Their lawyer is at the gate. The papers are queued. When that van is through the gate, you burn the key. When the court sends its receipt, you open the doors. The satellite piece comes off while my medical people bring those six out.”
-
-She reached for her pen. “No. The key stays until the registry accepts. Custody at a gate can be staged—”
-
-“Stop,” you said.
-
-She did not look at you. “I am trying to prevent substitution.”
-
-“You’re trying to keep it armed over everybody while some clerk finds a stamp. For the key, the gate is enough.”
-
-The line went quiet except for two voices on the far end, disagreeing in whispers.
-
-“Your witness is right about the key,” the Prime Minister said, “and my legal people are going to hate the next part. If the key goes at the gate, we open the court submission to public receipt. Anyone can watch it arrive. Nobody swaps a page after that. And no one from that crew goes back into detention tonight. You have my word, for whatever you think it’s worth.”
-
-She aligned the pen with her spoon and said nothing for long enough that you heard the refrigerator. Then: “The filing includes the signed arming orders and the detention authorization.”
-
-“Everything your lawyer asked for. Nobody is editing it.”
-
-“Not summaries.”
-
-Paper again. “I’m told it runs to four hundred pages. All of it goes.”
-
-She pressed her lips together. “And the government states on this record that it has met the demands before I open the doors.”
-
-“Let them out with the key,” you said. “They’ve been in there long enough.”
-
-“The doors are the last thing I have.”
-
-“I’d take the doors early if she’d give them to me,” the Prime Minister said. “She won’t, and I won’t say something on the record that isn’t true yet. When the crew is with counsel and the court has accepted the papers, I’ll say it on this line, and people can quote me. Then the doors.”
-
-You looked at the feed. One of the captives had lain down on the white floor with an arm across their eyes. You did not argue.
-
-“The key still goes at the gate,” you said to her.
-
-She looked at you then. “If they take the crew back—” She stopped. “Tonight, the Prime Minister said. Tonight is easy. Next month someone signs a transfer order, and the key is gone, and the doors are open, and I am wherever they put me. I won’t even hear about it.”
-
-“I’d hear about it,” you said. “I’d go and look.”
-
-Her gaze dropped to the bird on your cake plate. One untouched corner of the slice remained.
-
-“That’s why I set out your chair,” she said. “You notice things after everyone else has signed off on them.”
-
-“I’ll notice.”
-
-The encrypted line hissed softly.
-
-“Prime Minister?” she asked.
-
-“Go ahead the way I laid it out,” came the answer. “The key goes when that van is through the gate. My office will stay on the line.”
-
-At four fifty-one, she lifted the cloth from the pie. Steam brought up apples, brown sugar, and a sharp scent of citrus peel. She cut it while four screens arranged themselves among the dishes: the south gate, the court receipt, the satellite telemetry, the training suite.
-
-“Cream?” she asked.
-
-You stared at her.
-
-“The cream is getting warm.”
-
-“No cream.”
-
-“You used to take cream.”
-
-“I stopped.”
-
-She set the jug beside her own plate. She did not ask when.
-
-The pie crust cracked under your fork. On the gate feed, a dark vehicle rolled to a stop. Five people emerged one by one, tired adults in maintenance gray, each carrying nothing. A lawyer waited beyond a painted line with two assistants and an open case. The crew crossed. One stumbled; the others slowed until all five stood on the same side beside counsel.
-
-“Count confirmed,” you said. “Five with counsel.”
-
-“That’s all five,” the Prime Minister said. “My people see them too.”
-
-Your former colleague entered her command. The amber pulse changed to a red ring.
-
-“Safe mode staged,” she said.
-
-“That isn’t commit.” It came out too loud in the small kitchen.
-
-Her fingers hovered. “I am waiting for the registry.”
-
-“The agreed sequence was commit at the gate.”
-
-“The submission is moving.”
-
-“You asked me to witness terms. Those are the terms.”
-
-For three seconds she kept her hand above the glass. At work, that pause had meant she had found a failure path. Now the gate feed showed five people standing beside their lawyer, and her hand stayed still.
-
-Then she pressed her thumb to the red ring.
-
-“Commit accepted,” the platform reported in a mild synthetic voice.
-
-The amber pulse vanished. A white bar advanced across the pane.
-
-“Ground control is asking for a hold,” the Prime Minister said. “Nobody briefed the duty shift. They’re seeing a commit they didn’t schedule.”
-
-Your former colleague’s head snapped toward the phone. “Tell them,” she said to you, too fast. “Say it on the line. They can’t stop it.”
-
-“They can’t,” you said. “Not after commit.”
-
-“Once more for the duty officer,” the Prime Minister said. “In words someone can write down.”
-
-“The command is irreversible. Hold is only a request to the monitor now.”
-
-The key-store indicator changed to a permanent null. The independent monitor returned the same result.
-
-“Key destruction confirmed,” you said.
-
-The court screen refreshed. A receipt number appeared, followed by a file index. You opened two random pages. Signatures, dates, the arming language you remembered objecting to, and the authorization used to detain the crew. The originals carried registry seals.
-
-“Filing accepted,” you said. “Documents present.”
-
-The Prime Minister drew an audible breath. “The maintenance crew is with independent counsel. The complete documents are filed with the high court. The government has met your demands.”
-
-Your former colleague did not answer immediately.
-
-“Release,” you said.
-
-She pressed the lock control.
-
-On the training-suite feed, the inner-door indicators went green one after another, and the suite door slid aside. For half a second no one moved. Then the captive who had demanded release stepped into the corridor with both empty hands raised. The others followed: two, three, the person who had needed medication supported at one elbow, five, six. A medical team crossed the outer line carrying bags and a folding chair.
-
-“Keep the wide view,” you said.
-
-She switched cameras before the Prime Minister’s office could ask for it. The freed captives did not thank her. One shouted toward the ceiling; the words blurred under the alarm from the open doors. Another waved the medical team toward the sick person. All six passed the painted outer line. Two medics took the unsteady captive into the chair, checked a wrist monitor, and began talking to them. Two officers from the recovery team counted heads aloud and counted again.
-
-“Six released and with the medical team,” you said.
-
-“We see them,” the Prime Minister said. “Thank you.”
-
-The satellite pane went black.
-
-She gripped the edge of the table. “That is early.”
-
-You counted. One, two, three. The pie cooled between you. At six seconds, a ground beacon reported no key response. At nine, a second did the same. Eleven seconds, and still nothing from the orbital unit but a blank field.
-
-She said your old project shorthand, barely more than breath. “Abort shadow?”
-
-“Could be.” You watched the physical channel, not her. “Wait.”
-
-At twelve seconds, telemetry returned. The key store still showed its permanent null. The pressure seal opened. A new object appeared on civilian tracking, separating slowly from the platform.
-
-The armed lattice had ejected.
-
-You checked the independent observers. Both matched. No targeting path remained; no ground command could restore one. Its armed mode was gone.
-
-“Key remains destroyed,” you said. “Lattice separate and inert. Disarmament confirmed.”
-
-“My office confirms,” the Prime Minister said. “I have six families to call.”
-
-The line clicked dead.
-
-For a while the only voices came through the hostage feed: a medic asking where it hurt, someone demanding a phone, an officer saying all six were present. She missed her chair on the first attempt, caught its back, and sat.
-
-At five twelve, vehicles turned into the narrow street below. No immunity had been discussed. She watched their blue-white lights pass across the ceiling, then put the cozy back over the tea.
-
-“It won’t stay hot,” you said.
-
-“No.” Her eyes remained on the window. “Would you give a statement?”
-
-“A factual one.”
-
-“Yes.”
-
-“I’ll say you confined them to force an agreement.”
-
-She nodded once. This time she did not correct your wording.
-
-Heavy steps entered the building. She moved the cake knife away from the edge of the table and placed both hands flat beside her plate, visible from the doorway.
-
-Someone struck the door and ordered it opened.
-
-She looked at your half-finished pie. “You can take that with you.”
-
-“I’m staying.”
-
-She rose to answer the door.
+“Come a little early,” she said. “He always gets the seat next to me.”

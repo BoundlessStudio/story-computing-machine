@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"Before the snap, Jerry had “eaten the middle out of” the cheese and “put the rind back.” When he returns, he is “holding the piece of cheese he’d cut from the rind,” the same piece he already ate.\"]},\n  \"s004\": {\"clash\": []}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ef1-e49f-7022-af5b-0aa4ccb8c6be",
+  "duration_ms": 7824,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "09d2ea62e7939f1187a250d4f247146821a55b10aea6c109266e4a964de7df06",
+  "started_utc": "2026-11-27T21:38:18+00:00",
+  "finished_utc": "2026-11-27T21:38:26+00:00"
+}

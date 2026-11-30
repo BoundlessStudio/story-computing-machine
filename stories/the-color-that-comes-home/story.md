@@ -1,279 +1,139 @@
----
-title: "The Last Color Through"
-slug: "the-color-that-comes-home"
-created: 2026-09-13
-created-at: 2026-09-13T16:59:22-04:00
-canon: false
----
+My brother was standing at the black door in his pajamas when a wave slapped a mackerel into his hands. He’d touched blue and opened it onto an endless ocean.
 
-# The Last Color Through
+He put it in the bathtub. He was six. He thought it might have more to say.
 
-Nerith had brought six kinds of pick to open the black door. By the time she reached it, she had thought of three people who would pay to watch.
+By the time we inherited the bakery, Will knew how to get a fish through the door on purpose. He knew which branches to take from green, too. It opened halfway up a tree on a planet where the forest went on in every direction, including down. Our father had dropped a saw through once. He’d listened for it to hit something until his tea went cold.
 
-The door stood without a wall in the lowest cut of the abandoned quarry. Evening lay blue in the chisel marks. Down the pale slope came a river too bright to look at directly, branching around stones and rejoining in colors that remained separate even where they crowded together. They flowed into the foot of the frame, climbed its sides, and curled over one another along the lintel. There was no keyhole. No handle, either.
+Red was my job. I opened it every morning to heat the ovens.
 
-She unrolled her picks against the frame, and the steel clinked on the black edge. She drew out the thinnest.
+The door had no lock, no handle, no place to put your hand except the edge. A river of colors ran down the wall and into its frame. Yellow scattered when you reached for it. Blue came up to meet your fingers like a dog expecting food. Red usually held still.
 
-“You'll scratch it,” Bozren said from behind the door.
+That last winter it started pulling away from me.
 
-He came around the frame with his pack on one shoulder. A twist of yellow detached itself from the river and followed his boot, then hurried back to the other colors.
+“Touch it faster,” Will said.
 
-“How long have you been here?”
+“Expert advice from a man who got bitten by green.”
 
-“Long enough to walk round it.”
+“How was I supposed to know it had ants?”
 
-“I found the map.”
+“You were bringing in an entire tree.”
 
-“So did I.” He unfolded a little square of paper. The same triangular tear, the same grease mark where the quarry road forked. Nerith had paid extra for that grease mark. The seller had called it a bloodstain.
+It was the morning before we were meant to sell the bakery. The buyer wanted the ovens hot for one last inspection. Will had cleaned the flour off the windows and set out a plate of buns he’d bought from our competition, which I’d recognized because they had a row of almonds down the middle where we generally put a thumbprint.
 
-Bozren looked from his map to hers. She turned its face against her leg.
+I caught red against the corner of the frame and opened the door.
 
-“How much?” he asked.
+Usually there was a river of fire on the other side, white at its center, with little red flames walking along its banks. Over the years I’d watched them go by in twos and threes. I’d assumed they were the way fire moved in a place where fire had all the room it wanted.
 
-“I'm going to recover my expenses.”
+That morning the river was dark. Its surface had hardened into plates, and the little flames were all on our side of it, crowded onto a ledge. One stood ankle-deep in ash, holding another against its chest.
 
-“That much?”
+I said, “Will.”
 
-She put the pick away. Perhaps the colored stuff was a seal. She crouched beside the river and laid two fingers across a red strand. It swelled under her touch, warm and firm as a tongue. A little loop curled around her smallest finger. Then it let go and ran up the frame.
+He came in eating one of the buns. When he saw the ledge he stopped chewing.
 
-The black slab swung outward into the quarry.
+There was a brass hood on our side of the threshold. It funneled heat from red into the big oven. Dad had fitted a damper to it, and for forty winters the damper had stayed open.
 
-Heat drove them back. Beyond the sill, a plain of flame heaved under a sky of thicker flame. White ridges rose out of it, broke into streamers, and rebuilt themselves farther away. There was nothing beneath the fire that she could see. Even the shadows were dark red flames, leaning against the brightness.
+That morning I could feel the oven’s warmth coming back through the hood and out toward the ledge. I closed the damper to keep the heat in. On the ledge, a flame took a step toward us and went out.
 
-Nerith's first thought was that the jewel merchants would come in carriages.
+Will tucked the bun into his apron pocket.
 
-Her second was that her eyebrows were burning.
+“I think they’ve been coming here to get warm,” he said.
 
-She clapped a hand over them and moved sideways. On the far side of the quarry, through a gap between the frame and its open slab, lay an ordinary heap of stone. Straight through the frame lay a world on fire.
+Another one stepped forward. It was the height of a kettle, with a bright knot in its middle and two arms wrapped around itself. I picked up our longest peel, slid it into the oven, and waited for the blade to heat. When I pushed it across the threshold, the little flame put one foot on it. The color came back into its arms.
 
-Bozren bent to look along the sill. A ribbon of red ran around its inner edge. Across the burning plain something like a herd leapt, each shape pulling itself out of the blaze and falling back before she could count it.
+“Get the other peels,” I said.
 
-“Did you see those?” she said.
+There were thirty or forty on the ledge. Some could walk up the peel themselves. Some had to be carried by the others. I lost count when three came together, joined at the hands.
 
-“Yes.”
+Will opened the oven and I slid them in. The first few huddled at the back, where the bricks still held yesterday’s heat. As more came, they made room. There was a little one who kept climbing up to look out, and an older one who reached up each time and tugged it down by the heel.
 
-“They had legs.”
+Then Will said, “Mara, the frame.”
 
-“Some of them.”
+Red was thinning out of the stream. There was barely a finger’s width of it left. On the far side, somebody was scrambling up the bank, with two small flames clinging to its back.
 
-She wanted a better look. She also wanted the last of her eyebrows. When a hot gust snapped the little hairs on her wrist, she caught the cool edge of the slab and pushed it shut.
+I put the peel down as far as I could reach. The flame climbed onto it. The blade tipped under the weight, and Will put both hands on the handle with me. We hauled all three into the bakery as the last thread of red slipped into the frame.
 
-Bozren was grinning at her over the top of his collar.
+The door swung shut. Behind it, I could hear the ordinary rain against the back wall.
 
-“A silver piece to look,” she said. “Two to stand at the sill.”
+Our oven thermometer was dropping.
 
-“You were meant to find buried plate.”
+“How much wood?” I asked.
 
-“I can change what I sell.”
+“Basket and a half.”
 
-But she was already reaching past the red toward blue, and his hand got there first.
+I looked at the door.
 
-The door opened above an ocean. Its sill lay barely a hand's breadth over the moving surface. The air tasted of salt; the heat left her face so suddenly that she shivered. No coast interrupted the horizon. Behind that horizon was more sea, and more beyond it, an entire world with nowhere for a wave to break except another wave.
+“Everything in green’s wet,” he said. “Even the dead stuff. Remember trying to dry Dad’s socks in there?”
 
-Then one broke against the frame.
+Dad had come back wearing them on his hands and insisted the experiment had been a mixed success.
 
-Cold water slapped their boots and spread across the quarry floor. Nerith gasped. Bozren laughed with his mouth wide open and got a mouthful. She enjoyed that until the sea darkened.
+The flames at the oven mouth were going pale around the edges. One had laid itself flat across the lap of another.
 
-A translucent back slid beneath the doorway. Through it she saw branching organs blue as veins in milk glass, and, much farther down, other enormous bodies swimming at different depths. The nearest rolled. A round eye, larger than the door, rose level with them. Its pale lid drew sideways. The water between its lashes held miniature rainbows.
+“Tables,” I said.
 
-Nerith had once spent nine days getting a thumb-sized blue stone out of a dead queen's shoe. Here was blue wide enough to swallow the hill, looking at her.
+Will had already gone for the axe.
 
-She lifted her wet hand. The eye did not blink again. After a while the creature sank, drawing the others after it, and sunlight filled the water it had occupied.
+We burned the chairs first. Then the tables, the shelves from the pantry, the flour bins, the drawers we’d used as steps when we were little. For a while the gauge climbed. The smallest flame got back up and went to the mouth of the oven. This time nobody pulled it down. They all moved forward, every one of them, toward the light from the firebox.
 
-“We'd need a boat,” Bozren said.
+One climbed out.
 
-Nerith laughed before she could stop it.
+It dropped onto the split chair leg Will was about to feed in. The leg caught from end to end. The little flame stood up straight for the first time. Then it ran up Will’s sleeve.
 
-“I was seeing the hired boats on the lake at home,” she said. “The little ones with the bench. Tipped over in the corner of its eye like a bit of grit.”
+I knocked him down and smothered his arm with a wet apron. He lay there breathing hard, looking at the sleeve, which was gone from the elbow up. The little flame had leapt back to the chair leg. It was crouching there with its hands over its head.
 
-He touched green on the upright. Nothing happened. The ocean continued lifting toward their feet.
+From the shop came three polite knocks. The buyer was early.
 
-Nerith closed the slab. He touched the same green strand, and this time the door opened into leaves.
+Will sat up. “We can keep feeding them.”
 
-A branch lay flush with the sill, broad enough for ten people abreast. Moss made ridges along its bark. Far below, treetops crowded against treetops until the whole green surface curved away under a rim of luminous haze. The forest clothed a planet, and they were looking out from a tree so tall that they could see the roundness of the world beneath it. There were forests upon the limbs of that tree, smaller trees rooted in its crevices, and smaller ones upon those, their crowns spangled with yellow flowers.
+I looked around the kitchen. The wood we had left was the front counter, the doors, and the building itself. The chair leg broke into coals. The little flame scrambled back up the peel. At the oven mouth there were little faces three deep.
 
-The scent made Nerith hungry: split fruit, pepper, the hot resin she used to mend her specimen boxes. A winged thing no longer than her hand flew through the doorway, turned in the quarry's chilly air, and flew straight back.
+“How long?” I asked.
 
-Bozren followed it.
+Will turned his arm over. A blister had come up near the elbow. “I can take the counter apart in five minutes.”
 
-“You've had your turn,” she said.
+I went to the front and told the buyer I needed him to get everyone out of the butcher’s and the flat upstairs. He looked past me at the axe on the counter. Then he went.
 
-He was already on the moss, walking with his arms out. His boots sank and released with a soft tearing sound. He went six paces, turned, and returned through the opening. Green sap strung itself between his sole and the sill.
+Our father had built the bakery around the black door. The door had stood by itself in the rain for years before him, and it would stand there after the roof came down. I dragged the chopping block up beside the frame. Then I touched green, opened the door, and shoved the block against it to hold it open.
 
-“There,” he said. “You can come back.”
+Rain pattered on leaves as big as bedsheets. A branch as broad as a road ran past the threshold. I’d spent half my childhood out there with Will, eating lunch where we could see our feet dangling over the clouds.
 
-Nerith stepped through before he could offer advice. The branch moved beneath her, a slow rise she felt first in her knees. Above her, a leaf unfurled. Its edge traveled across the sky for so long that she stopped trying to guess where it would end. She went back into the quarry with her neck aching and her heart running hard.
+“When it takes the roof, we can go out here,” I said.
 
-Bozren had sat down to retie his boots. He was looking past her at a yellow flower on an upper bough.
+Will stood looking at the branch. Then he looked at Dad’s counter. There were still pencil marks on the end of it where Dad used to work out the price of a wedding cake. Whenever he got to a number he thought somebody couldn’t pay, he’d rub it out and start again.
 
-She knew that look. He had worn it while crawling out of a bear's winter den with a piece of antler. He had thought he was following a rumor about ivory stairs. She'd laughed for half an hour; afterward, when he showed her the scratches, she'd wanted to see the den.
+“We could take that bit,” I said.
 
-“That's your bear-den face,” she said.
+Will put his good hand on the counter. He kept it there for a moment.
 
-He lifted his chin toward the bough. “I like that one.”
+“Let them have it,” he said.
 
-“We haven't even opened half of them.”
+I eased the oven door shut. We waited until the buyer called from the street, “Everybody’s out.” Then Will struck the edge of the counter with the axe until he had a nest of splinters. He scooped up the chair-leg coals with the ash shovel and tipped them onto it. When the splinters caught, I opened the oven.
 
-He got up reluctantly and moved aside. She shut the door, and for the first time saw how much quarry stone showed through the river.
+They came down on the peels we’d left propped there. One went straight for the curtains. Another settled into a knot in the floorboards, kicking its feet like a kid in a bath. The one that had burned Will hung back at the end of the peel until he moved his hand well away. Then it jumped.
 
-Red was no longer coming down the slope.
+I’d been afraid they’d vanish into the fire when it got big enough. I could see them better than ever. They climbed the walls and stretched out across the ceiling beams. The one that had carried two up the bank sat on the counter with both of them tucked under its arms, in the middle of the hottest thing I’d ever seen.
 
-Its last length was winding itself up the frame. She put a finger to it. The slab opened, the heat returned, and the red flowed over the sill into fire. She watched its trailing end slide through. The white ridges flattened, grew transparent, and disappeared.
+Will and I backed through the black door. We stayed on the branch until a beam fell and knocked the chopping block clear. The door shut between one breath and the next.
 
-Through the empty frame stood Bozren's shadow on a heap of broken limestone. The slab remained open at her left.
+We sat in the rain. After a while, Will reached into his apron and produced the bun he’d been eating. It had a thumb-sized dent where he’d grabbed it.
 
-“Do that again,” he said.
+“Did you pay full price for that?” I asked.
 
-She shut it. On the frame, blue and green flowed past violet, yellow, orange, and a narrow dark color she had no name for. She pressed the place where red had been. Then she touched the red cuff of her coat to it, hard enough to rub quarry dust into the wool.
+“I bought six and told them it was for a funeral. They threw in a seventh.”
 
-Bozren said her name.
+He tore it in half and gave me the bigger piece.
 
-“I know.” She pulled the cuff away.
+We waited until morning. On this side of the frame there was only green. I touched it, and the door opened onto what was left of the bakery. Rain had settled the ash. The brick oven still stood, with a crack down its front big enough to put a hand through.
 
-Far up the slope, orange had begun contracting. Its tributaries drew inward, leaving dry white stone behind. Nerith took a collecting jar from her pack and tried to scoop a little into it. The color divided around the glass. When she put the jar across its path, the strand climbed out of reach along a stone. It waited there until she moved aside.
+Something moved inside.
 
-“They're leaving,” Bozren said.
+Will knelt at the mouth of the oven. One by one, little faces came toward him. They were smaller again, and the color in them was steady. At the back sat an ember as big as a mixing bowl. Every few moments one of the little ones went over and put a hand on it.
 
-She could see that. She didn't see why they had started just as she arrived.
+I counted until I got to forty-three. Then two more came out of the crack.
 
-She jerked her chin at the frame. “Then open something.”
+By noon the butcher had come down with a bucket of coal. He set it beside the oven and asked how much they’d need. While Will worked that out with him, I took a piece of chalk from the rubble and wrote **45** on the brick above the oven mouth.
 
-He caught orange. Beyond the door lay a terrace of honey-colored pillars, all the same height, all slowly revolving. A dry wind rattled between them. Bozren stood across the sill with one foot on a pillar's broad top and one in the quarry, peering down into the spaces.
+The little one climbed up, using the crack for footholds. It reached the number, sat beside it, and put one bright hand over the five.
 
-The orange strand shortened. It slid along the frame toward his ankle, where its tip curled and uncurled. The terrace grew faint. Bozren leaned farther out, and Nerith caught the back of his belt.
+From inside the oven, a head appeared. Then another.
 
-“Look at your ankle.”
-
-He looked at the color, then drew his foot into the quarry. Orange swept through the opening as soon as he was clear. The pillars vanished.
-
-Neither spoke for a moment. Nerith was still holding his belt. He looked over his shoulder at her hand, and she let go.
-
-“It waited for you,” she said.
-
-“I wasn't going to find out how long.”
-
-She looked back up the white slope. She could remember colors there that she could no longer name accurately. The river was thinning everywhere, different strands moving at different speeds. She had been imagining a queue of carriages, a roof against the rain, her own journeys in the hours when nobody was waiting. She had not even thought to hurry.
-
-Bozren closed the slab and reached for green.
-
-“No. Mine now.”
-
-His hand stopped. She touched violet.
-
-The door swung onto a slope of hollow mineral shells. Their curled edges protruded from the sand like the mouths of trumpets, some small enough to fit her jar, others large enough to shelter a house. Violet shadows pooled inside them. Beyond the nearest ridge, pale stems carried drops of moisture which gathered, shone, and fell with extravagant slowness.
-
-The air was cool and breathable. Something hummed deep in the shells. Nerith picked up a pebble and threw it. It traveled much farther than she intended, dwindling to a speck before it struck.
-
-A clear note sounded. Another shell answered, then another, until a chord rolled out across the dunes. The pressure of it fluttered the front of her coat. Where the pebble had landed, one enormous spiral raised itself on little articulated feet.
-
-Nerith laughed. It came out too loud. She had spent her first gold on a bronze bowl she'd heard singing in a temple, only to discover that at home it sounded thin and mean. She'd carried it all the way back and sat there striking it until they made her leave. Now she leaned into the opening, waiting for the next note.
-
-Bozren was opening his pack.
-
-“Listen,” she told him. “That's all from one pebble. One. Think what a handful would do.”
-
-“I heard.”
-
-“It moved. The big one by the ridge stood up. It's got feet. Did you see?”
-
-“I saw.” He pulled his climbing cord free of the bedroll. “I want green again.”
-
-She put her boot on the sill. A violet thread touched its leather toe and pulled away. The nearest shell vibrated against the sand. A drop hung above a delicate stem, falling so slowly she could watch it turn.
-
-Behind her came the click of Bozren's pack buckle.
-
-“What are you doing?”
-
-“Going into the tree.”
-
-“For another look.”
-
-He tightened the strap with both hands. “With my things.”
-
-She took her foot off the sill and shut the door. The chord stopped halfway through a descending note. She could still feel it in her ribs.
-
-“You saw what happened to orange.”
-
-“Yes.”
-
-“You can't leave a rope through. What happens when the opening goes? And you can't stand in it and get anywhere.”
-
-“I'm taking the rope to climb.”
-
-His pack was the one he had carried for as long as she'd known him, the canvas patched with pieces of older packs. A tin cooking cup swung from its side. His provisions would last weeks; she had seen him take that pack into the hills and come back at the other end of a season. Once she'd found him still camped beside a stone beast three weeks after they had sold the jewels from its eyes. At night, he told her, moths came out of its empty sockets. She had stayed one night. It had been worth staying.
-
-“Let me see yellow first,” she said. “You might like it more.”
-
-“I'm not asking you to choose for me.”
-
-“I know. Just look at it with me first. It won't take long.”
-
-He opened his mouth, then shut it as yellow suddenly slid away from her reaching hand. It ran up the frame and into the seam. No one touched it in time.
-
-Bozren said, “Move, Nerith.”
-
-She was standing between him and green. She had not meant to put herself there. Her hands were on the frame, one above the other, gripping the hard black corners where no color passed. Beside her left hand the last length of blue went up into the seam, and the narrow dark strand close behind it.
-
-“Wait with me.”
-
-He stopped pulling on his gloves.
-
-“Until when?”
-
-She wanted to say until she was ready. Until she'd seen them all. Until she had worked out how a person chose a place to stay when there were still places they had never seen. In the light from the river his face looked younger than it had when he came round the door, eager and offensively hopeful.
-
-“I don't know,” she said.
-
-“I could miss it.”
-
-Green was still thick enough to lay a palm across. Upstream, though, it was gathering its little branches into itself.
-
-Nerith stepped aside. Bozren touched it, and the forest opened. A rain of pollen drifted past, grains big as barley, yellow dust brushing the sill. On the distant bough, the flower he had watched was loosening another petal.
-
-“I used to climb the ash behind my mother's house,” he said, watching it. “I thought it would get taller while I was up there. If I waited.” He rubbed pollen off his nose. “Stupid.”
-
-She had never heard him say that of himself. “How long did you wait?”
-
-“Till she came out with a ladder.”
-
-He stepped across the sill with his pack. Nerith's chest hurt. She wanted him back where she could pull faces at him when he said something she didn't believe. They had met by chance in more miserable places than she could count. She'd come to rely on the nuisance of him appearing.
-
-Bozren paused with his heel still in the doorway.
-
-“You can come,” he said.
-
-She looked past him. The broad limb rose toward a fork, and there were paths among the little trees growing in its bark: openings where leaves had been pushed aside, distant patches of moving brightness. She could follow him. She could see what he saw and complain about his cooking cup, and it would be a life no one in her town had imagined.
-
-Beyond her shoulder, violet slid softly against stone.
-
-“I want to hear the shells,” she said.
-
-He nodded, once. She crouched to put her jar away. Its glass was unmarked; not even a smear of orange had stayed on it. She wrapped it in its cloth and packed it between the dried figs and her spare shirt.
-
-Green had drawn its whole remaining length down from the quarry slope. It circled the frame once, and its tip reached Bozren's heel.
-
-“Go,” she said. “I'll watch till you're through.”
-
-He took two steps, turned, and lifted his hand. She lifted hers. The green flowed after him, unrolling along the moss. Through the fading opening she saw him turn toward the fork and break into a clumsy run beneath the weight of his pack. She laughed, and wanted to be running there herself, and kept her feet where they were.
-
-Then there was only the quarry behind the frame.
-
-Nerith stood with her hand up a little longer. Evening had reached the bottom of the cut. The wet patch left by the ocean had dried at its edges, and the pollen was sticking to the middle of it.
-
-She could go back down the road. She knew how far it was to supper, knew which of the merchants would listen without interrupting, which would offer her money for the map. There would be pleasure in making them believe her. Someone would ask about Bozren. Someone always did.
-
-Violet was the last color left.
-
-She put on her pack. For a moment the weight steadied her into the familiar business of leaving a place she had searched. Then she shut the empty door and crouched beside the violet strand.
-
-It stopped under her fingers. She felt it gather, a small living firmness. It had somewhere to go.
-
-When the door opened, she stood on the sill and listened. The shells were quiet now. Across the slope, the drop she had watched earlier was gone; another was swelling in its place. She could see little tracks where a spiral had crossed the sand. She looked back once, all the way to the lip of the quarry, then hitched her waterskin higher on her belt.
-
-She stepped out. Her usual stride carried her too high, too far. She hung for a startled moment with both feet off the ground, her pack lifting against its straps. She twisted to look back. Violet slid across the sand below her; the rectangle of quarry light narrowed and went out.
-
-Nerith came down on the side of a shell.
-
-Its note threw a ripple through the sand. Spirals stirred along the ridge, opening their many feet. She tried to recover her balance, stepped onto another curved lip, and rang a second note, deeper than the first. The shell bucked under her boot and sent her tumbling upward. Three dunes away something huge began to rise.
-
-She tucked her knees up and watched where she was going to fall.
+I rubbed the five out with my sleeve. I sat down among the bricks and waited for the rest of them to come where I could see.

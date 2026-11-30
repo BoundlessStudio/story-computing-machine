@@ -1,0 +1,64 @@
+{
+  "recorded_utc": "2026-11-28T23:00:00+00:00",
+  "trial_sha256": "9dc5ef8a4c533cac9856ed7481fd44a36251d2d37ba1b55a73f0cbf356fe171d",
+  "model_comparison_sha256": "0f0b5eb6748e3c2a7fb822c0cbfa89cb84b4e6d587d83443fd357a9cae7ac387",
+  "cases": {
+    "1": {
+      "prompt_id": "s4-000208",
+      "file": "READ-1.md",
+      "packet_sha256": "ad167df08fdaaf66419b2e209341f5aba9de55a6c20f837d5938f195b52519ce",
+      "arm_to_side": {
+        "single-plain": "A",
+        "full-writer": "B"
+      },
+      "predictions": {
+        "plain": [
+          "A",
+          "B"
+        ],
+        "judge": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    "2": {
+      "prompt_id": "s4-012610",
+      "file": "READ-2.md",
+      "packet_sha256": "f4db00b2814c993fbd7f6a0146ed5444edf88fe4c83a5233b6ef3ed06f21bb52",
+      "arm_to_side": {
+        "full-writer": "A",
+        "single-plain": "B"
+      },
+      "predictions": {
+        "plain": [
+          "A",
+          "B"
+        ],
+        "judge": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    "3": {
+      "prompt_id": "s4-033854",
+      "file": "READ-3.md",
+      "packet_sha256": "d8327b8973890e6b5980b81d61ed4ac6924b31e7a39007192e325724895b9a77",
+      "arm_to_side": {
+        "single-plain": "A",
+        "full-writer": "B"
+      },
+      "predictions": {
+        "plain": [
+          "B",
+          "B"
+        ],
+        "judge": [
+          "B",
+          "B"
+        ]
+      }
+    }
+  }
+}

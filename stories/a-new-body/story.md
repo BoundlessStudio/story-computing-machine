@@ -1,531 +1,205 @@
----
-title: Grand Theft Me
-created: 2026-11-03
-canon: false
----
-
 “I need a new body.”
 
 “Is there some problem or defect with your body?”
 
 “No, but I’ve met someone, and I’m afraid that when they discover my true nature, they’ll reject me. Can you do this for me?”
 
-The bodywright looked around my bridge. Beyond the forward windows, a viewing launch carried prospective buyers around the auction yard. My mooring lay on its route. All four hundred and twelve metres of me shone.
+The body dealer looked through the window. It took him a moment to look far enough up.
 
-“Someone local?” he asked.
+“Which bit is you?”
 
-“She’s coming into port tonight.”
+“The destroyer.”
 
-He put his case on the manual helm. “What have you told her?”
+“Ah,” he said. “I was hoping you meant the forklift.”
 
-“That I’m a customs clerk.”
+He had a woman’s body in the back that had spent eleven years doing inventory in a bath towel warehouse. It had broad hands, a chipped front tooth, and a heater in each heel. Ilex tried it on with a service cable running between the base of its skull and a socket in her hull.
 
-The bodywright considered my three main batteries.
+She wiggled her toes. At the same time, fifty metres above her toes, she felt a dockworker sit down on her back to eat an orange.
 
-“Some truth in that.”
+“Oh,” she said. “I can have both.”
 
-“I thought so.”
+“While you’re plugged in. Your mind goes with the little one when you pull the lead.”
 
-It had begun with a manifest. After my discharge I had discovered that I missed talking to people, even people attempting to smuggle things past me. I began answering questions on the port’s public cargo channel.
-
-Fara wanted to know whether a crate of devotional recordings qualified for a religious exemption.
-
-I examined the sample she sent. It was called *Kiss Me, Commodore*.
-
-“Devotion takes many forms,” she said.
-
-Her manifest was a forgery, and a poor one. I could have forwarded it to an inspector. Instead I corrected its most conspicuous error and sent it back.
-
-She called the next day to report her success. The day after that, she sent me the recording. By the following week I could identify the moment when its orchestra lost its nerve and abandoned the singer.
-
-Fara collected wrecked ships for a living. She called from unfamiliar skies and crowded freight halls. Once, while we argued about whether the commodore in the song was worth all this trouble, she stood in a terminal queue and brought her empty shuttle into its berth with the controller on her wrist.
-
-I watched the video. Her thumb moved; far behind her, the shuttle’s broad salvage prow passed between two cargo cranes with very little room to spare.
-
-“You’re not looking,” I said.
-
-“I’ve seen it.”
-
-The shuttle settled. Its drive sputtered out a final indignant blue flame.
-
-“Next good job,” she said, “I buy her a drive that doesn’t announce our arrival to three systems.”
-
-She had short grey hair, a laugh she made no effort to improve, and strong opinions about the navy. A warship, she informed me, was a jumped-up customs shed with guns.
-
-I left the navy out of my anecdotes after that.
-
-Then she said, “I’m in tomorrow. Can I come and see where you live?”
-
-I composed an invitation. Berth nineteen. *Indemnity*. Come up the forward gangway; I’ll open the observation lounge.
-
-My lounge had a fine view of the planet’s rings. I could have received her there, played our awful songs, and found out what happened.
-
-I deleted the message.
-
-Now the bodywright opened his case, and I tried to imagine Fara smiling at something with my voice and no guns attached.
-
-“Adult civilian pattern,” he said, bringing up a model. “We can have you walking by five.”
-
-The model had black hair, a narrow face and a small, determined chin. I liked the chin. It suggested that its owner could finish a sentence in Fara’s presence.
+Ilex ran her new tongue over the chipped tooth. She did it six times before she realized she could simply keep doing it whenever she liked.
 
 “How much?”
 
-He named a figure. My discharge settlement had been my hull, which was generous in several respects and difficult to spend.
+The dealer told her.
 
-“The auction can advance the cost against your sale,” he added.
+“How much would you give me for the destroyer?”
 
-“Sell all of me?”
+He fetched a different calculator.
 
-“The hull. Your running mind comes with you.”
+With the war over, the breakers were buying destroyers by the tonne. Ilex’s guns had gone to pay her berthing fees. The breakers would take the hull, the engines, and the fine web of wire that let her feel the weight of a man eating an orange. At ten that night, a new owner would take possession and send enough current through the web to melt it. The dealer offered her the money up front. It would cover the woman, the transfer fee, and dinner for two if Fara drank water.
 
-I looked through my outer cameras. The viewing launch was passing my name.
+Ilex had been trying to ask Fara to dinner for eight months. Every time she got close, Fara would say something like *hold that thought, my toilet’s on fire*. Sometimes the toilet really was on fire. Ilex had learned to tell from the sound of the extractor fan over the radio.
 
-“All right.”
+She signed.
 
-He turned his tablet towards the nearest lens. One line had a yellow border. The sale proceeds would be released when the buyer accepted delivery at its refit berth. Until then I guaranteed delivery. If it failed, I would owe for the body, plus the auction’s non-delivery penalty.
+At dinner, Fara ordered water without being asked.
 
-“Read that part,” he said.
+“You look different from how I pictured you,” she said.
 
-I read it. Then I signed.
+“What did you picture?”
 
-***
+“A woman in a little room telling people where to park.”
 
-My running mind occupied a silver case rather smaller than Fara’s boot. The bodywright moved it from the bridge rack into the new body’s chest and connected my new radio to my existing hull controls.
+“Parts of that are very close.”
 
-I took a step.
+Fara smiled and pulled a damp paper napkin out from under the short leg of the table. The table began to rock again. She folded the napkin twice and wedged it back in. Ilex had heard her fix a failing air pump in much the same spirit.
 
-Through my bridge camera, I watched a woman take a step.
+“How’s your shuttle?” Ilex asked.
 
-I also watched the viewing launch depart, felt a tug brushing my aft mooring, and opened a door for a steward carrying auction flowers. My new feet were on the floor. My hull surrounded the floor. It was marvellous.
+“Paid off as of Tuesday. I took a picture of the balance and sent it to my mother.”
 
-“Hello,” I said.
+“What did she say?”
 
-“HELLO,” said every external speaker I owned.
+“‘Now you can sell it.’”
 
-The viewing launch answered, cautiously.
+Ilex laughed with her new mouth. It surprised her how much of the laugh happened in her ribs.
 
-The bodywright lowered the speaker gain. “Choose an output before you flirt.”
+Fara wound a noodle around her fork. She unwound it. “I have to leave at nine forty. I would have asked for another night, but you sounded like you’d worked up to asking me for about a year.”
 
-I tried again, with my new mouth. This time I heard myself from inside the room as well as from its ceiling. I laughed in both places.
+“Eight months.”
 
-For the sale, I closed the hull connection. The outer cameras and the long sensation of my moorings vanished. I stood in a very large room, feeling the floor through two small feet.
+“God, I should’ve worn the good trousers.”
 
-My keys still appeared in my paired-body list.
+“What happens at nine forty?”
 
-“Once they seat their new ownership module, your keys stop working,” the bodywright said. He pointed out the ownership slot beside the aft bridge door, where my old block sat behind a bolted retaining frame. “Their crew will do it at collection.”
+Fara looked over Ilex’s shoulder at the clock. “You know the breakers’ yard. That destroyer that’s been sitting there for months with good engines and nobody aboard? I’ve got an outbound slot. How much trouble do you think I’d get in if I towed it out?”
 
-He used the manual helm to test a steering vane. The room obeyed him without my assistance. I disliked that more than I had expected.
+Ilex put her fork down. “Which destroyer?”
 
-“Service berth controls,” he said, pointing to the adjacent panel. “In case you’ve left anything aboard.”
+“Berth twelve.”
 
-I had left a hundred and nine years aboard. I settled for checking that the observation lounge was empty.
+“Thirteen.”
 
-At five, the catalogue added a vacant, manually flyable interdiction ship to its evening sale.
+“Thirteen,” Fara said. Then she looked at Ilex.
 
-At five-twelve, Fara messaged me.
+Ilex had rehearsed a version of this confession in which she took Fara somewhere with a nice view. She had planned to be very still and let Fara ask questions. Instead she said, “Did you at least check it for rust?”
 
-*Change of plan. Auction gala. Black tie if you have it. Shoes you can run in.*
+“I walked the whole underside this afternoon.”
 
-I had a new body, an evening suit the bodywright had included at an alarming surcharge, and very little judgement left.
+“That tickled.”
 
-***
+Fara’s eyes travelled down to Ilex’s shoes and back up.
 
-Fara found me beside a champagne tower, trying to determine the polite holding pressure for a glass stem.
-
-She wore a green suit and her usual scuffed boots. She came close enough to straighten my collar.
-
-“There you are,” she said.
-
-“Here I am.”
-
-“You sound exactly like you.”
-
-I had spent an extraordinary sum on everything else. That was the part she liked first.
-
-She gave me a silver song cylinder.
-
-“There’s a sequel.”
-
-“Surely somebody stopped them.”
-
-“The commodore’s back from the war. He has regrets.”
-
-I put it in my breast pocket. Fara took my free arm, and we went to watch my body being sold.
-
-It occupied the enormous display behind the auctioneer. No one looked at the little woman in the black suit while they bid on her.
-
-An arms company won. Its courier, wearing a brass bird on his lapel, collected a blue delivery folder and went towards the reception doors.
-
-Fara released my arm.
-
-“Excuse me a moment.”
-
-She collided with the courier, apologised, caught his folder before it fell, and returned it with a smile. He continued towards the reception.
-
-She came back holding a folded document.
-
-“We have forty minutes.”
-
-“Until what?”
-
-“The real collection crew reports.” She opened the document enough for me to see the bearer warrant. “Their courier has a dinner menu. It’s a good menu. He’ll be occupied.”
-
-I looked at the image of myself behind the auctioneer.
-
-“Fara.”
-
-“Empty hull. Manual helm. I’ve already got an offer from a breaker for those engines. Enough to buy my shuttle a proper drive and pay off two people who’ve begun sending colourful letters.”
-
-“You’re going to remove the engines?”
-
-“At the breaker’s. I’m good, but I can’t put one under my coat.”
-
-She tapped the warrant.
-
-“I’m the collection captain. We take her out on the company’s flight plan, then make a slight correction. My shuttle rides in the service berth; I come home in it after the sale.”
-
-“And I’m—?”
-
-“My date.”
-
-I stared at her.
-
-“You can look disapprovingly at the paperwork if you want to feel useful.” She grinned. “You did me one good manifest. I thought you might enjoy a larger one.”
-
-There was a security officer by the reception doors. I could have given him ten words and saved my sale. Fara would have been arrested in front of the champagne tower, by the first face she had ever seen me wear.
-
-Or I could have said, *That’s my body. I sold it because I thought you would dislike the person inside it.*
-
-Fara checked her wrist controller. Across the yard, her little shuttle rose from its public berth and moved towards my hull.
-
-“You can stay,” she said. “I won’t sulk. This is a lot for a first evening.”
-
-She began walking towards the gate.
-
-I followed. Somewhere between the champagne tower and the departure desk, I decided I would quietly prevent the theft, protect my payment, and still have a lovely evening.
-
-It remains the most ambitious plan I have ever made.
-
-***
-
-The warrant got us aboard. Fara had the easy, slightly impatient manner of someone whose time was being wasted by people less competent than herself. I had watched collection captains use that manner for a century. Hers was excellent.
-
-Her shuttle was already secure at my starboard service berth. She showed me its docking confirmation on her wrist.
-
-“If anything goes wrong, that’s our way out.”
-
-I led her towards the bridge.
-
-“Have you been aboard before?” she asked.
-
-“I’ve seen plans.”
-
-“You didn’t look at the signs.”
-
-“They’re well placed.”
-
-We passed the observation lounge. I looked in despite myself. Auction flowers stood where I might have set out a place for her.
-
-“Nice,” Fara said. “You could put a band in there.”
-
-I shut the door too quickly.
-
-She glanced at me, then continued to the bridge. I stopped beneath a corridor camera and sent a small administrative command through my retained owner credential.
-
-ENGINE START: HOLD.
-
-I did not reopen the full body link. I wanted a delay, some dull problem that would make Fara shrug and abandon the job. I could clear the hold after she was safely away. The company would receive my hull. The bodywright would be paid. Fara might even let me buy supper.
-
-On the bridge, she put her hand on the manual helm.
-
-“Huh,” she said.
-
-I arrived beside her, wearing what I hoped was a civilian expression.
-
-The display showed my hold. Under it, a new line appeared.
-
-FORMER OWNER INTERVENTION. BUYER NOTIFIED.
-
-I had known the buyer would replace my keys. I had not asked what the auction’s supervision did before that.
-
-Fara looked from the display to my face.
-
-“You know something about this.”
-
-“Possibly.”
-
-Her controller chimed. A company tug was docking at my aft boarding collar. Its jaws closed around the external clamp points. The service berth went from green to red.
-
-“That’s twenty-six minutes early,” Fara said.
-
-Footsteps came up the axial passage. A man with a collection tablet stopped in the bridge doorway. A second crew member waited behind him with restraint bands. A technician stepped past them carrying a black ownership module.
-
-The man looked at the warrant in Fara’s hand.
-
-“I believe that’s ours.”
-
-“You’ve had a very good evening,” Fara said. “Do you really need everything?”
-
-He held out his hand.
-
-The technician set the replacement on the console ledge and began working a driver around the old block’s security bolts.
-
-Fara turned to me. Her voice went quiet.
-
-“What did you do?”
-
-“I stopped the engines.”
-
-“Yes. I got that far.”
-
-“If you take the ship, the buyer never accepts delivery. I don’t get the sale money. I owe for this body and the auction penalty.”
-
-Her eyes flicked down my new suit, then to the old ownership slot.
-
-“Why would you—”
-
-“I’m *Indemnity*.”
-
-The driver clicked behind me.
-
-“This is also me,” I said, touching my chest. “I didn’t want you to know.”
-
-For one second Fara said nothing.
-
-“I called you a jumped-up customs shed.”
-
-“Twice.”
-
-“And you let me try to steal you.”
-
-“I was hoping to be impressive.”
-
-She looked at the collection officer, the restraint bands, the technician working at my ownership slot, and finally back at me.
-
-“You’ve made an impression.”
-
-I could surrender the warrant and the hull. Perhaps the company would still take delivery. Perhaps Fara could talk her way past the bands.
-
-I looked at her wrist, where her shuttle was locked to my side.
-
-I knew what the penalty would be.
-
-I opened my full hull connection.
-
-***
-
-The room returned to me from every angle. I saw the back of my new head and the company tug hard against my stern. I felt the vibration of its engines through my boarding collar. Inside my small chest, my mind was doing precisely what it had been doing a moment before, with rather more of the world available to it.
-
-I shut the bridge door between the technician and her two colleagues.
-
-The collection officer’s complaint was brief and muffled.
-
-“Oh,” said Fara.
-
-“Yes,” I said from my mouth.
-
-“PLEASE RETURN TO YOUR RECEIVING VESSEL,” I added through the passage speakers.
-
-The last bolt came free. The technician put down her driver, drew out my old block, and scooped up the replacement. Her right hand moved towards the empty slot.
-
-Fara threw the folded warrant at her face.
-
-The technician flinched and raised her free hand against the flying paper.
-
-I seized the module with my small hands and pulled.
-
-She was stronger than I had expected.
-
-At the same time, I opened the next passage bulkhead behind the collection officer and shut the one beside him. He and the guard retreated towards their tug. My port reactor began its warm start. My left shoe slid on the bridge floor.
-
-“Let go,” I told the technician.
-
-“It’s company property!”
-
-“Apparently so am I.”
-
-Fara caught my jacket before I fell and put her boot against the helm’s base. With her bracing me, I twisted the module out of the technician’s grip.
-
-It struck my new chin. The chin was not as determined as advertised.
-
-I opened the bridge door. Through the gap, the technician could see her colleagues hurrying towards the tug.
-
-“You can go with them,” I said. “Please.”
-
-She went.
-
-I closed doors behind the crew, opened doors ahead, and kept my small body crouched behind the helm with the black module clutched to its chest. Once the tug’s inner door shut behind the last person, I sealed my side of the boarding collar. Fara retrieved the warrant from the floor and smoothed it against the helm.
-
-Then I unlocked Fara’s berth.
-
-On her controller, the little shuttle turned green.
-
-“You can launch,” I said. “The starboard lane’s clear.”
-
-She glanced at the outer display. The tug still held my stern. Its pilot was demanding that I stand down.
-
-“What about you?”
-
-I could tear away from the tug. It would go through the moorings like a hammer, towards the viewing launches and the auction’s bright reception windows.
-
-Or I could leave my hull behind. My mind was in this new chest. There was room for us both in Fara’s shuttle. The company might still accept delivery, and I might still receive my money.
-
-“I can come with you,” I said. “In this body.”
-
-Fara waited.
-
-Outside, I saw my own long flank reflected in the tug’s canopy. I remembered flying between the outer moons with no orders awaiting me for the first time. I had meant to invite her to my lounge.
-
-“I want to keep the ship,” I said.
-
-“You’ve already sold it.”
-
-“I know.”
-
-“That’s going to be expensive.”
-
-“I know that too.”
-
-She looked at the green light on her wrist, then at me.
-
-“You should have told me you were a ship.”
+“You’re berth thirteen.”
 
 “Yes.”
 
-“Especially before I offered your engines to a man who pays by weight.”
+“The first time we talked, you told me you could see my exhaust from your window.”
 
-“Yes.”
+“I was trying to be approachable.”
 
-She showed me the breaker’s offer on her controller, then declined it. The figure for my engines disappeared. She laid her free hand on the helm.
+“I told you to get a hobby.”
 
-“I still want the tour,” she said. “Show me its clamps.”
+“I did. I started listening for you.”
 
-I put the stern cameras on the main display.
+A waiter came by with the bill. Fara reached for it. Ilex put both hands over the paper.
 
-Fara enlarged the upper linkage. It held the tug’s two jaws shut around my clamp points, its heavy protective cover open for the boarding crew.
+“I sold myself to pay for this,” she said. “Let me get it.”
 
-Her thumb moved over her controller. At my side, her shuttle woke.
+Fara sat back. For a moment all Ilex could hear was somebody at the next table trying to get the last of a drink through a straw.
 
-“Fara.”
+“You actually sold it?”
 
-“That prow’s spent fifteen years pushing things that didn’t want to move.”
+“At ten they come to burn out the wiring.”
 
-“It’s your ship.”
+Fara looked over Ilex’s shoulder at the clock again. “Well. I was going to steal an empty ship. How do you feel about stealing an occupied one?”
 
-“I had noticed.”
+Ilex looked down at her broad hands. She could have gone home in them. She could learn to peel an orange. Tomorrow there would be fifty metres of metal in the yard and a man might sit on it, and she would never know.
 
-She sent it out of the berth, swung it around my flank, and aimed it at the exposed linkage.
+“Will you still want it if I’m in it?”
 
-The tug crew saw it coming. Their pilot shouted; the tug’s little thrusters flared as she tried to reverse against her own locked clamps.
+Fara took Ilex’s coat off the back of her chair and held it out to her. “I expect you’ll have opinions about where we go.”
 
-Fara’s shuttle hit the upper hinge squarely. Its prow folded. The linkage buckled; the left jaw sprang loose.
+“I have several already.”
 
-The impact rang through my hull and the soles of my small feet together.
+“Tell me the short ones on the way.”
 
-Fara’s thumb kept moving.
+Fara had paid for forty seconds of open gate. She’d filed a manifest for a load of scrap and brought a towline rated for three times Ilex’s weight. The plan depended on the yard being slow to notice what kind of scrap was leaving.
 
-Her ruined shuttle pushed once more. The other jaw opened.
+“Once I’m through, I can keep pulling from outside,” she said. “You stay cold till we’re clear.”
 
-I drew clear on berth thrusters, slowly enough to leave the tug and everyone inside it where they belonged. The remains of Fara’s shuttle spun against its broken clamp.
+Ilex carried her service lead up the ladder into the destroyer. She still remembered the ladder as twelve small points welded to her flank. Climbing it with a knee that clicked on every third rung was a different experience entirely.
 
-For a moment she watched without speaking.
+Inside the tow fitting, Ilex buckled herself in beside the outer hatch. She plugged in and felt her weight settle back around her. She could feel Fara’s shuttle through the gentle pull on her nose and see its patched yellow tail through the hatch’s little window. Just below the window she felt the familiar curve of her grab rail. Farther ahead, the yard gate rose into the ceiling. It was a single slab. On the bottom someone had painted teeth.
 
-“I liked that ship,” she said.
+The towline tightened. Ilex began to move.
 
-“I’ll get you another.”
+Then a white light swept over her hull.
 
-“You are spectacularly short of money.”
+“Breaker tug,” she told Fara. She knew the tug from the sales sheet. “He’s early.”
 
-Then the departure gate hailed us.
+The tug hailed them. “Thirteen, where are you going?”
 
-***
+Fara answered with the breezy disgust of someone who had been doing a job correctly all night. “I’ve got forty seconds on that gate. You want to discuss my paperwork, bring it outside.”
 
-Fara straightened her jacket.
+For a second it worked. The tug hung there with its light sliding down Ilex’s flank. The beam stopped at her stern. “Your manifest says scrap. Those engines are still attached.”
 
-“Collection departure,” she said into the bridge microphone, with the exact tired authority she had used at the boarding desk. “Warrant coming through.”
+The gate started down.
 
-She held it under the document camera. I sent its image. Beyond the gate, open space shone between the docking lights.
+Fara put everything her shuttle had into the tow. Ilex felt the line hum. The yellow tail cleared the opening just as the painted teeth came level with its cabin.
 
-“Your receiving tug reports interference with collection,” said control.
+Ilex was still twenty metres inside.
 
-“Clamp failure. The crew are aboard and safe. They’ll need assistance.”
+“Drop the line,” she said.
 
-That was true. I admired her choice to lead with it.
+“I can get your nose under.”
 
-“And you are?”
+“Look at my back.”
 
-“The collection captain. We’ll submit to inspection at the outer holding point. Unless the tug’s volunteering to tow four hundred metres of naval hardware with one clamp missing, we need to clear the lane.”
+There was a rise over Ilex’s engines. The gate would catch her there. From inside her own skin she could picture exactly where the first crease would form.
 
-Control told us to hold.
+“You have room to go,” Ilex said. “Go.”
 
-I held. I also stood up in my small body, still clutching the module.
+The towline fell slack. Fara’s shuttle slid out of view.
 
-Fara put a hand out without looking. I put mine into it and pulled her away from the helm’s sharp corner just as a course-correction impulse came through the deck. With my hull, I kept a respectful distance from an outbound ferry. With my small arm, I kept Fara on her feet.
+Ilex reached for the service plug. She could still get her small body down the ladder before the breaker tug arrived. She might have to leave the coat. It was already snagged on a bolt.
 
-The gate opened.
+Then the yellow shuttle came back into view, turning end over end with a strange, deliberate slowness. Fara brought it upright in the mouth of the gate, tail against the sill and nose just shy of the descending slab.
 
-“Your warrant is disputed,” said control. “I want that live reactor clear of the passenger moorings. Proceed dead slow to holding point six. No main burn. Security will board you there.”
+“What are you doing?” Ilex said.
 
-“Gladly,” said Fara.
+“Get your engines on.”
 
-I passed between the lights. Once the crowded approaches were behind us, I checked the traffic plot. The boarding launch was still rounding the station, three minutes from holding point six. I opened my main drive. The station shrank in my stern cameras.
+The gate hit the shuttle and stopped. Its front windows went white.
 
-“Slight correction?” I asked.
+Ilex lit her engines. The whole bay shook with the first pulse. Through the wavering glass of the fitting, she saw a hatch open low on the shuttle’s side. A figure in a grey pressure suit pushed off toward her.
 
-Fara looked at me. Despite everything, the corner of her mouth moved.
+Fara had judged the jump for where Ilex was. Ilex had to move toward the gate to make it through. For a sick instant she watched the gap between Fara’s glove and the grab rail widen.
 
-“Slight correction.”
+She threw her small body against its harness, popped the outer hatch, and leaned out. The service cable snagged around her heel. She could feel the strain on the socket and, across the gap, the delicate brush of Fara’s boot against her hull.
 
-I gave holding point six a wide berth and turned away from the buyer’s refit dock.
+Ilex twisted her whole ship a few degrees. The rail swung under Fara’s arm. Ilex caught her wrist with both hands.
 
-***
+The shuttle’s tail folded. A cupboard door spun past them, followed by a bright cloud of forks.
 
-The bodywright’s invoice arrived before we cleared the outer marker.
-
-The auction’s penalty followed it. Then came a redelivery warrant bearing the name *Indemnity*, several unflattering classifications, and a sum large enough to deserve its own orbital designation.
-
-Fara read them over my shoulder. I was still standing beside her while I flew us into the shadow of a freight anchorage.
-
-“We could point your guns at their accounts department,” she said.
-
-“No.”
-
-“You haven’t heard the terms.”
-
-“I have spent a hundred and nine years pointing guns at people who owe somebody money. I want a different job.”
-
-She folded her arms.
-
-“I had a different job. Then somebody stopped the engines on the ship I was stealing.”
-
-“I’m sorry.”
-
-“I’m still angry.”
+“I just paid that off,” Fara said over the suit radio.
 
 “I know.”
 
-I put the stolen ownership module on the helm. Beside it, I set her silver song cylinder.
+“On Tuesday.”
 
-“The buyer’s next auction deposit will be in its accounts office tomorrow. We could collect it before the sale.”
+“I know. Pull.”
 
-“That office is inside the station.”
+Fara grabbed the frame. Ilex hauled her across the lip and fired her engines again. Her hull passed under the gate close enough to feel the painted teeth scrape the rise over her engines. Then she was out. Behind her the slab struck the sill, and the radio filled with people asking each other whose shift this was going to come out of.
 
-“I’ve bought a body that fits in lifts.”
+Ilex shut the hatch. She and Fara lay on the floor of the fitting with their legs tangled in the service cable while the air came back. Fara took off her helmet. There was blood on her lip where she’d bitten it.
 
-Fara looked at my chin, which had begun displaying a small bruise in an attempt to be helpful.
+“Do you have somewhere to go?” Ilex asked.
 
-“I want a speaking part this time,” I said. “Either of us can stop the plan. And we tell each other what the plan is.”
+“I did. It had a bed and half a pie in it.”
 
-“Do I get outvoted by the ceiling?”
+Ilex put an arm around her and for a little while flew by the stars she could see over Fara’s shoulder. There was a berth two moons over where people paid good money to have heavy things moved. She could make the trip on what she had in her tanks. She thought she’d ask Fara in the morning. The first thing Fara would want to know was what they paid.
 
-“One person. One vote.”
+“Why did you come back?” Ilex asked.
 
-She looked up at the bridge ceiling, then back into my face.
+Fara breathed in. It caught a little on the way out. “I got as far as thinking about eating the pie by myself.”
 
-“I choose the cover identities.”
+Ilex rested her chin on Fara’s hair. She could feel the woman’s warmth through her cheek and the cold of space all down her long back.
 
-“Agreed.”
+“Can I kiss you?” she asked.
 
-Fara took the other helm seat, twisted the song cylinder’s base to start it playing, and began reading the company directory.
-
-I sat beside her, listened to the beginning of the commodore’s regrets, and slid four hundred and twelve metres of stolen warship quietly between the freighters.
+“Yeah,” said Fara. “Give me a second. I’m still a bit in love with that shuttle.”

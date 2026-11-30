@@ -1,0 +1,97 @@
+{
+  "tasks": [
+    {
+      "pid": "s2-001637",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c007",
+        "c005"
+      ]
+    },
+    {
+      "pid": "s2-002020",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c005",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s2-002155",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "pid": "s2-002717",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c008",
+        "c002"
+      ]
+    },
+    {
+      "pid": "s2-002785",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c006",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s2-003159",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c006"
+      ]
+    },
+    {
+      "pid": "s2-003708",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c004",
+        "c001"
+      ]
+    },
+    {
+      "pid": "s2-003951",
+      "stage": 1,
+      "slot": 0,
+      "order": 2,
+      "sides": [
+        "c005",
+        "c007"
+      ]
+    }
+  ],
+  "request_sha256": "a5b264749ed33ae6964c9d75df7d311b5e1db6ddbffa2fa706c459e8f2dc4991",
+  "system_sha256": "477e519ec3d93906f07db6a19a99ed1dd89a0e1318299af93cba9fbb408cf5f2",
+  "started_utc": "2026-11-27T17:51:11+00:00",
+  "finished_utc": "2026-11-27T17:51:28+00:00",
+  "raw": "STORY g001 s01 rank=2 appeal=4 follow=5 heart=2 laugh=1 talk=4 size=2 payoff=2 prompt=3\nSTORY g001 s02 rank=1 appeal=6 follow=4 heart=2 laugh=2 talk=4 size=4 payoff=4 prompt=3\nSTORY g002 s01 rank=2 appeal=8 follow=5 heart=2 laugh=5 talk=5 size=3 payoff=4 prompt=4\nSTORY g002 s02 rank=1 appeal=8 follow=4 heart=5 laugh=2 talk=4 size=4 payoff=5 prompt=5\nSTORY g003 s01 rank=1 appeal=8 follow=5 heart=2 laugh=5 talk=5 size=2 payoff=4 prompt=4\nSTORY g003 s02 rank=2 appeal=7 follow=4 heart=3 laugh=1 talk=4 size=5 payoff=2 prompt=5\nSTORY g004 s01 rank=1 appeal=8 follow=4 heart=5 laugh=4 talk=5 size=3 payoff=5 prompt=2\nSTORY g004 s02 rank=2 appeal=7 follow=5 heart=2 laugh=4 talk=5 size=2 payoff=4 prompt=3\nSTORY g005 s01 rank=2 appeal=6 follow=5 heart=2 laugh=3 talk=4 size=3 payoff=4 prompt=3\nSTORY g005 s02 rank=1 appeal=7 follow=5 heart=4 laugh=1 talk=4 size=5 payoff=4 prompt=5\nSTORY g006 s01 rank=1 appeal=8 follow=5 heart=3 laugh=1 talk=5 size=5 payoff=5 prompt=5\nSTORY g006 s02 rank=2 appeal=5 follow=4 heart=2 laugh=2 talk=4 size=3 payoff=3 prompt=5\nSTORY g007 s01 rank=1 appeal=8 follow=4 heart=4 laugh=1 talk=4 size=5 payoff=5 prompt=5\nSTORY g007 s02 rank=2 appeal=7 follow=5 heart=3 laugh=2 talk=3 size=5 payoff=5 prompt=5\nSTORY g008 s01 rank=1 appeal=8 follow=4 heart=3 laugh=5 talk=5 size=3 payoff=5 prompt=5\nSTORY g008 s02 rank=2 appeal=7 follow=5 heart=2 laugh=4 talk=5 size=3 payoff=4 prompt=5",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e21-f437-7700-9d5a-1a510975d8bc",
+  "duration_ms": 17002,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

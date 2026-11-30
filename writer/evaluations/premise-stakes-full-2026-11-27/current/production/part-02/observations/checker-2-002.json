@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"The soldier carries “a peach in my ammunition pouch” and goes from the garage to the flood gate with it still there. Later, Pavel says he “fetched it from the garage.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21ee1-3eca-7e40-9b11-04dac5ac1c28",
+  "duration_ms": 7045,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "8e4af9b44a3f8a2347924496d86bead7a689f9249a759c21d89cb2dab6c6351a",
+  "started_utc": "2026-11-27T21:20:07+00:00",
+  "finished_utc": "2026-11-27T21:20:14+00:00"
+}

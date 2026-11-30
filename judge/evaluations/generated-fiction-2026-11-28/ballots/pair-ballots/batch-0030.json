@@ -1,0 +1,48 @@
+{
+  "tasks": [
+    {
+      "arm": "judge",
+      "pid": "f35e54ca-0159-4679-9fbd-9f49bca74101",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c001",
+        "c002"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "f7b7fb44-2b3e-43c8-81e2-1c852e66d853",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    },
+    {
+      "arm": "judge",
+      "pid": "fc5e60b0-1622-47ab-9637-aa53a2223e65",
+      "slot": 0,
+      "order": 1,
+      "sides": [
+        "c002",
+        "c001"
+      ]
+    }
+  ],
+  "request_sha256": "eeca9502ec63de049e95456b84176409b32e4b2fef7a3e11a03f8066a4a4d3d5",
+  "system_sha256": "106707c2f5935a69ae017cd32ce2f591a53e44bc28537598f9feff39df453af0",
+  "started_utc": "2026-11-28T22:22:21+00:00",
+  "finished_utc": "2026-11-28T22:22:27+00:00",
+  "attempt": 1,
+  "raw": "CMP p001 follow=two heart=two laugh=two talk=two size=same payoff=two prompt=two\nCMP p002 follow=two heart=one laugh=same talk=one size=two payoff=two prompt=one\nCMP p003 follow=one heart=one laugh=same talk=one size=two payoff=one prompt=one\n\nPAIR p001 two sure\nPAIR p002 one fairly\nPAIR p003 one sure",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a22440-92b7-7a12-a4a0-918b493b483b",
+  "duration_ms": 6564,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0
+}

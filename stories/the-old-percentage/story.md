@@ -1,365 +1,189 @@
----
-title: "The Old Percentage"
-slug: "the-old-percentage"
-created: 2026-09-10
-created-at: 2026-09-10T18:49:48-04:00
-canon: false
----
+Elspeth escaped prison after fifty-nine years and eight months. By noon she had discovered that a cup of coffee could cost six dollars and that having six dollars was no particular help.
 
-# The Old Percentage
+“You order on the screen,” said the boy behind the counter.
 
-Elspeth escaped prison in a coat that wouldn't close over her breasts. The woman pushing her wheelchair had bought it from a photograph.
+“I’m ordering from you.”
 
-“You said small,” Shona said.
+“I don’t have a till.”
 
-“Get me another.”
+Elspeth laid a ten on the counter. The boy looked at it for a while. Then he gave her his own coffee and told her to put the money away.
 
-“After.”
+She had been out for four hours. He was the first person she’d met who seemed equipped for a life of crime.
 
-Behind them, inside the cardiac clinic, someone called Elspeth's surname. Shona stopped arguing and pushed. Cold air entered the gap in the coat, and for the first time in fifty-nine years Elspeth went past a guard's reach without being permitted to. She wanted to turn and see his face. Shona put a hand on her head and kept it facing forward.
+The prison infirmary had sent her to a hospital to have her left eye done. On the way out, her escort had gone to fetch the van. A volunteer in a pink vest asked Elspeth where she’d parked. Elspeth pointed at the nearest bus, and the volunteer took her right to it, holding her elbow the whole way. The driver put down the ramp.
 
-At the car, Elspeth insisted she could stand. Her left arm had never recovered its full strength from the old wound; her right had acquired a tremor. Between them they managed a movement that caught her forearm on the door latch. Skin peeled back in a wet pink curl. She was still saying she could do it when Shona lifted her under the armpits and put her in.
+For fifty-nine years Elspeth had imagined going over the wall. In the end, three people held doors for her.
 
-Nineteen days after surviving the coup, Elspeth had been caught in a borrowed flat, twenty-three years old, with a half-eaten peach on her lap. The officers hadn't wanted money. Someone had already given them her accounts, and two men who had once stood when she entered a room had agreed to testify. She was convicted of enough murders to outlast several bodies. Hers had lasted.
+She took the coffee to Cormack Street, where she intended to reestablish the mob.
 
-For a while there were lawyers, visitors, attempts to collect on her behalf. Then there were cheaper lawyers. Letters came back unopened. Money dwindled into money she had to ask for, then stopped. She had outlived an organization without receiving any single notice of its death.
+The butcher shop was gone. So were the bar, the barbershop, and the little apartment where she’d once kept forty thousand dollars in a broken oven. There was still a funeral home at the end of the block. In Elspeth’s day it had belonged to a man who let her use his embalming room for meetings. You could always trust the men who got there early. They were the ones who knew which side of the table the drain was on.
 
-In the geriatric wing they watched approved news. She knew cities had burned and governments had changed, that children now learned from people who weren't people, that you could buy a face to wear over your face. She knew prices were high. None of this had required her to order lunch. Her meals came through a hatch, her purchases from a list, and every telephone call ended when somebody else decided it should.
+The woman at the funeral home desk had an Elspeth-shaped crease between her eyebrows.
 
-Shona, a former clinic porter with a history of stealing from patients, had spent months finding reasons to be near her. She'd asked whether the old stories about Elspeth were true. Elspeth had asked which ones paid.
+“Ruth?”
 
-Now Shona wrapped a clean sock around the torn arm. She was thirty-eight, broad through the shoulders, with a chipped front tooth she kept worrying with her tongue. The clinic had put a paper band on Elspeth's wrist that morning, and Shona turned it to the window to read the birth date.
+The woman took her glasses off.
 
-“Eighty-two,” she said. “You didn't tell me you were eighty-two.”
+“Jesus Christ, Ma. They said you were having a cataract out.”
 
-“You could have counted.”
+“I did. I can see you beautifully. Who owns the neighborhood?”
 
-“I thought the dates were wrong.”
+“You have blood on your sleeve.”
 
-Elspeth examined the sock. “We're going to need money.”
+“Yes, but who owns it?”
 
-“I've spent most of mine getting you out.”
+Ruth came around the desk and took her mother’s wrist. She turned it over, saw that the blood was from where the hospital had taken out the IV, and went to get a plaster. Elspeth sat where she was told.
 
-“Then we agree.”
+At seven, Ruth had opened the apartment door to a man who asked whether her mother was home. She said yes. He asked which lady was her mother, and she pointed to Elspeth. The man was a federal marshal. For years afterward, Elspeth could remember what everyone in that room except her daughter had been wearing.
 
-***
+Ruth came back with a plaster and pressed it down at the edges.
 
-By the following evening she had slept for eleven hours, pissed in a stranger's bed, and decided where to begin collecting.
+“I own the funeral home,” she said. “If that’s what you’re asking.”
 
-The address had belonged to a bookmaker. Through the glasses Shona lent her, its frontage was cream stone, its windows full of candles. She took them off to clean a smear. Plywood covered the upper windows. There was a mattress in the entrance next door.
+It hadn’t been. “How long?”
 
-“Put them back on,” Shona said. “The directions are in them.”
+“Thirty-one years.”
 
-“Who's paying to make that look rich?”
+Elspeth had imagined their reunion in enough detail to know how she would hold her daughter. In every version, Ruth was small enough to pick up.
 
-“The businesses. The street subscription.”
+The side door banged. A young woman in a black suit came through carrying a set of keys and crying furious, messy tears.
 
-Elspeth had put the rents up in her head while they were still in the car. She revised them downward. When she replaced the glasses, a painted woman in a ballgown stepped from the wall and offered her a murder supper.
+“He took the hearse,” she said.
 
-The downstairs room was real enough. Somebody had put velvet over the damp. In the former counting office, a young man wearing a shoulder holster was explaining to six customers how a protection racket worked. Elspeth listened through the open door until he got to the part about affection for the neighborhood.
+Ruth straightened. “Where’s Mr. Bell?”
 
-“That's extra,” she said.
+“In the hearse.”
 
-He laughed, thinking she had joined in. Then he came closer.
+“Is Mr. Bell dead?” Elspeth asked.
 
-“Oh, she's good. Shona, you found her.”
+Both women looked at her.
 
-Elspeth looked at Shona.
+“I’ve been gone a while. I don’t know what you offer.”
 
-“I knew what this place was when you said the address,” Shona said. “I came round this morning while you slept. Corbin can get us a meeting.”
+The young woman laughed once and wiped her face. That was how Elspeth met her granddaughter, Nina.
 
-Corbin took off the holster and tucked it under the counter. He had beautiful teeth, too large for his mouth, and an expensive way of looking poor: frayed cuffs on cloth that held its shape.
+A man named Vincent collected a fee from six businesses on the block. Ruth had paid it for eight months. On Friday she’d told him she was finished. That morning his men had taken the loaded hearse from Nina while she stood outside the funeral home. Mr. Bell’s widow was still at the church, waiting for her husband to arrive.
 
-“Is the face yours?” he asked.
+“What does he want?” Elspeth said.
 
-“It had fucking better be.”
+“Three thousand, and another five hundred next Friday.” Nina held up her phone. “He sent me a payment request.”
 
-“People get proprietary about the likenesses. I have to ask.” He showed her his phone. A woman with Elspeth's young face was advertising an experience called *An Evening with the Mafia*. The mouth was wrong. Too much upper lip. “We mostly use this age. But yours is interesting.”
+Elspeth read the little line beneath the amount.
 
-Her old photograph had once been grounds for a man to cross the road. Corbin enlarged it with his thumb and checked her ears.
+*For transportation services.*
 
-“She needs dinner,” Shona said.
+“Cheeky fuck,” she said, with some admiration.
 
-They ate upstairs. Elspeth ordered lamb, discovered she could not chew it, and made Corbin fetch the menu again. He offered to have it cut smaller. She asked for fish. He returned with a spoon as well as a fork and set the spoon down without comment, which she appreciated more than she intended to.
+Ruth pulled a checkbook out of the desk. “Can you tell Mrs. Bell we’ve had a mechanical problem?”
 
-“What do you take here in a week?” she asked.
+Nina didn’t move. “He’ll do it again.”
 
-“Me? Depends if Dacre pays on time.”
+“I know. There’s a woman at the church who’s been married to that man for sixty-three years. I need to get him to her.”
 
-“Your employer?”
+Elspeth knew a Vincent who’d been her driver. He would have been a hundred and four. This Vincent turned out to be his grandson. He kept an office in the old butcher shop. Elspeth told Ruth she was going out for cigarettes.
 
-“Owns this place and two others. He brings me in for the good bookings, then says the publicity is part of my fee.”
+“You haven’t got your coat,” Ruth said.
 
-“You can't eat publicity.”
+“You haven’t asked me to come back.”
 
-“I have explained that.”
+Ruth looked down at the open checkbook. “Come back, Ma.”
 
-Shona was smiling at her plate. Corbin noticed, and warmed to his complaint.
+Outside, Nina caught up with her. “You can’t walk in there and say who you are. He’ll call the cops.”
 
-“They paid for a whole new face for the door girl. Me, he says I should look hungry. It's appropriate.”
+“Of course he will. That’s why you’re coming.”
 
-Elspeth gave him the potatoes she hadn't touched. “I'd want a fifth.”
+“Why?”
 
-“Of the booking?”
+“I may need you to order something on a screen.”
 
-“Of what comes in. You introduce me, you get your share. Shona sees to collecting. We build from there.”
+The butcher’s shop now sold phones. At the back, through a door standing open, Elspeth could see the old walk-in cooler. Someone had put a desk in it. Vincent sat behind the desk, eating a sandwich. He had his grandfather’s ears and none of his grandfather’s instinct for when to put a sandwich down.
 
-“Twenty percent with two of you to cover.” Corbin considered this. “I can sell that.”
+“Ruth send you?” he asked.
 
-“Sell it?”
+“Ruth was going to pay you. I’m the one who wants to know what happens if she doesn’t.”
 
-“Get Dacre to agree,” Shona said. Her knee pressed Elspeth's under the table. “Let him finish.”
+Vincent looked at Nina. “Who’s this?”
 
-Corbin had already started a message. “He has a private group tomorrow. They want the collection, the threats, all of it. He's bored with the regular cast.”
+“I’m Elspeth.” His eyes went to the boy at the counter, then back to her.
 
-Elspeth put down her fork. “What cast?”
+“Tell your grandmother what happens.”
 
-“The men he normally hires,” Shona said.
+“I’d like to hear you say it,” said Elspeth.
 
-“And the group?”
+“We keep the car till she pays.”
 
-“Friends of his,” Shona said. “He likes an audience when he does business.”
+“And the man inside?”
 
-Elspeth had eaten with men like that. They did their collecting at the table, in front of guests, so that everybody went home knowing who was owed.
+Vincent shrugged. “Tell her to hurry up.”
 
-“You can sit for most of it,” Corbin said. “I'll make sure.”
+There was a little silence. Elspeth could hear the refrigerator case from the bodega next door through the wall. She’d come in expecting to make an offer. She knew what a block like this could earn, and Vincent had proved there was room for somebody with no more brains than he had. She’d thought she might buy him out with money she didn’t have yet.
 
-She let him send the message. There were worse beginnings than a discontented employee and an invitation from his employer. She'd had neither yesterday. Still, the pressure of Shona's knee remained after it had been withdrawn.
+Then Nina tipped her phone toward Elspeth. The recorder was still running. Nina tucked the phone into her jacket pocket and gave her a small nod. Elspeth hadn’t had to ask.
 
-***
+“Let’s call Mrs. Bell,” she said.
 
-Dacre's club occupied the top floor of a former department store. Corbin met them by the lift the next night and handed Shona an envelope. She showed Elspeth the notes inside.
+Vincent put his sandwich down.
 
-“Advance,” she said.
+“Play her what he just said,” Elspeth told Nina. “Then ask if she wants the police or if she’d like us to come get her and bring her here.”
 
-Elspeth touched the unfamiliar money. “He must want this badly.”
+Vincent stood. The two boys by the front counter turned to look. One of them had a mouth full of gum. The other looked about old enough to have given Elspeth his coffee.
 
-“Everybody wants something to talk about,” Corbin said. “Listen, if anyone says ‘House lights,’ stop what you're doing. That's our safety cue. A guest gets upset, somebody feels ill, we stop.”
+“You know how much time you’ll get for this?” Vincent said.
 
-“How upset?”
+“I do. How much do you think you’ll get?”
 
-“Last month a man thought he was having a heart attack. Turned out it was indigestion, but we don't argue.”
+He stared at her, and in that pause she saw he hadn’t actually pictured jail. He’d pictured getting his money, and maybe the car if he liked it. Elspeth knew half a dozen men who’d gone to prison over a pause exactly that long.
 
-Shona put the envelope away. As she opened her coat, Elspeth saw the pistol she'd brought. She waited for Shona to cover it before taking her arm. Crossing the lobby, she had to ask her to slow down. The carpet was thick enough to catch her toes.
+“Get the keys,” he told the boy with the gum.
 
-There were eight guests beyond the double doors, with empty dessert plates and glasses that smelled of expensive brandy. The room's guard wore a soft grey suit. He asked Shona whether she'd brought a prop weapon. She said no, and he let her pass. Elspeth, who had seen the pistol, admired the answer. Corbin introduced Elspeth to a man whose velvet jacket strained across his stomach.
+Elspeth sat down. Her legs were shaking. She had used up what her legs had in them for one day.
 
-“Dacre. So pleased.” He bent to speak near her ear, although she hadn't asked him to. “We've a lovely chair for you. How long can you stand comfortably?”
+“And Ruth’s money,” she said.
 
-“Long enough to meet a man.”
+“Get the fuck out of my shop.”
 
-“Lovely. And you have your own dialogue?”
+“You can keep last month’s. I’m going to eat your sandwich.”
 
-She stared at him. Shona took her elbow, but Dacre was already waving to the table. The guests turned; a woman adjusted the little lens pinned to her collar. A man beside her raised a phone.
+She took a bite. Nina still had her hand in her jacket pocket. Vincent looked at her for a moment, then took a roll of bills from the desk and peeled off Ruth’s money himself. Nina counted it. It was a surprisingly good sandwich.
 
-“Put that away,” Elspeth said.
+Mr. Bell made it to the church before the organist had to start a third time through the hymnal. His widow put her hand on the lid of the casket and bowed her head. Nina stood at the back with Elspeth and told her that Mr. Bell had fixed the funeral home’s furnace for free every winter after Ruth’s husband died. Once, when Ruth tried to pay him, he brought her a bill for a million dollars and stamped it paid.
 
-The man grinned and lowered it to chest height, still pointed at her. Dacre gave him an indulgent wag of the finger.
+After the service, Ruth drove them back. She parked in the alley and sat with both hands on the wheel.
 
-“You'll get the room recording afterward. Give her some space.”
+“I thought you blamed me,” she said. “For opening the door.”
 
-Elspeth looked up. A black glass bead hung above the table.
+Elspeth had answered this question in her head for years. She had always explained why she’d stopped answering Ruth’s letters, why she’d sent the drawings back, why she had asked her sister to stop bringing Ruth to visit. With Ruth sitting next to her, all those explanations sounded like things she wanted her daughter to do for her.
 
-“You're recording a private meeting?”
+“I was ashamed you saw me get caught,” she said. “I let you think that was your fault.”
 
-“Private to us. Nobody's broadcasting. Come, let's have you back at the doors. Corbin, give her an introduction this time.”
+Ruth looked out through the windshield. The engine ticked as it cooled.
 
-“I've just walked from there.”
+“You could have written that on a postcard,” she said.
 
-“Only a few steps.”
+“Yes.”
 
-“Then you fucking walk them.”
+“I’d have kept it.”
 
-The guests laughed. Dacre laughed too, a moment later. Corbin began to applaud, then stopped when she turned toward him.
+Elspeth put her hand on the seat between them, palm up. After a while Ruth took it.
 
-“Why is he asking me to come in twice?”
+By dusk, three of the other businesses had heard about the hearse. Two sent over envelopes. The third sent a woman with a broken front tooth who asked if Elspeth could get her delivery van back. Vincent had it. She was willing to pay.
 
-Corbin's smile held for a painful second. “We missed the entrance.”
+Elspeth looked at the envelopes. There it was, the thing she’d been longing for all those years. Somebody in trouble at her door. Money on the table. If she took it, there’d be a second job after the van and a third after that. By spring she could have a crew.
 
-“What entrance?”
+“Pay me when you have your van,” she said.
 
-“For the recording.” He looked at Shona. “Did you not tell her?”
+When the woman left, Nina asked, “Are we really doing this?”
 
-Elspeth withdrew her elbow from Shona's hand. Nobody at the table was speaking now.
+“I am,” said Elspeth. “You have a job.”
 
-“Tell me.”
+“I had a dead man stolen out from under me at my job.”
 
-“You're doing a collection,” Corbin said. “For the guests. Dacre plays the owner who won't pay. Then he pays. We booked you to do that.”
+“And you got him back,” Ruth said. She put one envelope in her mother’s lap and slid the other into the drawer where she kept the checkbook. “My cut for the use of the office.”
 
-The guard came closer. Elspeth could hear the small squeak of his shoe against the chair leg.
+In the morning Elspeth would need somewhere else to sleep. Nina found the number of a rooming house and showed her which button to hold down to make the phone listen. When it asked what she wanted, Elspeth gave her first name, loud and clear.
 
-“You sold me to him.”
+“Ma,” Ruth said from the doorway. “It already knows. Nina put your name in. Just tell it who to call.”
 
-“I booked you. You asked for twenty percent of the booking.”
+Elspeth looked down at the name glowing on the screen. “I like it when you call me Ma,” she said.
 
-“I asked for a fifth of his business.”
-
-Corbin's lips parted. She watched him find a smile and decide against using it.
-
-“That's not what he agreed to.”
-
-Dacre reached for the chair and pulled it out. “There's clearly been a misunderstanding. Sit down, my dear. We'll pay the balance. No one's going to make you perform.”
-
-It was upholstered in pale leather. She wanted it so badly that she hated him for offering. Her knees had begun to shake. She sat.
-
-“And I go away,” she said.
-
-“Of course. We'll have the car brought up.” He turned to Corbin. “The balance comes from your fee. You were to brief her.”
-
-“I did. At dinner, with Shona there.”
-
-“You can discuss it outside.”
-
-Shona crouched beside the chair, bringing her mouth close. Elspeth could smell the mint she'd chewed in the lift.
-
-“He's got three places doing this,” she whispered. “Cash games afterward. Loans to the guests who lose. Corbin told me. We don't have to go away.”
-
-“You knew I was to entertain him.”
-
-“I knew we'd get inside.”
-
-“And now?”
-
-Shona glanced toward the guard. “I need you to start it.”
-
-Elspeth studied her. The woman had got her out of prison, paid for food, washed piss from a sheet. Now she wanted permission to do something she'd brought a gun to do.
-
-She was being used. She had two aching legs, an empty stomach, and fifty-nine years of experience being used for nothing.
-
-“Dacre,” she said. “Come here.”
-
-“Let me just arrange your car.”
-
-“I want my money every week. From the loans as well. Shona will be coming to see you.”
-
-He stopped touching his phone. Then he turned his smile back on for the guests.
-
-“Would you see the lady down to her car,” he said to the guard. “She's had a long day.”
-
-The guard moved between them. “All right. Up we get.”
-
-“Don't touch her,” Shona said.
-
-He took Elspeth's wounded left arm. His thumb pressed the dressing, and she struck at his face with her right hand. It was an old, immediate intention; her body delivered a trembling scratch. He caught her wrist and forced her against the table.
-
-Her knuckles folded under his weight. Something broke with a small dry noise. The plate by her cheek held a single raspberry and a streak of cream. She couldn't get air to shout. Her left sleeve slid up in his grip, taking the dressing and a strip of skin with it.
-
-“Let her go,” Shona said, much louder.
-
-“Call the lift,” he told Dacre.
-
-The shot struck him while he was turning. His weight left Elspeth all at once. He hit the table edge with his mouth, knocking a tooth into the cream, then fell beside her chair. Blood pumped through the hand he clamped under his jaw. He tried to speak. Bubbles swelled between his fingers, burst, swelled again.
-
-For a moment nobody moved except him. One guest was still holding a spoon.
-
-“House lights,” Corbin said.
-
-The guard's heel dragged against the carpet. Shona stood with the gun out, looking down at him as if there were another part she had forgotten.
-
-“House lights. Shona.”
-
-“I heard you.”
-
-“Then stop. We have to—” He bent toward the guard and pulled back with blood on his cuffs. “We need an ambulance.”
-
-A woman near the doors was already speaking into her phone, giving the address. Elspeth heard her say *shot* twice. When Shona raised the gun toward the sound, Elspeth said, “Leave her.”
-
-The woman ran. Four others followed. A chair overturned and stayed overturned. Nobody shut the doors after them.
-
-Dacre knelt beside his guard. “He has a little girl,” he said. “Jesus Christ. He has a little girl.”
-
-Elspeth's hand had begun to swell around the fingers. She held it against her chest. Each breath produced a thin complaining sound she couldn't prevent.
-
-“Get up,” Shona told Dacre.
-
-He ignored her until she took his collar. Then he came up so fast he almost fell over the body.
-
-“He was supposed to walk you out,” he said to Elspeth. “That's all. I wasn't having you hurt.”
-
-“The money,” she said.
-
-He stared at her. Blood shone on the knees of his trousers.
-
-“You've been paid. Take the balance. Take whatever's in the desk.”
-
-She shook her head, then stopped because it made the room tilt. “You heard me. Every week. This place, your other places, the loans. A fifth. Tell her yes.”
-
-“Yes. Fine. Yes.”
-
-Shona jerked him toward the office. Elspeth caught her coat with the few fingers she could move.
-
-“Don't empty him out. I want him open next week.”
-
-“We need to leave.”
-
-“Then hurry.”
-
-Corbin remained near the fallen guard. He had put a folded tablecloth under the man's head, which had done nothing except make the blood easier to see. His phone stood propped against a glass, aimed along the table toward her.
-
-“What are you doing?” Elspeth asked.
-
-“Recording. I started after he told me I'd lose my fee.” His voice had become very quiet. “I wanted him to say it again.”
-
-“Turn it off.”
-
-He picked it up. His thumb hovered; then he put it in his pocket with the screen still lit.
-
-“Corbin. You brought us here.”
-
-“For a show.”
-
-She looked at the door through which the woman had escaped. He followed her gaze.
-
-“You can stay and explain,” she said. “Or you can come with us. I'll pay you properly.”
-
-He wiped his hands on the tablecloth. There was more blood on them afterward. Shona appeared at the office door with Dacre, and Corbin backed away from them.
-
-“I'm staying.”
-
-Elspeth could have asked Shona to stop him. She could have had the phone. She looked at the recording bead over the table, at the open doors. Her stomach rose into her throat. She swallowed and waited for Shona to help her stand.
-
-Dacre was still talking. “If you come back, I'll have people here.”
-
-“Have the money,” Elspeth said, but she had to say it twice before he heard.
-
-***
-
-They had to leave the car two streets away. It had been booked to return them to the supper house; when Shona asked for a different destination, it pulled over and demanded Corbin's approval. Corbin wasn't answering. Elspeth shouted at the empty driver's seat. Shona hauled her out.
-
-She vomited against the side of the car. Somewhere behind them were sirens. Shona half carried her to the main road and paid a van driver to take them the rest of the way without looking in the back. By the time they reached the room Shona had borrowed, Elspeth had lost a shoe and the money in Shona's coat had stuck together with blood.
-
-“There's your fucking collection,” Shona said, dropping it on the bed.
-
-Elspeth lay beside it. She couldn't get warm. The notes were much more than the appearance fee and much less than she had imagined. She couldn't count them with her hand.
-
-In the morning Corbin's recording was on every news service Shona opened. The clip showed a shaking old woman ordering weekly payments; the guard could be heard dying below the edge of the picture. Other pictures had been found: the clinic, their arrival at the club, Shona's employment photograph. The woman who'd called the ambulance described Elspeth's coat in an interview. Under her picture was an appeal for anyone who'd seen her since the shooting.
-
-The club closed. Dacre gave interviews. A man phoned Shona while she was helping Elspeth dress, said he collected Dacre's loans, and promised to break her arms. Elspeth could hear him through the speaker. Shona went outside to talk to him and stopped playing the news aloud.
-
-For six days Elspeth slept badly in three different rooms. A doctor Shona found wanted payment before touching her; he said the hand needed surgery. She refused a hospital. Afterward, whenever she complained about the pain, Shona offered to drive her to one. Two fingers remained bent toward her palm. She needed help with her trousers and could no longer cut her own meat.
-
-On the seventh evening Shona came back carrying an envelope and wearing a new coat.
-
-“From Dacre,” she said. “His other two places stayed open. This is your fifth.”
-
-Elspeth sat up. “He sent it?”
-
-“His collector brought it. The one who rang about my arms.” Shona kept her hand on the envelope. “I hired him. He'd have gone to somebody else by the time you woke up, and Dacre's been keeping him waiting for his money the same as he did Corbin. So he collects the loans for us now.”
-
-“Where is he?”
-
-“Downstairs, in his car. He's found us somewhere for tonight. Dacre told him he'll keep paying till you're caught. Dacre reckons that won't be long.”
-
-Shona took the notes out and counted them onto the blanket. Elspeth watched for the hesitation that would tell her a share had already been removed. There was none. That proved very little.
-
-“And the coat?”
-
-“My money.”
-
-Elspeth touched the sleeve. Good wool, with a generous lining. A woman could sit in that coat and still button it.
-
-“You should have bought me one.”
-
-“You can buy your own now.” Shona pushed the counted money closer. “You need help getting up?”
-
-Elspeth put her left arm out, and Shona bent to receive her weight. With her face against the new wool, Elspeth breathed in the expensive shop smell and began thinking how much more there must have been.
+She told the phone to call the rooming house. Ruth brought her a cup of coffee and sat down beside her while it rang.

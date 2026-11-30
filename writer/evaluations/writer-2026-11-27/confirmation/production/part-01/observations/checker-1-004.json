@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": []},\n  \"s004\": {\"clash\": [\"After the arrow goes through the coat, Mara “grabbed it by the collar” and “held it up and looked through the hole.” Later the coat is “still skewered to the terrace by my arrow,” as though she had never lifted it free.\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e94-aa12-7a92-b603-ae1be6a8a9e2",
+  "duration_ms": 7040,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "b8af68adf601ed17b55f80dbfa81af078c0c8b8afbf286610ec1788455689f69",
+  "started_utc": "2026-11-27T19:56:28+00:00",
+  "finished_utc": "2026-11-27T19:56:35+00:00"
+}

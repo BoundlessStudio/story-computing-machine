@@ -1,379 +1,155 @@
----
-title: "Where Rival Gods Go Quiet"
-slug: "head-priests-in-love"
-created: 2026-08-14
-created-at: 2026-08-14T08:35:35-04:00
-canon: false
----
+The first time the ferry went over the weir, the High Priest of Again was eating a pear. The second time, he threw the pear at the ferryman.
 
-# Where Rival Gods Go Quiet
+It fell short by twenty feet.
 
-By the time Levara found Holdfast's command in the salt crust of the stern line, three hundred people were watching her pretend not to read it.
+“What was he meant to do with that?” asked the High Priest of Enough.
 
-The letters had risen white between her gloved hands, small and hard as fish teeth.
+“Look up.”
 
-BRING TARN HOME TO ME.
+“He looked up.”
 
-Levara closed her fist. Crystals bit through the worn leather at her palm. Around the launch basin, the people of Holdfast waited beneath dripping awnings while, across a channel no wider than a cart road, Farwake's congregation crowded the open wharf and accepted the rain as an endorsement.
+“I was hoping for more after that.”
 
-It was the seventh year Levara Quist and Ambel Tarn had made the Brackwater Circuit together. Holdfast required a properly tied mooring before he would still the inner water. Farwake answered only a craft deliberately released toward open sea. At spring tide, where the two powers crossed, either god could roll a skiff if the invocations came out of order. Thus the opposing head priests shared one boat, one route around the reef, and a liturgy neither side trusted the other to perform alone.
+Their temples faced each other across the river road. On feast days, Oren’s congregation brought him things they wanted to happen twice. Wedding dances, a good harvest, a letter from a son at sea. Mara’s congregation brought her things they were ready to be done with. Feuds, apprenticeships, marriages. Every winter they shared a parish supper. Oren bought the wine and Mara told him when to stop pouring.
 
-Levara was thirty-eight. She had been head priest long enough to recognize an instruction dressed as an invitation.
+She knew he could call back the minutes since the last ringing of the temple bell. She had watched him do it once for a dying man whose daughter had arrived just after his last breath. The daughter had got to say what she came to say. Oren had gone home a year older.
 
-"Line secure?" called her launch keeper.
+Now he had called back eight minutes twice, and there were nine people on the ferry.
 
-"Secure," she answered.
+“Let me see your hands,” she said.
 
-The rain stopped dimpling the basin. Every drop met the water and vanished without a ring. Holdfast had taken the knot.
+He held them out. There was a tremor in the left one. He closed it into a fist.
 
-The circuit boat lay across the channel, stern to Holdfast's quay and bow to Farwake's wharf. At its far end, Ambel stepped down into the bow. He wore Farwake's coat of pale sailcloth with the cuffs unfastened, and his dark hair had already plastered itself to his forehead. At forty-one, he ought to have learned that loose things traveled seaward in his god's presence. The wrapped loaf under his arm began inching toward the gunwale before he caught it with one elbow.
+“My father had that,” he said. “I thought I’d have another few years to find out if I did.”
 
-Laughter rose from both wharves, affectionate on one side and hostile on the other.
+The first of the ferry’s passengers began to scream, right where she had the previous two times. The guide cable had snapped out in the middle of the river. By the time the current swept the ferry past the old landing, it would be spinning.
 
-Ambel bowed to Levara. "Your god has made the water very obedient."
+“There’s a mooring rope at the landing,” Mara said.
 
-It was the customary opening insult, though not the customary wording.
+“I tried it the first time through. Before I came to get you. It tore the post out.”
 
-"Your god mistakes drift for freedom," she replied.
+“Did you try the stone steps?”
 
-The Holdfast wharf stamped its approval. Farwake's people hissed. Ambel's mouth moved at one corner. She knew that movement. It meant he had thought of a better answer too late and would save it for the return.
+“I threw a pear, Mara. I’m open to suggestions.”
 
-Levara stepped aboard. The boat sank under her weight, then seemed to think better of rocking. She fixed the home line to the stern cleat and checked the six turns with her thumb. When she reached for the bow line, Ambel said, quietly enough for the rain hoods nearest them not to hear, "Left buckle."
+They ran.
 
-Her boot buckle had worked loose. She fastened it without thanking him.
+The old landing had three steps above water and a fourth below it. Mara went down to the lowest dry step and lay flat on it. Oren braced her by the ankles. For a moment, the ferry’s rail swept so close she could have laid a hand on it. A woman in a yellow coat saw her and thrust a little boy over the rail. Mara caught him under the arms. His boots hit the stone hard enough to leave one behind. By the time she had him against her chest, the ferry had swung away.
 
-"Bow away," she called.
+“Again,” said Oren.
 
-The launch keepers shoved them into the still water. Oars carried the boat past the last rows of listeners, past Holdfast's warehouses with their ropes furred white and sound beneath the crust, past the Farwake shrine where no cup was ever left unattended on a sill. Only when the shouted responses had thinned behind them did Ambel open the loaf wrapping.
+The bell rang. Mara was standing on the river road, wet to the elbows, with her arms still curved around the boy. Across the water, the woman in yellow was straightening his scarf.
 
-"If your people stamped any harder," he said, "they could have driven the pilings for the new smokehouse."
+Oren turned his face away. A little gray had come into his beard. She watched him put a hand up to touch it, as if he’d felt it happen.
 
-"That would constitute labor. They came for theology."
+“Next time,” Mara said, “give me a breath before you do it.”
 
-"And to watch us drown."
+“What for?”
 
-"Only your side. Mine know Holdfast would return the body."
+“I had him on dry land. I could have ended his crossing.”
 
-He looked at her over the loaf. "You rehearsed that."
+“Would that hold?”
 
-"For seven years. You finally gave me the opening."
+“Your predecessor once spent an entire afternoon trying to bring back a card game I’d ended. He’d been dealt four kings.”
 
-That earned the laugh she had wanted. It was brief and low, almost lost beneath the knock of the oars. Levara turned to inspect the next harbor ring so he would not see how exactly the sound had landed.
+“Did it hold?”
 
-They had two hours of inner water before the tide exposed the channel stones. Levara recited the first renewal while Ambel rowed. At each marked ring she passed the home line through iron, tied, felt the basin around them settle, and spoke Holdfast's claim. Ambel answered with Farwake's objection, then pulled the line free before they moved on. Their timing had become so clean that the words lay over the work instead of delaying it.
+“He accused me of putting them there in the first place.”
 
-At the third ring, Levara said, "The fourth response needs clarification."
+They ran back to the landing. This time Oren shouted to the woman in yellow before the boat came abreast of the steps. She was ready with the boy. Mara caught him, hauled him clear of the water and asked him if he was done with the ferry.
 
-"It has survived a hundred and twelve circuits."
+“Yes,” he said, with the emphatic disgust of a child who had just discovered an adult could ask a very stupid question.
 
-"Longevity doesn't remove ambiguity. 'What enters keeping shall be returned.' Returned to whom?"
+“Enough,” said Mara.
 
-Ambel shipped his oars. "We settled this last year. Wreckage goes to the owner if known, the finder if not. Bodies go to kin."
+Oren called the minutes back.
 
-"People who enter by choice aren't wreckage or bodies."
+The boy sat on the stone steps in one boot. Upstream, the woman in yellow was straightening an empty scarf. She stared down at it. Then she began to scream his name.
 
-"Usually."
+Mara sent him up to the temple kitchens. When she turned around, Oren had already started back down the steps.
 
-"Suppose someone under Farwake's authority sought Holdfast's keeping. Would your claim follow them?"
+“We can get two this time,” she said.
 
-He glanced first at her, then at the white scar of salt across her closed hand. "Are we discussing asylum?"
+He looked at the narrow landing. There was barely room for both of them to lie down.
 
-"We are discussing the reach of consent under rival jurisdictions."
+“I know,” she said. “I can lose count if you prefer.”
 
-"You're testing a knot before you put weight on it."
+“Keep count,” he said. “Somebody ought to.”
 
-She drew the line free of the ring. The released end crept across the floorboards toward the bow until she pinned it with her heel. "The review is part of our duty."
+They got the woman in yellow. They got a man who tried to hand them his sack of flour first. On the sixth pass, Oren caught a girl by the back of her dress and took her full weight on his left arm. The shoulder went with a sound Mara heard over the river.
 
-"The review happens with six clerks and both councils in the room. You hate having no minutes taken."
+They ended the girl’s crossing. Then Mara put Oren’s shoulder back in. He said something she’d never heard anybody say in a temple, even at the end of a marriage.
 
-He bent to the oars again. Levara could have invoked her office, or the schedule, or the plain discourtesy of refusing a material question. Each response would confirm him.
+“Where did you learn that?” she asked.
 
-Instead she said, "Your bread is moving."
+“The winter supper. You were at the other end of the table.”
 
-Ambel caught the parcel at the bow. "Coward."
+“You could sit next to me.”
 
-He tore the loaf in two and offered her the larger half. It was dense with honey and black seeds, made by the bakers who provisioned departing ships. Levara had eaten their bread on every circuit and complained each time that it stuck to her teeth. Ambel continued bringing it.
+“I do the seating. I put myself where I can look at you.”
 
-"No," she said.
+She had been taking the long way to prayers for three years because it led past his kitchen window. She had spent a whole winter supper trying to decide whether the woman beside him was his sister. The woman had been his sister.
 
-"You skipped the launch meal."
+“You could look at me from considerably closer,” she said.
 
-"You cannot know that."
+He did. She took his good hand and placed it against her cheek. His fingers were cold, and she let them warm there a moment. Then she kissed him. He made a small, startled sound against her mouth. She kissed him again because she wanted to hear it twice.
 
-"There was no flour on your right sleeve."
+Downriver the ferry struck the weir. The sound came up through the stone.
 
-She took the bread. When she closed her hand around it, the salt crystals inside her glove cut deeper.
+Oren rested his forehead against hers.
 
-At the harbor mouth, the last Holdfast ring stood in a low stone post. Beyond it the water humped and traveled, dark bands sliding toward the reef. Levara looped the line through the ring while Ambel raised the short sail.
+“Again,” he said.
 
-"Hold," she said.
+By the time they had eight people on the bank, he could no longer make his left hand close. Mara tucked it inside his coat. Across the river, the ferryman stood alone in the middle of the deck. He kept turning to speak to somebody who wasn’t there.
 
-"Holding."
+“He’s still looking for them,” Oren said.
 
-She loosened the first turn. The boat remained fixed in Holdfast's flat water. Another turn. Another. Ambel waited with one hand on the halyard, looking out instead of at her. That courtesy made the choice worse. If she kept the final loop around the ring, nothing in Farwake's current could take them. Nothing could carry them through the circuit, either.
+“Then let’s go tell him where they went.”
 
-Levara slipped the loop free.
+The ferry ran higher in the water with only one person aboard. “They’re in the temple yard!” Mara called. The ferryman cupped a hand behind his ear. By then he was abreast of the landing, his rail well beyond her reach. He made as if to jump, but he looked at the gap and pulled back.
 
-"Farwake," Ambel said, "this craft goes by its own choosing. Bear it outward."
+Oren drew a breath.
 
-The current took hold under the keel.
+“Wait,” Mara said.
 
-Levara felt the loose line tug against her boot. She looked down. The salt-stiffened bight had crawled over the side and hooked around the mouth marker behind them. The boat swung broadside. The sail cracked, the mast leaned, and cold water slapped across both benches.
+She took off her coat, climbed down to the bottom step and stood there in water up to her knees, watching the ferry turn. As it spun, the long steering oar swung out from the stern. It passed within inches of the landing.
 
-"Let it run," Ambel said.
+She climbed back up. “Can you give me one more?”
 
-Levara seized the line. The marker pulled one way, the current another. "It will foul the steering oar."
+He looked downriver. She thought he was watching the boat until she followed his gaze. In the kitchen yard, the boy with one boot was holding a mug in both hands. His mother stood behind him, wringing out the hem of her yellow coat.
 
-"Not if you let it run."
+“Yes,” Oren said.
 
-The rocks to leeward were not close enough to kill them, only close enough to tear away a plank and make the rest of the night intolerable. She could retie the line and call Holdfast, but Farwake was already beneath them. The two powers would meet in the hull.
+When the bell rang, Mara was already running. She called to the ferryman to come down the oar. He looked at her as if he’d misheard. Then he climbed over the stern and sat astride it, and as the ferry turned, he slid toward her in short, awkward shoves. Mara waded out until she could catch the blade. The current shoved her sideways. Her foot slipped off the bottom step.
 
-"Levara." Ambel dropped the sail and set the steering oar hard. "Give me the bow."
+Oren caught the back of her dress in his good hand.
 
-She opened her hand.
+The ferryman slid the last few feet and fell against her. For one awful moment she had his whole weight and no footing. Then his boot found the step. Together they climbed it on their hands and knees, with the oar knocking against the stone below them.
 
-The line hissed over the gunwale. Freed of her pull, the bight slackened around the marker. Ambel used the last of the outward current to bring the bow across it, precise as a needle passing through cloth.
+The man rolled onto his back. “My passengers.”
 
-"Now."
+“Eight,” Oren said. “All in the temple yard. The one who brought flour is going to have to buy more flour.”
 
-Levara leaned out with the boat hook, caught the bight, and lifted. Salt scraped stone. For a moment the line hung heavy enough to drag her shoulder down; then Ambel shifted his weight without being asked, the boat rose under her, and the loop came free.
+The ferryman started to laugh. It turned into something else and he put a hand over his eyes.
 
-They drifted clear in ordinary tide. The line lay in a sodden heap between them. Levara's coat clung from hip to ankle, and one of Ambel's sleeves had filled with water.
+“Are you done with the crossing?” Mara asked him.
 
-He peeled it back and wrung it out. "A persuasive demonstration."
+He nodded.
 
-"Of what?"
+“Enough,” she said.
 
-"Of what happens if I let Holdfast get a line on me because you promise to loosen it afterward."
+They sat on the landing until the ferry went over empty. Oren’s good hand lay open on the step between them. Mara put hers into it.
 
-"I did not foul it deliberately."
+“How many?” he asked.
 
-"I know."
+“Nine years.”
 
-"Then don't use an accident as a doctrinal argument."
+He took that in. She could see him doing the arithmetic, looking ahead at the years he’d expected to have. She was doing it too. She wanted all nine back and she could hear the boy in the kitchen yard asking for more honey in his milk.
 
-"You began interviewing my soul before we left the inner water."
+“I wish I’d kissed you at the winter supper,” Oren said.
 
-He stepped around her to raise the sail. Usually he warned her before the boom crossed. This time she had to duck.
+“You can kiss me at the next one.”
 
-Beyond the mouth, Brackwater Reach widened beneath rain clouds thinning from charcoal to pewter. The reef made a black half-circle around it, marked by three lanterns and the pale churn of Farwake's water. Ambel set their course for the first light. Levara flaked the wet home line into exact coils and tried to find a version of the truth that would not sound like surrender.
+He turned his head. “That’s in February.”
 
-She found twelve inadequate ones before the first reef bell.
-
-The bell hung from an arch driven into the rock. Ambel brought them alongside, and Levara passed the line through its ring. The instant her knot took, the chop flattened. The sail sagged.
-
-Fresh crystals lifted on the rope beneath her fingers.
-
-PRESS THE COST OF ALWAYS LEAVING. OFFER HIM SAFE HARBOR.
-
-Ambel was close enough to read over her shoulder.
-
-For seven years she had watched him find laughter in council deadlocks, funerals delayed by contrary winds, fish guts on ceremonial hems. Now his face emptied.
-
-"There," he said. "That saves time."
-
-Levara dragged the rope through the water. The letters dissolved, but he had seen them.
-
-"Farwake spoke to me at the launch," Ambel continued. He sat on the opposite bench and pulled the wet sleeve straight over his wrist. "While your keeper was checking your knot. I had my hand in the water off our wharf, and he said it in the pull against my fingers. 'Bring her beyond every fastening.' He promised a clean outward current for every ship I bless this season if I succeeded."
-
-The reef bell moved once above them, though Holdfast had stilled the water. Its note was small and sour.
-
-"Holdfast offered no inducement," Levara said.
-
-"That sounds like him."
-
-"You are not entitled to mock—"
-
-"I am wet to the skin because your holy rope tried to stay behind. Allow me one remark."
-
-She pressed both hands to the coil. "He commanded me to bring you home. I was not told what means were permitted, but conversion obtained under false pretenses would be invalid under the third covenant, and any benefit offered to you would have to be disclosed before assent."
-
-Ambel looked toward the lantern, not at her. "You worked out the proper way to recruit me."
-
-"I worked out what would not count."
-
-"That isn't better."
-
-"It is materially different."
-
-"To you."
-
-Levara stood so quickly the boat rocked inside Holdfast's calm.
-
-"Yes, to me. I am not a trap my god sets. I had the command, and I questioned it. I asked you questions rather than lying. Poor questions, apparently, but mine."
-
-"Were they?"
-
-"Some of them."
-
-At last he looked at her.
-
-Levara's fluency deserted her at precisely the point it was supposed to prove useful. Rain ticked on the slack sail. The lantern above them put a stripe of amber along Ambel's cheek and made the rest of him difficult to read.
-
-"I have considered," she began, "whether a change of allegiance would remove certain conflicts that neither office can otherwise accommodate."
-
-"Stop making a clause."
-
-"It helps me not lie."
-
-"Then make it shorter."
-
-She sat. Her half of the loaf was still in her coat pocket, sodden and uneaten. "I thought if you came to Holdfast, I would be permitted to want you."
-
-Ambel's hand tightened on the edge of the bench. "Permitted by whom?"
-
-"Everyone."
-
-"That's a lot of people to fit in this boat."
-
-"You know what I mean."
-
-"I do. That's why I'm angry."
-
-He pulled the line free. Holdfast's calm broke at once, and the bell began to swing in the returning chop. Ambel did not call Farwake. For a few breaths they rose and fell in water claimed by neither god, the sail hanging empty above them.
-
-"I won't be captured ground," he said. "Not for Farwake. Not for you."
-
-"I don't want a trophy."
-
-"You want the difficulty removed."
-
-"Of course I do."
-
-He flinched.
-
-"No, listen. I want to speak to you on a morning that isn't prescribed by treaty. I want to disagree with you without sixty people recording which of us blinked. I have wanted that for years. I imagined one means of obtaining it, and that means was wrong."
-
-"You always do that."
-
-"Distinguish things?"
-
-"Answer the implication and leave the person waiting."
-
-Levara took her hands off the rope. "You heard that I was willing to erase you."
-
-His jaw shifted. After a moment, he nodded.
-
-"I wasn't," she said. "I was willing to imagine you choosing what I chose. That is not harmless, but it is not erasure."
-
-"No. It isn't."
-
-Levara waited. The reef bell knocked twice. Farther out, a line of foam marched past the lantern toward open water.
-
-"I imagined it too," Ambel said. "The first three years. Maybe four. Farwake would have liked the harbor to see you walk down his launch steps. I thought you might breathe easier if every promise didn't need a knot around it."
-
-"You mistook devotion for fear."
-
-"Yes."
-
-"Holdfast gave the net-mender's boy back to his mother after the sea had kept him nine days. He gives the ferry families sleep in winter. His shrine takes in people whose own houses have turned them out."
-
-"All right."
-
-"That is not an answer."
-
-"It is. You are staying because you mean it. I heard you."
-
-Ambel looked tired now, and cold. His hand shook once as he reached for the halyard.
-
-"Farwake has carried people away from lives that were killing them," he said. "Some came back. Some didn't. He doesn't call every departure a wound."
-
-Levara could have named the families for whom a departure had been exactly that. The argument was seven years old and would survive them both.
-
-Ambel raised the sail. Levara took the halyard out of his hand and made it fast, and he let her. Then he called Farwake. The current gathered beneath them, not gently, but cleanly. They rounded the lantern and entered the long dark arc of the reef.
-
-They worked the next two stations with little speech. At one, Levara's chilled fingers failed to pull a salt-crusted knot snug, and Ambel held the lantern while she worked it loose with her teeth. At the next, his bread wrapping escaped. She hooked it before it went overboard and tucked it under his thigh without comment.
-
-The tide fell. Black shelves of reef emerged, shining with weed. Behind them, the harbor lights drew closer together; from this distance Levara could not tell which lamps burned at whose shrine.
-
-Ambel broke the silence. "What happens if neither of us converts?"
-
-Levara had been preparing an answer for half the circuit. "The divine commands fail. We complete the truce. We report that no change of allegiance occurred. Any further disclosure would require consideration of our duties to our offices, our councils, and the people affected."
-
-Ambel waited. When she added nothing, he said, "I asked what happens to us."
-
-She watched the lantern light pass over his hands, broad-palmed and nicked by years of rope. Once she had thought attraction should feel like disorder. This did not. It felt like recognizing a route from the water after knowing it only from charts: every turn already present, the whole shape newly unavoidable.
-
-"I love you," she said. "I will not ask you to leave Farwake for it."
-
-Ambel missed the next stroke. The steering oar bumped the hull.
-
-Levara had given testimony before hostile councils, families waiting for news, and the god who answered her in salt. Nothing had exposed her like Ambel staring at the oar as if it had betrayed him.
-
-"You needn't answer in the same form," she said.
-
-"Please be quiet."
-
-She obeyed.
-
-He steered them past the reef's last tooth. Open water pulled at the hull.
-
-"I brought the honey loaf because you don't eat when you're trying to defeat me," he said at last. "I keep your amendment copies in a dry box. I know which floorboard outside your council room squeaks because I stand there before meetings and decide whether to go in early." He rubbed both hands over his face. "I don't know how to say it without making it sound like evidence."
-
-"It is persuasive evidence."
-
-"Levara."
-
-"Sorry."
-
-"I love you too. I don't know what we do now."
-
-"Neither do I."
-
-That startled another laugh out of him. This one broke in the middle.
-
-On the return to the harbor mouth, they settled only one thing. Six days after the circuit, before the noon bell, they would meet at the baker's back table above the rope market. Ambel rejected Levara's first proposed hour because it coincided with his blessing of a westbound grain ship. Levara rejected his because the bakery closed then. They would wear ordinary coats over their vestments and each pay for their own meal.
-
-"Why pay separately?" Ambel asked.
-
-"So neither god can call it tribute."
-
-"Or we could split the bill because we're adults."
-
-"That is what I said."
-
-"It absolutely wasn't."
-
-The harbor mouth lay ahead. Here the gods' powers crossed, and the circuit required a final, exact exchange. Ambel lowered the sail but did not yet dismiss Farwake's current. Levara held the home line ready but untied.
-
-Between the two acts, they coasted through the dark on momentum alone.
-
-Ambel touched two fingers to her cheek. "May I?"
-
-"Yes."
-
-The kiss was cold, brief, and awkward around the raised collar of Levara's coat. The boat turned half a degree while neither of them attended to it. Then Ambel sat back, cleared his throat, and took up the steering oar.
-
-"We're east of the marker," he said.
-
-"I noticed."
-
-"You did not."
-
-"Correct the heading."
-
-He did. At the boundary ring, he lifted the oar from the water.
-
-"Farwake," he called, and his ceremonial voice carried toward the open reef, "what goes out belongs first to itself."
-
-The outward current released the keel.
-
-Levara caught the iron ring, passed the home line through it, and tied six turns. Salt whitened the fibers beneath her hands.
-
-"Holdfast," she answered, "what goes out remains answerable to home."
-
-The harbor water stilled around them.
-
-Together, as the truce required, they said, "Between the claims, let passage stand."
-
-The knot tightened. Farwake's last swell spent itself against Holdfast's calm without rocking the boat. Neither god sent another word. Levara untied, and they rowed the remaining inner water from ring to ring.
-
-Dawn had thinned the sky when the waiting crews reached for the circuit boat. The Farwake launch keeper took the bow on the seaward side. Holdfast's keeper caught Levara's stern line and called, "Easy. Two turns."
-
-Levara made two turns around the quay post. The water went smooth beneath her palm.
-
-Across the narrow channel, Ambel stepped onto his own wharf with the wet loaf wrapping tucked firmly under his arm. He did not look back until the crews had begun hauling the boat onto its cradle.
-
-He held up six fingers.
-
-Levara checked the knot once, because it was her work, and went to answer her god.
+Mara had never seen him look so aggrieved at the passage of time. She laughed, and he laughed with her, and she leaned over before either of them had to wait another minute.

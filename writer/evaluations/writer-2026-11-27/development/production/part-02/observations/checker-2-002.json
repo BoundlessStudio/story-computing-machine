@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\n    \"clash\": [\n      \"The soldiers would “come at sunrise,” and the clerk must enter the charges “before sunrise.” By the time Esther says “Entered,” the soldiers have already “reached the first house,” yet the filing stops the levy.\",\n      \"“There were only eleven of them,” but “they came down the hill in pairs.” Eleven soldiers leave one without a partner.\"\n    ]\n  },\n  \"s002\": {\n    \"clash\": [\n      \"June “took the keys from a man” at the depot, yet seven minutes later the same man was “moving [the bus] across the yard” with no intervening return of the keys.\"\n    ]\n  },\n  \"s003\": {\n    \"clash\": []\n  },\n  \"s004\": {\n    \"clash\": []\n  }\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21e98-a338-7c23-b3fa-6d740b72b5a9",
+  "duration_ms": 10295,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "c3d4f9166c078834758830a5662abe0d998ec32fcb80924cc05886ae72ed50b3",
+  "started_utc": "2026-11-27T20:00:49+00:00",
+  "finished_utc": "2026-11-27T20:00:59+00:00"
+}

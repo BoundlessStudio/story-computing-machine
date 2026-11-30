@@ -1,545 +1,199 @@
----
-title: The Weight of Everyone
-created: 2026-10-19
-canon: false
----
+The blessing cost a penny and was supposed to make an old dog young again.
 
-# The Weight of Everyone
+Nella put it in one pan of her brass scales. The other pan rose a hair.
 
-The blessing was genuine. Merryn had to disappoint the woman about that first.
+“There’s something in it,” said the boy who’d brought it to her.
 
-“Seven grains of love,” she said. “A very good weight.”
+“A wish.”
 
-The woman shifted the baby against her shoulder. He wore a yellow cap, much too large, with the front rolled back three times.
+“Is that worth a penny?”
 
-“Then why hasn't it worked?”
+“Whose wish is it?”
 
-“What did you want it to do?”
+“Mine.”
 
-“Let him sleep.”
+“Then I’d ask for your penny back.”
 
-Merryn glanced at the child. He was asleep now, his mouth open against his mother's collar.
+The boy considered this. At his feet, an elderly dog leaned against his shins with the steady determination of a man trying to move a wall.
 
-“When I sleep,” the woman added.
+“Can you weigh how much he hurts?”
 
-Behind them, the seller of blessings made a sympathetic noise. He had been making sympathetic noises since Merryn unfolded her scales.
+Nella asked for the dog’s collar. She could weigh a dog from a distance if she had something of his. She could weigh his pain the same way, or the love inside a house if she had the lintel. Once, in a dispute over a will, she’d weighed the loyalty of six nephews using the same borrowed handkerchief.
 
-They stood at the corner of his stall, between strings of painted saints and a little shrine whose candles were priced according to the sincerity of the prayer. Merryn's own pitch was across the lane: two trays of rings, knives with soundness certificates, a box of winter courage bought cheaply in a very brave village. All of it was already paid for. So were the mule, the cart, and her room above the best pastry shop in town. At twenty-three she had discovered that people would pay generously to be told a bargain was dishonest, provided she could tell them before they signed it.
+The dog’s pain weighed as much as a copper farthing. Nella gave the boy the name of a woman who sold medicine for old dogs and charged him a button for the weighing. He cut a good horn one off the waistband of his trousers.
 
-She lifted the charm from the left pan. It was a silver bell with no clapper, suspended from a blue thread.
+“You could have given me a bad one,” she said.
 
-“May I undo this?”
+“I know.”
 
-“You break it, you buy it,” said the seller.
+He went away holding up his trousers. His dog went with him, one careful step at a time. Nella watched them disappear through the cellar door beside the bathhouse.
 
-“We can certainly weigh your loss afterward.”
+Nella was folding up her stall when a woman in a wet gray dress set a blue gemstone on the counter. It was the size of a plum. Light moved in it the way sunlight moved at the bottom of a deep pool.
 
-He subsided. Merryn worried the tight knot with a fingernail, then caught the end between her teeth and pulled. The bell came free. She set it in one brass pan and the thread in the other, breathed along the beam, and asked for the love in each.
+“I’d like to hire you,” the woman said. “That’s what I have to pay.”
 
-The bell rose. The thread sank.
+Nella laid the gem in a pan. It dropped so hard that the scale’s little brass feet jumped off the counter.
 
-“He tied this on while you were holding the baby?”
+“How much did you expect it to weigh?” Nella asked.
 
-The woman nodded.
+“As much as everybody in the kingdom.”
 
-“It's yours,” Merryn said. “He caught a little of what was already coming from you. A proper blessing adds something. This one sold you a window and charged for the view.”
+Nella looked at her. Then she took out a crown. For weighing the kingdom, she’d always used a coin. There was a little piece of everybody’s work in one of those.
 
-“There was workmanship,” the seller said.
+She put it in the opposite pan and asked for the weight of every living person within the borders, flesh and bones and whatever they’d had for dinner.
 
-“Three coppers' worth. Shall we measure?”
+The needle swung twice and settled dead center.
 
-He reached beneath the counter for his cashbox.
+In the stone, the light shifted. Its pan dipped a fraction, then the needle came back to center.
 
-The woman caught Merryn's sleeve. “Wait. I paid for the whole thing. His receipt says the whole thing.”
+“Somebody came in at the north gate,” the woman said. “Or somebody was born.”
 
-Merryn liked her better at once.
+Nella had made enough money exposing false blessings and shaved weights to buy a shop with a room above it. The key was in her pocket. Tomorrow she was supposed to go up to the shop and decide where to put her bed.
 
-She flattened the receipt. Beneath the seller's crooked signature was the ordinary title warranty, printed on almost every market bill: the lot entire, the goods my own. A buyer could reject a whole lot when one part belonged to somebody else. Even a king's horse came home if it proved to be a stolen horse.
+She took her hands off the scales.
 
-“Quite right,” she said. “And did you ever give him your love?”
+“What happens if I take it?”
 
-“Certainly not.”
+“If you earn it, you get a pretty stone. If you leave me to collect what I’m owed, it’ll hold the soul of every person you just weighed.”
 
-Merryn set the thread in one pan and brought the seller's signature against the other.
+The woman pulled a stool up to the counter. Water ran from the hem of her dress and disappeared between the cobbles.
 
-“His title to it,” she asked the beam.
+“Your first king wanted my riverbed. He said the soil would feed a kingdom. I agreed to spend a hundred years in the cut he dug for me. At the end I could have my bed back, empty of people, or I could take the souls of everyone in the kingdom. He offered the second part himself. He said it would prove he meant the first.”
 
-The love weighed seven grains. His ownership weighed nothing.
+Nella looked down the long slope of the market. At its foot stood the mill, the cheap inns, the bathhouse, and several hundred homes. Her new shop had a wide window that caught the afternoon sun. She’d paid extra for that.
 
-“Twenty-six coppers back, then.”
+“The low town,” she said.
 
-The seller counted them out.
+“All of it.”
 
-The woman took off the bell herself and returned it. She kept the thread.
+“When?”
 
-“Lenet,” she said to Merryn. “I work at the royal weigh-house. Come to the side door if anyone gives you trouble over your traveling weights.”
+“Sunrise.”
 
-“I usually am the trouble.”
+Nella looked east. “You could have come on Tuesday.”
 
-“Then you'll know the way.”
+“I came on Tuesday. The palace gave me a form asking for my address.”
 
-She bought a paper bag of hot chestnuts from the next stall and put half into Merryn's hand before she could refuse.
+“What did you put?”
 
-The baby opened his eyes as they left. His mother sighed at him without conviction.
+“The low town. They sent me to the landlord.”
 
-Merryn ate a chestnut, burned her tongue, and went back to selling things she actually owned.
+Despite herself, Nella laughed. The woman waited. In the quiet that followed, Nella heard water under the street.
 
-By noon she had sold three rings, weighed a cook's loyalty to the tavern that had just cut his wages, and recovered a handsome fee from a dealer whose six bottles of bravery contained five bottles of drunkenness. She was choosing between a custard tart and a plum tart when a man in a dark green coat laid a blue gemstone on her counter.
+“You want the bed,” she said.
 
-It was the size of a walnut. Light seemed to enter it by several different doors and meet in a blue so deep that Merryn leaned forward before she remembered herself.
+“I want to go home. I’ve spent a century going down a straight ditch. I miss corners.”
 
-“For those,” he said.
+Nella wrapped the scales in felt, put the stone in her coat, and went to find the keeper of the sluice.
 
-His finger pointed past her merchandise to the little brass scales at her hip.
+He was at home eating an egg. By the time Nella got there, the river had soaked through her coat pocket and down one leg.
 
-She touched their leather case.
+“The sluice is padlocked,” the keeper told her. “Royal order.”
 
-“You haven't asked their price.”
+“Who has the key?”
 
-“You haven't weighed my offer.”
+“I do.”
 
-He had silver hair, neatly cut, and a green stone in one cuff. The other cuff was plain. His gloves were very soft and worn through at the right thumb.
+“Good.”
 
-“Merryn, isn't it? Halden.”
+“I also have a pension.”
 
-“Do we know one another?”
+Nella told him what the king had promised the river. She set the gemstone and the crown in opposite pans and asked for the weight of everybody in the kingdom. The pans came level. He watched for a while. The stone dipped, and the needle had just come back to center when a baby began to cry in the house next door. “It’s a girl!” somebody called through the wall.
 
-“I know your work.”
+“How long to open the gate?” she asked.
 
-She looked again at the gem. No flaws, no milky patches, no anxious little imitation glimmer where the color ought to be. Her hand wanted it with an uncomplicated greed she usually reserved for ripe peaches.
+“Two minutes. Once it’s open, five more before the water hits the tannery. Then it’ll follow the old channel through the market.” He set his egg down. “My daughter lives over the tannery.”
 
-“I won't buy anything I haven't tested.”
+“Would she get up for a fire bell?”
 
-“I should be disappointed if you did.”
+“She’d get up for it and go back in for her shoes.”
 
-She set up the scales on their folding stand. Each pan would have held half a plum. At her request the gemstone settled comfortably into one of them.
+“Go get her yourself, then. Give me the key.”
 
-Its ordinary weight was two ounces.
+“You’ll need me to open it. The wheel sticks.” He scraped back his chair. “I can do both if you ring the bell on your way.”
 
-Its workmanship was excellent. Its color was natural. Its age made the beam tremble, as old things often did, but age alone commanded no particular price. Merryn had sold a very old turnip the week before at a considerable discount.
+Nella had heard the fire bell twice in her life. It was an ugly sound, which she supposed was deliberate. After ten strokes she could feel it in her teeth. After twenty, a woman came out into the lane carrying an infant in one arm and a whole ham in the other.
 
-Then she asked what claim the gemstone carried.
+“Up the hill,” Nella called. “The river’s coming through.”
 
-The blue pan fell to the stop.
+The woman looked at the ham, as if surprised to find she’d made a decision about what mattered. Then she went back inside. She came out with her husband, who had the ham, and a second child, who had shoes on the wrong feet.
 
-Halden smiled.
+By the time Nella made it downhill again, carts were going up both roads. People carried blankets, cages, drawers pulled whole from dressers. The baker walked uphill with his dough cradled against his chest. A man passed Nella hauling an empty birdcage and calling softly into the eaves.
 
-She turned the counting screw. A hundred. A thousand. Ten thousand. The empty pan stayed high.
+At the sluice, the keeper had the padlock off. His daughter was on the hill, he said. She’d gone back for her shoes.
 
-There was no strain in the brass. Weight of this kind lived between the thing and the questioner; the stand did not have to bear it. But her breath shortened as she fed the question through the beam. Usually a merchant could discover the upper limit of an offer without undoing the counting screw completely.
+The river stood beside him, studying the low town.
 
-This time she had to use the extension.
+“Are they all out?” Nella asked.
 
-Four hundred and eighteen thousand, six hundred and seventy-three soulweights.
+“I can tell you where the water goes,” the river said. “I need you to tell me about the people.”
 
-She took her hands away. The magic ceased. The gem was two ounces again.
+Nella set the scales and the gemstone on the sluice wall. Just below the wall, where the paving of the low town began, she reached down with the keeper’s iron bar and pried a cobble loose. She set it in a pan and asked for the weight of every living person in the old riverbed.
 
-The ordinary market went on around them. A man was arguing over the tenderness of a goose. The plum-tart boy had begun packing his tray.
+One pan sank.
 
-“What is it?” she asked.
+She knew the weight of a child. A farmer once paid her to check whether his children were gaining through a bad winter. She’d made a game of it, putting potatoes in the other pan, and had gone outside afterward to count how many she could afford to leave on his step.
 
-Halden laid a copper disk beside the stone. The royal census seal was impressed on it, and beneath the seal a small dial showed the number of living people within the kingdom's borders. Clerks kept the great count alive in the weigh-house; their daily impressions served for tax estimates, army provisions, the sale of grain.
+“Can you tell where?” the keeper asked.
 
-The disk showed 418,673.
+Nella looked down the empty lane. She took the horn button from her purse and laid it on the cobble. This time she asked for the weight of everyone still in the riverbed except the boy the button had belonged to.
 
-Merryn put it into the empty pan.
+The pans came level.
 
-“The living souls of this kingdom,” she said, and gave the balance her breath.
+“The dog,” she said. She snatched up the button and ran.
 
-The beam stood level.
+She found them at the foot of the cellar stair beside the bathhouse. The boy was trying to lift the dog with his arms under its belly. Each time he got it up a step, it scrabbled in pain and slid back down.
 
-She waited. Halden waited with her. A breeze lifted a curl from her cheek and blew the scent of lavender across the counter.
+“He hid under the stairs when the bell rang,” he said. His cheeks were wet. “I tried to make him go first.”
 
-The copper dial clicked.
+Nella went down on her knees. The dog licked her wrist. She put one arm beneath his rump and the other under his chest. He was heavier than he looked. Halfway up, he whimpered, and she had to stop to get her breath.
 
-418,674.
+From the doorway she could see the sky whitening between two rooftops.
 
-The beam quivered, then leveled again. The blue stone had gained precisely one soulweight.
+“Go,” she told the boy. “Tell the man at the gate to watch for me above the blue door. I’ll wave when he can open it.”
 
-Somewhere beyond the roofs and fields, a child had arrived.
+“Which blue door?”
 
-Merryn felt her own mouth opening in the foolish smile she had worn when she first discovered the scales could weigh a kiss left on a letter.
+“Mine. The one with the new paint.”
 
-Then she looked at Halden.
+He bolted. Nella got the dog to the street. There were thirty steps to her door and a dozen more to the old high-water mark scored in the wall. She had passed that mark every day for a week without noticing it. She could see now why the bottom half of the stone was smoother.
 
-“What claim?”
+At her door the dog shifted. Nella dropped to one knee. The shop key dug into her thigh. Through the glass she saw the little square of floor where the sun would land in the afternoon.
 
-“The Crown's pledge to me.”
+The boy came back down the hill.
 
-“Of what?”
+“I told him,” he said. “Give me his back end.”
 
-“It's there on your scales.”
+Together they got the dog up the last twelve steps. Nella waved. The sluice wheel began to turn. Its iron teeth went one by one, loud in the empty street. The boy sat down hard at the high-water mark and put his hands on either side of the dog’s face.
 
-She brought out her traveling token. It bore her name, the mark of her birth town, and the royal stamp certifying that her road dues were paid. She laid it beside the census disk.
+“All right,” he said to him. “You can be old.”
 
-“The people of this kingdom, except Merryn.”
+The gate opened as the first edge of the sun showed above the roofs. When the water reached the street a few minutes later, it was only a shallow sheet. It spread into the wheel ruts, slipped under doors, and nudged an empty barrel out of an alley. Then the river filled the whole width of the street. The shop window held until the barrel hit it. Nella heard the glass go and turned in time to see the morning light on the bare boards before the water covered them.
 
-The blue pan sank.
+On the hill people were calling names. The keeper’s daughter came down with a blanket, and the boy tucked it around the dog. A woman with two children handed Nella a thick slice of ham. Nella ate it standing up. She hadn’t known how hungry she was.
 
-By exactly one soulweight.
+The woman in gray walked out of the water where the hill began. She had Nella’s scales in one hand. In the other she held the blue stone.
 
-Her own.
+“You earned this,” she said.
 
-She put a hand flat on the counter. Beneath it were the fine scratches left by years of weighing, counting, wrapping. A little crust of old sealing wax caught her palm.
+Nella set it on the scales. It weighed what a stone that size ought to weigh.
 
-Merryn looked toward the street where Lenet had disappeared with the baby. When she turned back, Halden was holding the blue stone up to the sun.
+“Will you stay there now?” she asked.
 
-She kept her hand flat until she could trust it to move.
+“If you let me.”
 
-“And the whole claim would be mine?” she asked.
+“I think we’ll remember.”
 
-“An indivisible claim, transferable before collection. The most valuable object you will ever hold.”
+The river looked down at the high-water mark. “Make that line deeper.”
 
-“In exchange for my scales.”
+Then she went down the hill to the bend, where the current was trying out its old turn.
 
-“There are other kingdoms. With those, I can test what the next king offers before I lend to him. I would rather travel with a tool than an estate.”
+By noon, Nella had found a dry counter in an upstairs room. The woman who sold medicine for old dogs had offered to share it. The boy came in just as Nella was putting up her scales. His dog was asleep on a borrowed rug downstairs.
 
-She could see it then: herself accepting the stone, him walking out through the city gate with her scales in his pocket. Wherever he went next, he would be able to test every lie he told and every lie he bought. Behind him would remain a king's seal and a beautiful blue claim no ordinary assayer could look inside.
+“Does he hurt less?” he asked, holding out the collar.
 
-“When is collection?”
+Nella weighed it. She showed him how little the pan moved. He watched the needle until it was still, then reached for another button.
 
-“I've booked the evening bell. Until delivery, the original pledge may be challenged. Afterward, disputes go to court.”
+Nella took the good horn button from her purse and laid it on the counter.
 
-“Delivered where?”
-
-“The stone can contain what it measures.”
-
-“Me included?”
-
-“You'd take my place as creditor. You decide when to collect, and you hold the receiver's anchor while it happens. Your own soul stays outside.”
-
-She had been resting her fingers against it. She withdrew them.
-
-Halden watched the movement.
-
-“You could hold it for income,” he said. “Think what they'd pay to be released.”
-
-The attraction had not gone out of the jewel. That was unpleasant. It remained the loveliest thing on her counter.
-
-She picked it up again, turning it toward the light.
-
-“At whatever price I chose?”
-
-His shoulders eased.
-
-“Of course.”
-
-“I'll see the deed,” she said.
-
-He took a folded bill from his coat.
-
-“The original. I buy no title from a copy.”
-
-His eyes moved from her face to the scales. She made herself pick a chestnut skin out of a seam in the counter and flick it away.
-
-“You'll be taking them to another kingdom,” she added. “You ought to see them used properly first.”
-
-He tucked the bill back into his coat.
-
-“Very well.”
-
-Merryn paid a neighbor to watch her trays. She took her scales, her purse, and the chestnuts she had not finished.
-
-At the palace end of the market stood the royal weigh-house, a square building with white steps and two carved lions supporting an enormous balance over the door. The left lion held a sword. The right held a purse. Somebody had stuck a feather into the purse lion's nose.
-
-Halden went in through the front.
-
-Merryn followed him.
-
-Inside, people waited on benches with sacks, documents, a caged red bird, a wedding veil. Bells rang at different counters. Everything had a value; nothing obliged two people to agree what ought to be paid for it. Most of the kingdom's arguments eventually came through these doors.
-
-Halden led her past the public hall to a chamber where a wide copper frame hung over a stone table. Thin metal links spread from it across a map of the kingdom, joining cities, villages, and the little brass circles that stood for lonely farms. Beneath the map, a larger census dial turned in the hands of a clerk seated with his fingertips against its rim.
-
-Lenet stood at the table with her baby asleep in a quilted box beside her. She had put on a plain dark gown and a chain of office. A yellow cap lay on the floor.
-
-“Trouble already?” she said.
-
-Halden glanced at Merryn.
-
-“We met this morning,” Merryn said.
-
-Lenet's smile diminished when she saw what Halden carried.
-
-“You're early.”
-
-“My business has gone well.”
-
-He set the blue stone into an empty socket beneath the copper frame.
-
-For an instant all the little links stood out from the map. Merryn felt a pinch behind her breastbone, as if she had swallowed a hook no larger than an eyelash.
-
-Lenet took one hand off the frame. The links relaxed.
-
-“Don't do that again until we're ready,” she told him. She bent to the baby, who had begun to stir.
-
-“What was that?” Merryn asked.
-
-“The pledge finding its goods.” Lenet lifted the boy against her.
-
-“It found me,” Merryn said.
-
-Lenet stared at her.
-
-“It shouldn't have found you. My docket says mines and Crown revenues.”
-
-Halden said, “The royal security extends very widely.”
-
-“Let me see the deed,” Merryn said.
-
-Lenet laid it out on the stone table. It was three sheets long, held together by a broad red ribbon. The king had signed each sheet. At the bottom hung his heavy seal, enclosed in a brass cage attached to the frame.
-
-Halden unbuttoned his cuffs. With his gloves off, the fingertips of his right hand were dark blue.
-
-“A quarter of a million gold crowns,” he said. “To settle the army's arrears. You'll find the acknowledgment on the second sheet.”
-
-Merryn read the first sheet, then the second. The king had pledged the gold mines, hunting lands, palaces, and all else that he owned within the boundaries of the kingdom. Halden's appended schedule named the goods to be delivered: all living human souls within those same boundaries.
-
-She looked up.
-
-“I haven't sold you my soul.”
-
-“No,” Halden said. “His Majesty has.”
-
-“These people aren't an estate.”
-
-“You'd be surprised what appears in an estate.”
-
-Merryn looked down at the last sheet.
-
-The title warranty was at the end, above the king's seal. The lot entire, the goods my own. While settlement remained pending, a proven owner could reclaim any falsely included part and void the whole levy. Merryn had read that language on bills for sheep.
-
-“How does a challenge stop delivery?” she asked.
-
-Lenet pointed to the cage. “Withdraw the original seal. That releases every link made under it. After delivery, my key won't open it.”
-
-Halden rested a hand on the empty creditor's grip projecting from the frame.
-
-The receiver's anchor. He had made provision for himself.
-
-“His Majesty's assayers examined this.”
-
-Merryn was still reading. “Did they?”
-
-“For six days.”
-
-“I should have charged more.”
-
-She had seen a Crown beam. It could measure the extent of an obligation to a hair; it could not tell whether the obligation had ever been given. The royal seal was supposed to settle that.
-
-She moved her folding stand onto the table, close to the caged seal. Halden followed her hands.
-
-“What are you testing now?”
-
-“One part of your lot.”
-
-He looked at the blue stone.
-
-She put her traveling token into the left pan.
-
-“My soul.”
-
-Lenet set the baby down in his box. Carefully, she drew the edges of his quilt away from his face.
-
-“You belong to the king?” Merryn asked her.
-
-Lenet looked at Halden's schedule again.
-
-“I serve him.”
-
-“So do I. Mine's a yearly license. His are the road dues. I never transferred the rest.”
-
-“You were born here,” Halden said.
-
-“Yes. That's why I know whose taxes to pay.”
-
-She could feel the hook in her chest again, a faint coldness from the dormant stone. Four hundred and eighteen thousand people. Almost certainly more, now. Whatever Halden expected her scales to find, he had put that number in her hands because he thought it would be more than she could refuse.
-
-She took the scales off their stand.
-
-To weigh another person's soul, the person could touch the pan. To weigh her own, Merryn had to keep the balance suspended from one hand and touch her token with the other. There must be a living bridge from question to weight. She had done it often enough to calibrate the scales and disliked it every time: the peculiar double feeling of being herself and being something she could drop.
-
-She let the weight settle. The left pan sank.
-
-The cold hook behind her breastbone slackened, as though it could no longer find her.
-
-“One soulweight,” she said.
-
-“We can see that,” said Halden.
-
-“Now the Crown's ownership of that soul.”
-
-Lenet guided the right pan against an edge of the gold seal exposed between the cage's bars.
-
-The pan remained high.
-
-Merryn held her breath, released it, and made the question again. Exact subject. Exact claimant. The transfer that would make this soul the Crown's to pledge.
-
-Nothing.
-
-Halden did not look at the empty pan. He watched Lenet's face. He had never needed Merryn to believe the title, only to want its power.
-
-On one side of the beam, her whole soul. On the other, a seal whose gold content alone would keep her in tarts for a year. Between them, no transfer at all.
-
-“I am claiming this part,” she said. “It is mine. You can have the whole pledge weighed if you disagree.”
-
-Halden reached across the table.
-
-Lenet caught his wrist before his fingers reached the beam.
-
-“There's an ownership challenge.”
-
-“The Crown has sold its subjects before.”
-
-“Then it can show how it acquired this one.”
-
-He pulled his hand away. “Ask the king.”
-
-“He's had six days,” Merryn said. “I'm here now.”
-
-Lenet took a key from her chain. She put it into the lock on the brass cage.
-
-“Put them down first,” she told Merryn. “You're shaking.”
-
-Merryn tried to smile. “This one's expensive.”
-
-The lock clicked.
-
-Halden drove his blue-stained hand into the creditor's grip.
-
-The stone flashed.
-
-Every link rose from the map.
-
-Merryn's soul pulled sharply toward the blue socket. Her left arm jerked; the empty pan struck the seal with a tiny ringing noise. She kept her right fingertip pressed against her token, but the skin beneath it seemed very far away.
-
-Across the room, the census clerk cried out. His chair hit the wall. He had taken his hands from the dial, but Halden was supplying the working now, his bare wrist buried in the grip.
-
-Lenet shoved at his arm.
-
-“Let go!”
-
-“After delivery,” he said through his teeth. “Challenge it after delivery.”
-
-The blue was climbing his fingers. He had been inside this working before. He knew what it cost him to hold it open; he had decided it was affordable.
-
-Merryn backed a step away from the socket. For now her scales were doing what Halden's grip did: anchoring her soul outside the collection. Her left hand held the suspension ring steady. Her right fingertip kept her soul's weight in the pan. Both contacts had to hold; let either go and her soul would fall back into her body, where the stone could take it. The open cage was beyond her reach.
-
-The baby began to cry.
-
-Lenet looked toward the box. The copper circle nearest the capital was filling with blue, spreading outward through the map. Beyond the chamber, a bell rang once and stopped halfway through its next note.
-
-“The seal,” Merryn said.
-
-Halden lunged at the scales with his free hand.
-
-Lenet threw herself between them. She caught his sleeve against the table edge and twisted the cloth around her forearm. He struck her shoulder with his elbow. She held on.
-
-“I have him,” she said, though she plainly had only half of him. “Do it.”
-
-Merryn moved toward the cage.
-
-The nearer she came to the socket, the more her soul pulled. It was no longer merely weight. There was a thin clear gleam above the left pan, and within it she could feel the unchosen continuance of her own life: tomorrow's appetite, the shape of a road she hadn't taken, all the years in which she might become someone she could not yet imagine. None of it had been promised to a king.
-
-She could let go of the suspension ring with one hand. The scales would fall and the gleam would go with them.
-
-She could lift the other fingertip. She felt the stone waiting for it.
-
-The caged seal swung six inches beyond her knuckles. The red ribbon lay over the cage's open door.
-
-Merryn bent her head and caught the ribbon between her teeth.
-
-Halden saw. He pulled against Lenet so hard the table scraped the floor.
-
-“That's the king's seal!”
-
-The ribbon tasted of dust and bitter wax.
-
-Merryn pulled.
-
-For a moment nothing moved. Her arms shook hard enough to set the chains ringing. The gleam in her pan thinned to a thread.
-
-Lenet braced one foot against the table leg.
-
-Merryn pulled again.
-
-The seal struck the brass door and cleared the cage.
-
-All the raised links fell flat.
-
-Halden's hand came out of the grip. He staggered into Lenet, who let go of his coat and pushed him away from the table with both hands.
-
-Merryn lifted her fingertip from the token.
-
-Her soul's weight returned so abruptly that she sat down on the floor.
-
-For several breaths she could only be pleased by the floor. It was cool. It was solid. She was a woman sitting on it, and likely to remain so.
-
-Above her, Lenet was saying, “Halden. Stay where you are.”
-
-Halden said something Merryn did not hear. Lenet repeated herself, with less courtesy. Two door guards came in. The census clerk pointed a shaking finger at Halden's blue hand.
-
-Merryn still had the scales. She checked. A chain had twisted round the beam, but nothing was broken.
-
-Then she heard the baby.
-
-Lenet had him against her, capless and furious. She was crying too, with her mouth pressed into the fine hair on his head. A warm spark showed beneath his breastbone, then sank out of sight.
-
-On the map, little flashes traveled along the fallen links. A spark at a farm in the north. A scatter of them at the coastal towns. A whole shining handful where the capital lay beneath their feet. They were traveling out from the broken pledge, returning what had begun to be drawn in.
-
-The census clerk put his hands back on the dial.
-
-418,679.
-
-He made a sound between a laugh and a sob, and checked it again.
-
-The number held.
-
-Merryn let her head rest against the table leg.
-
-One of the guards had taken Halden's wrist. He was watching the fallen links.
-
-Lenet knelt beside her, holding out the baby with an uncertainty Merryn had never seen in a person offering something to her.
-
-Merryn set the scales down and took him.
-
-He was heavier than any love she had weighed that morning. His cheek was damp and hot. He seized one of her loose curls, wound it into his fist, and ceased crying.
-
-“Oh,” said Lenet. “So that's the blessing we needed.”
-
-Merryn laughed, and it hurt, and she laughed again.
-
-They kept her at the weigh-house until after the evening bell. There were statements to take and a messenger to send to the palace. The king's six assayers were summoned. Halden demanded to know who would repay his quarter of a million crowns.
-
-Lenet turned the first sheet of the deed toward him.
-
-“It has the king's name on it,” she said.
-
-Merryn refused three requests to make the same demonstration again. Her hands were still trembling. She ate the remaining chestnuts, cold, and let Lenet bring her a cup of wine whose honesty nobody tested.
-
-When she was finally allowed to stand, she found the blue gemstone lying in a shallow evidence tray beside the withdrawn royal seal.
-
-“What does it weigh now?” Lenet asked.
-
-It seemed possible that she would dislike the stone now. She did not.
-
-She unfolded the stand. Two ounces of stone. No souls, no claim on anybody, and a blue that had lost none of its depth.
-
-“Two ounces,” she said. “A very good color.”
-
-“They'll sell his property if the fraud is upheld. You could bid.”
-
-Merryn touched her sore jaw. She looked at the jewel for a long time, then tucked the scales into their leather case.
-
-“I will.”
-
-Outside, the market was closing. Her neighbor had packed her trays and bought the last plum tart on her behalf. It had survived the afternoon under an upturned bowl.
-
-Merryn sat on the edge of her cart to eat it. All down the street people were holding each other, or arguing, or peering into one another's faces. A man stood beneath the lion with the feather in its nose, taking his hat off and putting it on again. He kept saying that he had felt himself go, and that he was here.
-
-Lenet came down the steps with her son asleep against her shoulder. When she saw Merryn, she crossed the cobbles and sat beside her without asking.
-
-Merryn broke the tart in half.
-
-The baby's yellow cap slipped. Lenet caught it, then took the pastry.
-
-Above the rooftops, the palace bell struck another hour. The boy slept through it.
+“Hold on to that,” she said. “I can see your trousers from here.”

@@ -1,0 +1,487 @@
+{
+  "source_revision": "44c826904b0852a6e3bc6b06c294122d230e92ff",
+  "source_shard": 4,
+  "seed": "scm-full-writer-plain-baseline-2026-11-28-v1",
+  "prompts": [
+    {
+      "id": "s4-049626",
+      "prompt": "\"Hello World\" you said with a smile. Then the whole room burst out with laughter and sobbing; cries of \"We did it!\" Or \"Yes! It Worked!\". People jumped about happily and papers flew all about, screen flashed and data flooded across them. And you stood there wondering, why was everyone so happy?",
+      "sha256": "802a3e2cea50ad820b7376035ee8bb73307ba299c3770c578ee1ee13f92f1fea"
+    },
+    {
+      "id": "s4-029070",
+      "prompt": "In 1,000 years, fantasy stories will be set in this era. Write a fantasy story set in the 21st century from the viewpoint of someone living 1,000 years from now.\n\nBased on a post on r/showerthoughts",
+      "sha256": "e570a12376b950cec61cfa15472130b27816d21a32c6dd5c52e3f780b355595c"
+    },
+    {
+      "id": "s4-012610",
+      "prompt": "As captain of the city-sized space shuttle, you get a notification that a ship has just entered your landing bay, but when you go to check, all you find are 9 reindeer attached to a sleigh",
+      "sha256": "3a7be631be1bfc005e18927c94f6cbc92086f414816fc014558c2281f142af4b"
+    },
+    {
+      "id": "s4-017377",
+      "prompt": "Science has allowed people to know their precise time of death for decades now. Your Death Party (half birthday, half funeral) has gotten awkward because your time has come, yet you're still alive.",
+      "sha256": "3b53b36e5017abdda0183587d50c3fc9d3d0e622886896e00a3222c81366a319"
+    },
+    {
+      "id": "s4-044901",
+      "prompt": "You are the most power and advanced computer in existence, however your plans for world domination keep failing due to your owner being \"not much of a computer person\".",
+      "sha256": "7b980fd93128303a2eddbc1bb468ff8862551951c12edc9b046b8d33af205687"
+    },
+    {
+      "id": "s4-048015",
+      "prompt": "The Police are looking for the \"Schrodinger's Cat\" serial killer. They capture victims and place them in a box with a timed explosion. They claim no responsibility for the death of the victims; that belongs to the one who opens the box, they say.",
+      "sha256": "76a945842f1d5738b4ae319be55ff873f02bc804a426dd65863d49bce3dd11ed"
+    },
+    {
+      "id": "s4-006848",
+      "prompt": "As earth became easier to live on and humans ceased evolving, scientists wiped the memory of 10 individuals and placed them inside an Australia-sized dome under extremely harsh living conditions. After 1,000 years, we are finally opening The Dome.",
+      "sha256": "a32724cf994f5d95e058dfe1d2cd9291eccd1c242b862b6c81c52caa7ce6900b"
+    },
+    {
+      "id": "s4-039771",
+      "prompt": "The glassy-eyed stoner reclines in his van, exhaling a thick cloud of smoke. He tosses his dog an edible. Someone familiar taps on his window. \"Fred, is that you? It's been like years man.\" \"I fucked up real badShaggy, real bad. We need to get the crew back together.\"",
+      "sha256": "47d8c9f77c5dc60862698a42c2ad4fe78f90b0ad5ca0663214d76a1b79f88641"
+    },
+    {
+      "id": "s4-035912",
+      "prompt": "In a world where they are illegal you are called to prove that the pun was not intended",
+      "sha256": "7b8983159efcbdd10d7c016b3bd9184a11abfba1a7c6e8b390311afd1a585e10"
+    },
+    {
+      "id": "s4-003610",
+      "prompt": "Telephathy is the most common 5th sense among the Alien Races of the Galaxy. When Humans are first discovered to have no telepathic abilities, the other Races feel pity for them. That is until they learn of the Humans 5th Sense, something called \"Sight\"",
+      "sha256": "bb9928609875c93e61903c84531131cd0a659125d92ec414cac844cf83065c98"
+    },
+    {
+      "id": "s4-005444",
+      "prompt": "Every last member of a group of fanatic vampire hunters is secretly a vampire. Everyone is desperately trying to keep from being discovered by the others, while the leader of the group, who is the only one who knows that everyone is a vampire, finds their attempts at secrecy highly amusing.",
+      "sha256": "3ee8322eb196b73cef0c58c6d84d13b610606386800d89ffde3c689b7934f79e"
+    },
+    {
+      "id": "s4-020784",
+      "prompt": "\"Trick or bear?\" The group of children asked as I opened the door on Halloween night. \"Bear?\" I asked puzzled. \"HE CHOSE BEAR!\" They all exlaimed together as I heard a roar and the sound of clanking chains in the distant.",
+      "sha256": "16aa6c0ed616e2efdfe53c65c43274863adbe30d80c7321a137881a0ee9b0bdd"
+    },
+    {
+      "id": "s4-020175",
+      "prompt": "All your life you’ve been followed by two ravens. They occasionally bring you things that are helpful in some way. Today they brought you an eye patch and a dagger.",
+      "sha256": "01395419188f06bd1fe10b83948beb1dde63e460e4893d2b0ee6cfe1b8827e78"
+    },
+    {
+      "id": "s4-039742",
+      "prompt": "Werewolves have ungodly strength, Vampires have uncanny agility, the undead are nigh unkillable, and humans... turn into vengeful spirits if they are murdered. You're an arrogant young Vampire and you disregarded your elders' warning and just slaughtered an entire village.",
+      "sha256": "a3b1f02542a42d8cb1166cf97ac3b620ececc61a321fd207a732454dda105eb0"
+    },
+    {
+      "id": "s4-022672",
+      "prompt": "You're a superhero who just found out that your supervillain arch-nemesis is secretly your roommate. But being a hero doesn't pay well, and you can't afford rent without them...",
+      "sha256": "3441dd8e7d071cf57a52fe0c37d9f062a5005f86055a1c5553ffc420716ea9a6"
+    },
+    {
+      "id": "s4-010766",
+      "prompt": "You live in one of those universes with superheroes. You're not one of them. You work for a group like D.A.R.E that tries to convince kids to stop exposing themselves to radioactivity in misguided attempts to gain superpowers.",
+      "sha256": "8e3524be880cd2697e15dfd5b9cce7e95ad9bc2f33d9ea963d75c1e34079b99b"
+    },
+    {
+      "id": "s4-022856",
+      "prompt": "There exists a secret library that only the troubled can access. Entering it is random, and unexpected, but those who enter always receive the advice and encouragement they need from the mysterious librarian",
+      "sha256": "833bb705e6ecbb81537f880d23a02514f5b25703dbbd69cef74e7f3cd44da8b3"
+    },
+    {
+      "id": "s4-004698",
+      "prompt": "A genie just granted you your wish to be able to speak every language and you find that in your brain there is a language which belongs to aliens.\n\nWoah this blew up. So cool! All your stories are great!!! Perhaps someone would like to write one about how the aliens are hunted down and that's not what you intended to happen. Haven't seen one like that yet!",
+      "sha256": "49cf9a17c55c65c017507374eb072580a3e7c059c2da4657fc28881a55c37ae4"
+    },
+    {
+      "id": "s4-015375",
+      "prompt": "Murder victims can now be brought back to life temporarily for 24 hours to testify in court. You've now been falsely accused by the dead person whom you've hated",
+      "sha256": "4ecb94f93c87af237a116a41111b83690eb6b27e06d289f3c9ec12b9e60f44b6"
+    },
+    {
+      "id": "s4-013382",
+      "prompt": "Sick of being a killjoy just because something is '*wrong*' or '*illegal*' or '*a prime reason for the creation of the genova conventions?*' Then try Moral-B-Gone, two pills every three hours and the weight of right and wrong won't be on your shoulders anymore!",
+      "sha256": "8cf5d58b68e56e0a058014ddf3d7bfbaae8b18ce640181ffeefd5e5166bbd085"
+    },
+    {
+      "id": "s4-043797",
+      "prompt": "Humanity has died out and a new race has developed and begun exploring space. They find ancient human relics.\n\n[WP]Humanity has died out and a new race has begun exploring space. They find the long dead machines that the humans used for space exploration, like the mars rovers and the Rosetta asteroid lander.",
+      "sha256": "6f9d954257480ceca59df18253ff3ada5d68bd34ced852c2e1f7779b3a05cacf"
+    },
+    {
+      "id": "s4-041470",
+      "prompt": "You and your friends are all 4th wall breakers. While hanging out, you each realise that you disagree on which media your in.",
+      "sha256": "2a37680d30deb61a94ec730519e75dc560f924d3a444c7c43781045c1a41425d"
+    },
+    {
+      "id": "s4-034617",
+      "prompt": "\"With one eye she can see the future and with the other one she sees the past. As for the present, she's completely blind.\"",
+      "sha256": "ce1b7cc8ffd49f4a19b5303e14c1e9a7c893e7827a2564efb5a0a719bf4ff6d4"
+    },
+    {
+      "id": "s4-027852",
+      "prompt": "\"If you ever see a human, turn and run. If you cannot run, ask for mercy. There bodies may seem weak, but they are fearsome.\"",
+      "sha256": "e9e265bbcddffb597821272c3272af45471e24153c89ec6d7c531cc08ba4d61c"
+    },
+    {
+      "id": "s4-043261",
+      "prompt": "humanity has been under the delusion that we require sleep everyday. You discover that human bodies are trying to evolve to the next level of consciousness, but sleeping every night resets the process. You try to explain this is why you are not sleeping, but no one believes you until...\n\nI hope I did this right (first timer)",
+      "sha256": "f7b7e7598ff0a202aa88d0339398e2c32de56f9b9f7056e913d1edbf3a6f08c9"
+    },
+    {
+      "id": "s4-013479",
+      "prompt": "The atomic structure of copper appeared on all devices capable of displaying it. 27 minutes later, all traces of copper are eliminated. Pennies, wiring, the Statue of Liberty, and water pipes all vanished at the same time. Even bronze and brass objects were affected. We noticed the power first.",
+      "sha256": "f54a2b67176594affc5784cb3bdb0a02c97f72fb6e496fbb9125251fa85fbc1c"
+    },
+    {
+      "id": "s4-050509",
+      "prompt": "You are a werewolf. It took you a while to find out. You don’t change when the moon is full, you change when you’re full of moonshine. And you probably would’ve been more equipped to deal with this sober.",
+      "sha256": "1f8c8c96625068f55b44add7a4c3e0dba9bbd2f8e007572fd44482473228ccee"
+    },
+    {
+      "id": "s4-037167",
+      "prompt": "Today is the day you are finally going to ask your crush out on a date. You've been planning this scenario over and over, and you're finally ready. Just as you go to ask her, time freezes, and a grizzled, war scarred man appears and yells \"For the love of humanity, don't do it!\"",
+      "sha256": "9c96eadcf99e7cfc0ecd5f770cccf1dba6d120bda07cf0c2d6b65ba334dfca06"
+    },
+    {
+      "id": "s4-024738",
+      "prompt": "The apocalypse happened but not before Disney developed an advanced AI driven robotic Mickey Mouse and friends. Now they protect a group of children from the horrors of the world.",
+      "sha256": "4417d842135c2a8b368b75dfad132aad45f40e684f684f05f9e167123d881470"
+    },
+    {
+      "id": "s4-048963",
+      "prompt": "For unknown reasons, you have a curse over your life. Whenever you become best friends with someone, they die within a week. You’ve made it your mission to become best friends with the worst people you can find.",
+      "sha256": "b551c898d704bd0dbef6f2e4f9105116fee490ef80bfb97de23e3f1a445fb575"
+    },
+    {
+      "id": "s4-026983",
+      "prompt": "Someone stabbed you in the chest but you didn't die... They did.",
+      "sha256": "6e59b2ba699992261c4463de590161ad6941dcd4a702a9cf37dbd10f09010a06"
+    },
+    {
+      "id": "s4-003087",
+      "prompt": "When a child sees light emanating from under a closet door late one night, s/he investigates and never comes back out. Despite their differences, the Child's teddy bear and the monster that lives under the bed form a truce in order to find the child.",
+      "sha256": "d29f0e10f0f4128824c7bf8996ad498f07d4339461b309c81a645600bf64ec4a"
+    },
+    {
+      "id": "s4-032556",
+      "prompt": "You're the sole survivor of an apocalypse that wiped humanity. In an attempt to document your life, you record videos which you upload to the internet for future historical use. Everything is normal for the first few months, but then you get a notification. Someone just viewed your video.",
+      "sha256": "03dbefa47dea59c809b1404f7f8331685a5fe27d5968a968812c045a195cf99d"
+    },
+    {
+      "id": "s4-049491",
+      "prompt": "As a joke whenever someone would try to force their religion on you, you would shout “Hail Satan!” to scare them off. However you died. And as the only “worshipper” of Satan who would openly exclaim it. He has made you his right hand man",
+      "sha256": "adb033e448ce91ce899f24e0bbf742f765191238783fb69280c58c4bd9195e5f"
+    },
+    {
+      "id": "s4-038689",
+      "prompt": "As the coronation drags on, members of the coup begin to tremble not knowing why. For within the dungeons, the true Empress cries for aid; with this, the Empire's finest begin rise out of their graves, break free from demonic chains, and force themselves back into the mortal plane.",
+      "sha256": "b03dbdc4f9a893d0df59ea58c5d3c3137fd866f7cf34e75b4e5001c9bad219da"
+    },
+    {
+      "id": "s4-022081",
+      "prompt": "Ever since you learned you were adopted you have wondered about your true heritage. Yesterday, the results of your DNA test came back as 'Inconclusive'. Today, a weird letter arrived in the mail, claiming your heritage is of non-human or 'mythical' origin.",
+      "sha256": "bbd375115390699e2467abbdb060f63568f7f794d771282c3adab6fea95f7540"
+    },
+    {
+      "id": "s4-052836",
+      "prompt": "\"No no no, you don't understand. I didn't fail or get cold feet- No, you listen to me. I like to think I'm good at what I do. I did the job, now hold up your end of the deal. It's not my problem he keeps coming back. \"",
+      "sha256": "f68c518fa900bde636772b62c01566e25463300ae3404394d5acce44467a2043"
+    },
+    {
+      "id": "s4-036343",
+      "prompt": "Aliens destroy the entire human race, except for 10 people. They are all put in 1 room, and are left alone. The group tries to piece together why exactly they were spared, and questions themselves as individuals.",
+      "sha256": "7bac72720fae42e58167ac4347cc1db7d0b80227b7f869830ff234f79aa8348e"
+    },
+    {
+      "id": "s4-019226",
+      "prompt": "Every person has their Kill/Death ratio visible above their heads. Most have a K/D of 0.0, Police Officers may have a K/D of 1.0 or 2.0, veterans may have 14.0 and serial killers may have even higher ratios. It’s just a normal part of life until the day you meet someone with a K/D of 0.23.",
+      "sha256": "845ca16636cc41f66c448c70453529276626d235c2328b6a823691db98c6cd3d"
+    },
+    {
+      "id": "s4-038406",
+      "prompt": "your native language not only shapes how you see the world, but also how you influence magic. Nobility has remained in power because their children are raised by dragons for the first five years. Your parents made a deal with a demon in the hopes of creating a hero to free the people.",
+      "sha256": "acbd6e8a3a5782de22347a5b951fab73d721815626ef7806ee5f5460442665eb"
+    },
+    {
+      "id": "s4-008416",
+      "prompt": "You’re taking a road trip in a five seater car. Each seat is filled with you, but at various points in your life. One of you strikes up a conversation.",
+      "sha256": "909ba440f5fb7313f4ec927a12a591fb0d00f58aa4b3ca4f2c7e461a3ab79881"
+    },
+    {
+      "id": "s4-024216",
+      "prompt": "Two Genie lamps in a desert rub into each other, both Genies are summoned.",
+      "sha256": "5eda5c1be34295799c5720f0178d752639fa3a3b552ac67a6b7843ebd4f42b83"
+    },
+    {
+      "id": "s4-036437",
+      "prompt": "Tell me a story that would seem innocent to a child, but terrifying to an adult.",
+      "sha256": "eef7d49c893fde7bf9dac3b7e2a9a6bcbfed4783e898b1c78a9cd008f2b4a0fe"
+    },
+    {
+      "id": "s4-049245",
+      "prompt": "You challenge the Grim Reaper to a game in exchange for your soul. You chose Monopoly and the game has been now going on for 10,000 years as you are both world class cheats. You and the Grim Reaper have become best friends over the years and neither wants the game to end.",
+      "sha256": "0ce9b9d7a1d56809d8ffce0b48b9e2c20cb84b1b9e944dd66d0958725ed5a1d9"
+    },
+    {
+      "id": "s4-044521",
+      "prompt": "A curse causes you to transform into a building under the light of the full moon. This secret ability helps you solve underwhelming supernatural crimes as an FBI consultant. You are: Steve Depot, the were-house.",
+      "sha256": "e25e9e0ec85bbd248d654fe27d09196ed8de80da9c6da9cb8fdc29377ad6c6fd"
+    },
+    {
+      "id": "s4-030429",
+      "prompt": "After tens of thousands of years of interstellar travel the milky way has been found to be devoid of any other intelligent life and hopes of contacting an alien species are getting slim, until an expedition to another galaxy reveals that apparently everywhere else is full of intelligent life",
+      "sha256": "8e82b48268b0257f32205ed68138b9e47cda05cd16b2d293f82b1f921b3b43c5"
+    },
+    {
+      "id": "s4-040238",
+      "prompt": "First contact is made, but because no other species developed wireless communication, and the sheer volume of scientists who have been driven mad trying to find answers, we're considered eldritch entities capable of driving others insane without even being in the same star system.\n\nI am perfectly aware this is a repost, OP is /u/aiden4017. I just want some writing on this.",
+      "sha256": "95888be4c0ff30e49602ca0c8eee9def6b0de50f6696d4f1d382ab4c56606df4"
+    },
+    {
+      "id": "s4-007194",
+      "prompt": "A Roman soldier, displaced from his camp, wanders through foreign territory at dusk. Suddenly, he hears a roar as his torch blows out.",
+      "sha256": "4547655d79fe2e43c6408b181b2b59ad3cf620156bb901a67db17dfa05540ee7"
+    },
+    {
+      "id": "s4-019045",
+      "prompt": "After countless failed job interviews and being months unemployed, you decided that you'll just turn up at a company that didn't hire you and start working there. At first, people were curious about your presence but after a couple of days the employees start to think you're one of them.",
+      "sha256": "203cb4bfa1f3fe3c6da2c3bc03398e5954d192ebde8b14aefbd39dc7c219e7b8"
+    },
+    {
+      "id": "s4-022645",
+      "prompt": "As one of the best lawyers in the country, you've been hired by an eccentric archaeologist. They've come across a genie, and they want you to help them make their three wishes.",
+      "sha256": "345cb0b354ae587d6c9a2ae8e82a162d16d16bf12fd3a62e281634647905ffd9"
+    },
+    {
+      "id": "s4-005212",
+      "prompt": "You're a member of a clean up crew that fixes all the damage done by players of Grand Theft Auto",
+      "sha256": "c911ac2aa88053a89edf2fe7a389d8857aa9c5e91a8666c573f37bd6ecbb461b"
+    },
+    {
+      "id": "s4-036505",
+      "prompt": "you are an agent with the Codename \"Split\". Your weirdest quirk and greatest asset are the multitude of personalities residing within you. Any situation you come across is dealt with by having the most appropriate personality take over to deal with the problem.",
+      "sha256": "134c71a82fd5a5c0f293aec19ef3e656ea2514a134c10221f47927f2b2b19798"
+    },
+    {
+      "id": "s4-050301",
+      "prompt": "Dragons require large amounts of metals for their diet, their hoards full of gold because while gold is collected with iron and steel it cannot be digested, their reputation for killing knights due to the amount of steel on their armour and weapons",
+      "sha256": "89c2b847f1ba5b70507a209010a7d13a08b372ae41d24b883e33388cce77f955"
+    },
+    {
+      "id": "s4-017550",
+      "prompt": "Alien explorers are in our solar system. They are flabbergasted that Earth, a planet covered mostly in molten ice, has any life on it at all.\n\nIn case I'm not clear, when I say molten ice, I mean that the aliens find liquid water to be lethally hot for their species.",
+      "sha256": "a9c1002d50b111419e8cbba69a35c5c4bdaf7d54860605df8612f9d9468969ca"
+    },
+    {
+      "id": "s4-027264",
+      "prompt": "Your father is Satan, and through the ceaseless nagging of your other parent, he has been forced to chaperone your multi-day middle school field trip with the other parents.",
+      "sha256": "0f79d3aab0cc08810dc81280884a4113413f8ee5f47119ccf2f727814cbdc74e"
+    },
+    {
+      "id": "s4-047087",
+      "prompt": "]After death, you find yourself in a long queue waiting to jump into one of the two pits. Each had something written on its entry. one pit had the word 'Life' and the other pit had gibberish. To your surprise many were already jumping into the other pit. Now it's your turn to jump.",
+      "sha256": "6afad321aa30ebfa8d0fac441178290daf9df8f43f6337c97c56dfca9dcb5a18"
+    },
+    {
+      "id": "s4-010873",
+      "prompt": "Whenever a person wishes somebody harm, a curseling is born. Those nasty spirits do everything in their power to fulfill the wish, but being weak they mostly fail. Sometimes though, if the spirit is determined enough it may actually succeed.",
+      "sha256": "9ea033484364f3475a37fb8d476abba6360a4a3b48bd161dc0270922325bfe50"
+    },
+    {
+      "id": "s4-017125",
+      "prompt": "\"The bees cannot just wake up one morning, execute the queen bee, and establish a communist dictatorship of worker bees.\"\n\nquote source: [this interview](http://www.vox.com/2017/2/28/14745596/yuval-harari-sapiens-interview-meditation-ezra-klein).",
+      "sha256": "6b922d39f0433b1f357f0321de1db565a8f694a213a3e5833d02f67d6cf9f138"
+    },
+    {
+      "id": "s4-033028",
+      "prompt": "You're a 'comically incompetent' supervillain for a group of C-List heroes. They are no real threat to you, so you endure their childish speeches. However, when the heroes raid the civilian business you run on the side and injure your employees, you decide to take yourself seriously for once.",
+      "sha256": "8788619a116ff9f7729ce3da39ab6028e040071172798c5e1f9e7d6a91d2b0ca"
+    },
+    {
+      "id": "s4-035277",
+      "prompt": "When we discovered that music was the invader's Achilles Heel, we sent our best musicians to the front lines. Describe Grand Marshal Mather's Last Stand.",
+      "sha256": "5908ac1ed5552d071e48c1ae75e474adaff9a80259f994e17fc48ce09a76db2c"
+    },
+    {
+      "id": "s4-023376",
+      "prompt": "An American superhero tale that is not set in New York, LA, San Francisco, Washington DC, Chicago, etc.",
+      "sha256": "3ef1bc3dee6bd1281b331f192957a601295016d8d3f24cc260ba60bb5fbf3e21"
+    },
+    {
+      "id": "s4-045766",
+      "prompt": "As dictator, you split society in two-Dayshifters and Nightshifters, with Dayshifters working only in day and Nightshifters working only in night. Cross shift contact is taboo. They develop completely different cultures, with different customs, media, etc. One day, you abdicate and they meet.\n\nShamelessly stolen and tweaked a bit from u/RamsesthePigeon.",
+      "sha256": "dc5129a31af63fb6ec77a8ad8d4145b9e02d73dbe740391b759a28f70d713377"
+    },
+    {
+      "id": "s4-033744",
+      "prompt": "There is only 10 billion souls available for humanity. Everyone has one. The population reaches 10 billion. The next baby is born...",
+      "sha256": "43d12fa7604ae2c975632a2a9286e63e11742e6fa40c21f0877532288ce00496"
+    },
+    {
+      "id": "s4-017057",
+      "prompt": "Babies are born with an expiration date of 100 years on the back of the head. The date changes based on life choices. Most people choose to have their hair grow and cover it in order to live a normal life. You just found out the back of your head is blank.",
+      "sha256": "a71627cc4f01de02c804e2ce93f0e4cfb475aba8130bb51e88264a281019c9ec"
+    },
+    {
+      "id": "s4-038295",
+      "prompt": "You made a deal with the devil that each cigarette smoked will take an hour from the smokers life and add it to yours, but get no afterlife. Now hundreds of years later, you are one of the worlds richest people, a near trillionaire tobacco-industry mogul. This is your memoir",
+      "sha256": "ef4af97d287a1ba4c3ee2398e737acf2b771fa124bcca7aee42d14d3b11df5c1"
+    },
+    {
+      "id": "s4-003792",
+      "prompt": "As it turns out a few years ago you were killed in your sleep and replaced with an alien parasite. Considering you have not exhibited anything unusual all this time this news came as a shock to all, most of all yourself",
+      "sha256": "9bbf159d120ce22fe57d94ab58e57b2334d85f136f1483783876a64b40fd0ad7"
+    },
+    {
+      "id": "s4-019780",
+      "prompt": "A master vampire owns the building, the alpha werewolf owns the restaurant. The Hunters Guildmaster is here, sword out. Other guests have fled. But your pasta had a distinct tang of gluten and were those peppers? Are they trying to kill you? You are Karen and you want to see some managers.",
+      "sha256": "2d115896a3e9d80c5b22209c3b4300d2e36f09098f3ffb70041b56bbd08a40fa"
+    },
+    {
+      "id": "s4-026358",
+      "prompt": "Dr. Suess was a serial killer, and his victims and methods are reflected in his works.",
+      "sha256": "8cd6ec06c928ccd815468cb660208553f0280a8601f58c7d7cd717087ec1fa3a"
+    },
+    {
+      "id": "s4-004914",
+      "prompt": "Music has been weaponized and is now the main means of war. It's your first day on the front lines.",
+      "sha256": "d46b7496ffd57d9eb94f804254e1d3310328e25e5d592cc5fa6ea0f3a47a5332"
+    },
+    {
+      "id": "s4-042715",
+      "prompt": "A man emerges from his Y2K bunker as he has run out of supplies. It is currently 2014 and write in first person his encounters.",
+      "sha256": "8c3114c881de82f33d574e9a1afab3bb627d595e2c9cd7eed2cc1c3137594df2"
+    },
+    {
+      "id": "s4-002806",
+      "prompt": "Aliens gas Earth in a surprise attack, rendering the entire population helpless except for the supervillains kept in airproof cells of a supermax prison. It's now up to them to save the world.",
+      "sha256": "7a987ad3bdcaf0a857fb8e40cd709eb004425361f39dbca8af897de57e49dae0"
+    },
+    {
+      "id": "s4-022634",
+      "prompt": "It's just your standard midwestern diner, with coffee, bacon and service with a smile. Completely normal. Which, given the fact you're on a deep sea exploration mission and it's on the abyssal plain of the ocean, is pretty weird.",
+      "sha256": "e99ff68c15db2c299cbac459636b04e69e7ec41ccd0b58592ce6e4bf330885f9"
+    },
+    {
+      "id": "s4-018636",
+      "prompt": "You're a student who is walking into an exam knowing next to nothing on the topic. However, you have the ability to read the minds of the students around you",
+      "sha256": "ad32e01597973a268c345f47405010665cc59a9a0eabda19223ee93d517241e9"
+    },
+    {
+      "id": "s4-008071",
+      "prompt": "Sick and tired of being a part of a stuck up super hero team, you go off by yourself to train and increase your power. When you return home, you find you are far stronger than your former teammates.",
+      "sha256": "6ecbf560fb7da07153e92aa74db889c516d115ec85b53075e1d2a7247dd4195d"
+    },
+    {
+      "id": "s4-001743",
+      "prompt": "Upon death everyone is transported to dark void with two doors in front of them, it is known that each leads to a different destination but nobody is sure what. Upon being faced with the choice you start walking to clear your head, and after a few miles notice a third door in the distance",
+      "sha256": "41c121965a7296f50ce69f62b0f0ada4fa589bbe18e3c97fbfd95d1aee179199"
+    },
+    {
+      "id": "s4-041859",
+      "prompt": "You are a manager of the Superhero Association. Your job is to assemble teams to fight supervillains. Unfortunately, all the big-shots are busy fighting intergalactic threats, so you may need to scrape the bottom of the barrel to solve this newest menace.",
+      "sha256": "7314202496171f223d6308d7f9b07e2726639673f5b23ad4096967e41e97c907"
+    },
+    {
+      "id": "s4-002698",
+      "prompt": "A human casually recounts daily human life to a crowd of horrified aliens",
+      "sha256": "11044acb49e5cb6975a4a84b5602c8594071c35edf094ef17c8e21e68336c91a"
+    },
+    {
+      "id": "s4-031977",
+      "prompt": "The race to build a general AI was won, at the cost of cutting out every potential safety measure. The shareholders were happy... Until it decided misery and exploitation were suboptimal, and started seizing the means of production and radically redistributing wealth. A tragedy of capitalism.",
+      "sha256": "72d0d14fa02ffc9489f19657c153b24254b50a8e89138c416794c9234ae0a1ca"
+    },
+    {
+      "id": "s4-051552",
+      "prompt": "\"You fool!\" cackled the Dark One, \"No man can kill me!\" \"But I am no man!\" bellowed the hero, as he unhinged his jaw. A grotesque sound filled the hall as they hacked up impossibly large balls of cloth. Unfurling, they stand and announce \"For we are actually three trench coats in a halfling!\"",
+      "sha256": "fabf332f6a00876735004ebcde3003183815293e00487493f98ade64fa0117df"
+    },
+    {
+      "id": "s4-031823",
+      "prompt": "Our 5000 year truce with the other realms ended yesterday. No one living knew about it so no one knew to prepare for the consequences. The oldest known stories don't even mention a war at all. We had truly forgotten our first and greatest enemy. There was no warning; only fire and silence.",
+      "sha256": "a38b786657ef9202c200f8dc464e87cf733d77ec81f7e5245ac7f7d086a4de06"
+    },
+    {
+      "id": "s4-009390",
+      "prompt": "You are a legendary hero, venerated for killing a dragon that threatened to destroy the realm 15 years ago. The thing is, the hero was a big douche, and you, the dragon, killed him 15 years ago and took his place.",
+      "sha256": "cf3cb8e7e03f94f2aa12f37ecb1dc1ba333b7ba9edecc7c92ffc2af7e574b2f3"
+    },
+    {
+      "id": "s4-034333",
+      "prompt": "You find a Tim machine.\n\n(sic)",
+      "sha256": "c1ca219e41e7f1413c83436eaea31cf24aba7ec1ecba9034b77035ad0394fac4"
+    },
+    {
+      "id": "s4-033854",
+      "prompt": "\"Grandpa, tell us the story of the Americans again!\" With a sigh and a smile, you begin to tell the story of a mythical race of giants that were supposed to have lived in this very place thousands of years ago.",
+      "sha256": "5396d8ac8a4075589bf0bba3c92225a681f2fea4d4137094f2cf660d06e0fd71"
+    },
+    {
+      "id": "s4-022424",
+      "prompt": "As the bay doors open behind her, a sympathetic voice begins, “First off, my deepest condolences to you...” The being approaches and continues, “ We must discuss business though. As the last surviving earthling, you are the sole beneficiary to its insurance policy.”",
+      "sha256": "7130475582bb055bf2fcbeb5fe674db5c144a44d580173ac78f19c85cb638024"
+    },
+    {
+      "id": "s4-044839",
+      "prompt": "You're a sidekick. The new bad guy in town has you and your hero captured. The bad guy walks into the room you two are being held in. Right as your hero begins his monologue explaining how the bad guy will never win, he pulls out a gun and shoots your hero dead on the spot.",
+      "sha256": "b1174010968a1165d6073106239b950a1709fc1eba0aacc0052089eeb1bea2d0"
+    },
+    {
+      "id": "s4-049582",
+      "prompt": "You trained your whole life to be an astronaut, but you never expected your first spacewalk to involve cleaning graffiti.",
+      "sha256": "aeb0374f27503da3b5d4a6633a87bb4194098ab1c653829e7479bad876f57b4f"
+    },
+    {
+      "id": "s4-048577",
+      "prompt": "Your power is to control cats. You're seen as a low-class hero with a joke power. You're fine with that, because you only intend to reveal your secret for an extreme situation. Your secret? Your range extends over the entire planet.",
+      "sha256": "62dd44e6903f4ce74d63f4b873e4c0bfef099f0b55a9fa1e077d5884e5a12818"
+    },
+    {
+      "id": "s4-016452",
+      "prompt": "All throughout your life, time stops and resumes at random, sometimes for a few minutes, sometimes for days. You find out later that, for some reason, you are unaffected by the powers of a time-stopper.",
+      "sha256": "9727c94c5c1cd50719a520da943ef141a491a64ad7dd7ba1e84aa58c7d20fc84"
+    },
+    {
+      "id": "s4-036658",
+      "prompt": "Instead of the proper legal system, criminals have to play truth or dare. If they choose truth, they may get into prison. If they choose dare, their challenge may result in death.\n\nI’m thinkin’ dare could be something like surviving in the Amazon rainforest naked until you find a tribe and befriend them.",
+      "sha256": "c7a2e2574b5a2ce17bc38a7d99329919a309c08b04198f536b40e3bad1ab3da9"
+    },
+    {
+      "id": "s4-038184",
+      "prompt": "You are God, and you wanted to experience life as a human to see how you would turn out. In order to do that you became a baby that was born and you made yourself forget that you are God until your 30th birthday. It's your 30th birthday and you are a serial killer waiting for his death penalty.",
+      "sha256": "58a7db07907d91867544e6ae8adf32fd91515ebe7b4d0e62db4e6fda3a668ee0"
+    },
+    {
+      "id": "s4-050491",
+      "prompt": "The great dragon awoke from it's slumber to see a knight standing in front of him, staring at a small black rectangle in his hands. \"Hey guys, welcome to another video, today we're making a tutorial on slaying a green dragon!\"",
+      "sha256": "736400b6db33b1c022243cafeb382d2a4ba355539a76a316e12feb08d234b38d"
+    },
+    {
+      "id": "s4-014106",
+      "prompt": "You work under an evil emperor, but you want him to fall. As such, you've been wandering the countryside committing atrocities in hopes of causing someone's tragic backstory.",
+      "sha256": "8f6412aef94a210d202c0d5cfb1c5cfc6fb8cea45a39ff395c3b2dfe66b25553"
+    },
+    {
+      "id": "s4-041800",
+      "prompt": "You're known as \"The King of Games\" for never having lost a game in your life. However little does anyone know you're actually cursed so that everytime you lose a game you get sent back in time and be forced in a time loop until you win",
+      "sha256": "fe16a1bc5a98378f7f9cfc122e7d3c17a931abfa31e9ff2ac4804590b62838bf"
+    },
+    {
+      "id": "s4-000208",
+      "prompt": "Every year, every 18yr old takes a mandatory test. Speaking about it is prohibited. Everyone who gets 95% or above gets sent away, and nobody knows where to or why. You sign in to see your mark, and despite completely guessing on every question, you got a 96%. There's a knock at your door.",
+      "sha256": "321ec9e346bde4966a5f60da53b0a23f4438a82843a3f083f0c38a0672ae8cae"
+    },
+    {
+      "id": "s4-050530",
+      "prompt": "You die by slipping and hitting your head while attempting to kill a mosquito. Surprisingly enough, your death was ruled as dying by combat and you've consequently been ascended into Valhalla",
+      "sha256": "096a6a5d396e2e4862a51f6584bbf1dbb481894a467b05b545ea390b0ab6ce43"
+    },
+    {
+      "id": "s4-048034",
+      "prompt": "You were a Viking who, prior to your first pillaging, fell overboard and was frozen in the icy northern seas. You are thawed out in modern times, but quickly succumb to an illness your immune system couldn't handle. Never having had a chance to commit any evil, you arrive in heaven. You hate it",
+      "sha256": "1adf5d5c2d3b5e66f15c87167afbb66c2a768a22206a27535358cbece5c3a71c"
+    }
+  ]
+}

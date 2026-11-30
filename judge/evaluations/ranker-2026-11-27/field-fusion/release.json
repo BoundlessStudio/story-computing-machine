@@ -1,0 +1,13 @@
+{
+  "use_fusion": false,
+  "weight": 0.5,
+  "correct": {
+    "0.5": 85,
+    "trained": 81,
+    "plain": 76,
+    "judge": 86
+  },
+  "prompts": 240,
+  "evidence_sha256": "e8bcfb9a11e0a8c6882f20a1702dc7247207b16c325652494d50c1707492382d",
+  "study_sha256": "3af547f5becfbebb8c3302d679b9d0a436aed844e700ac73e3406fde5590a036"
+}

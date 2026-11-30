@@ -1,345 +1,191 @@
----
-title: "The Thousandth Fall"
-slug: "the-thousandth-fall"
-created: 2026-08-25
-created-at: 2026-08-25T22:35:52-04:00
-canon: false
----
+Brother Tavin was halfway through telling Hesta that the flour hoist could take another sack when the handle kicked him in the teeth.
 
-# The Thousandth Fall
+The hoist dropped. Hesta shoved a boy out from under the platform and went down with her boot caught between two boards. Tavin caught the handle on its way around. Something tore in his right forearm. He heard it over the clatter of the pawl, which had chosen this moment to shed all three of its teeth.
 
-Rasden discovered the wrong way to heal himself because Palla would not let him finish doing it properly.
+“Can you get your foot out?”
 
-He had missed the turn on the Midsky Cloister stair and gone shoulder-first into the kitchen woodpile. Split logs rolled across the tiles. His left arm hung numb, his ankle had folded somewhere beneath him, and Palla leaned over the rail above with the expression of a woman who had just won something.
+“I can get most of it out,” Hesta said. “I have plans for the rest.”
 
-“Seven landings,” she called. “You made seven.”
+Tavin set his heel against the hoist frame. The platform had four sacks on it and wanted to come down another handspan. He could keep it where it was with both hands, for as long as his right hand kept closing.
 
-Rasden brushed bark out of his eyes with his good hand. “There were eight.”
+Every monk at the abbey learned the same little stitch. It drew a thread of warmth between the living edges of an injury. Given one even breath, the thread grew into whatever would keep those edges together. In the infirmary, Tavin told patients to lie still and let their weight sink into the bed. He had said it so often that he heard the words in his own voice as his fingers began to open.
 
-“The woodpile isn't a landing.”
+He took a breath and cast the stitch with the weight still on his arm.
 
-“Then why am I on it?”
+The thread pulled tight. For an instant he could feel the flour sacks through it. He could feel exactly how much force it took to keep the torn edges from pulling apart. Then the healing answered that force. It laid down one fiber and another alongside it, slanting across the injury like the ropes that held up the abbey roof. At the end of his breath the pain went out and the weight came into his hand.
 
-Laughing hurt his ribs. He pressed two fingers below his breastbone and drew the opening breath of a self-mend.
+The handle rose an inch.
 
-The working found the last sound shape of him: shoulder seated, ankle straight, ribs without their bright cracks. That was how a mend worked. It held the body's last whole pattern and persuaded blood, bone, and breath to return to it. Warmth packed his shoulder. His ankle pulled straight with a deep, unpleasant click.
+Hesta got her boot free. “Higher,” she said, and reached back under for her lunch.
 
-All that remained was the closing breath.
+When she stood, Tavin was holding the whole load with his right hand. He could feel the weight of it. He could also feel, with a thrilling precision, how much heavier it would have to get before he put his left hand back on.
 
-Palla vaulted the rail, dropped beside him, and plucked his sandal from the logs. “You owe me three honey cakes.”
+Hesta looked at his hand. She looked at the four sacks.
 
-“Two.” Rasden rose to take it from her.
+“Mind lifting it to the second floor, then?”
 
-He had answered before closing the mend.
+He did.
 
-The warmth should have faded. Instead it moved with him, quick and curious, down his thighs and into the foot he planted on the tiles. Rasden stopped. The working stopped with him, waiting.
+***
 
-“What?” Palla asked.
+Hesta had spent forty years rigging the lifts at the quarry. She had a shed full of old tackle and the habit of adding weight to a thing whenever Tavin said he could lift it. Within a week they had worked out that a stitch needed a steady demand for the whole outbreath. One small tear gave it somewhere to start. If a weight swung, the new fibers began to grow in the direction of the swing, then came apart when it swung back. He had to catch the weight and settle it before he tried again.
 
-“Nothing yet.”
+The first time he carried the same load up the same hill two mornings running, his legs took it so easily on the second morning that he went back down to see whether Hesta had taken stones out of the basket.
 
-He jumped from the woodpile to the stair rail, a distance he usually crossed with an undignified scramble. His bare foot struck the narrow stone. His calf tightened, his ankle wobbled, and the open mend flashed through both, not dragging them back to their earlier state but holding the landing he had just survived. When he sprang to the next rail, the motion came cleanly. Easier.
+She had put one in.
 
-Palla's grin went crooked. “Do that again.”
+By midsummer he could feel where the next limit would come. His back would hold and his thighs would shake. His thighs would hold and his feet would cramp. He worked his way down to the small muscles between his toes, which seemed ridiculous until the morning he carried the quarry bell up its tower ladder and discovered how much of a man’s weight he could hang from a single bare foot.
 
-He did. Then he jumped two rails.
+Six oxen had brought the bell down from the foundry. Tavin took it up the ladder with the lip balanced across his shoulders. At the top he stood on one rung, lifted the bell clear of his head and eased its loop onto the hook. He tapped it with his knuckle. The hum came back through the iron into his bones.
 
-They moved to the laundry roof, where the drop was high enough to make Rasden's stomach float. He opened a fresh mend, stepped off, and landed in the herb bed with both feet under him. Pain flared up his shins. The spell followed it, learned the shape of the impact, and left him standing.
+Below him, Hesta paid Merrit a penny.
 
-On the second drop, the pain was less. On the third, he barely bent his knees.
+“You bet against me?”
 
-Palla pulled a courier's cord from her belt and tied the first knot.
+“I bet you’d get down without ringing it,” she called. “Should’ve specified with the hammer.”
 
-“One,” she said.
+Merrit was her grandson and her newest apprentice. He had a pocket full of chalk and had taken charge of counting the falls.
 
-Rasden looked up at the bellhouse roof. “That hardly seems worth counting.”
+The falls had started because Tavin could lift things his legs couldn’t catch. A sack dropped from the height of his ear had put him flat on the ground. Hesta began with a platform two rungs high and a patch of packed earth. He stepped off, took the landing deep in his knees and tried to come out of it walking. When he hurt himself he held low, kept the weight on, and stitched. When he could do it twice cleanly, she raised the platform or handed him something heavier.
 
-“Good. Impress me.”
+Merrit gave him his first chalk mark after eleven attempts.
 
-He tried the bellhouse next and discovered the first limit by arriving on his back. The mend repaired him, but it repaired him to the last landing he had actually completed. It would not pretend a failure had been a success. It could not invent strength, quickness, or balance. It could only accept what his living body had done and make that achievement the new whole.
+“I fell eleven times,” Tavin said.
 
-So they went higher by honest increments. The right way to use a self-mend was to remain still and let yesterday's body rescue today's. Rasden's way was to leave the working open and give it a better body to remember.
+“I saw,” said Merrit. “You walked out of one.”
 
-By the end of the afternoon, Palla's cord held twelve knots. By sunset, Rasden had stopped hearing the ground as a warning. It had become an answer coming up to meet him.
+There were other kinds of work to learn. Tavin spent an autumn morning on the quarry’s foot pump, trying to keep the sump low enough for the masons to lay a new drain. Four people normally shared the treadles, with fresh legs every quarter hour. Tavin had both treadles to himself. By noon the muscles at the bottom of his ribs were cramping so hard that he could hardly draw air. He found that he could set the stitch while he was moving, provided he kept the effort even. For a whole outbreath he stayed with the hateful pace the pump demanded. The warmth opened beneath his ribs. On the next breath he got a little more air.
 
-Over the next season, they learned that the spell remembered motions, not wishes. A harder fall taught him to fall. It did nothing for his arms until Palla began piling monastery grindstones on a carrying bar and Rasden began lifting them, one more each time, while the mend listened. Running required its own progression: stair, courtyard, ridge road, mountain circuit. Every gain had to be completed alive. Every new effort began just beyond the last one.
+He kept finding more. His heart settled. His legs quit burning. When the masons set down their lamps at dawn the following day, he came off the treadles after twenty-four hours and ran up the quarry stair because the smell of fresh bread had reached the lower landing.
 
-They loved it.
+Speed came last. His first quick strides were too long. His feet stuck where he expected them to lift. He spent a week on a stretch of turf, learning to put his foot down and take it up again with so little time between that Hesta said he sounded like rain on a window. The falls taught him how to take that speed around corners. He could come down onto one leg, bend it under him and spend the whole force of the landing on a step in another direction.
 
-At one hundred falls, Rasden stepped from the cloister wall and landed hard enough to crack the paving beneath his heels. Palla inspected the cracks, then deducted two falls because he had used the same paving stone twice.
+The quarry stair had six hundred treads from the rim to the loading yard. It ran in four flights with three wide landings. One morning Hesta stood at the parapet with a plum in her open hand. Tavin waited at the head of the stair.
 
-“The ground doesn't care,” he told her.
+She tipped her hand.
 
-Palla picked the second knot loose and did not look up.
+He took the upper flight in a blur of gray stone and pale boot tips. At the first landing he touched down with his right foot and sprang around the corner. A quarryman carrying an empty hod turned his head at the sound. By then Tavin was on the last flight. He crossed the yard and held out his hand.
 
-At three hundred, he could drop from the bellhouse, rebound from the courtyard, and clear the outer wall without touching the stair between. At six hundred, he began using the quarry shelves below the cloister. Palla would stand at the top and throw pebbles after him. He always reached the bottom first.
+The plum hit his palm hard enough to split. He ate it anyway.
 
-Strength announced itself on the east road after three days of rain. A grain wagon had sunk to its hubs on the uphill turn. Twelve oxen leaned into the traces until their flanks shone, and the wagon did not move the width of a fingernail.
+Later, when he asked what it had looked like from the rim, Merrit thought about it for a while.
 
-Palla looked from the stalled team to Rasden. “Absolutely not.”
+“Like she dropped you both.”
 
-“You brought me here.”
+By the first hard rains, the tally on the shed door stood at nine hundred and ninety-nine. The last of those falls had been from the roof of the loading shed with a block of limestone across Tavin’s shoulders. He had landed in the rain, sunk nearly to his heels, and walked the block over to the masons who needed it.
 
-“To help push. In a humble, monk-like manner.”
+Merrit drew the mark. “What are you going to do for a thousand?”
 
-The drovers unhitched the oxen. Rasden crouched under the wagon's rear beam, found his grip, and opened a mend. Grain filled the bed higher than his head. The iron-rimmed wheels were sunk halfway into black mud.
+Tavin looked back at the divots his heels had left. Some days it seemed impossible that four sacks of flour had ever been enough to make his fingers open.
 
-He lifted.
+“Something I couldn’t do yesterday,” he said.
 
-The first pull tore every muscle across his back. The working swept through the damage, preserving the completed inch. He reset his feet and lifted again. Mud released the wheels with four enormous sucking sounds. The whole laden wagon rose until daylight showed beneath every wheel.
+***
 
-Rasden walked it forty paces uphill and set it on dry road.
+Three days later a lake came down the mountain.
 
-No one spoke. Even the oxen watched him.
+Tavin was in the abbey infirmary, lacing a quarryman’s boot over an ankle he’d just mended. He heard a long rumble and looked at the window for lightning. Then there was a second sound, much closer, and water rose in a sheet above the north wall of the quarry. It carried entire trees upright. From where he sat he could see their crowns traveling over the wall before they tipped and went in.
 
-Palla recovered first. “You tilted it.”
+The lake had been held behind a ridge of loose stone high above the quarry. Rain had found a way through.
 
-“Did I?”
+Tavin left the boot half laced.
 
-“Terribly. Grain could've shifted.”
+At the quarry rim the lift rope lay in the mud. A tree had struck it on the way down and torn the drum out of the winch house. Far below, the workers’ car had rolled back to the stair’s lowest landing, where Hesta had thrown the emergency brake. Tavin could see her by the red wool she wore around her hair. She was leaning out of the car, judging the distance to the stair.
 
-“Take a knot away.”
+The landing beside the car had broken down the middle. A strip of it still hugged the lift rail. Across an open slot, a much wider strip carried the foot stair up the quarry wall.
 
-“Strength isn't falls. I keep standards.”
+A hand closed on Tavin’s sleeve. Merrit stood beside him in shirtsleeves, in the rain.
 
-Stamina took longer to become ridiculous. Rasden ran from one sunrise to the next along the ridge circuit, never letting the mend close. Palla rode beside him to count the laps. She changed horses at noon, changed again at moonrise, and borrowed a fourth before dawn. The fourth horse was blowing foam when the sun returned. Rasden was still taking the uphill turn at the same pace as the first lap.
+“Mam’s in there,” he said. “She was taking the late shift up.”
 
-Palla swayed in the saddle. “If you say ‘again,’ I will push you off a mountain.”
+Tavin could pick out the pale blurs of faces. The car was full. Quarry water burbled out of the drain tunnel at the bottom, and the waterfall coming over the wall poured in twenty times as fast. The loading shed was already gone. A broken length of its roof bobbed against the rail two treads below the brake.
 
-“Would you count it?”
+“Open both gates at the top of the stair,” Tavin said. “Get everyone back onto the road. I’ll need the room.”
 
-“No.”
+Merrit let go of his sleeve and ran.
 
-He ran another lap while she thought of a worse answer.
+Tavin put one foot on the first tread. He could see where the winch drum had bounced on its way down. It had punched out a section of the upper flight and left a gap some eighteen feet across, sloping sharply down to the lower edge. Beyond it, the stair was whole as far as the car.
 
-For speed, Palla planted a red pennant at a target half a mile across the high meadow. She carried the strongest courier bow and a flight arrow fletched in white so Rasden could not claim he had lost sight of it.
+He went down.
 
-“You leave when I loose,” she said. “Not when I breathe. Not when I blink. When the string speaks.”
+He cleared the gap low enough to see the old chisel marks on the broken lip. The landing came wet and hard. He took it on his left foot and went straight into the next step. He had the noise of the waterfall to his right, down where it was filling the quarry, and then behind him as he rounded the first corner. He took the second corner just as fast. By the time he reached the lowest landing he could hear Hesta shouting.
 
-“You blink loudly.”
+“Stay in the basket. Stay where you are.”
 
-The bow snapped.
+The car was built to carry cut stone. An oak basket sat on an iron wheeled frame, held by four hooks that opened to let the crane unload it at the top. It was long and narrow and had an oak beam under the floor. Tavin had helped Hesta change that beam two winters ago. He remembered how she had made him go underneath and knock in the last peg because his fingers could fit between the oak and the frame.
 
-Rasden drove one foot into the earth. The meadow flattened into a green roar. Wind crushed his robe against his chest, then lost hold of it. He reached the target, tore free the red pennant, and turned while Palla's arrow was still a white fleck climbing through the blue. It struck the straw butt as he passed the halfway stone on his return.
+The basket could come off. He could get his shoulder under the beam.
 
-He stopped beside her with the pennant streaming from his fist.
+He jumped the slot. His boots struck the strip of landing alongside the rail and his left hand caught the rim of the basket. Across it, Hesta’s head came up. The red wool was plastered to her forehead.
 
-Palla stared at the target, then at him. “I blinked.”
+“How many?” he asked.
 
-“Loudly.”
+“Twenty-three. One broken leg.” She glanced at the water. “If you’re carrying them across, start with him.”
 
-She hit him with the bowstring cap. She was laughing too hard to make it hurt.
+The roof of the loading shed struck the frame under their feet. A wheel jumped the rail. The brake held, and a row of people lurched against the basket wall.
 
-The cord filled, and Palla retied its single knots into tens and its tens into hundreds. She miscounted twice, accused Rasden once, found both missing knots in her own work, and refused to apologize. Nine hundred became nine hundred and fifty. They moved their falls to the gorge shelves where cloud shadow passed below their feet.
+“All four hooks,” Tavin said. “I’m taking the basket.”
 
-Fall nine hundred and ninety-nine began on the highest shelf above Midsky Cloister.
+Hesta looked down at the narrow strip where he stood. Then she pulled a hammer from her belt and knocked the first hook open.
 
-“Make this one ugly,” Palla called up. She stood far below on the bell terrace, the counting cord wrapped twice around her wrist.
+Tavin wedged himself in between the frame and the basket. He got the oak against the flat of his back and straightened his legs until the basket’s weight came onto him. The people overhead went very quiet. Hesta worked her way around inside the basket, leaning over the rim to strike the remaining hooks. The fourth hung. She hit it again. Something broke loose inside the frame and it jumped downhill, leaving Tavin with all twenty-three people across his shoulders.
 
-Rasden stepped into open air.
+His boots slid. He dropped into a crouch. The foot of the oak beam struck stone behind him, and he heard a woman cry out as the floor tilted. He pushed back up until it was level. The frame rolled down the rail and disappeared into the water with a fizz of yellow bubbles.
 
-For three long breaths there was only the plunge, robe snapping, mountain turning around him. He struck the terrace in a low crouch. Stone burst outward in a ring. Before the debris landed, he was running uphill. He crossed the cloister stairs, circled the bellhouse, caught the great bronze bell one-handed beneath its rim, and lifted it clear of its timber cradle.
+Ahead of him lay the slot. Water raced through it now. It caught the loose end of the lift rope and pulled it taut as wire.
 
-The clapper gave one soft, astonished note.
+“Everybody sit,” Hesta said above his head. “Hands under the rim. Eda, lie across your brother’s legs and hold him.”
 
-Rasden set the bell down as gently as a cup. The mend remained open inside him, following fall into sprint into lift as one unbroken effort.
+Tavin took two quick steps, drove through the ball of his foot and jumped the slot with the basket. The weight followed him across a fraction later than he expected. It came down into his shoulders hard enough to tear something along his left hip.
 
-Palla held up the new knot. “Nine hundred and ninety-nine.”
+He held in the bend of the landing. The water slapped the heels of his boots. He began a stitch, too fast at first, and felt it fray. He started the breath again. The basket swayed as somebody inside shifted. Hesta spoke a name quietly, and the weight settled.
 
-“You're sure?”
+Tavin could feel that exact share of the load trying to pull his hip apart. He gave the spell one full breath to learn it. When he straightened, the new fibers took the strain all the way through to his foot.
 
-“I could untie one.”
+He climbed.
 
-He began jogging circles around her. If he came fully to rest, the working would settle around what he had already achieved. He wanted the thousandth fall to complete the same great sentence, from the high shelf to whatever dawn gave them.
+The first flight up lay dark under the rain. He drove up it one tread at a time until the noise of the flood fell behind him. At the corner he lifted the front of the long basket on his palms and swung it around the wall. People ducked inside. The rear scraped rock, showering him with grit, and came clear.
 
-Palla walked backward to stay in front of him. “At sunrise, the south face.”
+The next flight was the longest. He’d carried the bell a fraction of this distance. He’d kept the pump going a whole day under a fraction of this load. Now he could hear his own breath above the water, as regular as it had been in the last hour on the treadles. He let it set his pace. One hundred steps went under his feet. At the next hundred his shoulders were hot enough that the rain felt good. The man with the broken leg had begun counting under his breath. Tavin could hear him start over at one every time he lost his place.
 
-“Too easy.”
+“Fourteen,” the man said as they came around the last bend.
 
-“In the dark?”
+“I liked fourteen the first time,” Hesta told him.
 
-“Better.”
+The man laughed once, with a little gasp after it.
 
-“Fine. Blindfolded.”
+Tavin could see the gap. From this side the far lip stood almost a man’s height above the last intact tread. There were eleven steps between the bend and the edge. Above the gap, the gates stood open. Merrit was there, small in the opening, with both hands wrapped around one of the uprights.
 
-“Now you're trying.”
+The basket rode fore and aft on Tavin’s back. Its front end would reach the high lip before he did. If he jumped it flat, the oak might hit stone while his feet were still over the gap. He bent his knees and shifted the beam forward a handspan, until he had the weight of that end in his palms.
 
-Rasden completed ten more circles. The bell stood quiet in its cradle, and Palla had begun proposing increasingly foolish blindfolds, when a sound much larger than bronze rolled across the mountains. Rasden turned.
+“Hesta,” he said. “I’m going to tip you back when I jump. Then forward. Have them hold on through both.”
 
-Two ridges away, the western wall of Suncleft Gorge split along a water-dark seam. Spring melt had worked deep into the stone; now a shelf the size of a village square peeled loose under its own weight. It fell in a pale, grinding sheet. The western anchorage of the Pilgrim Span vanished with it.
+She repeated it to the basket. A man asked how far they had to go.
 
-The bridge was crowded. For one suspended instant Rasden saw the caravan against the sky, a dark line flecked with color, a woven basket swinging beneath its middle. Then the far end dropped. The span folded into the gorge.
+“Across,” Hesta said, and put a hand down over the side. Her fingers found Tavin’s wrist. She squeezed once and tucked her hand back in.
 
-Palla shouted his name, but Rasden was already gone.
+Tavin had eleven steps in which to run as fast as he had run for the plum, with the weight of the bell and more bearing down through his feet. The first step felt too slow. He put the next foot up before the feeling could finish. On the fourth step the basket lifted a little off his back. On the seventh he was catching it and throwing it forward with each stride. He heard a heel drum once against the floor overhead. At the edge, he dropped his hips and drove the whole weight up through his legs, lifting the front of the basket high in his palms.
 
-The road to Suncleft was two steep miles. He crossed it before the first crash finished echoing. Trees hammered past. A mule on the approach threw up its head at the thunder of his feet, and then he was at the eastern anchorage as the first of its two main ropes tore through its stone guide.
+The near lip fell away. Rain struck the soles of his boots.
 
-Rasden caught it.
+For a moment the basket pulled him backward in the air. As its raised nose cleared the far lip, he let his elbows bend. The basket tipped forward over his shoulders. He brought his knees up and got both boots past the lip.
 
-The rope burned through both palms and hauled him to the lip. Forty yards of timber deck swung down with a caravan tangled across it. He saw the cliff rushing up to meet them and planted one foot.
+Then came the fall.
 
-The stone beneath it shattered. His knee bent, his shoulder opened with a hot internal rip, and the mend flooded every break. Rasden pulled. The bridge stopped a man's height from smashing into the eastern wall.
+He had spent nine hundred and ninety-nine falls learning how to give ground by inches. He gave it now. His ankles folded and his knees bent. His back bowed, and the beam bore down until his cheek nearly brushed the stone. He felt the people above him hit the floor of the basket in one great weight. Some small part of his right thigh gave way.
 
-For a heartbeat it hung from his hands and the one surviving main rope. Then he dragged the whole span upward until its lower decking struck a broad sloping ledge. Timber shrieked. The ledge held. Rasden threw the rope he had caught around the anchorage's scarred stone horn and pulled until the fibers locked. Between the two eastern ropes and the ledge, the ruined span held.
+He kept his feet. He held the beam still. The stone was cold against his cheek.
 
-Palla arrived on a lathered horse, flung herself from the saddle, and skidded to the rim. “Forty-seven!” she gasped.
+The stitch had never had so much to learn. He began to breathe out, and warmth ran from his hip down the inside of his thigh. He could feel twenty-three people through it. One of them was still holding on with both hands so hard that the rim creaked. Tavin stayed low until the warmth locked into place.
 
-“People?”
+Then he took a step.
 
-“No, turnips. Yes, people. Their mule driver counted them onto the span.”
+He took another. He carried the basket up through the open gates and onto the flat road, where the quarrymen ran alongside him with timber blocks. He lowered the oak beam onto the blocks as gently as he’d hung the bell.
 
-The ruined span hung almost vertically against the cliff. Pilgrims clung to planks, side netting, and one another. Rasden could have hauled all of it higher, but arms and ankles were threaded through torn ropes. His mend healed only him. One hard jerk would save the bridge and kill the people on it.
+For a few seconds he stayed on his knees in the mud. Around him people called names into the basket, and people inside answered. Merrit got the latch up. A woman with gray quarry dust still on her face climbed out and caught him by the back of his neck. He put his face into her shoulder. Tavin had seen her come for Merrit at the end of dozens of shifts. He’d never seen the boy let her hold him in front of the crew.
 
-He ran down the cliff.
+Hesta climbed out last. She counted the people standing on the road and counted the injured man on the timber blocks. Then she went over to Merrit and held out her hand. He rummaged in his pocket and gave her the stub of chalk.
 
-“Blue coat under the second crossbeam!” Palla called. “Can't use her leg.”
+She stooped under the basket and wrote *1,000* on the oak beam, right where it had ridden on Tavin’s back.
 
-Rasden found the woman wedged beneath a rail, broke the rail with two fingers, and lifted her against his chest. A boy had both arms around her waist. Rasden took him too and climbed.
-
-He did not climb as other people climbed. His fingers struck cracks and released. His feet touched stone just long enough to drive him upward. He reached the rim, placed both pilgrims in waiting hands, and turned without letting his heels become still.
-
-“Two safe,” Palla said.
-
-“Where?”
-
-“Side netting, under the split crossbeam. Three of them.”
-
-Down again.
-
-On the second trip he carried three. On the third, four, two under one arm and two gripping the rope across his back. Each descent lowered him through drifting dust and the creak of failing timber. Each ascent carried more lives against the pull of the gorge. The open mend raced around his ribs, through his shoulders, behind his knees. It repaired what the effort tore, and what he completed became the strength for the next trip.
-
-“Nine!” Palla called.
-
-Rasden ran down.
-
-“Red shawl, left side!”
-
-He crossed the hanging deck.
-
-“Other left. Mine. Sorry!”
-
-He changed direction so sharply a plank spun away beneath him. “Your left is terrible.”
-
-“My left can see!”
-
-The red shawl proved to be tied around a pack. The pilgrim hung three yards lower in a gray cloak, too frightened to call. Rasden gathered him up and was back at the rim before Palla finished swearing at the shawl.
-
-“Ten!”
-
-Trip followed trip. Dust thickened, and the ledge beneath the bridge shed chips into the gorge. Rasden's counting narrowed to grips, bodies, turns: a pair of sisters who would not release each other's hands, a man with a bleeding temple, a baby shoved at him by three different arms. None of them could borrow his healing, so he made his speed gentle, a burst through empty space and a smooth turn when he carried someone, never a stop.
-
-“Thirty-one!”
-
-Palla ran the rim above him, dropping to her belly to see under each fold of the ruined span.
-
-“Two beneath you. One lower. Lower!”
-
-Rasden tore open the side net and found them.
-
-Six more came up through dust and swinging rope.
-
-“Forty!”
-
-He brought up an old man and two young pilgrims bound together by a loop of handrope. His breath still arrived as easily as it had on the first descent. Palla's did not. She was on hands and knees at the edge, hair white with stone dust.
-
-“Quit dancing,” she said as Rasden jogged a tight circle to keep the mend open.
-
-“Can't stop.”
-
-She flapped a hand at the cliff. “Go.”
-
-He went.
-
-The lower net held only packs twisting in the dust. Rasden swept beneath it once, saw no reaching hands, and ran back as the surviving anchorage cracked.
-
-Palla counted the people behind her. Her lips moved twice. “Forty-three.”
-
-“Four missing.”
-
-She looked over the edge. Her face changed.
-
-Beneath the lowest intact planks hung the bridge cradle, the deep woven basket used to carry small children across the span. Four pale faces looked through its netting. The cradle had twisted under the deck where Rasden could not see it from below.
-
-Palla pointed. “There. Rasden, there!”
-
-The eastern anchorage shelf tore out of the mountain. Rope, timber, and cradle dropped together.
-
-Rasden reached the edge. The thousandth fall had been meant for dawn, with a blindfold and Palla's worst possible counting. Instead there were four children falling into Suncleft Gorge and Palla beside him with the cord clenched in both fists.
-
-“Count this one,” he said.
-
-“Just go!”
-
-He went.
-
-The cradle had a head start. Gravity was fast. Rasden had become faster.
-
-He struck a falling plank with both feet and drove it upward, himself downward. A second crossbeam spun below; he caught it with one hand, swung past, and kicked away. He used the collapsing bridge as a stair built out of instants. Rope snapped by his cheek. The gorge wind tore the breath from his mouth. He passed the broken deck, passed the long end of the main cable, and saw the cradle above him.
-
-Rasden hit the cliff below it running downward.
-
-Three steps matched the cradle's plunge. On the fourth he turned, got both shoulders beneath the bridge's central beam, and caught its full falling weight.
-
-The impact drove him twenty feet down the wall.
-
-He let it. His legs folded a little at a time, bleeding speed from the cradle instead of stopping it all at once. Rock exploded under each foot. The four children bounced in the net but did not strike the beam. Behind them, forty yards of wet rope and timber bucked like a living thing.
-
-Rasden's spine bowed. Something tore from hip to ribs. The open mend blazed through him, restoring not the man who had begun at Midsky, not the man who had lifted the grain wagon, but the man who was still holding a bridge.
-
-He stopped falling. Then he climbed.
-
-Strength turned the full weight upward. Speed found grips before shattered stone could leave them. Stamina, after two miles and trip upon trip along the cliff, kept his heart driving with the same delighted force.
-
-Rasden ran up the face of Suncleft Gorge with the broken Pilgrim Span across his shoulders.
-
-Palla's voice reached him from above, cracked beyond any joke. “Come on. Come on!”
-
-He climbed through the dust. The rim drew near. Hands reached down and snatched the cradle's net, but Rasden did not surrender its weight until all four children rolled onto solid ground. Then he heaved the bridge beam over the edge and landed beside it on both feet.
-
-The thousandth fall ended at the top.
-
-For a moment Suncleft Gorge was silent except for settling stones and Palla trying to breathe.
-
-Then forty-seven survivors began shouting.
-
-Some cried Rasden's name because they had heard Palla screaming it down the cliff. Others simply cheered. The boy from the first trip wrapped both arms around Rasden's leg. One of the children from the cradle looked at the wreckage, looked at Rasden, and demanded, “Again!”
-
-Palla sat down hard and laughed until she coughed.
-
-Rasden took the closing breath. The mend settled through him, warm as sunrise, around a body that had caught a bridge and carried it upward. Nothing diminished. Nothing rolled back.
-
-Palla rose with the counting cord. Her hands shook as she worked a new knot into its end.
-
-“That's ugly,” Rasden said.
-
-“It's a thousand. It gets to be ugly.” She pulled it tight and looped the cord around his wrist. “Also, I called the red shawl correctly.”
-
-“You called a pack.”
-
-“There was a person near it.”
-
-“Three yards under it.”
-
-Palla lifted her chin toward the forty-seven people alive behind him. “Forty-seven. Right enough.”
-
-Rasden looked at her. Dust striped her face. Her eyes were bright and unafraid, and wide with the astonishment she had withheld for a thousand knots.
-
-Palla glanced away first. “You wanted a proper thousandth.”
-
-“Was that proper?”
-
-“No. It was ridiculous.” Her grin returned, ragged at the edges. “It'll do.”
-
-Beyond the broken span, mountains rose in blue ranks farther than Rasden had ever traveled. Sunlight caught snow on the highest peak.
-
-Palla saw him looking. Of course she did.
-
-“That one,” she said, pointing at the farthest white summit. “Before sunset.”
-
-“What do I win?”
-
-“Fall one thousand and one.”
-
-Rasden bent forward. Behind him the survivors shouted his name. Palla shouted louder, because she was still ahead on volume.
-
-He ran, and Suncleft Gorge gave his first stride back as thunder.
+“That one counts,” she said.

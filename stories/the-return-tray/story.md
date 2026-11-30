@@ -1,317 +1,135 @@
----
-title: The Return Tray
-created: 2026-10-04
-canon: false
----
-
 You sigh. Another day, another dead magical girl.
 
-This one is Princess Snapdragon. According to the ambulance sheet, she died saving a tram from a giant moth. According to the property sheet, she arrived with one yellow boot, one silver earring, and a digital chess clock.
+Your sister sits up on the slab, stretches until her shoulders pop, and yawns. You roll your eyes.
 
-You check the bag for the other boot. Nothing. You check beneath the trolley, because the ambulance men have an expansive understanding of the word *with*. Nothing there, either.
+“Long night?” you ask.
 
-Princess Snapdragon sits up on the slab and yawns. Her arms stretch overhead; the enormous rose on her jacket brushes the light fitting.
+“Somebody kept grinding their teeth.” She looks at you. “Oh. You got old again.”
 
-You roll your eyes.
+“Thirty-one, June.”
 
-“Mind the bulb.”
+“Your face is taking it very seriously.”
 
-She lowers her hands and looks at her feet. One yellow boot. One black sock, with a hole at the heel.
+She swings her boots over the edge of the slab. Eleven children slide out of the folds of her yellow cape, coughing river water onto your shoes.
 
-“Oh, come on.”
+You hit the call button twice. The emergency department sends down warm blankets.
 
-“I checked.”
+“School bus,” June says, looking down at the children. “Did I get everybody?”
 
-“It was an expensive pair.”
+You check the radio. “There’s still a driver.”
 
-“Put them in the return spell next time.”
+June slides off the slab. One of the children catches her cape in his fist.
 
-“Then I might come back as a boot.”
+“Miss Della can’t swim,” he says.
 
-“You'd complain less.”
+“Neither can I, in these boots,” June tells him. “That’s why I cheat.”
 
-She tests her jaw, rubs the stiff place at the back of her neck, and drops her legs over the edge. The ambulance sheet goes into the drawer marked RETURNED. You have stopped using paper clips. They used to come back for those, too.
+She waits for him to let go before she flies.
 
-Her restoration working, laid down before she went out, takes twenty minutes to finish after her heart stops. It mends the body. Clothes and personal effects are your department. She has explained the distinction to you several times and finds your continued interest in the whereabouts of her left boot needlessly hostile.
+The first time June came back, you were seventeen and had a learner’s permit. She was fifteen and had a star pinned to her chest by a woman who had explained every feature of the uniform except the one you would have liked to ask about.
 
-You put her earring in the little steel return tray. She hooks it into her ear. Below the dark bob of her hair, it looks like a tiny unfinished chandelier.
+The star remembered June as she was when she put it on. If she died wearing it, it returned her to the slab where the city had cast it, along with anything she had wrapped in her cape. June always woke expecting you to take your driving test on Thursday.
 
-“Still cold in here,” she says.
+You passed on the fourth try. You’ve told her about the first three dozens of times. She always wants the details of the traffic cone that got stuck under the car.
 
-“Still a mortuary.”
+Tonight, before the river rose, she’d been in your office eating the onions off your pizza. She’d hated onions at fifteen. Somewhere in the eight months since her last death she’d tried them on a dare, and now you had to order extra.
 
-“You could put up a picture.”
+You look at the two slices left in the box. Then you get the slab ready again.
 
-“You could try arriving somewhere else.”
+The radio keeps up a running account of the river. The bus has gone over the low bridge and wedged against a pier. There’s a fire crew on the bank with a rope and nowhere sound to tie it. June reaches the bus ahead of the rescue boat.
 
-She slides off the slab, lands on her good foot, and reaches for the chess clock.
+“Found Della,” she says. “She’s got air up by the windshield. Her foot’s caught under the dash.”
 
-“I could beat you.”
+You hear Della in the background, asking about the children.
 
-“You could try that, too.”
+“All eleven,” June tells her. “They’re going to have a terrific time telling you what you missed.”
 
-Her civilian name is Leonie. She's twenty-nine, works in a bookshop, and can knock a bus-sized moth out of the sky with a spear of pink light. She has never beaten you at chess. When she first started arriving here, she thought moving the queen early was a declaration of confidence. Later she claimed it had been reconnaissance.
+Then there’s a long stretch of the radio rubbing against fabric. You pull on a fresh pair of gloves. Take them off. Crush the box.
 
-You let her take back one move in that first game. Ever since, she has argued that this established a precedent.
+June comes back on. “I can lift the dash. It comes down as soon as I let go.”
 
-“Get the board,” she says. “I'm white.”
+“How much air have you got?”
 
-“You're always white.”
+“Less than we had when you started that sentence.”
 
-“And yet you've never complained when you win.”
+You can hear her breathing now. Both of them. It makes the space at the windshield very easy to picture.
 
-You lift the board from the handover tray on the desk. It folds shut, with the pieces held inside by tired elastic. You bought it forty-two years ago for night shifts. You still have the pencil it came with for keeping score, although you stopped keeping score the week Leonie accused you of maintaining a grudge in tabular form.
+“If I get under it,” June says, “I can keep it up with my shoulders. Della can pull her foot out and get inside the cape.”
 
-The tray also holds your spare pens, the stapler which only you know how to open, and a set of labelled keys. Beneath it is the typed sheet for the new attendant. Princess Snapdragon's name appears halfway down the page.
+“And then?”
 
-You mean to leave all of it behind when you retire at five.
+A pause.
 
-Leonie puts her clock on the desk.
+“Well, you’re already at work.”
 
-“Fifteen minutes each.”
+Eight months. In eight months she got a library card, cut her own bangs, went on a date with a girl who brought her flowers wrapped in a grocery receipt. She helped you move apartments and drew a little map on the back of your hand so you would remember which box the kettle was in. This afternoon she’d said she was thinking about taking the pin off. She wanted to see what she looked like at sixteen.
 
-You look at the display. “You bought this?”
+You’d told her to sleep on it.
 
-“I want you to make a decision before the heat death of the universe.”
+“June,” you say.
 
-“You've held up a game by dying twice. And you call me slow.”
+“Still here,” she says. You remember the favor she asked this afternoon, after you told her to sleep on it. Next time she woke up on the slab, would you bring her the phone from her locker?
 
-“Once. The other time I had a concussion.”
+Her locker is beside yours. The combination is your birthday with the month and day the wrong way around. Inside there’s a library book, a bag of gummy worms folded over and clipped shut, and a phone with a crack across the corner. A yellow sticky note covers the camera.
 
-She arranges the white pieces. Her gloves are stained grey at the fingertips, and one flower on her cuff is coming loose. When she turns her wrist, the empty threads scrape over the desk.
+*If I ask about Thursday, play the video.*
 
-“I've been studying,” she says.
+You open it. She’s sitting on the curb outside your apartment, eating an ice cream. Her bangs are a little crooked.
 
-“You usually tell me afterward.”
+“Hi, June. You’re going to want to leave right away. There’s always a reason to leave right away.” She licks ice cream off her thumb. “Take five minutes. Ask him how he’s doing. I got pretty good at noticing when he needed me to ask, and I think you’ll be starting over on that.”
 
-“It makes the disappointment harder to explain.”
+On the radio, something creaks.
 
-She presses your side of the clock to start hers. You sit down.
+In the video, June glances up at your apartment window.
 
-At the fifth move she offers a pawn you have taken from her at least a dozen times. You leave it alone. She glances up.
+“I kept thinking I’d take it off on a day when everybody was fine. Today everybody is fine, and I’m still scared. So there goes that idea.”
 
-“Have you been studying?”
+She looks back into the camera.
 
-“I was here the last dozen times.”
+“You can take it off whenever you want. I just thought you should hear me say it.”
 
-“Unfortunately.”
+You carry the phone back to the slab.
 
-You advance a pawn on the other side of the board. She brings out a knight, hesitates, then puts it back.
+“Ready?” June asks over the radio.
 
-You raise one finger.
+You nearly tell her to wait. The boat is close. The fire crew are doing everything they can. You want to ask for another thirty seconds and then another thirty after that.
 
-“I hadn't let go,” she says.
+“Della,” you say instead. “When you get here, your kids are upstairs.”
 
-You lower it.
+“All eleven?”
 
-There is no more talk for a while. Leonie sits on the stool with her boot braced against the desk leg and her socked foot tucked behind it. The clock buttons click. Outside the high frosted window, somebody tries to reverse a delivery van into the yard. They fail, pause, and fail in a different way.
+“All eleven.”
 
-Your next move makes Leonie smile.
+You hear June say, “Big breath now,” and then the radio gives a short hiss and goes quiet.
 
-You dislike the smile. It isn't her usual smile, which announces that she has thought of something unkind to say. This one hardly moves her mouth at all.
+You wait with your hands flat on the slab.
 
-She puts a bishop where it cannot possibly be comfortable.
+When she comes back, she comes back curled around Della, with the cape tucked under the woman’s bare feet. Della is breathing. One of her ankles bends at an angle you’ve only ever seen in this room. You hold her leg still while she grips your wrist and asks you once more. You tell her once more. By the time the paramedics come through the doors she’s crying hard enough that she has to spell her name for them.
 
-If you take it, her knight comes in with check. If you leave it, her queen follows it down towards your king. You examine a third possibility, advancing the pawn in front of your rook. Six moves later in your head, it ends badly.
+June sits up and yawns.
 
-Leonie watches you count.
+“Hey,” she says. “Did you pass your test?”
 
-You push your bishop between hers and your king, offering an exchange.
+“Eventually.”
 
-She takes it without hesitation.
+She studies your face. You watch her do the arithmetic she’s done a hundred times. Then she looks down at your wrist, where Della’s fingernails left four little marks.
 
-You recapture. Her queen moves in. You have lost the protection you wanted to keep, but the immediate attack has slowed. Barely.
+“Are you okay?”
 
-“Did you learn that at the shop?” you ask.
+You pull a chair up to the slab. “Give me five minutes.”
 
-“Lunch breaks.”
+You watch the video together. At the end she plays the last part again. It takes her a while to work the clasp with her wet fingers. You keep your hands in your lap. She takes off the star.
 
-“Sell fewer books.”
+“Can I put it here for now?” she asks.
 
-“I bought them myself.”
+You move the phone so she has room.
 
-She has a knight and queen pointed at your king. Your rook is stranded behind three pawns. You move it along the back rank and let go. She pushes a pawn forward, shutting the route you meant to use. You wish you had left the rook where it was.
+She comes with you to the break room, trailing the cape behind her. You warm up the two slices of pizza and hand her one. She picks off the onions and puts them on your plate. Then she takes one back and eats it. Her whole face puckers.
 
-Her smile gets larger.
+“Apparently it takes practice,” you say.
 
-At five o'clock, Mr Coyle puts his head around the door.
+“For onions?”
 
-“All yours,” you tell him, and stop the clock.
+“You were very proud.”
 
-Mr Coyle nods at Princess Snapdragon. She gives him a little wave.
-
-You hand him the keys. The last entry is signed; the cold-room count is done; there are no families waiting upstairs. You show him which drawer sticks and where the duplicate certificates go. He reads the first page of your sheet.
-
-“Magical returns,” he says. “Right.”
-
-“They're usually hungry.”
-
-“Don't buy the coffee,” Leonie says. “It's dreadful.”
-
-“I told you that before you bought it,” you say.
-
-“I thought it was a psychological tactic.”
-
-Mr Coyle takes the handover tray, then pauses with the board still on the desk.
-
-“Does that come with the room?”
-
-“Yes,” you say.
-
-Leonie looks from him to you.
-
-“The chess set,” you add.
-
-“I did think that,” says Mr Coyle.
-
-You unpin your name badge and lay it face down in the tray, beneath the stapler. You have been wearing it for so long that the left lapel feels unusually light. You put on your coat.
-
-“It can go in the cupboard when we're done,” you tell Leonie. “Mr Coyle plays. I asked.”
-
-“How well?”
-
-“How well do you play?” Mr Coyle asks her.
-
-“That's currently under review.”
-
-He takes the tray into the little office. A moment later you hear him testing the stapler.
-
-Leonie picks at the loose flower on her cuff. The last thread parts. She rests her thumb on your clock button.
-
-“So this is your last day.”
-
-“I told you I was retiring.”
-
-“You told me you ought to retire. That's different. I've told you you ought to retire every time you take my queen.”
-
-You said it more plainly in June, but she was looking for a pair of spectacles which had not survived a collapsed theatre roof. You cannot now remember whether you waited until she found the broken frames.
-
-“Well,” you say. “It is.”
-
-She looks at the cupboard, then back at the board.
-
-“I spent three Saturdays on that attack.”
-
-“It shows.”
-
-“I didn't spend them on Mr Coyle.”
-
-You still have your coat on. At the bus stop there will be a few other people finishing work. You have looked forward to standing among them without a telephone which can send you back here.
-
-On the board, her queen waits for you to be careless.
-
-“Do you want to finish?” you ask.
-
-“I want you to start your clock.”
-
-You take off your coat. Instead of hanging it on the hook, you fold it over your knees.
-
-“One thing first.”
-
-“If this is about taking back your rook move, no.”
-
-You find a loose half-sheet on the desk. For years she has arrived, complained, played, and left. You know how she takes her coffee and which side of her jaw aches first after restoration. You know she will blame the overhead light when she overlooks a fork. You have never had to give her directions to you.
-
-You write down your address.
-
-“I don't have a table this high,” you say. “But there's room.”
-
-She reads the paper. You have written the street number twice, once above the street and once beside it.
-
-“Is that a house or a score?”
-
-You cross out the second number.
-
-“Sundays,” you say. “If you're free. Four?”
-
-“Is this going to influence my assessment of that rook move?”
-
-“I had hoped.”
-
-She folds the paper into the palm of her glove, with the little flower that has come off her cuff.
-
-“I'll need the board,” she says.
-
-You go to the office door and tell Mr Coyle it no longer comes with the room. He has the stapler open already. You could resent that, but there are other things requiring your attention.
-
-Leonie presses the clock. You sit down to save your king.
-
-You have to bring your queen back to protect your king. Then she advances a pawn to keep the attack moving and leaves your queen a route to check her king.
-
-You check the route twice, then move.
-
-She sees what you saw as soon as you move. Her hand comes forward, hovers over the pawn, and stops.
-
-“You let go,” you say.
-
-“I know.”
-
-She makes you play another eight moves. One of them nearly costs you the queen.
-
-At five fourteen she tips her king on its side, stops the clock, and lies face down on the empty slab.
-
-“Don't be dramatic,” you say. “I've got to fold the board.”
-
-“I had that attack worked out.”
-
-“You prepared for me to take the bait. I didn't.”
-
-She lifts her head. “You looked at it for ages.”
-
-“It was a lovely bishop.”
-
-“I could have taken a bus here, watched you consider that bishop, gone out and fought the moth, and been back before you finished admiring it.”
-
-You put the pieces away. Your fingers are steadier now. The late bus will get you home well enough.
-
-Leonie sits up and holds out her clock. You look at it, then at her.
-
-“Just put it inside your coat,” she says. “I've got one boot. I need my hands for the railings.”
-
-You tuck it away with the board. She checks the folded address in her glove, rubs her bare heel, and hops towards the door.
-
-“Sunday,” she says. “And I'm still white.”
-
-“Mr Coyle might let you be white.”
-
-She looks back at you.
-
-“He might take the bishop.”
-
-***
-
-On Sunday you move the vase off the kitchen table and put the board where both chairs can reach it. The overhead lamp casts a shadow across the white side. You switch on the lamp above the counter instead.
-
-At ten to four you check the clock. You press each button, in case there is some fault which has developed while it has been in your possession. There isn't.
-
-At five to four you put a biscuit on each plate. At three to four you put another biscuit on hers, then another on yours so it does not look like a concession.
-
-The doorbell goes at four exactly.
-
-Leonie is wearing a green coat and two scuffed trainers. Both silver earrings are in place. There is a paper bag under her arm.
-
-“You're punctual,” you say.
-
-“You look disappointed.”
-
-“I wondered if something had happened.”
-
-“I work Sundays. I swapped.”
-
-You stand aside. She leaves her trainers neatly by the door and comes through to the kitchen. There is no heroic rose on her shoulder, no soot, no need to check anything before she sits down.
-
-She looks at the board, at the clock, and at the two chairs. You have put a cushion on hers. She moves it to yours.
-
-“You can remove that before we start,” you say.
-
-“It's for when you lose consciousness waiting for me to make a mistake.”
-
-From the bag she takes a new chess book, bristling with paper markers.
-
-You sigh.
-
-She opens it at a marked page, lowers her voice, and points to a photograph of a man with a magnificent beard.
-
-“Dead,” she says. “And look how many games he won.”
-
-You roll your eyes and reach for a black pawn.
+She considers the onions for a moment, then pushes your plate a little closer so she can reach them if she changes her mind. She asks about the driving test. You start with the traffic cone, and for the first time you get to tell her how you finally got it out.

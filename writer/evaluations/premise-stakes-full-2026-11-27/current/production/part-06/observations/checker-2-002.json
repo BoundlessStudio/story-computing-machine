@@ -1,0 +1,14 @@
+{
+  "raw": "{\n  \"s001\": {\"clash\": []},\n  \"s002\": {\"clash\": []},\n  \"s003\": {\"clash\": [\"The gatehouse has “one window facing a wall of wet concrete,” but the narrator later sees the school through it: “Through the window, a yellow light on the school wall went out.”\"]},\n  \"s004\": {\"clash\": [\"Cinderella recognizes the thumb wound that bled on Ella’s dress as a “scratch from the rosebush she had pruned that morning.” When the scene happens, “She nicked her thumb fastening the gown.”\"]}\n}",
+  "models": [
+    "gpt-6.2-astra"
+  ],
+  "request_id": "01a21efe-1f23-7371-889c-75d81b4c4311",
+  "duration_ms": 11168,
+  "stop_reason": "turn.completed",
+  "model_identity": "requested via CLI",
+  "tool_events": 0,
+  "request_sha256": "61911ff6b68e47c6750bda0715380640e250f1c37dfc9be3075acb1f007e2ff7",
+  "started_utc": "2026-11-27T21:51:39+00:00",
+  "finished_utc": "2026-11-27T21:51:51+00:00"
+}
