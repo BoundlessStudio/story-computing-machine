@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] North Korea is sending missiles into the sea. Mocked by the rest of the world, they are alone in the battle against what lies beneath...

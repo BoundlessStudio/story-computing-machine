@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You're a successful inn owner who houses mercenaries and helps them find work. Rumor is you were once a very talented adventurer before you settled down, but no one can figure out how exactly you made your fortune. Until one day a legendary warrior pays you a visit...

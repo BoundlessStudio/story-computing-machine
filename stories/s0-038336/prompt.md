@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In a world where magic is forbidden, you are responsible for processing new inmates who are magic users. Little does anyone know, you have magical abilities yourself.

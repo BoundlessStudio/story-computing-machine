@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The reason she never called you back was because she was abducted by an alien civilization. She adapted, grew, and lead a rebellion to overthrow the tyrant that ruled there. Today she just texted that she wants to go out again.

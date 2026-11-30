@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Your ancestor the king had the witch bricked up alive in the dungeons, and for years local legend said you could hear her scratching on the walls at night. Now the walls have been torn down, and for the first time people can see what she wrote...

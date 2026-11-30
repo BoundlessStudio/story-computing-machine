@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Legends tell of the Elder race who utilized strange "technologies" instead of magic. As hordes of brutal killers invade from the north, a young elf heads off to search for ancient ruins, looking for humans...

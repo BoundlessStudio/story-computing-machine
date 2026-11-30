@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In a world where magic can be cast through song, musicians rule over society. You are the last of your kind, a Scandinavian Death Metal Singer.

@@ -1,8 +1,11 @@
-# Prompts
+# Stories
 
-Each folder under `stories/` holds one writing prompt:
+The [reading index](INDEX.md) lists the stories alphabetically with an opening excerpt and a link to each prompt.
 
-- `prompt.md` is the prompt, with anything I said about it later. Plain text is my own words. A blockquote is what I was replying to.
+Each of the 1,002 folders holds a prompt and its original, edited story. The first 340 prompts came from my archive. The 662 prompts from r/WritingPrompts keep their source dataset IDs. [Read the 662 stories in prompt order](SUGGESTIONS.md#the-662) · [Dataset](../dataset/README.md)
+
+- `prompt.md` is the prompt. Archive prompts include anything I said about them later. A blockquote in those notes is what I was replying to.
+- `story.md` holds the edited and proofread story. The [Writer](../writer/README.md) drafted alternatives, and the [Judge](../judge/README.md) compared them in blind pairs.
 - `art/references/` holds the images supplied with that prompt, if any.
 
-The folders are unrelated to one another. No story has been written from any of them since the repository was started over on 26 November 2026. Prose, outlines, notes, ratings and generated art from before are in Git history.
+Prose, outlines, notes, ratings and generated art from before the 26 November 2026 reset are in Git history.

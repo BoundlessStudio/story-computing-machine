@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] For years you’ve done your very best to hide your powers for your loving boyfriend, but it’s getting increasingly hard to do so due to you being a powerful genie, and him having accidentally made a wish that removed the limit on how many wishes he could get from you…

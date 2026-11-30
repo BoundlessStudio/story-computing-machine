@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The princess ran away to become an adventurer. Years later, she heard news that “the kidnapped princess” was rescued. What!? Should she reveal herself, or sit back as the imposter does what they pleases?

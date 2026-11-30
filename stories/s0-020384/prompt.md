@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] When everyone turns 18, they receive a pet which is figurative of their personality. You're the first person to receive a dragon...

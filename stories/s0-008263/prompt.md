@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You are a shapeshifter. You can change your form to look like anyone. But you don't remember who you were originally.

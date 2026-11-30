@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The cute girl on the subway can’t seem to stop staring at you! This would be great, except that her clothes are several centuries out of date, no one else seems to be able to see her, and you haven’t seen her blink. Not even once.

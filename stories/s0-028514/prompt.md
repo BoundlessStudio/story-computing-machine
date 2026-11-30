@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] “And now Hero,” the villainess said as she stretched out her wings wide. “It’s time… to dine!”. “Wait, what?! Dine?”, “yes, dine. I thought I made that very clear in my invitation…”

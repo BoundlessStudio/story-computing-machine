@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A furious witch decides to curse the princess of her kingdom, and transforms her into being a man. To her surprise, the newly-turned prince is overjoyed.

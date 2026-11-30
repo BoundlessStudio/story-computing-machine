@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A classically-trained sorcerer and a self-taught sorcerer face off in battle. Neither can fathom how the other's magic works.

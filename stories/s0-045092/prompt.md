@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Humanity reaches the stars and becomes part of the galactic community, where they find that the Gods of every other sentient race in the galaxy are active in their follower’s lives and frequently visit the mortal realms. Everyone starts to uncomfortably wonder why the Human gods are silent...
