@@ -2,11 +2,20 @@
 
 The Writer asks for consequences that grow out of the prompt and the characters’ choices. It uses that brief for each of its three to five drafts, lets the plain reader select a story, and applies causal repair when a cold reader loses the thread or a checker finds a contradiction. [Active release and paired results](evaluations/premise-stakes-full-2026-11-27/REPORT.md)
 
+## Start a story
+
+In this project's chat, start a message with `[WP]` and give the premise. It can span several paragraphs. The Writer receives the text after the tag, and the reply links to the finished story.
+
+Attach images to the prompt or a follow-up message to add them to the story’s reference art. The originals are saved in `stories/<story-folder>/art/references/`.
+
+The terminal accepts the same tagged message. With `--prompt`, the Writer reads the entire UTF-8 prompt file, including any headings or tags.
+
 ```powershell
-py -3.13 -X utf8 writer/write.py --prompt path/to/prompt.md --out tmp/my-story
+py -3.13 -X utf8 writer/write.py '[WP] At closing time, someone comes to the lost-and-found to claim a Tuesday.'
+py -3.13 -X utf8 writer/write.py --prompt path/to/prompt.md
 ```
 
-The command writes `story.md` plus the selection ballots and reader observations. Re-running with the same prompt and output path resumes from the saved requests. It uses Python 3.11 or later, the model and effort in the tested recipe, and a signed-in Codex CLI.
+The default run directory is `writer/runs/<prompt hash>/`. It holds `prompt.md`, the finished `story.md`, the drafts, and the reader ballots and observations. Submitting the same prompt text again resumes an interrupted run or replays a finished one from its saved readings. Pass `--out tmp/my-story` to choose a different run directory, or pass `-` as the message to read a tagged submission from standard input. The command requires Python 3.11 or later. Generation requires a signed-in Codex CLI.
 
 The plain reader decides between drafts. A second paired reading records the seven questions for analysis. On 96 matched prompts, the full Writer beat one plain draft 72–8 with the plain reader and 81–6 with the seven-question reader. [Plain-reader command](../judge/README.md#comparing-writer-drafts) · [Single-draft benchmark and ballots](evaluations/baseline-2026-11-28/REPORT.md)
 

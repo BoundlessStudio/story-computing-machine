@@ -1,5 +1,6 @@
 /tmp/*
 !/tmp/.gitkeep
+/writer/runs/
 /.cache/
 /.playwright-mcp/
 /_media/

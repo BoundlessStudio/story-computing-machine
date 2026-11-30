@@ -6,6 +6,6 @@ Each folder holds a prompt and its original, edited story. Folder names use the 
 
 - `prompt.md` is the prompt. Archive prompts include anything I said about them later. A blockquote in those notes is what I was replying to.
 - `story.md` holds the edited and proofread story. The [Writer](../writer/README.md) drafted alternatives, and the [Judge](../judge/README.md) compared them in blind pairs.
-- `art/references/` holds the images supplied with that prompt, if any.
+- `art/references/` holds the original images attached to the prompt or supplied later as reference art for the same story.
 
 Prose, outlines, notes, ratings and generated art from before the 26 November 2026 reset are in Git history.

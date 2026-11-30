@@ -2,6 +2,8 @@
 
 The aim is a Writer that would have produced highly ranked stories. The Writer uses the plain reader to choose among drafts and causal repair to finish the chosen story. The seven-question reader describes changes in the stories. Human votes on model-written fiction are the final test of both readers. The commands and tests require Python 3.11 or later.
 
+To start the Writer in this project's chat, send a message like `[WP] At closing time, someone comes to the lost-and-found to claim a Tuesday.` The reply links to the finished story. [Start a story from the terminal or a prompt file](writer/README.md#start-a-story)
+
 - [stories/](stories/README.md) pairs 340 prompts from my archive and 662 selected dataset prompts with original, edited short stories.
 - [dataset/](dataset/README.md) holds 5,122 prompts from r/WritingPrompts with every story written to each, ranked by readers' votes.
 - [judge/](judge/README.md) holds the judge: what it is, how far it can be trusted, and how to use it. [judge/LOG.md](judge/LOG.md) is the record of everything tried.
