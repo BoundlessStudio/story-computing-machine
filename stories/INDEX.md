@@ -1,6 +1,6 @@
 # Archive stories
 
-1,002 stories, listed alphabetically by title.
+1,003 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -642,6 +642,7 @@
 | [One Mug Still on It](one-mug-still-on-it/story.md) | I saw the Featherweight rob a bank, and he stopped halfway through to get his wife a chair. | [Prompt](one-mug-still-on-it/prompt.md) |
 | [One Night Only](one-night-only/story.md) | There was a boy in my dad’s recording booth, eating a baguette. | [Prompt](one-night-only/prompt.md) |
 | [One Penny per Message](one-penny-per-message/story.md) | I used to charge the two voices in my head for carrying messages between them. | [Prompt](one-penny-per-message/prompt.md) |
+| [One Purple Shoe](one-purple-shoe/story.md) | The woman across the aisle smiled back. Mara had always hated that part. | [Prompt](one-purple-shoe/prompt.md) |
 | [One Slice Perfectly](one-slice-perfectly/story.md) | At our wedding, Tom’s sister gave us a toaster with a piece of masking tape over the second slot. | [Prompt](one-slice-perfectly/prompt.md) |
 | [One Slipper and a Wooden Spoon](one-slipper-and-a-wooden-spoon/story.md) | At fifteen, I slept in my sneakers for six months. I’d heard about a girl who got summoned barefoot and had to cross a mountain range in shoes made out of a dead… | [Prompt](one-slipper-and-a-wooden-spoon/prompt.md) |
 | [One Stone’s Worth](one-stones-worth/story.md) | The king gave me a clean shirt to wear for the execution. It was too small across the shoulders. While I sharpened the axe, one of the buttons came off and rolled… | [Prompt](one-stones-worth/prompt.md) |
