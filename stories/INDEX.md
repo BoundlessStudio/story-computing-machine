@@ -1,6 +1,6 @@
 # Archive stories
 
-1,002 stories, listed alphabetically by title.
+1,003 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -481,6 +481,7 @@
 | [A Knock at Six](a-knock-at-six/story.md) | The last way I tried to leave Sef was in a coffin. | [Prompt](a-knock-at-six/prompt.md) |
 | [Knock Gently](knock-gently/story.md) | My brother and I were seven when the Hall of Adventurers gave him a sword and me a basin. | [Prompt](knock-gently/prompt.md) |
 | [A Knock in Someone Else’s Sleep](a-knock-in-someone-elses-sleep/story.md) | The first thing I said to the men who opened the well was \*Here I am.\* | [Prompt](a-knock-in-someone-elses-sleep/prompt.md) |
+| [Knock It Home](knock-it-home/story.md) | The first time I punched a river crab through a billboard, it went through the part of the billboard where I was punching a river crab. | [Prompt](knock-it-home/prompt.md) |
 
 ## L
 
@@ -544,6 +545,7 @@
 | [Little Steps](little-steps/story.md) | “She's not the hero we deserve, or need, or even want actually. We've asked her to stop doing it a couple of times, but she just sort of keeps showing up,” said the… | [Prompt](little-steps/prompt.md) |
 | [A Little While](a-little-while/story.md) | My brother wore our father’s boots to challenge the Stone. He said it was because they brought him luck, which was a hell of a thing to say about boots we’d got back… | [Prompt](a-little-while/prompt.md) |
 | [A Little Winter for Sale](a-little-winter-for-sale/story.md) | After four days in the desert, I paid a dragon two coppers to freeze my hat. He charged me a third to take it off my head first. | [Prompt](a-little-winter-for-sale/prompt.md) |
+| [Living Ink](living-ink/story.md) | The city paid for the wings. I paid for the mouth. | [Prompt](living-ink/prompt.md) |
 | [A Loaf of Rye Under One Arm](a-loaf-of-rye-under-one-arm/story.md) | Pillar had a loaf of rye under one arm when he came face to face with Hate outside the bakery. | [Prompt](a-loaf-of-rye-under-one-arm/prompt.md) |
 | [The Lobster’s Mark](the-lobsters-mark/story.md) | For eleven summers Fran Bell had worked the quarry theater in black clothes, carrying a roll of black tape, listening on a headset with the microphone turned off. On… | [Prompt](the-lobsters-mark/prompt.md) |
 | [A Lock on the Inside](a-lock-on-the-inside/story.md) | Archmage Fen asked me to break a cup. | [Prompt](a-lock-on-the-inside/prompt.md) |
@@ -558,6 +560,7 @@
 | [The Machine Princess](the-machine-princess/story.md) | The order came through while I was showing the Machine Princess how to dunk a biscuit. | [Prompt](the-machine-princess/prompt.md) |
 | [Magic V Steel](magic-v-steel/story.md) | The first thing I bought from a human was a roll of silver tape. The second was another roll of silver tape. By the morning of the final, half the people in our… | [Prompt](magic-v-steel/prompt.md) |
 | [Magical Girl PR](magical-girl-pr/story.md) | Our most popular video was six seconds long. It showed Blindside trying to lift a refrigerator while a man filmed her. | [Prompt](magical-girl-pr/prompt.md) |
+| [Make a Little Room](make-a-little-room/story.md) | “Can I be a blue one?” Nessa asked. | [Prompt](make-a-little-room/prompt.md) |
 | [The Malmö Set](the-malmo-set/story.md) | The Crown sent six tenors to arrest me. They sang \*Open\* at my front door. I’d sold the door in February, so they opened the dresser behind it and had to watch my… | [Prompt](the-malmo-set/prompt.md) |
 | [A Man Carrying Soup](a-man-carrying-soup/story.md) | The bush rustled just as I was taking off my boots. I put one back on, drew my sword, and went to look. | [Prompt](a-man-carrying-soup/prompt.md) |
 | [The Man Who Brought a Goat](the-man-who-brought-a-goat/story.md) | The knights of Alderfast taught Tallow to rescue people with a sack of flour. They buckled a harness around his chest, set the sack on the stable roof, and took turns… | [Prompt](the-man-who-brought-a-goat/prompt.md) |
@@ -642,6 +645,7 @@
 | [One Mug Still on It](one-mug-still-on-it/story.md) | I saw the Featherweight rob a bank, and he stopped halfway through to get his wife a chair. | [Prompt](one-mug-still-on-it/prompt.md) |
 | [One Night Only](one-night-only/story.md) | There was a boy in my dad’s recording booth, eating a baguette. | [Prompt](one-night-only/prompt.md) |
 | [One Penny per Message](one-penny-per-message/story.md) | I used to charge the two voices in my head for carrying messages between them. | [Prompt](one-penny-per-message/prompt.md) |
+| [One Purple Shoe](one-purple-shoe/story.md) | The woman across the aisle smiled back. Mara had always hated that part. | [Prompt](one-purple-shoe/prompt.md) |
 | [One Slice Perfectly](one-slice-perfectly/story.md) | At our wedding, Tom’s sister gave us a toaster with a piece of masking tape over the second slot. | [Prompt](one-slice-perfectly/prompt.md) |
 | [One Slipper and a Wooden Spoon](one-slipper-and-a-wooden-spoon/story.md) | At fifteen, I slept in my sneakers for six months. I’d heard about a girl who got summoned barefoot and had to cross a mountain range in shoes made out of a dead… | [Prompt](one-slipper-and-a-wooden-spoon/prompt.md) |
 | [One Stone’s Worth](one-stones-worth/story.md) | The king gave me a clean shirt to wear for the execution. It was too small across the shoulders. While I sharpened the axe, one of the buttons came off and rolled… | [Prompt](one-stones-worth/prompt.md) |
@@ -659,6 +663,7 @@
 | [The Open String](the-open-string/story.md) | I tripped over a cradle on my way to the anvil. Someone had moved it into the aisle, and I was carrying a sack of charcoal high enough to hide it. The sack went one… | [Prompt](the-open-string/prompt.md) |
 | [Open to Terms](open-to-terms/story.md) | When North Korea fired a missile at the thing beneath the sea, it let go of a fishing boat with eleven men aboard. | [Prompt](open-to-terms/prompt.md) |
 | [An Opening](an-opening/story.md) | The goblin put four silver pieces on my desk. One of them had teeth marks. | [Prompt](an-opening/prompt.md) |
+| [Orange Socks](orange-socks/story.md) | My father asked for orange socks for his birthday. He was joking, so I felt I had some leeway about the socks. | [Prompt](orange-socks/prompt.md) |
 | [An Ordinary Education](an-ordinary-education/story.md) | At the fire drill, Mrs. Alvarez called my name and I raised my hand. | [Prompt](an-ordinary-education/prompt.md) |
 | [An Ordinary Minute](an-ordinary-minute/story.md) | On the morning I turned thirteen, the demon packed my good shoes and a jar of teeth. | [Prompt](an-ordinary-minute/prompt.md) |
 | [The Ordinary Slime](the-ordinary-slime/story.md) | You pick up the slime and turn it over. It is green, a little gritty underneath, and about as heavy as an unpeeled orange. When you poke it, the dent stays until you… | [Prompt](the-ordinary-slime/prompt.md) |
@@ -843,6 +848,7 @@
 | [A Single Grain](a-single-grain/story.md) | “This here is the heart of my golem,” I told the mage council. “Sigils made so complex and small, we carved sentience into a single grain of sand.” | [Prompt](a-single-grain/prompt.md) |
 | [A Single Green Stick](a-single-green-stick/story.md) | At the end of the third minute, Hester Rusk was still sitting upright at the bottom of the millpond. She had tucked her skirt under her knees to keep it from floating… | [Prompt](a-single-green-stick/prompt.md) |
 | [The Sister Behind Her Smile](the-sister-behind-her-smile/story.md) | My sister had been kind for six hours before I began to suspect something was wrong. | [Prompt](the-sister-behind-her-smile/prompt.md) |
+| [Six Feathers for Ada](six-feathers-for-ada/story.md) | The woman in the condemned cell had paid me for six feathers. For six feathers, she said, she ought to get a trial run. | [Prompt](six-feathers-for-ada/prompt.md) |
 | [Six Good Coffin Nails](six-good-coffin-nails/story.md) | The forty-seventh time I went to help Tilda Rook bury her mother, she had forty-six coffins lined up outside her shop. | [Prompt](six-good-coffin-nails/prompt.md) |
 | [Six Hooks in the Hall](six-hooks-in-the-hall/story.md) | The cat was under my front step, bleeding through his stripes. When I reached for him, he bit the cuff of my dressing gown and hung on. That was how I got him indoors.… | [Prompt](six-hooks-in-the-hall/prompt.md) |
 | [Six in the Bag](six-in-the-bag/story.md) | I have a degree in magic and a van full of boiler parts. When a customer asks about the degree, I relight their pilot light with my thumb. This generally impresses… | [Prompt](six-in-the-bag/prompt.md) |
@@ -926,6 +932,7 @@
 | [The Test Stitch](the-test-stitch/story.md) | On the morning we summoned the spell-eater, my apprentice brought me an orange. She had polished it. I could see the reflection of the window in its peel. | [Prompt](the-test-stitch/prompt.md) |
 | [There Goes Your Name](there-goes-your-name/story.md) | My brother traded his name for one more minute of our mother’s laugh. He got his minute at the bottom of the well. | [Prompt](there-goes-your-name/prompt.md) |
 | [There’s a Goose](theres-a-goose/story.md) | The summer after their father died, Nora lost him again at a phone shop between a place that sold pretzels and a place that pierced babies’ ears. | [Prompt](theres-a-goose/prompt.md) |
+| [The Third Ambassador](the-third-ambassador/story.md) | Sir Alder had been retired for seven minutes when an ant walked across his lunch and asked him to bend the knee. | [Prompt](the-third-ambassador/prompt.md) |
 | [The Third Hand](the-third-hand/story.md) | On Ser Venn’s first night with us, their breastplate sneezed. | [Prompt](the-third-hand/prompt.md) |
 | [The Third Hole](the-third-hole/story.md) | The blacksmith stood at my tower door with a torch in one hand and a pitchfork in the other. Behind her, most of Little Wick was coming up the hill with much the same… | [Prompt](the-third-hole/prompt.md) |
 | [The Third Knock](the-third-knock/story.md) | “Teach me magic,” said the demon. | [Prompt](the-third-knock/prompt.md) |
@@ -973,6 +980,7 @@
 | [Twelve in the Room](twelve-in-the-room/story.md) | The woman we’d come to kill looked up at the ruined balcony and said, “Eleven.” | [Prompt](twelve-in-the-room/prompt.md) |
 | [Twelve Kinds of Salt](twelve-kinds-of-salt/story.md) | I can peel a label off a jar in one piece. Even the labels that come off in wet gray rolls and leave enough glue behind to collect a second coat of cat hair. | [Prompt](twelve-kinds-of-salt/prompt.md) |
 | [Twenty Minutes After the Teeth](twenty-minutes-after-the-teeth/story.md) | The first time Jo dreamed about Emil, he was a horse. The second time, he was a man, and she recognized him by the way he said, “Would you mind getting off my foot?” | [Prompt](twenty-minutes-after-the-teeth/prompt.md) |
+| [Two Bells](two-bells/story.md) | Nell had put a ham sandwich in her mother’s surgical bag. Iona found it between two spools of gut as she stood in the open door of the cathedral steeple. | [Prompt](two-bells/prompt.md) |
 | [Two Bowls by the Hearth](two-bowls-by-the-hearth/story.md) | The Goddess of the Hunt had followed a roe buck since dawn. At noon she found its tracks on the far side of a fallen beech, where it had landed on all four feet and… | [Prompt](two-bowls-by-the-hearth/prompt.md) |
 | [Two Chairs](two-chairs/story.md) | I was toasting chilies when three people came up from the village to ask whose funeral the smoke was for. I gave them a spoonful of the stew. They went home convinced… | [Prompt](two-chairs/prompt.md) |
 | [Two Clicks and a Squeak](two-clicks-and-a-squeak/story.md) | The chaplain wanted to know if I’d prepared a final statement. | [Prompt](two-clicks-and-a-squeak/prompt.md) |

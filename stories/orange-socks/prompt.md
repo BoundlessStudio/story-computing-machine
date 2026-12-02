@@ -1,0 +1,1 @@
+In a kingdom where colors can be owned, a thief steals the empress’s orange and hides it among the curling cliffs of a remote turquoise valley. By morning, the flowers are burning scarlet, the pale deer have turned gold, and the landscape has begun producing colors nobody has ever seen.
