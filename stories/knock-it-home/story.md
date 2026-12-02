@@ -22,7 +22,7 @@ The night the floodgate jammed, I had eleven passengers and a thermos full of so
 
 “Are they in his room?”
 
-“They’re in his mouth, Mara. I’m having a night.”
+“They’re in his mouth, Rosa. I’m having a night.”
 
 The stairs climbed from the Cut to the embankment road. In dry weather you could take the walk along the old canal to get out of the neighborhood. Now the walk was underwater. People were coming up the stairs in slippers, carrying medication, cats, and one enormous pot with a lid that kept sliding off.
 
