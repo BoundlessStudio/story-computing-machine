@@ -78,11 +78,15 @@ Nell and I both spoke at once. Ada pointed to Nell.
 
 Nell’s mouth stayed open a little after that. Ada reached for her hand, and Nell let her take it.
 
-“Pike’s on till six,” Ada said. “You’re the only visitor he’s got written down tonight, love. He knows you came in with a mourner. Once he forgets me, he’ll let three women out if he thinks three came in.”
+“Pike’s on till six,” Ada said. “What did he write in the book when you came in, love?”
 
-“His book will still have two,” I said.
+“‘Nell and party.’ I thought it was grand for the two of us.”
 
-“His book has been holding up the short leg of his stool since Tuesday.”
+“Room for one more, then,” Ada said. “Once he forgets which one of us he locked up.”
+
+“I’d like a look at that book,” I said.
+
+“Try under his stool. It’s been holding up the short leg since Tuesday.”
 
 We looked. There it was.
 
@@ -144,7 +148,7 @@ Across the passage, Pike ran a finger down the open ledger. “What did you ladi
 
 “The door,” I said.
 
-He looked at the cell, then down at his book again. A stew stain covered half the page. “Were you all in there together?”
+He looked at the cell, then down at his book again. “Nell and party,” he read. “Were you all in there together?”
 
 “Yes,” said Nell.
 
