@@ -1,6 +1,6 @@
 # Archive stories
 
-1,002 stories, listed alphabetically by title.
+1,003 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -843,6 +843,7 @@
 | [A Single Grain](a-single-grain/story.md) | “This here is the heart of my golem,” I told the mage council. “Sigils made so complex and small, we carved sentience into a single grain of sand.” | [Prompt](a-single-grain/prompt.md) |
 | [A Single Green Stick](a-single-green-stick/story.md) | At the end of the third minute, Hester Rusk was still sitting upright at the bottom of the millpond. She had tucked her skirt under her knees to keep it from floating… | [Prompt](a-single-green-stick/prompt.md) |
 | [The Sister Behind Her Smile](the-sister-behind-her-smile/story.md) | My sister had been kind for six hours before I began to suspect something was wrong. | [Prompt](the-sister-behind-her-smile/prompt.md) |
+| [Six Feathers for Ada](six-feathers-for-ada/story.md) | The woman in the condemned cell had paid me for six feathers. For six feathers, she said, she ought to get a trial run. | [Prompt](six-feathers-for-ada/prompt.md) |
 | [Six Good Coffin Nails](six-good-coffin-nails/story.md) | The forty-seventh time I went to help Tilda Rook bury her mother, she had forty-six coffins lined up outside her shop. | [Prompt](six-good-coffin-nails/prompt.md) |
 | [Six Hooks in the Hall](six-hooks-in-the-hall/story.md) | The cat was under my front step, bleeding through his stripes. When I reached for him, he bit the cuff of my dressing gown and hung on. That was how I got him indoors.… | [Prompt](six-hooks-in-the-hall/prompt.md) |
 | [Six in the Bag](six-in-the-bag/story.md) | I have a degree in magic and a van full of boiler parts. When a customer asks about the degree, I relight their pilot light with my thumb. This generally impresses… | [Prompt](six-in-the-bag/prompt.md) |
