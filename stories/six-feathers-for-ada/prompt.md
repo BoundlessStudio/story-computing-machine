@@ -1,0 +1,1 @@
+A professional mourner’s black wings grow with every sorrow her patrons pay her to carry. Her latest commission is to mourn a woman who is still alive—and with every new feather, fewer people remember that woman ever existed.
