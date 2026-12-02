@@ -544,6 +544,7 @@
 | [Little Steps](little-steps/story.md) | “She's not the hero we deserve, or need, or even want actually. We've asked her to stop doing it a couple of times, but she just sort of keeps showing up,” said the… | [Prompt](little-steps/prompt.md) |
 | [A Little While](a-little-while/story.md) | My brother wore our father’s boots to challenge the Stone. He said it was because they brought him luck, which was a hell of a thing to say about boots we’d got back… | [Prompt](a-little-while/prompt.md) |
 | [A Little Winter for Sale](a-little-winter-for-sale/story.md) | After four days in the desert, I paid a dragon two coppers to freeze my hat. He charged me a third to take it off my head first. | [Prompt](a-little-winter-for-sale/prompt.md) |
+| [Living Ink](living-ink/story.md) | The city paid for the wings. I paid for the mouth. | [Prompt](living-ink/prompt.md) |
 | [A Loaf of Rye Under One Arm](a-loaf-of-rye-under-one-arm/story.md) | Pillar had a loaf of rye under one arm when he came face to face with Hate outside the bakery. | [Prompt](a-loaf-of-rye-under-one-arm/prompt.md) |
 | [The Lobster’s Mark](the-lobsters-mark/story.md) | For eleven summers Fran Bell had worked the quarry theater in black clothes, carrying a roll of black tape, listening on a headset with the microphone turned off. On… | [Prompt](the-lobsters-mark/prompt.md) |
 | [A Lock on the Inside](a-lock-on-the-inside/story.md) | Archmage Fen asked me to break a cup. | [Prompt](a-lock-on-the-inside/prompt.md) |
