@@ -1,0 +1,1 @@
+A fae knight retires to a mossy boulder beside a waterfall, where the local insects promptly crown him with golden leaves and appoint him their king. His first duty is to negotiate with the frog beneath the rock, who has already eaten two ambassadors.
