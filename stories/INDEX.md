@@ -661,6 +661,7 @@
 | [The Open String](the-open-string/story.md) | I tripped over a cradle on my way to the anvil. Someone had moved it into the aisle, and I was carrying a sack of charcoal high enough to hide it. The sack went one… | [Prompt](the-open-string/prompt.md) |
 | [Open to Terms](open-to-terms/story.md) | When North Korea fired a missile at the thing beneath the sea, it let go of a fishing boat with eleven men aboard. | [Prompt](open-to-terms/prompt.md) |
 | [An Opening](an-opening/story.md) | The goblin put four silver pieces on my desk. One of them had teeth marks. | [Prompt](an-opening/prompt.md) |
+| [Orange Socks](orange-socks/story.md) | My father asked for orange socks for his birthday. He was joking, so I felt I had some leeway about the socks. | [Prompt](orange-socks/prompt.md) |
 | [An Ordinary Education](an-ordinary-education/story.md) | At the fire drill, Mrs. Alvarez called my name and I raised my hand. | [Prompt](an-ordinary-education/prompt.md) |
 | [An Ordinary Minute](an-ordinary-minute/story.md) | On the morning I turned thirteen, the demon packed my good shoes and a jar of teeth. | [Prompt](an-ordinary-minute/prompt.md) |
 | [The Ordinary Slime](the-ordinary-slime/story.md) | You pick up the slime and turn it over. It is green, a little gritty underneath, and about as heavy as an unpeeled orange. When you poke it, the dent stays until you… | [Prompt](the-ordinary-slime/prompt.md) |
