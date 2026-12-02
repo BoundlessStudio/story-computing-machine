@@ -1,6 +1,6 @@
 # Archive stories
 
-1,002 stories, listed alphabetically by title.
+1,003 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -558,6 +558,7 @@
 | [The Machine Princess](the-machine-princess/story.md) | The order came through while I was showing the Machine Princess how to dunk a biscuit. | [Prompt](the-machine-princess/prompt.md) |
 | [Magic V Steel](magic-v-steel/story.md) | The first thing I bought from a human was a roll of silver tape. The second was another roll of silver tape. By the morning of the final, half the people in our… | [Prompt](magic-v-steel/prompt.md) |
 | [Magical Girl PR](magical-girl-pr/story.md) | Our most popular video was six seconds long. It showed Blindside trying to lift a refrigerator while a man filmed her. | [Prompt](magical-girl-pr/prompt.md) |
+| [Make a Little Room](make-a-little-room/story.md) | “Can I be a blue one?” Nessa asked. | [Prompt](make-a-little-room/prompt.md) |
 | [The Malmö Set](the-malmo-set/story.md) | The Crown sent six tenors to arrest me. They sang \*Open\* at my front door. I’d sold the door in February, so they opened the dresser behind it and had to watch my… | [Prompt](the-malmo-set/prompt.md) |
 | [A Man Carrying Soup](a-man-carrying-soup/story.md) | The bush rustled just as I was taking off my boots. I put one back on, drew my sword, and went to look. | [Prompt](a-man-carrying-soup/prompt.md) |
 | [The Man Who Brought a Goat](the-man-who-brought-a-goat/story.md) | The knights of Alderfast taught Tallow to rescue people with a sack of flour. They buckled a harness around his chest, set the sack on the stable roof, and took turns… | [Prompt](the-man-who-brought-a-goat/prompt.md) |
