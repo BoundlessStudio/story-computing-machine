@@ -26,9 +26,9 @@ He looked down at her. She was standing in the soft part of his cheese. Behind h
 
 The ant’s name was Tansy. She was the third.
 
-Alder took off his boots and followed her down. The waterfall made the boulder tremble pleasantly up top. Underneath, where the overhang trapped the sound, it was like putting your head inside a drum. A gravel shelf ran beneath the overhang and ended at a pool. Across the pool, a tree root rose out of the water and climbed all the way to a birch on the bank.
+Alder took off his boots and followed her down. The waterfall made the boulder tremble pleasantly up top. Underneath, where the overhang trapped the sound, it was like putting your head inside a drum. A gravel shelf ran beneath the overhang and ended at a pool. A pale root curled around the lip of the shelf. Alder could trace it back through the water to a birch on the opposite bank.
 
-The frog sat at the foot of that root, with only his eyes showing.
+The frog sat snug against the gravel in the crook of the root, with only his eyes showing.
 
 “We usually cross on the stepping stones,” Tansy said. “You can see the last one there.”
 
