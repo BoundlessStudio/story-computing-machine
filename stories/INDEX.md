@@ -481,6 +481,7 @@
 | [A Knock at Six](a-knock-at-six/story.md) | The last way I tried to leave Sef was in a coffin. | [Prompt](a-knock-at-six/prompt.md) |
 | [Knock Gently](knock-gently/story.md) | My brother and I were seven when the Hall of Adventurers gave him a sword and me a basin. | [Prompt](knock-gently/prompt.md) |
 | [A Knock in Someone Else’s Sleep](a-knock-in-someone-elses-sleep/story.md) | The first thing I said to the men who opened the well was \*Here I am.\* | [Prompt](a-knock-in-someone-elses-sleep/prompt.md) |
+| [Knock It Home](knock-it-home/story.md) | The first time I punched a river crab through a billboard, it went through the part of the billboard where I was punching a river crab. | [Prompt](knock-it-home/prompt.md) |
 
 ## L
 
