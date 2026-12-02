@@ -881,6 +881,32 @@ A live tagged submission produced three drafts. The plain reader cast six ballot
 
 Jamie asked to keep attached images as reference art. The chat instructions now direct both prompt attachments and later images for the same story to its library folder, so the originals stay together across Writer runs. [Story folder layout](../stories/README.md)
 
+## 2 December 2026 — editorial audit of the nine open story PRs
+
+Read all nine submitted manuscripts against their own prompts. Each story delivers its premise. Three passages need a small edit so the reader can follow the action.
+
+| PR | Editorial reading |
+| --- | --- |
+| [549 · Six Feathers for Ada](https://github.com/BoundlessStudio/story-computing-machine/pull/549) | Clarify what Pike's ledger records. Ada says Nell is the only visitor written down, the mourner says the book will show two, and the escape depends on Pike letting three out. The chipped bowl at the end shows what survives Nell's lost memories. |
+| [550 · Living Ink](https://github.com/BoundlessStudio/story-computing-machine/pull/550) | Ready. The angel can replay Ruth's voice, but Sal still has to tell Nell why she pulled the lever. Letting Sal help carry the lamp gives Nell a credible first step toward her. |
+| [551 · Two Bells](https://github.com/BoundlessStudio/story-computing-machine/pull/551) | Ready. Iona feels the moon's pulse falter while she is still waiting for Nell's signal. Nell asking whether she ate brings the story back to the two people who had to make the landing work. |
+| [552 · Make a Little Room](https://github.com/BoundlessStudio/story-computing-machine/pull/552) | Show how Iona gets beyond the wall. The escape route is a low canal arch and the gap above the hatch barely accommodates her arm before her last growth. Lifting the grille clears the barge's way. The reader still needs to see which way Iona takes. Keep the angel's request for sanctuary. |
+| [553 · The Third Ambassador](https://github.com/BoundlessStudio/story-computing-machine/pull/553) | Place Alder within reach of the trapped foot. The root is across the pool and the last stepping stone disappears. Alder next levers the branch while his heels slide on gravel. The difference between Tansy's counts of eighty-six and eighty-four is deliberate and earns the two leaves from the crown. |
+| [554 · Orange Socks](https://github.com/BoundlessStudio/story-computing-machine/pull/554) | Ready. The father oils the gate that will destroy his orchard. His choice lands before he explains why he sold the orange, and peeling the last fruit together pays off the opening. |
+| [555 · Knock It Home](https://github.com/BoundlessStudio/story-computing-machine/pull/555) | Ready. The neighbors put the broadcast catchphrases to work during the rescue. The boy breaking off to call for his gran earns the last drawing. |
+| [556 · One Purple Shoe](https://github.com/BoundlessStudio/story-computing-machine/pull/556) | Prose ready. Tess knows how to turn the cuff from watching her mother at bedtime. That ordinary knowledge earns the rescue and gives the voluntary smile at the end its meaning. Add the missing index row. |
+| [557 · Three Pennies and a Button](https://github.com/BoundlessStudio/story-computing-machine/pull/557) | Prose ready. The egg's marginal corrections turn from funny to painful when Nessa reaches for the manual after her child says it hurts. The last request to hear the compliment again brings back the opening joke. Add the missing index row. |
+
+Read together, the first three stories all give a daughter or niece the name Nell. PRs 551 and 552 also feature unrelated protagonists named Iona. PRs 555 and 556 both put a woman named Mara in a flood on public transit and make her injured or trapped hand central to the rescue. Changing one name would make the two rescues easier to distinguish in the collection.
+
+Tested the combined effect of all nine PRs on the reading index against main at `5e2e7694`. The combined index still claims 1,003 stories and has 1,009 distinct rows. The combined tree holds 1,013 manuscripts. Two omissions predate the PRs, *For the Other Thing* and *Party of Four Hundred*. Adding the two missing PR rows brings the existing index to 1,011. Including the two older stories as well brings it to 1,013. Every existing row links to its manuscript and prompt.
+
+All nine saved Writer runs replayed offline. Eight archived manuscripts match the output byte for byte. PR 552 adds a Markdown title above identical prose. All nine premise texts match the run inputs after accounting for Markdown headings and the chat tag. All 12 reference PNGs match their original attachments byte for byte. A case-insensitive check of consecutive word sequences found no shared twelve-word passage between any submitted manuscript and another submission or any of the 1,004 manuscripts on main.
+
+Jamie asked to fix the stories and merge the PRs. Pike now reads the same group entry Nell describes before the escape. Iona climbs over the wall above the arch where the barge passes. The birch root reaches Alder's gravel shelf, placing the trapped frog within reach of his sword. Compared each complete revision with its submitted manuscript on the original prompt. The plain reader and the seven-question reader chose each revision in both presentation orders, for twelve revision choices across three stories. Renamed the bus driver Rosa in *Knock It Home* to distinguish her from Mara in *One Purple Shoe*.
+
+Added the four missing index entries and reconciled the headline with all 1,013 manuscript folders. The original 340 archive prompts and 662 selected dataset prompts remain identifiable as the collection the Writer first completed. [Reading index](../stories/INDEX.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.
