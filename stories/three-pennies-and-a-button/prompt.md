@@ -1,0 +1,1 @@
+When an elf opens her dragon-rearing manual beside a luminous egg, indignant corrections begin appearing in the margins. The objections are coming from inside the shell, whose occupant considers the book dangerously misinformed about bedtime, feeding, and reasonable treasure allowances. Its mother is delighted to have such a clever child—until it begins correcting her.
