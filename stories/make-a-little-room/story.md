@@ -152,7 +152,7 @@ The Inquisitor blew until the whistle split the note. From inside Iona came the 
 
 The other angel leapt from the parapet. Iona braced herself. It landed beside the first blade, knelt, and laid down its own.
 
-By dawn the grille was up. The two angels held it while the barge woman, who had come back once the whistling stopped, took the tiller. Iona waded after them with the hatch brushing her knees. On the far side of the wall, she opened her door and forty-three people came out on two feet. Mr. Vale had to go back for his hat.
+By dawn the grille was up. The two angels held it while the barge woman, who had come back once the whistling stopped, took the tiller. The barge went under the arch. Iona put both hands on the wall above it, hitched herself up and swung one bare leg over, then the other. She slid down the far side with lime on her palms. When she opened her door, forty-three people came out on two feet. Mr. Vale had to go back for his hat.
 
 Ruth lingered on the threshold. She reached up and touched Iona’s cheek. Her hand was so small that Iona had to close her eyes to feel the whole of it.
 
