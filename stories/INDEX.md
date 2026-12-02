@@ -1,6 +1,6 @@
 # Archive stories
 
-1,003 stories, listed alphabetically by title.
+1,013 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -314,6 +314,7 @@
 | [The Folded Ear](the-folded-ear/story.md) | The chief magistrate moved her inkpot before I began the summoning. | [Prompt](the-folded-ear/prompt.md) |
 | [A Footnote for Elbow](a-footnote-for-elbow/story.md) | “I wish I still had somebody to quarrel with in my own language,” said the woman in the front row. “In Orrel.” | [Prompt](a-footnote-for-elbow/prompt.md) |
 | [For My Own Use](for-my-own-use/story.md) | A guy on my feed used a spell to dry a sock. He held it dripping over his kitchen sink, read three lines off his phone, and put it on. | [Prompt](for-my-own-use/prompt.md) |
+| [For the Other Thing](for-the-other-thing/story.md) | I'd put the rye where I could get at it from the back porch without so much as opening the door to the kitchen. | [Prompt](for-the-other-thing/prompt.md) |
 | [Forty-One Seconds](forty-one-seconds/story.md) | My sister and I made eleven dollars giving readings and lost the twelfth over a ham. | [Prompt](forty-one-seconds/prompt.md) |
 | [Forty-Three Knees](forty-three-knees/story.md) | “Well, you try having forty-three knees,” I heard our god say. | [Prompt](forty-three-knees/prompt.md) |
 | [Found the Spares](found-the-spares/story.md) | “Found the spares. By the way, what’s with the demon living in your basement?” | [Prompt](found-the-spares/prompt.md) |
@@ -692,6 +693,7 @@
 | [The Pantry Vent](the-pantry-vent/story.md) | “Stand back from the dragon,” my brother said when he came to rescue me. | [Prompt](the-pantry-vent/prompt.md) |
 | [The Paper Clip](the-paper-clip/story.md) | My grandmother called on a Thursday to tell me she was learning how to use the Internet. | [Prompt](the-paper-clip/prompt.md) |
 | [The Paris Spoon](the-paris-spoon/story.md) | The first postcard arrived a week after Dad went out for potatoes. By then the police had his photograph, my brother Simon had rung every hospital twice, and I had… | [Prompt](the-paris-spoon/prompt.md) |
+| [Party of Four Hundred](midnight-noodle-truck/story.md) | Somebody had tied a man to one of Zella Stovall’s good chairs. | [Prompt](midnight-noodle-truck/prompt.md) |
 | [The Passenger Seat](the-passenger-seat/story.md) | “Is that your Honda?” I ask. | [Prompt](the-passenger-seat/prompt.md) |
 | [Passengers Released](passengers-released/story.md) | On the other side of the wall, my brother was eating an egg sandwich in a van with MUNICIPAL LIFTS painted on the door. | [Prompt](passengers-released/prompt.md) |
 | [Past the Apple Tree](past-the-apple-tree/story.md) | My scholarship letter came through the ticket window while my mother was arguing with a goat. | [Prompt](past-the-apple-tree/prompt.md) |
@@ -955,6 +957,7 @@
 | [Three Heartbeats](three-heartbeats/story.md) | My daughter lost a tooth ten minutes before she was due to address the royal court. She asked me to put it back. | [Prompt](three-heartbeats/prompt.md) |
 | [Three Knocks for Dinner](three-knocks-for-dinner/story.md) | Dad stole Mom’s statue the year I turned eight. He left the plinth and a note that said SHE KNOWS WHAT SHE DID. | [Prompt](three-knocks-for-dinner/prompt.md) |
 | [Three Lines Apiece](three-lines-apiece/story.md) | “I made soup,” Mrs. Bell said when Sam asked about her greatest achievement. | [Prompt](three-lines-apiece/prompt.md) |
+| [Three Pennies and a Button](three-pennies-and-a-button/story.md) | Nessa had been somebody’s mother for eleven days when she discovered that somebody could spell. | [Prompt](three-pennies-and-a-button/prompt.md) |
 | [Three Possible Versions of Lunch](three-possible-versions-of-lunch/story.md) | The elves had brought the minutes of the meeting. | [Prompt](three-possible-versions-of-lunch/prompt.md) |
 | [Three Sheep a Wagon](three-sheep-a-wagon/story.md) | The guildmaster took my badge off with a butter knife. I’d put it on upside down a week ago, and the clasp had jammed. | [Prompt](three-sheep-a-wagon/prompt.md) |
 | [Three Spoons](three-spoons/story.md) | My father came home at twelve forty with his new boyfriend and a pie. I was sitting on the porch with my mother’s shotgun across my knees. | [Prompt](three-spoons/prompt.md) |
