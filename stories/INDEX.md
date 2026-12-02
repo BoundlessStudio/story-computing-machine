@@ -929,6 +929,7 @@
 | [The Test Stitch](the-test-stitch/story.md) | On the morning we summoned the spell-eater, my apprentice brought me an orange. She had polished it. I could see the reflection of the window in its peel. | [Prompt](the-test-stitch/prompt.md) |
 | [There Goes Your Name](there-goes-your-name/story.md) | My brother traded his name for one more minute of our mother’s laugh. He got his minute at the bottom of the well. | [Prompt](there-goes-your-name/prompt.md) |
 | [There’s a Goose](theres-a-goose/story.md) | The summer after their father died, Nora lost him again at a phone shop between a place that sold pretzels and a place that pierced babies’ ears. | [Prompt](theres-a-goose/prompt.md) |
+| [The Third Ambassador](the-third-ambassador/story.md) | Sir Alder had been retired for seven minutes when an ant walked across his lunch and asked him to bend the knee. | [Prompt](the-third-ambassador/prompt.md) |
 | [The Third Hand](the-third-hand/story.md) | On Ser Venn’s first night with us, their breastplate sneezed. | [Prompt](the-third-hand/prompt.md) |
 | [The Third Hole](the-third-hole/story.md) | The blacksmith stood at my tower door with a torch in one hand and a pitchfork in the other. Behind her, most of Little Wick was coming up the hill with much the same… | [Prompt](the-third-hole/prompt.md) |
 | [The Third Knock](the-third-knock/story.md) | “Teach me magic,” said the demon. | [Prompt](the-third-knock/prompt.md) |
