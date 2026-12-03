@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Write a story where the first and last line are the same, but carry two very different meanings.

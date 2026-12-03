@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Death is not some all powerful being. Rather, she's a socially awkward outcast. Somehow, you've managed to befriend her and things have started getting weird...

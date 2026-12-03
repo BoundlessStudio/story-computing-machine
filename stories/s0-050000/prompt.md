@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The richest 1% possess 99% of the world's wealth, they live separately in a grand city. Unheard of, an orphaned youth is invited to a meeting of wealthy leaders...

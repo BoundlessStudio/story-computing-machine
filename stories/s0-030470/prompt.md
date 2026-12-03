@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] "Visitors are reminded that flash photography is not permitted, as it may disturb the corpses."

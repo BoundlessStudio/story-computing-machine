@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] "Nobody will hear you scream!" the serial killer said to their would-be victim. Too late did they realise that this also means that no one would hear them scream either.

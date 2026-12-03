@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The normally calm Monk is finally angry, and the explosive Barbarian has gone past rage into a grim calmness. What caused this, and how scared should the cause be of the pair?

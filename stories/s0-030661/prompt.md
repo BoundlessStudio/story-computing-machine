@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] As the chosen successor to Satan's throne, you must now undergo rigorous training to become the best at literally everything for when people challenge you for their souls.

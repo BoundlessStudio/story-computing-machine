@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] “I’m gonna pet it” “You realize that’s a dragon?” “A dragon that’s about to get pet”

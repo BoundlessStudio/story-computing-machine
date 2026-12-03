@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In 2031 Time Travel becomes reality, you cannot alter the past but can view it. Instantly major events become tourist attractions crowded by people hiding and watching. You are walking through the desert night hiking, when thousands appear around you, watching...

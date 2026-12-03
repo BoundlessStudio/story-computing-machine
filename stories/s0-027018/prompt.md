@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] As a standard, everyday villain, you've gotten rather tired of being beaten by teenagers in colorful costumes. So tired, in fact, that you've decided to give this "power of love and friendship" thing they keep going on about a try...

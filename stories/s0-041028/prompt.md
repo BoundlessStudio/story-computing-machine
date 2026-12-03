@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] They laughed at me when I said my superpower was hydrokinesis. Said that the ability to control water was useless. They forgot that the human body is 60% water.

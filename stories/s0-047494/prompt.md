@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] “I’m not afraid of the darkness,” you whisper to yourself reassuringly. You’ve nearly convinced yourself that’s true, when a bodiless, feathery voice replies. “That’s good… very good. Because I have a task for you.”

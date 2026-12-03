@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Reversed Hades and Persephone situation: the Goddess of Life kidnaps the God of Death to be her new husband, meaning that six months of the year things are normal but the other half literally nothing is able to die.

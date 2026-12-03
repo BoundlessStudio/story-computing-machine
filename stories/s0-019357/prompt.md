@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In the far future, a gladiator stadium finds its gladiators by time traveling the greatest warriors of all time into a single arena. You cannot believe you were chosen.

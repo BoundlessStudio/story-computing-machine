@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A thousand years from now, the 18th-22nd centuries all sort of run together in the popular imagination the way we think of the middle ages now. You're a historical advisor for a historical drama set in WWII, struggling to clue the writers in to some baffling historical inaccuracies...

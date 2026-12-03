@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You're a little girl's imaginary monster friend. At least you were before she grew up. Nowadays she doesn't call for you, see you or even think about you. One day, after years of silence, She called for you once again...

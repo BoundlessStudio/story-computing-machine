@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] An adolescent who believes they were "born in the wrong era" meets a ghost who lived and died in that era. The ghost proceeds to explain why that era wasn't actually all that great...

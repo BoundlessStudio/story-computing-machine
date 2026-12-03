@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You don't hail from another planet with super strength and laser beam eyes. You don't have a lair and a million gadgets. Your only power is to deliver the most cruel and cutting insult at precisely the right moment. It's more than enough...

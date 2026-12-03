@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You are the weakest member of a famous superheros family. Villains kidnapped you for a ransom, unfortunately hostage situations don't work when your family is already neglecting you...

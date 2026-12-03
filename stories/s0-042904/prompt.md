@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] After grazing your child's cut knee one afternoon, you discover you have the power to heal others simply by touching them. You use your new gift to rid a plethora of illnesses and wounds in your community. One day, you exhaust your powers and see a familiar cut form on your knee....

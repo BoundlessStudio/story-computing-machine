@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Everybody in the world has a superpower that compliments their soulmates superpower. When together, both their powers increase in strength exponentially. You have the most useless power ever, when one day......

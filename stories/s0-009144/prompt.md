@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] ".... But its a curse... Its bad, its a ... bad thing... Youre supposed to hate it... STOP HAVING FUN!"

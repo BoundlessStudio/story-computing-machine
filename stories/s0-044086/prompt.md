@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Cupid has an opposite, the angel of heartbreak. Their job is to break up couples that don't belong together. Their job is a lot harder and they're getting a little fed up with these stupid humans.

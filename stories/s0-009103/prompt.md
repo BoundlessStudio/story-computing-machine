@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] I've made a pact with my best friend: 'The one who dies first must come back and tell what's on the other side'. This was the biggest mistake I ever made...
