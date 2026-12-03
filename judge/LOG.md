@@ -927,9 +927,13 @@ Completed all 1,000 stories from the December import. The released Writer genera
 
 Read each complete manuscript against its original prompt and edited it in place. Every version went to a separate reader who checked the premise, character choices and continuity from beginning to end. When that reader changed a passage, another reader received the revised story and prompt for a fresh read. All 1,000 finished with a clean independent reading. Across 1,463 proofreading reads, the proofreaders made 537 of the 5,931 paragraph edits. The prose changed in 984 manuscripts. The editor and proofreader accepted the other 16 as written. [December collection](../stories/PROMPTS-2026-12-02.md)
 
-In *A Hand on a Dragon’s Tooth*, Elsie distinguishes the eleven people she sees escape from the twelve the dragon carried. Harl has a reason to keep searching, and Len helps haul him and the missing girl back to the steps before he returns to the winch. In *Don’t Let Cal Steer*, the story establishes before Cal dives that dying takes him back to his memories at seventeen. His choice gives the wedding photograph at the end its weight. [A Hand on a Dragon’s Tooth](../stories/s0-002510/story.md) · [Don’t Let Cal Steer](../stories/s0-017371/story.md)
+In *A Hand on a Dragon’s Tooth*, Elsie distinguishes the eleven people she sees escape from the twelve the dragon carried. Harl has a reason to keep searching, and Len helps haul him and the missing girl back to the steps before he returns to the winch. In *Don’t Let Cal Steer*, the story establishes before Cal dives that dying takes him back to his memories at seventeen. His choice gives the wedding photograph at the end its weight. [A Hand on a Dragon’s Tooth](../stories/a-hand-on-a-dragons-tooth/story.md) · [Don’t Let Cal Steer](../stories/dont-let-cal-steer/story.md)
 
 Updated the reading index for the 155 revised openings. Of the 239 stories that began with *The first*, 134 still do. Replayed the recorded edits from the original manuscripts to the filed versions, checked all 1,000 source prompts against the dataset, and verified the links for all 2,013 manuscripts. The 1,013 earlier manuscripts matched their pre-edit copies byte for byte. [Reading index](../stories/INDEX.md)
+
+## 3 December 2026 — December story folders named by title
+
+Named the 1,000 December story folders after their published titles. The December list keeps the original dataset IDs as prompt labels. [Reading index](../stories/INDEX.md) · [December collection](../stories/PROMPTS-2026-12-02.md)
 
 ## Next
 
