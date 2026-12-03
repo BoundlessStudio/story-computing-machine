@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Unbeknownst to the general populace, LARPers are actually protecting the world from unseen threats, under the guise of roleplay. You join your local club, only to find out more than you bargained for....

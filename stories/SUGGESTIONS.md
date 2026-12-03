@@ -1342,6 +1342,8 @@ Each ranked entry gives the original dataset ID and links to the story and promp
 
 ## Reserves
 
+All 60 reserves were imported on December 2. [Open the reserve prompts in the library](PROMPTS-2026-12-02.md#60-previous-reserves)
+
 1. "You know the difference between subjective and objective, right? 'Some rabbits' is the former, 'three rabbits' is the latter, and much more accurate. So I'm going to need you to be very clear when you say there are 'a few' dragons outside."  
    `s0-002510` · closest in the library: `the-peace-they-could-sleep-through`
 2. “I have a dragon” seemed like the perfect counter to “I have an army.” Your Draconic partner, however, thinks it’s a little too possessive.  

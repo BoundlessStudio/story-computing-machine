@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You invented a machine that can help people continue their unfinished dreams after they wake up. In doing so, you also found out why so many dreams end abruptly before they finish...

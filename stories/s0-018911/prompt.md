@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] "Son, i need to tell you something. I am a god." "Dad, I'm 20 and studying mythology. You don't think i haven't figured that out?"

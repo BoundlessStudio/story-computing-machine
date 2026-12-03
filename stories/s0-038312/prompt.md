@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Humanity’s ability to tame and pack bond with a wide variety of wildlife is nothing new. However no one expected that this would allow them to turn the galaxy’s most dangerous parasites into symbionts

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] An alien rover lands in rural America and proceeds to explore. Humanity keeps its distance, curious as to what it would do. It starts collecting grass and corn samples, scratching pieces of road, sampling the atmosphere and drilling holes in the mud. Till it comes across a stray cow...

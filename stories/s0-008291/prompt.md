@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You make the best of every situation, after all when life gives you lemons you make lemonade, and when a witch gives you a curse that turns you into a hundred foot abomination well...

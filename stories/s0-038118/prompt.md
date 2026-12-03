@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A tiny dragon and a crow fight over a gold coin. They’re both equally strong, and both can fly. The crow is smart enough to dodge the fire, and the dragon is trying not to melt the coin. They tussle on the street.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A government helicopters lands in your backyard. A team lead by two generals and an archaeologist come to your door. Your name, address, and a hand print matching your finger prints, have just been unearthed on the door to a 9,000 year old tomb. Only your hand can open it...

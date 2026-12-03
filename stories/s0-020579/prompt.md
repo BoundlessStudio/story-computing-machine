@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Your whole life you had an ability that seemed normal to you. Now you realized you're the only one with this ability.

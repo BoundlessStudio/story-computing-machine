@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] A group of American college-age brats are exploring Chernobyl despite the danger. They discover that there was no nuclear disaster. The international community faked it to cover up what was found there...

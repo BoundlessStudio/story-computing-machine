@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You are the sole normal, unpowered student at a School for the Supernaturally Gifted. You were bullied once. Once.

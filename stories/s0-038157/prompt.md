@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Love/Lust Potions only have that particular effect on MOST people. Folks who're actively repulsed by the thought of sex are instead sent into a blind rage when given those same potions.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In the realm where souls reside before we're born, everything is pretty great. There's no poverty, no one wants for anything, everyone knows their role and purpose. It is, essentially, perfect. But that perfection is accomplished via draconian law: the only punishment is the "birth penalty"

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Believing they had crafted the perfect wish, a foolhardy individual commands their genie grant them boundless immortality. Eons later while floating in empty space waiting for the heat-death of the universe they chance upon a very familiar looking lamp...

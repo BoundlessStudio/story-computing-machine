@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You just received a letter from "your future self", featuring a set of weirdly specific instructions. There is no explanation on why you should follow the instructions, or what the possible outcome would be.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Most super heroes' powers are powered by good emotions like hope, love or joy. Yours are powered by pure, unbridled hatred.

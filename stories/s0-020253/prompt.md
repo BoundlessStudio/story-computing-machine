@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Three people meet at the entrance to heaven. One is meant to enter, one is supposed to go to hell, and the third is not listed.

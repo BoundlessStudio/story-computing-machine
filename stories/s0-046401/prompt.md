@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] I love history. It was such a good class to teach. Learning about past civilisations. How the fell. How they burned. How the crumbled. It's like an instruction manual. I may not have much. But I have a baseball bat, a few barrels of gasoline and the knowledge of how empires fall....

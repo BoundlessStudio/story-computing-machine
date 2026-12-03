@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] In the 23rd Century, a new procedure is developed which safely and reliable regenerates cryofrozen people. But as the first people are thawed, a horrible secret about human cryogenesis is brought to light...

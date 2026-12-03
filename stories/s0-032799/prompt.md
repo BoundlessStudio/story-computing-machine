@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] you die and go to the Pearly Gates which you find is actually a train station. The ticket manager explains to you that every God in human history actually exists and the trains take you to their realms. The ticket manager asks you where you want to go...

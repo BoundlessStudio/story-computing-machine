@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] after years of space exploration, humanity makes first contact with an alien race, only to find that instead of nuclear fusion engine and alloy hulls, they travel the stars in wooden ships with sails, turns out most of the galaxy runs on magic...

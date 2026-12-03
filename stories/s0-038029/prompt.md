@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Magicians are quite rare. They are not born; they're made. It is through unimaginable pain that their powers manifest. Their ability is linked to their own personal trauma. So tell me child, what can YOU do?

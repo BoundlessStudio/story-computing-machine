@@ -907,6 +907,30 @@ Jamie asked to fix the stories and merge the PRs. Pike now reads the same group 
 
 Added the four missing index entries and reconciled the headline with all 1,013 manuscript folders. The original 340 archive prompts and 662 selected dataset prompts remain identifiable as the collection the Writer first completed. [Reading index](../stories/INDEX.md)
 
+## 2 December 2026 — 1,000 more prompts for the library
+
+Imported the 60 November reserves and selected another 940 from the 5,122 dataset prompts. Used the 340 original picks as the taste reference so the earlier imports would not redefine what counts as a match. Ranked candidates by averaging three standardized scores from MiniLM-L6-v2 and BGE-small-en-v1.5 sentence embeddings and a word-and-phrase TF-IDF model. The classifiers used five folds of original picks and study prompts. Tuning and sealed prompts were scored outside training. Selection used prompt text alone.
+
+Grouped the original picks into 14 subjects to keep less common subjects represented. Screened candidates for existing wording, close retellings and premises that rely on outside references. Verified all 1,000 new files byte for byte against their source prompts and checked both prompt links in every list entry. The library now holds 2,013 prompts. The new batch includes 703 study, 134 tuning and 163 sealed prompts. [Browse the 1,000 imported prompts](../stories/PROMPTS-2026-12-02.md)
+
+## 2 December 2026 — stories for the 1,000 imported prompts
+
+Started the released premise-stakes Writer on the December import list, in its recorded order. The first prompt uses the single-file command. The others use the same released Writer in groups of eight so that readers can evaluate independent pairs together. The plain reader sees both presentation orders, and the chosen draft goes through the normal continuity checks and causal repair. Prompts involving real-world dangers receive a direction to keep the mechanics offstage.
+
+Each completed group is replayed from its saved drafts, ballots and observations. A final reader checks each manuscript against its source prompt and suggests a title from the finished story. The filing step adds the story beside its prompt and links it in both indexes. [December collection](../stories/PROMPTS-2026-12-02.md)
+
+## 3 December 2026 — December stories complete
+
+Completed all 1,000 stories from the December import. The released Writer generated 3,597 drafts. The plain reader recorded 7,194 blind comparisons, including both presentation orders. The final editorial checks led to additional scene edits in 3 manuscripts, each of which passed a new independent reading. Verified the source prompt bytes, the replayed Writer outputs, the filed manuscripts and all 1,000 pairs of story and prompt links. The reading index now contains 2,013 manuscripts. [Read the December collection](../stories/PROMPTS-2026-12-02.md)
+
+## 3 December 2026 — editing the 1,000 December stories
+
+Read each complete manuscript against its original prompt and edited it in place. Every version went to a separate reader who checked the premise, character choices and continuity from beginning to end. When that reader changed a passage, another reader received the revised story and prompt for a fresh read. All 1,000 finished with a clean independent reading. Across 1,463 proofreading reads, the proofreaders made 537 of the 5,931 paragraph edits. The prose changed in 984 manuscripts. The editor and proofreader accepted the other 16 as written. [December collection](../stories/PROMPTS-2026-12-02.md)
+
+In *A Hand on a Dragon’s Tooth*, Elsie distinguishes the eleven people she sees escape from the twelve the dragon carried. Harl has a reason to keep searching, and Len helps haul him and the missing girl back to the steps before he returns to the winch. In *Don’t Let Cal Steer*, the story establishes before Cal dives that dying takes him back to his memories at seventeen. His choice gives the wedding photograph at the end its weight. [A Hand on a Dragon’s Tooth](../stories/s0-002510/story.md) · [Don’t Let Cal Steer](../stories/s0-017371/story.md)
+
+Updated the reading index for the 155 revised openings. Of the 239 stories that began with *The first*, 134 still do. Replayed the recorded edits from the original manuscripts to the filed versions, checked all 1,000 source prompts against the dataset, and verified the links for all 2,013 manuscripts. The 1,013 earlier manuscripts matched their pre-edit copies byte for byte. [Reading index](../stories/INDEX.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.

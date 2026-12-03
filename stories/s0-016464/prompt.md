@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The alien crew was absolutely horrified when their new human companion complained of eye pain and promptly peeled a layer of their eye off. They called it "Contacts." It was time to update the Galactic Human Manual again...

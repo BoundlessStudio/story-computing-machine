@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] The eye color of humans changes with an individual's current emotions. One person is born without this trait and is mistrusted by many people.

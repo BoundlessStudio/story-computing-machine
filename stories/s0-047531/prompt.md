@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] Dragons may hoard many things. A dragon that hoards books or gold or trees doesn't experience something that a dragon that hoards humans does: Grief.

@@ -1,0 +1,3 @@
+# Prompt
+
+[WP] You're a scientist often mistaken for an insane one. You accidentally poisoned the city's water supply while fixing your plumbing. Your robotic butler attempted to take over the world after misunderstanding your order. The league of heroes is not amused...
