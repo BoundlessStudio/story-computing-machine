@@ -935,6 +935,24 @@ Updated the reading index for the 155 revised openings. Of the 239 stories that 
 
 Named the 1,000 December story folders after their published titles. The December list keeps the original dataset IDs as prompt labels. [Reading index](../stories/INDEX.md) · [December collection](../stories/PROMPTS-2026-12-02.md)
 
+## 5 December 2026 — recurring plots in Jamie’s stories
+
+Read the nine recent direct submissions with their prompts and twelve reference images. Water determines the outcome in five stories. The moth witch also escapes along a canal. The frog’s crossing follows from Jamie’s waterfall setting, while all three drafts of the talking tattoo independently invented a flood controlled by a gate or spillway. The review also traces repeated public-transit rescues, sacrifices of a family livelihood, family farewells in comic premises, names and stock reactions.
+
+In a deterministic sample of 48 December imports, water was major in 22, supporting in nine and incidental or absent in 17. Six of twelve sampled earlier original-archive manuscripts also had major water plots. Compared the initial drafts, selected draft and filed versions across all 1,000 December prompts. Flood-word counts in the three initial columns were 211, 176 and 211. They fell to 159 at selection and ended at 160 in print. The proposed Writer trial targets variety among the candidates and compares the winners across unrelated prompts. This preserves a place for water where the premise earns it. [Detailed review](../writer/evaluations/prompt-fidelity-2026-12-05/REPORT.md) · [Paired readings](../writer/evaluations/prompt-fidelity-2026-12-05/READINGS.md) · [Draft evidence](../writer/evaluations/prompt-fidelity-2026-12-05/stage-markers.tsv)
+
+## 6 December 2026 — independent story alternatives
+
+Released a Writer that keeps one fully developed incumbent and gives each subsequent writer the original prompt and a short account of what earlier finalists invented. The new writers discover their own conflicts and endings. A separate reader checks the complete prose against the prompt before selection. Earlier experiments with supplied endings reduced repetition but lost the matched comparisons, including a 3–12 result after checking prompt fidelity.
+
+On fourteen public study prompts and six of Jamie’s direct prompts, repeated plot pairs among three initial finalists fell from 16/60 to 0/60. Shared substantial invented setups fell from 52/60 to 26/60, and drafts missing a prompt requirement from seven to one. Twelve winners were textually identical. Of the eight changed manuscripts, the independent plain reader preferred five new and one previous story, splitting on two. It favored the new Writer over a single draft 13–3 with four unresolved. Both full-book readings found fewer repeated pairs, but eight pairs still registered in both orders for each collection. The tattoo’s floodgate still wins, while the guardians now hold their broadcast open until every room in the threatened hotel answers. [Release report](../writer/evaluations/independent-stories-2026-12-05/REPORT.md) · [Group reading](../writer/evaluations/independent-stories-2026-12-05/READINGS.md)
+
+## 6 December 2026 — selecting winners across prompts
+
+Released the selector that compares each finished finalist with the last twenty winners for other prompts. A fresh history starts empty. Tested four variants on the previous Writer’s exact 66 finalists across fourteen public prompts and six direct submissions. Both orders of the full-book audit found two of the same specific repeated plot pairs in the released collection and seven in a fresh reading of the previous collection. The confirmed broader setups fell from eighteen to six. Both anonymous book preferences favored the new collection. The narrower interventions won their direct book comparisons but left five or six confirmed repeats, above the threshold set for them.
+
+Ten winners stayed identical. On the ten substitutions the plain reader preferred six earlier manuscripts and split on four. The changed fisherman story breaks the parent-guided rescue shared with the Mars landing. The blackout and guardian stories still hinge on a worker who knows how to get old machinery moving. Neither whole-book audit found a material prompt departure. Replayed the archived ballots and exercised shared history across a tagged submission and a batch, including offline replay. [Matched results](../writer/evaluations/collection-selection-2026-12-06/REPORT.md) · [Read the twenty pairs](../writer/evaluations/collection-selection-2026-12-06/published/WINNERS.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.

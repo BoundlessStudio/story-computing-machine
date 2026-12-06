@@ -1,0 +1,1010 @@
+cohort	prompt_id	story_folder	prompt	draft_1	draft_2	draft_3	chosen_draft	chosen_text	before_final_edit	published
+direct	-	six-feathers-for-ada	-	-	water river	water	d4	river	river	river
+direct	-	living-ink	-	water river works	water river flood	water river flood works	d2	water river flood	water river flood	water river flood
+direct	-	two-bells	-	water river flood works	water	water works	d2	water	water	water
+direct	-	make-a-little-room	-	water	water river	water	d3	water	water	water
+direct	-	the-third-ambassador	-	water	water river flood	water	d3	water	water	water
+direct	-	orange-socks	-	water works	water	water river	d1	water works	water works	water works
+direct	-	knock-it-home	-	water river	water river	water river flood works	d3	water river flood works	water river flood works	water river flood works
+direct	-	one-purple-shoe	-	water flood	water	water river	d1	water flood	water flood	water flood
+direct	-	three-pennies-and-a-button	-	-	water	-	d3	-	-	-
+December import	s0-000269	room-for-beans	-	water river works	-	water river flood works	d1	water river works	water river works	water river works
+December import	s0-000276	give-it-to-me-folded	-	water river	water flood	water river	d3	water river	water river	water river
+December import	s0-000421	why-pride-gets-the-blue-bowl	-	water	-	-	d3	-	-	-
+December import	s0-000451	three-stitches-in-his-sleeve	-	water river	water	water river	d3	water river	water river	water river
+December import	s0-000497	if-it-doesnt-need-feeding	-	water flood	-	-	d4	river	river	river
+December import	s0-000507	the-boy-under-the-table	-	-	-	water works	d2	-	-	-
+December import	s0-000616	is-there-room-for-us	-	water	-	water river	d3	water river	water river	water river
+December import	s0-000618	the-first-call-from-hell	-	water	water river	water river	d3	water river	water river	water river
+December import	s0-000619	people-have-had-better-hair	-	water	water	-	d1	water	water	water
+December import	s0-000717	until-noon	-	-	-	water flood	d3	water flood	water flood	water flood
+December import	s0-000736	leave-me-on-a-bit	-	-	water	-	d2	water	water	water
+December import	s0-000778	six-minutes-with-milo	-	water river flood	water river flood	water river flood works	d5	water works	water works	water works
+December import	s0-000809	the-first-shape-of-metal	water	flood	water works	water	d3	water	water	water
+December import	s0-000817	god-brought-my-mothers-coat	-	water	water river	-	d4	-	-	-
+December import	s0-000825	please-come-to-the-kitchen-window	-	water	water	water flood	d3	water flood	water flood	water flood
+December import	s0-000865	grandpa-your-shoe	-	-	-	water	d2	-	-	-
+December import	s0-000986	mind-your-fingers-love	-	water river flood	water river flood	water	d3	water	water	water
+December import	s0-001004	a-second-chair	-	water river	-	-	d1	water river	water river	water river
+December import	s0-001061	which-thumb	-	-	water	-	d4	-	-	-
+December import	s0-001130	a-picture-of-a-boot	-	water	water	water river works	d1	water	water	water
+December import	s0-001161	statues	-	-	-	-	d3	-	-	-
+December import	s0-001181	the-next-door-you-open	-	water river	water river flood	water river	d4	water river	water river	water river
+December import	s0-001192	the-coin-return	-	water river	-	-	d2	-	-	-
+December import	s0-001206	dad-went-to-work-in-one-sock	-	water flood	water	water river flood	d2	water	water	water
+December import	s0-001263	eighteen-meters-with-a-full-cup	-	water	water	water	d1	water	water	water
+December import	s0-001319	a-little-more-light-over-cleveland	-	water	works	-	d3	-	-	-
+December import	s0-001324	the-cardigan-on-the-empty-chair	-	-	-	-	d2	-	-	-
+December import	s0-001374	the-green-under-the-paint	-	water river	water river flood	water flood	d4	water river flood works	water river flood works	water river flood works
+December import	s0-001396	an-ordinary-week	-	-	water river	water river	d4	water river	water river	water river
+December import	s0-001472	twelve-minutes-on-my-feet	-	-	water flood	-	d4	water	water	water
+December import	s0-001511	the-last-two-peaches	-	river flood	-	water	d1	river flood	river flood	river flood
+December import	s0-001515	custard-goes-off	-	water river flood works	water	river flood	d5	water river flood works	water river flood works	water river flood works
+December import	s0-001551	half-a-custard-bun	-	water river flood	water river	water river flood	d1	water river flood	water river flood	water river flood
+December import	s0-001557	a-thumb-on-the-scale	-	water river flood	-	water	d3	water	water	water
+December import	s0-001677	the-bruised-loaf	-	water	water	water river	d1	water	water	water
+December import	s0-001752	next-stop-pilgrim	-	water river	river flood works	water river flood	d1	water river	water river	water river
+December import	s0-001982	one-slipper-on-the-marble	-	-	water	-	d3	-	-	-
+December import	s0-002068	our-ninth-caller	-	water river flood	water river	water river	d1	water river flood	water river flood	water river flood
+December import	s0-002123	forty-liters-an-hour	-	water river works	water river	water	d3	water	water	water
+December import	s0-002137	mind-the-third-step	-	water river works	water works	water flood works	d1	water river works	water river works	water river works
+December import	s0-002269	the-horse-ate-the-pear	-	water river flood	water	-	d3	-	-	-
+December import	s0-002350	five-to-nine-at-mr-patels	-	water	-	-	d4	-	-	-
+December import	s0-002360	just-for-tea	-	water river	-	water flood	d2	-	-	-
+December import	s0-002382	could-it-last-till-thursday	-	-	water	-	d2	water	water	water
+December import	s0-002422	threes-plenty	-	river	-	-	d2	-	-	-
+December import	s0-002426	do-the-voice	-	water	water river	water river	d2	water river	water river	water river
+December import	s0-002456	which-one-your-majesty	-	water river flood works	water river flood works	water river	d2	water river flood works	water river flood works	water river flood works
+December import	s0-002510	a-hand-on-a-dragons-tooth	-	water works	water flood	water river flood works	d2	water flood	water flood	water flood
+December import	s0-002646	that-tuesday	-	-	-	water	d2	-	-	-
+December import	s0-002723	appease-the-rain	-	water	water	water river flood	d2	water	water	water
+December import	s0-002824	what-one-ring-meant	-	water river	water river flood	water river	d2	water river flood	water river flood	water river flood
+December import	s0-002897	until-the-sun-apologizes	-	water	water	water river	d4	-	-	-
+December import	s0-002905	how-fast-do-you-count	-	water river	-	-	d1	water river	water river	water river
+December import	s0-003030	human-until-the-end-of-the-regatta	-	water	water river	water river	d3	water river	water river	water river
+December import	s0-003053	continuously-june	-	-	-	-	d3	-	-	-
+December import	s0-003163	should-i-pack-before-breakfast	-	-	water river	water river flood works	d1	-	-	-
+December import	s0-003276	the-key-in-the-card	-	river flood	water	water river flood works	d2	water	water	water
+December import	s0-003292	we-moved-the-shore	-	water flood	water flood	water flood	d2	water flood	water flood	water flood
+December import	s0-003296	the-call-from-six-mill-lane	-	-	water river works	water river flood	d4	water flood	water flood	water flood
+December import	s0-003461	firm-about-the-mayonnaise	-	water	-	water	d3	water	water	water
+December import	s0-003512	tell-them-the-orange-juice-thing	-	-	water river flood	water flood	d2	water river flood	water river flood	river flood
+December import	s0-003531	the-girl-who-brought-the-shoes	-	water river	water river	water river flood	d4	water river	water river	water river
+December import	s0-003584	most-of-a-blue-crayon	-	-	-	-	d4	-	-	-
+December import	s0-003641	a-tomato-in-a-sock	-	water works	water	water works	d1	water works	water works	water works
+December import	s0-003661	nells-pen	-	-	-	-	d2	-	-	-
+December import	s0-003754	return-all-the-handsets	-	-	-	-	d2	-	-	-
+December import	s0-003777	the-other-dish-towel	-	water river	-	-	d1	water river	water river	water river works
+December import	s0-003791	a-seagull-in-the-hall	-	water flood	water flood	water	d1	water flood	water flood	water
+December import	s0-003792	two-frogs-shaking-hands	-	water river	water river	water	d3	water	water	water
+December import	s0-003821	back-in-time-for-dinner	-	water	water	water	d1	water	water	water
+December import	s0-003828	the-chalk-horse	-	water river flood works	water river works	water river	d3	water river	water river	water river
+December import	s0-003853	a-ticket-for-the-number-six	-	water	water	-	d4	-	-	-
+December import	s0-003976	green-under-the-white	-	water river	-	-	d3	-	-	-
+December import	s0-004024	a-six-and-a-five	-	river	-	water	d2	-	-	-
+December import	s0-004042	one-toothbrush-arthur	-	water	-	water river	d3	water river	water river	water river
+December import	s0-004064	the-fish-in-the-night-slot	-	water	water	water flood	d3	water flood	water flood	water flood
+December import	s0-004073	bedtime-latch	-	water flood	water river	-	d2	water river	water river	water river
+December import	s0-004104	technically-im-city-hall	-	water	water	-	d1	water	water	water
+December import	s0-004118	you-have-to-count-first	-	water river	water	-	d3	-	-	-
+December import	s0-004168	the-ground-will-hold-you	-	water	river	water	d4	water river	water river	water river
+December import	s0-004176	the-last-pastry-leaf	-	water	-	-	d1	water	water	water
+December import	s0-004198	hope-had-better-have-a-bucket	-	water river flood	water river works	water river works	d1	water river flood	water river flood	water river flood
+December import	s0-004244	six-turns-with-emil	-	-	-	-	d2	-	-	-
+December import	s0-004313	six-footprints-in-the-flour	-	water river	water river flood	water river works	d3	water river works	water river works	water river works
+December import	s0-004324	a-penny-to-cross	-	water river flood	water river	water river	d2	water river	water river	water river
+December import	s0-004371	please-in-a-different-green	-	-	-	water river	d2	-	-	-
+December import	s0-004387	put-the-soup-down	-	water river works	water river	water river	d4	water flood works	water flood works	water flood works
+December import	s0-004397	noodle-tuesday-underpants	-	-	-	water	d2	-	-	-
+December import	s0-004453	it-sounds-like-a-baby-thunderstorm	-	water	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-004467	one-scrape-for-yes	-	water	water river	-	d5	water	water	-
+December import	s0-004519	see-you-in-a-minute	-	water	water	water	d3	water	water	water
+December import	s0-004633	pedestrians-welcome	water	water	water	water river flood	d2	water	water	water
+December import	s0-004679	half-a-turnip	-	water river	water	water	d4	water river flood	water river flood	water river flood
+December import	s0-004746	a-circle-of-pink-chalk	-	river	-	water	d1	river	river	river
+December import	s0-004822	i-left-you-my-shoe	-	water river works	water river	water	d3	water	water	water flood
+December import	s0-004836	underhand	-	water river	water river	water river	d1	water river	water river	water river
+December import	s0-005030	a-blue-mug-for-lucifer	-	water	-	water	d1	water	water	water
+December import	s0-005062	a-crown-on-a-folding-chair	-	water	-	water flood	d2	-	-	-
+December import	s0-005107	three-then-three	-	water river works	water river flood works	water river flood works	d4	water river flood works	water river flood works	water river flood works
+December import	s0-005146	big-enough-to-untie-a-boot	water	water river	water river works	water river works	d1	water river	water river	water river
+December import	s0-005155	the-list-in-the-cutlery-drawer	-	-	-	-	d2	-	-	-
+December import	s0-005180	i-put-the-jam-out	-	water river flood works	water	water river	d3	water river	water river	water river
+December import	s0-005284	a-glove-nailed-to-the-sign	-	water river works	water river flood	water river	d3	water river	water river	water river
+December import	s0-005285	the-yellow-form	-	-	-	water	d3	water	water	water
+December import	s0-005335	twenty-seconds-from-grandma	-	water river	water river works	river flood	d5	water river flood	water river flood	water river flood
+December import	s0-005341	three-lovely-notes	-	water river flood works	water river flood	water river flood works	d1	water river flood works	water river flood works	water river flood works
+December import	s0-005458	what-a-penny-buys	-	water river flood	water river	water river flood	d2	water river	water river	water river
+December import	s0-005681	where-the-scales-stop	-	water river	water river	water river	d2	water river	water river	water river
+December import	s0-005756	copy-the-bend	-	water river works	water river	water	d3	water	water	water
+December import	s0-005802	six-inches-to-look	-	-	water	water	d4	water	water	water
+December import	s0-005819	a-breath-at-the-west-gate	-	-	-	water	d1	-	-	-
+December import	s0-005934	a-prince-in-his-socks	-	-	flood	water	d1	-	-	-
+December import	s0-005987	the-teaspoon-test	-	water river	water river	water river flood	d1	water river	water river	water river
+December import	s0-005999	eleven-minutes-with-a-pencil	-	water	water	-	d1	water	water	water
+December import	s0-006002	put-the-time-at-the-top	-	-	-	-	d3	-	-	-
+December import	s0-006256	bring-the-shovel	-	-	water	water	d1	-	-	-
+December import	s0-006302	the-twenty-third-thursday	-	-	-	water	d2	-	-	-
+December import	s0-006344	a-penny-for-your-own-front-door	-	water river flood	river	-	d3	-	-	-
+December import	s0-006449	did-you-eat-those-eggs	-	water	-	-	d2	-	-	-
+December import	s0-006479	the-host-eats-first	-	-	-	water	d1	-	-	-
+December import	s0-006492	ruths-first-inch	-	water river flood works	water river flood	water	d3	water	water	water
+December import	s0-006546	leave-me-my-three	-	water river flood	water river flood	water flood	d3	water flood	water flood	water flood
+December import	s0-006557	three-minutes-past-midnight	-	water	water	water flood	d3	water flood	water flood	water flood
+December import	s0-006728	the-spare-fork	-	water	-	-	d2	-	-	-
+December import	s0-006755	children-cross-free	-	water river	water	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-006765	a-cushion-for-the-pea-spoon	-	water river flood works	water river flood	water river flood works	d2	water river flood	water river flood	water river flood
+December import	s0-006828	two-boxes-in-the-dust	-	water	-	-	d4	water	water	water
+December import	s0-006833	half-that-much-tin	-	water	water flood	water flood	d2	water flood	water flood	water flood
+December import	s0-006907	two-pennies-on-the-fifteenth-crossing	-	water river works	water works	water river flood works	d2	water works	water works	water works
+December import	s0-006989	how-attached-are-you-to-the-moon	-	water	water	water river works	d1	water	water	water
+December import	s0-007006	a-screw-in-the-blue-star	-	water	water	water	d4	water works	water works	water works
+December import	s0-007023	hell-of-a-way-to-get-a-bridge	-	water river	-	water	d5	-	-	-
+December import	s0-007130	one-outstanding-hold	-	-	water	water	d1	-	-	-
+December import	s0-007229	tell-them-to-take-turns	-	water	-	-	d2	-	-	-
+December import	s0-007236	the-ones-on-the-top-tray	-	water	-	-	d3	-	-	-
+December import	s0-007305	ten-paces-at-a-time	-	-	water works	water river works	d1	-	-	-
+December import	s0-007334	reviewer-two	-	river	water works	water river flood	d2	water works	water works	water flood works
+December import	s0-007374	about-six-lines	-	-	river	-	d3	-	-	-
+December import	s0-007530	june-alvarez-lane-six	-	water	water	water flood	d1	water	water	water
+December import	s0-007560	the-hand-it-made-for-breakfast	-	water	-	-	d1	water	water	water
+December import	s0-007571	the-ferry-to-the-last-planet	-	water river	water	water	d2	water	water	water
+December import	s0-007580	turn-your-headlamp-off	-	water	water	water	d4	water flood	water flood	water flood
+December import	s0-007592	three-holes-in-my-wedding-shirt	-	water river	water works	water river flood	d4	-	-	-
+December import	s0-007653	best-sound-design	-	-	-	-	d1	-	-	-
+December import	s0-007663	please-ask-him-twice	-	water	river	-	d3	-	-	-
+December import	s0-007690	a-white-penny-for-jonah	-	-	water	-	d1	-	-	-
+December import	s0-007696	the-blue-chair	-	water river flood	water river	water river flood	d4	-	-	-
+December import	s0-007796	a-plan-with-an-adverb	-	water river works	water river flood works	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-007800	the-banana-peel-note	-	-	-	-	d3	-	-	-
+December import	s0-007839	youre-standing-in-the-lettuces	-	water	-	water	d1	water	water	water
+December import	s0-007850	pan-gets-that-one	-	-	-	-	d1	-	-	-
+December import	s0-007881	six-minutes-on-the-dryer	-	-	-	water	d2	-	-	-
+December import	s0-008047	my-right-hand-waved-at-me	-	-	-	water	d2	-	-	-
+December import	s0-008093	hold-hollin-hold	-	water	water river flood	water river	d2	water river flood	water river flood	water river flood
+December import	s0-008137	the-middle-hook	-	water	-	-	d2	-	-	-
+December import	s0-008168	the-frog-on-the-reel	-	water works	water flood	water	d3	water	water	water
+December import	s0-008233	red-mittens-for-the-reaper	-	water river	water	water river	d1	water river	water river	water river
+December import	s0-008254	leave-the-time-blank	-	water	river	water	d2	river	river	river
+December import	s0-008284	under-the-till	-	-	water	-	d1	-	-	-
+December import	s0-008291	good-news-in-four-mouths	-	water river	water river flood works	water river works	d1	water river	water river	water river
+December import	s0-008398	take-the-handrail	-	-	water	-	d1	-	-	-
+December import	s0-008452	two-middles	-	-	water	-	d1	-	-	-
+December import	s0-008462	a-little-to-the-left	-	water	water	water	d4	water	water	water
+December import	s0-008485	by-then-i-was-bringing-the-pie	-	-	-	-	d2	-	-	-
+December import	s0-008556	a-large-cheese-for-lilith	-	-	water	-	d4	-	-	-
+December import	s0-008588	for-the-rest-of-tuesday	-	water river flood	water river	water	d3	water	water	water
+December import	s0-008606	bring-a-stick	-	water river flood works	water river flood works	water river works	d2	water river flood works	water river flood works	water river flood works
+December import	s0-008617	the-outline-of-the-moth	-	water	-	water	d3	water	water	water
+December import	s0-008656	her-father-preferred-white-wine	-	-	-	-	d3	-	-	-
+December import	s0-008682	murrick-knows-the-way	-	river	water river works	water river	d1	river	river	river
+December import	s0-008713	a-sword-in-a-bath-towel	-	water river flood works	water river flood works	water river flood works	d4	water river flood works	water river flood works	water river flood works
+December import	s0-008854	the-hook-in-dads-forecast	-	water river flood	water river flood works	water	d1	water river flood	water river flood	water river flood
+December import	s0-008869	four-minutes-to-six	-	river	-	-	d3	-	-	-
+December import	s0-008891	a-penny-on-loan	water	water river flood	water river flood	water	d1	water river flood	water river flood	water river flood
+December import	s0-008917	five-minutes-for-aunt-ruth	-	water	water	-	d3	-	-	-
+December import	s0-008938	bring-the-green-coat	-	-	water	water	d1	-	-	-
+December import	s0-008960	a-piano-for-bert	-	water river	water	water river works	d2	water	water	water
+December import	s0-008963	two-knocks-on-the-railing	-	water river	water river	water	d1	water river	water river	water river
+December import	s0-009004	the-pantry-door-at-number-nine	-	-	-	-	d3	-	-	-
+December import	s0-009026	the-queen-up-his-sleeve	-	water river	water river	river	d4	-	-	-
+December import	s0-009055	a-thousand-to-one	-	-	water river flood works	-	d1	-	-	-
+December import	s0-009059	are-those-my-teeth	-	water river flood	water river	-	d3	-	-	-
+December import	s0-009078	tell-it-when-you-are	-	water	water flood	water	d2	water flood	water flood	water flood
+December import	s0-009103	the-stairs-in-the-pantry	-	-	water	water flood	d2	water	water	water
+December import	s0-009110	june-happened	-	water river flood	water river	-	d3	-	-	-
+December import	s0-009144	half-price-tuesday	-	water river	water	water river flood	d1	water river	water river	water river
+December import	s0-009175	daniels-raincoat	-	-	water	-	d5	-	-	-
+December import	s0-009260	call-me-fire-truck	-	water	water	-	d4	-	-	-
+December import	s0-009269	i-made-too-much-bread	-	water river	water river flood works	water flood	d3	water flood	water flood	water flood
+December import	s0-009272	pass-the-punch-line	-	-	-	-	d3	-	-	-
+December import	s0-009277	june-would-be-lovely	-	water river flood works	water river flood works	water	d3	water	water	water
+December import	s0-009373	easy-buddy	-	water river	-	-	d4	-	-	-
+December import	s0-009489	a-chair-by-the-sea	-	water	water	-	d1	water	water	water
+December import	s0-009566	a-stay-for-marta-alvarez	-	-	-	water	d4	-	-	-
+December import	s0-009879	i-can-hear-you-at-soup	-	-	-	water	d2	-	-	-
+December import	s0-009888	the-door-dad-looked-for	-	water works	-	-	d1	water works	water works	water works
+December import	s0-009892	cut-it-fine-again	-	-	water river	water	d1	-	-	-
+December import	s0-010010	the-battle-calls-roll	-	-	water river flood	-	d5	water	water	water
+December import	s0-010107	give-us-the-roof	-	water river	-	-	d3	-	-	-
+December import	s0-010120	a-chair-for-my-wings	-	water works	-	water flood	d4	water river flood works	water river flood works	water river flood works
+December import	s0-010430	three-slices-of-bologna	-	-	water river	water	d4	water river	water river	water river
+December import	s0-010516	and-then-what	-	water	water river flood	water	d1	water	water	water
+December import	s0-010563	one-passenger-one-parcel	-	water flood	river	water river flood	d4	water river	water river	water river
+December import	s0-010632	three-pennies-for-the-crossing	-	river	water river flood	water river	d1	river	river	river
+December import	s0-010662	a-different-forty-seven	-	water river	water river	water flood	d4	-	-	-
+December import	s0-010717	a-straight-wire-has-no-inside	-	water	-	-	d3	-	-	-
+December import	s0-010874	a-little-man-running-for-a-bus	-	water	water river	water river works	d2	water river	water river	water river
+December import	s0-010993	one-fire-per-household	-	water river flood works	water river flood	water	d3	water	water	water
+December import	s0-010999	somewhere-in-the-middle-of-room-six	-	water river flood	water flood	water	d1	water river flood	water river flood	water river flood
+December import	s0-011048	two-back	-	water	water river	-	d1	water	water	water
+December import	s0-011068	borrow-the-front-door	-	water river	water river	water river	d2	water river	water river	water river
+December import	s0-011099	as-far-as-the-j	-	water	-	water flood	d2	-	-	-
+December import	s0-011130	dry-socks-for-sir-martin	-	water river	water	water	d4	water river works	water river works	water river works
+December import	s0-011244	the-book-eli	-	-	-	-	d1	-	-	-
+December import	s0-011306	len-brought-his-own-door	-	-	-	river	d3	river	river	river
+December import	s0-011442	clear-the-table	-	-	-	-	d1	-	-	-
+December import	s0-011482	once-might-be-an-accident	-	-	water	-	d3	-	-	-
+December import	s0-011488	a-cracker-between-splashes	-	water	water	water	d2	water	water	water
+December import	s0-011557	miss-phelps-comes-to-inspect	-	-	water	-	d2	water	water	water
+December import	s0-011568	a-towel-i-can-ruin	-	water	-	water	d2	-	-	-
+December import	s0-011635	seven-paths-through-the-marsh	-	water river works	water river works	water river works	d2	water river works	water river works	water river works
+December import	s0-011752	over-here-captain	-	water	water	water river flood	d1	water	water	water
+December import	s0-011951	the-superintendents-favourite-cup	-	water river flood	water river works	water river	d1	water river flood	water river flood	water river flood
+December import	s0-011978	a-pager-for-my-thirteenth-birthday	-	water river	water river	water river flood works	d2	water river	water river	water river
+December import	s0-012067	the-right-size-for-a-mistake	-	water	-	water river flood	d2	-	-	-
+December import	s0-012298	the-last-six-feet	-	water flood works	water flood works	water flood	d5	water flood	water flood	water flood
+December import	s0-012299	mums-blue-cassette	-	-	water	water	d1	-	-	-
+December import	s0-012314	you-brought-two-pillows	-	-	water	water flood	d2	water	water	water
+December import	s0-012428	i-am-owed-a-horse	-	river	water river	water river	d1	river	river	river
+December import	s0-012495	mabels-bell	-	-	-	water	d3	water	water	water
+December import	s0-012573	you-love-being-yellow	-	flood	water	-	d2	water	water	water
+December import	s0-012743	arthurs-teaspoon	-	water river flood works	water river	water river	d1	water river flood works	water river flood works	water river flood works
+December import	s0-012748	a-crown-for-june	-	-	-	-	d3	-	-	-
+December import	s0-012767	the-first-good-pear	-	water river works	water river flood works	water river works	d1	water river works	water river works	water river works
+December import	s0-012768	where-should-i-sit	-	water	water river	-	d1	water	water	water
+December import	s0-012795	a-bridge-named-agnes	-	water river flood works	water river flood works	water	d2	water river flood works	water river flood works	water river flood works
+December import	s0-012888	how-high-are-your-shelves	-	water river flood works	water river	water	d2	water river	water river	water river
+December import	s0-012944	wheres-your-hat	-	water river flood	water river	water river	d2	water river	water river	water river
+December import	s0-013168	since-the-mule	-	water river flood	water river flood works	water	d2	water river flood works	water river flood works	water river flood works
+December import	s0-013212	the-duck-too	-	-	water river	water river	d3	water river	water river	water river
+December import	s0-013331	three-knocks-under-the-table	-	water river	water	river	d3	river	river	river
+December import	s0-013423	another-go-at-salt	-	water works	water flood works	water river flood	d4	water flood works	water flood works	water flood works
+December import	s0-013475	before-or-after-payday	-	water river flood works	water river flood	water river	d3	water river	water river	water river
+December import	s0-013528	two-knocks-at-the-back-door	-	-	water	-	d4	-	-	-
+December import	s0-013551	the-orphans-father	-	water	water	-	d1	water	water	water
+December import	s0-013681	the-bracelet-in-the-button-tin	-	water river works	water	water river	d3	water river	water river	water river
+December import	s0-013792	the-word-for-room	-	water river flood works	water	water river works	d5	water	water	water
+December import	s0-013812	a-dishcloth-in-my-helmet	-	water flood works	water river works	flood	d4	water river works	water river works	water river works
+December import	s0-013824	what-daniel-called-the-crossing	-	water river flood works	water river flood	river	d4	river	river	river
+December import	s0-013854	the-moon-came-with-a-guarantee	-	water	river	water river	d3	water river	water river	water river
+December import	s0-013885	her-last-good-sock	-	-	-	water flood	d2	-	-	-
+December import	s0-013928	the-wednesday-pudding	-	-	water	river	d1	-	-	-
+December import	s0-013994	the-name-on-the-left-boot	-	water	water	-	d3	-	-	-
+December import	s0-014012	the-lunch-bell-at-11-42	-	water river flood	water river	water river	d3	water river	water river	water river
+December import	s0-014062	the-east-telephone	-	river	-	water river	d1	river	river	river
+December import	s0-014095	the-door-with-the-brass-six	-	water	water	water	d2	water	water	water
+December import	s0-014113	tell-it-the-difference	-	water	water	-	d3	-	-	-
+December import	s0-014186	does-that-count-as-time-served	-	-	water flood works	-	d2	water flood works	water flood works	water flood works
+December import	s0-014191	the-let-down-cuff	-	flood	water	-	d3	-	-	-
+December import	s0-014243	the-handle-on-the-inside	-	water	river flood works	water	d2	river flood works	river flood works	river flood works
+December import	s0-014282	the-bell-in-the-flour-bin	-	water flood	water river	water river	d2	water river	water river	water river
+December import	s0-014306	emils-turn	-	water river	river	river	d2	river	river	river
+December import	s0-014321	french-toast-at-five-fifty-one	-	water	river	-	d3	-	-	-
+December import	s0-014557	the-third-cup	-	water	water	water	d2	water	water	water
+December import	s0-014577	the-fern-under-the-platform	-	water river	water flood works	water river works	d1	water river	water river	water river
+December import	s0-014602	the-screaming-cashbox	-	water river works	water river works	water river works	d1	water river works	water river works	water river works
+December import	s0-014615	the-breathing-bucket	-	water river	water river	-	d2	water river	water river	water river
+December import	s0-014648	toronto-is-moving	-	water flood	water flood	water	d2	water flood	water flood	water flood
+December import	s0-014669	the-mayor-reaches-for-a-doughnut	-	river	water river	water river works	d3	water river works	water river works	water river works
+December import	s0-014752	i-packed-the-iron	-	water river	-	-	d3	-	-	-
+December import	s0-014801	two-short-whistles-and-a-long-one	-	water river	water river	-	d4	water river	water river	water river
+December import	s0-014825	could-you-manage-eleven	-	water river works	water river works	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-014932	oh-thank-god-two	-	water	-	-	d2	-	-	-
+December import	s0-014971	a-claw-through-garamond	-	water river	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-015074	after-that-it-goes-back	-	water river	water	water river	d2	water	water	water
+December import	s0-015129	bring-the-chicken	-	water flood	water	water	d3	water	water	water
+December import	s0-015172	could-you-cover-his-feet	-	-	water	water river	d3	water river	water river	water river
+December import	s0-015174	one-good-tug	-	water river	water river	water river flood	d4	river	river	river
+December import	s0-015189	hes-got-the-back	-	water flood	-	-	d2	-	-	-
+December import	s0-015222	hands-beneath-the-tess	-	water river flood	water river flood works	water river	d1	water river flood	water river flood	water river flood
+December import	s0-015370	outside-akron	-	water	-	-	d3	-	-	-
+December import	s0-015374	february-under-the-sink	water	water	water	water	d1	water	water	water
+December import	s0-015550	seven-heartbeats	-	water river	water river	water river	d2	water river	water river	water river
+December import	s0-015779	only-from-here-to-here	-	-	water river	water flood	d1	-	-	-
+December import	s0-015828	if-youd-come-for-the-pie	-	river	-	-	d4	water	water	water
+December import	s0-015887	we-do-it-on-thursdays	-	-	-	-	d2	-	-	-
+December import	s0-016148	the-river-stood-upright	-	water river	river	water river	d3	water river	water river	water river
+December import	s0-016216	thirty-five-in-the-balcony	-	-	-	water	d1	-	-	-
+December import	s0-016435	six-yellow-tulips	-	water river	water flood	water	d3	water	water	water
+December import	s0-016464	its-on-your-spoon	-	-	-	-	d1	-	-	-
+December import	s0-016477	stay-cheesecake	-	water	-	river	d3	river	river	river
+December import	s0-016599	an-egg-for-famine	-	water flood	water river	water river	d3	water river	water river	water river
+December import	s0-016639	the-second-box	-	water	-	-	d1	water	water	water
+December import	s0-016649	past-the-snow-shovels	-	water river flood	water river	water river	d1	water river flood	water river flood	water river flood
+December import	s0-016665	butter-to-the-corners	-	water river works	water river	river	d3	river	river	river
+December import	s0-016709	miles-get-your-coat	-	-	water	-	d2	water	water	water
+December import	s0-016828	one-burnt-roll-for-kit	-	water river	-	water river works	d1	water river	water river	water river
+December import	s0-016861	the-moneys-yours-either-way	-	-	water river flood	water river	d3	water river	water river	water river
+December import	s0-017053	all-right-wear-the-blue	-	-	-	water	d2	-	-	-
+December import	s0-017075	page-seventy-eight	-	water	water	water	d1	water	water	water
+December import	s0-017104	mrs-bell-at-arrivals	-	-	-	flood	d3	flood	flood	flood
+December import	s0-017106	against-the-kitchen-door	-	water	-	water	d1	water	water	water
+December import	s0-017162	the-good-mustard	-	water	water	water works	d1	water	water	water
+December import	s0-017199	we-have-no-hot-tub	-	water	-	water	d1	water	water	water
+December import	s0-017272	can-i-borrow-your-foot	-	water river	water	river	d3	river	river	river
+December import	s0-017293	keep-the-ground-in-the-frame	-	-	water	flood	d2	water	water	water
+December import	s0-017331	raisins-for-the-crow	-	water	water	water	d4	water	water	water
+December import	s0-017362	the-whole-minute	-	water river flood works	water flood works	water river works	d3	water river works	water river works	water river works
+December import	s0-017371	dont-let-cal-steer	-	water river	water river flood works	river	d4	water river	water river	water river
+December import	s0-017390	tell-it-who-to-get	-	water	water	water river	d1	water	water	water
+December import	s0-017402	you-can-have-my-eggs	-	-	-	-	d1	-	-	-
+December import	s0-017432	the-ferrymans-sleeve	-	water river	river	water works	d1	water river	water river	water river
+December import	s0-017477	nells-coming-at-twelve	-	water river	water	water	d4	water river	water river	water river
+December import	s0-017518	two-knocks-on-the-sea-floor	-	water	water	water	d4	water works	water works	water works
+December import	s0-017559	the-toast-under-the-cake-stand	-	flood	-	-	d1	flood	flood	flood
+December import	s0-017624	stay-with-them-till-i-come	-	water river	water river	water river	d4	water flood	water flood	water flood
+December import	s0-017651	my-fathers-shaving-mirror	-	water river flood works	river	water river flood	d2	river	river	river
+December import	s0-017679	mind-my-tail	-	-	-	-	d4	-	-	-
+December import	s0-017718	which-anne-bell	river	water river	water river	water river	d5	river	river	river
+December import	s0-017731	a-c-minus-in-making-tea	-	water	water	water	d1	water	water	water
+December import	s0-017744	still-daniel	-	water river works	water river	water river works	d2	water river	water river	water river
+December import	s0-017782	the-mayors-good-trousers	-	water river works	-	-	d3	-	-	-
+December import	s0-017788	occasionally-a-bear	-	water	water flood	water works	d3	water works	water works	water works
+December import	s0-017796	press-pound-for-a-person	-	water river	water flood	water	d5	water river	water river	water river
+December import	s0-017810	the-bread-cupboard-key	-	water river	-	-	d2	-	-	-
+December import	s0-017895	seven-in-my-fathers-voice	-	-	-	water	d1	-	-	-
+December import	s0-017954	the-line-for-getting-your-teeth-back	-	water	water	-	d3	-	-	-
+December import	s0-017981	the-sun-between-his-teeth	-	-	water river flood	water river flood	d1	-	-	-
+December import	s0-018120	did-you-ever-have-a-pony	-	water	water	water	d3	water	water	water
+December import	s0-018153	one-service-of-the-order	-	water river flood works	water works	water river	d1	water river flood works	water river flood works	water river flood works
+December import	s0-018188	seven-bridges-on-the-kitchen-table	-	water	water river	water river	d5	water river	water river	water river
+December import	s0-018329	leave-the-water-where-it-is	-	-	water	water flood	d5	water	water	water
+December import	s0-018345	would-you-consider-being-a-lighthouse	-	water	flood	water	d2	flood	flood	flood
+December import	s0-018354	good-bread-on-thursdays	-	water	water river flood	water river flood	d1	water	water	water
+December import	s0-018399	nine-crowns-and-a-wooden-horse	-	-	-	water	d3	water	water	water
+December import	s0-018415	sit-down-for-once	-	water flood works	water	water	d1	water flood works	water flood works	water flood works
+December import	s0-018442	three-pulls-on-the-rope	-	water river	water	water river flood works	d2	water	water	water
+December import	s0-018551	the-washing-and-the-5-17	-	water river flood works	river	water river	d2	river	river	river
+December import	s0-018589	sand-in-my-left-boot	-	water	water river	-	d3	-	-	-
+December import	s0-018605	three-quick-and-two-slow	water	water	water river flood	water	d2	water river flood	water river flood	water river flood
+December import	s0-018733	the-little-dragons-thumb	-	water	-	water	d3	water	water	water
+December import	s0-018751	i-aimed-for-the-grass	-	water river	-	-	d3	-	-	-
+December import	s0-018772	sunscreen-on-my-ears	-	-	water	water	d2	water	water	water
+December import	s0-018791	the-leaf-on-the-galley-door	-	-	-	water	d4	water	water	water
+December import	s0-018798	whose-star-is-missing	-	-	water river flood	water	d2	water river flood	water river	water river
+December import	s0-018802	write-down-blue-coat	-	-	-	-	d4	water	water	water
+December import	s0-018817	eighty-dollars-at-the-pantry-door	-	-	water	-	d1	-	-	-
+December import	s0-018819	sugar-on-the-seat-belt	-	-	-	water river	d1	-	-	-
+December import	s0-018858	the-river-held-my-foot	-	-	water flood	water river	d3	water river	water river	water river
+December import	s0-018861	roll-call-at-the-bridge	-	water	water	-	d2	water	water	water
+December import	s0-018911	a-dry-towel	-	water river flood	water river	water river	d2	water river	water river	water river
+December import	s0-018939	one-silver-boot	-	water river	water	water river flood	d2	water	water	water
+December import	s0-018952	so-youve-acquired-a-heartbeat	-	water	water	water	d2	water	water	water
+December import	s0-018955	for-the-walk-home	-	water	river	water river flood	d2	river	river	river
+December import	s0-019023	where-is-away	-	water	water	water	d1	water	water	water
+December import	s0-019132	track-six	-	-	-	-	d3	-	-	-
+December import	s0-019187	get-the-trolley-then	-	-	-	water river	d2	-	-	-
+December import	s0-019196	tuition-in-eggs	-	-	water river flood works	water river flood works	d2	water river flood works	water river flood works	water river flood works
+December import	s0-019205	the-number-eight-lullaby	-	-	river	water	d3	water	water	water
+December import	s0-019230	the-siding-he-left-off-the-map	-	water	-	-	d1	water	water	water
+December import	s0-019331	a-little-teeth-was-fine	-	-	-	-	d4	-	-	-
+December import	s0-019357	the-red-chariot	-	water	water river	river	d4	river	river	river
+December import	s0-019372	do-you-have-enough-chairs	-	water flood works	water river	water river flood works	d1	water flood works	water flood works	water flood works
+December import	s0-019430	the-sword-in-the-cutlery-drawer	-	water	water river flood	-	d3	-	-	-
+December import	s0-019474	two-pages-on-the-buckle	-	water river flood works	water river	water river	d2	water river	water river	water river
+December import	s0-019511	i-resign-at-noon	-	river	water river flood	-	d3	-	-	-
+December import	s0-019536	the-bus-pass-clause	-	water flood	water river	-	d4	water river flood	water river flood	water river flood
+December import	s0-019567	just-above-the-nostril	-	water river works	-	water river flood works	d2	-	-	-
+December import	s0-019584	a-knight-for-the-morning	-	water	water river works	water river works	d2	water river works	water river works	water river works
+December import	s0-019681	the-duck-in-the-party-hat	-	water river	water river flood	water	d2	water river flood	water river flood	water river
+December import	s0-019764	two-copies-of-elins-name	-	water	-	water river flood	d1	water	water	water
+December import	s0-019769	five-coppers-for-double-edge	-	water	water river flood	water river flood	d4	river	river	river
+December import	s0-019779	mind-her-head	-	water flood works	water river	river	d3	river	river	river
+December import	s0-019798	both-of-us-said-yeah	-	-	water river	-	d4	-	-	-
+December import	s0-019828	where-she-wanted-the-light	-	water river flood works	-	water flood	d3	water flood	water flood	water flood
+December import	s0-020086	the-horse-is-the-manager	-	-	-	-	d3	-	-	-
+December import	s0-020185	a-beetle-in-her-shoe	-	-	water river flood works	-	d4	water flood	water flood	water flood
+December import	s0-020253	eggs-on-his-socks	-	river	water	water river	d1	river	river	river
+December import	s0-020283	the-note-underneath	-	water flood	water	water river flood	d2	water	water	water
+December import	s0-020285	tuesday-and-thursday-nights	-	water	water	-	d4	-	-	-
+December import	s0-020443	leave-tuesday-where-it-is	-	water river	water river	water	d3	water	water	water
+December import	s0-020579	one-more-place-to-look	-	water flood	water	water	d2	water	water	water
+December import	s0-020665	still-got-a-sky-in-there	-	water	water	water	d2	water	water	water
+December import	s0-020770	leave-me-the-burnt-bit	-	river	water	water	d2	water	water	water
+December import	s0-020787	my-brother-took-my-good-shoes	-	-	-	water river	d5	water	water	water
+December import	s0-020798	the-good-figs	-	water river flood	water river flood	water river	d3	water river	water river	water river flood
+December import	s0-020855	a-sticker-for-the-bucket	-	-	-	-	d2	-	-	-
+December import	s0-020862	whos-got-blue	-	-	-	water	d4	water	water	water
+December import	s0-020937	the-soft-bit-in-the-middle	-	-	water river	water river	d1	-	-	-
+December import	s0-020950	six-portable-doors	-	water river works	water river flood works	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-021022	a-chair-apiece	-	water	water river	-	d2	water river	water river	water river
+December import	s0-021111	unless-you-go-to-the-dentist	-	water	-	-	d2	-	-	-
+December import	s0-021218	eleven-towels-for-the-number-twenty-six	-	water	river	water river flood	d2	river	river	river
+December import	s0-021250	forty-three-seconds-of-morning	-	-	water works	water river	d1	-	-	-
+December import	s0-021253	a-foot-short	-	water river flood	water river works	water river flood works	d2	water river works	water river works	water river works
+December import	s0-021256	the-word-was-colander	-	-	water	water river	d1	-	-	-
+December import	s0-021280	first-to-eleven	-	flood	water	-	d2	water	water	water
+December import	s0-021285	i-own-other-shirts	-	water river	water	water	d2	water	water	water
+December import	s0-021300	she-can-hear-you	-	water	-	water	d3	water	water	water
+December import	s0-021373	the-cherry-door	-	water river flood works	water	water flood	d2	water	water	water
+December import	s0-021380	eighteen-counting-the-dog	-	water river flood works	water river flood	water river flood	d1	water river flood works	water river flood works	water river flood works
+December import	s0-021396	maya-hold-my-yogurt	-	-	-	water	d1	-	-	-
+December import	s0-021409	thirty-eight-pence-for-lift-14	-	water river	water river	flood	d3	flood	flood	flood
+December import	s0-021415	a-pear-for-the-gutter-god	-	water river flood works	water river flood	river flood	d2	water river flood	water river flood	water river flood
+December import	s0-021416	light-the-eyes	-	works	water	river flood	d4	water flood works	water flood works	water flood works
+December import	s0-021432	the-beige-telephone	-	-	-	-	d2	-	-	-
+December import	s0-021507	twenty-minutes-at-the-seaside	-	-	water	water	d2	water	water	water
+December import	s0-021509	eleven-minutes-of-weather	-	water flood works	water flood works	water	d2	water flood works	water flood works	water flood works
+December import	s0-021543	somewhere-to-put-the-river	-	-	water	water river	d3	water river	water river	water river
+December import	s0-021557	danny-gets-in-at-four	-	-	-	-	d1	-	-	-
+December import	s0-021567	coffee-upside-down	-	water	water	water	d3	water	water	water
+December import	s0-021620	tell-them-to-watch-your-boots	-	water river flood	water river flood	-	d1	water river flood	water river flood	water river flood
+December import	s0-021627	three-taps-on-brass	-	water	water	water	d1	water	water	water
+December import	s0-021641	you-gave-it-teeth-again	-	water river flood	water river	water river flood works	d2	water river	water river	water river
+December import	s0-021649	the-first-pancake-stuck	-	-	water	water	d1	-	-	-
+December import	s0-021814	i-would-wait-for-teddy	-	-	-	water river flood	d1	-	-	-
+December import	s0-021863	even-the-small-moons-count	-	-	water	-	d2	water	water	water
+December import	s0-022055	ellie-with-two-ls	-	-	water	-	d3	-	-	-
+December import	s0-022088	is-there-a-fourth-photograph	-	-	water	-	d2	water	water	water
+December import	s0-022146	a-large-copper-duck	-	water river flood works	water flood	water flood works	d2	water flood	water flood	water river flood
+December import	s0-022206	six-minutes-to-read-a-warrant	-	water river works	water river	water river	d2	water river	water river	water river
+December import	s0-022237	the-fourth-step	-	river	water	-	d2	water	water	water
+December import	s0-022375	two-forklifts-in-fiji	-	-	water	water	d2	water	water	water
+December import	s0-022416	the-little-whistle-at-the-end	-	water river flood	water	water works	d2	water	water	water
+December import	s0-022510	until-the-potatoes-get-cold	-	-	-	-	d5	water	water	water
+December import	s0-022534	one-good-long-ring	-	water river flood	water river flood	water river	d3	water river	water river	water river
+December import	s0-022737	mind-the-left-oar	-	water river flood works	water river flood works	water	d3	water	water	water
+December import	s0-022896	please-leave-the-pencil	-	water	water flood	water river works	d5	water	water	water
+December import	s0-022913	an-invitation-in-the-petunias	-	river	water	-	d3	-	-	-
+December import	s0-022991	give-me-a-minute	-	water	water river	-	d3	-	-	-
+December import	s0-023087	two-onions-for-my-boots	-	water river	water river	river	d2	water river	water river	water river
+December import	s0-023105	id-like-to-be-scared-tomorrow	-	water flood	water river	water	d3	water	water	water
+December import	s0-023126	peaches-in-february	-	water river flood	water	water river flood works	d2	water	water	water
+December import	s0-023243	the-assistant-for-the-vanishing	-	water	water	water	d3	water	water	water
+December import	s0-023401	this-can-wait	-	water flood works	water river flood works	river	d1	water flood works	water flood works	water flood works
+December import	s0-023529	people-know-the-fish	-	water river flood	water river flood	water river flood	d5	water river	water river	water river
+December import	s0-023615	two-close-together-one-late	-	water	water	water river	d2	water	water	water
+December import	s0-023632	my-mothers-barnacle-scraper	-	water flood works	water	-	d2	water	water	water
+December import	s0-023862	whos-we-alan	-	-	-	water	d1	-	-	-
+December import	s0-023924	the-forty-seven-cent-moon	-	-	-	water	d1	-	-	-
+December import	s0-023955	what-the-ferry-does	-	water river flood works	water river flood works	water river	d3	water river	water river	water river
+December import	s0-024004	please-return-to-lane-four	-	-	-	water	d3	water	water	water
+December import	s0-024109	a-man-who-only-times-one-bathtub	-	-	water	water	d1	-	-	-
+December import	s0-024124	a-few-drops-of-water	-	water	water river	water river works	d1	water	water	water
+December import	s0-024145	ten-minutes-three-seconds	-	water flood	water river	-	d3	-	-	-
+December import	s0-024171	a-kiss-at-ninety-nine	-	water	water river	water	d4	-	-	-
+December import	s0-024182	six-thursdays-in-a-row	-	water river works	water river	water river	d4	water	water	water
+December import	s0-024486	buy-the-crisps-first	-	-	water	water	d2	water	water	water
+December import	s0-024584	an-eye-the-size-of-our-kitchen	-	water river flood	water river	water river flood	d2	water river	water river	water river
+December import	s0-024627	the-family-tusk	-	water river flood works	water river	water river	d3	water river	water river	water river
+December import	s0-024629	the-sneeze-inside-the-shell	-	water	water	-	d3	-	-	-
+December import	s0-024694	everybodys-morning	-	-	river	river	d3	river	river	river
+December import	s0-024818	the-space-a-dandelion-leaves	-	water	water works	water	d4	water river	water river	water river
+December import	s0-024875	could-you-ask-your-moon	-	-	flood	water flood	d1	-	-	-
+December import	s0-024897	about-as-warm-as-a-lettuce	-	water river	water river	water river flood	d1	water river	water river	water river
+December import	s0-025062	fourteen-stars-and-all-thirteen-stripes	-	-	-	-	d4	water	water	water
+December import	s0-025163	he-can-speak-twice	-	water river flood works	-	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-025187	please-use-other-door	water	water river	water river works	water river flood works	d2	water river works	water river works	water river works
+December import	s0-025195	a-penny-to-stop-singing	-	water river	water river flood	river	d2	water river flood	water river flood	water river flood
+December import	s0-025200	ive-paid-for-february	-	water	water	water	d5	water	water	water
+December import	s0-025240	the-seal-in-the-cash-drawer	-	river	-	-	d4	-	-	-
+December import	s0-025246	the-third-key	-	water river	river	-	d4	water	water	water
+December import	s0-025271	a-pound-of-dark-roast	-	water	-	flood	d2	-	-	-
+December import	s0-025276	we-didnt-finish-thursday	-	water river flood	water	water river	d2	water	water	water
+December import	s0-025304	the-god-in-our-pantry	-	water	-	water	d1	water	water	water
+December import	s0-025380	and-one-pot-of-beans	-	water river flood	water river	water river	d1	water river flood	water river flood	water river flood
+December import	s0-025396	fourteen-seats-left	-	river	water river flood works	water river flood works	d1	river	river	river
+December import	s0-025398	the-chipped-blue-step	-	water river	water river	river	d3	river	river	river
+December import	s0-025416	a-two-liter-on-juniper	-	water river flood	water works	water river	d3	water river	water river	water river
+December import	s0-025475	one-good-lie	-	water river	water	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-025500	the-seal-on-the-red-box	-	water	water	water	d2	water	water	water
+December import	s0-025585	somebody-with-thumbs	-	water river	water	water river flood	d2	water	water	water
+December import	s0-025696	eighteen-mouths	-	water river	water river	water flood	d2	water river	water river	water river
+December import	s0-025731	did-she-get-the-cow	-	-	-	-	d2	-	-	-
+December import	s0-025748	i-hate-this-duck	-	-	water river flood works	water river works	d1	-	-	-
+December import	s0-025749	one-slice-of-ham-on-sundays	-	water	water	-	d2	water	water	water
+December import	s0-025777	which-noise-was-the-engine	-	-	-	-	d3	-	-	-
+December import	s0-025826	the-bell-above-booth-four	-	water river	water river	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-025887	on-the-seventh-the-chairs	-	water	water	-	d2	water	water	water
+December import	s0-025947	a-dish-towel-at-twelve-thirty	-	-	-	-	d3	-	-	-
+December import	s0-025969	two-for-still-here	-	water river flood works	water river flood	water river works	d2	water river flood	water river flood	water river flood
+December import	s0-026025	where-mara-goes-on-thursdays	-	water	-	-	d2	-	-	-
+December import	s0-026042	a-knock-at-my-ninth-funeral	-	-	-	water	d5	-	-	-
+December import	s0-026119	one-thunderclap	-	-	river	water	d1	-	-	-
+December import	s0-026210	ask-me-about-my-goblins	-	-	-	-	d3	-	-	-
+December import	s0-026219	if-you-can-read-this	-	-	water river	water	d3	water	water	water
+December import	s0-026229	received-in-good-order	-	-	-	-	d1	-	-	-
+December import	s0-026405	the-blue-velvet-sleeve	-	-	river	water flood	d2	river	river	river
+December import	s0-026442	a-tooth-on-the-pillow	-	water	water	water	d3	water	water	water
+December import	s0-026552	congratulations-nora	-	water	works	water	d1	water	water	water
+December import	s0-026578	in-an-emergency-give-a-minute	-	river	river flood	-	d1	river	river	river
+December import	s0-026605	the-star-inside-the-x	-	water river	water	water	d3	water	water	water
+December import	s0-026686	the-name-tape	-	water	flood	-	d3	-	-	-
+December import	s0-026829	for-any-living-soul	-	water river works	water river flood works	river	d1	water river works	water river works	water river works
+December import	s0-027017	in-case-theres-walking	-	water river flood	water river flood	-	d1	water river flood	water river flood	water river flood
+December import	s0-027018	dryer-six	-	river	water river	-	d4	water river	water river	water river
+December import	s0-027073	hats-on-the-threes	-	-	water river	-	d1	-	-	-
+December import	s0-027106	the-cleat-on-the-porch	-	water river flood works	water river	water river works	d2	water river	water river	water river
+December import	s0-027120	the-glass-above-the-doors	-	-	water river	-	d1	-	-	-
+December import	s0-027156	yesterday-i-had-it	-	water river	water river	water river	d2	water river	water river	water river
+December import	s0-027247	would-you-come-sit-with-me	-	water	water river flood works	water river flood works	d1	water	water	water
+December import	s0-027258	foreign-object	-	water	water river	water river flood works	d1	water	water	water
+December import	s0-027278	the-comic-with-two-covers	-	water river flood	water river flood	water river	d1	water river flood	water river flood	water river flood
+December import	s0-027372	pull-len	-	water river flood works	water river flood	water flood	d1	water river flood works	water river flood works	water flood works
+December import	s0-027398	garlic-bread-in-direct-sunlight	-	-	water	-	d1	-	-	-
+December import	s0-027443	a-sardine-in-three-goes	-	-	water	-	d4	-	-	-
+December import	s0-027466	did-yours-come-with-teeth	-	water river works	-	water flood works	d1	water river works	water river works	water river works
+December import	s0-027467	the-dust-in-her-chair	-	water river	water river flood	water river flood	d1	water river	water river	water river
+December import	s0-027472	a-very-small-piece-of-his-coat	-	water	flood	river	d3	river	river	river
+December import	s0-027531	her-good-mitten	-	water	water river	water river	d2	water river	water river	water river
+December import	s0-027568	a-penny-for-orra	-	water river	water river	water river	d4	water river	water river	water river
+December import	s0-027570	benjamin-my-darling	-	-	water river flood	water river	d1	-	-	-
+December import	s0-027587	the-queen-of-clubs	-	water river	water river works	water flood	d3	water flood	water flood	water flood
+December import	s0-027597	both-ends-of-the-tern-bridge	-	water	water	water flood	d1	water	water	water
+December import	s0-027605	a-direction-we-couldnt-point-to	-	water flood works	water	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-027614	practicing-with-his-boots	-	water river flood works	water	water	d1	water river flood works	water river flood works	water river flood works
+December import	s0-027642	youve-brought-the-wrong-coat	-	water river	water river	river	d3	river	river	river
+December import	s0-027685	the-good-chair-has-a-hook	-	water	water river	-	d2	water river	water river	water river
+December import	s0-027737	the-left-hand-rope	-	water river	river	river	d3	river	river	river
+December import	s0-027756	who-could-fit-down-the-coal-chute	-	water river	water works	-	d3	-	-	-
+December import	s0-027758	eighty-three-meters-early	-	flood	-	water	d1	flood	flood	flood
+December import	s0-027829	a-better-thursday	-	-	water	water	d1	-	-	-
+December import	s0-027896	onions-one	-	water river flood	water	water	d1	water river flood	water river flood	water river flood
+December import	s0-027933	six-blue-sails	-	river	river	-	d1	river	river	river
+December import	s0-027965	i-came-with-a-dragon	-	water river	flood	water river flood	d2	flood	flood	flood
+December import	s0-027990	hold-this-a-second	-	water river flood	water river flood	water river flood	d4	water river flood	water river flood	water river flood
+December import	s0-028042	do-not-climb-the-kraken	-	water	water flood	water	d1	water	water	water
+December import	s0-028052	tell-the-door	-	water river flood works	-	-	d3	-	-	-
+December import	s0-028083	a-chair-in-black-water	-	water river	water	water	d1	water river	water river	water river
+December import	s0-028119	one-guess-per-puzzle	-	water river flood	water flood works	water river flood works	d1	water river flood	water river flood	water river flood
+December import	s0-028163	the-six-legged-pig	-	water river flood	water river flood	river flood	d3	river flood	river flood	river flood
+December import	s0-028171	pancakes-in-the-dark	flood	water	water	water river flood	d1	water	water	water
+December import	s0-028179	goodnight-mr-rabbit	-	-	water	water	d5	-	-	-
+December import	s0-028194	a-boat-called-peapod	-	water	water	-	d2	water	water	water
+December import	s0-028232	a-seat-of-six-crowns	-	water river flood	water river flood	water	d3	water	water	water
+December import	s0-028350	have-you-got-my-key	-	-	-	water	d1	-	-	-
+December import	s0-028369	the-third-pickled-egg	-	water river flood works	water river works	water river flood works	d2	water river works	water river works	water river flood works
+December import	s0-028370	please-stop-rescuing-us	-	water	water	water flood	d3	water flood	water flood	water flood
+December import	s0-028395	the-horns-came-in-on-a-thursday	-	water river flood	water	water	d1	water river flood	water river flood	water river flood
+December import	s0-028435	you-can-have-the-good-chair	-	-	-	water flood	d3	water flood	water flood	water flood
+December import	s0-028493	the-refrigerator-on-dish-four	-	-	water	water	d1	-	-	-
+December import	s0-028502	the-little-door-on-the-left	-	-	water flood	water	d1	-	-	-
+December import	s0-028547	half-his-orange	-	water	water river	water	d4	-	-	water
+December import	s0-028559	another-penny-for-the-boots	-	water	water river flood works	water river	d1	water	water	water
+December import	s0-028588	who-answers-the-ransom-line	-	water river flood	water river	river	d3	river	river	river
+December import	s0-028638	nine-for-danger	-	water flood	water river flood	water river	d2	water river flood	water river flood	water river flood
+December import	s0-028665	if-you-sit-at-that-end	-	-	-	-	d2	-	-	-
+December import	s0-028725	how-many-roofs-in-a-ballroom	-	-	water river flood works	water river flood works	d1	-	-	-
+December import	s0-028906	which-one-answered	-	-	water river	flood	d1	-	-	-
+December import	s0-028914	thumb-to-thumb	-	water river	water	river	d2	water	water	water
+December import	s0-028919	would-you-like-a-receipt	-	-	water	-	d3	-	-	-
+December import	s0-028936	the-boot-in-the-cabbages	-	water	water	river	d3	river	river	river
+December import	s0-028946	every-door-opens-into-my-kitchen	-	river	-	-	d2	-	-	-
+December import	s0-028966	one-sock-in-the-circle	-	water river flood	water river flood works	water river works	d1	water river flood	water river flood	water river flood
+December import	s0-028977	the-cable-on-your-left	-	water	-	water	d1	water	water	water
+December import	s0-029003	which-birthday-in-may	-	-	river	-	d4	water river flood	water river flood	water river flood
+December import	s0-029022	a-biscuit-for-the-docking-arm	-	-	water river flood works	water	d1	-	-	-
+December import	s0-029066	you-can-keep-the-blue-chair	-	-	-	-	d4	-	-	-
+December import	s0-029078	half-a-plum-on-the-sill	-	water river flood works	water river flood works	water river flood works	d2	water river flood works	water river flood works	water river flood works
+December import	s0-029079	the-flat-spot	-	-	water	water	d3	water	water	water
+December import	s0-029105	the-door-over-vetchs-desk	-	water	water flood	water river	d4	water river	water river	water river
+December import	s0-029110	eleven-turns-of-the-handwheel	-	-	-	-	d1	-	-	-
+December import	s0-029111	please-anybody	-	-	-	river	d2	-	-	-
+December import	s0-029127	pigeons-pay-full-fare	-	-	-	-	d4	-	-	-
+December import	s0-029164	the-mouse-in-the-apple-basket	-	water flood	water river flood	water river flood	d4	water river flood	water river flood	water river flood
+December import	s0-029228	a-circle-of-painters-tape	-	-	water river	water river flood	d2	water river	water river	water river
+December import	s0-029253	the-e-in-anne	-	water	water	water river	d2	water	water	water
+December import	s0-029371	forty-three-cents	-	water	water	water	d3	water	water	water
+December import	s0-029384	hold-this-end	-	water river flood	water river	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-029471	a-little-roof-for-a-coal	-	water flood	water	water river	d3	water river	water river	water river
+December import	s0-029484	one-tug-means-wait	-	water river	water	water	d1	water river	water river	water river
+December import	s0-029756	from-the-inside-claire	-	water	river	-	d4	water	water	water
+December import	s0-029783	the-thirty-day-guarantee	-	water	-	-	d3	-	-	-
+December import	s0-029860	please-save-me-two	-	water river	water river works	water river	d2	water river works	water river works	water river works
+December import	s0-029931	seven-minutes-fast	-	-	-	-	d4	-	-	-
+December import	s0-029964	i-take-one-sugar	-	-	water	water	d1	-	-	-
+December import	s0-030004	the-little-blue-book	-	water river flood	water river	water river works	d2	water river	water river	water river
+December import	s0-030034	count-from-the-gap	-	-	flood	water works	d2	flood	flood	flood
+December import	s0-030147	a-good-day-at-thirty	-	-	water	water	d2	water	water	water
+December import	s0-030157	one-hair-an-hour	-	water	-	water river	d3	water river	water river	water river
+December import	s0-030354	the-second-high-note	-	water	water	-	d2	water	water	water
+December import	s0-030357	six-in-favor	-	-	-	water	d3	water	water	water
+December import	s0-030376	nora-bell-driver	-	water river flood	water flood	water river flood	d4	-	-	-
+December import	s0-030446	the-heron-had-human-teeth	-	water	water river	water	d2	water river	water river	water river
+December import	s0-030465	the-fourth-night	-	water river flood	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-030470	thirty-steps-to-mums-bench	-	water river flood works	water river flood works	water river	d3	water river	water river	water river
+December import	s0-030555	how-many-in-your-party	-	water flood works	water river flood works	water river works	d3	water river works	water river works	water river works
+December import	s0-030559	the-twist-in-the-blue-candle	-	-	water	water river	d2	water	water	water
+December import	s0-030568	thirteen-minutes-early	-	water	water river flood	water	d5	water	water	water
+December import	s0-030589	the-last-broom-cupboard	-	water	-	water flood	d1	water	water	water
+December import	s0-030626	bell-makes-tea	-	water river	water	water river flood	d2	water	water	water
+December import	s0-030661	ten-thousand-eggs	-	-	water river	-	d1	-	-	-
+December import	s0-030671	a-fingernail-apart	-	water	water	water river	d3	water river	water river	water river
+December import	s0-030727	its-thursday	-	water	water	water river	d4	-	-	-
+December import	s0-030744	one-sleeve-on-the-sledding-hill	-	-	water	river	d3	river	river	river
+December import	s0-030801	two-bars-by-the-doors	-	water	-	-	d5	-	-	-
+December import	s0-030958	a-crown-in-a-hatbox	-	river	water river	water flood works	d2	water river	water river	water river
+December import	s0-031167	both-feet-flat	-	water river flood	water river	water river	d2	water river	water river	water river
+December import	s0-031168	a-thursday-twice	-	water river flood	water	-	d3	-	-	-
+December import	s0-031239	possibly-four-thousand	-	water river	river	water river	d1	water river	water river	water river
+December import	s0-031444	nice-driving-mags	-	water	water river	water flood works	d4	water river	water river	water river
+December import	s0-031493	i-wanted-a-pumpkin	-	-	water	-	d3	-	-	-
+December import	s0-031494	you-might-have-to-call-twice	-	-	water	water	d4	water	water	water
+December import	s0-031510	the-spoon-against-the-bowl	-	water river	water	-	d3	-	-	-
+December import	s0-031561	shake-gently	-	water	water river	-	d1	water	water	water
+December import	s0-031637	the-sixty-pound-hat	-	water river flood works	water river works	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-031668	a-suitcase-full-of-appeals	-	flood	river	river	d1	flood	flood	flood
+December import	s0-031670	the-chosen-one-in-stocking-feet	-	water river	water river works	water flood works	d3	water flood works	water flood works	water flood works
+December import	s0-031732	if-she-knew-where-to-stand	-	water river flood works	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-031745	a-sword-and-a-covered-dish	-	-	water river flood works	-	d3	-	-	-
+December import	s0-031794	six-words-before-the-rinse	-	-	-	-	d4	water river	water river	water river
+December import	s0-031851	do-not-locate	-	-	-	-	d1	-	-	-
+December import	s0-031919	the-ferrymans-spoon	-	water	water river flood	water flood	d4	river	river	river
+December import	s0-032154	do-they-have-corners-in-ohio	-	-	-	-	d3	-	-	-
+December import	s0-032393	the-wrench-came-back	-	water	water	-	d1	water	water	water
+December import	s0-032562	right-through-to-where	-	-	-	flood	d3	flood	flood	flood
+December import	s0-032643	just-so-he-knows	-	-	water river	water	d2	water river	water river	water river
+December import	s0-032687	please-dont-make-me-say-it-twice	-	water river	water river	water river flood	d1	water river	water river	water river
+December import	s0-032690	the-forty-fourth-morning	-	water river flood works	water works	water river	d2	water works	water works	water works
+December import	s0-032754	a-knock-at-the-west-door	-	water river	water river	-	d2	water river	water river	water river
+December import	s0-032799	one-shoe-at-the-pearly-gates	-	water river	-	water	d1	water river	water river	water river
+December import	s0-032842	four-iron-wheels	-	-	-	water works	d1	-	-	-
+December import	s0-032861	the-second-coffee	-	water river	water	water river	d1	water river	water river	water river
+December import	s0-032862	how-many-fridays	-	water river flood	water river	water river flood works	d4	water river flood	water river flood	water river flood
+December import	s0-032888	the-orange-hour	-	water river	water	water river	d2	water	water	water
+December import	s0-032981	a-door-at-2-17	-	water river	water flood	river flood	d2	water flood	water flood	water flood
+December import	s0-032984	seven-seconds-at-st-brides	-	water river flood works	-	water	d3	water	water	water
+December import	s0-033018	eight-minutes-and-change	-	-	water	-	d3	-	-	-
+December import	s0-033033	ten-points-in-the-hall-drawer	-	water river	water river	river	d4	water river	water river	water river
+December import	s0-033039	the-r-on-the-hood	-	water river flood works	water river	water river flood	d1	water river flood works	water river flood works	water river flood works
+December import	s0-033138	four-forks-for-two	-	-	-	-	d1	-	-	-
+December import	s0-033140	four-months-of-light	-	works	-	water river flood	d2	-	-	-
+December import	s0-033168	two-portions-of-haddock	-	water	water river	water river works	d2	water river	water river	water river
+December import	s0-033179	lot-41	-	water	-	-	d4	-	-	-
+December import	s0-033198	six-dollars-every-friday	-	-	water	-	d1	-	-	-
+December import	s0-033236	page-three	-	water river	river	-	d1	water river	water river	water river
+December import	s0-033237	could-one-of-you-hold-her-hat	-	water	-	water	d1	water	water	water
+December import	s0-033452	relationship-to-applicant	-	water	-	water	d2	-	-	-
+December import	s0-033540	the-clock-took-the-call	-	water flood	-	water	d3	water	water	water river
+December import	s0-033594	taken-the-door	-	-	water	water	d1	-	-	-
+December import	s0-033675	the-fourth-olive-pit	-	water	-	water	d1	water	water	water
+December import	s0-033975	peaches-for-the-middle-pier	-	water river	water river works	water river	d1	water river	water river	water river
+December import	s0-034022	yesterday-i-sent-a-glove	-	water	water	water	d4	water river	water river	water river
+December import	s0-034034	keep-the-ladle-moving	-	-	water	water river	d1	-	-	-
+December import	s0-034288	three-blocks-on-the-six	-	water	water river	river	d1	water	water	water
+December import	s0-034289	he-always-bought-two	-	water flood	water	water	d2	water	water	water
+December import	s0-034414	six-bolt-holes	-	-	-	water	d1	-	-	-
+December import	s0-034416	you-keep-forgetting-yourself	-	water flood	water flood	water	d4	water flood	water flood	water flood
+December import	s0-034507	mind-the-driver	-	water	water	water	d1	water	water	water
+December import	s0-034643	hard-on-your-shoes	-	-	water	water river	d1	-	-	-
+December import	s0-034650	a-day-early-and-sideways	-	water river	water river	water river flood	d2	water river	water river	water river
+December import	s0-034791	the-second-pancake	-	water flood	water river flood	-	d3	-	-	-
+December import	s0-035007	proof-of-residence	-	-	-	water	d2	-	-	-
+December import	s0-035095	the-bell-on-breakwaters-grave	-	water river flood	water	water	d1	water river flood	water river flood	water river flood
+December import	s0-035115	can-your-mother-swim	-	water river flood	water	water river flood	d1	water river flood	water river flood	water river flood
+December import	s0-035133	pull-till-it-clicks	-	water river flood	-	-	d4	-	-	-
+December import	s0-035138	the-assistant-gravedigger	-	river	water river flood	river flood works	d1	river	river	river
+December import	s0-035295	chthonic-with-a-hard-k	-	water river flood works	-	water	d2	-	-	-
+December import	s0-035419	back-friday-weather-permitting	-	water	water	water river	d1	water	water	water
+December import	s0-035441	i-had-january	-	water	water	water river	d5	-	-	-
+December import	s0-035523	a-peppermint-for-the-dragon	-	water river	water river	river	d2	water river	water river	water river
+December import	s0-035569	use-your-key-bea	-	-	-	water	d3	water	water	water
+December import	s0-035668	give-me-the-pear-iven	-	water river flood works	water river flood	water river	d1	water river flood works	water river flood works	water river flood works
+December import	s0-035679	her-good-blue-shoes	-	water river works	water	water river works	d1	water river works	water river works	water river works
+December import	s0-035808	a-thousand-miles-from-where-it-died	-	-	water	water	d2	water	water	water
+December import	s0-035933	ring-for-service	-	water flood	water	water	d3	water	water	water
+December import	s0-035975	stanley-would-like-a-word	-	-	water	-	d1	-	-	-
+December import	s0-035981	can-anyone-get-out	-	water flood	water	water flood	d2	water	water	water
+December import	s0-035996	flour-on-the-crown	-	water river	water river	-	d2	water river	water river	water river
+December import	s0-036082	found-another-joan	-	water	water river flood	water flood	d1	water	water	water
+December import	s0-036127	me-and-a-wet-stair	-	flood	water	water flood	d1	flood	flood	flood
+December import	s0-036182	the-year-greg-frowned	-	water flood works	-	water river	d4	water river flood works	water river flood works	water river flood works
+December import	s0-036272	come-on-linda	-	water flood	water	water	d4	water	water	water
+December import	s0-036306	call-twice	-	water river	water river	water	d3	water	water	water
+December import	s0-036468	egg-sandwiches-for-the-six-ten	-	-	-	water	d4	-	-	-
+December import	s0-036472	another-sky-in-the-pantry	-	flood	water flood	water	d1	flood	flood	flood
+December import	s0-036477	a-chin-on-the-cobbles	-	river	-	-	d1	river	river	river
+December import	s0-036550	the-sheep-came-home	-	-	water river flood	water river flood works	d1	-	-	-
+December import	s0-036622	room-for-the-names	-	-	river	water	d2	river	river	river
+December import	s0-036635	ben-always-rang-three-times	-	-	-	-	d2	-	-	-
+December import	s0-036746	does-the-left-indicator-work	-	-	water	-	d2	water	water	water
+December import	s0-036787	good-morning-passenger	-	water	-	water	d3	water	water	water
+December import	s0-036812	a-berth-for-the-sun	-	water river	water	-	d5	water	water	water
+December import	s0-036813	the-whole-couch-dollar	-	water	water	water	d3	water	water	water
+December import	s0-036968	a-thumbprint-in-the-spoon	-	water flood works	water river flood works	water river	d2	water river flood works	water river flood works	water river flood works
+December import	s0-036989	the-magpies-coat	-	river flood	river	water river flood works	d2	river	river	river
+December import	s0-037008	saw-ben-off-all-well	-	water river	water flood	water	d3	water	water	water
+December import	s0-037011	which-bell	-	-	water	water	d2	water	water	water
+December import	s0-037045	leave-it-outside	-	-	-	-	d1	-	-	-
+December import	s0-037053	all-of-this-is-the-mackerel	-	-	-	-	d1	-	-	-
+December import	s0-037089	shoes-you-can-get-wet	-	water river flood works	water river flood works	water river flood	d2	water river flood works	water river flood works	water river flood works
+December import	s0-037208	just-long-enough-to-finish-the-horse	-	water river	water river flood works	water	d3	water	water	water
+December import	s0-037227	two-taps-against-the-glass	-	water river flood works	water river	water flood works	d3	water flood works	water flood works	water flood works
+December import	s0-037232	do-i-get-the-rest-of-the-morning	-	river flood	water works	water	d1	river flood	river flood	river flood
+December import	s0-037290	he-settled-for-sundays	-	-	water	water flood	d4	water	water	water
+December import	s0-037295	we-had-bread-there	-	water	-	-	d1	water	water	water
+December import	s0-037314	which-crown-dear	-	water river	water works	water	d3	water	water	water
+December import	s0-037371	hiding-from-my-solo	-	-	water	-	d2	water	water	water
+December import	s0-037383	three-hundred-and-twelve-metres	-	water river	water river	water	d1	water river	water river	water river
+December import	s0-037430	ive-got-this-side	-	water	-	water	d3	water	water	water
+December import	s0-037456	six-hundred-by-five	-	-	water works	water	d3	water	water	water
+December import	s0-037487	a-bread-tag-counted	-	water	-	water	d2	-	-	-
+December import	s0-037541	every-seven-breaths	-	water flood works	-	water river	d2	-	-	-
+December import	s0-037543	what-was-in-the-soup	-	water river flood	water river works	water river flood works	d1	water river flood	water river flood	water river flood
+December import	s0-037555	a-fly-in-a-jam-jar	-	water river	water flood works	water river	d1	water river	water river	water river
+December import	s0-037574	the-thing-in-dryer-six	-	water river	water river	river	d3	river	river	river
+December import	s0-037578	a-penny-from-bell-street	-	water	water river	water river	d3	water river	water river	water river
+December import	s0-037585	dad-played-the-ocean	-	water	-	water	d4	-	-	-
+December import	s0-037601	put-a-hand-up	-	water	water	water	d1	water	water	water
+December import	s0-037688	where-you-dropped-the-mug	-	-	-	-	d3	-	-	-
+December import	s0-037715	i-brake-for-yard-sales	-	water	water	-	d4	water flood	water flood	water flood
+December import	s0-037761	forty-three-knots	-	water river flood	-	water	d3	water	water	water
+December import	s0-037769	deviled-eggs-in-the-attic	-	-	water	-	d3	-	-	-
+December import	s0-037779	well-try-again-in-the-morning	-	flood	-	-	d1	flood	flood	flood
+December import	s0-037824	the-mustard-one-is-yours	-	-	-	-	d1	-	-	-
+December import	s0-037846	at-full-river	-	water river flood works	water river	water river	d5	water river	water river	water river
+December import	s0-037859	ask-helen-before-you-touch-it	-	water flood	water	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-037902	a-penny-in-her-lap	-	water works	water river	water river flood	d1	water works	water works	water works
+December import	s0-037951	forty-dollars-cheaper-than-tall	-	-	water	water	d3	water	water	water
+December import	s0-037983	the-work-order-says-to-feed-it-first	-	water	water works	water river	d1	water	water	water
+December import	s0-038003	theres-always-a-fence	-	water	water	water	d3	water	water	water
+December import	s0-038029	will-you-take-some	-	water river	water flood	water flood	d2	water flood	water flood	water flood
+December import	s0-038030	new-at-knees	-	-	flood	water works	d5	-	-	-
+December import	s0-038118	half-a-sack-half-a-pie	-	water	water	water	d1	water	water	water
+December import	s0-038129	five-feet-apart	-	water	-	-	d3	-	-	-
+December import	s0-038150	a-nail-in-your-mountain	-	water river works	water river	water river flood	d4	water	water	water
+December import	s0-038157	the-quail-on-his-hat	-	water	-	water river	d3	water river	water river	water river
+December import	s0-038198	under-other-objects	-	water river	water	water	d2	water	water	water
+December import	s0-038236	left-at-the-three-beeches	-	water river	water	water river	d1	water river	water river	water river
+December import	s0-038256	are-those-picnic-tables	-	river	water river flood works	water	d3	water	water	water
+December import	s0-038257	usually-theres-a-neck	-	-	-	-	d2	-	-	-
+December import	s0-038297	number-forty-three	-	river	river works	water river flood	d2	river works	river works	river works
+December import	s0-038300	friday-after-your-supper	-	water river	water river	water river	d1	water river	water river	water river
+December import	s0-038312	two-taps-for-mouse	-	-	-	water flood	d2	-	-	-
+December import	s0-038320	the-other-boot	-	water river works	water river	water river	d3	water river	water river	water river
+December import	s0-038322	boots-by-the-stove	-	river	-	-	d3	-	-	-
+December import	s0-038353	seven-twelve	-	-	water river	water river	d1	-	-	-
+December import	s0-038451	the-big-light-upstairs	-	river	-	-	d3	-	-	-
+December import	s0-038467	a-chair-for-death	-	water river	water river	water river	d3	water river	water river	water river
+December import	s0-038496	the-wet-envelope	-	water	water river flood	-	d1	water	water	water
+December import	s0-038516	an-orange-for-daniel	-	water	-	water	d3	water	water	water
+December import	s0-038548	a-chair-outside-science	-	water river	-	-	d2	-	-	-
+December import	s0-038551	mr-crumbles-big-left-ear	-	water	water river	-	d3	-	-	-
+December import	s0-038597	the-nineteenth-saturday	-	water river	river	water river flood	d4	-	-	-
+December import	s0-038975	one-small-chips-and-two-forks	-	water flood	water	water	d4	-	-	-
+December import	s0-039119	i-need-to-bring-the-driveway	-	water	water	-	d3	-	-	-
+December import	s0-039132	dads-chair-on-the-ferry	-	water	water river	water river flood	d2	water river	water river	water river
+December import	s0-039262	person-responsible	-	-	-	-	d2	-	-	-
+December import	s0-039309	move-the-cursor-off-the-lever	-	water river works	water flood works	water river works	d5	water river	water river	water river
+December import	s0-039338	pork-for-two	-	water river flood works	-	water flood	d3	water flood	water flood	water flood
+December import	s0-039448	the-juniper-room	-	water flood	water flood	water	d3	water	water	water
+December import	s0-039513	rome-in-nine-minutes	-	water	-	water river works	d1	water	water	water
+December import	s0-039522	the-head-that-held-the-ferry	-	water river	-	water	d1	water river	water river	water river
+December import	s0-039538	the-same-yellow-dandelion	-	-	water river works	water river	d1	-	-	-
+December import	s0-039566	ask-me-on-break	-	river	-	-	d2	-	-	-
+December import	s0-039645	a-pear-for-the-aliens	-	water	water	water	d1	water	water	water
+December import	s0-039706	file-it-under-roads	-	water	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-039726	when-the-room-starts-clapping	-	-	water river	-	d1	-	-	-
+December import	s0-039798	forty-seven-sixty-short	-	-	-	-	d2	-	-	-
+December import	s0-039904	dont-start-with-a-grape	-	water	water	water	d1	water	water	water
+December import	s0-040017	the-extra-beat	-	water	works	water	d2	works	works	works
+December import	s0-040026	did-you-wash-your-hands	-	water	water flood	water	d3	water	water	water
+December import	s0-040030	youve-got-joan	-	-	-	-	d2	-	-	-
+December import	s0-040033	that-was-nells-work	-	water	-	-	d1	water	water	water
+December import	s0-040095	i-wish-to-complain-about-the-beard	-	water	water	water river	d3	water river	water river	water river
+December import	s0-040177	we-are-taking-lunch	-	river flood works	-	water river	d4	water works	water works	water works
+December import	s0-040197	wait-till-the-boat-stops	-	water river works	river	water river works	d2	river	river	river
+December import	s0-040298	two-dollars-for-the-duck	-	-	water	water river	d2	water	water	water
+December import	s0-040305	the-spanner-off-the-plough	-	water flood	water	water river flood	d2	water	water	water
+December import	s0-040400	the-stupid-way-you-write-a-j	-	water river flood	water	water river	d3	water river	water river	water river
+December import	s0-040522	ask-for-fifty	-	river	water river flood	water works	d4	water works	water works	water works
+December import	s0-040732	tell-me-its-thirty	-	river	water river	water river	d2	water river	water river	water river
+December import	s0-040775	have-you-signed	-	water river works	-	-	d2	-	-	-
+December import	s0-040791	a-draft-under-my-feet	-	water river flood	water flood	water river	d3	water river	water river	water river
+December import	s0-040886	buddy-check	-	water	water	water	d4	water	water	water
+December import	s0-040887	the-charge-for-the-gloves	-	water river flood works	water flood	water river flood	d1	water river flood works	water river flood works	water river flood works
+December import	s0-040995	four-tuesdays	-	-	water	flood	d2	water	water	water
+December import	s0-041011	i-thought-it-was-spare	-	water river flood	water river flood works	water flood	d2	water river flood works	water river flood works	water river flood works
+December import	s0-041028	on-a-dry-call	water	water flood	water	water	d2	water	water	water
+December import	s0-041097	when-the-brick-hums	-	water river	river	water works	d2	river	river	river
+December import	s0-041194	seeing-if-it-likes-rye	-	-	water	water	d4	water	water	water
+December import	s0-041220	forty-seven-wants-to-see-the-lake	-	water river	water	water	d3	water	water	water
+December import	s0-041384	a-bell-on-each-toe	-	water river	water river flood	water	d5	water	water	water
+December import	s0-041404	one-green-sprinkle	-	water	water	water	d2	water	water	water
+December import	s0-041551	did-somebody-call-about-a-star	-	water works	water	water	d3	water	water	water
+December import	s0-041576	a-lemon-for-the-moon	-	-	water river	-	d4	river	river	river
+December import	s0-041730	give-me-a-little-weight	-	water river	water river	water	d3	water	water	water
+December import	s0-041868	the-pin-in-the-flour-bin	-	river	water	water river	d2	water	water	water
+December import	s0-041961	today-you-tomorrow-me	-	-	water	water	d4	water river	water river	water river
+December import	s0-041977	the-left-edge	-	river	-	-	d1	river	river	river
+December import	s0-042003	counting-the-window	-	-	water river	-	d3	-	-	-
+December import	s0-042238	every-key-in-bell-ferry	-	water river flood works	water river	water river flood works	d2	water river	water river	water river
+December import	s0-042263	toast-cut-corner-to-corner	-	water river	water river flood works	-	d3	-	-	-
+December import	s0-042302	if-youre-still-here-at-seven	-	water	water	-	d4	water	water	water
+December import	s0-042362	look-at-its-feet	-	water river flood works	water river flood works	water flood works	d1	water river flood works	water river flood works	water river flood works
+December import	s0-042504	a-twenty-behind-my-ear	-	water	water	water river	d1	water	water	water
+December import	s0-042585	mind-the-whale	-	river	water river works	water flood	d1	river	river	river
+December import	s0-042669	amos-keeps-the-five	-	-	water	water	d2	water	water	water
+December import	s0-042720	back-on-the-chalk-mark	-	water river	water river	water river	d3	water river	water river	water river
+December import	s0-042800	a-sleeve-of-letters	-	water river flood	water	water river	d2	water	water	water
+December import	s0-042865	you-missed-one	-	river flood	water river	flood	d3	flood	flood	flood
+December import	s0-042872	twelve-dollars-and-a-ham	-	-	water	-	d3	-	-	-
+December import	s0-042904	the-names-on-junes-arm	-	-	-	-	d1	-	-	-
+December import	s0-042939	the-bell-under-the-river	-	water	water river flood works	water river flood works	d4	water river	water river	water river
+December import	s0-042999	the-door-on-the-bell	-	-	water river	water flood	d1	-	-	-
+December import	s0-043081	thirty-eight-dollars-for-doomsday	-	water	river	water river	d2	river	river	river
+December import	s0-043096	who-drew-the-eyebrows	-	-	-	water flood	d2	-	-	-
+December import	s0-043135	butter-from-the-corners-in	-	water	water river works	-	d3	-	-	-
+December import	s0-043280	good-times-with-mara	-	river	water	-	d2	water	water	water
+December import	s0-043312	suki-in-melbourne	-	water river flood	water flood works	water works	d4	water	water	water
+December import	s0-043392	two-level-scoops	-	-	-	water river flood	d5	water	water	water
+December import	s0-043465	actual-ten-minutes	-	water river	water	water flood	d3	water flood	water flood	water flood
+December import	s0-043706	please-lift-the-handle	-	water	-	-	d1	water	water	water
+December import	s0-043768	the-lower-handrail	-	river flood	water river	water river	d3	water river	water river	water river
+December import	s0-043786	mums-half-of-the-table	-	water river	water river	water river	d3	water river	water river	water river
+December import	s0-043808	sandwiches-in-the-fare-box	-	water flood	water	water	d2	water	water	water
+December import	s0-043818	her-good-white-shoes	-	water river	water	water	d3	water	water	water
+December import	s0-043904	one-stamp-on-the-card	-	-	-	water river flood	d1	-	-	-
+December import	s0-043940	send-it-empty	-	water	water	water	d4	water river	water river	water river
+December import	s0-044063	you-were-right-about-five	-	-	water river	water	d4	water flood	water flood	water flood
+December import	s0-044086	four-wardrobe-doors	-	-	-	-	d3	-	-	-
+December import	s0-044133	watch-my-feet	-	river	water river works	water river	d3	water river	water river	water river
+December import	s0-044175	other-frank	-	water river works	-	water	d2	-	-	-
+December import	s0-044227	back-to-4-12	-	-	water	water river	d1	-	-	-
+December import	s0-044392	the-other-black-door	-	water	-	-	d2	-	-	-
+December import	s0-044468	anything-without-stripes	-	-	water	water	d3	water	water	water
+December import	s0-044527	what-do-rivers-do-where-you-live	-	water	water river	water river	d4	water river	water river	water river
+December import	s0-044575	king-of-the-parking-lot	-	water flood works	water river flood	water river	d4	water river flood	water river flood	water river flood
+December import	s0-044591	i-had-prepared-for-a-sword	-	-	river	-	d1	-	-	-
+December import	s0-044611	two-custards	-	-	river flood	-	d1	-	-	-
+December import	s0-044633	what-rain-sounds-like	-	-	water	water	d2	water	water	water
+December import	s0-044676	a-plum-divided-four-ways	-	water	water	-	d1	water	water	water
+December import	s0-044681	the-hole-in-the-map	water	water flood works	water flood	water	d2	water flood	water flood	water flood
+December import	s0-044706	six-for-two-dollars	-	water river	water	water	d1	water river	water river	water river
+December import	s0-044718	mustard-on-one-half	-	water river	water flood	water	d2	water flood	water flood	water flood
+December import	s0-044733	as-far-as-dinner	-	-	water river	water	d2	water river	water river	water river
+December import	s0-044746	very-long-dreams	-	water river	water river	water river flood	d1	water river	water river	water river
+December import	s0-044776	six-hundred-spilled-currants	-	water river	-	-	d4	water river	water river	water river
+December import	s0-044836	rabbit-did-it	-	-	-	-	d1	-	-	-
+December import	s0-044856	tuna-melt-no-pickle	-	-	-	water	d1	-	-	-
+December import	s0-044876	tavins-boat	-	water works	water	river flood works	d2	water	water	water
+December import	s0-044929	six-at-the-airlock	-	-	water river	water flood	d1	-	-	-
+December import	s0-044946	where-we-keep-the-good-towels	-	water	water river	water river	d1	water	water	water
+December import	s0-044978	a-wasp-free-picnic	-	water river	-	water river flood	d5	-	-	-
+December import	s0-045000	two-spoons-for-hobb	-	water river flood works	water river works	water river works	d1	water river flood works	water river flood works	water river flood works
+December import	s0-045029	where-you-can-leave-a-cup	-	river	-	river	d2	-	-	-
+December import	s0-045077	a-goldfish-by-breakfast	-	-	-	water	d4	-	-	-
+December import	s0-045095	best-of-three	-	water	-	-	d2	-	-	-
+December import	s0-045123	a-teaspoon-on-a-string	-	water river	water	water river	d2	water	water	water
+December import	s0-045136	box-three-sixteen	-	-	-	water	d1	-	-	-
+December import	s0-045175	16-hawthorn-crescent	-	water	water river	water river	d1	water	water	water
+December import	s0-045392	a-busy-monday	-	water river	water	water	d2	water	water	water
+December import	s0-045438	i-made-too-much-toast	-	-	-	-	d5	-	-	-
+December import	s0-045525	dregs-apprentice	-	-	water works	water river flood	d1	-	-	-
+December import	s0-045530	a-pistol-under-the-menu	-	river flood	river	-	d3	-	-	-
+December import	s0-045565	the-spears-buckle	-	-	-	water	d2	-	-	-
+December import	s0-045583	carousel-six	-	-	water river flood	water river	d1	-	-	-
+December import	s0-045708	one-to-mind-the-door	-	water river	-	water river	d3	water river	water river	water river
+December import	s0-045865	dad-bring-your-coat	-	-	water	water river	d1	-	-	-
+December import	s0-045880	where-i-usually-went	-	-	-	-	d4	-	-	-
+December import	s0-045883	keep-your-finger-on-the-page	-	-	-	water	d2	-	-	-
+December import	s0-045981	the-pantry-phone	-	water river	river flood	water river	d1	water river	water river	water river
+December import	s0-046036	the-fourth-fish-finger	-	water river	water	water river	d2	water	water	water
+December import	s0-046059	the-good-cuffs	-	water works	water works	water	d1	water works	water works	water works
+December import	s0-046133	shut-the-gate	-	water river flood	-	river flood	d2	-	-	-
+December import	s0-046167	one-crooked-stripe	flood	water river flood	-	-	d3	-	-	-
+December import	s0-046197	a-pearl-in-the-ranch	-	water	river	water	d2	river	river	river
+December import	s0-046344	another-inch	-	water works	water works	water river	d3	water river	water river	water river
+December import	s0-046352	mermaid-used	-	water	water	water	d1	water	water	water
+December import	s0-046401	which-side-is-the-inside	-	water river	river	water river flood works	d2	river	river	river
+December import	s0-046544	one-bun-without-orange	-	-	water	water flood works	d2	water	water	water
+December import	s0-046558	the-coldest-egg	-	-	water	water river	d1	-	-	-
+December import	s0-046582	three-sausages-for-a-lizard	-	water river	water flood	water river flood	d1	water river	water river	water river
+December import	s0-046585	one-yellow-boot	-	water river flood	water river	river	d1	water river flood	water river flood	water river flood
+December import	s0-046593	the-key-under-the-frog	-	water river	water river works	water river	d4	water	water	water
+December import	s0-046600	it-worked-on-pears	-	water river	water river flood	water flood	d1	water river	water river	water river
+December import	s0-046613	socks-for-sale-in-the-ninth-hell	-	water	water river	-	d3	-	-	-
+December import	s0-046683	youve-got-the-right-of-way	-	water flood	water river works	water river	d1	water flood	water flood	water flood
+December import	s0-046727	please-return-to-the-library	-	water river	water	water river	d3	water river	water river	water river
+December import	s0-046769	try-for-the-bike	-	water river flood	water river works	water	d4	-	-	-
+December import	s0-046808	one-light-on-the-right	-	water	water	water flood works	d3	water flood works	water flood works	water flood works
+December import	s0-046843	who-was-downstairs	-	water	-	-	d3	-	-	-
+December import	s0-046874	according-to-cal-it-depends-on-the-men	-	water works	-	water river flood works	d2	-	-	-
+December import	s0-046920	nearly-an-inch-of-gold	-	water	water	water river flood works	d2	water	water	water
+December import	s0-046948	he-goes-to-school-on-monday	-	water	-	-	d1	water	water	water
+December import	s0-046993	where-does-the-lift-come-out	-	river	water	water river flood	d1	river	river	river
+December import	s0-047018	id-like-to-apply-for-my-job	-	water	-	-	d2	-	-	-
+December import	s0-047023	three-knocks-for-moss	-	water	water	water	d3	water	water	water
+December import	s0-047034	only-a-little-vinegar	-	water river	-	-	d2	-	-	-
+December import	s0-047106	three-more-rungs	-	water	water river flood	water river	d1	water	water	water
+December import	s0-047114	the-back-of-my-arrest-warrant	-	water river flood works	water river	water river	d1	water river flood works	water river flood works	water river flood works
+December import	s0-047197	wheres-your-hoard-nell	-	water river flood works	water river	water river flood	d5	water river	water river	water river
+December import	s0-047231	vacant-upon-possession	-	water	water river	water	d3	water	water	water
+December import	s0-047239	until-the-third-knock	-	water works	water	water flood	d3	water flood	water flood	water flood
+December import	s0-047246	put-it-on-her-bill	-	water river flood	water river works	water river flood works	d4	water river flood works	water river flood works	water river flood works
+December import	s0-047326	are-you-the-ferry	-	water river	-	water	d3	water	water	water
+December import	s0-047344	can-you-spare-a-sleeve	-	water	-	-	d1	water	water	water
+December import	s0-047368	collect-call-from-nell-mercer	-	water river flood	water river works	water	d2	water river works	water river works	water river works
+December import	s0-047419	try-under-w	-	water river flood	water river works	water river	d3	water river	water river	water river
+December import	s0-047459	ansel-and-the-hymn-book	-	water river flood	river	water river	d2	river	river	river
+December import	s0-047467	pancakes-for-dinner	-	-	-	water	d1	-	-	-
+December import	s0-047494	still-here	-	water flood	water river	water	d1	water flood	water flood	water flood
+December import	s0-047531	the-will-on-the-kitchen-door	-	flood	-	water river works	d2	-	-	-
+December import	s0-047634	a-promise-in-front-of-the-river	-	water river	water river works	water river	d3	water river	water river	water river
+December import	s0-047656	eighty-turns-of-the-crank	-	-	-	water	d1	-	-	-
+December import	s0-047680	the-demon-in-the-copper-kettle	-	-	-	-	d2	-	-	-
+December import	s0-047701	when-the-kettle-worked	-	water	water	water	d3	water	water	water
+December import	s0-047702	ten-minutes-early	-	-	-	-	d2	-	-	-
+December import	s0-047732	leave-the-crusts-on	-	water flood	water	water river	d3	water river	water river	water river
+December import	s0-047748	a-bench-in-the-petunias	-	water river flood works	water river flood	water river	d3	water river	water river	water river
+December import	s0-047807	the-other-blue-bowl	-	water	water	-	d2	water	water	water
+December import	s0-047814	do-you-remember-the-basil	-	water river works	water river works	water river flood works	d3	water river flood works	water river flood works	water river flood works
+December import	s0-047834	wavings-a-dollar	-	water river	water river	water river	d4	water river	water river	water river
+December import	s0-047853	hold-my-drink	-	-	water	-	d2	water	water	water
+December import	s0-047998	lucifers-handbell	-	water	water	water	d3	water	water	water
+December import	s0-048092	the-star-on-the-flap	-	-	water	-	d1	-	-	-
+December import	s0-048165	a-blue-ladder-above-my-ear	-	water river	water river	water river flood works	d5	water river flood	water river flood	water river flood
+December import	s0-048200	tobys-shoes	-	-	water	-	d4	water river	water river	water river
+December import	s0-048201	the-six-legged-rabbit	-	-	-	-	d2	-	-	-
+December import	s0-048301	a-knock-from-inside-the-pantry	-	-	river	-	d5	water	water	water
+December import	s0-048339	one-red-mitten-each	-	water river	water river	-	d2	water river	water river	water river
+December import	s0-048394	eleven-dollars-for-an-egg	-	-	water	-	d1	-	-	-
+December import	s0-048481	twenty-minutes-to-four	-	-	-	water river	d3	water river	water river	water river
+December import	s0-048787	stir-it-first	-	water	water	water flood	d3	water flood	water flood	water flood
+December import	s0-048791	pears-for-the-bridge	-	water river	water river	water	d4	water river	water river	water river
+December import	s0-048895	the-blue-key	-	water	-	-	d2	-	-	-
+December import	s0-048973	a-night-light-for-the-goose	-	-	-	-	d3	-	-	-
+December import	s0-048986	the-pig-by-the-kettle	-	-	water	water river flood	d1	-	-	-
+December import	s0-048993	the-company-penny	-	-	water river flood	river	d1	-	-	-
+December import	s0-049019	sunday-at-4-18	-	water	water	-	d1	water	water	water
+December import	s0-049051	under-the-podium	-	water river	water river flood	water river flood	d4	water river flood works	water river flood works	water river flood works
+December import	s0-049091	a-picture-for-the-cash-drawer	-	-	water river	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-049230	the-fourth-star-had-oaks	-	water river flood works	water	water river	d1	water river flood works	water river flood works	water river flood
+December import	s0-049421	the-dinosaur-by-my-beer	-	water	-	water	d2	-	-	-
+December import	s0-049439	two-chocolate-puddings	-	water	water flood	water	d1	water	water	water
+December import	s0-049658	the-goat-in-the-pilots-seat	-	water river flood works	water flood works	water river flood works	d2	water flood works	water flood works	water flood works
+December import	s0-049692	two-taps-back	-	-	water	water	d2	water	water	water
+December import	s0-049851	the-same-garden-as-yesterday	-	water river	water	water river flood	d2	water	water	water
+December import	s0-050000	the-avenue-was-still-blue	-	water river flood works	water river flood works	water river works	d1	water river flood works	water river flood works	water river flood works
+December import	s0-050035	send-the-baker	-	water	water river	water river flood works	d1	water	water	water
+December import	s0-050050	making-you-a-road	-	water	water river flood	water river	d3	water river	water river	water river
+December import	s0-050123	the-last-morning-mum-made-bread	-	-	water river	water flood	d1	-	-	-
+December import	s0-050207	i-need-to-call-myself	-	water flood works	-	water	d2	-	-	-
+December import	s0-050277	half-a-bag-of-potatoes	-	water river	water	-	d3	-	-	-
+December import	s0-050325	downhill-on-one-slipper	-	water	water river	water	d3	water	water	water
+December import	s0-050458	the-date-under-owens-name	-	-	-	-	d2	-	-	-
+December import	s0-050538	so-was-i-said-the-ocean	-	water	water	water	d1	water	water	water
+December import	s0-050614	veras-boots	-	water flood works	water river	water	d1	water flood works	water flood works	water flood works
+December import	s0-050638	last-one-of-the-ferry	-	water river	flood	water river	d1	water river	water river	water river
+December import	s0-050639	a-silver-cup-on-wall-street	-	water river	water	river	d3	river	river	river
+December import	s0-050641	the-back-of-the-algebra-test	-	water	water	-	d2	water	water	water
+December import	s0-050667	you-used-to-eat-in-the-car	-	water river flood works	water river	water river	d2	water river	water river	water river
+December import	s0-050672	with-me	-	water	water	water	d3	water	water	water
+December import	s0-050673	two-quick-flashes-and-one-long	-	-	-	water flood	d3	water flood	water flood	water flood
+December import	s0-050686	the-nickel-in-his-shoe	-	-	-	river	d1	-	-	-
+December import	s0-050698	medium-cheese-two-garlic	-	water	-	water flood	d4	water river	water river	water river
+December import	s0-050700	the-bottom-part	-	-	-	-	d3	-	-	-
+December import	s0-050807	the-join-in-the-day	-	water river	water river	water	d1	water river	water river	water river
+December import	s0-050915	a-cake-shaped-like-a-cable-car	-	water	-	water	d3	water	water	water
+December import	s0-051010	why-old-glass-looks-wavy	-	-	-	-	d2	-	-	-
+December import	s0-051047	four-thumbprints-on-the-rim	-	river	-	river	d2	-	-	-
+December import	s0-051070	do-the-glasses-come-with-him	-	water	water	-	d3	-	-	-
+December import	s0-051202	the-kettle-on-the-border	-	river	water river	water river works	d5	water river	water river	water river
+December import	s0-051209	the-four-forty-bus	-	-	water	water	d2	water	water	water
+December import	s0-051265	nina-can-get-it-to-work	-	water river	water	-	d2	water	water	water
+December import	s0-051331	three-pennies-for-ada	-	water river	water river flood	water river flood	d3	water river flood	water river flood	water river flood
+December import	s0-051342	the-fourth-awful-truth	-	-	water	water	d1	-	-	-
+December import	s0-051361	passenger-approaching	-	-	-	-	d1	-	-	-
+December import	s0-051463	please-practice-with-the-hat	-	-	water	-	d1	-	-	-
+December import	s0-051496	seven-words-between-stops	-	river	-	-	d3	-	-	-
+December import	s0-051573	good-crust	-	-	-	water	d3	water	water	water
+December import	s0-051592	youd-make-a-terrible-house	-	water flood	water river flood works	water river works	d1	water flood	water flood	water flood
+December import	s0-051599	may-we-borrow-your-mountain	-	water	water river	water river	d1	water	water	water
+December import	s0-051637	a-minute-in-dads-garage	-	water river	water	water	d3	water	water	water
+December import	s0-051644	the-name-below-mine	-	-	water	water flood works	d1	-	-	-
+December import	s0-051680	the-bedroom-with-the-ledge	-	water	-	water	d4	water	water	water
+December import	s0-051752	the-spare-key-to-the-republic	-	water	water	water	d3	water	water	water
+December import	s0-051798	a-seat-for-the-pear	-	water river	-	water flood works	d1	water river	water river	water river
+December import	s0-051829	coffee-for-pump-three	-	-	-	water	d4	water	water	water
+December import	s0-051855	away-and-return	-	-	water	-	d3	-	-	-
+December import	s0-051905	its-the-potatoes-im-running-out-of	-	water river	water river flood	water river	d3	water river	water river	water river
+December import	s0-051931	worlds-best-uncle	-	water	water	water flood works	d1	water	water	water
+December import	s0-051981	happy-thursday	-	water river flood works	water	-	d2	water	water	water
+December import	s0-052245	two-missing-socks	-	-	-	water	d3	water	water	water
+December import	s0-052276	fourteen-fifties	-	water river	-	water	d3	water	water	water
+December import	s0-052312	everybody-elses-wednesday	-	-	-	water	d2	-	-	-
+December import	s0-052313	a-sausage-roll-for-paul	-	water river	water river works	water	d1	water river	water river	river
+December import	s0-052326	hold-the-ladder	-	water	water works	-	d1	water	water	water
+December import	s0-052360	thor-at-twenty-three-an-hour	-	water river flood works	water river flood	water river flood	d4	water river	water river	water river
+December import	s0-052375	he-left-the-please-in	-	-	-	-	d3	-	-	-
+December import	s0-052461	bring-the-blanket	-	water	-	-	d3	-	-	-
+December import	s0-052542	the-watch-in-the-loaf	-	-	water	water river	d4	water	water	water
+December import	s0-052569	about-a-hundred-dollars-sure	-	-	water	-	d3	-	-	-
+December import	s0-052616	the-well-in-the-kitchen	-	water flood works	-	water	d3	water	water	water
+December import	s0-052765	ring-when-you-get-here	-	water flood	water river	water	d3	water	water	water
+December import	s0-052853	twenty-eight-feet-of-duck	-	water river works	water river flood	water river	d1	water river works	water river works	water river works
+December import	s0-052863	a-piece-of-nebraska	-	water	-	water river flood works	d1	water	water	water
+December import	s0-052928	one-for-yes-two-for-no	-	water river flood works	water river flood works	water river flood works	d2	water river flood works	water river flood works	water river flood works
+December import	s0-052961	two-short-steps	-	water river flood works	water	-	d3	-	-	-
+December import	s0-052968	the-blue-bird-whistle	-	river	river	water flood	d1	river	river	river

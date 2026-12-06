@@ -1,0 +1,363 @@
+{
+  "preferences": {
+    "released": {
+      "all": {
+        "plain": {
+          "candidate": 1,
+          "released": 6,
+          "unresolved": 5
+        },
+        "judge": {
+          "candidate": 3,
+          "released": 6,
+          "unresolved": 3
+        }
+      },
+      "public": {
+        "plain": {
+          "candidate": 1,
+          "released": 6,
+          "unresolved": 3
+        },
+        "judge": {
+          "candidate": 3,
+          "released": 5,
+          "unresolved": 2
+        }
+      },
+      "direct": {
+        "plain": {
+          "candidate": 0,
+          "released": 0,
+          "unresolved": 2
+        },
+        "judge": {
+          "candidate": 0,
+          "released": 1,
+          "unresolved": 1
+        }
+      },
+      "traits": {
+        "follow": {
+          "candidate": 2,
+          "released": 7,
+          "unresolved": 3
+        },
+        "heart": {
+          "candidate": 4,
+          "released": 6,
+          "unresolved": 2
+        },
+        "laugh": {
+          "candidate": 8,
+          "released": 3,
+          "unresolved": 1
+        },
+        "talk": {
+          "candidate": 5,
+          "released": 5,
+          "unresolved": 2
+        },
+        "size": {
+          "candidate": 2,
+          "released": 8,
+          "unresolved": 2
+        },
+        "payoff": {
+          "candidate": 3,
+          "released": 7,
+          "unresolved": 2
+        },
+        "prompt": {
+          "candidate": 4,
+          "released": 6,
+          "unresolved": 2
+        }
+      }
+    },
+    "plain": {
+      "all": {
+        "plain": {
+          "candidate": 4,
+          "plain": 4,
+          "unresolved": 4
+        },
+        "judge": {
+          "candidate": 5,
+          "plain": 3,
+          "unresolved": 4
+        }
+      },
+      "public": {
+        "plain": {
+          "candidate": 3,
+          "plain": 3,
+          "unresolved": 4
+        },
+        "judge": {
+          "candidate": 4,
+          "plain": 2,
+          "unresolved": 4
+        }
+      },
+      "direct": {
+        "plain": {
+          "candidate": 1,
+          "plain": 1,
+          "unresolved": 0
+        },
+        "judge": {
+          "candidate": 1,
+          "plain": 1,
+          "unresolved": 0
+        }
+      },
+      "traits": {
+        "follow": {
+          "candidate": 4,
+          "plain": 7,
+          "unresolved": 1
+        },
+        "heart": {
+          "candidate": 7,
+          "plain": 4,
+          "unresolved": 1
+        },
+        "laugh": {
+          "candidate": 10,
+          "plain": 1,
+          "unresolved": 1
+        },
+        "talk": {
+          "candidate": 8,
+          "plain": 2,
+          "unresolved": 2
+        },
+        "size": {
+          "candidate": 4,
+          "plain": 6,
+          "unresolved": 2
+        },
+        "payoff": {
+          "candidate": 7,
+          "plain": 2,
+          "unresolved": 3
+        },
+        "prompt": {
+          "candidate": 4,
+          "plain": 7,
+          "unresolved": 1
+        }
+      }
+    }
+  },
+  "slates": {
+    "candidate": {
+      "initial_drafts": 36,
+      "possible_pairs": 36,
+      "repeated_pairs": 0,
+      "slates_with_repetitions": [],
+      "prompt_misses": 2
+    },
+    "released": {
+      "initial_drafts": 36,
+      "possible_pairs": 36,
+      "repeated_pairs": 10,
+      "slates_with_repetitions": [
+        "s0-028360",
+        "s0-046773",
+        "s0-023307",
+        "s0-015475",
+        "s0-000685",
+        "s0-046625",
+        "s0-006806",
+        "s0-023568",
+        "living-ink",
+        "knock-it-home"
+      ],
+      "prompt_misses": 3
+    }
+  },
+  "collections": {
+    "candidate": {
+      "forward": {
+        "repeated_pairs": [
+          [
+            "knock-it-home",
+            "s0-023307"
+          ],
+          [
+            "living-ink",
+            "s0-028360"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-028360",
+            "s0-046773"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ],
+        "prompt_misses": [
+          "living-ink"
+        ]
+      },
+      "reverse": {
+        "repeated_pairs": [
+          [
+            "knock-it-home",
+            "s0-023307"
+          ],
+          [
+            "living-ink",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-046625"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ],
+        "prompt_misses": [
+          "living-ink"
+        ]
+      },
+      "pairs_in_both_orders": [
+        [
+          "knock-it-home",
+          "s0-023307"
+        ],
+        [
+          "s0-006806",
+          "s0-023568"
+        ],
+        [
+          "s0-006945",
+          "s0-046625"
+        ],
+        [
+          "s0-046625",
+          "s0-046773"
+        ]
+      ]
+    },
+    "released": {
+      "forward": {
+        "repeated_pairs": [
+          [
+            "s0-000685",
+            "s0-023307"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-006945"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ]
+        ],
+        "prompt_misses": [
+          "s0-000685"
+        ]
+      },
+      "reverse": {
+        "repeated_pairs": [
+          [
+            "s0-000685",
+            "s0-023307"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ],
+        "prompt_misses": [
+          "s0-000685"
+        ]
+      },
+      "pairs_in_both_orders": [
+        [
+          "s0-000685",
+          "s0-023307"
+        ],
+        [
+          "s0-000685",
+          "s0-046773"
+        ],
+        [
+          "s0-006806",
+          "s0-015475"
+        ],
+        [
+          "s0-006945",
+          "s0-046625"
+        ],
+        [
+          "s0-023307",
+          "s0-046773"
+        ],
+        [
+          "s0-028360",
+          "s0-046625"
+        ]
+      ]
+    }
+  }
+}

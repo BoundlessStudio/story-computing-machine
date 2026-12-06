@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "evaluation": "evaluations/premise-stakes-full-2026-11-27/release.json",
+    "sha256": "df9f59dc8004242fccfd2071a1e0ffd97513b2fdf0eb6408c521742814c27dc0"
+  },
+  "recipe": {
+    "writer_model": "gpt-6.2-sol",
+    "writer_effort": "high",
+    "reader_provider": "astra",
+    "initial_drafts": 3,
+    "max_drafts": 5,
+    "mode": "causal-repair",
+    "brief": "premise-stakes"
+  },
+  "files": {
+    "writer/planned_writer.py": "0bbc300ff397768234672d7c24ee53aafbbb5cbe6e5cef21bededdfa0e207437",
+    "writer/distinct-plans.md": "9db34da152ec24e1718fae3d26009d946b273e62c28d0fa7074928cadd547a5d",
+    "writer/evaluations/distinct-stories-2026-12-05/prompts.json": "4e07f3f9260d8babe93c3dc84e18f65b6edf03b8ce907d20c35e45406e27f228",
+    "writer/evaluations/distinct-stories-2026-12-05/PROTOCOL.md": "976ed45dad915d1da4a7a1909549acc6a11b9ca0e8c90cebce93dcb2cd603009",
+    "writer/evaluations/distinct-stories-2026-12-05/trial.py": "082e8f50ccceca2034f206aa2bf1bffa04744af620f5928944e541a9e0fc50b1"
+  }
+}
