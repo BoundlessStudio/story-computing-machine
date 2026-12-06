@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "evaluation": "evaluations/premise-stakes-full-2026-11-27/release.json",
+    "sha256": "df9f59dc8004242fccfd2071a1e0ffd97513b2fdf0eb6408c521742814c27dc0"
+  },
+  "recipe": {
+    "writer_model": "gpt-6.2-sol",
+    "writer_effort": "high",
+    "reader_provider": "astra",
+    "initial_drafts": 3,
+    "max_drafts": 5,
+    "mode": "causal-repair",
+    "brief": "premise-stakes"
+  },
+  "files": {
+    "writer/planned_writer.py": "8f9a8a54c3bb98665c98a78de309824bceabd76176837baf59587684ed72abaa",
+    "writer/distinct-plans.md": "9db34da152ec24e1718fae3d26009d946b273e62c28d0fa7074928cadd547a5d",
+    "writer/grounded-stories.md": "c0e8414eb088c048350f34e851b2e01b51c94a0578baed6fb677a30080680f5a",
+    "writer/brief_writer.py": "915728332dbff40e8da2ec30e1cd9de8143c6700a141f023ab0395ca60ae73ba",
+    "writer/prompt_review.py": "3059f6892eebc2efbc4db6e1b5a067b424c6a586e8a90440b5a0030d97bd8cd3",
+    "writer/manuscript_audit.py": "a34c5fcaa7b2ece11143fc771e2bb81a15e9b602415ed0e5ab366545da6a7bf4",
+    "writer/grouped_trial.py": "eaea9742b9897c2254f023f993e9e1e075b78e0a0561c5084dcf93c6ad135615",
+    "writer/evaluations/prompt-grounding-2026-12-05/PROTOCOL.md": "25d24d46cd492896f35a3a9f5947d2e7b6e27b8d6df2aa1b6f2cbf223f3fd7ad",
+    "writer/evaluations/prompt-grounding-2026-12-05/prompts.json": "b8b06a1626a0d67e59c41c169385b3cbd69248dfb8f79cb736816c5ef5f8a3c7",
+    "writer/evaluations/prompt-grounding-2026-12-05/trial.py": "c6b2c9947e0a7418afd922e3456668e536c76ac8d010d0ebc392509c7482204c",
+    "writer/evaluations/prompt-grounding-2026-12-05/read_together.py": "db5ccedb893a3405d97d84f29b5a661ed4ebcce41f63b4176c8a89e99de5d541"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 4,
+  "brief": "collection-selection",
+  "files": {
+    "writer/evaluations/collection-selection-2026-12-06/freeze.json": "ca536e05e7202a155c27f12dd63b7ae2375799fd8b09480252fd6c2e03a030a6",
+    "writer/evaluations/collection-selection-2026-12-06/reader-freeze.json": "17c0c06a0cb813e90f029ae0878df7accae1f8dfacf15cbf35ecb1698a978761",
+    "writer/evaluations/collection-selection-2026-12-06/followup-freeze.json": "7559568e03439c0066b2cc3fbf9ec962398226a05d3a12b603604cd0036402c8",
+    "writer/evaluations/collection-selection-2026-12-06/history-freeze.json": "a85d1acadd519c5365c0d1434d33f74d7d8876edae99646d5bc66dc2f3cb0a39",
+    "writer/evaluations/collection-selection-2026-12-06/decision.json": "17bc030c7ab628f2fbebc2946b7476fdd5415634cda9eb29c13b67f59f746557",
+    "writer/evaluations/collection-selection-2026-12-06/comparison.json": "3cb1a6667146a3d8afd92ed9e284ae39de2c9f74edc799e9608d449843c0b325",
+    "writer/evaluations/collection-selection-2026-12-06/starter-shelf.json": "a2935f93cae12f5e1d76e9fcaafa1cb96e25d504c873dbe1a8f6cf8834a46d71",
+    "writer/evaluations/collection-selection-2026-12-06/trial.py": "1cb726ae51e739b41c1a354cb1409d07875ce97ce53aa5069d8047e00c741b2d",
+    "writer/evaluations/collection-selection-2026-12-06/book_preference.py": "1ad2aa8d81d46d5c15a6e6ee4658466598c97ee0b4ee66603a0d60d3abbb365d",
+    "writer/evaluations/collection-selection-2026-12-06/results.py": "fa53432c14036c043a112aa4b1444ed79c71fa904a106e4fac3fa6c9f8815dbd",
+    "writer/evaluations/collection-selection-2026-12-06/followup.py": "f56a7c2ee0b6d6c7ce9fcba41aea8695a5e081529931c96715133d6fc456af1d",
+    "writer/evaluations/collection-selection-2026-12-06/history_trial.py": "23ffe5adee95c9ed040dbdfe235e45027c3c21ae43ab683e083e2e1554d13023",
+    "writer/evaluations/collection-selection-2026-12-06/final_comparison.py": "bae9a98114c7fdf0b3291b0dc84dfad5536e23e55fd0b4f126e4bc2f8ba99bfb",
+    "writer/evaluations/collection-selection-2026-12-06/PROTOCOL.md": "706f8437b2718904995648d1ef0981cc12c895ed2adba32f440a4b8695ff6f06",
+    "writer/evaluations/collection-selection-2026-12-06/FOLLOWUP.md": "e732aca4cf30ca510960e2be779486c81c916d6551f5d9f68c9690cc21bf8eb6",
+    "writer/evaluations/collection-selection-2026-12-06/HISTORY.md": "0356fc724cb3efe2b03e4b11a544d8c0b5f259f4f5a2404963d8d7fb49ba81d2",
+    "writer/collection_writer.py": "553a591dc9b48cb94500d7601af5a1baaebe674d108ce1488861f5c444343f29",
+    "writer/collection_selector.py": "372f5cfa850dd9ef2adda9ac15be841b26926b6a38f4ed01c8d2155c798fbba7",
+    "writer/collection_quality.py": "fdeb4e1e14c42cb5018b0325b18a525870b23307dd49ac1ea9b798e404e9a13e",
+    "writer/winner_history.py": "db8dcc365373ae3c14525cfa42796a0910e535f67618d396f040a95a4f94d493",
+    "writer/brief_writer.py": "945f808b4ee8b3acd9e51b445926fc684fb104da76758f4165a7be88fdb6d083"
+  },
+  "readings_sha256": "17c33caa6dc664bea3a0c05de8a51695aebb969f6f8e23a5ef2a697b7afafacc",
+  "followups_sha256": "1ccceaff5b21da2a38960c3dca8c5ffa414df56a6e639d8f893fe281a38b4ad0"
+}

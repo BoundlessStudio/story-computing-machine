@@ -119,6 +119,8 @@ def frozen():
         source = ROOT / name
         if name == "writer/baseline_trial.py":
             source = ART / "acquisition-baseline_trial.py"
+        elif name == "writer/brief_writer.py":
+            source = HERE / "premise_writer.py"
         if evidence_digest(source) != sha:
             raise ValueError(f"Frozen Writer comparison input differs: {name}")
     rows = read(ART / "prompts.json")["prompts"]

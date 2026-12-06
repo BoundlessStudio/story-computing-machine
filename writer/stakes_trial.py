@@ -171,6 +171,9 @@ def prepare():
 def frozen():
     spec = read(ART / "freeze.json")
     files = {ROOT / n: sha for n, sha in spec["files"].items()}
+    # Verify the acquisition code under its original manifest keys.
+    files[HERE / "premise_writer.py"] = files.pop(HERE / "brief_writer.py")
+    files[HERE / "acquisition" / "stakes_trial_2026_11_27.py"] = files.pop(HERE / "stakes_trial.py")
     files.update(
         {
             ART / "PROTOCOL.md": spec["protocol_sha256"],

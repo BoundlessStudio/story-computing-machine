@@ -1,0 +1,1126 @@
+{
+  "preferences": {
+    "released": {
+      "all": {
+        "plain": {
+          "candidate": 5,
+          "released": 1,
+          "unresolved": 14
+        },
+        "judge": {
+          "candidate": 3,
+          "released": 2,
+          "unresolved": 15
+        }
+      },
+      "public": {
+        "plain": {
+          "candidate": 3,
+          "released": 1,
+          "unresolved": 10
+        },
+        "judge": {
+          "candidate": 2,
+          "released": 1,
+          "unresolved": 11
+        }
+      },
+      "direct": {
+        "plain": {
+          "candidate": 2,
+          "released": 0,
+          "unresolved": 4
+        },
+        "judge": {
+          "candidate": 1,
+          "released": 1,
+          "unresolved": 4
+        }
+      },
+      "matched": {
+        "plain": {
+          "candidate": 3,
+          "released": 1,
+          "unresolved": 8
+        },
+        "judge": {
+          "candidate": 2,
+          "released": 1,
+          "unresolved": 9
+        }
+      },
+      "additional": {
+        "plain": {
+          "candidate": 1,
+          "released": 0,
+          "unresolved": 3
+        },
+        "judge": {
+          "candidate": 1,
+          "released": 1,
+          "unresolved": 2
+        }
+      },
+      "fresh": {
+        "plain": {
+          "candidate": 1,
+          "released": 0,
+          "unresolved": 3
+        },
+        "judge": {
+          "candidate": 0,
+          "released": 0,
+          "unresolved": 4
+        }
+      },
+      "traits": {
+        "follow": {
+          "candidate": 5,
+          "released": 1,
+          "unresolved": 14
+        },
+        "heart": {
+          "candidate": 2,
+          "released": 4,
+          "unresolved": 14
+        },
+        "laugh": {
+          "candidate": 4,
+          "released": 2,
+          "unresolved": 14
+        },
+        "talk": {
+          "candidate": 3,
+          "released": 1,
+          "unresolved": 16
+        },
+        "size": {
+          "candidate": 0,
+          "released": 6,
+          "unresolved": 14
+        },
+        "payoff": {
+          "candidate": 3,
+          "released": 3,
+          "unresolved": 14
+        },
+        "prompt": {
+          "candidate": 4,
+          "released": 3,
+          "unresolved": 13
+        }
+      },
+      "identical_manuscripts": [
+        "living-ink",
+        "one-purple-shoe",
+        "orange-socks",
+        "s0-000889",
+        "s0-006185",
+        "s0-006806",
+        "s0-006945",
+        "s0-022976",
+        "s0-023307",
+        "s0-023568",
+        "s0-027294",
+        "s0-046625"
+      ]
+    },
+    "plain": {
+      "all": {
+        "plain": {
+          "candidate": 13,
+          "plain": 3,
+          "unresolved": 4
+        },
+        "judge": {
+          "candidate": 17,
+          "plain": 2,
+          "unresolved": 1
+        }
+      },
+      "public": {
+        "plain": {
+          "candidate": 9,
+          "plain": 2,
+          "unresolved": 3
+        },
+        "judge": {
+          "candidate": 11,
+          "plain": 2,
+          "unresolved": 1
+        }
+      },
+      "direct": {
+        "plain": {
+          "candidate": 4,
+          "plain": 1,
+          "unresolved": 1
+        },
+        "judge": {
+          "candidate": 6,
+          "plain": 0,
+          "unresolved": 0
+        }
+      },
+      "matched": {
+        "plain": {
+          "candidate": 7,
+          "plain": 2,
+          "unresolved": 3
+        },
+        "judge": {
+          "candidate": 10,
+          "plain": 1,
+          "unresolved": 1
+        }
+      },
+      "additional": {
+        "plain": {
+          "candidate": 2,
+          "plain": 1,
+          "unresolved": 1
+        },
+        "judge": {
+          "candidate": 3,
+          "plain": 1,
+          "unresolved": 0
+        }
+      },
+      "fresh": {
+        "plain": {
+          "candidate": 4,
+          "plain": 0,
+          "unresolved": 0
+        },
+        "judge": {
+          "candidate": 4,
+          "plain": 0,
+          "unresolved": 0
+        }
+      },
+      "traits": {
+        "follow": {
+          "candidate": 8,
+          "plain": 9,
+          "unresolved": 3
+        },
+        "heart": {
+          "candidate": 12,
+          "plain": 5,
+          "unresolved": 3
+        },
+        "laugh": {
+          "candidate": 16,
+          "plain": 3,
+          "unresolved": 1
+        },
+        "talk": {
+          "candidate": 13,
+          "plain": 2,
+          "unresolved": 5
+        },
+        "size": {
+          "candidate": 16,
+          "plain": 2,
+          "unresolved": 2
+        },
+        "payoff": {
+          "candidate": 15,
+          "plain": 5,
+          "unresolved": 0
+        },
+        "prompt": {
+          "candidate": 13,
+          "plain": 3,
+          "unresolved": 4
+        }
+      }
+    }
+  },
+  "slates": {
+    "candidate": {
+      "initial_drafts": 60,
+      "possible_pairs": 60,
+      "repeated_pairs": 0,
+      "slates_with_repetitions": [],
+      "prompt_misses": 1,
+      "shared_setup_pairs": 26,
+      "by_prompt": {
+        "s0-028360": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-006185": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-046773": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-006945": {
+          "repetitions": 0,
+          "setups": 0,
+          "misses": 0
+        },
+        "s0-023307": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-015475": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-000685": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-046625": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-006806": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-023568": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "living-ink": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "knock-it-home": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-000889": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-022976": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "three-pennies-and-a-button": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 1
+        },
+        "the-third-ambassador": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-027294": {
+          "repetitions": 0,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-049830": {
+          "repetitions": 0,
+          "setups": 0,
+          "misses": 0
+        },
+        "one-purple-shoe": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "orange-socks": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        }
+      }
+    },
+    "released": {
+      "initial_drafts": 60,
+      "possible_pairs": 60,
+      "repeated_pairs": 16,
+      "slates_with_repetitions": [
+        "s0-028360",
+        "s0-046773",
+        "s0-023307",
+        "s0-015475",
+        "s0-000685",
+        "s0-046625",
+        "s0-006806",
+        "living-ink",
+        "knock-it-home",
+        "s0-000889",
+        "three-pennies-and-a-button",
+        "the-third-ambassador",
+        "s0-027294",
+        "s0-049830",
+        "one-purple-shoe"
+      ],
+      "prompt_misses": 7,
+      "shared_setup_pairs": 52,
+      "by_prompt": {
+        "s0-028360": {
+          "repetitions": 1,
+          "setups": 1,
+          "misses": 2
+        },
+        "s0-006185": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-046773": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-006945": {
+          "repetitions": 0,
+          "setups": 2,
+          "misses": 0
+        },
+        "s0-023307": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-015475": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-000685": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 2
+        },
+        "s0-046625": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-006806": {
+          "repetitions": 1,
+          "setups": 1,
+          "misses": 0
+        },
+        "s0-023568": {
+          "repetitions": 0,
+          "setups": 3,
+          "misses": 0
+        },
+        "living-ink": {
+          "repetitions": 2,
+          "setups": 3,
+          "misses": 0
+        },
+        "knock-it-home": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-000889": {
+          "repetitions": 1,
+          "setups": 2,
+          "misses": 1
+        },
+        "s0-022976": {
+          "repetitions": 0,
+          "setups": 3,
+          "misses": 0
+        },
+        "three-pennies-and-a-button": {
+          "repetitions": 1,
+          "setups": 2,
+          "misses": 2
+        },
+        "the-third-ambassador": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-027294": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "s0-049830": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "one-purple-shoe": {
+          "repetitions": 1,
+          "setups": 3,
+          "misses": 0
+        },
+        "orange-socks": {
+          "repetitions": 0,
+          "setups": 3,
+          "misses": 0
+        }
+      }
+    }
+  },
+  "collections": {
+    "candidate": {
+      "forward": {
+        "repeated_pairs": [
+          [
+            "knock-it-home",
+            "the-third-ambassador"
+          ],
+          [
+            "knock-it-home",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "orange-socks",
+            "s0-023307"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-006945"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-028360"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ],
+        "prompt_misses": [],
+        "shared_setup_pairs": [
+          [
+            "knock-it-home",
+            "s0-027294"
+          ],
+          [
+            "knock-it-home",
+            "the-third-ambassador"
+          ],
+          [
+            "knock-it-home",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "living-ink",
+            "s0-015475"
+          ],
+          [
+            "living-ink",
+            "s0-023307"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-023568"
+          ],
+          [
+            "one-purple-shoe",
+            "the-third-ambassador"
+          ],
+          [
+            "orange-socks",
+            "s0-023307"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-023568"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-006945"
+          ],
+          [
+            "s0-006185",
+            "s0-023307"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-022976"
+          ],
+          [
+            "s0-006945",
+            "s0-023307"
+          ],
+          [
+            "s0-006945",
+            "s0-028360"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ]
+      },
+      "reverse": {
+        "repeated_pairs": [
+          [
+            "knock-it-home",
+            "one-purple-shoe"
+          ],
+          [
+            "knock-it-home",
+            "the-third-ambassador"
+          ],
+          [
+            "knock-it-home",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ],
+        "prompt_misses": [],
+        "shared_setup_pairs": [
+          [
+            "knock-it-home",
+            "one-purple-shoe"
+          ],
+          [
+            "knock-it-home",
+            "the-third-ambassador"
+          ],
+          [
+            "knock-it-home",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "living-ink",
+            "s0-023307"
+          ],
+          [
+            "living-ink",
+            "the-third-ambassador"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-006945"
+          ],
+          [
+            "s0-006185",
+            "s0-023307"
+          ],
+          [
+            "s0-006185",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-022976"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ]
+        ]
+      },
+      "pairs_in_both_orders": [
+        [
+          "knock-it-home",
+          "the-third-ambassador"
+        ],
+        [
+          "knock-it-home",
+          "three-pennies-and-a-button"
+        ],
+        [
+          "one-purple-shoe",
+          "s0-000685"
+        ],
+        [
+          "s0-000685",
+          "s0-046773"
+        ],
+        [
+          "s0-006806",
+          "s0-015475"
+        ],
+        [
+          "s0-006945",
+          "s0-046625"
+        ],
+        [
+          "s0-028360",
+          "s0-046625"
+        ],
+        [
+          "s0-046625",
+          "s0-046773"
+        ]
+      ]
+    },
+    "released": {
+      "forward": {
+        "repeated_pairs": [
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-046773"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-049830"
+          ],
+          [
+            "orange-socks",
+            "the-third-ambassador"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-023307"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-028360"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ],
+          [
+            "the-third-ambassador",
+            "three-pennies-and-a-button"
+          ]
+        ],
+        "prompt_misses": [
+          "s0-000685"
+        ],
+        "shared_setup_pairs": [
+          [
+            "knock-it-home",
+            "living-ink"
+          ],
+          [
+            "knock-it-home",
+            "one-purple-shoe"
+          ],
+          [
+            "knock-it-home",
+            "s0-000685"
+          ],
+          [
+            "knock-it-home",
+            "s0-023307"
+          ],
+          [
+            "knock-it-home",
+            "the-third-ambassador"
+          ],
+          [
+            "living-ink",
+            "s0-023307"
+          ],
+          [
+            "living-ink",
+            "the-third-ambassador"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-046773"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-049830"
+          ],
+          [
+            "orange-socks",
+            "s0-023307"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-023307"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-006945"
+          ],
+          [
+            "s0-006185",
+            "s0-023307"
+          ],
+          [
+            "s0-006185",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-022976"
+          ],
+          [
+            "s0-006945",
+            "s0-023307"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-022976",
+            "s0-028360"
+          ],
+          [
+            "s0-022976",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-023307",
+            "the-third-ambassador"
+          ],
+          [
+            "s0-027294",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-028360",
+            "s0-049830"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ],
+          [
+            "s0-046773",
+            "s0-049830"
+          ],
+          [
+            "the-third-ambassador",
+            "three-pennies-and-a-button"
+          ]
+        ]
+      },
+      "reverse": {
+        "repeated_pairs": [
+          [
+            "knock-it-home",
+            "living-ink"
+          ],
+          [
+            "knock-it-home",
+            "s0-027294"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-046773"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006945",
+            "s0-022976"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-028360",
+            "s0-046625"
+          ]
+        ],
+        "prompt_misses": [],
+        "shared_setup_pairs": [
+          [
+            "knock-it-home",
+            "living-ink"
+          ],
+          [
+            "knock-it-home",
+            "s0-000685"
+          ],
+          [
+            "knock-it-home",
+            "s0-023307"
+          ],
+          [
+            "living-ink",
+            "s0-000889"
+          ],
+          [
+            "living-ink",
+            "s0-023307"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-000685"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-046773"
+          ],
+          [
+            "one-purple-shoe",
+            "s0-049830"
+          ],
+          [
+            "orange-socks",
+            "s0-023307"
+          ],
+          [
+            "orange-socks",
+            "three-pennies-and-a-button"
+          ],
+          [
+            "s0-000685",
+            "s0-046773"
+          ],
+          [
+            "s0-006185",
+            "s0-023307"
+          ],
+          [
+            "s0-006185",
+            "s0-046773"
+          ],
+          [
+            "s0-006806",
+            "s0-015475"
+          ],
+          [
+            "s0-006806",
+            "s0-023568"
+          ],
+          [
+            "s0-006945",
+            "s0-022976"
+          ],
+          [
+            "s0-006945",
+            "s0-046625"
+          ],
+          [
+            "s0-022976",
+            "s0-046625"
+          ],
+          [
+            "s0-023307",
+            "s0-046773"
+          ],
+          [
+            "s0-023568",
+            "s0-046773"
+          ],
+          [
+            "s0-046625",
+            "s0-046773"
+          ],
+          [
+            "s0-046773",
+            "s0-049830"
+          ]
+        ]
+      },
+      "pairs_in_both_orders": [
+        [
+          "one-purple-shoe",
+          "s0-000685"
+        ],
+        [
+          "one-purple-shoe",
+          "s0-046773"
+        ],
+        [
+          "orange-socks",
+          "three-pennies-and-a-button"
+        ],
+        [
+          "s0-000685",
+          "s0-046773"
+        ],
+        [
+          "s0-006806",
+          "s0-015475"
+        ],
+        [
+          "s0-006945",
+          "s0-046625"
+        ],
+        [
+          "s0-023307",
+          "s0-046773"
+        ],
+        [
+          "s0-028360",
+          "s0-046625"
+        ]
+      ]
+    }
+  }
+}

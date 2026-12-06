@@ -1,4 +1,5 @@
 import io
+import json
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -8,6 +9,11 @@ from unittest.mock import patch
 from brief_writer import MODE, write_with_brief, writing_brief
 from compare import archive, archived, read_comparison
 from flow import initial_picks, judge_challenge, observations
+from planned_writer import EDITED, parse_plans
+from prompt_review import review_draft
+from engine import dump, read
+from alternate_writer import MODE as INDEPENDENT
+from collection_selector import MODE as COLLECTION
 from write import main, run_lock, write
 
 
@@ -18,6 +24,8 @@ class WriterTests(unittest.TestCase):
             tempfile.TemporaryDirectory() as tmp,
             patch("write.RUNS", Path(tmp) / "runs"),
             patch("write.model_settings", return_value={}) as settings,
+            patch("write.released_recipes", return_value=[{"mode": "causal-repair", "brief": COLLECTION,
+                                                          "selection_policy": "least-overlap", "starter_shelf": False}]),
             patch("write.write_with_brief", return_value={"prompt": "June found it."}) as draft,
             redirect_stdout(io.StringIO()) as output,
         ):
@@ -108,9 +116,9 @@ class WriterTests(unittest.TestCase):
         notes = {"p": {"reader": [{"lost": []}], "checker": [{"clash": []}]}}
         with (
             tempfile.TemporaryDirectory() as tmp,
-            patch("brief_writer.call", side_effect=generate),
-            patch("brief_writer.pair_ballots", side_effect=ballot),
-            patch("brief_writer.inspect", return_value=notes),
+            patch("premise_writer.call", side_effect=generate),
+            patch("premise_writer.pair_ballots", side_effect=ballot),
+            patch("premise_writer.inspect", return_value=notes),
         ):
             out = Path(tmp)
             recipe = {"initial_drafts": 3, "max_drafts": 5, "reader_provider": "astra"}
@@ -120,6 +128,114 @@ class WriterTests(unittest.TestCase):
         for message in messages:
             self.assertIn(writing_brief(MODE), message)
             self.assertNotIn(writing_brief("current"), message)
+
+    def test_planner_rejects_unusable_or_duplicate_directions(self):
+        row = {"anchor": "café", "plot": "The regular buys the café."}
+        self.assertEqual(parse_plans(json.dumps([row]), "The café closes.", 1), [row])
+        for rows, count in (([row, row], 2), ([row], 2), ([{**row, "anchor": "bakery"}], 1),
+                            ([{**row, "plot": " "}], 1), ({"anchor": "café"}, 1)):
+            with self.subTest(rows=rows), self.assertRaises(ValueError):
+                parse_plans(json.dumps(rows), "The café closes.", count)
+
+    def test_prompt_review_files_the_actual_response_that_reaches_selection(self):
+        prompt = "An elf reads to her dragon."
+        key = "egg-draft-1"
+        original_text = "She read to her dragon."
+        corrected = "The elf read to her dragon."
+        records = []
+
+        def fake_call(path, model, message, system, parse, live):
+            self.assertIn(prompt, message)
+            if path.parent.name == "prompt-checks":
+                raw = '[]' if corrected in message else json.dumps([{"anchor": "elf", "issue": "Her identity is missing."}])
+            else:
+                self.assertIn("Her identity is missing.", message)
+                raw = corrected
+            dump(path, {"raw": raw, "request_id": path.stem})
+            records.append(path)
+            return parse(raw)
+
+        with tempfile.TemporaryDirectory() as tmp, patch("prompt_review.call", side_effect=fake_call):
+            cache = Path(tmp)
+            original = cache / "first-prose" / f"{key}.json"
+            dump(original, {"raw": original_text, "request_id": "original"})
+            models = {"reader": {}, "writer": {}}
+            self.assertEqual(review_draft(cache, key, prompt, models, original, original_text, True), corrected)
+            self.assertEqual([p.parent.name for p in records], ["prompt-checks", "prompt-revisions", "prompt-checks"])
+            self.assertEqual(read(cache / "generation" / f"{key}.json"), read(records[1]))
+            self.assertEqual(read(original)["raw"], original_text)
+
+    def test_independent_finalists_see_only_prior_plot_notes_and_keep_an_agreed_incumbent(self):
+        prompt = "A raven wants its joke back."
+        messages = []
+
+        def request(path, model, message, system, parse, live):
+            self.assertIn(prompt, message)
+            if path.parent.name == "plot-notes":
+                return "First invented plot." if path.stem.endswith("d1") else "Second invented plot."
+            messages.append(message)
+            return path.stem
+
+        def ballot(fields, *args):
+            self.assertEqual(set(fields["p"]["stories"]), {"d1", "d2", "d3"})
+            return {("plain", "p", slot, order): {"candidate": winner, "eligible": True}
+                    for slot, winner in enumerate(("d1", "d1", "d2")) for order in (1, 2)}
+
+        with (tempfile.TemporaryDirectory() as tmp,
+              patch("alternate_writer.write_premise", return_value={"p": "A free-standing story."}),
+              patch("alternate_writer.call", side_effect=request),
+              patch("alternate_writer.review_draft", side_effect=lambda *args: args[-2]),
+              patch("alternate_writer.pair_ballots", side_effect=ballot),
+              patch("alternate_writer.inspect") as inspect):
+            folder = Path(tmp)
+            recipe = {"initial_drafts": 3, "max_drafts": 5, "reader_provider": "astra"}
+            result = write_with_brief({"p": prompt}, folder / "readings", folder / "work", recipe,
+                                      {"writer": {}, "reader": {}}, INDEPENDENT, 1)
+            self.assertEqual(result, {"p": "A free-standing story."})
+            self.assertEqual(len(messages), 2)
+            self.assertIn("First invented plot.", messages[0])
+            self.assertNotIn("Second invented plot.", messages[0])
+            self.assertIn("Second invented plot.", messages[1])
+            self.assertNotIn("A free-standing story.", messages[1])
+            inspect.assert_not_called()
+
+    def test_planned_challengers_get_only_their_own_path_and_readers_get_only_stories(self):
+        prompt = "An egg corrects its mother's book.\n\nKeep the marginal notes."
+        plans = [{"anchor": "egg", "plot": f"Distinct direction number {n}."} for n in range(1, 6)]
+        first_pass = [{**plan, "plot": f"Provisional direction number {n}."} for n, plan in enumerate(plans)]
+        messages = []
+
+        def generate(path, model, message, system, parse, live):
+            self.assertIn(prompt, message)
+            if path.parent.name == "plans":
+                return parse(json.dumps(first_pass))
+            if path.parent.name == "edited-plans":
+                for plan in first_pass:
+                    self.assertIn(plan["plot"], message)
+                return parse(json.dumps(plans))
+            self.assertNotIn("Provisional direction", message)
+            messages.append(message)
+            return parse(path.stem)
+
+        def ballot(fields, directory, *args):
+            self.assertEqual(fields["p"]["prompt"], prompt)
+            slate = fields["p"]["stories"]
+            self.assertTrue(all(value == f"p-draft-{key[1:]}" for key, value in slate.items()))
+            pick = "d5" if "d5" in slate else next(iter(slate))
+            return {("plain", "p", 0, n): {"candidate": pick, "eligible": pick == "d5"} for n in (1, 2)}
+
+        notes = {"p": {"reader": [{"lost": []}], "checker": [{"clash": []}]}}
+        with (tempfile.TemporaryDirectory() as tmp, patch("planned_writer.call", side_effect=generate),
+              patch("planned_writer.pair_ballots", side_effect=ballot),
+              patch("planned_writer.inspect", return_value=notes)):
+            out = Path(tmp)
+            recipe = {"initial_drafts": 3, "max_drafts": 5, "reader_provider": "astra"}
+            self.assertEqual(write_with_brief({"p": prompt}, out, out, recipe, {"writer": {}}, EDITED, 1),
+                             {"p": "p-draft-5"})
+        self.assertEqual(len(messages), 5)
+        for message, plan in zip(messages, plans, strict=True):
+            self.assertIn(plan["plot"], message)
+            self.assertEqual(message.count("Distinct direction number"), 1)
 
     def test_selection_needs_two_eligible_votes_to_replace(self):
         win = {"candidate": "d4", "eligible": True}

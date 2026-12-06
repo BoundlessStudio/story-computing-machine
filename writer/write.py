@@ -13,6 +13,8 @@ from brief_writer import REPAIR, write_with_brief, writing_brief
 from engine import HERE, ROOT, digest, dump, model_settings, read
 from evidence_inventory import evidence_digest as file_digest
 from flow import MODES, write_versions
+from alternate_writer import MODE as INDEPENDENT
+from collection_selector import MODE as COLLECTION
 
 RUNS = HERE / "runs"
 
@@ -47,6 +49,60 @@ def released_recipes(pointer=None):
     release = read(evidence)
     if "schema" not in release:
         return [legacy_recipe(evidence, release)]
+    if release["schema"] == 4:
+        if release.get("brief") != COLLECTION:
+            raise ValueError("Unrecognized collection selector")
+        for name, sha in release["files"].items():
+            if file_digest(ROOT / name) != sha:
+                raise ValueError(f"The collection selector release differs at {name}")
+        freeze = read(evidence.with_name("freeze.json"))
+        for name, sha in freeze["files"].items():
+            acquisition = evidence.parent / ("acquisition-" + Path(name).name)
+            if file_digest(acquisition if acquisition.is_file() else ROOT / name) != sha:
+                raise ValueError(f"The frozen initial selector differs at {name}")
+        prior = released_recipes(freeze["baseline"])
+        if prior[0] != freeze["recipe"] or prior[0].get("brief") != INDEPENDENT:
+            raise ValueError("The selection trial used a different Writer")
+        decision = read(evidence.with_name("decision.json"))
+        comparison = read(evidence.with_name("comparison.json"))
+        rule, start = decision["variant"].split("/")
+        if rule not in ("least-overlap", "narrow") or start not in ("candidate", "cold"):
+            raise ValueError("Unknown collection selection policy")
+        result = comparison["variants"][decision["variant"]]
+        if (not decision["adopted"]
+                or len(result["book"]["repetitions_both"]) >= len(comparison["current"]["repetitions_both"])
+                or set(result["book_preference"].values()) == {"current"}):
+            raise ValueError("The collection selector has no accepted comparison")
+        return [{**prior[0], "brief": COLLECTION, "selection_policy": rule, "starter_shelf": start == "candidate"},
+                *prior]
+    if release["schema"] == 3:
+        freeze_path = evidence.with_name("freeze.json")
+        decision_path = evidence.with_name("decision.json")
+        results_path = evidence.with_name("results.json")
+        if (release["brief"] != INDEPENDENT
+                or file_digest(freeze_path) != release["freeze_sha256"]
+                or file_digest(decision_path) != release["decision_sha256"]
+                or file_digest(results_path) != release["results_sha256"]):
+            raise ValueError("The distinct-story release differs from its trial")
+        freeze = read(freeze_path)
+        prior = released_recipes(freeze["baseline"])
+        if prior[0] != freeze["recipe"] or prior[0].get("brief") != PREMISE_STAKES:
+            raise ValueError("The planning trial used a different baseline")
+        for name, sha in freeze["files"].items():
+            original = evidence.parent / ("acquisition-" + Path(name).name)
+            if file_digest(original if original.is_file() else ROOT / name) != sha:
+                raise ValueError(f"The tested distinct-story Writer differs at {name}")
+        results = read(results_path)
+        new, old = (results["slates"][arm] for arm in ("candidate", "released"))
+        preferences = results["preferences"]
+        if (not read(decision_path)["adopted"]
+                or new["repeated_pairs"] >= old["repeated_pairs"]
+                or new["shared_setup_pairs"] >= old["shared_setup_pairs"]
+                or new["prompt_misses"] > old["prompt_misses"]
+                or any(preferences[arm]["all"]["plain"]["candidate"] < preferences[arm]["all"]["plain"][arm]
+                       for arm in ("released", "plain"))):
+            raise ValueError("The distinct-story Writer has no accepted trial")
+        return [{**prior[0], "brief": INDEPENDENT}, *prior]
     if (
         release["schema"] != 2
         or not release["adopted"]
@@ -68,7 +124,8 @@ def released_recipes(pointer=None):
     previous_recipe = legacy_recipe(previous, read(previous))
     spec = read(evidence.parent / "freeze.json")
     for name in ("writer/brief_writer.py", "writer/premise-stakes.md"):
-        if file_digest(ROOT / name) != spec["files"][name]:
+        source = HERE / "premise_writer.py" if name == "writer/brief_writer.py" else ROOT / name
+        if file_digest(source) != spec["files"][name]:
             raise ValueError(f"The released Writer differs at {name}")
     verified = read(evidence.parent / "verification.json")
     plain, judge = (verified["readers"][r] for r in ("plain", "judge"))
@@ -114,15 +171,15 @@ def write(prompt, out, jobs):
         raise ValueError("The existing output belongs to a different Writer recipe")
     source = out / "story.md"
     live = saved is None or not source.is_file()
-    model = model_settings(recipe) if live else saved["models"]
+    model = model_settings(recipe) if saved is None else saved["models"]
     dump(
         request,
         {"prompt_sha256": digest(prompt), "recipe": recipe, "models": model},
     )
     mode = recipe["mode"]
     inputs = ({"prompt": prompt}, out / "readings", out / "work", recipe, model)
-    if recipe.get("brief") == PREMISE_STAKES:
-        stories = write_with_brief(*inputs, PREMISE_STAKES, jobs, live=live)
+    if recipe.get("brief") in (COLLECTION, INDEPENDENT, PREMISE_STAKES):
+        stories = write_with_brief(*inputs, recipe["brief"], jobs, live=live)
     else:
         stories = write_versions(*inputs, [mode], jobs, live=live)[mode]
     return save_text(source, stories["prompt"].rstrip() + "\n")

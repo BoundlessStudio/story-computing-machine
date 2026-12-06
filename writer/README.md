@@ -1,6 +1,8 @@
 # The Writer
 
-The Writer asks for consequences that grow out of the prompt and the characters’ choices. It uses that brief for each of its three to five drafts, lets the plain reader select a story, and applies causal repair when a cold reader loses the thread or a checker finds a contradiction. [Active release and paired results](evaluations/premise-stakes-full-2026-11-27/REPORT.md)
+The Writer develops competing stories from the original prompt. Its plain reader picks an individual favorite. Before filing the winner, a second reader checks whether another finalist honors the prompt and takes a different route from the last twenty stories selected for other prompts. It compares the predicament the writer invented, what the characters do, and what the ending costs them. A requested sea voyage or rescue can win on its own terms.
+
+On twenty matched prompts and the same 66 finished finalists, repeated plot pairs identified in both reading orders fell from seven to two. Both blind book readings preferred the new collection. Ten winners changed. In isolation, the plain reader preferred six of the previous winners and split on the other four. [Selection results](evaluations/collection-selection-2026-12-06/REPORT.md) · [Read the winning manuscripts](evaluations/collection-selection-2026-12-06/published/WINNERS.md) · [Earlier test of draft generation](evaluations/independent-stories-2026-12-05/REPORT.md)
 
 ## Start a story
 
@@ -17,7 +19,11 @@ py -3.13 -X utf8 writer/write.py --prompt path/to/prompt.md
 
 The default run directory is `writer/runs/<prompt hash>/`. It holds `prompt.md`, the finished `story.md`, the drafts, and the reader ballots and observations. Submitting the same prompt text again resumes an interrupted run or replays a finished one from its saved readings. Pass `--out tmp/my-story` to choose a different run directory, or pass `-` as the message to read a tagged submission from standard input. The command requires Python 3.11 or later. Generation requires a signed-in Codex CLI.
 
-The plain reader decides between drafts. A second paired reading records the seven questions for analysis. On 96 matched prompts, the full Writer beat one plain draft 72–8 with the plain reader and 81–6 with the seven-question reader. [Plain-reader command](../judge/README.md#comparing-writer-drafts) · [Single-draft benchmark and ballots](evaluations/baseline-2026-11-28/REPORT.md)
+For a new run, `work/generation/prompt-draft-1.json`, `prompt-draft-2.json` and `prompt-draft-3.json` hold the initial complete finalists in their `raw` fields. Later numbers are challengers. `readings/selection/selection.json` identifies the final winner and its manuscript digest. `readings/collection/decisions.json` records the previous favorite, any prompt failures, and the specific plot similarities considered. Older saved runs resume their recorded recipe. To try a previously used prompt with the new Writer, give it a fresh `--out` directory.
+
+A fresh collection starts empty. Each successful selection adds the winning story, and each run saves the history it actually used for offline replay. Linked Git worktrees share the database at `<git-common-dir>/story-writer/winner-history.sqlite3`. Set `WRITER_HISTORY_DB` to a database path to keep a separate collection. Outside Git, the default is `writer/runs/.winner-history.sqlite3`.
+
+The plain reader's anonymous ballots in both orders decide between eligible alternatives when the individual favorite is displaced. A separate seven-question reading measures tradeoffs in evaluations. The previous full Writer beat one plain draft 72–8 with the plain reader and 81–6 with the seven-question reader on 96 matched prompts. [Plain-reader command](../judge/README.md#comparing-writer-drafts) · [Historical single-draft benchmark](evaluations/baseline-2026-11-28/REPORT.md)
 
 The single-draft benchmark archives its acquisition code. Offline replay checks the prose, ballots and decisions exactly. Confidence bounds can differ by up to 10⁻¹² across numerical libraries. [Acquisition source](evaluations/baseline-2026-11-28/acquisition-baseline_trial.py)
 
