@@ -953,6 +953,10 @@ Released the selector that compares each finished finalist with the last twenty 
 
 Ten winners stayed identical. On the ten substitutions the plain reader preferred six earlier manuscripts and split on four. The changed fisherman story breaks the parent-guided rescue shared with the Mars landing. The blackout and guardian stories still hinge on a worker who knows how to get old machinery moving. Neither whole-book audit found a material prompt departure. Replayed the archived ballots and exercised shared history across a tagged submission and a batch, including offline replay. [Matched results](../writer/evaluations/collection-selection-2026-12-06/REPORT.md) · [Read the twenty pairs](../writer/evaluations/collection-selection-2026-12-06/published/WINNERS.md)
 
+## 10 December 2026 — A Crown Worth Abandoning
+
+Jamie found that the first manuscript told the king’s story. The revision gives Edda a personal stake in the flooding at Bellwater. She discovers what her own dedication ceremony cost the town and gives up the house she designed to let the river through. Filed the revision with Jamie’s original premise and illustration. [Read the story](../stories/a-crown-worth-abandoning/story.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.

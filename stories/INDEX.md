@@ -1,6 +1,6 @@
 # Archive stories
 
-2,013 stories, listed alphabetically by title.
+2,014 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -350,6 +350,7 @@
 | [A Crown in the Bargain](a-crown-in-the-bargain/story.md) | “So,” said the Baroness, “mind telling me what your plan is now that you married me, husband? Clearly, you did not put a ring on me because you were smitten with me.” | [Prompt](a-crown-in-the-bargain/prompt.md) |
 | [The Crown Inside the O](the-crown-inside-the-o/story.md) | The town of Rusk offered forty crowns a head for the Hydra. I knew the wording because I’d painted the sign myself. The town clerk had wanted to put \*forty crowns upon… | [Prompt](the-crown-inside-the-o/prompt.md) |
 | [A Crown on a Folding Chair](a-crown-on-a-folding-chair/story.md) | The instructions on the back of my ticket said that if the queen approached my section, I should remain seated and wait for her to address me. | [Prompt](a-crown-on-a-folding-chair/prompt.md) |
+| [A Crown Worth Abandoning](a-crown-worth-abandoning/story.md) | On the morning of her coronation, Edda stole her father’s favourite warhorse because she had spent six years learning to ride him… | [Prompt](a-crown-worth-abandoning/prompt.md) |
 | [Crowns per Syllable](crowns-per-syllable/story.md) | The city had paid Cleo Venn forty crowns to recover one second of sound from a brick. She had recovered a sneeze. The city wanted to know whether forty crowns was the… | [Prompt](crowns-per-syllable/prompt.md) |
 | [A Cucumber for Practice](a-cucumber-for-practice/story.md) | Ruth’s imaginary friend came with a sword, a dead man’s boots, and a sticker that said PLEASE ALLOW THREE TO FIVE MINUTES FOR PERSONALITY TO SETTLE. | [Prompt](a-cucumber-for-practice/prompt.md) |
 | [A Curse Before Breakfast](a-curse-before-breakfast/story.md) | At nine on Tuesday night I got down on both knees in front of my sister and begged her to curse me. | [Prompt](a-curse-before-breakfast/prompt.md) |
