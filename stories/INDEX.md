@@ -1,6 +1,6 @@
 # Archive stories
 
-2,016 stories, listed alphabetically by title.
+2,017 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
