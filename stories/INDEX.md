@@ -58,6 +58,7 @@
 | [Apes in Orbit](apes-in-orbit/story.md) | The first rock came through the council roof and landed in the empty chair reserved for the humans. | [Prompt](apes-in-orbit/prompt.md) |
 | [Appease the Rain](appease-the-rain/story.md) | My robot and my Elder God agreed about the windshield wipers. It was the first time they’d agreed about anything since I was nine and tried to eat a spoonful of… | [Prompt](appease-the-rain/prompt.md) |
 | [An Apple in Each Pocket](an-apple-in-each-pocket/story.md) | By the time I died, I’d been ready for three days. My body had always taken a while to agree with me. It was the same getting out of the bath. | [Prompt](an-apple-in-each-pocket/prompt.md) |
+| [The Archer’s End](the-archers-end/story.md) | On the ridge above Ur, the Demon King knelt and let the red Eye fall from his brow into his palm. It came free as easily as a ripe berry. | [Prompt](the-archers-end/prompt.md) |
 | [Are Those My Teeth?](are-those-my-teeth/story.md) | The first human to speak in three million years said, “Are those my teeth?” | [Prompt](are-those-my-teeth/prompt.md) |
 | [Are Those Picnic Tables?](are-those-picnic-tables/story.md) | For her fiftieth birthday, Anita wanted to eat lunch sitting down, in a chair nobody could roll over to ask her a question. | [Prompt](are-those-picnic-tables/prompt.md) |
 | [Are You the Ferry?](are-you-the-ferry/story.md) | “They call themselves ‘human.’” | [Prompt](are-you-the-ferry/prompt.md) |
