@@ -58,7 +58,6 @@
 | [Apes in Orbit](apes-in-orbit/story.md) | The first rock came through the council roof and landed in the empty chair reserved for the humans. | [Prompt](apes-in-orbit/prompt.md) |
 | [Appease the Rain](appease-the-rain/story.md) | My robot and my Elder God agreed about the windshield wipers. It was the first time they’d agreed about anything since I was nine and tried to eat a spoonful of… | [Prompt](appease-the-rain/prompt.md) |
 | [An Apple in Each Pocket](an-apple-in-each-pocket/story.md) | By the time I died, I’d been ready for three days. My body had always taken a while to agree with me. It was the same getting out of the bath. | [Prompt](an-apple-in-each-pocket/prompt.md) |
-| [The Archer’s End](the-archers-end/story.md) | On the ridge above Ur, the Demon King knelt and let the red Eye fall from his brow into his palm. It came free as easily as a ripe berry. | [Prompt](the-archers-end/prompt.md) |
 | [Are Those My Teeth?](are-those-my-teeth/story.md) | The first human to speak in three million years said, “Are those my teeth?” | [Prompt](are-those-my-teeth/prompt.md) |
 | [Are Those Picnic Tables?](are-those-picnic-tables/story.md) | For her fiftieth birthday, Anita wanted to eat lunch sitting down, in a chair nobody could roll over to ask her a question. | [Prompt](are-those-picnic-tables/prompt.md) |
 | [Are You the Ferry?](are-you-the-ferry/story.md) | “They call themselves ‘human.’” | [Prompt](are-you-the-ferry/prompt.md) |
@@ -384,6 +383,7 @@
 | [Death’s Patron](deaths-patron/story.md) | The god of death knocked three times, then called through the door. | [Prompt](deaths-patron/prompt.md) |
 | [A Decent Interval](a-decent-interval/story.md) | The day Paige Bell went away for ninety years, her mother texted to ask if she wanted peas with dinner. Paige was sixteen and had been clear on the subject of peas… | [Prompt](a-decent-interval/prompt.md) |
 | [The Demon in the Copper Kettle](the-demon-in-the-copper-kettle/story.md) | “To perform this exorcism, I’ll need to have absolute privacy.” | [Prompt](the-demon-in-the-copper-kettle/prompt.md) |
+| [The Demon King’s Sixth Eye](the-demon-kings-sixth-eye/story.md) | On the ridge above Ur, the Demon King knelt and let the red Eye fall from his brow into his palm. It came free as easily as a ripe berry. | [Prompt](the-demon-kings-sixth-eye/prompt.md) |
 | [Deviled Eggs in the Attic](deviled-eggs-in-the-attic/story.md) | The demon in our basement could do my wife’s voice, but it couldn’t do her whistle. She whistled through a gap between her front teeth. The demon had about a… | [Prompt](deviled-eggs-in-the-attic/prompt.md) |
 | [Did She Get the Cow?](did-she-get-the-cow/story.md) | I put a dish towel under the man with my face. It was the good one, with lemons on it, but oil was hell to get out of grout. | [Prompt](did-she-get-the-cow/prompt.md) |
 | [Did Somebody Call About a Star?](did-somebody-call-about-a-star/story.md) | The first human anyone had seen in nine million years came through a door in the basement of the weather office. She had a watering can in one hand and a shoe in… | [Prompt](did-somebody-call-about-a-star/prompt.md) |
