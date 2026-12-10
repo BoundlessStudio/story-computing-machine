@@ -953,6 +953,10 @@ Released the selector that compares each finished finalist with the last twenty 
 
 Ten winners stayed identical. On the ten substitutions the plain reader preferred six earlier manuscripts and split on four. The changed fisherman story breaks the parent-guided rescue shared with the Mars landing. The blackout and guardian stories still hinge on a worker who knows how to get old machinery moving. Neither whole-book audit found a material prompt departure. Replayed the archived ballots and exercised shared history across a tagged submission and a batch, including offline replay. [Matched results](../writer/evaluations/collection-selection-2026-12-06/REPORT.md) · [Read the twenty pairs](../writer/evaluations/collection-selection-2026-12-06/published/WINNERS.md)
 
+## 10 December 2026 — Please Bring to the Gate
+
+Filed the released Writer’s manuscript under the title *Please Bring to the Gate*, taken from Dennis’s delivery instructions. The [story](../stories/please-bring-to-the-gate/story.md) sits beside Jamie’s prompt and original reference image.
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.
