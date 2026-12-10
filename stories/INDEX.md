@@ -1,6 +1,6 @@
 # Archive stories
 
-2,014 stories, listed alphabetically by title.
+2,016 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -923,6 +923,7 @@
 
 | Story | Opening | Prompt |
 | --- | --- | --- |
+| [Lady of the Black Sun](lady-of-the-black-sun/story.md) | The emperor gave me the city of Bellweather, which I had helped him burn. He also gave me a hunting falcon, which bit him during the ceremony. | [Prompt](lady-of-the-black-sun/prompt.md) |
 | [A Large Cheese for Lilith](a-large-cheese-for-lilith/story.md) | A six-legged demon drew level with Ben’s scooter. Its blue sash said CUSTOMER SERVICE. | [Prompt](a-large-cheese-for-lilith/prompt.md) |
 | [A Large Copper Duck](a-large-copper-duck/story.md) | The first question on my history test asked what the town had hung in the market tower to celebrate its hundredth birthday. | [Prompt](a-large-copper-duck/prompt.md) |
 | [The Last Battle for 19 Wren Street](the-last-battle-for-19-wren-street/story.md) | By four o’clock, the movers had taken everything Grandma was willing to surrender. They came back for the hall mirror and found her underneath it, loading a twenty-… | [Prompt](the-last-battle-for-19-wren-street/prompt.md) |
@@ -1353,6 +1354,7 @@
 | [A Plan with an Adverb](a-plan-with-an-adverb/story.md) | The river gave me the sword and took my left boot. For about a minute I thought I’d come out ahead. | [Prompt](a-plan-with-an-adverb/prompt.md) |
 | [The Players Above](the-players-above/story.md) | “Put your boots on,” said a voice from inside my left boot. | [Prompt](the-players-above/prompt.md) |
 | [Please Ask Him Twice](please-ask-him-twice/story.md) | My wife paid extra for me to die at home. | [Prompt](please-ask-him-twice/prompt.md) |
+| [Please Bring to the Gate](please-bring-to-the-gate/story.md) | The mud under the birdbath smelled like rain, a fox, and the apple I’d dropped there in October. | [Prompt](please-bring-to-the-gate/prompt.md) |
 | [Please Come to the Kitchen Window](please-come-to-the-kitchen-window/story.md) | I threw my bottle as far as I could and heard it land much closer than I’d hoped. | [Prompt](please-come-to-the-kitchen-window/prompt.md) |
 | [Please Don’t Make Me Say It Twice](please-dont-make-me-say-it-twice/story.md) | “That cupboard is a time machine. Please don’t make me say it twice.” | [Prompt](please-dont-make-me-say-it-twice/prompt.md) |
 | [Please Leave the Pencil](please-leave-the-pencil/story.md) | Six years after I sailed out of Bellwether, I came back to find potatoes growing in the bed of my truck. | [Prompt](please-leave-the-pencil/prompt.md) |
