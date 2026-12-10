@@ -1,0 +1,1 @@
+To humiliate a disgraced noblewoman, the emperor grants her a ruined city, a hunting falcon, and the empty title Lady of the Black Sun. On the morning she raises her banner, the sun goes dark—and the first delegation at her gates has come to negotiate the return of daylight.
