@@ -961,6 +961,10 @@ Filed the released Writer’s manuscript under the title *Please Bring to the Ga
 
 Jamie found that the first manuscript told the king’s story. The revision gives Edda a personal stake in the flooding at Bellwater. She discovers what her own dedication ceremony cost the town and gives up the house she designed to let the river through. Filed the revision with Jamie’s original premise and illustration. [Read the story](../stories/a-crown-worth-abandoning/story.md)
 
+## 11 December 2026 — Which Thursday Len?
+
+Filed the manuscript as *Which Thursday Len?* because several versions of Len come to proofread the same Thursday edition of the newspaper. [Read the story](../stories/which-thursday-len/story.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.
