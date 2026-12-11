@@ -1,6 +1,6 @@
 # Archive stories
 
-2,018 stories, listed alphabetically by title.
+2,019 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -1445,6 +1445,7 @@
 | [The Returns Room](the-returns-room/story.md) | Hob was the first person in a hundred and twelve years to knock on the library’s return slot. | [Prompt](the-returns-room/prompt.md) |
 | [Reviewer Two](reviewer-two/story.md) | Reviewer Two wanted us to lose more people. | [Prompt](reviewer-two/prompt.md) |
 | [rgbknights](rgbknights/story.md) | At six in the morning, Kit drank his tea black. At two in the afternoon, he took it with milk. At ten at night, he told me he couldn’t drink tea because it made him… | [Prompt](rgbknights/prompt.md) |
+| [Ribbon from an Egg](ribbon-from-an-egg/story.md) | The first thing Sabina said when she saw me was, “Open your mouth.” | [Prompt](ribbon-from-an-egg/prompt.md) |
 | [Right of Way](right-of-way/story.md) | Gran was sweeping the ceiling when I came to tell her about the law. | [Prompt](right-of-way/prompt.md) |
 | [The Right Size for a Mistake](the-right-size-for-a-mistake/story.md) | Once there was a girl called Lucy who had a little silver bell. It was much too small for a cow and much too loud for a mouse. It was just the right size for a… | [Prompt](the-right-size-for-a-mistake/prompt.md) |
 | [Right Through to Where?](right-through-to-where/story.md) | I’d been missing for six hours and still had gravel in my elbow when I stopped for a doughnut. It had jam in the middle. I asked the woman behind the counter if… | [Prompt](right-through-to-where/prompt.md) |
