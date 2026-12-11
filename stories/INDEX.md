@@ -1,6 +1,6 @@
 # Archive stories
 
-2,019 stories, listed alphabetically by title.
+2,020 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -805,6 +805,7 @@
 | [The Horse Is the Manager](the-horse-is-the-manager/story.md) | The first time Nell imagined me, she gave me a top hat and a sword. By Thursday she’d taken away the sword, filled the hat with soup, and made me a waiter at a… | [Prompt](the-horse-is-the-manager/prompt.md) |
 | [The Host Eats First](the-host-eats-first/story.md) | The Carnivore Cluster brought flowers. The Herbivore Enclave brought a bottle of wine. Both gifts had to be taken away by security. | [Prompt](the-host-eats-first/prompt.md) |
 | [The House Beneath the Horns](the-house-beneath-the-horns/story.md) | On her first morning as guardian, Linn shot the arrow that opened the river gate. Then she climbed down from the wall and found a child’s footprints in the mud. | [Prompt](the-house-beneath-the-horns/prompt.md) |
+| [The House on Thistle Street](the-house-on-thistle-street/story.md) | My daughter took the swords off my bed before she washed me. She laid them on the rug, a little apart. Even at sixty she remembered they scratched each other. | [Prompt](the-house-on-thistle-street/prompt.md) |
 | [How Attached Are You to the Moon?](how-attached-are-you-to-the-moon/story.md) | The first thing the neighbors asked us was whether we were attached to the Moon. | [Prompt](how-attached-are-you-to-the-moon/prompt.md) |
 | [How Fast Do You Count?](how-fast-do-you-count/story.md) | The first man Zeus gave the world to was a shepherd. Zeus told him it was a peach. | [Prompt](how-fast-do-you-count/prompt.md) |
 | [How High Are Your Shelves?](how-high-are-your-shelves/story.md) | My brother once called me from inside a bank vault and asked me to let him out. | [Prompt](how-high-are-your-shelves/prompt.md) |

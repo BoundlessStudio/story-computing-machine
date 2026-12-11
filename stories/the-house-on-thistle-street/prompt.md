@@ -1,0 +1,1 @@
+Two swords. One containing an Angel, the other, a Demon. Both blades grant me great power in battle. When I die both will cast judgement upon my soul and decide if I ascend into Heaven or be consumed by Hell

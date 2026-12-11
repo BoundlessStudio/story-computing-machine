@@ -965,6 +965,10 @@ Jamie found that the first manuscript told the king’s story. The revision give
 
 Filed the manuscript as *Which Thursday Len?* because several versions of Len come to proofread the same Thursday edition of the newspaper. [Read the story](../stories/which-thursday-len/story.md)
 
+## 11 December 2026 — The House on Thistle Street
+
+Filed the version in which the angel and demon have known Martin since birth and disagree about what his lifelong habit of helping other people cost his daughter. The judgment draws on the same memories for both sides, following Jamie’s request to make both judges believable before they decide where his soul goes. [Read the story](../stories/the-house-on-thistle-street/story.md)
+
 ## Next
 
 1. When testing another stakes brief, measure whether restoring the household-errand clause adds scale and preserves reader preference. Use the same prompts and the same selection and repair procedures in each arm.
