@@ -1,6 +1,6 @@
 # Archive stories
 
-2,017 stories, listed alphabetically by title.
+2,018 stories, listed alphabetically by title.
 
 [Read the 662 original stories in prompt order](SUGGESTIONS.md#the-662)
 
@@ -2057,6 +2057,7 @@
 | [Which One, Your Majesty?](which-one-your-majesty/story.md) | “Join me,” said Voss, “and together we can rule the world.” | [Prompt](which-one-your-majesty/prompt.md) |
 | [Which Side Is the Inside?](which-side-is-the-inside/story.md) | The first empire I ever taught took six weeks to fall. The one I lived in gave me until six in the morning. | [Prompt](which-side-is-the-inside/prompt.md) |
 | [Which Thumb?](which-thumb/story.md) | The first thing we discovered after leaving Earth orbit was that Jo had been lying about how he lost his thumb. | [Prompt](which-thumb/prompt.md) |
+| [Which Thursday Len?](which-thursday-len/story.md) | The *Mercury* was eight years old. Len had been our proofreader for eleven. | [Prompt](which-thursday-len/prompt.md) |
 | [While It’s Low](while-its-low/story.md) | The village seer laid both hands on my mother’s belly and said, “Your womb carries the most powerful man to ever live, but one loved by misfortune.” | [Prompt](while-its-low/prompt.md) |
 | [The White Marble](the-white-marble/story.md) | The day I struck the white marble, Master Vale was making me carry his ladder. | [Prompt](the-white-marble/prompt.md) |
 | [The White Mile](the-white-mile/story.md) | My father wanted a piano at his funeral, and he wanted me to get it while he could still hear it. | [Prompt](the-white-mile/prompt.md) |
