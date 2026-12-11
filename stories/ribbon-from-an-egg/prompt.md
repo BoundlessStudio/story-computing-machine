@@ -1,0 +1,1 @@
+Decades ago, a gypsy lady cursed you for your arroclgance and greed, horribly disfiguring you. But you've long since learned your lesson, and how to live with it. Now you meet the Gypsy again, who is terrified to see that the curse is still active. It should have broken ages ago!!
